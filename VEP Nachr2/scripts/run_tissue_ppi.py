@@ -166,23 +166,37 @@ def tissue_features(df, n_pca=8):
 # evaluation
 # -----------------------------------------------------------------------------
 
+_RESULTS: list[dict] = []
+_PERSEED: dict[str, list[float]] = {}
+
+
 def run_cv(X, y, df, model, n_trials, n_seeds):
     cv = nested_cross_validation(
         X=X, y=y, df=df, model_name=model, n_outer_folds=5, n_trials=n_trials,
         seeds=DEFAULT_SEEDS[:n_seeds], cv_mode="standard", verbose=False,
         n_classes=3, label_names=LABEL_NAMES,
     )
-    return cv.get("final", {})
+    final = cv.get("final", {})
+    perseed = [float(r["aggregate"]["macro_f1_mean"]) for r in cv.get("per_seed", [])]
+    return final, perseed
 
 
 def evaluate(X, y, df, label, n_trials, n_seeds, models):
     print(f"\n{'='*70}\n{label}  (n={len(y)}, dim={X.shape[1]})", flush=True)
     out = {}
     for m in models:
-        res = run_cv(X, y, df, m, n_trials, n_seeds)
+        res, perseed = run_cv(X, y, df, m, n_trials, n_seeds)
         f1 = res.get("macro_f1_mean", float("nan"))
-        print(f"  [{m:18s}] macro-F1 {f1:.4f}", flush=True)
+        print(f"  [{m:22s}] macro-F1 {f1:.4f}", flush=True)
         out[m] = f1
+        _RESULTS.append({
+            "condition": label, "model": m, "n": len(y), "dim": X.shape[1],
+            "macro_f1_mean": f1,
+            "macro_f1_std": res.get("macro_f1_std", float("nan")),
+            "mcc_mean": res.get("mcc_mean", float("nan")),
+            "balanced_accuracy_mean": res.get("balanced_accuracy_mean", float("nan")),
+        })
+        _PERSEED[f"{label}|{m}"] = perseed
     return out
 
 
@@ -213,6 +227,13 @@ def main():
                  "82 + PPI + tissue", args.n_trials, args.n_seeds, args.models)
     except Exception as e:
         print(f"  ! combined failed: {e}")
+
+    out_dir = RESULTS_DIR / "tissue_ppi"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(_RESULTS).to_csv(out_dir / "tissue_ppi_summary.csv", index=False)
+    with open(out_dir / "tissue_ppi_perseed.json", "w") as f:
+        json.dump(_PERSEED, f, indent=1)
+    print(f"\nSaved {out_dir / 'tissue_ppi_summary.csv'}")
 
 
 if __name__ == "__main__":

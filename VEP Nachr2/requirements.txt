@@ -1,0 +1,45 @@
+# VEP-nAChR2 runtime dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+# or, to also install the package itself (editable):
+#   pip install -e ".[all]"
+#
+# CPU-only machines: install torch first to avoid pulling a CUDA wheel:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# ── core ──────────────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+biopython>=1.81
+optuna>=3.3.0
+joblib>=1.3.0
+pyyaml>=6.0
+tqdm>=4.65.0
+openpyxl>=3.1.0
+aaindex>=1.1.0
+networkx>=3.0
+
+# ── tree models ───────────────────────────────────────────────────────
+lightgbm>=4.0.0
+xgboost>=2.0.0
+catboost>=1.2.0
+
+# ── imbalance handling ────────────────────────────────────────────────
+imbalanced-learn>=0.12.0
+
+# ── protein language model (ESM-2) ────────────────────────────────────
+# Required for the esm2 / esm_embeddings features. Without these the
+# extractors warn and return zero-filled features, which changes results.
+torch>=2.0.0
+fair-esm>=2.0.0
+
+# ── notebooks / figures (optional but installed by default here) ──────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+jupyter>=1.0.0
+
+# ── dev ───────────────────────────────────────────────────────────────
+pytest>=7.4.0

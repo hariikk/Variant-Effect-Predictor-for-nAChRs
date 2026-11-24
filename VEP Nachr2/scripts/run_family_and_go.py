@@ -59,7 +59,9 @@ def run_cv(X, y, df, model, n_trials, n_seeds):
         seeds=DEFAULT_SEEDS[:n_seeds], cv_mode="standard", verbose=False,
         n_classes=3, label_names=LABEL_NAMES,
     )
-    return cv.get("final", {})
+    final = cv.get("final", {})
+    perseed = [float(r["aggregate"]["macro_f1_mean"]) for r in cv.get("per_seed", [])]
+    return final, perseed
 
 
 def full_features(df):
@@ -123,14 +125,26 @@ def go_features(df, max_terms=40, n_pca=8):
     return X.astype(np.float32)
 
 
+_RESULTS: list[dict] = []
+_PERSEED: dict[str, list[float]] = {}
+
+
 def evaluate(X, y, df, label, n_trials, n_seeds, models):
     print(f"\n{'='*70}\n{label}  (n={len(y)})")
     out = {}
     for m in models:
-        res = run_cv(X, y, df, m, n_trials, n_seeds)
+        res, perseed = run_cv(X, y, df, m, n_trials, n_seeds)
         f1 = res.get("macro_f1_mean", float("nan"))
-        print(f"  [{m:12s}] macro-F1 {f1:.4f}")
+        print(f"  [{m:22s}] macro-F1 {f1:.4f}")
         out[m] = f1
+        _RESULTS.append({
+            "condition": label, "model": m, "n": len(y),
+            "macro_f1_mean": f1,
+            "macro_f1_std": res.get("macro_f1_std", float("nan")),
+            "mcc_mean": res.get("mcc_mean", float("nan")),
+            "balanced_accuracy_mean": res.get("balanced_accuracy_mean", float("nan")),
+        })
+        _PERSEED[f"{label}|{m}"] = perseed
     return out
 
 
@@ -166,6 +180,14 @@ def main():
         evaluate(X_full, y, df, "82-FEAT BASELINE", args.n_trials, args.n_seeds, args.models)
         evaluate(np.hstack([X_full, X_go]), y, df,
                  "82 + GO/tissue", args.n_trials, args.n_seeds, args.models)
+
+    # ── save results ──
+    out_dir = RESULTS_DIR / "family_go"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(_RESULTS).to_csv(out_dir / "family_go_summary.csv", index=False)
+    with open(out_dir / "family_go_perseed.json", "w") as f:
+        json.dump(_PERSEED, f, indent=1)
+    print(f"\nSaved {out_dir / 'family_go_summary.csv'}")
 
 
 if __name__ == "__main__":

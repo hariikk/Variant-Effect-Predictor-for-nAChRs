@@ -5,6 +5,16 @@ __pycache__/
 *.pdf
 ~$*
 
+# Python environments / packaging
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
 # Logs and generated run artifacts (never commit these)
 logs/
 *.log
