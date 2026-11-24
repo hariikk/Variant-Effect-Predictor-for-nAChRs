@@ -5,7 +5,7 @@ Clean VEP predicting **GOF vs LOF vs No-net-effect** for missense variants in 16
 ## Quick context
 
 - **What:** 3-class functional direction predictor (NOT generic pathogenicity)
-- **Data:** 797 curated substitution variants from `data/raw/final.xlsx` (human 542, rat 174, mouse 80)
+- **Data:** 760 curated substitution variants from `data/raw/final_mapped.xlsx` (human 507, rat 173, mouse 80); `data_curation/clean.py` currently yields 763 from the source workbooks before position mapping
 - **Labels:** LOF→0, No net effect→1, GOF→2
 - **Genes:** CHRNA1-7, A9, A10, CHRNB1-4, CHRND, CHRNE, CHRNG (16 total)
 - **Features:** 75 features across 7 extractor groups (physicochemical 24, substitution 3, positional 20, conservation 3, core structural 7, ESM-2 2, ESM-2 embeddings 16)

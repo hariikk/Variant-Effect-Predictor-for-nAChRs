@@ -32,7 +32,7 @@ CHECKPOINT_FILE = CHECKPOINT_DIR / "checkpoint.json"
 
 # The hand-curated human DB. Worklist "Status" flags which candidate papers are
 # already in it (so you can focus on the NEW ones you may have missed).
-MANUAL_DB = REPO_DIR / "nachr_db_manual.xlsx"
+MANUAL_DB = REPO_DIR / "data_curation" / "raw" / "human_batch1.xlsx"
 PRIOR_WORKLIST = None  # no earlier human worklist to cross-reference
 
 # Ensure output directories exist

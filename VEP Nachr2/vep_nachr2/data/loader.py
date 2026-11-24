@@ -35,6 +35,10 @@ from vep_nachr2.config import (
 # which resolves each row's native mature/precursor numbering and maps mouse/rat
 # residues to their human-homologous position. Every row is human-numbered here.
 FINAL_XLSX = RAW_DATA_DIR / "final_mapped.xlsx"
+# CSV mirror of the same sheet, for faster reads. Regenerate with
+# scripts/export_final_csv.py after re-merging; the loader falls back to XLSX
+# if this file is absent.
+FINAL_CSV = RAW_DATA_DIR / "final_mapped.csv"
 
 
 # =============================================================================
@@ -80,7 +84,9 @@ def load_mutation_data(
     >>> df = load_mutation_data(effects=['GOF', 'LOF'])  # binary subset
     """
     data_path = RAW_DATA_DIR / data_file if data_file else FINAL_XLSX
-    if not data_path.exists():
+    use_csv = data_file is None and source == "unique_variants" and FINAL_CSV.exists()
+
+    if not use_csv and not data_path.exists():
         raise FileNotFoundError(
             f"Data file not found: {data_path}\n"
             "Run scripts/normalize_positions.py to produce data/raw/final_mapped.xlsx"
@@ -92,7 +98,12 @@ def load_mutation_data(
     else:
         sheet = "all_variants"
 
-    df = pd.read_excel(data_path, sheet_name=sheet)
+    if use_csv:
+        df = pd.read_csv(FINAL_CSV)
+        print(f"Loaded {len(df)} rows from final_mapped.csv")
+    else:
+        df = pd.read_excel(data_path, sheet_name=sheet)
+        print(f"Loaded {len(df)} rows from sheet '{sheet}'")
     initial_n = len(df)
 
     # Standardize column names
@@ -102,7 +113,6 @@ def load_mutation_data(
     missing = [c for c in REQUIRED_COLUMNS if c not in df.columns]
     if missing:
         available = list(df.columns)
-        # Try to find close matches
         for req in missing:
             candidates = [c for c in available if req.lower() in c.lower()]
             if candidates:
@@ -110,9 +120,6 @@ def load_mutation_data(
         raise ValueError(
             f"Missing required columns: {missing}\nAvailable columns: {available}"
         )
-
-    # Report available columns
-    print(f"Loaded {initial_n} rows from sheet '{sheet}'")
 
     # ── Clean species names ──
     df["species"] = df["species"].astype(str).str.strip().str.lower()
@@ -222,6 +229,34 @@ def load_mutation_data(
         dropped = before - len(df)
         if dropped:
             warnings.warn(f"Dropped {dropped} rows with position outside human reference length")
+
+        # ── Safety net: verify the wildtype AA against the reference ──
+        # The mapping stage (scripts/normalize_positions.py) already anchors every
+        # row's position on its wildtype AA, so a HUMAN row whose wildtype does not
+        # equal the reference at its final position indicates a data error that
+        # slipped in after mapping. Non-human rows may legitimately differ (the
+        # source species' AA at a non-conserved position), so they are excluded
+        # from this assertion. Warn only — do not drop — so counts stay stable.
+        def _wildtype_matches(row) -> bool:
+            if str(row["species"]).lower() != "human":
+                return True
+            gene = str(row["subunit"]).upper()
+            ref = _human_ref.get(gene, "")
+            pos = int(row["position"])
+            if not ref or not (1 <= pos <= len(ref)):
+                return True  # no reference to check against
+            return ref[pos - 1].upper() == str(row["wildtype_aa"]).strip().upper()
+
+        human = df[df["species"].str.lower() == "human"]
+        if len(human):
+            mismatches = human[~human.apply(_wildtype_matches, axis=1)]
+            if len(mismatches):
+                warnings.warn(
+                    f"{len(mismatches)} human rows have a wildtype AA that does not "
+                    f"match the reference at the recorded position (data error?):\n"
+                    + mismatches[["subunit", "position", "wildtype_aa", "variant_aa", "effect"]]
+                      .to_string(index=False)
+                )
     except Exception:
         pass
 

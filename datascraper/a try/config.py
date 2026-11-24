@@ -38,7 +38,7 @@ OLLAMA_TIMEOUT = 900               # local generation can be slow (seconds)
 
 # ── Inputs / outputs ─────────────────────────────────────────────────────────
 WORKLIST_EXCEL = DATASCRAPER_DIR / "output" / "nachr_mouse_worklist.xlsx"
-MANUAL_DB = REPO_DIR / "nachr_db_manual.xlsx"
+MANUAL_DB = REPO_DIR / "data_curation" / "raw" / "human_batch1.xlsx"
 EXTRACTED_EXCEL = BASE_DIR / "extracted_mutations.xlsx"
 EXTRACT_INACCESSIBLE = BASE_DIR / "inaccessible_papers.xlsx"
 CHECKPOINT_FILE = BASE_DIR / "extract_checkpoint.json"

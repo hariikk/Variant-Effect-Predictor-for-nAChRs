@@ -105,6 +105,11 @@ def resolve_native_position(
         return 1 <= q <= n and ref[q - 1].upper() == wildtype
 
     if matches(position):
+        # If the wildtype AA also matches at the mature offset, the two frames are
+        # indistinguishable from the AA alone. Flag instead of guessing precursor —
+        # the paper may actually have used mature numbering.
+        if matches(position + sigpep):
+            return None, "frame_ambiguous"
         return position, "precursor"
     if matches(position + sigpep):
         return position + sigpep, "mature"

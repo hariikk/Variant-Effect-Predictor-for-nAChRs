@@ -37,6 +37,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 warnings.filterwarnings("ignore", message=".*ill-defined.*")
 warnings.filterwarnings("ignore", message=".*Only one class is present.*")
 warnings.filterwarnings("ignore", message=".*ROC AUC score is not defined.*")
+warnings.filterwarnings("ignore", message=".*probability.*deprecated.*")
+warnings.filterwarnings("ignore", message=".*number of distinct clusters.*")
 
 from vep_nachr2.data.loader import load_mutation_data
 from vep_nachr2.data.reference import load_all_reference_sequences

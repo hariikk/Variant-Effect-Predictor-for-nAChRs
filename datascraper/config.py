@@ -26,7 +26,7 @@ METADATA_CACHE = OUTPUT_DIR / "metadata_cache.json"
 CHECKPOINT_FILE = CHECKPOINT_DIR / "checkpoint.json"
 
 # Existing files cross-referenced to flag papers already mined / already listed.
-MANUAL_DB = REPO_DIR / "nachr_db_manual.xlsx"                      # extraction target (human DB)
+MANUAL_DB = REPO_DIR / "data_curation" / "raw" / "human_batch1.xlsx"  # extraction target (human DB)
 PRIOR_WORKLIST = REPO_DIR / "Data_Scraper" / "mouse_scraped.xlsx"  # earlier 270-paper list
 
 # Ensure output directories exist
