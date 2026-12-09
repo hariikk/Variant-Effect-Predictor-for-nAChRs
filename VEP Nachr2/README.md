@@ -52,6 +52,39 @@ python "VEP Nachr2/scripts/check_env.py"
 availability, and that the dataset loads. It exits non-zero if something is
 missing.
 
+### Troubleshooting
+
+**`ensurepip is not available`** when creating the venv (Debian/Ubuntu without
+`python3-venv`):
+
+```bash
+sudo apt install python3.12-venv     # match your python3 version
+```
+
+No sudo, or **`externally-managed-environment`** (PEP 668) blocks `pip --user`:
+
+```bash
+python3 -m venv --without-pip .venv
+source .venv/bin/activate
+curl -sS https://bootstrap.pypa.io/get-pip.py -o /tmp/get-pip.py
+python /tmp/get-pip.py
+pip install -r "VEP Nachr2/requirements.txt"
+pip install -e "VEP Nachr2"
+```
+
+Alternative without sudo — `uv`:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv venv .venv && source .venv/bin/activate
+uv pip install -r "VEP Nachr2/requirements.txt"
+uv pip install -e "VEP Nachr2"
+```
+
+`setup.sh` tries the `--without-pip` bootstrap and `uv` automatically. Conda
+users can use `environment.yml` instead of a venv. Do **not** use
+`pip --break-system-packages` — it can break the system Python.
+
 ---
 
 ## Hardware
@@ -133,6 +166,7 @@ Extras:
 | `.[tree]` | XGBoost + CatBoost |
 | `.[imbalance]` | imbalanced-learn |
 | `.[esm]` | torch + fair-esm |
+| `.[lora]` | torch + transformers + peft + accelerate |
 | `.[notebook]` | Jupyter, matplotlib, seaborn |
 | `.[all]` | everything above |
 

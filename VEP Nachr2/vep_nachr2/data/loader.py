@@ -53,6 +53,7 @@ def load_mutation_data(
     drop_ambiguous: bool = True,
     substitutions_only: bool = True,
     data_file: Optional[str] = None,
+    dedupe: bool = False,
 ) -> pd.DataFrame:
     """
     Load nAChR mutation data from final_mapped.xlsx (human-numbered positions).
@@ -272,6 +273,14 @@ def load_mutation_data(
     if effects is not None:
         df = df[df["effect"].isin(effects)]
 
+    # ── Optional: collapse duplicate variants / drop label-conflicting ones ──
+    if dedupe:
+        before = len(df)
+        df, conflicts = dedupe_variants(df.reset_index(drop=True))
+        df.attrs["dedupe_conflicts"] = conflicts
+        print(f"Dedupe: {before} -> {len(df)} rows "
+              f"({len(conflicts)} rows dropped as within-species label conflicts)")
+
     # ── Reset index ──
     df = df.reset_index(drop=True)
 
@@ -400,6 +409,86 @@ def make_position_group_key(df: pd.DataFrame) -> np.ndarray:
     return np.array([
         hashlib.sha1(k.encode("utf-8")).hexdigest() for k in keys.values
     ])
+
+
+_VARIANT_KEY = ["subunit", "position", "wildtype_aa", "variant_aa"]
+
+
+def _pmid_tokens(value) -> list[str]:
+    """All PMIDs in a cell ('123; 456' -> ['123','456']); [] for NaN/0/empty."""
+    import re
+    if value is None or (isinstance(value, float) and np.isnan(value)):
+        return []
+    return [t for t in re.findall(r"\d{5,9}", str(value))]
+
+
+def make_paper_group_key(df: pd.DataFrame) -> np.ndarray:
+    """Paper-level group key for leakage-free CV.
+
+    Connected components over two relations: (1) rows that cite the same PMID
+    (multi-PMID cells link every PMID they list) and (2) rows that describe the
+    same variant (subunit, position, wt, mt) across any species. Everything in
+    one component stays on one side of every train/test split, so a model can
+    never be rewarded for recognising a paper's labelling habits or a duplicate
+    row of the very variant it is tested on.
+    """
+    n = len(df)
+    parent = list(range(n))
+
+    def find(a: int) -> int:
+        while parent[a] != a:
+            parent[a] = parent[parent[a]]
+            a = parent[a]
+        return a
+
+    first: dict = {}
+    pm = df["pmid"].tolist() if "pmid" in df.columns else [None] * n
+    vk = list(zip(*[df[c].tolist() for c in _VARIANT_KEY]))
+    for i in range(n):
+        tags = [("p", t) for t in _pmid_tokens(pm[i])] + [("k", vk[i])]
+        for tag in tags:
+            if tag in first:
+                ra, rb = find(first[tag]), find(i)
+                if ra != rb:
+                    parent[ra] = rb
+            else:
+                first[tag] = i
+    roots = np.array([find(i) for i in range(n)])
+    return np.array([hashlib.sha1(f"paper|{r}".encode()).hexdigest() for r in roots])
+
+
+def dedupe_variants(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Collapse duplicate (species, gene, pos, wt, mt) rows.
+
+    - identical labels -> keep one row, union the PMIDs (n_rows_merged updated)
+    - conflicting labels within a species -> drop ALL rows of that key (no
+      defensible label) and return them for manual review
+    Cross-species duplicates are kept (different experiments; the paper group
+    key still keeps them on the same CV side).
+
+    Returns (deduped_df, conflicts_df).
+    """
+    key = ["species"] + _VARIANT_KEY
+    df = df.copy()
+    keep, conflicts = [], []
+    for _, g in df.groupby(key, sort=False):
+        if len(g) == 1:
+            keep.append(g.index[0])
+        elif g["effect"].nunique() > 1:
+            conflicts.append(g)
+        else:
+            i = g.index[0]
+            toks = sorted({t for v in g["pmid"] for t in _pmid_tokens(v)})
+            if toks:
+                df.at[i, "pmid"] = "; ".join(toks)
+            if "n_rows_merged" in df.columns:
+                df.at[i, "n_rows_merged"] = int(
+                    pd.to_numeric(g["n_rows_merged"], errors="coerce").fillna(1).sum()
+                )
+            keep.append(i)
+    out = df.loc[sorted(keep)].reset_index(drop=True)
+    conf = pd.concat(conflicts) if conflicts else df.iloc[0:0]
+    return out, conf
 
 
 def make_full_group_key(df: pd.DataFrame) -> np.ndarray:

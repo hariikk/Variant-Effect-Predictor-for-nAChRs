@@ -23,6 +23,11 @@ def per_seed_macro_f1(cv_results: dict) -> list[float]:
     return [float(r["aggregate"]["macro_f1_mean"]) for r in cv_results["per_seed"]]
 
 
+def per_seed_metric(cv_results: dict, key: str = "micro_f1") -> list[float]:
+    """Per-seed mean of any aggregated metric (e.g. 'micro_f1', 'mcc', 'f1_GOF')."""
+    return [float(r["aggregate"][f"{key}_mean"]) for r in cv_results["per_seed"]]
+
+
 def per_fold_macro_f1(cv_results: dict) -> list[float]:
     """Extract per-(seed, fold) macro-F1 from ``nested_cross_validation()`` output."""
     vals = []

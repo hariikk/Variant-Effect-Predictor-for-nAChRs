@@ -121,21 +121,20 @@ def ppi_features(df, n_pca=8):
 
 def _hpa_tissue() -> pd.DataFrame:
     """Human Protein Atlas normal-tissue RNA, cached."""
-    cache = CACHE_DIR / "hpa_normal_tissue.csv"
+    cache = CACHE_DIR / "hpa_consensus_ntpm.csv"
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     if cache.exists():
         return pd.read_csv(cache)
 
     import zipfile
     import io
-    url = "https://www.proteinatlas.org/download/normal_tissue.tsv.zip"
+    url = "https://www.proteinatlas.org/download/tsv/rna_tissue_consensus.tsv.zip"
     with urlopen(Request(url, headers={"User-Agent": "vep-nachr/1.0 (research)"}), timeout=300) as r:
         z = zipfile.ZipFile(io.BytesIO(r.read()))
-        with z.open("normal_tissue.tsv") as f:
+        with z.open("rna_tissue_consensus.tsv") as f:
             df = pd.read_csv(f, sep="\t")
     df.to_csv(cache, index=False)
     return df
-
 
 _LEVEL = {"Not detected": 0.0, "Low": 1.0, "Medium": 2.0, "High": 3.0}
 
@@ -143,10 +142,10 @@ _LEVEL = {"Not detected": 0.0, "Low": 1.0, "Medium": 2.0, "High": 3.0}
 def tissue_features(df, n_pca=8):
     hpa = _hpa_tissue()
     genes = sorted(df["subunit"].unique())
-    # gene -> tissue -> level (max over cell types)
-    sub = hpa[["Gene", "Tissue", "Level"]].dropna()
-    sub["value"] = sub["Level"].map(_LEVEL).fillna(0.0)
-    piv = sub.groupby(["Gene", "Tissue"])["value"].max().unstack(fill_value=0.0)
+    # gene (symbol) -> tissue -> expression; nTPM is continuous, log-scaled
+    sub = hpa[["Gene name", "Tissue", "nTPM"]].dropna()
+    sub["value"] = np.log1p(sub["nTPM"].astype(float))
+    piv = sub.groupby(["Gene name", "Tissue"])["value"].max().unstack(fill_value=0.0)
     tissues = list(piv.columns)
     M = np.zeros((len(genes), len(tissues)), dtype=np.float32)
     for i, g in enumerate(genes):

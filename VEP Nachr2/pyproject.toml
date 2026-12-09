@@ -64,8 +64,14 @@ esm = [
     "torch>=2.0.0",
     "fair-esm>=2.0.0",
 ]
+lora = [
+    "torch>=2.0.0",
+    "transformers>=4.40.0",
+    "peft>=0.10.0",
+    "accelerate>=0.30.0",
+]
 all = [
-    "vep-nachr2[dev,notebook,tree,imbalance,esm]",
+    "vep-nachr2[dev,notebook,tree,imbalance,esm,lora]",
 ]
 
 [project.scripts]

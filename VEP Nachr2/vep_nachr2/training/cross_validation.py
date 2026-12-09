@@ -208,6 +208,16 @@ def nested_cross_validation(
                 n_splits=n_outer_folds, shuffle=True, random_state=seed
             )
             split_pairs = list(outer_cv.split(X, y, groups))
+        elif cv_mode == "paper":
+            # Paper-grouped: rows sharing a PMID or an identical variant key
+            # never straddle train/test (and the inner HP-tuning split is
+            # grouped the same way). Gene identity stays a legal feature.
+            from vep_nachr2.data.loader import make_paper_group_key
+            groups = make_paper_group_key(df)
+            outer_cv = StratifiedGroupKFold(
+                n_splits=n_outer_folds, shuffle=True, random_state=seed
+            )
+            split_pairs = list(outer_cv.split(X, y, groups))
         else:
             groups = None
             outer_cv = StratifiedKFold(
@@ -228,9 +238,16 @@ def nested_cross_validation(
                       f"classes: {dict(zip(*np.unique(y_train, return_counts=True)))}")
 
             # Inner CV for HP tuning
-            inner_cv = StratifiedKFold(
-                n_splits=n_inner_folds, shuffle=True, random_state=seed + fold_idx
-            )
+            if cv_mode == "paper":
+                inner_cv = StratifiedGroupKFold(
+                    n_splits=n_inner_folds, shuffle=True, random_state=seed + fold_idx
+                )
+                inner_groups = groups[train_idx]
+            else:
+                inner_cv = StratifiedKFold(
+                    n_splits=n_inner_folds, shuffle=True, random_state=seed + fold_idx
+                )
+                inner_groups = None
 
             # Suppress Optuna logs
             optuna.logging.set_verbosity(optuna.logging.WARNING)
@@ -244,7 +261,7 @@ def nested_cross_validation(
             study.optimize(
                 lambda trial: _inner_objective(
                     trial, model_name, X_train, y_train, inner_cv,
-                    groups=None,
+                    groups=inner_groups,
                     use_scaling=get_model_config(model_name)["needs_scaling"],
                     n_classes=n_classes,
                 ),
@@ -332,7 +349,8 @@ def nested_cross_validation(
         print(f"\n{'='*60}")
         print(f"Final Results: {model_name}")
         print(f"  Macro F1: {final['macro_f1_mean']:.4f} +/- {final['macro_f1_std']:.4f}")
-        print(f"  MCC:      {final['mcc_mean']:.4f} +/- {final['mcc_std']:.4f}")
+        print(f"  Micro F1: {final['micro_f1_mean']:.4f} +/- {final['micro_f1_std']:.4f}")
+        print(f"  MCC:     {final['mcc_mean']:.4f} +/- {final['mcc_std']:.4f}")
         print(f"  Bal Acc:  {final['balanced_accuracy_mean']:.4f} +/- {final['balanced_accuracy_std']:.4f}")
         print(f"{'='*60}")
 
@@ -347,8 +365,9 @@ def nested_cross_validation(
 
 def _aggregate_across_seeds(results: list[dict]) -> dict:
     """Aggregate metrics across all seeds."""
-    metrics_keys = ["macro_f1", "mcc", "balanced_accuracy",
-                    "accuracy", "precision_macro", "recall_macro"]
+    metrics_keys = ["macro_f1", "micro_f1", "weighted_f1", "mcc", "balanced_accuracy",
+                    "accuracy", "precision_macro", "recall_macro",
+                    "f1_LOF", "f1_No net effect", "f1_GOF"]
 
     aggregated = {}
     for key in metrics_keys:

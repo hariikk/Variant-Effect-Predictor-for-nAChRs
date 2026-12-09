@@ -1,0 +1,102 @@
+{
+ "top_features": [
+  {
+   "feature": "esm2_pc2",
+   "importance": 0.039095392219839764
+  },
+  {
+   "feature": "esm2_effect",
+   "importance": 0.03500056831147618
+  },
+  {
+   "feature": "position_normalized",
+   "importance": 0.0293079312214919
+  },
+  {
+   "feature": "extra_76",
+   "importance": 0.02471444910402574
+  },
+  {
+   "feature": "esm2_wt_logprob",
+   "importance": 0.02251776714233227
+  },
+  {
+   "feature": "esm2_pc4",
+   "importance": 0.020551169141430386
+  },
+  {
+   "feature": "esm2_pc11",
+   "importance": 0.020116342805758188
+  },
+  {
+   "feature": "esm2_pc1",
+   "importance": 0.018501139661454783
+  },
+  {
+   "feature": "diff_molecular_weight",
+   "importance": 0.017883387795404933
+  },
+  {
+   "feature": "diff_volume",
+   "importance": 0.01746581628173356
+  },
+  {
+   "feature": "esm2_pc3",
+   "importance": 0.017365719832572603
+  },
+  {
+   "feature": "extra_78",
+   "importance": 0.01721903025602558
+  },
+  {
+   "feature": "species_human",
+   "importance": 0.016915019914915445
+  },
+  {
+   "feature": "esm2_pc10",
+   "importance": 0.016818584190275838
+  },
+  {
+   "feature": "esm2_pc9",
+   "importance": 0.016735135960852396
+  },
+  {
+   "feature": "esm2_pc13",
+   "importance": 0.01646331393565477
+  },
+  {
+   "feature": "extra_81",
+   "importance": 0.016246316519664135
+  },
+  {
+   "feature": "diff_polarity",
+   "importance": 0.01608210502920201
+  },
+  {
+   "feature": "esm2_pc14",
+   "importance": 0.015928031928719576
+  },
+  {
+   "feature": "b_factor",
+   "importance": 0.015900700078554264
+  }
+ ],
+ "classwise": {
+  "LOF": {
+   "precision": 0.562,
+   "recall": 0.846,
+   "f1": 0.675
+  },
+  "No net effect": {
+   "precision": 0.525,
+   "recall": 0.162,
+   "f1": 0.248
+  },
+  "GOF": {
+   "precision": 0.514,
+   "recall": 0.357,
+   "f1": 0.422
+  }
+ },
+ "macro_f1": 0.44838138805108807
+}

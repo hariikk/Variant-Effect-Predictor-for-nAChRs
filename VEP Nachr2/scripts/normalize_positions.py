@@ -46,6 +46,8 @@ Usage:
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
@@ -90,6 +92,36 @@ _SPECIES = "Species"
 _SUBUNIT = "nAChR subunit"
 _POSITION = "AA position"
 _WILDTYPE = "Initial AA"
+_MUTANT = "New AA"
+
+# Manual numbering resolutions: a CSV that overrides the auto-resolver for rows
+# whose frame (mature vs precursor) or position cannot be decided from the WT AA
+# alone (frame_ambiguous / ambiguous / no_match). Written by hand after reading
+# the source papers. Columns: gene, species, reported_position, initial_aa,
+# new_aa, resolved_position, resolved_initial_aa (optional WT correction), basis,
+# confidence.
+RESOLUTIONS_CSV = RAW_DATA_DIR / "numbering_resolutions.csv"
+
+
+def load_numbering_resolutions(path: Path) -> dict:
+    """Read the manual resolution CSV -> {(gene, species, reported_pos, wt, mt):
+    (resolved_position, resolved_wildtype_or_empty, basis)}."""
+    overrides: dict = {}
+    if not path.exists():
+        return overrides
+    res = pd.read_csv(path, dtype=object)
+    for _, r in res.iterrows():
+        gene = str(r["gene"]).strip().upper()
+        sp = str(r["species"]).strip().lower()
+        rep = int(float(r["reported_position"]))
+        wt = str(r["initial_aa"]).strip().upper()
+        mt = str(r["new_aa"]).strip().upper()
+        resolved = int(float(r["resolved_position"]))
+        rw = r.get("resolved_initial_aa")
+        resolved_wt = "" if (pd.isna(rw) or str(rw).strip() == "") else str(rw).strip().upper()
+        basis = str(r.get("basis", "") or "").strip()
+        overrides[(gene, sp, rep, wt, mt)] = (resolved, resolved_wt, basis)
+    return overrides
 
 
 def resolve_native_position(
@@ -209,15 +241,31 @@ def main() -> None:
     }
     human_refs = load_all_reference_sequences("human")
 
+    resolutions = load_numbering_resolutions(RESOLUTIONS_CSV)
+
     statuses: list[str] = []
     final_positions: list[float] = []
     resolved = 0
 
-    for _, row in df.iterrows():
+    for index, row in df.iterrows():
         species = str(row[_SPECIES]).strip().lower()
         gene = str(row[_SUBUNIT]).strip().upper()
         position = pd.to_numeric(row[_POSITION], errors="coerce")
         wildtype = str(row[_WILDTYPE]).strip().upper()
+        mutant = str(row[_MUTANT]).strip().upper() if _MUTANT in df.columns else ""
+
+        # Manual override (checked before the auto-resolver): for rows whose frame
+        # or position cannot be decided from the WT AA alone.
+        if not pd.isna(position):
+            key = (gene, species, int(position), wildtype, mutant)
+            if key in resolutions:
+                resolved_pos, resolved_wt, _basis = resolutions[key]
+                final_positions.append(resolved_pos)
+                statuses.append("manual_override")
+                if resolved_wt:
+                    df.loc[index, _WILDTYPE] = resolved_wt
+                resolved += 1
+                continue
 
         # Missing essentials -> leave blank, loader drops it downstream.
         if pd.isna(position) or not wildtype or len(wildtype) != 1:

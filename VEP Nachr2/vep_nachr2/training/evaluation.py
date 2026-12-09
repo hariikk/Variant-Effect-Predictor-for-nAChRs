@@ -64,6 +64,10 @@ def compute_metrics(
     metrics["accuracy"] = float(accuracy_score(y_true, y_pred))
     metrics["balanced_accuracy"] = float(balanced_accuracy_score(y_true, y_pred))
     metrics["macro_f1"] = float(f1_score(y_true, y_pred, average="macro", labels=labels))
+    # Micro-F1 pools TP/FP/FN over all classes. For single-label multi-class it
+    # is mathematically identical to accuracy, so it favours the majority class
+    # (LOF) — always report it next to macro-F1, never instead of it.
+    metrics["micro_f1"] = float(f1_score(y_true, y_pred, average="micro", labels=labels))
     metrics["weighted_f1"] = float(f1_score(y_true, y_pred, average="weighted", labels=labels))
     metrics["mcc"] = float(matthews_corrcoef(y_true, y_pred))
 

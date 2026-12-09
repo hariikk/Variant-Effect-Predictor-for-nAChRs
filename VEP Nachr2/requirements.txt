@@ -36,6 +36,11 @@ imbalanced-learn>=0.12.0
 torch>=2.0.0
 fair-esm>=2.0.0
 
+# ── LoRA fine-tuning (scripts/run_lora_finetune.py) ───────────────────
+transformers>=4.40.0
+peft>=0.10.0
+accelerate>=0.30.0
+
 # ── notebooks / figures (optional but installed by default here) ──────
 matplotlib>=3.7.0
 seaborn>=0.12.0

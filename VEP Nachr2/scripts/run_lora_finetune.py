@@ -46,6 +46,7 @@ warnings.filterwarnings("ignore")
 from vep_nachr2.data.loader import load_mutation_data
 from vep_nachr2.data.reference import load_all_reference_sequences
 from vep_nachr2.config import LABEL_NAMES  # ["LOF", "No net effect", "GOF"]
+from vep_nachr2.features.functional import _FUNCTIONAL_ATTRS  # GO-style gene features
 
 LABEL_MAP = {"LOF": 0, "No net effect": 1, "GOF": 2}
 EFFECT_TO_INT = {v: k for k, v in LABEL_MAP.items()}
@@ -108,6 +109,8 @@ def main():
     ap.add_argument("--folds", type=int, default=5)
     ap.add_argument("--aux-weight", type=float, default=0.3, help="pathogenicity loss weight")
     ap.add_argument("--grad-accum", type=int, default=2)
+    ap.add_argument("--go-fusion", action="store_true",
+                    help="concatenate 7 functional (GO-style) gene features to the PLM embedding (MissION recipe)")
     args = ap.parse_args()
 
     try:
@@ -131,6 +134,20 @@ def main():
 
     refs = load_all_reference_sequences("human")
     wts, mts = build_sequences(df, refs)
+
+    go_feats = None
+    if args.go_fusion:
+        max_len = max((len(s) for s in refs.values() if s), default=1)
+        go_feats = np.zeros((len(df), 7), dtype=np.float32)
+        for i, row in df.iterrows():
+            gene = str(row["subunit"]).upper()
+            attrs = _FUNCTIONAL_ATTRS.get(gene)
+            if attrs is not None:
+                go_feats[i, :6] = attrs
+            seq = refs.get(gene)
+            if seq:
+                go_feats[i, 6] = len(seq) / max(max_len, 1)
+        go_feats = torch.tensor(go_feats)
 
     am = load_am_scores(df) if args.task == "multi" else None
 
@@ -159,9 +176,10 @@ def main():
         )
         trunk = get_peft_model(base, peft_cfg)
         hidden = base.config.hidden_size
-        head = nn.Linear(hidden, 3).to(device)
+        head_in = hidden + (7 if args.go_fusion else 0)
+        head = nn.Linear(head_in, 3).to(device)
         if args.task == "multi":
-            am_head = nn.Linear(hidden, 1).to(device)
+            am_head = nn.Linear(head_in, 1).to(device)
 
         opt = torch.optim.AdamW(
             list(trunk.parameters()) + list(head.parameters())
@@ -171,12 +189,20 @@ def main():
         crit = nn.CrossEntropyLoss()
         mse = nn.MSELoss()
 
+        tensors = [mt_ids[tr], mt_mask[tr], torch.tensor(y[tr])]
         if args.task == "multi":
-            ds = TensorDataset(mt_ids[tr], mt_mask[tr], torch.tensor(y[tr]), torch.tensor(am[tr]))
-        else:
-            ds = TensorDataset(mt_ids[tr], mt_mask[tr], torch.tensor(y[tr]))
+            tensors.append(torch.tensor(am[tr]))
+        if args.go_fusion:
+            tensors.append(go_feats[tr])
+        ds = TensorDataset(*tensors)
         dl = DataLoader(ds, batch_size=args.batch, shuffle=True)
         best_val, bad = -1.0, 0
+
+        def fwd(ids, mask, go=None):
+            h = trunk(ids, attention_mask=mask).last_hidden_state[:, 0, :]  # [BOS]
+            if go is not None:
+                h = torch.cat([h, go.to(h.device)], dim=-1)
+            return h
 
         for epoch in range(args.epochs):
             trunk.train(); head.train()
@@ -185,8 +211,11 @@ def main():
             opt.zero_grad()
             for bi, batch in enumerate(dl):
                 ids, mask, lab = batch[0].to(device), batch[1].to(device), batch[2].to(device)
-                am_batch = batch[3].to(device) if args.task == "multi" else None
-                h = trunk(ids, attention_mask=mask).last_hidden_state[:, 0, :]  # [BOS]
+                k = 3
+                am_batch = batch[k].to(device) if args.task == "multi" else None
+                k += 1 if args.task == "multi" else 0
+                go_batch = batch[k].to(device) if args.go_fusion else None
+                h = fwd(ids, mask, go_batch)
                 loss = crit(head(h), lab)
                 if args.task == "multi":
                     loss = loss + args.aux_weight * mse(am_head(h).squeeze(-1), am_batch)
@@ -197,7 +226,8 @@ def main():
             # validation macro-F1
             trunk.eval(); head.eval()
             with torch.no_grad():
-                h = trunk(mt_ids[va].to(device), attention_mask=mt_mask[va].to(device)).last_hidden_state[:, 0, :]
+                h = fwd(mt_ids[va].to(device), mt_mask[va].to(device),
+                        go_feats[va].to(device) if args.go_fusion else None)
                 pred = head(h).argmax(-1).cpu().numpy()
             val_f1 = f1_score(y[va], pred, average="macro")
             print(f"  fold {fold} epoch {epoch}: val macro-F1 {val_f1:.4f}", flush=True)
