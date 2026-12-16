@@ -1,0 +1,28 @@
+[
+  {
+    "row_id": 298,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "no_functional_data",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "",
+    "quote": "The V268C mutant was functional but with strong desensitization (data not shown).",
+    "reason": "V268C only mentioned in one sentence as functional with strong desensitization; data not shown, no EC50 or current values, so no defensible GOF/LOF label."
+  },
+  {
+    "row_id": 306,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "mixed_or_conflicting",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "low",
+    "numbers": "",
+    "quote": "in others, such as A272W, agonist block was evident (with a hump current after switching to control solution).",
+    "reason": "A272W is functional (not LOF) with bigger side chains slowing desensitization, but agonist block is seen and no A272W-specific EC50 or current value is given."
+  }
+]

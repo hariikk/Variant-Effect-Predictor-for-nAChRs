@@ -1,0 +1,41 @@
+[
+  {
+    "row_id": 14,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "other",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "low",
+    "numbers": "",
+    "quote": "probability of channel opening was indistinguishable before and after H 2 O 2 application",
+    "reason": "alphaY127C only used as a disulfide-trapping control (oxidation effect); text gives no wild-type comparison of its gating. Table 3 values not in text."
+  },
+  {
+    "row_id": 325,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "compound_only",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "",
+    "quote": "substitution of Ala for εAsn 39 and δAsn 41 impairs gating to a similar extent",
+    "reason": "Paper mutates epsilon N39 (not beta1) and only together with delta N41A; the pair impairs gating but single effect is not separable. Subunit mismatch with db."
+  },
+  {
+    "row_id": 326,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "compound_only",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "",
+    "quote": "For the mutants αY127C and ϵN39C+δN41C, the ACh concentration was 1 m m .",
+    "reason": "Cys at epsilon N39 (not beta1) only tested together with delta N41C or alphaY127C, used for disulfide trapping. No separable single-substitution gating effect."
+  }
+]

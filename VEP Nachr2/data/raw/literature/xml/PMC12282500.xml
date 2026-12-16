@@ -1,0 +1,746 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="fsb270826" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">FASEB J</journal-id><journal-id journal-id-type="iso-abbrev">FASEB J</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8804484</journal-id><journal-id journal-id-type="publisher-id">FSB2</journal-id><journal-title-group><journal-title>The FASEB Journal</journal-title></journal-title-group><issn pub-type="ppub">0892-6638</issn><issn pub-type="epub">1530-6860</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12282500</article-id><article-id pub-id-type="pmcid-ver">PMC12282500.1</article-id><article-id pub-id-type="pmcaid">12282500</article-id><article-id pub-id-type="pmcaiid">12282500</article-id><article-id pub-id-type="pmid">40693873</article-id><article-id pub-id-type="doi">10.1096/fj.202500944R</article-id><article-id pub-id-type="publisher-id">FSB270826</article-id><article-id pub-id-type="other">202500944R</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Characterization of the Nicotinamide Adenine Dinucleotide Biosynthesis Pathway and Regulatory Mechanisms in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content>
+</article-title></title-group><contrib-group><contrib id="fsb270826-cr-0001" contrib-type="author"><name name-style="western"><surname>Yu</surname><given-names initials="H">Haojie</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2961-9750</contrib-id><xref rid="fsb270826-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="fsb270826-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="fsb270826-cr-0002" contrib-type="author"><name name-style="western"><surname>Shao</surname><given-names initials="D">Dandan</given-names></name><xref rid="fsb270826-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="fsb270826-cr-0003" contrib-type="author"><name name-style="western"><surname>Zhao</surname><given-names initials="Y">Yuheng</given-names></name><xref rid="fsb270826-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="fsb270826-cr-0004" contrib-type="author"><name name-style="western"><surname>Lv</surname><given-names initials="S">Shuojie</given-names></name><xref rid="fsb270826-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="fsb270826-cr-0005" contrib-type="author"><name name-style="western"><surname>Tao</surname><given-names initials="R">Ruoxi</given-names></name><xref rid="fsb270826-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="fsb270826-cr-0006" contrib-type="author"><name name-style="western"><surname>Sang</surname><given-names initials="Y">Yu</given-names></name><xref rid="fsb270826-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="fsb270826-cr-0007" contrib-type="author"><name name-style="western"><surname>Ren</surname><given-names initials="J">Jie</given-names></name><xref rid="fsb270826-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="fsb270826-cr-0008" contrib-type="author"><name name-style="western"><surname>Cooper</surname><given-names initials="PR">Paul R</given-names></name><xref rid="fsb270826-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="fsb270826-cr-0009" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wang</surname><given-names initials="Q">Qingjing</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2001-6187</contrib-id><xref rid="fsb270826-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>wangqj@zjsru.edu.cn</email></address></contrib></contrib-group><aff id="fsb270826-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Key Laboratory of Artificial Organs and Computational Medicine of Zhejiang Province, Key Laboratory of Pollution Exposure and Health Intervention of Zhejiang Province</named-content>
+<institution>Shulan International Medical College, Zhejiang Shuren University</institution>
+<city>Hangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="fsb270826-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Stomatology Hospital, School of Stomatology, Zhejiang University School of Medicine, Zhejiang Provincial Clinical Research Center for Oral Diseases, Key Laboratory of Oral Biomedical Research of Zhejiang Province, Cancer Center of Zhejiang University</institution>
+<city>Hangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="fsb270826-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Departments of Clinical Nutrition</named-content>
+<institution>The Second Affiliated Hospital of Zhejiang University</institution>
+<city>Hangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="fsb270826-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<institution>College of Biology and Environmental Engineering, Zhejiang Shuren University</institution>
+<city>Hangzhou</city>
+<country country="CN">China</country>
+</aff><aff id="fsb270826-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">Department of Genetics</named-content>
+<institution>The University of Texas MD Anderson Cancer Center</institution>
+<city>Houston</city>
+<country country="US">USA</country>
+</aff><aff id="fsb270826-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">Department of Oral Sciences, Sir John Walsh Research Institute, Faculty of Dentistry</named-content>
+<institution>University of Otago, Te Whare Wānanga O Otāgo</institution>
+<city>Dunedin</city>
+<country country="NZ">New Zealand</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold>
+<break/>
+Qingjing Wang (<email>wangqj@zjsru.edu.cn</email>)<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>22</day><month>7</month><year>2025</year></pub-date><pub-date pub-type="ppub"><day>31</day><month>7</month><year>2025</year></pub-date><volume>39</volume><issue seq="430">14</issue><issue-id pub-id-type="pmc-issue-id">493449</issue-id><issue-id pub-id-type="doi">10.1096/fsb2.v39.14</issue-id><elocation-id>e70826</elocation-id><history><date date-type="rev-recd"><day>04</day><month>6</month><year>2025</year></date><date date-type="received"><day>25</day><month>3</month><year>2025</year></date><date date-type="accepted"><day>30</day><month>6</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>22</day><month>07</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>23</day><month>07</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-24 09:36:30.627"><day>24</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">The FASEB Journal</italic> published by Wiley Periodicals LLC on behalf of Federation of American Societies for Experimental Biology.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="FSB2-39-e70826.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:FSB2-39-e70826.pdf"/><abstract><title>ABSTRACT</title><p>NAD<sup>+</sup> and its derivatives, which act as redox coenzymes, are crucial for cellular metabolism and energy production. Nevertheless, the processes by which <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content>, a bacterium known for causing dental caries, synthesizes NAD<sup>+</sup> are not well elucidated. Through a genome‐wide screen, we identified the nicotinic acid salvage pathway and the evolutionarily incomplete PnuC–NadR pathway involved in NAD<sup>+</sup> biosynthesis in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> UA159. The nicotinic acid pathway is regulated by <italic toggle="no">Sm</italic>NiaR, a nicotinic acid‐responsive transcription regulator featuring an N‐terminal DNA‐binding winged helix‐turn‐helix‐like domain and a C‐terminal 3‐histidine domain. Notably, a single‐site amino acid substitution at site K97 in <italic toggle="no">Sm</italic>NiaR can reverse its DNA‐binding ability, an effect mediated by acetylation at this site, which impacts the intracellular production of NAD<sup>+</sup> and NADH. Additionally, the deletion of <italic toggle="no">niaR</italic> in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> UA159 impaired bacterial proliferation, reduced acid production, and altered biofilm formation, resulting in attenuated virulence in the rat caries model. Conclusively, the regulation of NAD<sup>+</sup> homeostasis via <italic toggle="no">Sm</italic>NiaR contributes significantly to the cariogenic virulence of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content>.</p></abstract><abstract abstract-type="graphical"><p>This research elucidates NAD<sup>+</sup> biosynthesis in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content>, revealing reliance on the nicotinic acid salvage pathway and an incomplete PnuC–NadR route. <italic toggle="no">Sm</italic>NiaR, a nicotinic acid‐responsive transcriptional regulator, orchestrates the transcriptional regulation of this pathway. Acetylation of <italic toggle="no">Sm</italic>NiaR at K97 reverses its DNA binding and alters NAD<sup>+</sup>/NADH levels. Deletion of niaR impairs growth, reduces acid production, and attenuates virulence in a rat caries model, underscoring NAD<sup>+</sup> homeostasis regulation as a critical determinant of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> cariogenicity.<boxed-text position="anchor" content-type="graphic" id="fsb270826-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="FSB2-39-e70826-g004.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="fsb270826-kwd-0001">acetylation</kwd><kwd id="fsb270826-kwd-0002">NAD<sup>+</sup> biosynthesis</kwd><kwd id="fsb270826-kwd-0003">regulator</kwd><kwd id="fsb270826-kwd-0004"><styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content></kwd><kwd id="fsb270826-kwd-0005">virulence</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Key Research and Development Program of Zhejiang Province (Key R and D plan of Zhejiang Province)</institution><institution-id institution-id-type="doi">10.13039/100022963</institution-id></institution-wrap>
+</funding-source><award-id>2022C03060</award-id></award-group><award-group id="funding-0002"><funding-source>
+<institution-wrap><institution>Analysis and Test Funds for Scientists, Zhejiang Shuren University</institution></institution-wrap>
+</funding-source><award-id>202501001</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="0"/><page-count count="12"/><word-count count="9900"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>31 July 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.9 mode:remove_FC converted:22.07.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="fsb270826-cit-1001">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Shao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhao</surname>
+</string-name>, et al., “<article-title>Characterization of the Nicotinamide Adenine Dinucleotide Biosynthesis Pathway and Regulatory Mechanisms in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content>
+</article-title>,” <source>The FASEB Journal</source>
+<volume>39</volume>, no. <issue>14</issue> (<year>2025</year>): <elocation-id>e70826</elocation-id>, <pub-id pub-id-type="doi">10.1096/fj.202500944R</pub-id>.<pub-id pub-id-type="pmcid">PMC12282500</pub-id><pub-id pub-id-type="pmid">40693873</pub-id></mixed-citation>
+</p><fn-group id="fsb270826-ntgp-0001"><fn fn-type="funding" id="fsb270826-note-0001"><p>
+<bold>Funding:</bold> This work was supported by Key Research and Development Program of Zhejiang Province (Key R&amp;D plan of Zhejiang Province), 2022C03060; Zhejiang Shuren University (ZJSRU), the Analysis and Test Funds for Scientists 202501001.</p></fn><fn fn-type="equal" id="fsb270826-note-0002"><p>Haojie Yu, Dandan Shao and Yuheng Zhao contributed equally to this work.</p></fn></fn-group></notes></front><body id="fsb270826-body-0001"><sec id="fsb270826-sec-0001"><label>1</label><title>Introduction</title><p>NAD<sup>+</sup>, which serves as a coenzyme, is pivotal in a multitude of biochemical processes, including glycolysis, oxidative phosphorylation, protein deacetylation, DNA repair, and calcium ion activation [<xref rid="fsb270826-bib-0001" ref-type="bibr">1</xref>]. In bacteria, NAD<sup>+</sup> is intricately linked to virulence and drug resistance [<xref rid="fsb270826-bib-0002" ref-type="bibr">2</xref>, <xref rid="fsb270826-bib-0003" ref-type="bibr">3</xref>]. In the broader synthetic pathway, NAD<sup>+</sup> activity is synthesized from L‐aspartate through a series of enzymatic reactions catalyzed by the NadBACDE complex [<xref rid="fsb270826-bib-0004" ref-type="bibr">4</xref>]. The pathways for NAD<sup>+</sup> synthesis that function in organisms other than <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> are under the control of various regulatory proteins, including NAD<sup>+</sup>‐dependent repressors such as NadR, transcriptional regulators related to Nudix (NrtR), and repressors that respond to nicotinic acid (NiaR) [<xref rid="fsb270826-bib-0003" ref-type="bibr">3</xref>]. In <italic toggle="yes">Salmonella</italic> and <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Escherichia coli</italic>
+</styled-content> (<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content>), NAD<sup>+</sup> biosynthetic pathway regulation has been extensively studied, with the expression of the <italic toggle="yes">nadB</italic>, <italic toggle="yes">nadA</italic>, and <italic toggle="yes">pncB</italic> genes controlled by NadR [<xref rid="fsb270826-bib-0005" ref-type="bibr">5</xref>]. However, NadR‐related regulators are confined primarily to a compact phylogenetic group within Enterobacteriaceae [<xref rid="fsb270826-bib-0003" ref-type="bibr">3</xref>, <xref rid="fsb270826-bib-0006" ref-type="bibr">6</xref>], limiting their functional generalization across other bacteria. Notably, NrtR can regulate NAD<sup>+</sup> biosynthesis and salvage pathway genes, including <italic toggle="yes">nadBACDE</italic>, nicotinamidase <italic toggle="yes">pncA</italic>, <italic toggle="yes">pncB</italic>, and nicotinamide (NAM) riboside transporter pnuC [<xref rid="fsb270826-bib-0007" ref-type="bibr">7</xref>, <xref rid="fsb270826-bib-0008" ref-type="bibr">8</xref>]. NiaR, and previously known as YrxA was first identified as a nicotinic acid (NA)‐responsive repressor of NAD<sup>+</sup> synthesis in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bacillus subtilis</italic>
+</styled-content> [<xref rid="fsb270826-bib-0009" ref-type="bibr">9</xref>, <xref rid="fsb270826-bib-0010" ref-type="bibr">10</xref>].</p><p>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content>, a major oral pathogen, was initially isolated from carious lesion tissues and is strongly associated with human caries [<xref rid="fsb270826-bib-0011" ref-type="bibr">11</xref>]. <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> can alter the local microecology by creating an environment rich in extracellular polysaccharides and increased acidity, thus providing a favorable ecological niche for other acidogenic and acidophilic species to colonise [<xref rid="fsb270826-bib-0012" ref-type="bibr">12</xref>]. Notably, it is also associated with extraoral diseases such as cerebral hemorrhage, IgA nephropathy, and atherosclerosis [<xref rid="fsb270826-bib-0013" ref-type="bibr">13</xref>]. Metabolic processes involving NAD<sup>+</sup> are associated with the pathogenic potential of certain bacterial species [<xref rid="fsb270826-bib-0014" ref-type="bibr">14</xref>, <xref rid="fsb270826-bib-0015" ref-type="bibr">15</xref>, <xref rid="fsb270826-bib-0016" ref-type="bibr">16</xref>], and the regulation and role of NAD<sup>+</sup> in the pathobiology of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> remain largely unknown. NAM, a bioactive derivative of vitamin B3, serves as a critical precursor in the biosynthetic pathway of NAD<sup>+</sup>. Analysis of the <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> genome revealed that NAD<sup>+</sup> biosynthesis is accomplished via the NA salvage pathway, with NAM being converted to NaMN in two steps by the nicotinamidase PncA and the nicotinate phosphoribosyltransferase PncB [<xref rid="fsb270826-bib-0017" ref-type="bibr">17</xref>]. In this study, we identified the NAD<sup>+</sup> biosynthesis pathway in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content>, determined the function of its regulon NiaR in the salvage pathway, and evaluated its role in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> virulence.</p></sec><sec sec-type="materials-and-methods" id="fsb270826-sec-0002"><label>2</label><title>Materials and Methods</title><sec id="fsb270826-sec-0003"><label>2.1</label><title>Bacterial Strains and Cultivation Conditions</title><p>In this research, the bacterial strains utilized were <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> and <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content> UA159. The <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> cultures were grown in Luria–Bertani (LB) broth, which is composed of 10 g of sodium chloride, 10 g of tryptone, and 5 g of yeast extract per liter of distilled water; solid medium supplemented with 2 g of agar per 100 mL at 37°C with agitation. <italic toggle="yes">Streptococcus mutans</italic> UA159 cultures were grown in Todd–Hewitt broth with yeast extract (36.4 g of THB powder +3% yeast extract per liter of water; solid medium supplemented with 2 g of agar per 100 mL) at 37°C under anaerobic conditions without agitation. The antibiotics used were supplemented as needed, specifically kanamycin at a concentration of 100 μg/mL and spectinomycin at a concentration of 50 μg/mL. Bacterial growth was assessed through OD<sub>600</sub> measurements throughout the cultivation process.</p></sec><sec id="fsb270826-sec-0004"><label>2.2</label><title>Construction of Gene Knockout Strains and Functional Complementation</title><p>To investigate the role of <italic toggle="yes">Sm</italic>NiaR in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content> UA159, we constructed an <italic toggle="yes">Sm</italic>NiaR deletion mutant via homologous recombination. Two sets of primers corresponding to the upstream and downstream arms of the target gene were used to amplify polymerase chain reaction (PCR) products from logarithmic‐phase <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content> UA159 template DNA, resulting in two fragments approximately 1 kb in size. A third fragment containing a spectinomycin resistance cassette was obtained via PCR amplification from the pDL‐278 plasmid via appropriate primers, yielding a product approximately 1 kb in length. All three fragments were digested with suitable restriction enzymes and purified via gel electrophoresis. The purified fragments were then subjected to overlap PCR using primers located at the ends of the upstream and downstream arms of the target gene, resulting in a recombinant fragment of approximately 3 kb in size, which was subsequently purified, as described previously. <italic toggle="yes">Streptococcus mutans</italic> UA159 was cultured overnight and diluted 1:100 in THY medium containing 5% horse serum before being incubated anaerobically at 37°C for 2 h, followed by the addition of synthetic competence‐stimulating peptide (0.8 μg/mL) with incubation for a further 30 min prior to the addition of the recombinant fragment and culturing for an additional 3 h prior to culture plating on THY agar plates supplemented with an appropriate concentration of spectinomycin to select transformants expressing spectinomycin resistance genes and exhibiting <italic toggle="yes">Sm</italic>NiaR expression gene deletion. Chromosomal site‐directed mutagenesis was carried out as previously described. To generate the complementation construct, a DNA fragment encompassing the <italic toggle="yes">niaR</italic> coding region and its promoter sequence was PCR‐amplified from DNA isolated from strain UA159 using the primers C<italic toggle="yes">niaR</italic>‐F and C<italic toggle="yes">niaR</italic>‐R. The PCR‐derived DNA fragment was subsequently integrated into the <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli S. suis</italic>
+</styled-content> shuttle vector pVA838, resulting in the formation of the plasmid pVA838::<italic toggle="yes">niaR</italic>. This engineered plasmid was employed in subsequent steps for functional complementation as previously described [<xref rid="fsb270826-bib-0018" ref-type="bibr">18</xref>].</p></sec><sec id="fsb270826-sec-0005"><label>2.3</label><title>Protein Expression, Purification, and Identification</title><p>The engineered <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> BL21 (DE3) strain was expanded and induced with a certain concentration (0.1 mM) of IPTG solution to overexpress the target protein. Following centrifugation, the pellet was resuspended in a solution containing 20 mM imidazole and subjected to sonication for 80 min. The sonicated mixture was subsequently centrifuged at a speed of 18 000 revolutions per minute (rpm) for a period of 1 h at a temperature of 4°C, after which the supernatant was carefully collected. The supernatant was then applied to a nickel affinity chromatography column. Using the AKTA system, the column was sequentially eluted with imidazole solutions of increasing concentrations, from 20 mM to 500 mM, to achieve the purification of the target protein. The purified protein samples were subsequently analyzed using 12% sodium dodecyl sulfate–polyacrylamide gel electrophoresis (SDS–PAGE) and stained with Coomassie Brilliant Blue G250 to verify the presence and purity of the protein.</p></sec><sec id="fsb270826-sec-0006"><label>2.4</label><title>
+<styled-content style="fixed-case" toggle="no">EMSAs</styled-content>
+</title><p>The interaction between the target protein and its corresponding DNA probe was determined via an electrophoretic mobility shift assay (EMSA). Two complementary primers were annealed in 10 buffer (10 mM Tris–HCl, 1 mM EDTA, and 100 mM NaCl, pH 8.0) to generate DNA probes recognized by the target protein. The DNA probes were combined with the purified target protein in EMSA buffer and incubated at room temperature for approximately 150 min. The complexes formed between the probe and protein were resolved via 8% polyacrylamide gel electrophoresis and subsequently visualized by staining using DNA loading buffer, which allowed for the observation of DNA bands that had migrated due to the protein binding.</p></sec><sec id="fsb270826-sec-0007"><label>2.5</label><title>Western Blotting</title><p>Standard western blot analysis was performed on the target protein. The protein bands were transferred from a 12% polyacrylamide gel to a PVDF membrane at a constant current of 300 mA. The membrane was blocked overnight with a solution of 5% BSA (5 g of BSA powder in TBST per 100 mL). The cells were incubated overnight with His‐tag antibody (provided by Cwbio Cat:CW0285M) or anti‐acetyl‐lysine antibody (a‐acetyl) (provided by Abcam company Cat:<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="AB190479">AB190479</ext-link>) and then exposed to supersensitive ECL detection reagent for imaging. Following imaging, the antibody was removed by washing using an antibody removal solution, and this was replaced with an acetylation antibody (Provided by Beyotime Cat:P0025N).</p></sec><sec id="fsb270826-sec-0008"><label>2.6</label><title>β‐Galactosidase Activity Assays</title><p>ONPG was dissolved in buffer supplemented with peptone water and sterilized. Samples were divided into 0.5 mL tubes and sealed. The buffer consisted of 0.01 M sodium phosphate (pH 7.5), and peptone water was prepared as a 1% (w/v) peptone solution adjusted to pH 7.5. Both solutions were sterilized by filtration through a 0.22 μm membrane filter. An inoculating loop was used to immerse the logarithmic growth phase (at an optical density at 600 nm (OD₆₀₀) of 0.45) bacterial mixture into this solution, which was subsequently cultivated at 37°C. Cells were treated with permeabilizing reagents prior to performing doqnstream assay, and reactions were completed rapidly within minutes. Cell permeabilization was achieved by enzymatic digestion of the peptidoglycan layer using lysozyme. In this assay, β‐galactosidase catalyzes the hydrolysis of o‐nitrophenyl‐β‐D‐galactopyranoside (ONPG) into galactose and o‐nitrophenol, the latter of which exhibits a yellow color under alkaline conditions and has an absorbance peak at 410–420 nm; this reaction is used to quantitatively assess LacZ reporter gene expression. We have added these details to the Methods section.</p></sec><sec id="fsb270826-sec-0009"><label>2.7</label><title>Site‐Directed Mutagenesis</title><p>The original plasmid was extracted, samples with 300 ng/μL concentration of the original plasmid (pET28a‐niaR expression vector) were selected, PrimeSTAR MAX DNA Polymerase (Takara Bio Inc., Kusatsu, Shiga, Japan) was added, high‐fidelity DNA polymerase was used for PCR amplification of specific genomic regions, and the resulting products were verified by DNA sequencing analysis. DpnI enzymatic digestion was performed to obtain the target gene fragment. The heat shock method was used to transfer the target gene fragment into <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> DH5α, and strains were screened using LB medium containing the appropriate kanamycin concentration (50 μg/mL). All plasmid structures were further examined and confirmed using PCR and gene sequencing analysis. The plasmids were then extracted from the E. coli DH5α strain and transferred into <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> BL21 (DE3). Single colonies were selected for PCR validation after successful transformation to isolate a strain capable of overexpressing the target protein.</p></sec><sec id="fsb270826-sec-0010"><label>2.8</label><title>Determination of Cytosolic <styled-content style="fixed-case" toggle="no">NAD</styled-content>
+<sup>+</sup> and <styled-content style="fixed-case" toggle="no">NADH</styled-content> Concentrations</title><p>The cells in the logarithmic growth phase were subjected to centrifugation at 10000× <italic toggle="yes">g</italic> at 4°C for 10 min at an OD<sub>600</sub> of 0.5. The bacterial pellet was then resuspended in lysis buffer (0.01 M sodium phosphate buffer at pH 7.5 supplemented with lysozyme at 10 mg/mL) and incubated at ambient temperature (22°C–25°C) for 15 min to facilitate cell lysis. To ensure thorough cell disruption, the suspension was sonicated for 1 min, as described above. Following subsequent centrifugation at 10000× <italic toggle="yes">g</italic> at 4°C for further 10 min, the supernatant was harvested for quantitative analysis of the NAD<sup>+</sup> and NADH levels using the Amplite Colorimetric Assay Kit, which strictly adheres to the Amplite Colorimetric NAD/NADH Assay Kit (AAT Bioquest, Sunnyvale, CA, USA). The entire procedure was repeated three times in independent experiments according to the instructions provided by the kit's manufacturer.</p></sec><sec id="fsb270826-sec-0011"><label>2.9</label><title>Acid Production Assays of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans cultures</italic>
+</styled-content>
+</title><p>To compare the acid production capacity of the wild‐type (WT), mutant Δ<italic toggle="yes">niaR</italic>, and functional complementary CΔ<italic toggle="yes">niaR</italic> strains, brain heart infusion (BHI) liquid media containing 5% sucrose with pH values ranging from 4.0 to 7.0 at intervals of 0.5 were prepared. The mutant ΔniaR and functional complementary CΔniaR strains were constructed as described previously. Upstream and downstream 1 kb homologous arms flanking the target gene were amplified using specific primers. A 1 kb spectinomycin resistance cassette from plasmid pDL‐278 was PCR‐amplified, digested with restriction enzymes, and assembled with the homologous arms via overlap PCR to generate a 3 kb recombinant fragment. This fragment was transformed into UA159 cells pre‐treated with synthetic competence‐stimulating peptide, and mutants were selected on spectinomycin plates. For genetic complementation, the niaR coding region and its promoter were amplified using primers CniaR‐F/R and cloned into the <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content>–Streptococcus shuttle vector pVA838, yielding plasmid pVA838::niaR for functional validation. Hopefully, this correction will improve text completion and your reading experience. The knockout mutant was generated by allelic replacement of the target gene in the parental strain. For complementation, the full‐length target gene (including its native promoter) was PCR‐amplified and ligated into the shuttle vector pVA838; the resulting plasmid was then introduced into the deletion mutant by electroporation to create the functional complemented strain. BHI medium was prepared as follows: 10.0 g of tryptone, 17.5 g of heart infusion powder, 5.0 g of NaCl, 2.0 g of D‐glucose, and 2.5 g of disodium hydrogen phosphate were dissolved in distilled water to a final volume of 100 mL. The pH was adjusted to 7.4, and the medium was sterilized by autoclaving at 121°C for 15 min before cooling to room temperature for use. Bacterial suspensions of each strain were obtained, and the bacteria were inoculated at a ratio of 1:10 (v/v) in the BHI liquid medium. The bacteria were cultivated anaerobically at 37°C (in a gas mixture of 80% N<sub>2</sub>, 10% H<sub>2</sub>, and 10% CO<sub>2</sub>) for 24 h. The pH of the solution was measured and recorded at 24‐h intervals. Each experiment was repeated three times, and the average values were calculated.</p></sec><sec id="fsb270826-sec-0012"><label>2.10</label><title>Biofilm Biomass Assays</title><p>In vitro biofilm development was performed as previously described [<xref rid="fsb270826-bib-0019" ref-type="bibr">19</xref>, <xref rid="fsb270826-bib-0020" ref-type="bibr">20</xref>]. Briefly, a 50 mm parallel plate was placed on Haake MARS 40 rheometer (Thermo Fisher Scientific, Waltham, MA, USA) for rheological measurements of in situ <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> biofilms. The lower plate, which contained the biofilm, was coated with a 1% solution of polystyrene dissolved in toluene using a spin‐coating method. The apparatus was sterilized with ethanol. The instrument was calibrated and zeroed at 37°C using an AK series silicone oil viscosity standard (AK10000). A bioreactor, Haake MARS 40 (Thermo Fisher Scientific, USA), was assembled around the polystyrene‐treated parallel plate, which was capable of providing a sterile culture environment at 37°C and 5% CO<sub>2</sub>. In the bioreactor, 10 mL of THB liquid medium supplemented with 1% glucose was introduced, inoculated with a 24‐h stationary‐phase culture of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> UA159 at a 1:100 dilution, and incubated for 24 h. The bioreactor was then disassembled, and the supernatant medium was aspirated to expose the biofilm. The gap between the upper and lower plates was gradually reduced to 80 μm (the gap was adjusted slowly to prevent the pressure from affecting the experimental outcomes). A thin film of low‐viscosity oil, Krytox GPL‐series fluorinated grease (Chemours, Wilmington, DE, USA), was applied circumferentially along the periphery of the gap to prevent excessive drying. The DSR incubator was then sealed, and the internal temperature was regulated to 37°C to facilitate the execution of strain and frequency sweeps (to obtain the elastic and viscous moduli, respectively). The time from the disassembly of the bioreactor to the initiation of the measurements was less than 2 min. Strain sweeps across a spectrum of strains, ranging from 0.1% to 100%, were executed at a rotational frequency of 6.28 rad/s. Concurrently, frequency sweeps were implemented at a fixed strain amplitude of 0.3%, which is within the linear viscoelastic regime, encompassing frequencies from 0.3 to 100 rad/s to characterize the frequency‐dependent viscoelastic properties of the biofilm. In this study, a minimum of three distinct biofilm samples were assessed as previously described [<xref rid="fsb270826-bib-0021" ref-type="bibr">21</xref>].</p></sec><sec id="fsb270826-sec-0013"><label>2.11</label><title>Rat Caries Model and General Procedures</title><p>In the current investigation, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content>, which is known to play a pivotal role in dental caries initiation and progression, was initially inoculated in BHI broth at a dilution ratio of 1:1000. This refers to an overnight culture of the study strain grown in BHI medium at 37°C under anaerobic conditions. This inoculation was followed by incubation at 37°C to enable logarithmic growth. Subsequently, under anaerobic conditions that are conducive to <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content>'s growth, the culture was transferred to a 13 mL shaking flask containing BHI broth, and the tube was securely sealed to maintain the anaerobic environment. The anaerobic conditions used in this study refer to an oxygen‐free environment maintained at 37°C, generated using a gas mixture composed primarily of carbon dioxide, typically within an anaerobic chamber. After the incubation period, the bacterial cells were harvested, and a homogeneous suspension was prepared by complete resuspension in 200 μL of PBS. OD<sub>600</sub> was recorded, serving as a quantitative measure of the bacterial concentration. A bacterial suspension with an OD<sub>600</sub> of 1, which indicates a specific bacterial density, performed multiple gradient serial dilutions and was selected for inoculation onto solid Mueller–Hinton blood (MSB) agar. The plates were then incubated under anaerobic conditions at 37°C for 48 h, to enable colony‐forming units (CFUs).</p><p>In accordance with the updated ARRIVE 2.0 guidelines [<xref rid="fsb270826-bib-0022" ref-type="bibr">22</xref>], this study's animal model component has been designed and conducted in compliance with this protocol. A cohort of 23‐week‐old female Specific Pathogen Free (SPF) Wistar rats was ethically sourced from Hangzhou Hengshi Biology (Hangzhou, China), with the breeding and all experimental procedures involving these animals conducted under the explicit approval of the Animal Ethics Committee at Zhejiang Shuren University (see the Supporting Information). The study's adherence to the European Community guidelines for the care and use of laboratory animals ensured the welfare and ethical treatment of the animals throughout the experimental process [<xref rid="fsb270826-bib-0023" ref-type="bibr">23</xref>]. To establish a dental caries model, the rats were initially allowed a 3‐day acclimatization period to adjust to their new dietary and environmental conditions. This supported their well‐being and for minimized stress prior to the commencement of the experimental procedures.</p><p>Animals were then randomly divided into four groups (<italic toggle="yes">n</italic> = 5/group): i) the normal control group (N), ii) WT group, iii) Δ<italic toggle="yes">niaR</italic> group, and iv) CΔ<italic toggle="yes">niaR</italic> group. Animals were fed antibiotics (ampicillin, 1.0 g/kg diet) for 5 consecutive days and then challenged with 2 × 10<sup>9</sup> CFUs of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> once per day for 3 consecutive days. All animal experiments were conducted in the laboratory at Zhejiang Shuren University. Animals were assigned random numbers generated using Excel software (Microsoft) and subsequently allocated to groups based on these numbers. Each group was housed in individually ventilated cages (IVCs) under specific pathogen‐free conditions. The experimental rats were subjected to a diet known to induce caries, following the dietary regimen established by Keyes in 2000 [<xref rid="fsb270826-bib-0024" ref-type="bibr">24</xref>], with the exception of the control group. Antibiotics (ampicillin, chloramphenicol, and carbenicillin) were administered continuously for 5 days at concentrations of 1.0 g/kg in the diet and 1.0 g/L in the drinking water to deplete the natural oral microbiota. Oral swab samples were cultured on Mitis salivarius agar plates (Difco) for 48 h to confirm bacterial eradication. A sterile cotton swab was used to spread 1 mL of bacterial mixture on the surface of the upper and lower molars of the rats, which were then fasted within 1 h after theinoculation. <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content> was prepared at a concentration of 2 × 10<sup>9</sup> CFUs. Over the next 4 days, rats were infected with <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> at a concentration of 1 × 10<sup>8</sup> CFU/mL to promote the colonization of cariogenic bacteria. Swab samples were then inoculated onto MSB plates to confirm <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> infection. Subsequently, rats were orally infected with fresh <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> cultures via daily oral swabs for four consecutive days. On Day 5 post‐infection, oral swabs were collected and inoculated onto Todd Hewitt agar plates, which were incubated at 37°C in a 5% CO<sub>2</sub> atmosphere to confirm colonization. On Day 35 after bacterial inoculation, CO<sub>2</sub> asphyxiation was performed on the rats. Euthanasia was performed, followed by excision of the mandible and removal of excess tissue to assess the bacterial levels present and the extent of caries formation. All mandibles were fixed in 4% paraformaldehyde solution and stained with 0.4% purple urea ammonium for 12 h. After evaluating smooth surface caries, the main grooves of each tooth were exposed through mesiodistal sagittal sectioning. Imaging of the grooves and smooth surfaces of all mandibles was performed using a stereo ‐microscope (EZ4W, Leica, Wetzlar, Germany). The enamel caries (E), superficial dentin caries (Ds), and medium dentin caries (Dm) of each rat were scored and evaluated under a microscope according to the Keyes scoring criteria [<xref rid="fsb270826-bib-0024" ref-type="bibr">24</xref>]. According to the Keyes caries scoring system, caries are classified into four grades: enamel caries (E), mild dentinal caries (Ds), moderate dentinal caries (Dm), and extensive dentinal caries (Dx). Ds‐grade caries indicates that the caries affect one‐quarter of the dentin from the enamel to the pulp chamber floor; Dm‐grade caries indicates caries progression to one‐quarter to three‐quarters of the dentin between the enamel and the pulp chamber floor, while Dx‐grade caries is marked when caries affect three‐quarters of the dentin. The total E‐grade caries score for the smooth surfaces of all molars is calculated by summing the individual scores for E‐grade caries, and similar scoring methods are used for fissure E, Ds, Dm, and Dx‐grade caries. The scoring process was single‐blinded, and caries scores were determined by one calibrated examiner and two additional examiners.</p></sec><sec id="fsb270826-sec-0014"><label>2.12</label><title>Randomization and Blinding Protocols</title><p>Randomization was employed to allocate the rats to one of the four groups (N, WT, <italic toggle="yes">ΔniaR</italic>, <italic toggle="yes">CΔniaR</italic>), ensuring that each group was representative of the overall population and reducing selection bias. The randomization sequence was generated using a computerized random number generator, and the allocation was concealed until the day of the experiment.</p><p>Blinding was implemented to prevent bias in the assessment of outcomes. Researchers who were not involved in the treatment application were blinded to the group assignments. This blinding was maintained throughout the experiment, including during the collection and analysis of data.</p></sec><sec id="fsb270826-sec-0015"><label>2.13</label><title>Animal Care and Monitoring</title><p>Throughout the study, measures were taken to minimize pain, suffering, and distress in the rats. This included the use of appropriate analgesics post‐surgically and monitoring for signs of discomfort. Any adverse events were recorded and addressed promptly with appropriate expert veterinary care. Humane endpoints were established for the study, which included specific signs of distress or illness that would trigger the termination of the experiment to prevent unnecessary suffering. These endpoints were monitored regularly, and the frequency of monitoring was adjusted based on the animals' health status.</p></sec><sec id="fsb270826-sec-0016"><label>2.14</label><title>Animal Housing and Husbandry</title><p>The rats were housed in a controlled environment with access to food and water <italic toggle="yes">ad libitum</italic>. Rats were fed a specialized pellet diet and housed in an SPF‐grade animal facility after the caries model was established. The housing conditions included a 12 h/12 h light/dark cycle, a temperature range of 20°C–26°C, and relative humidity of 40%–70%. Environmental enrichment was provided to promote natural behaviors and well‐being. The housing conditions were regularly checked. By incorporating these elements into the study, we ensured that the research was conducted with the highest standards of animal welfare and experimental integrity.</p></sec><sec id="fsb270826-sec-0017"><label>2.15</label><title>Bioinformatic Analysis</title><p>NiaR homologs from different species were identified via NCBI protein BLAST (BLASTP; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://blast.st-va.ncbi.nlm.nih.gov/Blast.cgi" ext-link-type="uri">http://blast.st‐va.ncbi.nlm.nih.gov/Blast.cgi</ext-link>). Multiple alignments of either NiaR proteins or NiaR‐binding sites were undertaken using the ClustalW2 program (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.ebi.ac.uk/Tools/clustalw2/index.html" ext-link-type="uri">http://www.ebi.ac.uk/Tools/clustalw2/index.html</ext-link>), and the final output file was processed via the ESPript 2.2 server (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://espript.ibcp.fr/ESPript/cgibin/ESPript.cgi" ext-link-type="uri">http://espript.ibcp.fr/ESPript/cgibin/ESPript.cgi</ext-link>) [<xref rid="fsb270826-bib-0018" ref-type="bibr">18</xref>]. Structural modeling of <italic toggle="yes">Sm</italic>NiaR was performed using SWISS‐MODEL software (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.swissmodel.expasy.org/" ext-link-type="uri">https://www.swissmodel.expasy.org/</ext-link>). SPSS Statistics 22.0 software (SPSS Inc., Chicago, IL, USA) was used for data analysis. All data are presented as means ± SD. ANOVA/2‐tailed Student's <italic toggle="yes">t</italic> test was used to compare the differences between groups. A <italic toggle="yes">p</italic> value &lt; 0.05 was considered statistically significant, and a <italic toggle="yes">p</italic> value &lt; 0.01 was considered highly statistically significant.</p></sec></sec><sec sec-type="results" id="fsb270826-sec-0018"><label>3</label><title>Results</title><sec id="fsb270826-sec-0019"><label>3.1</label><title>Identification of the <styled-content style="fixed-case" toggle="no">NAD<sup>+</sup>
+</styled-content> Biosynthesis Pathway and <styled-content style="fixed-case" toggle="no">NiaR</styled-content> Regulon in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content>
+</title><p>In <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content>, comparative genomic analysis revealed the absence of genes associated with the <sup>+</sup>NAD biosynthesis pathway. Instead, the organism utilizes the salvage I pathway, which includes pncA and pncB, responsible for NAM deamination and nicotinate phosphoribosyltransferase activities, respectively. The NiaX transporter facilitates the cellular uptake of NA and NAM, which are then converted to NaMN by PncA and PncB, followed by NAD+ synthesis via the <italic toggle="yes">nadDE</italic> operon, which encodes nicotinate mononucleotide adenylyltransferase (<italic toggle="yes">nadD</italic>) and NAD synthetase (<italic toggle="yes">nadE</italic>) [<xref rid="fsb270826-bib-0025" ref-type="bibr">25</xref>] (Figure <xref rid="fsb270826-fig-0001" ref-type="fig">1</xref>). NiaX is annotated as WP\_002262515.1 in the <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> UA159 reference genome.</p><fig position="float" fig-type="FIGURE" id="fsb270826-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>NAD biogenesis and its transcriptional regulation in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> containing the <italic toggle="yes">Sm</italic>NiaR regulator. Pathway diagram showing biochemical transformations (arrows) of precursors and intermediates (shown via the same abbreviations as in the text). The NiaX and PnuC transporters take up exogenous precursors (NA, NAM, and NRam). Enzymes are shown using the respective gene names in boxes whose colors correspond to the salvage I pathway of NAD metabolism. The third pathway (salvage III pathway) of NAD biogenesis is incomplete due to the missing NadR domain (NadR<sup>AT</sup>). Red lines indicate regulated genes (NiaR regulon members).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="FSB2-39-e70826-g003.jpg"/></fig><p>The NiaR homolog was identified with binding sites upstream of <italic toggle="yes">niaX</italic> and <italic toggle="yes">pnuC</italic>, the NiaR homolog that acts as a repressor. Moreover, the PnuC–NadR salvage III pathway is incomplete because of the absence of the NadR‐K domain (Figure <xref rid="fsb270826-fig-0002" ref-type="fig">2A</xref>). The binding sites of NiaR orthologs in streptococci exhibit sequence conservation (Figure <xref rid="fsb270826-fig-0002" ref-type="fig">2B,C</xref>). Sequence analysis indicated that <italic toggle="yes">Sm</italic>NiaR comprises an N‐terminal winged helix‐turn‐helix (wHTH) domain for DNA binding and a C‐terminal 3H domain, which is characterized by three highly conserved histidine residues that potentially interact with NAM, NA, or other substrates/products (Figure <xref rid="fsb270826-fig-0002" ref-type="fig">2D</xref>).</p><fig position="float" fig-type="FIGURE" id="fsb270826-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Characteristics of NAD<sup>+</sup> biosynthesis regulatory factors. (A) Comparison of NadR domains in <italic toggle="yes">
+<styled-content style="fixed-case" toggle="no">E. coli</styled-content>, <styled-content style="fixed-case" toggle="no">S. suis</styled-content>
+</italic>, and <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content>. (B) The sequence of the conserved NiaR‐recognizable motif in Streptococci. (C) Ribbon illustration of the modeled structure of the <italic toggle="yes">Sm</italic>NiaR protein. (D) Structural alignment of NiaR proteins in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> (<italic toggle="yes">Sm</italic>NiaR, Chartreuse) and in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Thermotoga maritima</italic>
+</styled-content> (TmNiaR, pale yellow).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="FSB2-39-e70826-g001.jpg"/></fig><p>To explore the possible role of <italic toggle="yes">Sm</italic>NiaR, the recombinant <italic toggle="yes">Sm</italic>NiaR protein was isolated from <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> BL21 (DE3) cells harboring the pET28a‐<italic toggle="yes">niaR</italic> plasmid, subsequently followed by gel filtration chromatography using a Superdex 200 column (Figure <xref rid="fsb270826-supitem-0002" ref-type="supplementary-material">S1A,B</xref>). The purified protein was then analyzed for homogeneity via 12% SDS–PAGE, showing an intense band at approximately 23 kDa, which was consistent with the expected molecular weight (Figure <xref rid="fsb270826-supitem-0002" ref-type="supplementary-material">S1C</xref>). We also observed that the protein tended to form dimers and confirmed this by EGS cross‐linking, which showed that <italic toggle="yes">Sm</italic>NiaR forms dimers, oligomers, and multimers, with monomer levels decreasing as the EGS concentration increased. The UV absorbance at OD280 during gel filtration further corroborated these findings (Figure <xref rid="fsb270826-supitem-0002" ref-type="supplementary-material">S1B</xref>). EGS is a bifunctional reagent that covalently links nearby lysine residues, stabilizing protein interactions for oligomerization analysis.</p></sec><sec id="fsb270826-sec-0020"><label>3.2</label><title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sm</italic>NiaR</styled-content> Binding to <styled-content style="fixed-case" toggle="no">DNA</styled-content> is Enhanced by Niacin</title><p>The purified <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> NiaR was incubated with a 45 bp DNA fragment containing a predicted binding site in the <italic toggle="yes">niaX</italic> promoter region (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3A</xref>), and EMSA using native PAGE revealed a dose‐dependent shift, confirming that <italic toggle="yes">Sm</italic>NiaR specifically bound to the <italic toggle="yes">niaX</italic> probe (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3B</xref>). Despite the PnuC–NadR salvage pathway (salvage III pathway) being incomplete, our gel shift assay demonstrated that NiaR can still bind to the promoter region of <italic toggle="yes">pnuC</italic> (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3C</xref>), which aligns with BLASTN comparisons of streptococcal binding sites (Figure <xref rid="fsb270826-fig-0002" ref-type="fig">2B</xref>). As a result, <italic toggle="yes">Streptococcus</italic> species, including <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content>, were found to contain 1 to 3 NiaR‐binding sites in their genomes (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3B</xref>). These sites were mapped to promoter regions of NAD<sup>+</sup> synthesis genes or operons, such as <italic toggle="yes">niaX</italic>, <italic toggle="yes">pnuC</italic>, <italic toggle="yes">pncA</italic>, and <italic toggle="yes">nadABC</italic>, with conserved NiaR DNA‐binding motifs among streptococcal species (Figure <xref rid="fsb270826-fig-0002" ref-type="fig">2B</xref>).</p><fig position="float" fig-type="FIGURE" id="fsb270826-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Binding of <italic toggle="yes">Sm</italic>NiaR to cognate <italic toggle="yes">niaX</italic> and <italic toggle="yes">pnuC</italic> is increased by the addition of niacin (NA). (A) Genetic context of <italic toggle="yes">niaR</italic> and its regulatory target genes (<italic toggle="yes">niaX</italic>, <italic toggle="yes">pnuC</italic>) and the binding sites. (B) <italic toggle="yes">Sm</italic>NiaR binds to the <italic toggle="yes">pnuC</italic> probe in a dose‐dependent manner. (C) <italic toggle="yes">Sm</italic>NiaR binds to the <italic toggle="yes">niaX</italic> probe in a dose‐dependent manner. (D) The addition of NA increased the binding of <italic toggle="yes">Sm</italic>NiaR to the cognate <italic toggle="yes">niaX</italic> promoter. (E) The addition of NA increased the binding of <italic toggle="yes">Sm</italic>NiaR to the <italic toggle="yes">pnuC</italic> promoter. A 45 bp DNA probe encompassing the <italic toggle="yes">niaX</italic>/<italic toggle="yes">pnuC</italic> gene promoter region was obtained by annealing the primers <italic toggle="yes">niaX</italic>‐F/R and <italic toggle="yes">pnuC</italic>‐F/R (Table <xref rid="fsb270826-supitem-0001" ref-type="supplementary-material">S3</xref>). The arrow indicates the shifted/supers‐shifted DNA–protein complex. Levels of intracellular NAD<sup>+</sup> (F) and NADH (G) in the WT, Δ<italic toggle="yes">niaR</italic>, and CΔ<italic toggle="yes">niaR</italic> strains and their corresponding point mutants (K97Q, K97A, and K97R) were assessed to identify the role of <italic toggle="yes">Sm</italic>NiaR and acetylation of K97 in the homeostasis of the intracellular NAD<sup>+</sup> pool. All of the experiments were performed at least in triplicate, and the data are presented as the means ± SD. The <italic toggle="yes">p</italic> values were calculated using one‐way ANOVA along with Tukey's test. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, and ***<italic toggle="yes">p</italic> &lt; 0.001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="FSB2-39-e70826-g002.jpg"/></fig><p>To identify the function of the <italic toggle="yes">Sm</italic>NiaR C‐terminal 3H domain, which is a potential three‐histidine binding site for small effector molecules [<xref rid="fsb270826-bib-0009" ref-type="bibr">9</xref>], NA was added to the reaction mixture at concentrations of 100, 150, and 300 μM. When 150 or 300 μM NA was added to the NiaR‐DNA EMSA mixture, the mobility of both the <italic toggle="yes">niaX</italic> probe and the <italic toggle="yes">pnuC</italic> probe increased (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3D,E</xref>). We also tested other compounds, intermediates or end products of NAD<sup>+</sup> biosynthesis, including NAM, quinolinic acid, isoniazid, NA hydrazide, pyrazinamide, NAM mononucleotide, NAD,<sup>+</sup> and NADH. However, the addition of these compounds did not alter mobility (data not shown), suggesting that NA could act as an effector in the repression action of <italic toggle="yes">Sm</italic>NiaR by enhancing DNA binding.</p></sec><sec id="fsb270826-sec-0021"><label>3.3</label><title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sm</italic>NiaR</styled-content> Residues Critical for <styled-content style="fixed-case" toggle="no">DNA</styled-content> Binding</title><p>To evaluate the function of key residues in <italic toggle="yes">Sm</italic>NiaR that are critical for DNA binding, structure simulation was performed using the computer software PyMol (Schrödinger LLC) (Figure <xref rid="fsb270826-fig-0002" ref-type="fig">2D</xref>), utilising the structural architecture of NiaR from <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Thermotoga maritima</italic>
+</styled-content>, which has been previously described [<xref rid="fsb270826-bib-0026" ref-type="bibr">26</xref>]. The amino acid residues that may participate in the binding of <italic toggle="yes">Sm</italic>NiaR to its specific DNA sequences were identified through comparative sequence analysis (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3D</xref>) and by employing computational structural modeling. Given that western blot analysis confirmed the acetylation of the recombinant <italic toggle="yes">Sm</italic>NiaR protein (Figure <xref rid="fsb270826-supitem-0003" ref-type="supplementary-material">S2F</xref>), we proceeded to analyze this protein via peptide mass fingerprinting. This was accomplished using liquid chromatography–tandem mass spectrometry (LC–MS) with an LTQ Orbitrap Elite instrument. Among the acetylated lysine sites we identified, through integrated structural analysis, the K16, T17, K28, K97, Y108, T112, Y133, and R153 acetylation sites were selected to assess their function in <italic toggle="yes">Sm</italic>NiaR. Site‐directed mutagenesis was employed to generate mutants of <italic toggle="yes">Sm</italic>NiaR, namely, K16A, T17A, K28A, K97A, Y108A, T112A, Y133A, and R153A. Homogeneous preparations of the SmNiaR protein mutants were generated (Figure <xref rid="fsb270826-supitem-0003" ref-type="supplementary-material">S2A</xref>), and these purified mutants were subsequently subjected to gel shift assays to evaluate their binding properties (Figures <xref rid="fsb270826-supitem-0003" ref-type="supplementary-material">S2B–E and</xref>
+<xref rid="fsb270826-supitem-0007" ref-type="supplementary-material">S6A–E</xref> and). EMSAs demonstrated that the replacement of lysine 97 in <italic toggle="yes">Sm</italic>NiaR with alanine dramatically diminished its affinity for DNA binding (Figure <xref rid="fsb270826-supitem-0003" ref-type="supplementary-material">S2B,C</xref>), whereas other mutations of <italic toggle="yes">Sm</italic>NiaR had no obvious effect on DNA‐binding activity (Figure <xref rid="fsb270826-supitem-0007" ref-type="supplementary-material">S6A–E</xref>), suggesting that the K97 residue is indispensable for the DNA‐binding ability of <italic toggle="yes">Sm</italic>NiaR.</p></sec><sec id="fsb270826-sec-0022"><label>3.4</label><title>Acetylation of <styled-content style="fixed-case" toggle="no">K97</styled-content> is Essential for <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sm</italic>NiaR DNA</styled-content> Binding</title><p>Acetylation, a crucial posttranslational protein modification, has the potential to alter protein functionality, specifically their DNA‐binding capacity, through changes in protein charge and conformation, as exemplified in <italic toggle="yes">Salmonella</italic> [<xref rid="fsb270826-bib-0027" ref-type="bibr">27</xref>, <xref rid="fsb270826-bib-0028" ref-type="bibr">28</xref>]. To further explore the impact of K97 acetylation on the regulatory mechanism of <italic toggle="yes">Sm</italic>NiaR, we introduced mutations at the K97 position, replacing lysine with glutamine (Q), arginine (R), or alanine (A). Specifically, the K97Q mutation simulates a permanently acetylated state by eliminating the positive charge, which is a key feature of the acetylation process [<xref rid="fsb270826-bib-0029" ref-type="bibr">29</xref>], whereas the lysine‐to‐arginine substitution K97R retains a positive charge, avoiding acetylation, thereby mimicking the nonacetylated form, and the lysine residue replaced with alanine, K97A, cannot be acetylated or deacetylated. To test this hypothesis, three purified mutants of the <italic toggle="yes">Sm</italic>NiaR protein were obtained, and western blot analysis revealed significantly lower acetylation levels in the K97A protein compared with the other acetylated mutants (Figure <xref rid="fsb270826-fig-0004" ref-type="fig">4A,B</xref>). Moreover, our EMSAs revealed that, compared with the WT <italic toggle="yes">Sm</italic>NiaR, both K97A and K97Q (Figure <xref rid="fsb270826-supitem-0003" ref-type="supplementary-material">S2B–D</xref>) presented a significant decrease in DNA‐binding affinity (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3F,G</xref>), whereas K97R presented a similar (or increased) DNA‐binding ability to that of the WT <italic toggle="yes">Sm</italic>NiaR (Figure <xref rid="fsb270826-supitem-0003" ref-type="supplementary-material">S2E</xref>). Structural analyses indicated that K97 is strategically located at the interface between the N‐terminal HTH domain and the C‐terminal 3H domain of <italic toggle="yes">Sm</italic>NiaR (Figure <xref rid="fsb270826-fig-0004" ref-type="fig">4C–F</xref>). Consequently, the K‐to‐Q mutation serves to evaluate the significance of the lysine side chain in this context. Observations from the K‐to‐A mutation, which exhibit similar behavior to the K‐to‐Q mutation (Figure <xref rid="fsb270826-supitem-0003" ref-type="supplementary-material">S2B–D</xref>), support the hypothesis that the K‐to‐Q mutation abrogates the side chain's influence. This finding underscores the pivotal role of K97 acetylation in conferring the DNA‐binding capacity of <italic toggle="yes">Sm</italic>NiaR in vitro.</p><fig position="float" fig-type="FIGURE" id="fsb270826-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Structural and acetylation characterization of <italic toggle="yes">Sm</italic>NiaR. (A) Western blotting was used to probe the acetylation of the <italic toggle="yes">Sm</italic>NiaR protein mutants. (B) Acetylation levels of <italic toggle="yes">Sm</italic>NiaR mutant proteins. (C) Structural analysis of the critical amino acid residue K97 for the DNA‐binding domain through structural modeling of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> NiaR. (D–F) Surrounding structural features of K97 from various angles. The recombinant <italic toggle="yes">Sm</italic>NiaR mutant proteins were purified and analyzed by western blotting using both an anti‐acetyl‐lysine antibody (a‐acetyl) and a His‐tag antibody (A, B). Representative results from three independent experiments is shown.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="FSB2-39-e70826-g005.jpg"/></fig></sec><sec id="fsb270826-sec-0023"><label>3.5</label><title>Physiological Role of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sm</italic>NiaR</styled-content> and <styled-content style="fixed-case" toggle="no">K97</styled-content> Acetylation</title><p>To better understand the physiological role of <italic toggle="yes">Sm</italic>NiaR in the regulation of NAD<sup>+</sup> metabolism, we employed allelic exchange to create a deletion mutant strain lacking Δ<italic toggle="yes">niaR</italic> and a complemented strain designated CΔ<italic toggle="yes">niaR</italic>. The ΔniaR mutant strain was found to effect on bacterial growth (Figure <xref rid="fsb270826-supitem-0006" ref-type="supplementary-material">S5A</xref>) and morphology, resulting in cell aggregation (Figure <xref rid="fsb270826-supitem-0006" ref-type="supplementary-material">S5B,C</xref>). The promoters of the transporter proteins NiaX and PnuC were fused to the lacZYA operon, resulting in the LacZ reporter plasmids pVA838‐P<italic toggle="yes">niaX‐lacZ</italic> and pVA838‐P<italic toggle="yes">pnuC‐lacZ</italic>, which were then introduced into the WT, Δ<italic toggle="yes">niaR</italic>, and CΔ<italic toggle="yes">niaR</italic> strains. Compared with those in WT <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> UA159, the expression levels of <italic toggle="yes">niaX‐lacZ</italic> and <italic toggle="yes">pnuC‐lacZ</italic> were greater in the Δ<italic toggle="yes">niaR</italic> strain, whereas their expression levels in the complemented CΔ<italic toggle="yes">niaR</italic> strains mirrored those in the WT strain (Figure <xref rid="fsb270826-supitem-0004" ref-type="supplementary-material">S3A,B</xref>). Additionally, we quantified the concentrations of cytosolic NAD<sup>+</sup> (and NADH), revealing a marked increase, ranging from two‐ to threefold, in the Δ<italic toggle="yes">niaR</italic> mutant strain relative to the parental strains (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3B,F</xref>). These findings align with our EMSA data (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3A–C</xref>) and suggest that <italic toggle="yes">Sm</italic>NiaR acts as a negative regulator in the transcriptional regulation of the <italic toggle="yes">niaX</italic> and <italic toggle="yes">pnuC</italic> transport proteins in vivo (Figure <xref rid="fsb270826-supitem-0004" ref-type="supplementary-material">S3A,B</xref>), as well as in the maintenance of the NAD+/NADH balance within <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3F,G</xref>).</p><p>To investigate whether the acetylation of K97 is involved in the regulation of <italic toggle="yes">Sm</italic>NiaR activity in vivo, we constructed chromosome K97Q, K97R, and K97A mutations individually in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content>, and site‐directed mutagenesis was confirmed using direct DNA sequencing. Growth curve analyses demonstrated that genetic modifications impaired bacterial proliferation (Figure <xref rid="fsb270826-supitem-0006" ref-type="supplementary-material">S5A</xref>). Consistent with expectations, the K97Q and K97A mutations resulted in a pronounced upregulation of the transcription of the <italic toggle="yes">niaX</italic> and <italic toggle="yes">pnuC</italic> genes relative to the WT strain, whereas the K97R mutation, which emulates the unacetylated lysine residue, suppressed the transcription of these genes (Figure <xref rid="fsb270826-supitem-0004" ref-type="supplementary-material">S3A,B</xref>). More importantly, the intracellular NAD<sup>+</sup> pool in the K97R and K97A point mutants 2–3‐fold greater than that in the WT strain (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3F</xref>), whereas that in the K97R mutant was significantly lower than that in the K97R and K97A mutants (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3F</xref>). A similar observation was made with NADH (Figure <xref rid="fsb270826-fig-0003" ref-type="fig">3G</xref>). These findings revealed that K97 acetylation is involved in regulating the binding of <italic toggle="yes">Sm</italic>NiaR to its DNA sites and thus its ability to modulate homeostasis of the NAD<sup>+</sup> pool in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> in vivo.</p></sec><sec id="fsb270826-sec-0024"><label>3.6</label><title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Sm</italic>NiaR</styled-content> Contributes to <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> Virulence</title><p>To investigate the role of <italic toggle="yes">Sm</italic>NiaR in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> pathogenicity, we first monitored the acid production of <italic toggle="yes">S. mutans</italic>. The data revealed a reduced acid production capacity in the Δ<italic toggle="yes">niaR</italic> mutant compared with the WT and the complemented strain CΔ<italic toggle="yes">ni</italic>aR (Figure <xref rid="fsb270826-supitem-0005" ref-type="supplementary-material">S4A</xref>). Biofilms are crucial for <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> survival and virulence within the oral cavity. Thus, we evaluated the biofilm formation capacity of the WT and Δ<italic toggle="yes">niaR</italic> mutant <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> strains. The results indicated that, compared with the WT strain, the Δ<italic toggle="yes">niaR</italic> mutant had an attenuated capacity for biofilm formation, whereas the complemented strain CΔ<italic toggle="yes">niaR</italic> retained a portion of its biofilm formation ability (Figure <xref rid="fsb270826-supitem-0005" ref-type="supplementary-material">S4B</xref>). To provide a more precise quantification of the observed effects, we utilized a rheometric analysis to assess the shear moduli (G′) of biofilms that had been previously established following genetic manipulation. The data generated indicated a notably reduced shear storage modulus in the Δ<italic toggle="yes">niaR</italic> biofilms. In contrast, the shear modulus of the CΔ<italic toggle="yes">niaR</italic> biofilms increased, returning to values akin to those of the WT control (Figure <xref rid="fsb270826-supitem-0005" ref-type="supplementary-material">S4C</xref>).</p><p>Subsequently, a rat model of dental caries was utilized to evaluate the impact of the <italic toggle="yes">niaR</italic> gene on the pathogenicity of bacteria. Throughout the study, the rats across all the experimental groups exhibited normal and comparable behavior, displayed a healthy appearance, and produced well‐formed feces without incidents of diarrhea. The weights of the rats in each group, which can be found in Table <xref rid="fsb270826-supitem-0001" ref-type="supplementary-material">S4</xref>, were comparable, and no fatalities were observed across the study duration. Notably, no statistically significant difference in weight gain was detected between the Δ<italic toggle="yes">niaR</italic> group and the other study groups, indicating that genetic modification did not adversely affect the overall health of the rats (<italic toggle="yes">p</italic> &gt; 0.05). To assess the extent of dental decay, the surfaces of rat molars, including the buccal, lingual, proximal, and occlusal aspects, were categorized into distinct carious units, as shown in Table <xref rid="fsb270826-supitem-0001" ref-type="supplementary-material">S5</xref>. This table also details the methodology for identifying and scoring these carious lesions, with the scores presented in Table <xref rid="fsb270826-supitem-0001" ref-type="supplementary-material">S1</xref>. Using the Keyes scoring system, each group's 12 maxillary and mandibular molars occlusal surfaces were evaluated across the four categories: enamel (E), superficial dentin (Ds), moderate dentin (Dm), and extensive dentin (Dx) caries. Compared with the WT group, the Δ<italic toggle="yes">niaR</italic> mutant group presented markedly lower scores in all four categories, indicating a significant reduction in caries (Table <xref rid="fsb270826-supitem-0001" ref-type="supplementary-material">S1</xref> and Figure <xref rid="fsb270826-supitem-0005" ref-type="supplementary-material">S4D,E</xref>). Furthermore, the CΔ<italic toggle="yes">niaR</italic> group, in which the <italic toggle="yes">niaR</italic> gene was reintroduced, presented intermediate caries scores between those of the Δ<italic toggle="yes">niaR</italic> and WT groups (Table <xref rid="fsb270826-supitem-0001" ref-type="supplementary-material">S1</xref> and Figure <xref rid="fsb270826-supitem-0005" ref-type="supplementary-material">S4D,E</xref>). Combined, these findings indicate that <italic toggle="yes">Sm</italic>NiaR plays a role in the pathogenicity of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> infections relating to caries development and progression.</p></sec></sec><sec sec-type="discussion" id="fsb270826-sec-0025"><label>4</label><title>Discussion</title><p>NAD<sup>+</sup> is a vital coenzyme that plays a multifaceted role in cellular metabolism [<xref rid="fsb270826-bib-0030" ref-type="bibr">30</xref>]. In this study, we identified that the NAD<sup>+</sup> biosynthesis pathway in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> is completed primarily by the widely distributed NA salvage I pathway (Figure <xref rid="fsb270826-fig-0001" ref-type="fig">1</xref>). Despite the presence of the PnuC–NadR (salvage III) salvage pathway's PnuC transporter, this pathway is incomplete due to the loss of the RNam kinase domain (NadR<sup>K</sup>) in <italic toggle="yes">Sm</italic>NadR, leading to the inability to phosphorylate PnuC, although <italic toggle="yes">Sm</italic>NadR retains the adenylyltransferase domain (NadR<sup>AT</sup>). Notably, in our previous study we identified that <italic toggle="yes">Ss</italic>NadR has both NadR<sup>K</sup> and NadR<sup>AT</sup> domains, resulting in a functional salvage III pathway <italic toggle="yes">in <styled-content style="fixed-case" toggle="no">S. suis</styled-content>
+</italic> [<xref rid="fsb270826-bib-0018" ref-type="bibr">18</xref>]. In <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content>, three structural domains, HTH, NadR<sup>AT</sup>, and NadR<sup>K</sup>, are also fully intact in NadR (Figure <xref rid="fsb270826-fig-0002" ref-type="fig">2A</xref>). This arrangement may constitute an evolutionary strategy for an as yet unknown reason, allowing <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> to retain the more important NA salvage pathway. The regulator <italic toggle="yes">Sm</italic>NiaR, located together with the NA salvage gene <italic toggle="yes">pncB</italic>–<italic toggle="yes">pncA</italic>, is responsible for the negative regulation of this salvage pathway and the maintenance of intracellular NAD<sup>+</sup> homeostasis. <italic toggle="yes">Sm</italic>NiaR can also regulate <italic toggle="yes">pnuC</italic>, suggesting that at some point, <italic toggle="yes">Sm</italic>NiaR may also regulate the PnuC–NadR salvage III pathway.</p><p>Previously, in <italic toggle="yes">Bacillus subtilis</italic>, NiaR was shown to inhibit the transcription of certain NAD<sup>+</sup> biosynthesis genes when the level of NA is elevated [<xref rid="fsb270826-bib-0009" ref-type="bibr">9</xref>]. The protein governed by the <italic toggle="yes">yrxA</italic> gene has been confirmed as a transcriptional repressor that is responsive to NA. It also plays a regulatory role by controlling the expression of two operons, namely <italic toggle="yes">nadBCA</italic> and <italic toggle="yes">nifS</italic>‐<italic toggle="yes">yrxA</italic>, which are transcribed in opposite directions within the DNA and share a set of overlapping promoters [<xref rid="fsb270826-bib-0031" ref-type="bibr">31</xref>]. This gene, known as NiaR (<italic toggle="yes">yrxA</italic>), is widely shared among various Bacillus and Clostridium species, as well as in the deeply rooted phylogenetic groups of Fusobacteria and Thermotogales. In our study, we have now identified that NA strengthens the affinity of <italic toggle="yes">Sm</italic>NiaR for its target gene promoters of <italic toggle="yes">niaX</italic> and <italic toggle="yes">pnuC</italic> (Figure <xref rid="fsb270826-supitem-0002" ref-type="supplementary-material">S1</xref>). The <italic toggle="yes">Sm</italic>NiaR protein is composed of an N‐terminal region responsible for DNA binding and a C‐terminal 3H domain that is a two‐stranded alpha/beta sandwich structure, a motif that is prevalent in numerous proteins involved in signal transduction and enzymatic activity, such as TrkA module proteins and 2‐phosphoglycerate kinases. It is also known for its role in binding other small molecules [<xref rid="fsb270826-bib-0032" ref-type="bibr">32</xref>]. In previous studies, nickel ions were found to occupy the C‐terminal domain of TmNiaR, and it was hypothesized that the function of this domain involves binding to small molecules [<xref rid="fsb270826-bib-0032" ref-type="bibr">32</xref>]. Therefore, we now propose that NA, by binding to the 3H domain at the C‐terminus, allosterically regulates the NAD<sup>+</sup> salvage I pathway with <italic toggle="yes">Sm</italic>NiaR.</p><p>Acetylation, a significant protein post‐translational modification, has the capacity to modulate protein activity (e.g., DNA‐binding capacity) by altering a protein's electrical charge and/or three‐dimensional structure, a phenomenon that has been described well in both <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">E. coli</italic>
+</styled-content> [<xref rid="fsb270826-bib-0033" ref-type="bibr">33</xref>, <xref rid="fsb270826-bib-0034" ref-type="bibr">34</xref>] and Salmonella (Ren et al. 2019; [<xref rid="fsb270826-bib-0027" ref-type="bibr">27</xref>, <xref rid="fsb270826-bib-0028" ref-type="bibr">28</xref>]). Among the many acetylation sites identified through mass spectrometry analysis, the K97A and K97Q mutations, along with increased acetylation, result in the loss of <italic toggle="yes">Sm</italic>NiaR binding function (Figure <xref rid="fsb270826-supitem-0003" ref-type="supplementary-material">S2</xref>), whereas acetylation at other sites does not participate in the regulation of DNA binding. The genomic mutations, along with their physiological roles within the cell, confirm the importance of K97 acetylation in the regulation of NAD<sup>+</sup> homeostasis by <italic toggle="yes">Sm</italic>NiaR.</p><p>As the primary etiologic pathogen of tooth decay, <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> typically thrives on tooth surfaces and polymeric dental materials within the oral cavity by modifying its chemical and mechanical properties [<xref rid="fsb270826-bib-0035" ref-type="bibr">35</xref>]. The impaired acid production, biofilm formation, and overall mechanical properties of the biofilm of the Δ<italic toggle="yes">niaR</italic> mutant strain (Figure <xref rid="fsb270826-supitem-0005" ref-type="supplementary-material">S4</xref>) indicate that <italic toggle="yes">Sm</italic>NiaR‐regulated NAD<sup>+</sup> metabolism significantly contributes to <italic toggle="yes">S. mutans</italic> virulence. <italic toggle="yes">Sm</italic>NiaR likely enhances <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> acid production, biofilm generation, and viscoelastic properties through relatively broad effects mediated by NAD<sup>+</sup> metabolism. The implications of these discoveries could be particularly significant in the clinical management of diseases associated with biofilms. Considering potential future application areas, it is now important to explore the specific molecular mechanism of how <italic toggle="yes">Sm</italic>NiaR‐regulated NAD<sup>+</sup> metabolism affects <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> virulence in subsequent research. Further findings may identify novel preventative treatments for dental caries.</p></sec><sec id="fsb270826-sec-0026"><title>Author Contributions</title><p>Qingjing Wang contributed to conception; design and drafted the manuscript. Haojie Yu, Dandan Shao, and Yuheng Zhao contributed to data acquisition and analysis. Ruoxi Tao, Shuojie Lv, Yu Sang, and Jie Ren contributed to data interpretation. Qingjing Wang, Paul R Cooper, Yuheng Zhao, and Shuojie Lv critically revised the manuscript. All authors gave their final approval and agree to be accountable for all aspects of the work.</p></sec><sec sec-type="COI-statement" id="fsb270826-sec-0032"><title>Disclosure</title><p>Integrity Policies: All data presented in this study are accurate and have not been fabricated or manipulated. Proper citation practices have been followed to avoid plagiarism. Permission to Reproduce Material From Other Sources: Request permission: Contact the original publisher or author to request permission. We are unable to provide permission to reproduce this material as it contains confidential information.</p></sec><sec id="fsb270826-sec-0028"><title>Ethics Statement</title><p>This study was approved by the Zhejiang Shuren University of Ethics Committee.</p></sec><sec sec-type="COI-statement" id="fsb270826-sec-0029"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="fsb270826-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1.</bold> Strains used in this study.</p><p>
+<bold>Table S2.</bold> Plasmids used in this study.</p><p>
+<bold>Table S3.</bold> Primers used in this study.</p><p>
+<bold>Table S4.</bold> Body weight (g) recording of each group rats.</p><p>
+<bold>Table S5.</bold> Number of linear units assigned to each molar.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="FSB2-39-e70826-s004.docx" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="fsb270826-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S1.</bold> Biochemical characterization of the <italic toggle="yes">Sm</italic>NiaR protein. (A) The molecular weight and purity of the purified <italic toggle="yes">Sm</italic>NiaR protein in the 12% SDS–PAGE mixture. (B) FPLC profile of the purified protein <italic toggle="yes">Sm</italic>NiaR, indicating its homogeneity and presence of the polymer form. (C) EGS‐based chemical cross‐linking assays suggested that <italic toggle="yes">Sm</italic>NiaR forms a dimer. The protein samples were separated via gel filtration with Superdex 200 (GE Healthcare). (D) Multiple sequence alignment of NiaR with homologs from other species. The protein sequences of the NiaR homologs were aligned via ClustalW2. The resulting photographs were generated via the ESPript 2.2 program. Identical residues are indicated with white letters on a red background. Similar residues are illustrated in black letters with a yellow background. Varied residues are in black letters, and dots represent gaps. The amino acids indicated by the arrows are critical acetylation residues of <italic toggle="yes">Sm</italic>NiaR for DNA binding.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="FSB2-39-e70826-s006.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="fsb270826-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S2.</bold> Functional characterization of the <italic toggle="yes">Sm</italic>NiaR DNA binding domain. (A) SDS–PAGE (20%) profile for mutants of the <italic toggle="yes">Sm</italic>NiaR protein. (B) The mutant protein of <italic toggle="yes">Sm</italic>NiaR (Y108A) retains DNA‐binding activity, whereas K97A has an undetectable ability to bind cognate <italic toggle="yes">niaX</italic> probes. (C) The mutant protein of <italic toggle="yes">Sm</italic>NiaR, Y108A, retains DNA‐binding activity, whereas K97A has an undetectable ability to bind cognate <italic toggle="yes">pnuC</italic> probes. (D) Gel filtration revealed that the mutant protein of K97Q has an undetectable ability to bind the cognate probes <italic toggle="yes">niaX</italic> and <italic toggle="yes">pnuC</italic>. (E) The mutation of K97R in <italic toggle="yes">Sm</italic>NiaR enhanced its crosstalk with the cognate <italic toggle="yes">niaX</italic> probe. (F) Western blotting was used to probe the acetylation of the recombinant <italic toggle="yes">Sm</italic>NiaR protein. An EMSA was used to probe the interplay between <italic toggle="yes">Sm</italic>NiaR and the probes. Various levels of <italic toggle="yes">Sm</italic>NiaR protein (0.2, 0.6, 1.2, and 2.0 mM) are denoted by triangles. “minus” refers to no addition of protein. The arrow indicates the shifted DNA–protein complex. A representative result from three independent experiments is shown.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="FSB2-39-e70826-s001.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="fsb270826-supitem-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S3.</bold> In vivo evidence that <italic toggle="yes">Sm</italic>NiaR acts as a repressor of <italic toggle="yes">niaX</italic> (A) and <italic toggle="yes">pnuC</italic> (B). Genetic assays of <italic toggle="yes">Sm</italic>NiaR mutans via P<italic toggle="yes">niaX‐lacZ</italic> (A) and P<italic toggle="yes">pnuC‐lacZ</italic> (B) transcriptional fusion, indicating that functional impairments in K97 acetylation lead to the derepression of <italic toggle="yes">niaX</italic> and <italic toggle="yes">pnuC</italic>, as does the removal of <italic toggle="yes">niaR</italic>, whereas the deacetylation of K97 mirrors WT levels. All of the experiments were performed at least three times, and the data are presented as the means ± SD. The <italic toggle="yes">p</italic> values were calculated via one‐way ANOVA along with Tukey’s test.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="FSB2-39-e70826-s007.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="fsb270826-supitem-0005" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S4.</bold> The involvement of <italic toggle="yes">Sm</italic>NiaR in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> virulence. (A) Acid production measurement for the WT, Δ<italic toggle="yes">niaR</italic>, and CΔ<italic toggle="yes">niaR</italic> strains. (B) Reduction in biofilm formation due to <italic toggle="yes">niaR</italic> inactivation in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> UA159. (C) Assay of the mechanical properties of biofilms for the WT, Δ<italic toggle="yes">niaR</italic>, and CΔ<italic toggle="yes">niaR</italic> strains. (D) The removal of <italic toggle="yes">niaR</italic> attenuated <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> cariogenicity in the rat caries model. (E) Effects of different treatments on caries development in rats. According to the Keyes scoring rules, the caries scores of the WT, Δ<italic toggle="yes">niaR</italic>, and CΔ<italic toggle="yes">niaR</italic> groups in the rat caries model were measured. The data are presented as the means ± SD. The <italic toggle="yes">p</italic> value was fixed via one‐way ANOVA and Tukey’s test. *<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, and ***<italic toggle="yes">p</italic> &lt; 0.001.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="FSB2-39-e70826-s003.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="fsb270826-supitem-0006" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S5.</bold> Development and microbial description of the Δ<italic toggle="yes">niaR</italic> mutant. (A) Growth curve analyses of strains of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> WT and Δ<italic toggle="yes">niaR</italic>. Bacterial growth curves were generated through three independent experiments in which data was recorded in triplicates. It appears in means ± SD. Here, optical density at 600 nm (OD<sub>600</sub>) was measured at an interval of 1 h with the spectrophotometer S23A (Shanghai Lingguang Technology Co. Ltd.). (B) Gram‐staining analysis of the <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> WT and Δ<italic toggle="yes">niaR</italic> strains. Mid‐log phase culture was subjected to Gram stain tests. The two strains of <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">S. mutans</italic>
+</styled-content> here refer to WT and Δ<italic toggle="yes">niaR</italic>.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="FSB2-39-e70826-s002.pdf" position="float" orientation="portrait"/></supplementary-material><supplementary-material id="fsb270826-supitem-0007" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Figure S6.</bold> Functional identification of <italic toggle="yes">Sm</italic>NiaR mutant proteins. (A) The mutant protein of <italic toggle="yes">Sm</italic>NiaR (K16A) retains DNA‐binding activity for the <italic toggle="yes">niaX</italic>/<italic toggle="yes">pnuC</italic> probe. (B) T112A and K28A mutans proteins retain DNA‐binding activity for the <italic toggle="yes">niaX</italic> probe. (C) Gel filtration revealed that the mutant protein of <italic toggle="yes">Sm</italic>NiaR (T112A and K28A) exhibited a decreased ability to bind the cognate probe <italic toggle="yes">pnuC</italic>. (D) The mutant proteins of <italic toggle="yes">Sm</italic>NiaR (Y133A and T17A) retain DNA‐binding activity for the <italic toggle="yes">pnuC</italic> probe. (E) The mutant proteins of <italic toggle="yes">Sm</italic>NiaR (Y133A and T17A) retain DNA‐binding activity for the <italic toggle="yes">niaX</italic> probe. (F) The mutation of K97R in <italic toggle="yes">Sm</italic>NiaR enhanced its crosstalk with the cognate <italic toggle="yes">pnuC</italic> probe. An EMSA was used to probe the interplay between <italic toggle="yes">Sm</italic>NiaR and the probes. Various levels of <italic toggle="yes">Sm</italic>NiaR protein (0.2, 0.6, 1.2, and 2.0 mM) are denoted by triangles. “minus” refers to no addition of protein. The arrow indicates the shifted DNA–protein complex. A representative result from three independent experiments is shown.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="FSB2-39-e70826-s005.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="fsb270826-sec-0027"><title>Acknowledgments</title><p>The authors would like to acknowledge the support provided by Zhejiang Shuren University.</p></ack><sec sec-type="data-availability" id="fsb270826-sec-0031"><title>Data Availability Statement</title><p>The data that support the findings of this study are available in the Materials and Methods, Results, and Tables <xref rid="fsb270826-supitem-0001" ref-type="supplementary-material">S1–S5</xref> and Figures <xref rid="fsb270826-supitem-0002" ref-type="supplementary-material">[Link]</xref>, <xref rid="fsb270826-supitem-0007" ref-type="supplementary-material">[Link]</xref> of this article.</p></sec><ref-list content-type="cited-references" id="fsb270826-bibl-0001"><title>References</title><ref id="fsb270826-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="fsb270826-cit-0001">
+<string-name name-style="western">
+<given-names>Y. S.</given-names>
+<surname>Elhassan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Philp</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G. G.</given-names>
+<surname>Lavery</surname>
+</string-name>, “<article-title>Targeting NAD<sup>+</sup> in Metabolic Disease: New Insights Into an Old Molecule</article-title>,” <source>Journal of the Endocrine Society</source>
+<volume>1</volume>, no. <issue>7</issue> (<year>2017</year>): <fpage>816</fpage>–<lpage>835</lpage>.<pub-id pub-id-type="pmid">29264533</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/js.2017-00092</pub-id><pub-id pub-id-type="pmcid">PMC5686634</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="fsb270826-cit-0002">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Xie</surname>
+</string-name>, “<article-title>Comparative Genomics of Nad(p) Biosynthesis and Novel Antibiotic Drug Targets</article-title>,” <source>Journal of Cellular Physiology</source>
+<volume>226</volume>, no. <issue>2</issue> (<year>2011</year>): <fpage>331</fpage>–<lpage>340</lpage>.<pub-id pub-id-type="pmid">20857400</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jcp.22419</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="fsb270826-cit-0003">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ying</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lalsiamthara</surname>
+</string-name>, et al., “<article-title>From Bacteria to Biomedicine: Developing Therapies Exploiting NAD<sup>+</sup> Metabolism</article-title>,” <source>Bioorganic Chemistry</source>
+<volume>142</volume> (<year>2024</year>): <elocation-id>106974</elocation-id>.<pub-id pub-id-type="pmid">37984103</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bioorg.2023.106974</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="fsb270826-cit-0004">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Teramoto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Inui</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yukawa</surname>
+</string-name>, “<article-title>NdnR Is an NAD‐Responsive Transcriptional Repressor of the NdnR Operon Involved in NAD De Novo Biosynthesis in <italic toggle="yes">Corynebacterium glutamicum</italic>
+</article-title>,” <source>Microbiology</source>
+<volume>158</volume>, no. <issue>Pt 4</issue> (<year>2012</year>): <fpage>975</fpage>–<lpage>982</lpage>.<pub-id pub-id-type="pmid">22301909</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1099/mic.0.057513-0</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="fsb270826-cit-0005">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Gazzaniga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Stebbins</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Z.</given-names>
+<surname>Chang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>McPeek</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Brenner</surname>
+</string-name>, “<article-title>Microbial NAD Metabolism: Lessons From Comparative Genomics</article-title>,” <source>Microbiology and Molecular Biology Reviews</source>
+<volume>73</volume>, no. <issue>3</issue> (<year>2009</year>): <fpage>529</fpage>–<lpage>541</lpage>.<pub-id pub-id-type="pmid">19721089</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/MMBR.00042-08</pub-id><pub-id pub-id-type="pmcid">PMC2738131</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="fsb270826-cit-0006">
+<string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Gerasimova</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Gelfand</surname>
+</string-name>, “<article-title>Evolution of the NadR Regulon in Enterobacteriaceae</article-title>,” <source>Journal of Bioinformatics and Computational Biology</source>
+<volume>3</volume>, no. <issue>4</issue> (<year>2005</year>): <fpage>1007</fpage>–<lpage>1019</lpage>.<pub-id pub-id-type="pmid">16078372</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1142/s0219720005001387</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="fsb270826-cit-0007">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>de Ingeniis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Galeazzi</surname>
+</string-name>, et al., “<article-title>Structure and Function of an ADP‐Ribose‐Dependent Transcriptional Regulator of NAD Metabolism</article-title>,” <source>Structure</source>
+<volume>17</volume>, no. <issue>7</issue> (<year>2009</year>): <fpage>939</fpage>–<lpage>951</lpage>.<pub-id pub-id-type="pmid">19604474</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.str.2009.05.012</pub-id><pub-id pub-id-type="pmcid">PMC2896262</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="fsb270826-cit-0008">
+<string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>Rodionov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>de Ingeniis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Mancini</surname>
+</string-name>, et al., “<article-title>Transcriptional Regulation of NAD Metabolism in Bacteria: NrtR Family of Nudix‐Related Regulators</article-title>,” <source>Nucleic Acids Research</source>
+<volume>36</volume>, no. <issue>6</issue> (<year>2008</year>): <fpage>2047</fpage>–<lpage>2059</lpage>.<pub-id pub-id-type="pmid">18276643</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkn047</pub-id><pub-id pub-id-type="pmcid">PMC2330246</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="fsb270826-cit-0009">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Rossolillo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Marinoni</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Galli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Colosimo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. M.</given-names>
+<surname>Albertini</surname>
+</string-name>, “<article-title>
+<italic toggle="yes">yrxA</italic> Is the Transcriptional Regulator That Represses De Novo NAD Biosynthesis in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bacillus subtilis</italic>
+</styled-content>
+</article-title>,” <source>Journal of Bacteriology</source>
+<volume>187</volume>, no. <issue>20</issue> (<year>2005</year>): <fpage>7155</fpage>–<lpage>7160</lpage>.<pub-id pub-id-type="pmid">16199587</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/JB.187.20.7155-7160.2005</pub-id><pub-id pub-id-type="pmcid">PMC1251630</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="fsb270826-cit-0010">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Afzal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. P.</given-names>
+<surname>Kuipers</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shafeeq</surname>
+</string-name>, “<article-title>Niacin‐Mediated Gene Expression and Role of NiaR as a Transcriptional Repressor of niaX, nadC, and pnuC in <italic toggle="yes">Streptococcus pneumoniae</italic>
+</article-title>,” <source>Frontiers in Cellular and Infection Microbiology</source>
+<volume>7</volume> (<year>2017</year>): <fpage>70</fpage>.<pub-id pub-id-type="pmid">28337428</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fcimb.2017.00070</pub-id><pub-id pub-id-type="pmcid">PMC5343564</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="fsb270826-cit-0011">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Novel Strategy of <italic toggle="yes">S. mutans</italic> Gcrr Gene Over‐Expression Plus Antibacterial Dimethylaminohexadecyl Methacrylate Suppresses Biofilm Acids and Reduces Dental Caries in Rats</article-title>,” <source>Dental Materials</source>
+<volume>40</volume>, no. <issue>10</issue> (<year>2024</year>): <fpage>e41</fpage>–<lpage>e51</lpage>.<pub-id pub-id-type="pmid">38942710</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.dental.2024.06.018</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="fsb270826-cit-0012">
+<string-name name-style="western">
+<given-names>A. R.</given-names>
+<surname>Prabhakar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Sreeja</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. V.</given-names>
+<surname>Naik</surname>
+</string-name>, “<article-title>DNA Fingerprinting of <italic toggle="yes">S. mutans</italic> Present in the Saliva of Caries Active Children and Those Associated With Intellectual Disability – A RAPD Analysis</article-title>,” <source>Saudi Dental Journal</source>
+<volume>31</volume>, no. <issue>4</issue> (<year>2019</year>): <fpage>424</fpage>–<lpage>430</lpage>.<pub-id pub-id-type="pmid">31700219</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.sdentj.2019.04.009</pub-id><pub-id pub-id-type="pmcid">PMC6823829</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="fsb270826-cit-0013">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Nguyen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Dinis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lux</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Shi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N. C.</given-names>
+<surname>Tran</surname>
+</string-name>, “<article-title>Correlation Between <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content> Levels in Dental Plaque and Saliva of Children</article-title>,” <source>Journal of Oral Science</source>
+<volume>64</volume>, no. <issue>4</issue> (<year>2022</year>): <fpage>290</fpage>–<lpage>293</lpage>.<pub-id pub-id-type="pmid">36104181</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2334/josnusd.22-0177</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="fsb270826-cit-0014">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Dom</surname>
+</string-name> and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Haesebrouck</surname>
+</string-name>, “<article-title>Comparative Virulence of NAD‐Dependent and NAD‐Independent <italic toggle="yes">Actinobacillus pleuropneumoniae</italic> Strains</article-title>,” <source>Zentralblatt für Veterinärmedizin. Reihe B</source>
+<volume>39</volume>, no. <issue>4</issue> (<year>1992</year>): <fpage>303</fpage>–<lpage>306</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1439-0450.1992.tb01173.x</pub-id><pub-id pub-id-type="pmid">1387754</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="fsb270826-cit-0015">
+<string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Echlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. H.</given-names>
+<surname>Dao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. W.</given-names>
+<surname>Rosch</surname>
+</string-name>, “<article-title>Characterization of NAD Salvage Pathways and Their Role in Virulence in <italic toggle="yes">Streptococcus pneumoniae</italic>
+</article-title>,” <source>Microbiology</source>
+<volume>161</volume>, no. <issue>11</issue> (<year>2015</year>): <fpage>2127</fpage>–<lpage>2136</lpage>.<pub-id pub-id-type="pmid">26311256</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1099/mic.0.000164</pub-id><pub-id pub-id-type="pmcid">PMC4806586</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="fsb270826-cit-0016">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Okon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Dethlefsen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Pelnikevich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. V.</given-names>
+<surname>Barneveld</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Munder</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Tummler</surname>
+</string-name>, “<article-title>Key Role of an ADP‐Ribose‐Dependent Transcriptional Regulator of NAD Metabolism for Fitness and Virulence of <italic toggle="yes">Pseudomonas aeruginosa</italic>
+</article-title>,” <source>International Journal of Medical Microbiology</source>
+<volume>307</volume>, no. <issue>1</issue> (<year>2017</year>): <fpage>83</fpage>–<lpage>94</lpage>.<pub-id pub-id-type="pmid">27865623</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijmm.2016.09.007</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="fsb270826-cit-0017">
+<string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Gerdes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O. V.</given-names>
+<surname>Kurnasov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Shatalin</surname>
+</string-name>, et al., “<article-title>Comparative Genomics of NAD Biosynthesis in Cyanobacteria</article-title>,” <source>Journal of Bacteriology</source>
+<volume>188</volume>, no. <issue>8</issue> (<year>2006</year>): <fpage>3012</fpage>–<lpage>3023</lpage>.<pub-id pub-id-type="pmid">16585762</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/JB.188.8.3012-3023.2006</pub-id><pub-id pub-id-type="pmcid">PMC1446974</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="fsb270826-cit-0018">
+<string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. H.</given-names>
+<surname>Hassan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Lou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Merritt</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Feng</surname>
+</string-name>, “<article-title>Functional Definition of NrtR, a Remnant Regulator of NAD(<sup>+</sup>) Homeostasis in the Zoonotic Pathogen <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus suis</italic>
+</styled-content>
+</article-title>,” <source>FASEB Journal</source>
+<volume>33</volume>, no. <issue>5</issue> (<year>2019</year>): <fpage>6055</fpage>–<lpage>6068</lpage>.<pub-id pub-id-type="pmid">30759348</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1096/fj.201802179RR</pub-id><pub-id pub-id-type="pmcid">PMC8793812</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="fsb270826-cit-0019">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Khajotia</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Qi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Merritt</surname>
+</string-name>, “<article-title>RNases J1 and J2 Are Critical Pleiotropic Regulators in <italic toggle="yes">Streptococcus mutans</italic>
+</article-title>,” <source>Microbiology</source>
+<volume>161</volume>, no. <issue>Pt 4</issue> (<year>2015</year>): <fpage>797</fpage>–<lpage>806</lpage>.<pub-id pub-id-type="pmid">25635274</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1099/mic.0.000039</pub-id><pub-id pub-id-type="pmcid">PMC4857446</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="fsb270826-cit-0020">
+<string-name name-style="western">
+<given-names>S. D.</given-names>
+<surname>Forssten</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bjorklund</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. C.</given-names>
+<surname>Ouwehand</surname>
+</string-name>, “<article-title>
+<styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content>, Caries and Simulation Models</article-title>,” <source>Nutrients</source>
+<volume>2</volume>, no. <issue>3</issue> (<year>2010</year>): <fpage>290</fpage>–<lpage>298</lpage>.<pub-id pub-id-type="pmid">22254021</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/nu2030290</pub-id><pub-id pub-id-type="pmcid">PMC3257652</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="fsb270826-cit-0021">
+<string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Waters</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Kundu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Lin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Lin‐Gibson</surname>
+</string-name>, “<article-title>Microstructure and Mechanical Properties of In Situ <italic toggle="yes">Streptococcus mutans</italic> Biofilms</article-title>,” <source>ACS Applied Materials &amp; Interfaces</source>
+<volume>6</volume>, no. <issue>1</issue> (<year>2014</year>): <fpage>327</fpage>–<lpage>332</lpage>.<pub-id pub-id-type="pmid">24351115</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/am404344h</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="fsb270826-cit-0022">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Percie du Sert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Hurst</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ahluwalia</surname>
+</string-name>, et al., “<article-title>The ARRIVE Guidelines 2.0: Updated Guidelines for Reporting Animal Research</article-title>,” <source>PLoS Biology</source>
+<volume>18</volume>, no. <issue>7</issue> (<year>2020</year>): <elocation-id>e3000410</elocation-id>.<pub-id pub-id-type="pmid">32663219</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pbio.3000410</pub-id><pub-id pub-id-type="pmcid">PMC7360023</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="fsb270826-cit-0023">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Ema</surname>
+</string-name>, “<article-title>Directive 2010/63/EU of the European Parliament and of the Council of 22 September 2010 on the Protection of Animals Used for Scientific Purposes Text With EEA Relevance</article-title>,” <source>Official Journal of the European Union</source>
+<volume>53</volume> (<year>2010</year>): <fpage>33</fpage>–<lpage>79</lpage>.</mixed-citation></ref><ref id="fsb270826-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="fsb270826-cit-0024">
+<string-name name-style="western">
+<given-names>P. H.</given-names>
+<surname>Keyes</surname>
+</string-name>, “<article-title>Dental Caries in the Molar Teeth of Rats. II. A Method for Diagnosing and Scoring Several Types of Lesions Simultaneously</article-title>,” <source>Journal of Dental Research</source>
+<volume>37</volume>, no. <issue>6</issue> (<year>1958</year>): <fpage>1088</fpage>–<lpage>1099</lpage>.<pub-id pub-id-type="pmid">13611123</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/00220345580370060901</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="fsb270826-cit-0025">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Katoh</surname>
+</string-name> and <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Hashimoto</surname>
+</string-name>, “<article-title>Molecular Biology of Pyridine Nucleotide and Nicotine Biosynthesis</article-title>,” <source>Frontiers in Bioscience</source>
+<volume>9</volume> (<year>2004</year>): <fpage>1577</fpage>–<lpage>1586</lpage>.<pub-id pub-id-type="pmid">14977569</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.2741/1350</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="fsb270826-cit-0026">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Weekes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. D.</given-names>
+<surname>Miller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Krishna</surname>
+</string-name>, et al., “<article-title>Crystal Structure of a Transcription Regulator (TM1602) From <italic toggle="yes">Thermotoga maritima</italic> at 2.3 Å Resolution</article-title>,” <source>Proteins</source>
+<volume>67</volume>, no. <issue>1</issue> (<year>2007</year>): <fpage>247</fpage>–<lpage>252</lpage>.<pub-id pub-id-type="pmid">17256761</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/prot.21221</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="fsb270826-cit-0027">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Qin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y. F.</given-names>
+<surname>Yao</surname>
+</string-name>, “<article-title>Protein Acetylation Is Involved in <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Salmonella enterica</italic>
+</styled-content> Serovar Typhimurium Virulence</article-title>,” <source>Journal of Infectious Diseases</source>
+<volume>213</volume>, no. <issue>11</issue> (<year>2016</year>): <fpage>1836</fpage>–<lpage>1845</lpage>.<pub-id pub-id-type="pmid">26810370</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/infdis/jiw028</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="fsb270826-cit-0028">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Qin</surname>
+</string-name>, et al., “<article-title>Acetylation Regulating Protein Stability and DNA‐Binding Ability of Hild, Thus Modulating <italic toggle="yes">Salmonella typhimurium</italic> Virulence</article-title>,” <source>Journal of Infectious Diseases</source>
+<volume>216</volume>, no. <issue>8</issue> (<year>2017</year>): <fpage>1018</fpage>–<lpage>1026</lpage>.<pub-id pub-id-type="pmid">28329249</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/infdis/jix102</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="fsb270826-cit-0029">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Laszkowska</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. G.</given-names>
+<surname>Roeder</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Gu</surname>
+</string-name>, “<article-title>Acetylation of p53 Augments Its Site‐Specific DNA Binding Both In Vitro and In Vivo</article-title>,” <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<volume>101</volume>, no. <issue>8</issue> (<year>2004</year>): <fpage>2259</fpage>–<lpage>2264</lpage>.<pub-id pub-id-type="pmid">14982997</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0308762101</pub-id><pub-id pub-id-type="pmcid">PMC356938</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="fsb270826-cit-0030">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Marmorstein</surname>
+</string-name>, “<article-title>Structure and Chemistry of the sir2 Family of NAD<sup>+</sup>‐Dependent Histone/Protein Deacetylases</article-title>,” <source>Biochemical Society Transactions</source>
+<volume>32</volume>, no. <issue>Pt 6</issue> (<year>2004</year>): <fpage>904</fpage>–<lpage>909</lpage>.<pub-id pub-id-type="pmid">15506920</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1042/BST0320904</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="fsb270826-cit-0031">
+<string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Sun</surname>
+</string-name> and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Setlow</surname>
+</string-name>, “<article-title>Cloning, Nucleotide Sequence, and Regulation of the <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Bacillus subtilis</italic>
+</styled-content> NadB Gene and a nifS‐Like Gene, Both of Which Are Essential for NAD Biosynthesis</article-title>,” <source>Journal of Bacteriology</source>
+<volume>175</volume>, no. <issue>5</issue> (<year>1993</year>): <fpage>1423</fpage>–<lpage>1432</lpage>.<pub-id pub-id-type="pmid">8444804</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/jb.175.5.1423-1432.1993</pub-id><pub-id pub-id-type="pmcid">PMC193229</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="fsb270826-cit-0032">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Anantharaman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. V.</given-names>
+<surname>Koonin</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Aravind</surname>
+</string-name>, “<article-title>Regulatory Potential, Phyletic Distribution and Evolution of Ancient, Intracellular Small‐Molecule‐Binding Domains</article-title>,” <source>Journal of Molecular Biology</source>
+<volume>307</volume>, no. <issue>5</issue> (<year>2001</year>): <fpage>1271</fpage>–<lpage>1292</lpage>.<pub-id pub-id-type="pmid">11292341</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/jmbi.2001.4508</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="fsb270826-cit-0033">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Castano‐Cerezo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Bernal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Post</surname>
+</string-name>, et al., “<article-title>Protein Acetylation Affects Acetate Metabolism, Motility and Acid Stress Response in <italic toggle="yes">Escherichia coli</italic>
+</article-title>,” <source>Molecular Systems Biology</source>
+<volume>10</volume>, no. <issue>11</issue> (<year>2014</year>): <elocation-id>762</elocation-id>.<pub-id pub-id-type="pmid">25518064</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.15252/msb.20145227</pub-id><pub-id pub-id-type="pmcid">PMC4299603</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="fsb270826-cit-0034">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Gu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Y.</given-names>
+<surname>Chen</surname>
+</string-name>, et al., “<article-title>Cobb Regulates <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Escherichia coli</italic>
+</styled-content> Chemotaxis by Deacetylating the Response Regulator CheY</article-title>,” <source>Molecular Microbiology</source>
+<volume>76</volume>, no. <issue>5</issue> (<year>2010</year>): <fpage>1162</fpage>–<lpage>1174</lpage>.<pub-id pub-id-type="pmid">20345663</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2958.2010.07125.x</pub-id><pub-id pub-id-type="pmcid">PMC2883070</pub-id></mixed-citation></ref><ref id="fsb270826-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="fsb270826-cit-0035">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Marx</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Sang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Qin</surname>
+</string-name>, et al., “<article-title>Environmental Stress Perception Activates Structural Remodeling of Extant <styled-content style="fixed-case" toggle="no">
+<italic toggle="no">Streptococcus mutans</italic>
+</styled-content> Biofilms</article-title>,” <source>npj Biofilms and Microbiomes</source>
+<volume>6</volume>, no. <issue>1</issue> (<year>2020</year>): <fpage>17</fpage>.<pub-id pub-id-type="pmid">32221309</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41522-020-0128-z</pub-id><pub-id pub-id-type="pmcid">PMC7101444</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

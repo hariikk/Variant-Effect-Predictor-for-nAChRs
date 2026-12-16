@@ -1,0 +1,1463 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Chemistry</journal-id><journal-id journal-id-type="iso-abbrev">Chemistry</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9513783</journal-id><journal-id journal-id-type="publisher-id">CHEM</journal-id><journal-title-group><journal-title>Chemistry (Weinheim an Der Bergstrasse, Germany)</journal-title></journal-title-group><issn pub-type="ppub">0947-6539</issn><issn pub-type="epub">1521-3765</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8048976</article-id><article-id pub-id-type="pmcid-ver">PMC8048976.1</article-id><article-id pub-id-type="pmcaid">8048976</article-id><article-id pub-id-type="pmcaiid">8048976</article-id><article-id pub-id-type="pmid">33496998</article-id><article-id pub-id-type="doi">10.1002/chem.202005134</article-id><article-id pub-id-type="publisher-id">CHEM202005134</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Full Paper</subject></subj-group><subj-group subj-group-type="heading"><subject>Full Papers</subject><subj-group subj-group-type="heading"><subject>Fluorescent Dyes</subject></subj-group></subj-group></article-categories><title-group><article-title>Rhodamines with a Chloronicotinic Acid Fragment for Live Cell Superresolution STED Microscopy<xref ref-type="fn" rid="chem202005134-note-1001">**</xref>
+</article-title></title-group><contrib-group><contrib id="chem202005134-cr-0001" contrib-type="author"><name name-style="western"><surname>Grimm</surname><given-names initials="F">Florian</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-6157-1734</contrib-id><xref ref-type="aff" rid="chem202005134-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="chem202005134-cr-0002" contrib-type="author"><name name-style="western"><surname>Rehman</surname><given-names initials="J">Jasmin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-7619-4006</contrib-id><xref ref-type="aff" rid="chem202005134-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="chem202005134-cr-0003" contrib-type="author"><name name-style="western"><surname>Stoldt</surname><given-names initials="S">Stefan</given-names><prefix>Dr.</prefix></name><xref ref-type="aff" rid="chem202005134-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="chem202005134-cr-0004" contrib-type="author"><name name-style="western"><surname>Khan</surname><given-names initials="TA">Taukeer A.</given-names><prefix>Dr.</prefix></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-5483-5837</contrib-id><xref ref-type="aff" rid="chem202005134-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="chem202005134-cr-0005" contrib-type="author"><name name-style="western"><surname>Schlötel</surname><given-names initials="JG">Jan Gero</given-names><prefix>Dr.</prefix></name><xref ref-type="aff" rid="chem202005134-aff-0003">
+<sup>3</sup>
+</xref></contrib><contrib id="chem202005134-cr-0006" contrib-type="author"><name name-style="western"><surname>Nizamov</surname><given-names initials="S">Shamil</given-names><prefix>Dr.</prefix></name><xref ref-type="aff" rid="chem202005134-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="chem202005134-cr-0007" contrib-type="author"><name name-style="western"><surname>John</surname><given-names initials="M">Michael</given-names><prefix>Dr.</prefix></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-5786-9028</contrib-id><xref ref-type="aff" rid="chem202005134-aff-0004">
+<sup>4</sup>
+</xref></contrib><contrib id="chem202005134-cr-0008" contrib-type="author" corresp="yes"><name name-style="western"><surname>Belov</surname><given-names initials="VN">Vladimir N.</given-names><prefix>Dr.</prefix></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-7741-4653</contrib-id><xref ref-type="aff" rid="chem202005134-aff-0002">
+<sup>2</sup>
+</xref><address><email>vbelov@gwdg.de</email></address></contrib><contrib id="chem202005134-cr-0009" contrib-type="author"><name name-style="western"><surname>Hell</surname><given-names initials="SW">Stefan W.</given-names><prefix>Prof. Dr.</prefix></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-9638-5077</contrib-id><xref ref-type="aff" rid="chem202005134-aff-0002">
+<sup>2</sup>
+</xref></contrib></contrib-group><aff id="chem202005134-aff-0001">
+<label><sup>1</sup></label>
+<institution>Abberior GmbH</institution>
+<named-content content-type="street">Hans Adolf Krebs Weg 1</named-content>
+<postal-code>37077</postal-code>
+<city>Göttingen</city>
+<country country="DE">Germany</country>
+</aff><aff id="chem202005134-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Department of Nanobiophotonics</named-content>
+<institution>Max Planck Institute for Biophysical Chemistry (MPIBPC)</institution>
+<named-content content-type="street">Am Fassberg 11</named-content>
+<postal-code>37077</postal-code>
+<city>Göttingen</city>
+<country country="DE">Germany</country>
+</aff><aff id="chem202005134-aff-0003">
+<label><sup>3</sup></label>
+<institution>Abberior-Instruments GmbH</institution>
+<named-content content-type="street">Hans Adolf Krebs Weg 1</named-content>
+<postal-code>37077</postal-code>
+<city>Göttingen</city>
+<country country="DE">Germany</country>
+</aff><aff id="chem202005134-aff-0004">
+<label><sup>4</sup></label>
+<named-content content-type="organisation-division">Institute of Organic and Biomolecular Chemistry</named-content>
+<institution>Georg-August University</institution>
+<named-content content-type="street">Tammannstr. 2</named-content>
+<postal-code>37077</postal-code>
+<city>Göttingen</city>
+<country country="DE">Germany</country>
+</aff><pub-date pub-type="epub"><day>05</day><month>3</month><year>2021</year></pub-date><pub-date pub-type="ppub"><day>01</day><month>4</month><year>2021</year></pub-date><volume>27</volume><issue>19</issue><issue-id pub-id-type="pmc-issue-id">379788</issue-id><issue-id pub-id-type="doi">10.1002/chem.v27.19</issue-id><fpage>6070</fpage><lpage>6076</lpage><history><date date-type="received"><day>27</day><month>11</month><year>2020</year></date></history><pub-history><event event-type="pmc-release"><date><day>15</day><month>04</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>20</day><month>04</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2023-11-10 11:25:09.957"><day>10</day><month>11</month><year>2023</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2021 The Authors. Chemistry - A European Journal published by Wiley-VCH GmbH</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="CHEM-27-6070.pdf" /><self-uri content-type="pdf" ns1:href="file:CHEM-27-6070.pdf" /><abstract><title>Abstract</title><p>Formylation of 2,6‐dichloro‐5‐<italic toggle="yes">R</italic>‐nicotinic acids at C‐4 followed by condensation with 3‐hydroxy‐<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>‐dimethylaniline gave analogs of the popular TAMRA fluorescent dye with a 2,6‐dichloro‐5‐R‐nicotinic acid residues (R=H, F). The following reaction with thioglycolic acid is selective, involves only one chlorine atom at the carbon between pyridine nitrogen and the carboxylic acid group and affords new rhodamine dyes absorbing at 564/ 573 nm and emitting at 584/ 597 nm (R=H/ F, in aq. PBS). Conjugates of the dyes with “small molecules” provided specific labeling (covalent and non‐covalent) of organelles as well as of components of the cytoskeleton in living cells and were combined with fluorescent probes prepared from <italic toggle="yes">610CP</italic> and <italic toggle="yes">SiR</italic> dyes and applied in two‐color STED microscopy with a 775 nm STED laser.</p></abstract><abstract abstract-type="graphical"><p>
+<bold>Tetramethyl Rhodamine (TMR) is out of fashion?</bold> Fluorescent TMR‐clones containing a 6‐chloronicotinic acid residue were synthesized, attached to ligands and applied for selective and vital labelling of intracellular targets. Superresolution STED microscopy in one‐ and two‐colors demonstrated high optical resolution and target specificity of the good old TMR scaffold.<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="CHEM-27-6070-g005.jpg" /></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="chem202005134-kwd-0001">dyes/pigments</kwd><kwd id="chem202005134-kwd-0002">fluorescence</kwd><kwd id="chem202005134-kwd-0003">fluorescent probes</kwd><kwd id="chem202005134-kwd-0004">scanning probe microscopy</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Bundesministerium für Bildung und Forschung </institution><institution-id institution-id-type="open-funder-registry">10.13039/501100002347</institution-id></institution-wrap></funding-source><award-id>13N14120</award-id><award-id>13N14122</award-id></award-group></funding-group><counts><fig-count count="9" /><table-count count="1" /><ref-count count="56" /><page-count count="7" /><word-count count="0" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>April 1, 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.0.2 mode:remove_FC converted:15.04.2021</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="self-citation" id="chem202005134-self">F. Grimm, J. Rehman, S. Stoldt, T. A. Khan, J. G. Schlötel, S. Nizamov, M. John, V. N. Belov, S. W. Hell, <italic toggle="yes">Chem. Eur. J.</italic>
+<bold>2021</bold>, <italic toggle="yes">27</italic>, 6070.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/chem.202005134</pub-id><pub-id pub-id-type="pmcid">PMC8048976</pub-id><pub-id pub-id-type="pmid">33496998</pub-id></mixed-citation>
+</p><fn-group id="chem202005134-ntgp-0003"><fn id="chem202005134-note-1001"><label>**</label><p>STED: stimulated emission depletion</p></fn></fn-group></notes></front><body><sec id="chem202005134-sec-0001"><title>Introduction</title><p>A high demand on bright, photostable and selective fluorescent markers for optical microscopy of living matter stimulated progress in the design, synthesis and screening of the new cell permeable fluorophores.<xref rid="chem202005134-bib-0001" ref-type="ref">
+<sup>[1]</sup>
+</xref> The core structures are compact,<xref rid="chem202005134-bib-0002" ref-type="ref">
+<sup>[2]</sup>
+</xref> and the whole dye molecules have reactive centers and, in some cases, additional solubilizing groups.<xref rid="chem202005134-bib-0006" ref-type="ref">
+<sup>[3]</sup>
+</xref> These features and the absence of a net electrical charge, are essential for target‐specific probes<sup>4</sup> including fluoresceins,<xref rid="chem202005134-bib-0008" ref-type="ref">
+<sup>[5]</sup>
+</xref> rhodamines,<xref rid="chem202005134-bib-0011" ref-type="ref">
+<sup>[6]</sup>
+</xref> their carbon,[<xref rid="chem202005134-bib-0013" ref-type="ref">
+<sup>6b</sup>
+</xref>, <xref rid="chem202005134-bib-0014" ref-type="ref">
+<sup>6c</sup>
+</xref>, <xref rid="chem202005134-bib-0015" ref-type="ref">
+<sup>6d</sup>
+</xref>, <xref rid="chem202005134-bib-0017" ref-type="ref">
+<sup>6f</sup>
+</xref>] silicon<xref rid="chem202005134-bib-0018" ref-type="ref">
+<sup>[7]</sup>
+</xref> and germanium analogs, as well as related structures.<xref rid="chem202005134-bib-0032" ref-type="ref">
+<sup>[8]</sup>
+</xref> The design of the probes is focused not only on fluorescent dyes, but also includes the proper choice of linkers and ligands (small molecules) for binding (covalent or non‐covalent) with biological targets. The dye‐ligand conjugates were applied for selective in vivo labeling of proteins and cell organelles in neurons, human fibroblasts, U2OS, COS‐7 and HeLa cells using confocal and super resolution microscopy.[<xref rid="chem202005134-bib-0006" ref-type="ref">
+<sup>3</sup>
+</xref>, <xref rid="chem202005134-bib-0011" ref-type="ref">
+<sup>6</sup>
+</xref>, <xref rid="chem202005134-bib-0023" ref-type="ref">
+<sup>7e</sup>
+</xref>, <xref rid="chem202005134-bib-0024" ref-type="ref">
+<sup>7f</sup>
+</xref>, <xref rid="chem202005134-bib-0025" ref-type="ref">
+<sup>7g</sup>
+</xref>, <xref rid="chem202005134-bib-0034" ref-type="ref">
+<sup>8b</sup>
+</xref>, <xref rid="chem202005134-bib-0036" ref-type="ref">
+<sup>9</sup>
+</xref>]</p><p>The structures of “live dyes” are based on a xanthene (pyronine) fluorophore and resemble “good old” 5′(6′)‐carboxy‐<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N′,N′</italic>‐tetramethylrhodamine<xref rid="chem202005134-bib-0040" ref-type="ref">
+<sup>[10]</sup>
+</xref> (X=O, R=OH). The <italic toggle="yes">meso</italic> carbon atom of a positively charged fluorophore can react with a carboxyl group in the <italic toggle="yes">ortho</italic>‐position of the pendant phenyl ring (C‐3′). This leads to the equilibrium between the zwitterionic (fluorescent) and spirolactone (non‐fluorescent) forms (Scheme <xref rid="chem202005134-fig-5001" ref-type="fig">1</xref>). Tetramethylrhodamine (TMR) represents a very simple and attractive scaffold for construction of the new dyes. An additional carboxyl group attached to C‐5′ or C‐6′ is used for bioconjugation. Thus, 2′,5′‐ or 2′,6′‐dicarboxyphenyl group (Scheme <xref rid="chem202005134-fig-5001" ref-type="fig">1</xref>) remained the most conservative structural element in all successful membrane‐permeant dyes and was not varied until very recently.[<xref rid="chem202005134-bib-0032" ref-type="ref">
+<sup>8</sup>
+</xref>, <xref rid="chem202005134-bib-0041" ref-type="ref">
+<sup>11</sup>
+</xref>] Incorporation of 2,6‐dichloronicotinic residue into the TMR structure represented a very simple and attractive option to prepare analogs <bold>4</bold>‐TAMRA dye (Scheme <xref rid="chem202005134-fig-5002" ref-type="fig">2</xref>) which was reported very recently and demonstrated excellent performance in fluorescent probes.<xref rid="chem202005134-bib-0043" ref-type="ref">
+<sup>[11b]</sup>
+</xref> Due to the presence of the (reactive) halogen atoms in the precursor compounds <bold>4</bold>‐R (Scheme <xref rid="chem202005134-fig-5002" ref-type="fig">2</xref>) we expected easy functionalization, the red shifted emission and increased <italic toggle="yes">D</italic>
+<sub>0.5</sub> values (see discussion below). These were the main reasons why we embarked on the synthesis and characterization of the new dyes <bold>5</bold>‐R (R=H, F; Scheme <xref rid="chem202005134-fig-5002" ref-type="fig">2</xref>) and fluorescent probes derived from them.</p><fig fig-type="Scheme" xml:lang="en" id="chem202005134-fig-5001" orientation="portrait" position="float"><label>Scheme 1</label><caption><p>Membrane‐permeant fluorophores in equilibrium between non‐fluorescent and fluorescent forms. For structures of <italic toggle="yes">565pR</italic>, linkers and ligands, see Scheme <xref rid="chem202005134-fig-5002" ref-type="fig">2</xref> and Figure <xref rid="chem202005134-fig-0003" ref-type="fig">3</xref>.</p></caption><graphic id="jats-graphic-3" position="float" orientation="portrait" ns1:href="CHEM-27-6070-g009.jpg" /></fig><fig fig-type="Scheme" xml:lang="en" id="chem202005134-fig-5002" orientation="portrait" position="float"><label>Scheme 2</label><caption><p>Synthesis of chloropyridine‐containing rhodamine dyes <bold>5</bold>‐R as analogs of <bold>4</bold>‐TAMRA (with the uniform numeration of the carbon atoms). Reagents and conditions: i) LDA, THF, −78 °C, 1 h; then DMF, −78 °C to RT, 1 h; ii) 1,2‐dichlorbenzene, 120 °C, 3 h; iii) HSCO<sub>2</sub>H, Et<sub>3</sub>N, DMF, RT, 1 h.</p></caption><graphic id="jats-graphic-5" position="float" orientation="portrait" ns1:href="CHEM-27-6070-g007.jpg" /></fig></sec><sec id="chem202005134-sec-0002"><title>Results and Discussion</title><sec id="chem202005134-sec-0003"><title>Synthesis (Scheme <xref rid="chem202005134-fig-5002" ref-type="fig">2</xref>) and photophysical properties of the new dyes</title><p>The commercial availability of 2,6‐dichloro‐5‐<italic toggle="yes">R</italic>‐nicotinic acids (<bold>1</bold>‐R) allows to replace the benzoic acid residue in the classical TMR molecule by 2,6‐dichloro‐5‐R‐pyridine fragments (R=H, F) and synthesize compounds <bold>4</bold>‐R. The reactivity of thiols in nucleophilic substitution of the activated chlorine atoms in pyridines indicated the possibility to prepare 2‐chloropyridine‐containing rhodamine dyes <bold>5</bold>‐R (R=H, F). Acids <bold>1</bold>‐R were lithiated (at O and C‐4 atoms) with an excess of lithium diisopropylamide (THF, −78 °C) and then transformed into aldehydes <bold>2</bold>‐R (existing in a cyclic form; see Supporting Information for details). Heating of compounds <bold>2</bold>‐R (R=H, F) with 3‐(<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>‐dimethylamino)phenol (<bold>3</bold>) was performed in the presence of air oxygen, in order to provide oxidation of the intermediate leuco‐forms (the structures not shown) to dyes <bold>4‐</bold>R. We tried various solvents (propionic acid, toluene, trifluoroethanol; with and without acidic catalysts), but only in dichlorobenzene rhodamines <bold>4</bold>‐R were formed in moderate yield. Careful addition of thioglycolic acid to the solutions of compounds <bold>4</bold>‐R in DMF at room temperature resulted in selective substitution of the chlorine between the carboxylic acid group and the nitrogen atom<xref rid="chem202005134-bib-0044" ref-type="ref">
+<sup>[12]</sup>
+</xref> and resulted in the new fluorescent dyes <bold>5</bold>‐R bearing a short linker and the second carboxylate. The NMR spectra of rhodamines <bold>4</bold>‐R and <bold>5</bold>‐R displayed broad signals at +25 °C; probably due to protonation of the pyridine nitrogen. At elevated temperatures (75 °C) the spectra could be interpreted, and the signals assigned. For compound <bold>5</bold>‐H, the position of the carboxymethylthio group is supported by the absence of the NOE between the CH<sub>2</sub>S protons and any other protons in the molecule. For compound <bold>5</bold>‐F, the position of the carboxymethylthio group is supported by the absence of the NOE between the CH<sub>2</sub>S group and the aromatic protons attached to C‐4 and C‐5 of the xanthen moiety. For compound <bold>5</bold>‐F, the position of the carboxymethylthio group is additionally supported by the relatively small high‐field shift of <sup>19</sup>F signal: −129 ppm in <bold>4</bold>‐F and −125 ppm in <bold>5</bold>‐F (+4 ppm). If the carboxymethylthio group were attached to C‐6′, we would expect much stronger high‐field shift of 27–31 ppm.<xref rid="chem202005134-bib-0045" ref-type="ref">
+<sup>[13]</sup>
+</xref> Having dyes <bold>5</bold>‐R at hand we studied their photophysical properties (Table <xref rid="chem202005134-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="chem202005134-fig-0001" ref-type="fig">1</xref> and S2) prepared conjugates with small molecules (Figure <xref rid="chem202005134-fig-0003" ref-type="fig">3</xref>) and tested them as fluorescent probes for imaging of various organelles in fixed and living cells (Figures <xref rid="chem202005134-fig-0002" ref-type="fig">2</xref>, <xref rid="chem202005134-fig-0004" ref-type="fig">4</xref>, <xref rid="chem202005134-fig-0005" ref-type="fig">5</xref> and Supporting Information). As a reference, we chose the structurally and spectrally similar dye <bold>4</bold>‐TAMRA (Scheme <xref rid="chem202005134-fig-5002" ref-type="fig">2</xref>) which performed exceptionally well in STED microscopy.<xref rid="chem202005134-bib-0043" ref-type="ref">
+<sup>[11b]</sup>
+</xref> As a supplementary dye we used carbopyronine <italic toggle="yes">610CP‐6′‐CO<sub>2</sub>H</italic>
+<sup>6c</sup> (<bold>8</bold>) whose versatility in bioconjugates[<xref rid="chem202005134-bib-0013" ref-type="ref">
+<sup>6b</sup>
+</xref>, <xref rid="chem202005134-bib-0015" ref-type="ref">
+<sup>6d</sup>
+</xref>, <xref rid="chem202005134-bib-0039" ref-type="ref">
+<sup>9c</sup>
+</xref>] and spectral properties allowed to combine it with <bold>4</bold>‐TAMRA<sup>[11b[</sup> and dyes <bold>5</bold>‐R in labelling and superresolution STED microscopy. The wide applicability of <italic toggle="yes">610CP</italic> prompted to optimize the synthesis of this dye. Inspired by the published transformations,<sup>[11b[</sup> we proved that bis‐triflate <bold>6</bold> can be used as a universal precursor to carbopyronine dyes with 6′‐COOH group, including <italic toggle="yes">580CP and 610CP</italic> (see Scheme <xref rid="chem202005134-fig-5002" ref-type="fig">2</xref> and Supporting Information).
+</p><table-wrap id="chem202005134-tbl-0001" xml:lang="en" content-type="Table" orientation="portrait" position="float"><label>Table 1</label><caption><p>Photophysical properties of dyes measured in aqueous PBS at pH 7.5</p></caption><table frame="hsides" rules="groups"><col span="1" /><col span="1" /><col span="1" /><col span="1" /><col span="1" /><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th valign="top" rowspan="1" colspan="1">
+<p>Dye</p>
+</th><th valign="top" rowspan="1" colspan="1">
+<p>Absorption</p>
+<p>
+<italic toggle="yes">λ<sub>max</sub></italic> [nm]</p>
+<p>(<italic toggle="yes">ϵ</italic>, [M<sup>−1</sup>  cm<sup>−1</sup>])<sup>[a]</sup>
+</p>
+</th><th valign="top" rowspan="1" colspan="1">
+<p>Emission</p>
+<p>
+<italic toggle="yes">λ<sub>max</sub></italic> [nm]</p>
+<p>(<italic toggle="yes">Φ<sub>fl</sub></italic>)<sup>[b]</sup>
+</p>
+</th><th valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">D</italic>
+<sub>0.5</sub>
+<sup>[c]</sup>
+</p>
+</th><th valign="top" rowspan="1" colspan="1">
+<p>Lifetime<sup>[d]</sup>
+</p>
+<p>[ns]</p>
+</th></tr></thead><tbody><tr><td valign="top" rowspan="1" colspan="1">
+<p>
+<bold>5</bold>‐H (<italic toggle="yes">565pR</italic>)</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>564 (90 000)</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>589 (0.31)</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>24</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>2.2</p>
+</td></tr><tr><td valign="top" rowspan="1" colspan="1">
+<p>
+<bold>5</bold>‐F</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>double: 529/</p>
+<p>573 (57 000)</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>597 (0.29)</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>15</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>2.0</p>
+</td></tr><tr><td valign="top" rowspan="1" colspan="1">
+<p>
+<bold>4</bold>‐TAMRA<sup>[e]</sup>
+</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>551 (78 000)</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>573 (0.41)</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>14</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>2.0</p>
+</td></tr><tr><td valign="top" rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">610CP‐6'‐COOH</italic>
+<sup>[f]</sup>
+</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>609 (100 000)</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>634 (0.59)</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>36</p>
+</td><td valign="top" rowspan="1" colspan="1">
+<p>3.1</p>
+</td></tr></tbody></table><table-wrap-foot><fn id="chem202005134-tnote-0001"><p>[a] <italic toggle="yes">ϵ</italic>—extinction coefficient. [b] <italic toggle="yes">Φ</italic>
+<sub>fl</sub>—fluorescence quantum yield (absolute value). [c] Dielectrical constant of dioxane (<italic toggle="yes">D</italic>=2)—water (<italic toggle="yes">D</italic>=80) mixture, in which the fluorescent form (Scheme <xref rid="chem202005134-fig-5001" ref-type="fig">1</xref>) is present to 50 % of its maximal possible concentration (in pure water). [d] Lifetime of the excited state. [e] Scheme <xref rid="chem202005134-fig-5002" ref-type="fig">2</xref>; data from ref. <xref rid="chem202005134-bib-0043" ref-type="ref">[11b]</xref>. [f] Figure <xref rid="chem202005134-fig-0003" ref-type="fig">3</xref>; data from ref. <xref rid="chem202005134-bib-0014" ref-type="ref">[6c]</xref>.</p></fn></table-wrap-foot><permissions><copyright-holder>Wiley‐VCH GmbH</copyright-holder></permissions></table-wrap><fig fig-type="Figure" xml:lang="en" id="chem202005134-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>a) Normalized absorption (solid line) and emission (dashed line) spectra of pyridine‐containing rhodamine <bold>5</bold>‐H (<italic toggle="yes">565pR</italic>) in PBS at pH 7.5. Green bar shows excitation at 561 nm and red bar represent 775 nm STED laser. b) Normalized absorption (A/A<sub>max</sub>) at <italic toggle="yes">λ</italic>
+<sub>max</sub> of <bold>5</bold>‐H (<italic toggle="yes">565pR</italic>) plotted vs. dielectric constant (<italic toggle="yes">D</italic>) of dioxane‐water mixtures. <italic toggle="yes">D</italic>
+<sub>0.5</sub> values (Table <xref rid="chem202005134-tbl-0001" ref-type="table">1</xref>) correspond to the intersection of interpolated graphs with A/A<sub>max</sub>=0.5 line.</p></caption><graphic id="jats-graphic-7" position="float" orientation="portrait" ns1:href="CHEM-27-6070-g008.jpg" /></fig><fig fig-type="Figure" xml:lang="en" id="chem202005134-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>Confocal and STED microscopy (indirect immunofluorescence) of a nuclear pore complex (NPC) protein NUP98 in fixed Vero cell labeled with dye <bold>5</bold>‐H (565pR): a) STED and confocal (upper left corner) images of NPC with a confocal overview of the whole nucleus (upper right corner), scale bar 1 μm; b) example of an line profile of one NPC under confocal (black line) and STED (red line) conditions; the Gaussian fits gave full‐width‐at‐half‐maximum (FWHM) of 220 nm for confocal and 86 nm for STED image; c) distribution of FWHM values (N=309) under STED conditions. Confocal and STED images were acquired using a pulsed 561 nm excitation laser (average power at focal plane: 2.8 μW, 40 MHz). For STED images a pulsed 775 nm STED laser (average power at focal plane: 60 mW, 40 MHz; pulse length: 1.1 ns).</p></caption><graphic id="jats-graphic-9" position="float" orientation="portrait" ns1:href="CHEM-27-6070-g006.jpg" /></fig><fig fig-type="Figure" xml:lang="en" id="chem202005134-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>Chemical structures of fluorescent probes based on dye <bold>5</bold>‐H (<bold>5</bold>‐F for actin) connected via amide bounds and linkers with ligands (recognition units) for tubulin (cabazitaxel), lysomes (pepstatin A), mitochondria [(4‐carboxybutyl)triphenylphosphonium] and HaloTag fusion protein (HaloTag amine O2). The values of the fluorescence quantum yields (in aq. PBS) are given. Blue: structure of <italic toggle="yes">610CP‐6′‐COOH</italic> (carbopyronine) dye incorporated into tubulin probe (see Figure S6) and used in two‐color STED imaging.</p></caption><graphic id="jats-graphic-11" position="float" orientation="portrait" ns1:href="CHEM-27-6070-g004.jpg" /></fig><fig fig-type="Figure" xml:lang="en" id="chem202005134-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p>Imaging of cellular structures and organelles in living cells stained with <italic toggle="yes">565pR</italic> probes (for structures, see Figure <xref rid="chem202005134-fig-0003" ref-type="fig">3</xref>): a) confocal image of mitochondria network in a living human fibroblast labeled with <italic toggle="yes">565pR</italic>‐Mito with a close‐up (white frame; scale bar 2 μm) of a selected region; scale bar: 10 μm; b) STED and confocal (upper left corner) microscopy images of tubulin network in a living U2OS cell stained with <italic toggle="yes">565pR</italic>‐Tubu; scale bar: 2 μm; c) two‐color image of lysosomes (confocal) stained with <italic toggle="yes">565pR</italic>‐Lyso (green) and tubulin network (STED) stained with <italic toggle="yes">610CP</italic>‐Tubu in a living human fibroblast; scale bar: 2 μm; d) two‐color STED and confocal (upper left corner) images of a monoclonal vimentin‐Halo expressing U2OS cell; vimentin and tubulin were stained with a <italic toggle="yes">565pR</italic>‐Halo (green) and <italic toggle="yes">610CP</italic>‐Tubu (magenta) probes, respectively; scale bar 2 μm. Confocal and STED images were recorded with Facility Line (a–c) or Expert Line microscopes (d) equipped with a pulsed 561 nm (for <italic toggle="yes">565pR</italic>‐probes) and 640 nm (for <italic toggle="yes">610CP</italic>‐Tubu) excitation lasers, respectively, and a pulsed 775 nm STED laser (repetition rate: 40 MHz; pulse duration: 1.1 ns). The color separation in c was enabled by <italic toggle="yes">rainbow detection</italic>.</p></caption><graphic id="jats-graphic-13" position="float" orientation="portrait" ns1:href="CHEM-27-6070-g002.jpg" /></fig><fig fig-type="Figure" xml:lang="en" id="chem202005134-fig-0005" orientation="portrait" position="float"><label>Figure 5</label><caption><p>Multicolor confocal volume‐image (<italic toggle="yes">z</italic>‐projection, 45 frames) of sperm bundles inside <italic toggle="yes">Drosophila melanogaster</italic> adult testis (<italic toggle="yes">ex vivo</italic>). a) DNA stained with Hoechst (“grey”), b) tubulin stained with <italic toggle="yes">565pR</italic>‐Tubu (“green”), c) actin cones stained with <italic toggle="yes">SiR</italic>‐Actin (“magenta”). d) Merge of three channels shown in a–c. Images were recorded with excitation lasers 405 nm, 561 nm and 640 nm (for Hoechst, <italic toggle="yes">565pR</italic> and <italic toggle="yes">SiR</italic> dyes, respectively) on a Facility Line microscope (Abberior Instruments GmbH) equipped with rainbow detection module. Scale bar 10 μm.</p></caption><graphic id="jats-graphic-15" position="float" orientation="portrait" ns1:href="CHEM-27-6070-g001.jpg" /></fig><p>The photophysical properties of these dyes (Table <xref rid="chem202005134-tbl-0001" ref-type="table">1</xref>) are given in aqueous buffer at pH 7.5; under conditions relevant to living cells. The main absorption and emission bands of dye <bold>5</bold>‐H (<italic toggle="yes">565pR</italic>) are shown in Figure <xref rid="chem202005134-fig-0001" ref-type="fig">1</xref>. Small bathochromic and bathofluoric shifts (13 nm and 16 nm) observed for <italic toggle="yes">565pR</italic> in comparison with 4‐TAMRA are explained by the presence of the electron‐acceptor pyridine ring with the chlorine substituent. Further red shifts were observed for compound <bold>5</bold>‐F (Figure S2), and are explained by the presence of the fluorine atom.<xref rid="chem202005134-bib-0048" ref-type="ref">
+<sup>[14]</sup>
+</xref> All dyes in Table <xref rid="chem202005134-tbl-0001" ref-type="table">1</xref> (except <bold>5</bold>‐F) feature very similar band shapes and Stokes shifts of 20–30 nm.</p><p>Dye <bold>5</bold>‐F has an absorption band in aqueous PBS with two maxima at 529 and 573 nm, so that the extinction coefficient measured at the maximum is lower, but the oscillator strength (proportional to the band area) is roughly the same, as for compound <bold>5</bold>‐H. Importantly, the emission bands of the new dyes <bold>5</bold>‐R extend to the far‐red region, and STED superresolution microscopy is possible with the most widely used 775 nm laser (see below).</p><p>The presence of organic solvents shifts the absorption and emission spectra of compounds <bold>5</bold>‐R to the blue spectral region, but only slightly. For example, in methanol and aqueous acetonitrile the absorption/ emission maxima of <bold>5</bold>‐H are found at 556/ 580 and 559/ 586 nm, respectively; the <italic toggle="yes">ϵ</italic>‐values are lower than in aqueous solutions (70 000 and 73 000 in methanol and aq. acetonitrile, respectively). For compound <bold>5</bold>‐F, the absorption/ emission maxima in methanol are found at 569 nm and 591 nm, respectively, while the extinction coefficient (75 000 <sc>m</sc>
+<sup>−1</sup> cm<sup>−1</sup>; one band with a shoulder typical for xanthene dyes) is higher than the value measured in aqueous PBS solution (see Table <xref rid="chem202005134-tbl-0001" ref-type="table">1</xref>). Lower extinction coefficients in organic solvents are due to the presence of the colorless and non‐emissive “closed” forms in the equilibrium with the “open”, zwitterionic, colored and fluorescent isomers (Scheme <xref rid="chem202005134-fig-5001" ref-type="fig">1</xref>). As a measure of the equilibrium between “open” and “closed” forms (Scheme <xref rid="chem202005134-fig-5001" ref-type="fig">1</xref>), we use the parameter <italic toggle="yes">D</italic>
+<sub>0.5</sub>: the dielectric constant of the dioxane‐water mixture at which the normalized absorption <italic toggle="yes">A/A</italic>
+<sub>max</sub> (or <italic toggle="yes">ϵ/ϵ</italic>
+<sub>max</sub>) of the dye is equal to 50 % of the maximal value observed within the entire dioxane‐water gradient.[<xref rid="chem202005134-bib-0006" ref-type="ref">
+<sup>3</sup>
+</xref>, <xref rid="chem202005134-bib-0013" ref-type="ref">
+<sup>6b</sup>
+</xref>, <xref rid="chem202005134-bib-0015" ref-type="ref">
+<sup>6d</sup>
+</xref>, <xref rid="chem202005134-bib-0016" ref-type="ref">
+<sup>6e</sup>
+</xref>, <xref rid="chem202005134-bib-0017" ref-type="ref">
+<sup>6f</sup>
+</xref>, <xref rid="chem202005134-bib-0039" ref-type="ref">
+<sup>9c</sup>
+</xref>, <xref rid="chem202005134-bib-0043" ref-type="ref">
+<sup>11b</sup>
+</xref>] The absorption spectra in dioxane‐water solutions were recorded, with water content varying from 0 to 100 % and dielectric constant (<italic toggle="yes">D</italic>) changing from 2.0 to 80.4, respectively (Figure <xref rid="chem202005134-fig-0001" ref-type="fig">1</xref>). This series of spectra allow to evaluate the response of the dyes to the solvent polarity, calculate and directly compare the <italic toggle="yes">D</italic>
+<sub>0.5</sub> parameters of the dyes, even if their absorption and emission spectra are different. <bold>4</bold>‐TAMRA and compound <bold>5</bold>‐F (surprisingly!) have the lowest <italic toggle="yes">D</italic>
+<sub>0.5</sub> values (14–15).<xref rid="chem202005134-bib-0043" ref-type="ref">
+<sup>[11b]</sup>
+</xref> Introduction of the chlorosubstituted pyridine ring (an acceptor group) favors the closed‐ring lactone form (due to destabilization of the positive charge on the <italic toggle="yes">meso</italic> carbon atom opposite to oxygen: C‐1′) and increases <italic toggle="yes">D</italic>
+<sub>0.5</sub> value of <italic toggle="yes">565pR</italic> to 24 (Table <xref rid="chem202005134-tbl-0001" ref-type="table">1</xref>). It is not clear, why the presence of an additional electron‐acceptor (fluorine) in compound <bold>5</bold>‐F does not increase the <italic toggle="yes">D</italic>
+<sub>0.5</sub> value even further. The <italic toggle="yes">D</italic>
+<sub>0.5</sub> value of <italic toggle="yes">610CP</italic> is higher (36), because the &gt;C(CH<sub>3</sub>)<sub>2</sub> center disrupts the conjugation and does not stabilize the positive charge on a fluorophore so efficient, as the oxygen atom does. Notably, high <italic toggle="yes">D</italic>
+<sub>0.5</sub> values are required but not sufficient for fluorogenicity (fluorogenic response) of the dyes and their conjugates (increase in fluorescence intensity upon selective binding with the target). Thus, all non‐fluorogenic dyes (<bold>4</bold>‐TAMRA, <italic toggle="yes">565pR</italic>) have low values of <italic toggle="yes">D</italic>
+<sub>0.5</sub>, while higher values of <italic toggle="yes">D</italic>
+<sub>0.5</sub> (e.g., 64 for <italic toggle="yes">SiR</italic> as a bench‐mark dye[<xref rid="chem202005134-bib-0019" ref-type="ref">
+<sup>7a</sup>
+</xref>, <xref rid="chem202005134-bib-0020" ref-type="ref">
+<sup>7b</sup>
+</xref>, <xref rid="chem202005134-bib-0021" ref-type="ref">
+<sup>7c</sup>
+</xref>, <xref rid="chem202005134-bib-0022" ref-type="ref">
+<sup>7d</sup>
+</xref>, <xref rid="chem202005134-bib-0023" ref-type="ref">
+<sup>7e</sup>
+</xref>, <xref rid="chem202005134-bib-0024" ref-type="ref">
+<sup>7f</sup>
+</xref>, <xref rid="chem202005134-bib-0025" ref-type="ref">
+<sup>7g</sup>
+</xref>] or carbopyronines[<xref rid="chem202005134-bib-0013" ref-type="ref">
+<sup>6b</sup>
+</xref>, <xref rid="chem202005134-bib-0014" ref-type="ref">
+<sup>6c</sup>
+</xref>]) suggest that the dye and its conjugates may be fluorogenic. The relatively low <italic toggle="yes">D</italic>
+<sub>0.5</sub> values observed for the reported dyes are typical for all rhodamines without halogen atoms (F, Cl) in the <italic toggle="yes">N</italic>‐alkyl groups (2,2,2‐trifluorethyl) and/or xanthene fluorophore (C‐3, C‐6).[<xref rid="chem202005134-bib-0006" ref-type="ref">
+<sup>3</sup>
+</xref>, <xref rid="chem202005134-bib-0014" ref-type="ref">
+<sup>6c</sup>
+</xref>] This may be a limitation typical for rhodamines, if only fluorogenic probes are required (e.g., for “no wash” experiments). Thus, low <italic toggle="yes">D</italic>
+<sub>0.5</sub> values may help to exclude the dyes from screening and save work in their synthesis. However, if the fluorogenic effect is caused by the ligand (due to pi‐pi stacking of two aromatic systems),<xref rid="chem202005134-bib-0013" ref-type="ref">
+<sup>[6b]</sup>
+</xref> then the dyes with low <italic toggle="yes">D</italic>
+<sub>0.5</sub> values can be considered and screened.</p></sec><sec id="chem202005134-sec-0004"><title>Fluorescent conjugates and imaging performance of the dyes</title><p>Indirect immunofluorescence is a standard approach for evaluation of the imaging performance under confocal and STED conditions. The STED wavelengths in the near IR region −775 nm for Abberior Instruments and Leica Microsystems, 765 nm for PicoQuant—are present in all commercial STED microscopes, because in this spectral region the absorbance of cells and tissues is low. Therefore, as in the previous studies, most of red‐emitting dyes are designed for the use with 775 nm or 765 nm STED lasers. To prepare bioconjugates, compounds <bold>5</bold>‐H and <bold>5</bold>‐F (Scheme <xref rid="chem202005134-fig-5002" ref-type="fig">2</xref>) were converted into NHS esters (for experimental details, see Supporting Information) and conjugated with proteins or small molecules (ligands) (Figure <xref rid="chem202005134-fig-0003" ref-type="fig">3</xref>), as recognition units for subcellular structures in living specimen. The fluorescence quantum yields of compounds in Figure <xref rid="chem202005134-fig-0003" ref-type="fig">3</xref> were measured in aqueous PBS and varied in the range 28–34 % for all conjugates of <italic toggle="yes">565pR</italic> and was lower (4.6 %) for <italic toggle="yes"><bold>5</bold>‐F‐Actin</italic> probe (probably due to stronger aggregation of the fluorinated dye). The better performing dye <bold>5</bold>‐H (<italic toggle="yes">565pR</italic>) was conjugated to goat anti‐rabbit IgG secondary antibodies and tested in fixed cells for staining of nuclear porin 98 (NUP98) protein (Figure <xref rid="chem202005134-fig-0002" ref-type="fig">2</xref>). In a fluorescence microscope, the NUP98 protein stained with fluorescent dyes looks like bright dots of similar sizes. Under confocal and STED conditions <italic toggle="yes">565pR</italic> provided bright images with low background. The fluorescent images of 309 NUP98 complexes were analyzed, and the optical resolution assessed as full‐width‐at‐half‐maximum (FWHM) of the emission profiles of individual objects and gave an average value of 96 nm. For that we used a pulsed 775 nm STED laser with an average power of 60 mW, 40 MHz measured at the focal plane and a pulse length of 1.1 ns. Although, the dye <italic toggle="yes">565pR</italic> has a particularly weak absorbance at 775 nm (Figure <xref rid="chem202005134-fig-0001" ref-type="fig">1</xref>), a relatively strong improvement in optical resolution was observed.</p><p>The <italic toggle="yes">565pR</italic> dye conjugates (Figure <xref rid="chem202005134-fig-0003" ref-type="fig">3</xref>) were prepared and tested in living human fibroblast and U2OS cells (Figures 4–<xref rid="chem202005134-fig-0004" ref-type="fig">6</xref> and S3–S6).</p><p>We used microscopes manufactured by Abberior Instruments GmbH (Expert and Facility Line), in order to get confocal and STED images. The new model (Facility Line) has a pair of gradient‐coated light filters coupled with the so‐called “rainbow detection module”, in order to freely define the edges of the detection windows in the range between 400 and 800 nm. This feature enables more freedom in choosing fluorescent markers primarily according to their biolabeling performance, with fewer limitations due to spectral overlap and predefined detection intervals. All conjugates shown in Figure <xref rid="chem202005134-fig-0003" ref-type="fig">3</xref> gave specific and bright staining of mitochondria (<italic toggle="yes">565pR</italic>‐Mito), tubulin (<italic toggle="yes">565pR</italic>‐Tubu), lysosomes (<italic toggle="yes">565pR</italic>‐Lyso) and vimentin (<italic toggle="yes">565pR</italic>‐Halo). Most of the mitochondria‐selective fluorescent probes contain the positively charged and lipophilic triphenylphosphonium residue.<xref rid="chem202005134-bib-0049" ref-type="ref">
+<sup>[15]</sup>
+</xref> According to this principle, we used 5‐(triphenylphosphonium)pentanoic acid, linked it with <italic toggle="yes">565pR</italic> via 1,6‐diaminohexane spacer and thus prepared <italic toggle="yes">565pR</italic>‐Mito (Figure <xref rid="chem202005134-fig-0004" ref-type="fig">4 a</xref>). For staining of microtubules (Figure <xref rid="chem202005134-fig-0004" ref-type="fig">4 b</xref> and S3), we prepared a fluorescent conjugate of the anticancer drug cabazitaxel. Along with docetaxel and larotaxel, cabazitaxel binds (non‐covalently) to tubulin and facilitates microtubule formation. It was shown<xref rid="chem202005134-bib-0017" ref-type="ref">
+<sup>[6f]</sup>
+</xref> that cabazitaxel<xref rid="chem202005134-bib-0050" ref-type="ref">
+<sup>[16]</sup>
+</xref> often provides superior images than docetaxel which was used in most of the earlier studies. Then we tested the lysosome probe (<italic toggle="yes">565pR</italic>‐Lyso). Lysosomes are cell organelles containing hydrolytic enzymes which digest unwanted substances in the cytoplasm. As a ligand we used pepstatin A, which inhibits cathepsin D—a major lysosomal aspartic endopeptidase—and which has been previously incorporated into the fluorescent probes.[<xref rid="chem202005134-bib-0017" ref-type="ref">
+<sup>6f</sup>
+</xref>, <xref rid="chem202005134-bib-0024" ref-type="ref">
+<sup>7f</sup>
+</xref>, <xref rid="chem202005134-bib-0034" ref-type="ref">
+<sup>8b</sup>
+</xref>, <xref rid="chem202005134-bib-0053" ref-type="ref">
+<sup>17</sup>
+</xref>] We used 1,6‐diaminohexane as a linker binding the carboxyl groups of pepstatin A and <italic toggle="yes">565pR</italic> dye. For better visualization we co‐stained the microtubulin filaments with a probe containing dye <italic toggle="yes">610CP</italic> providing high specificity and fluorogenic behavior in many bioconjugates.[<xref rid="chem202005134-bib-0013" ref-type="ref">
+<sup>6b</sup>
+</xref>, <xref rid="chem202005134-bib-0014" ref-type="ref">
+<sup>6c</sup>
+</xref>, <xref rid="chem202005134-bib-0015" ref-type="ref">
+<sup>6d</sup>
+</xref>, <xref rid="chem202005134-bib-0017" ref-type="ref">
+<sup>6f</sup>
+</xref>, <xref rid="chem202005134-bib-0039" ref-type="ref">
+<sup>9c</sup>
+</xref>] Different excitation lasers and the optimized light distribution between two acquisition channels enabled very efficient color separation and negligible crosstalk, though the emission maxima of <italic toggle="yes">565pR</italic> and <italic toggle="yes">610CP</italic> were separated only by 40–45 nm and band shapes were very similar (for optical spectra and excitation wavelength, see Supporting Information). Since the dye <italic toggle="yes">610CP</italic> can be also exited with 561 nm laser light, we collected the emission of <italic toggle="yes">565pR</italic>‐Lyso in the range from 571 nm to 600 nm, cutting off the possible emission of <italic toggle="yes">610CP</italic>. The detection channel for the probe <italic toggle="yes">610CP</italic>‐Tubu was set from 650 nm to 725 nm. Therefore, the two channels in Figure <xref rid="chem202005134-fig-0004" ref-type="fig">4 c</xref> and S6 has been nicely separated using the rainbow detection giving the opportunity to see movement of the lysosomes along the microtubule filaments (Figure <xref rid="chem202005134-fig-0004" ref-type="fig">4 c</xref> and S6). The binding to mitochondria (<italic toggle="yes">565pR</italic>‐Mito), tubulin (<italic toggle="yes">565pR</italic>‐Tubu), and lysosomes (<italic toggle="yes">565pR</italic>‐Lyso) was non‐covalent, while the vimentin probe (<italic toggle="yes">565pR</italic>‐Halo) was applied in living U2OS cells expressing a vimentin‐HaloTag fusion protein<xref rid="chem202005134-bib-0039" ref-type="ref">
+<sup>[9c]</sup>
+</xref> and provided covalent binding (Figure <xref rid="chem202005134-fig-0004" ref-type="fig">4 d</xref> and S4, S5). We also used <italic toggle="yes">610CP</italic>‐Tubu for co‐staining. For imaging we used the Abberior Instruments expert line equipped with the detection windows of 580 nm −630 nm and 650 nm to 720 nm. The color separation of both probes was still possible, although the weak emission from <italic toggle="yes">610CP</italic>‐Tubu was observed in the detection window from 580 nm −630 nm.</p><p>For staining of actin, we used conjugate of <bold>5</bold>‐F with the established actin ligand des‐bromo‐des‐methyljasplakinolide (bound via <sc>l</sc>‐lysine residue and 6‐aminohexanoic acid linkers with a fluorescent dye).[<xref rid="chem202005134-bib-0054" ref-type="ref">
+<sup>18</sup>
+</xref>, <xref rid="chem202005134-bib-0055" ref-type="ref">
+<sup>19</sup>
+</xref>] Actin protein plays a crucial role in cellular function and motility.<xref rid="chem202005134-bib-0056" ref-type="ref">
+<sup>[20]</sup>
+</xref> It can be present either as a monomer (G‐actin; globular) or, upon polymerization, it may form filaments (F‐actin): flexible fibers with a diameter of 4–7 nm and length of up to several micrometers. In living cells, both forms of actin are present in equilibrium; they are essential for the proper mobility and contraction of cells during cell division, cell motility, cytokinesis, vesicle and organelle movement, cell signaling, as well as the establishment and maintenance of cell junctions and cell shape. We tested the actin probe based on dye <bold>5</bold>‐F (<bold>5</bold>‐F‐Actin in Figure <xref rid="chem202005134-fig-0003" ref-type="fig">3</xref>) in concentrations of 0.5 μ<sc>m</sc>, 1 μ<sc>m</sc> and 5 μ<sc>m</sc> on living and fixed U2OS cells. The specific and bright staining was observed only for fixed cells, with concentration of 1 μ<sc>m</sc> being the optimal one (see Figure S7). No significant staining was observed with living cells (also for the structural analog incorporating compound <bold>5</bold>‐H). It is possible to explain these results by cell impermeability: the low <italic toggle="yes">D</italic>
+<sub>0.5</sub> values (Table <xref rid="chem202005134-tbl-0001" ref-type="table">1</xref>) indicate that the dyes are zwitterionic, and the zwitterions do not cross the membranes as good as unpolar spirolactone forms do (Scheme <xref rid="chem202005134-fig-5001" ref-type="fig">1</xref>). Another explanation may be based on the presence of the pyridine ring which might inhibit binding with native F‐actin. The STED effect demonstrated by the dye <bold>5</bold>‐F in Figure S7 is strong; it is explained by the red‐shifted emission band of <bold>5</bold>‐F (emission maximum 597 nm) compared to the dye <bold>5</bold>‐H (589 nm; Table <xref rid="chem202005134-tbl-0001" ref-type="table">1</xref>), which already showed quite remarkable resolution improvement in response to the STED laser (Figure <xref rid="chem202005134-fig-0002" ref-type="fig">2</xref>).</p><p>To extend the scope of labeling, we stained sperm bundles inside <italic toggle="yes">Drosophila melanogaster</italic> adult testis (<italic toggle="yes">ex vivo</italic>) with fluorescent probes <italic toggle="yes">565pR</italic>‐Tubu and <italic toggle="yes">SiR</italic>‐Actin.<xref rid="chem202005134-bib-0023" ref-type="ref">
+<sup>[7e]</sup>
+</xref> Figure <xref rid="chem202005134-fig-0006" ref-type="fig">6</xref> shows the specificity of vital tubulin (green) and actin (magenta) labeling (confocal mode) referenced by the position of DNA (grey). It illustrates the highly dynamic nature, uniform direction, and characteristic morphology of sperm bundles and actin cones inside <italic toggle="yes">Drosophila melanogaster</italic> adult testis, revealed even in <italic toggle="yes">ex vivo</italic> imaging.
+</p><fig fig-type="Figure" xml:lang="en" id="chem202005134-fig-0006" orientation="portrait" position="float"><label>Figure 6</label><caption><p>Confocal and STED images of <italic toggle="yes">Drosophila melanogaster</italic> wild type egg chamber (<italic toggle="yes">ex vivo</italic>). a) Three color image of DNA (cyan) stained with Hoechst, tubulin (green) stained with <italic toggle="yes">565pR</italic>‐Tubu and actin (magenta) stained with <italic toggle="yes">610CP</italic>‐Actin probes. b) confocal image of a chosen area in a). c) STED image of a chosen area in a). Images were recorded with a facility line (Abberior Instruments GmbH) equipped with excitation lasers 405 nm, 561 nm and 640 nm (for Hoechst, <italic toggle="yes">565pR</italic> and <italic toggle="yes">610CP</italic> dyes, respectively), a pulsed 775 nm STED laser (repetition rate: 40 MHz; pulse duration: 1.1 ns) and rainbow detection. Scale bar 10 μm (in a) and 2 μm (in b and c).</p></caption><graphic id="jats-graphic-17" position="float" orientation="portrait" ns1:href="CHEM-27-6070-g003.jpg" /></fig><p>The thickness and dynamic behavior of actin filaments makes them an attractive object for observation with superresolution optical microscopy.[<xref rid="chem202005134-bib-0015" ref-type="ref">
+<sup>6d</sup>
+</xref>, <xref rid="chem202005134-bib-0054" ref-type="ref">
+<sup>18</sup>
+</xref>, <xref rid="chem202005134-bib-0055" ref-type="ref">
+<sup>19</sup>
+</xref>, <xref rid="chem202005134-bib-0056" ref-type="ref">
+<sup>20</sup>
+</xref>] Figure <xref rid="chem202005134-fig-0005" ref-type="fig">5</xref> shows confocal and STED images of tubulin fibers stained with <italic toggle="yes">565pR</italic>‐Tubu (green) and actin stained with <italic toggle="yes">610CP</italic>‐Actin[<xref rid="chem202005134-bib-0015" ref-type="ref">
+<sup>6d</sup>
+</xref>, <xref rid="chem202005134-bib-0054" ref-type="ref">
+<sup>18</sup>
+</xref>] (magenta) in a <italic toggle="yes">Drosophila melanogaster</italic> wild type egg chamber (<italic toggle="yes">ex vivo</italic>). Observing the confocal counterpart, we cannot exclude co‐localization of these structures. The STED images were acquired with an Abberior Instruments (Facility Line) microscope according to the optical settings given in Figure <xref rid="chem202005134-fig-0006" ref-type="fig">6</xref> and mentioned above. Remarkably, even in deeper stacks of the tissue stained with the two probes <italic toggle="yes">565pR</italic>‐Tubu and <italic toggle="yes">610CP</italic>‐Actin, STED imaging was possible and increased the optical resolution of the fluorescent structures. Now, it was clearly seen that the filaments of tubulin and actin did not co‐localize.</p></sec></sec><sec id="chem202005134-sec-0005"><title>Conclusions</title><p>Two fluorescent dyes related to the popular X‐carboxy‐tetramethylrhodamine (X‐HO<sub>2</sub>C‐TMR; <italic toggle="yes">x=</italic>4, 5, 6), but with a 6‐chloronictonic acid residue and a carboxymethylthio linker, were prepared and characterized by absorption and emission spectra. The <italic toggle="yes">D</italic>
+<sub>0.5</sub> value for dye <bold>5</bold>‐H is somewhat higher than that of the structurally related <bold>4</bold>‐TAMRA, and this suggests higher cell‐permeability of the probes based on <bold>5</bold>‐H dye. The emission maxima of the new dyes <bold>5</bold>‐H and <bold>5</bold>‐F are far from 775 nm (STED wavelength), but both dyes showed remarkable STED effect and substantially improved the optical resolution in fluorescence microscopy of fixed and living cells. To demonstrate that, the dyes were conjugated with secondary antibodies and small molecules: a taxol, pepstaine A, (ω‐aminoalkyl)triphenylphosphonium bromide, Halo Tag amine, jasplakinolide derivative. We showed that introduction of a thiol linker is regiospecific, and only one chlorine atom (between the carboxylic acid residue and the pyridine‐nitrogen) is substituted. The new fluorescent probes were tested in living cells and in a tissue of <italic toggle="yes">drosophila melanogaster</italic> and showed specific staining of the targets. The dye <bold>5</bold>‐H has been combined with “a red‐shifted” carbopyronine <italic toggle="yes">610CP‐6′</italic>‐<italic toggle="yes">COOH</italic> (whose synthesis was optimized) and used in two‐color staining experiments. Although the emission spectra of <italic toggle="yes">610CP</italic> and <bold>5</bold>‐H are very close, color separation was possible with the two detection windows of 580–630 nm and 650–720 nm. An even better separation was achieved by using the so‐called “rainbow detection”, when the detection boarders were varied and set individually.</p></sec><sec sec-type="COI-statement" id="chem202005134-sec-0007"><title>Conflict of interest</title><p>The authors declare no conflict of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material content-type="local-data" position="float" orientation="portrait"><p>As a service to our authors and readers, this journal provides supporting information supplied by the authors. Such materials are peer reviewed and may be re‐organized for online delivery, but are not copy‐edited or typeset. Technical support issues arising from supporting information (other than missing files) should be addressed to the authors.</p></supplementary-material><supplementary-material content-type="local-data" position="float" orientation="portrait"><caption><p>Supplementary</p></caption><media ns1:href="CHEM-27-6070-s001.pdf" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="chem202005134-sec-0006"><title>Acknowledgements</title><p>The authors are grateful to Dr. Holm Frauendorf and co‐workers for measuring HRMS (Institut für organische und biomolekulare Chemie der Georg‐August‐Universität Göttingen). We thank Dr. Leonard Drees for providing wild type <italic toggle="yes">Drosophila melanogaster</italic>. For the help with STED microscopy and scientific discussions, we thank Dr. Christian A. Wurm (Abberior Instruments GmbH). We acknowledge the financial support by Bundesministerium für Bildung und Foschung: grants nr. 13N14120 to F.G. and J.R. and 13N14122 to S.W.H. Open access funding enabled and organized by Projekt DEAL.</p></ack><ref-list><ref id="chem202005134-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="chem202005134-cit-0001">
+<string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Grimm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Tkachuk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Mohar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Falco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Schaefer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lippincott-Schwartz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Lavis</surname>
+</string-name>, <source xml:lang="en">Nat. Methods</source>
+<year>2020</year>, <volume>17</volume>, <fpage>815</fpage>–<lpage>821</lpage>.<pub-id pub-id-type="pmid">32719532</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41592-020-0909-6</pub-id><pub-id pub-id-type="pmcid">PMC7396317</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0002"><label>2</label><mixed-citation publication-type="miscellaneous" id="chem202005134-cit-0002"> </mixed-citation></ref><ref id="chem202005134-bib-0003"><label>2a</label><mixed-citation publication-type="journal" id="chem202005134-cit-0003">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Galas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gallavardin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Bénard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lehner</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Schapman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lebon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Komuro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Lerouge</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Leleu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Franck</surname>
+</string-name>, <source xml:lang="en">Chemosensors</source>
+<year>2018</year>, <volume>6</volume>, <fpage>40</fpage>;</mixed-citation></ref><ref id="chem202005134-bib-0004"><label>2b</label><mixed-citation publication-type="journal" id="chem202005134-cit-0004">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ikeno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nagano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hanaoka</surname>
+</string-name>, <source xml:lang="en">Chem. Asian J.</source>
+<year>2017</year>, <volume>12</volume>, <fpage>1435</fpage>–<lpage>1446</lpage>;<pub-id pub-id-type="pmid">28452155</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/asia.201700385</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0005"><label>2c</label><mixed-citation publication-type="journal" id="chem202005134-cit-0005">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kozma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Kele</surname>
+</string-name>, <source xml:lang="en">Org. Biomol. Chem.</source>
+<year>2019</year>, <volume>17</volume>, <fpage>215</fpage>–<lpage>233</lpage>.<pub-id pub-id-type="pmid">30539944</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c8ob02711k</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0006"><label>3</label><mixed-citation publication-type="journal" id="chem202005134-cit-0006">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Butkevich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. N.</given-names>
+<surname>Belov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kolmakov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. V.</given-names>
+<surname>Sokolov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shojaei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Sidenstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kamin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Matthias</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Vlijm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Engelhardt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">Chem. Eur. J.</source>
+<year>2017</year>, <volume>23</volume>, <fpage>12114</fpage>–<lpage>12119</lpage>.<pub-id pub-id-type="pmid">28370443</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/chem.201701216</pub-id><pub-id pub-id-type="pmcid">PMC5599963</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0007"><label>4</label><mixed-citation publication-type="journal" id="chem202005134-cit-0007">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Du</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Peng</surname>
+</string-name>, <source xml:lang="en">Acc. Chem. Res.</source>
+<year>2016</year>, <volume>49</volume>, <fpage>2115</fpage>–<lpage>2126</lpage>.<pub-id pub-id-type="pmid">27661761</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.accounts.6b00292</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0008"><label>5</label><mixed-citation publication-type="miscellaneous" id="chem202005134-cit-0008"> </mixed-citation></ref><ref id="chem202005134-bib-0009"><label>5a</label><mixed-citation publication-type="journal" id="chem202005134-cit-0009">
+<string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Grimm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Tkachuk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Lavis</surname>
+</string-name>, <source xml:lang="en">ACS Cent. Sci.</source>
+<year>2017</year>, <volume>3</volume>, <fpage>975</fpage>–<lpage>985</lpage>;<pub-id pub-id-type="pmid">28979939</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acscentsci.7b00247</pub-id><pub-id pub-id-type="pmcid">PMC5620978</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0010"><label>5b</label><mixed-citation publication-type="journal" id="chem202005134-cit-0010">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hirabayashi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hanaoka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Takayanagi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Toki</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Egawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kamiya</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Komatsu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ueno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Terai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Yoshida</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Uchiyama</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nagano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Urano</surname>
+</string-name>, <source xml:lang="en">Anal. Chem.</source>
+<year>2015</year>, <volume>87</volume>, <fpage>9061</fpage>–<lpage>9069</lpage>.<pub-id pub-id-type="pmid">26237524</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.analchem.5b02331</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0011"><label>6</label><mixed-citation publication-type="miscellaneous" id="chem202005134-cit-0011"> </mixed-citation></ref><ref id="chem202005134-bib-0012"><label>6a</label><mixed-citation publication-type="journal" id="chem202005134-cit-0012">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Bottanelli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. B.</given-names>
+<surname>Kromann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Allgeyer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. S.</given-names>
+<surname>Erdmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wood Baguley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Sirinakis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Schepartz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Baddeley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. K.</given-names>
+<surname>Toomre</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. E.</given-names>
+<surname>Rothman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bewersdorf</surname>
+</string-name>, <source xml:lang="en">Nat. Commun.</source>
+<year>2016</year>, <volume>7</volume>, <fpage>780</fpage>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms10778</pub-id><pub-id pub-id-type="pmcid">PMC4785223</pub-id><pub-id pub-id-type="pmid">26940217</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0013"><label>6b</label><mixed-citation publication-type="journal" id="chem202005134-cit-0013">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bucevičius</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Keller-Findeisen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gilat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lukinavičius</surname>
+</string-name>, <source xml:lang="en">Chem. Sci.</source>
+<year>2019</year>, <volume>10</volume>, <fpage>1962</fpage>–<lpage>1970</lpage>;<pub-id pub-id-type="pmid">30881625</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c8sc05082a</pub-id><pub-id pub-id-type="pmcid">PMC6385482</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0014"><label>6c</label><mixed-citation publication-type="journal" id="chem202005134-cit-0014">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Butkevich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. Y.</given-names>
+<surname>Mitronova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. C.</given-names>
+<surname>Sidenstein</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Klocke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Kamin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. N. H.</given-names>
+<surname>Meineke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>D′Este</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.-T.</given-names>
+<surname>Kraemer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Danzl</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. N.</given-names>
+<surname>Belov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">Angew. Chem. Int. Ed.</source>
+<year>2016</year>, <volume>55</volume>, <fpage>3290</fpage>–<lpage>3294</lpage>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/anie.201511018</pub-id><pub-id pub-id-type="pmcid">PMC4770443</pub-id><pub-id pub-id-type="pmid">26844929</pub-id></mixed-citation><mixed-citation publication-type="journal" id="chem202005134-cit-0015">
+<source xml:lang="en">Angew. Chem.</source>
+<year>2016</year>, <volume>128</volume>, <fpage>3350</fpage>–<lpage>3355</lpage>;</mixed-citation></ref><ref id="chem202005134-bib-0015"><label>6d</label><mixed-citation publication-type="journal" id="chem202005134-cit-0016">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gerasimaitė</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Seikowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Schimpfhauser</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Kostiuk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gilat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>D′Este</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Schnorrenberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lukinavičius</surname>
+</string-name>, <source xml:lang="en">Org. Biomol. Chem.</source>
+<year>2020</year>, <volume>18</volume>, <fpage>2929</fpage>–<lpage>2937</lpage>;<pub-id pub-id-type="pmid">32239080</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/d0ob00369g</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0016"><label>6e</label><mixed-citation publication-type="journal" id="chem202005134-cit-0017">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Grimm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Nizamov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. N.</given-names>
+<surname>Belov</surname>
+</string-name>, <source xml:lang="en">ChemBioChem</source>
+<year>2019</year>, <volume>20</volume>, <fpage>2248</fpage>–<lpage>2254</lpage>;<pub-id pub-id-type="pmid">31050112</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cbic.201900177</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0017"><label>6f</label><mixed-citation publication-type="journal" id="chem202005134-cit-0018">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lukinavičius</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G. Y.</given-names>
+<surname>Mitronova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Schnorrenberg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Butkevich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Barthel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. N.</given-names>
+<surname>Belov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">Chem. Sci.</source>
+<year>2018</year>, <volume>9</volume>, <fpage>3324</fpage>–<lpage>3334</lpage>.<pub-id pub-id-type="pmid">29780462</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c7sc05334g</pub-id><pub-id pub-id-type="pmcid">PMC5932598</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0018"><label>7</label><mixed-citation publication-type="miscellaneous" id="chem202005134-cit-0019"> </mixed-citation></ref><ref id="chem202005134-bib-0019"><label>7a</label><mixed-citation publication-type="journal" id="chem202005134-cit-0020">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Fu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Qian</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Xu</surname>
+</string-name>, <source xml:lang="en">Chem. Commun.</source>
+<year>2008</year>, <volume>23</volume>, <fpage>1780</fpage>–<lpage>1782</lpage>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/b718544h</pub-id><pub-id pub-id-type="pmid">18379691</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0020"><label>7b</label><mixed-citation publication-type="journal" id="chem202005134-cit-0021">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. S.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Giedt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Weissleder</surname>
+</string-name>, <source xml:lang="en">Chem. Commun.</source>
+<year>2014</year>, <volume>50</volume>, <fpage>4504</fpage>–<lpage>4507</lpage>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c4cc00144c</pub-id><pub-id pub-id-type="pmcid">PMC4028821</pub-id><pub-id pub-id-type="pmid">24663433</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0021"><label>7c</label><mixed-citation publication-type="journal" id="chem202005134-cit-0022">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Koide</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Urano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hanaoka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Terai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nagano</surname>
+</string-name>, <source xml:lang="en">ACS Chem. Biol.</source>
+<year>2011</year>, <volume>6</volume>, <fpage>600</fpage>–<lpage>608</lpage>;<pub-id pub-id-type="pmid">21375253</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/cb1002416</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0022"><label>7d</label><mixed-citation publication-type="journal" id="chem202005134-cit-0023">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Koide</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Urano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Hanaoka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Piao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Kusakabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Saito</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Terai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Okabe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nagano</surname>
+</string-name>, <source xml:lang="en">J. Am. Chem. Soc.</source>
+<year>2012</year>, <volume>134</volume>, <fpage>5029</fpage>–<lpage>5031</lpage>;<pub-id pub-id-type="pmid">22390359</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ja210375e</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0023"><label>7e</label><mixed-citation publication-type="journal" id="chem202005134-cit-0024">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lukinavičius</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Reymond</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>D′Este</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Masharina</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Göttfert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Güther</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Fournier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rizzo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Waldmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Blaukopf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Sommer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. W.</given-names>
+<surname>Gerlich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.-D.</given-names>
+<surname>Arndt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Johnsson</surname>
+</string-name>, <source xml:lang="en">Nat. Methods</source>
+<year>2014</year>, <volume>11</volume>, <fpage>731</fpage>–<lpage>733</lpage>;<pub-id pub-id-type="pmid">24859753</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmeth.2972</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0024"><label>7f</label><mixed-citation publication-type="journal" id="chem202005134-cit-0025">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lukinavičius</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Reymond</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Umezawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>O.</given-names>
+<surname>Sallin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>D′Este</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Göttfert</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Urano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Johnsson</surname>
+</string-name>, <source xml:lang="en">J. Am. Chem. Soc.</source>
+<year>2016</year>, <volume>138</volume>, <fpage>9365</fpage>–<lpage>9368</lpage>;<pub-id pub-id-type="pmid">27420907</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.6b04782</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0025"><label>7g</label><mixed-citation publication-type="journal" id="chem202005134-cit-0026">
+<string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lukinavičius</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Umezawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Olivier</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Honigmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Plass</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Mueller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Reymond</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I. R.</given-names>
+<surname>Corrêa</surname> 
+<suffix>Jr</suffix>
+</string-name>, <string-name name-style="western">
+<given-names>Z.-G.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Schultz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. A.</given-names>
+<surname>Lemke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Heppenstall</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Eggeling</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Manley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Johnsson</surname>
+</string-name>, <source xml:lang="en">Nat. Chem.</source>
+<year>2013</year>, <volume>5</volume>, <fpage>132</fpage>–<lpage>139</lpage>;<pub-id pub-id-type="pmid">23344448</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nchem.1546</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0026"><label>7h</label><mixed-citation publication-type="journal" id="chem202005134-cit-0027">
+<string-name name-style="western">
+<given-names>T. E.</given-names>
+<surname>McCann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Kosaka</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Koide</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Mitsunaga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Choyke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Nagano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Urano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kobayashi</surname>
+</string-name>, <source xml:lang="en">Bioconjugate Chem.</source>
+<year>2011</year>, <volume>22</volume>, <fpage>2531</fpage>–<lpage>2538</lpage>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/bc2003617</pub-id><pub-id pub-id-type="pmcid">PMC3244508</pub-id><pub-id pub-id-type="pmid">22034863</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0027"><label>7i</label><mixed-citation publication-type="journal" id="chem202005134-cit-0028">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Pastierik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Šebej</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Medalová</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Štacko</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Klán</surname>
+</string-name>, <source xml:lang="en">J. Org. Chem.</source>
+<year>2014</year>, <volume>79</volume>, <fpage>3374</fpage>–<lpage>3382</lpage>;<pub-id pub-id-type="pmid">24684518</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jo500140y</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0028"><label>7j</label><mixed-citation publication-type="journal" id="chem202005134-cit-0029">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Shieh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. S.</given-names>
+<surname>Siegrist</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Cullen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. R.</given-names>
+<surname>Bertozzi</surname>
+</string-name>, <source xml:lang="en">Proc. Natl. Acad. Sci. USA</source>
+<year>2014</year>, <volume>111</volume>, <fpage>5456</fpage>–<lpage>5461</lpage>;<pub-id pub-id-type="pmid">24706769</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1322727111</pub-id><pub-id pub-id-type="pmcid">PMC3992625</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0029"><label>7k</label><mixed-citation publication-type="journal" id="chem202005134-cit-0030">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Chai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wu</surname>
+</string-name>, <source xml:lang="en">Chem. Commun.</source>
+<year>2014</year>, <volume>50</volume>, <fpage>14374</fpage>–<lpage>14377</lpage>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c4cc06178k</pub-id><pub-id pub-id-type="pmid">25298124</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0030"><label>7l</label><mixed-citation publication-type="journal" id="chem202005134-cit-0031">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.-J.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.-G.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.-C.</given-names>
+<surname>Yu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.-Y.</given-names>
+<surname>Wu</surname>
+</string-name>, <source xml:lang="en">Chem. Commun.</source>
+<year>2012</year>, <volume>48</volume>, <fpage>8781</fpage>–<lpage>8783</lpage>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c2cc34159j</pub-id><pub-id pub-id-type="pmid">22836301</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0031"><label>7m</label><mixed-citation publication-type="journal" id="chem202005134-cit-0032">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Butkevich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. L.</given-names>
+<surname>Bossi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lukinavičius</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">J. Am. Chem. Soc.</source>
+<year>2019</year>, <volume>141</volume>, <fpage>981</fpage>–<lpage>989</lpage>.<pub-id pub-id-type="pmid">30562459</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.8b11036</pub-id><pub-id pub-id-type="pmcid">PMC6728092</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0032"><label>8</label><mixed-citation publication-type="miscellaneous" id="chem202005134-cit-0033"> </mixed-citation></ref><ref id="chem202005134-bib-0033"><label>8a</label><mixed-citation publication-type="journal" id="chem202005134-cit-0034">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Butkevich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. V.</given-names>
+<surname>Sednev</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Shojaei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. N.</given-names>
+<surname>Belov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">Org. Lett.</source>
+<year>2018</year>, <volume>20</volume>, <fpage>1261</fpage>–<lpage>1264</lpage>;<pub-id pub-id-type="pmid">29405716</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.orglett.8b00270</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0034"><label>8b</label><mixed-citation publication-type="journal" id="chem202005134-cit-0035">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Butkevich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lukinavičius</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>D′Este</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">J. Am. Chem. Soc.</source>
+<year>2017</year>, <volume>139</volume>, <fpage>12378</fpage>–<lpage>12381</lpage>;<pub-id pub-id-type="pmid">28845665</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.7b06412</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0035"><label>8c</label><mixed-citation publication-type="journal" id="chem202005134-cit-0036">
+<string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Horváth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Šebej</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Šolomek</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Klán</surname>
+</string-name>, <source xml:lang="en">J. Org. Chem.</source>
+<year>2015</year>, <volume>80</volume>, <fpage>1299</fpage>–<lpage>1311</lpage>.<pub-id pub-id-type="pmid">25483978</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jo502213t</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0036"><label>9</label><mixed-citation publication-type="miscellaneous" id="chem202005134-cit-0037"> </mixed-citation></ref><ref id="chem202005134-bib-0037"><label>9a</label><mixed-citation publication-type="journal" id="chem202005134-cit-0038">
+<string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Grimm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. P.</given-names>
+<surname>English</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Slaughter</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Revyakin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Macklin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Normanno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. H.</given-names>
+<surname>Singer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Lionnet</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Lavis</surname>
+</string-name>, <source xml:lang="en">Nat. Methods</source>
+<year>2015</year>, <volume>12</volume>, <fpage>244</fpage>–<lpage>250</lpage>;<pub-id pub-id-type="pmid">25599551</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmeth.3256</pub-id><pub-id pub-id-type="pmcid">PMC4344395</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0038"><label>9b</label><mixed-citation publication-type="journal" id="chem202005134-cit-0039">
+<string-name name-style="western">
+<given-names>J. B.</given-names>
+<surname>Grimm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. K.</given-names>
+<surname>Muthusamy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. A.</given-names>
+<surname>Brown</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. C.</given-names>
+<surname>Lemon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Patel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Macklin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Keller</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Ji</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. D.</given-names>
+<surname>Lavis</surname>
+</string-name>, <source xml:lang="en">Nat. Methods</source>
+<year>2017</year>, <volume>14</volume>, <fpage>987</fpage>–<lpage>994</lpage>;<pub-id pub-id-type="pmid">28869757</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmeth.4403</pub-id><pub-id pub-id-type="pmcid">PMC5621985</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0039"><label>9c</label><mixed-citation publication-type="journal" id="chem202005134-cit-0040">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Butkevich</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ratz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stoldt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Jakobs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. N.</given-names>
+<surname>Belov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">ACS Chem. Biol.</source>
+<year>2017</year>, <volume>13</volume>, <fpage>475</fpage>–<lpage>480</lpage>.<pub-id pub-id-type="pmid">28933823</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acschembio.7b00616</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0040"><label>10</label><mixed-citation publication-type="journal" id="chem202005134-cit-0041">
+<string-name name-style="western">
+<given-names>P. L.</given-names>
+<surname>Khanna</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. F.</given-names>
+<surname>Ullman</surname>
+</string-name>, <source xml:lang="en">Anal. Biochem.</source>
+<year>1980</year>, <volume>108</volume>, <fpage>156</fpage>–<lpage>161</lpage>.<pub-id pub-id-type="pmid">7006452</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0003-2697(80)90706-x</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0041"><label>11</label><mixed-citation publication-type="miscellaneous" id="chem202005134-cit-0042"> </mixed-citation></ref><ref id="chem202005134-bib-0042"><label>11a</label><mixed-citation publication-type="journal" id="chem202005134-cit-0043">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Tran</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>D′Este</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Roberti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Koch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Xue</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Johnsson</surname>
+</string-name>, <source xml:lang="en">Nat. Chem.</source>
+<year>2020</year>, <volume>12</volume>, <fpage>165</fpage>–<lpage>172</lpage>;<pub-id pub-id-type="pmid">31792385</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41557-019-0371-1</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0043"><label>11b</label><mixed-citation publication-type="journal" id="chem202005134-cit-0044">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Bucevičius</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Kostiuk</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gerasimaitė</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Gilat</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lukinavičius</surname>
+</string-name>, <source xml:lang="en">Chem. Sci.</source>
+<year>2020</year>, <volume>11</volume>, <fpage>7313</fpage>–<lpage>7323</lpage>.<pub-id pub-id-type="pmid">33777348</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/d0sc02154g</pub-id><pub-id pub-id-type="pmcid">PMC7983176</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0044"><label>12</label><mixed-citation publication-type="journal" id="chem202005134-cit-0045">
+<string-name name-style="western">
+<given-names>J. S.</given-names>
+<surname>Scott</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. S.</given-names>
+<surname>Bowker</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>deSchoolmeester</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gerhardt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Hargreaves</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Kilgour</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Lloyd</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Mayers</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>McCoull</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N. J.</given-names>
+<surname>Newcombe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Ogg</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Packer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Rees</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Revill</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Schofield</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Selmi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. G.</given-names>
+<surname>Swales</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. R. O.</given-names>
+<surname>Whittamore</surname>
+</string-name>, <source xml:lang="en">J. Med. Chem.</source>
+<year>2012</year>, <volume>55</volume>, <fpage>5951</fpage>–<lpage>5964</lpage>.<pub-id pub-id-type="pmid">22691057</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jm300592r</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0045"><label>13</label><mixed-citation publication-type="miscellaneous" id="chem202005134-cit-0046"> </mixed-citation></ref><ref id="chem202005134-bib-0046"><label>13a</label><mixed-citation publication-type="journal" id="chem202005134-cit-0047">
+<string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Neil</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. E.</given-names>
+<surname>Peach</surname>
+</string-name>, <source xml:lang="en">J. Fluorine Chem.</source>
+<year>1972</year>, <volume>1</volume>, <fpage>257</fpage>–<lpage>267</lpage>;</mixed-citation></ref><ref id="chem202005134-bib-0047"><label>13b</label><mixed-citation publication-type="journal" id="chem202005134-cit-0048">
+<string-name name-style="western">
+<given-names>G. Y.</given-names>
+<surname>Mitronova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Polyakova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Wurm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kolmakov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wolfram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D. N. H.</given-names>
+<surname>Meineke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. N.</given-names>
+<surname>Belov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>John</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">Eur. J. Org. Chem.</source>
+<year>2015</year>, <fpage>337</fpage>–<lpage>349</lpage>.</mixed-citation></ref><ref id="chem202005134-bib-0048"><label>14</label><mixed-citation publication-type="journal" id="chem202005134-cit-0049">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Kolmakov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Hebisch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Wolfram</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. A.</given-names>
+<surname>Nordwig</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. A.</given-names>
+<surname>Wurm</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ta</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Westphal</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. N.</given-names>
+<surname>Belov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">Chem. Eur. J.</source>
+<year>2015</year>, <volume>21</volume>, <fpage>13344</fpage>–<lpage>13356</lpage>.<pub-id pub-id-type="pmid">26272226</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/chem.201501394</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0049"><label>15</label><mixed-citation publication-type="journal" id="chem202005134-cit-0050">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Wisnovsky</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E. K.</given-names>
+<surname>Lei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. R.</given-names>
+<surname>Jean</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. O.</given-names>
+<surname>Kelley</surname>
+</string-name>, <source xml:lang="en">Cell Chem. Biol.</source>
+<year>2016</year>, <volume>23</volume>, <fpage>917</fpage>–<lpage>927</lpage>.<pub-id pub-id-type="pmid">27478157</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.chembiol.2016.06.012</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0050"><label>16</label><mixed-citation publication-type="miscellaneous" id="chem202005134-cit-0051"> </mixed-citation></ref><ref id="chem202005134-bib-0051"><label>16a</label><mixed-citation publication-type="journal" id="chem202005134-cit-0052">
+<string-name name-style="western">
+<given-names>S. J.</given-names>
+<surname>Morley</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Qi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Iovino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Andolfi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Kalebic</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Castaldi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Tischer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Portulano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Bolasco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Shirlekar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. M.</given-names>
+<surname>Fusco</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Asaro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Fermani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sundukova</surname>
+</string-name>, <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Matti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Reymond</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>de Ninno</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Businaro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Johnsson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Lazzarino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Ries</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Schwab</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Heppenstall</surname>
+</string-name>, <source xml:lang="en">eLife</source>
+<year>2016</year>, <volume>5</volume>, <fpage>618</fpage>;<pub-id pub-id-type="doi" assigning-authority="pmc">10.7554/eLife.20813</pub-id><pub-id pub-id-type="pmcid">PMC5158137</pub-id><pub-id pub-id-type="pmid">27976998</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0052"><label>16b</label><mixed-citation publication-type="journal" id="chem202005134-cit-0053">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Feng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Tian</surname>
+</string-name>, <source xml:lang="en">Magn. Reson. Chem.</source>
+<year>2014</year>, <volume>52</volume>, <fpage>783</fpage>–<lpage>788</lpage>.<pub-id pub-id-type="pmid">25123687</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/mrc.4125</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0053"><label>17</label><mixed-citation publication-type="journal" id="chem202005134-cit-0054">
+<string-name name-style="western">
+<given-names>C.-S.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.-N. U.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zhou</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Arttamangkul</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Haugland</surname>
+</string-name>, <source xml:lang="en">J. Biochem. Biophys. Methods</source>
+<year>2000</year>, <volume>42</volume>, <fpage>137</fpage>–<lpage>151</lpage>.<pub-id pub-id-type="pmid">10737220</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0165-022x(00)00048-8</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0054"><label>18</label><mixed-citation publication-type="journal" id="chem202005134-cit-0055">
+<string-name name-style="western">
+<given-names>V. N.</given-names>
+<surname>Belov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Stoldt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Rüttger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>John</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Seikowski</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Schimpfhauser</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. W.</given-names>
+<surname>Hell</surname>
+</string-name>, <source xml:lang="en">J. Org. Chem.</source>
+<year>2020</year>, <volume>85</volume>, <fpage>7267</fpage>–<lpage>7275</lpage>.<pub-id pub-id-type="pmid">32418421</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.joc.0c00653</pub-id><pub-id pub-id-type="pmcid">PMC7281785</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0055"><label>19</label><mixed-citation publication-type="journal" id="chem202005134-cit-0056">
+<string-name name-style="western">
+<given-names>L.-G.</given-names>
+<surname>Milroy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Rizzo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Calderon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Ellinger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Erdmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Mondry</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Verveer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Bastiaens</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Waldmann</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Dehmelt</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.-D.</given-names>
+<surname>Arndt</surname>
+</string-name>, <source xml:lang="en">J. Am. Chem. Soc.</source>
+<year>2012</year>, <volume>134</volume>, <fpage>8480</fpage>–<lpage>8486</lpage>.<pub-id pub-id-type="pmid">22475347</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ja211708z</pub-id></mixed-citation></ref><ref id="chem202005134-bib-0056"><label>20</label><mixed-citation publication-type="journal" id="chem202005134-cit-0057">
+<string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Davidson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Wood</surname>
+</string-name>, <source xml:lang="en">Trends Cell Biol.</source>
+<year>2016</year>, <volume>26</volume>, <fpage>569</fpage>–<lpage>576</lpage>.<pub-id pub-id-type="pmid">27133808</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.tcb.2016.04.001</pub-id><pub-id pub-id-type="pmcid">PMC4961066</pub-id></mixed-citation></ref></ref-list></back></article>

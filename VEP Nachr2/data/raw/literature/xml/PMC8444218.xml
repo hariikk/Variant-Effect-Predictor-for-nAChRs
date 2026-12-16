@@ -1,0 +1,293 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Omega</journal-id><journal-id journal-id-type="iso-abbrev">ACS Omega</journal-id><journal-id journal-id-type="pmc-domain-id">3686</journal-id><journal-id journal-id-type="pmc-domain">acsomega</journal-id><journal-id journal-id-type="nlm-id">101691658</journal-id><journal-id journal-id-type="publisher-id">ao</journal-id><journal-title-group><journal-title>ACS Omega</journal-title></journal-title-group><issn pub-type="epub">2470-1343</issn><publisher><publisher-name>American Chemical Society</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8444218</article-id><article-id pub-id-type="pmcid-ver">PMC8444218.1</article-id><article-id pub-id-type="pmcaid">8444218</article-id><article-id pub-id-type="pmcaiid">8444218</article-id><article-id pub-id-type="pmid">34549102</article-id><article-id pub-id-type="doi">10.1021/acsomega.1c00817</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Article</subject></subj-group></article-categories><title-group><article-title>NAChRDB: A Web Resource of Structure–Function
+Annotations to Unravel the Allostery of Nicotinic Acetylcholine Receptors</article-title></title-group><contrib-group><contrib contrib-type="author" corresp="yes" id="ath1"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-4323-2130</contrib-id><name name-style="western"><surname>Chareshneu</surname><given-names initials="A">Aliaksei</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref><xref rid="notes-1" ref-type="notes">⊥</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Pant</surname><given-names initials="P">Purbaj</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref><xref rid="notes-1" ref-type="notes">⊥</xref></contrib><contrib contrib-type="author" id="ath3"><name name-style="western"><surname>Tristão Ramos</surname><given-names initials="RJ">Ravi José</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath4"><name name-style="western"><surname>Sehnal</surname><given-names initials="D">David</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref><xref rid="aff3" ref-type="aff">§</xref></contrib><contrib contrib-type="author" id="ath5"><name name-style="western"><surname>Gökbel</surname><given-names initials="T">Tuğrul</given-names></name><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" id="ath6"><name name-style="western"><surname>Ionescu</surname><given-names initials="CM">Crina-Maria</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath7"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-2780-4901</contrib-id><name name-style="western"><surname>Koča</surname><given-names initials="J">Jaroslav</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><aff id="aff1"><label>†</label>CEITEC
+- Central European Institute of Technology, <institution>Masaryk University</institution>, Brno 601 77, <country>Czech Republic</country></aff><aff id="aff2"><label>‡</label>National
+Centre for Biomolecular Research, Faculty of Science, <institution>Masaryk University</institution>, Brno 625 00, <country>Czech Republic</country></aff><aff id="aff3"><label>§</label>Protein
+Data Bank in Europe (PDBe), European Molecular Biology Laboratory, <institution>European Bioinformatics Institute (EMBL-EBI)</institution>, Wellcome Genome Campus, Hinxton, Cambridge CB10 1SD, <country>U.K.</country></aff><aff id="aff4"><label>∥</label>Department
+of Molecular Biology and Genetics, <institution>Izmir
+Institute of Technology</institution>, İzmir 35430, <country>Turkey</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>479052@mail.muni.cz</email>.</corresp></author-notes><pub-date pub-type="epub"><day>31</day><month>08</month><year>2021</year></pub-date><pub-date pub-type="collection"><day>14</day><month>09</month><year>2021</year></pub-date><volume>6</volume><issue>36</issue><issue-id pub-id-type="pmc-issue-id">390172</issue-id><fpage>23023</fpage><lpage>23027</lpage><history><date date-type="received"><day>14</day><month>02</month><year>2021</year></date><date date-type="accepted"><day>28</day><month>07</month><year>2021</year></date></history><pub-history><event event-type="pmc-release"><date><day>31</day><month>08</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>20</day><month>09</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-07 23:25:13.333"><day>07</day><month>04</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2021 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2021</copyright-year><copyright-holder>The Authors</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ao1c00817.pdf"/><abstract><p content-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ab-tgr1" position="float" orientation="portrait" xlink:href="ao1c00817_0005.jpg"/></p><p>Nicotinic acetylcholine
+receptors (nAChRs) comprise a large and
+ancient family of allosteric ion channels mediating synaptic transmission.
+The vast knowledge about nAChRs has become difficult to navigate.
+NAChRDB is a web-accessible resource of curated residue-level functional
+annotations of neuromuscular nAChRs. Interactive three-dimensional
+(3D) visualization and sequence alignment give further context to
+this rich and growing collection of experimental observations and
+computational predictions. NAChRDB is freely available at <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://crocodile.ncbr.muni.cz/Apps/NAChRDB/">https://crocodile.ncbr.muni.cz/Apps/NAChRDB/</uri>, with interactive tutorials and regular updates to the content and
+web interface. No installation or user registration is required. NAChRDB
+is accessible through any modern internet browser on desktops and
+mobile devices. By providing immediate and systematic access to practical
+knowledge gained through decades of research, NAChRDB represents a
+powerful educational tool and helps guide discovery by revealing gaps
+in current knowledge and aiding the interpretation of results of molecular
+and structural biology experiments or computational studies.</p></abstract><funding-group><award-group><funding-source><institution-wrap><institution>Wellcome Trust</institution><institution-id institution-id-type="doi">10.13039/100004440</institution-id></institution-wrap></funding-source><award-id>104948</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>European Regional Development Fund</institution><institution-id institution-id-type="doi">10.13039/501100008530</institution-id></institution-wrap></funding-source><award-id>CZ.02.1.01/0.0/0.0/16_013/0001777</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>Ministerstvo Ã&#x85;Â kolstvÃ&#x83;Â­, MlÃ&#x83;Â¡deÃ&#x85;Â¾e a TÃ&#x84;?lovÃ&#x83;Â½chovy</institution><institution-id institution-id-type="doi">10.13039/501100001823</institution-id></institution-wrap></funding-source><award-id>LQ1601</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>European Molecular Biology Laboratory</institution><institution-id institution-id-type="doi">10.13039/100013060</institution-id></institution-wrap></funding-source><award-id>NA</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>ao1c00817</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>ao1c00817</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value/></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>Nicotinic
+acetylcholine receptors (nAChRs) mediate synaptic transmission
+by converting the chemical signal of acetylcholine into ion current
+across the cell membrane. This function requires complex communication
+between the agonist-binding pocket in the extracellular domain and
+a gating mechanism lying 60 Å away in a channel traversing the
+entire protein.<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> NAChRs contribute to many
+physiological and pathological processes, from central nervous system
+diseases<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> to COVID-19 infection,<sup><xref ref-type="bibr" rid="ref3">3</xref></sup> and are targeted by hundreds of compounds whose
+pharmacological action relies on allosteric modulation of channel
+gating.<sup><xref ref-type="bibr" rid="ref4">4</xref>,<xref ref-type="bibr" rid="ref5">5</xref></sup></p><p>Not surprisingly, nAChRs have remained
+the focus of intensive research
+for more than 50 years.<sup><xref ref-type="bibr" rid="ref6">6</xref></sup> This immense effort
+has produced thousands of experimental observations and computational
+predictions for different receptor types, using inconsistent residue
+numbering schemes and terminology. Furthermore, because nAChRs are
+large and difficult to crystalize, structural studies have focused
+on individual parts of the molecule and neglected to account for the
+allosteric aspect, which is critical for nAChR function. In the absence
+of comprehensive and unified structural annotation, it is almost impossible
+to identify gaps in knowledge or areas of controversy and to promote
+further discoveries.<sup><xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref8">8</xref></sup> NAChRDB addresses such limitations
+by providing web-based, systematic access to curated residue-level
+functional annotations of nAChRs, with interactive three-dimensional
+(3D) visualization and sequence alignment.</p></sec><sec id="sec2"><title>Methods</title><p>The models
+of complete nAChR structures were obtained from the
+Protein Data Bank, whereas the sequences of complete nAChR subunits
+were obtained from UniProt. Functional annotations were collected
+from a semisystematic literature review of Medline through PubMed
+(<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>). All original
+annotations were curated manually and mapped onto homologous residues
+using sequence alignment. Additionally, we conducted two computational
+studies to complement current knowledge. Residues potentially involved
+in charge transfer networks facilitating channel gating were predicted
+using a modified charge-profile analysis.<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> Channel-lining residues were predicted using ChannelsDB.<sup><xref ref-type="bibr" rid="ref10">10</xref></sup> All predictions were added to NAChRDB as annotation
+records, with full reference to the source of information. Full details
+are available in the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c00817/suppl_file/ao1c00817_si_001.pdf">Supporting Information Methods</ext-link>.</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Flowchart of the literature scanning process. Functional annotations
+were collected from a semisystematic literature review of Medline
+through PubMed. First, we searched PubMed for articles describing
+the functional role of neuromuscular nicotinic acetylcholine receptor
+(nAChR) amino acid residues. Next, we briefly reviewed the titles
+and abstracts and excluded unsuitable papers. We then reviewed the
+full text of the remaining articles and retained only relevant papers
+that covered studies using subunit types, chain IDs, and residue numbering
+corresponding to the canonical sequences of nAChR subunits.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr1" position="float" orientation="portrait" xlink:href="ao1c00817_0002.jpg"/></fig></sec><sec id="sec3"><title>Results and Discussion</title><sec id="sec3.1"><title>Database Coverage</title><p>NAChRDB currently contains approximately
+2000 unique annotation records describing the functional role of specific
+residues, as inferred based on experimental observations or computational
+predictions reported for nAChRs of species from six genera. These
+data come from 117 studies conducted between 1982 and 2019 at 92 institutions
+from 25 countries. NAChRDB covers 41 methods and most annotations
+come from electrophysiology, mutagenesis, or ligand-binding assays,
+as well as from computational methods such as molecular docking and
+rate-equilibrium free-energy relationship analysis (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c00817/suppl_file/ao1c00817_si_001.pdf">Figure S1</ext-link>).</p></sec><sec id="sec3.2"><title>Implementation</title><p>NAChRDB content is
+stored in the. json
+format, queried using Python, and rendered in the browser using Javascript
+and LiteMol, a WebGL-based technology for real-time in-browser rendering
+of large-scale macromolecular structures to ensure high responsiveness.<sup><xref ref-type="bibr" rid="ref11">11</xref></sup> NAChRDB is freely available online at <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://crocodile.ncbr.muni.cz/Apps/NAChRDB/">https://crocodile.ncbr.muni.cz/Apps/NAChRDB/</uri>, and accessible through any modern internet browser on desktops
+and mobile devices. There is no need for installation or user registration.
+Interactive tutorials serve to help the user build progressively more
+complex searches and interpret the results.</p><p>The NAChRDB interface
+(<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>) allows the
+users to search for residues that have specific annotations, as well
+as for annotations corresponding to specific residues. Beginners can
+run simple queries by typing a single keyword or selecting a single
+residue in the 3D model or amino acid sequence. Advanced users can
+set up complex searches using structure, function, and literature-related
+search fields and logical operators. Search results are saved as data
+sets, which can be analyzed directly inside the browser or downloaded
+in the. csv or. json format for further processing. Users may also
+seamlessly submit suggestions for annotations, thus contributing to
+maintaining NAChRDB up to date. These suggestions are manually curated
+before integration with NAChRDB.</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Recent screenshot of the NAChRDB workspace.
+The NAChRDB user interface
+is organized into tabs. The “Workspace” tab (A, active
+in the screenshot), which serves for conducting searches and examining
+models and sequences, contains: (1) a 3D viewer widget providing interactive
+visualization of nAChR 3D models, complete with (2) direct reporting
+of annotation records for a selected residue and (3) settings for
+adjusting the 3D representation (collapsed in the screenshot); (4)
+a search section providing extensive, PubMed-like search functionality
+for querying structure, function, and literature-related fields; and
+(5) a sequence alignment viewer is available for relevant comparisons
+and also allows listing any annotation records available for a selected
+residue. The “Examine results” tab (B) summarizes the
+search results in an interactive table that also allows users to filter
+data sets and perform additional operations. All results can be downloaded
+in the csv and json format for further processing. The “Contribute”
+tab (C) allows users to report annotations. A dedicated help section
+(D) provides access to key information about nAChRs and NAChRDB, together
+with interactive tutorials and case studies, as well as a user experience
+survey.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr2" position="float" orientation="portrait" xlink:href="ao1c00817_0003.jpg"/></fig></sec><sec id="sec3.3"><title>Example Use Cases</title><p>One click in the 3D visualizer or
+the amino acid sequence explorer immediately reveals whether any potential
+role has been reported for a specific residue, whereas a simple text
+search helps to quickly gauge the volume of knowledge associated with
+a specific topic. For example, a simple search using the keyword “agonist”
+quickly retrieves a substantial number of residues and annotations
+from studies focused on receptor–agonist interactions.</p><p>On the other hand, advanced searches can lead to important insights
+that can only be gained by examining individual findings in a larger
+context. For example, while much of the knowledge about NAChRs has
+been obtained via structural studies in <italic toggle="yes">Torpedo</italic> species
+and functional studies in murines, some residues thought to be critical
+for drug or agonist binding, channel gating, or <italic toggle="yes">N</italic>-glycosylation were never studied in human neuromuscular nAChR (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A). Thus, NAChRDB
+can be used to identify gaps in knowledge and design future investigations
+across different species. Furthermore, when conducting computational
+studies, NAChRDB can be used to put the new findings and subsequent
+predictions into context, as well as to adjust the study design toward
+confirmatory or exploratory analysis. For example, among the residues
+predicted to line the channel’s inner surface in <italic toggle="yes">Torpedo</italic> neuromuscular nAChR, only 28.5% have been studied to date and received
+annotations; similarly, among the residues predicted to contribute
+to protein-wide charge transfer networks that facilitate channel gating
+in <italic toggle="yes">Torpedo</italic> neuromuscular nAChR, only 18.5% have been
+studied to date and received annotations (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>B). Finally, NAChRDB can be used to identify
+potential areas of ambiguity or controversy in the current knowledge.
+For example, much remains to be clarified regarding the relationship
+between channel opening kinetics and voltage dependency, especially
+in nAChRs where key ASP residues are mutated to noncharged residues
+(<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>C). The full
+case studies with step-by-step instructions on how to conduct the
+analysis are available on the NAChRDB web, whereas interesting residues
+highlighted by the analysis are included in the Supporting Information
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c00817/suppl_file/ao1c00817_si_001.pdf">Figure S2</ext-link>).</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>Case studies illustrating
+the usefulness of NAChRDB as a unified
+resource for structure–function annotations of neuromuscular
+nAChRs. Color coding on the 3D model: (A) yellow—residues discussed
+only in reports from nonhuman studies; (B) blue—residues predicted
+to affect the function based on channel-lining calculation (Pravda
+et al.<sup><xref ref-type="bibr" rid="ref10">10</xref></sup> and current study; left panel)
+or charge-profile analysis (Ionescu et al.<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> and current study; right panel); green—residues predicted
+to affect the channel function based on channel-lining calculation
+(Pravda et al.<sup><xref ref-type="bibr" rid="ref10">10</xref></sup> and current study; left
+panel) or charge-profile analysis (Ionescu et al.<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> and current study; right panel), but which were also studied
+elsewhere and reported to play a role (subset of blue); and (C) purple—residues
+for which some studies suggested an important role, whereas other
+studies suggested no important role. The 3D model of <italic toggle="yes">Torpedo marmorata</italic> neuromuscular nAChR (PDB ID: 2BG9)<sup><xref ref-type="bibr" rid="ref12">12</xref></sup> was used for graphical representation in all panels.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr3" position="float" orientation="portrait" xlink:href="ao1c00817_0004.jpg"/></fig></sec><sec id="sec3.4"><title>Strengths and Limitations</title><p>NAChRDB
+goes beyond A7DB,<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> in the direction of
+PDBe-KB,<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> aiming to provide coherent access
+to structural, pharmacological,
+and physiological data for nAChRs, without limitation to a certain
+organism, tissue, type of receptor, or type of subunit. Most annotations
+currently stored in NAChRDB refer to neuromuscular nAChRs, but we
+are constantly updating the database and hope to increase coverage
+to all nAChRs and even nAChR-like proteins. As NAChRDB grows, we plan
+to integrate with PDBe-KB through FunPDBe to promote visibility and
+standardized access.</p><p>The relationship between publication and
+validation is central to the mission of NAChRDB, which is not to grant
+credibility to the reports, but rather to create a venue for assessing
+the credibility of reports in the proper context of the knowledge
+accumulated so far. In addition to annotations based on published
+studies, NAChRDB currently also contains annotations based on the
+findings of two computational investigations we performed in an effort
+to provide users with interesting opportunities for discussion and
+exploration. We hope that more researchers submit their findings to
+NAChRDB irrespective of the publication status because we firmly believe
+that the scientific community can only benefit from immediate access
+to information, as long as the publication status of the findings
+is clearly labeled. As such, every annotation record in NAChRDB contains
+either a DOI to the published source or a link to the source and the
+explicit mention “Unpublished as of...”, to ensure transparency.</p><p>NAChRDB is not simply a set of links to classifications, papers,
+or other databases, but a rich curated collection of relevant findings
+that describe structure–function relationships, uniquely suited
+for exploring the allosteric mechanisms underlying nAChR function
+and pathology. The relevant information is given directly in the search
+report, which is not only informative but also helps spot contradictory
+findings and inconsistent reporting. Many residues highlighted by
+state-of-the-art computational analyses have not been investigated
+to date, mainly because experimental studies are expensive and thus
+focus only on areas perceived to be of utmost importance. Furthermore,
+due to reporting bias, negative results are scarce. Thus, in addition
+to serving as an easy reference for structure–function information,
+we hope that NAChRDB will help promote the reporting of both positive
+and negative results, so that the scientific community may form a
+comprehensive picture of nAChR functioning. Currently, NAChRDB represents
+a powerful tool both in classrooms and in labs focused on the study
+of nAChRs. Ultimately, NAChRDB can also serve as a key starting point
+for unifying the state-of-art knowledge in the broad field of pentameric
+ligand-gated ion channels.</p></sec></sec></body><back><notes id="notes-2" notes-type="si"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/10.1021/acsomega.1c00817?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acsomega.1c00817</ext-link>.<list id="silist" list-type="simple"><list-item><p>Coverage of NAChRDB,
+Supporting Information methods,
+and interesting examples (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c00817/suppl_file/ao1c00817_si_001.pdf">PDF</ext-link>)</p></list-item><list-item><p>3D model of the closed conformer of muscle
+nAChR used
+in the charge-profile analysis (PDB), 3D model of the open conformer
+of muscle nAChR used in the charge-profile analysis (PDB), values
+of atomic charges obtained using AtomicChargeCalculator with EEM and
+used in the charge-profile analysis (CSV), values of atomic charges
+obtained using NEEMP with EEM and used in the charge-profile analysis
+(CSV), and values of atomic charges obtained using NEEMP with QEq
+and used in the charge-profile analysis (CSV) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c00817/suppl_file/ao1c00817_si_002.zip">ZIP</ext-link>)</p></list-item><list-item><p>Scripts used to process
+the data included in NAChRDB
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c00817/suppl_file/ao1c00817_si_003.zip">ZIP</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ao1c00817_si_001.pdf" position="float" orientation="portrait"><caption><p>ao1c00817_si_001.pdf</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile2" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ao1c00817_si_002.zip" position="float" orientation="portrait"><caption><p>ao1c00817_si_002.zip</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile3" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ao1c00817_si_003.zip" position="float" orientation="portrait"><caption><p>ao1c00817_si_003.zip</p></caption></media></supplementary-material></sec><notes notes-type="" id="notes-1"><title>Author Contributions</title><p><sup>⊥</sup> A.C. and P.P. contributed equally to the work and should be considered
+co-first authors.</p></notes><notes notes-type="COI-statement" id="NOTES-d7e445-autogenerated"><p>The authors declare no
+competing financial interest.</p></notes><notes notes-type="" id="notes-3"><title>Notes</title><p>NAChRDB is freely available via its dedicated
+server at <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://crocodile.ncbr.muni.cz/Apps/NAChRDB/">https://crocodile.ncbr.muni.cz/Apps/NAChRDB/</uri>. All source data
+for NAChRDB were collected from publicly available databases and processed
+using publicly available tools or custom scripts (full details and
+scripts available in the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c00817/suppl_file/ao1c00817_si_001.pdf">Supporting Information</ext-link>). All data in NAChRDB are free to browse, process, or download via
+the NAChRDB web server, which also contains an interactive walkthrough
+for each case study described in this manuscript, as well as an interactive
+tutorial and plenty of tool tips. There is no login requirement or
+need for installation, and NAChRDB can be accessed via any modern
+internet browser on desktops or mobile devices.</p></notes><ack><title>Acknowledgments</title><p>This work was financially supported by the Ministry of Education,
+Youth and Sports of the Czech Republic under the project CEITEC 2020
+[LQ1601] and the ELIXIR-CZ Research Infrastructure Project including
+access to computing and storage facilities [LM2018131]. This research
+was funded in whole, or in part, by the Wellcome Trust [104948]. For
+the purpose of open access, the author has applied a CC BY public
+copyright licence to any Author Accepted Manuscript version arising
+from this submission. The Protein Data Bank in Europe is supported
+by the European Molecular Biology Laboratory-European Bioinformatics
+Institute and Wellcome Trust. The funding bodies had no role in the
+study design; in the collection, analysis, and interpretation of data;
+in the writing of the report; or in the decision to submit the article
+for publication. The authors thank Ondřej Schindler, Dr. Radka
+Svobodová, Adam Midlik, Vladimír Horský, Tomáš
+Bouchal, Dr. Olga Jasnovidova, and Stanislav Tomingas for useful feedback.</p></ack><notes notes-type="" id="NOTES-d7e442-autogenerated"><title>Dedication</title><p>This paper is dedicated to
+the memory
+of professor Jaroslav Koča—a scientist with a great
+vision, a wise mentor, and a warmhearted leader, who passed away while
+this paper was being peer-reviewed.</p></notes><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Changeux</surname><given-names>J.-P.</given-names></name>
+<article-title>The nicotinic
+acetylcholine receptor: a typical “allosteric machine”</article-title>. <source>Philos. Trans. R. Soc. London, Ser. B</source>
+<year>2018</year>, <volume>373</volume>, <elocation-id>20170174</elocation-id><pub-id pub-id-type="doi">10.1098/rstb.2017.0174.</pub-id>.<pub-id pub-id-type="pmid">29735728</pub-id><pub-id pub-id-type="pmcid">PMC5941169</pub-id></mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Dineley</surname><given-names>K. T.</given-names></name>; <name name-style="western"><surname>Pandya</surname><given-names>A. A.</given-names></name>; <name name-style="western"><surname>Yakel</surname><given-names>J. L.</given-names></name>
+<article-title>Nicotinic ACh receptors as therapeutic
+targets in CNS disorders</article-title>. <source>Trends Pharmacol.
+Sci.</source>
+<year>2015</year>, <volume>36</volume>, <fpage>96</fpage>–<lpage>108</lpage>. <pub-id pub-id-type="doi">10.1016/j.tips.2014.12.002</pub-id>.<pub-id pub-id-type="pmid">25639674</pub-id><pub-id pub-id-type="pmcid">PMC4324614</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Tizabi</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Getachew</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Copeland</surname><given-names>R. L.</given-names></name>; <name name-style="western"><surname>Aschner</surname><given-names>M.</given-names></name>
+<article-title>Nicotine and the nicotinic
+cholinergic system in COVID-19</article-title>. <source>FEBS J.</source>
+<year>2020</year>, <volume>287</volume>, <fpage>3656</fpage>–<lpage>3663</lpage>. <pub-id pub-id-type="doi">10.1111/febs.15521.</pub-id>.<pub-id pub-id-type="pmid">32790936</pub-id><pub-id pub-id-type="pmcid">PMC7436654</pub-id></mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Gündisch</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Eibl</surname><given-names>C.</given-names></name>
+<article-title>Nicotinic acetylcholine receptor
+ligands, a patent review (2006-2011)</article-title>. <source>Expert
+Opin. Ther. Pat.</source>
+<year>2011</year>, <volume>21</volume>, <fpage>1867</fpage>–<lpage>1896</lpage>. <pub-id pub-id-type="doi">10.1517/13543776.2011.637919</pub-id>.<pub-id pub-id-type="pmid">22098319</pub-id><pub-id pub-id-type="pmcid">PMC3495178</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Reyes-Parada</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Iturriaga-Vasquez</surname><given-names>P.</given-names></name>
+<article-title>The development
+of novel polypharmacological agents
+targeting the multiple binding sites of nicotinic acetylcholine receptors</article-title>. <source>Expert Opin. Drug Discovery</source>
+<year>2016</year>, <volume>11</volume>, <fpage>969</fpage>–<lpage>981</lpage>. <pub-id pub-id-type="doi">10.1080/17460441.2016.1227317</pub-id>.<pub-id pub-id-type="pmid">27552487</pub-id></mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Brown</surname><given-names>D. A.</given-names></name>
+<article-title>Acetylcholine
+and cholinergic receptors</article-title>. <source>Brain Neurosci. Adv.</source>
+<year>2019</year>, <volume>3</volume>, <elocation-id>2398212818820506</elocation-id><pub-id pub-id-type="doi">10.1177/2398212818820506</pub-id>.<pub-id pub-id-type="pmid">32166177</pub-id><pub-id pub-id-type="pmcid">PMC7058246</pub-id></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Changeux</surname><given-names>J.-P.</given-names></name>
+<article-title>The nicotinic
+acetylcholine receptor: the founding father of the pentameric ligand-gated
+ion channel superfamily</article-title>. <source>J. Biol. Chem.</source>
+<year>2012</year>, <volume>287</volume>, <fpage>40207</fpage>–<lpage>40215</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.R112.407668</pub-id>.<pub-id pub-id-type="pmid">23038257</pub-id><pub-id pub-id-type="pmcid">PMC3504736</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Halliwell</surname><given-names>R. F.</given-names></name>
+<article-title>A short
+history of the rise of the molecular pharmacology of ionotropic drug
+receptors</article-title>. <source>Trends Pharmacol. Sci.</source>
+<year>2007</year>, <volume>28</volume>, <fpage>214</fpage>–<lpage>219</lpage>. <pub-id pub-id-type="doi">10.1016/j.tips.2007.03.007</pub-id>.<pub-id pub-id-type="pmid">17416425</pub-id></mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Ionescu</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Svobodová Vařeková</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Prehn</surname><given-names>J. H. M.</given-names></name>; <name name-style="western"><surname>Huber</surname><given-names>H. J.</given-names></name>; <name name-style="western"><surname>Koča</surname><given-names>J.</given-names></name>
+<article-title>Charge profile
+analysis reveals that activation of
+pro-apoptotic regulators bax and bak relies on charge transfer mediated
+allosteric regulation</article-title>. <source>PLoS Comput. Biol.</source>
+<year>2012</year>, <volume>8</volume>, <elocation-id>e1002565</elocation-id><pub-id pub-id-type="doi">10.1371/journal.pcbi.1002565</pub-id>.<pub-id pub-id-type="pmid">22719244</pub-id><pub-id pub-id-type="pmcid">PMC3375244</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Pravda</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Sehnal</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Svobodová
+Vařeková</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Navrátilová</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Toušek</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Berka</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Otyepka</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Koča</surname><given-names>J.</given-names></name>
+<article-title>ChannelsDB:
+database of biomacromolecular tunnels and pores</article-title>. <source>Nucleic Acids Res.</source>
+<year>2018</year>, <volume>46</volume>, <fpage>D399</fpage>–<lpage>D405</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkx868</pub-id>.<pub-id pub-id-type="pmid">29036719</pub-id><pub-id pub-id-type="pmcid">PMC5753359</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Sehnal</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Deshpande</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Vařeková</surname><given-names>R. S.</given-names></name>; <name name-style="western"><surname>Mir</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Berka</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Midlik</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Pravda</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Velankar</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Koča</surname><given-names>J.</given-names></name>
+<article-title>LiteMol suite:
+interactive web-based visualization
+of large-scale macromolecular structure data</article-title>. <source>Nat. Methods</source>
+<year>2017</year>, <volume>14</volume>, <fpage>1121</fpage>–<lpage>1122</lpage>. <pub-id pub-id-type="doi">10.1038/nmeth.4499</pub-id>.<pub-id pub-id-type="pmid">29190272</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Unwin</surname><given-names>N.</given-names></name>
+<article-title>Refined Structure
+of the Nicotinic Acetylcholine Receptor at 4Å Resolution</article-title>. <source>J. Mol. Biol.</source>
+<year>2005</year>, <volume>346</volume>, <fpage>967</fpage>–<lpage>989</lpage>. <pub-id pub-id-type="doi">10.1016/j.jmb.2004.12.031</pub-id>.<pub-id pub-id-type="pmid">15701510</pub-id></mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Buckingham</surname><given-names>S. D.</given-names></name>; <name name-style="western"><surname>Pym</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Jones</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Brown</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>; <name name-style="western"><surname>Sattelle</surname><given-names>D. B.</given-names></name>; <name name-style="western"><surname>Biggin</surname><given-names>P. C.</given-names></name>
+<article-title>A7DB: A
+relational database for mutational, physiological
+and pharmacological data related to the α7 nicotinic acetylcholine
+receptor</article-title>. <source>BMC Neurosci.</source>
+<year>2005</year>, <volume>6</volume>, <elocation-id>2</elocation-id><pub-id pub-id-type="doi">10.1186/1471-2202-6-2</pub-id>.<pub-id pub-id-type="pmid">15661073</pub-id><pub-id pub-id-type="pmcid">PMC547909</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Varadi</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Berrisford</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Deshpande</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Nair</surname><given-names>S. S.</given-names></name>; <name name-style="western"><surname>Gutmanas</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Armstrong</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Pravda</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Al-Lazikani</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Anyango</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Barton</surname><given-names>G. J.</given-names></name>; <name name-style="western"><surname>Berka</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Blundell</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Borkakoti</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Dana</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Das</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Dey</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Di Micco</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Fraternali</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Gibson</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Helmer-Citterich</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Hoksza</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>L. C.</given-names></name>; <name name-style="western"><surname>Jain</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Jubb</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Kannas</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Kannan</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Koca</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Krivak</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Kumar</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Levy</surname><given-names>E. D.</given-names></name>; <name name-style="western"><surname>Madeira</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Madhusudhan</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>Martell</surname><given-names>H. J.</given-names></name>; <name name-style="western"><surname>MacGowan</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>McGreig</surname><given-names>J. E.</given-names></name>; <name name-style="western"><surname>Mir</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Mukhopadhyay</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Parca</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Paysan-Lafosse</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Radusky</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Ribeiro</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Serrano</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Sillitoe</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Singh</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Skoda</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Svobodova</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Tyzack</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Valencia</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Fernandez</surname><given-names>E. V.</given-names></name>; <name name-style="western"><surname>Vranken</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Wass</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Thornton</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Sternberg</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Orengo</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Velankar</surname><given-names>S.</given-names></name>
+<article-title>PDBE-KB: A community-driven resource
+for structural and functional annotations</article-title>. <source>Nucleic
+Acids Res.</source>
+<year>2020</year>, <volume>48</volume>, <fpage>D344</fpage>–<lpage>D353</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkz853</pub-id>.<pub-id pub-id-type="pmid">31584092</pub-id><pub-id pub-id-type="pmcid">PMC6943075</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

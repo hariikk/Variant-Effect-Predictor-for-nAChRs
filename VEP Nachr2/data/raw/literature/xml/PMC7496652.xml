@@ -1,0 +1,789 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Mol Ecol</journal-id><journal-id journal-id-type="iso-abbrev">Mol. Ecol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9214478</journal-id><journal-id journal-id-type="publisher-id">MEC</journal-id><journal-title-group><journal-title>Molecular Ecology</journal-title></journal-title-group><issn pub-type="ppub">0962-1083</issn><issn pub-type="epub">1365-294X</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7496652</article-id><article-id pub-id-type="pmcid-ver">PMC7496652.1</article-id><article-id pub-id-type="pmcaid">7496652</article-id><article-id pub-id-type="pmcaiid">7496652</article-id><article-id pub-id-type="pmid">32510730</article-id><article-id pub-id-type="doi">10.1111/mec.15503</article-id><article-id pub-id-type="publisher-id">MEC15503</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>ORIGINAL ARTICLES</subject><subj-group subj-group-type="heading"><subject>Molecular Adaptation</subject></subj-group></subj-group></article-categories><title-group><article-title>Evolutionary trade‐offs of insecticide resistance — The fitness costs associated with target‐site mutations in the nAChR of <italic toggle="yes">Drosophila melanogaster</italic>
+</article-title><alt-title alt-title-type="left-running-head">HOMEM et al.</alt-title></title-group><contrib-group><contrib id="mec15503-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Homem</surname><given-names initials="RA">Rafael A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9649-1825</contrib-id><xref ref-type="aff" rid="mec15503-aff-0001">
+<sup>1</sup>
+</xref><address><email>rafael.homem@rothamsted.ac.uk</email></address></contrib><contrib id="mec15503-cr-0002" contrib-type="author"><name name-style="western"><surname>Buttery</surname><given-names initials="B">Bliss</given-names></name><xref ref-type="aff" rid="mec15503-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mec15503-cr-0003" contrib-type="author"><name name-style="western"><surname>Richardson</surname><given-names initials="E">Ewan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9937-4197</contrib-id><xref ref-type="aff" rid="mec15503-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mec15503-cr-0004" contrib-type="author"><name name-style="western"><surname>Tan</surname><given-names initials="Y">Yao</given-names></name><xref ref-type="aff" rid="mec15503-aff-0001">
+<sup>1</sup>
+</xref><xref ref-type="aff" rid="mec15503-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="mec15503-cr-0005" contrib-type="author"><name name-style="western"><surname>Field</surname><given-names initials="LM">Linda M.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3328-2513</contrib-id><xref ref-type="aff" rid="mec15503-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mec15503-cr-0006" contrib-type="author"><name name-style="western"><surname>Williamson</surname><given-names initials="MS">Martin S.</given-names></name><xref ref-type="aff" rid="mec15503-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mec15503-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Emyr Davies</surname><given-names initials="TG">T. G.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0002-9452-2947</contrib-id><xref ref-type="aff" rid="mec15503-aff-0001">
+<sup>1</sup>
+</xref><address><email>emyr.davies@rothamsted.ac.uk</email></address></contrib></contrib-group><aff id="mec15503-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Rothamsted Research</named-content>
+<institution>Biointeractions and Crop Protection Department</institution>
+<city>Harpenden, Hertfordshire</city>
+<country country="GB">UK</country>
+</aff><aff id="mec15503-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Research Centre for Grassland Entomology</named-content>
+<institution>Inner Mongolian Agricultural University</institution>
+<city>Hohhot</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/>
+Rafael A. Homem and T.G. Emyr Davies, Rothamsted Research, Biointeractions and Crop Protection Department, Harpenden, Hertfordshire, AL5 2JQ, UK<break/>
+Emails: <email>rafael.homem@rothamsted.ac.uk</email>; <email>emyr.davies@rothamsted.ac.uk</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>22</day><month>6</month><year>2020</year></pub-date><pub-date pub-type="ppub"><month>7</month><year>2020</year></pub-date><volume>29</volume><issue>14</issue><issue-id pub-id-type="pmc-issue-id">365322</issue-id><issue-id pub-id-type="doi">10.1111/mec.v29.14</issue-id><fpage>2661</fpage><lpage>2675</lpage><history><date date-type="received"><day>18</day><month>1</month><year>2020</year></date><date date-type="rev-recd"><day>19</day><month>4</month><year>2020</year></date><date date-type="accepted"><day>19</day><month>5</month><year>2020</year></date></history><pub-history><event event-type="pmc-release"><date><day>17</day><month>09</month><year>2020</year></date></event><event event-type="pmc-live"><date><day>25</day><month>09</month><year>2020</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-03-29 04:25:15.507"><day>29</day><month>03</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2020 The Authors. <italic toggle="yes">Molecular Ecology</italic> published by John Wiley &amp; Sons Ltd</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MEC-29-2661.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MEC-29-2661.pdf"/><abstract id="mec15503-abs-0001"><title>Abstract</title><p>The evolution of resistance to drugs and pesticides poses a major threat to human health and food security. Neonicotinoids are highly effective insecticides used to control agricultural pests. They target the insect nicotinic acetylcholine receptor and mutations of the receptor that confer resistance have been slow to develop, with only one field‐evolved mutation being reported to date. This is an arginine‐to‐threonine substitution at position 81 of the nAChR_β1 subunit in neonicotinoid‐resistant aphids. To validate the role of R81T in neonicotinoid resistance and to test whether it may confer any significant fitness costs to insects, CRISPR/Cas9 was used to introduce an analogous mutation in the genome of <italic toggle="yes">Drosophila melanogaster</italic>. Flies carrying R81T showed an increased tolerance (resistance) to neonicotinoid insecticides, accompanied by a significant reduction in fitness. In comparison, flies carrying a deletion of the whole nAChR_α6 subunit, the target site of spinosyns, showed an increased tolerance to this class of insecticides but presented almost no fitness deficits.</p></abstract><kwd-group><kwd id="mec15503-kwd-0001">CRISPR</kwd><kwd id="mec15503-kwd-0002">insecticide resistance</kwd><kwd id="mec15503-kwd-0003">nAChR_α6</kwd><kwd id="mec15503-kwd-0004">nAChR_β1</kwd><kwd id="mec15503-kwd-0005">neonicotinoids</kwd><kwd id="mec15503-kwd-0006">nicotinic acetylcholine receptor</kwd><kwd id="mec15503-kwd-0007">R81T</kwd><kwd id="mec15503-kwd-0008">spinosad</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Biotechnology and Biological Sciences Research Council </institution><institution-id institution-id-type="open-funder-registry">10.13039/501100000268</institution-id></institution-wrap></funding-source><award-id>BBS/OS/CP/000001</award-id></award-group><award-group id="funding-0002"><funding-source>Bayer CropScience</funding-source></award-group><award-group id="funding-0003"><funding-source>Chinese Scholarship Council</funding-source><award-id>201708150008</award-id></award-group><award-group id="funding-0004"><funding-source>Rothamsted Research</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="1"/><page-count count="15"/><word-count count="10518"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>July 2020</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:5.9.0 mode:remove_FC converted:11.09.2020</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="mec15503-cit-1001">
+<string-name name-style="western">
+<surname>Homem</surname>
+<given-names>RA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buttery</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richardson</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Evolutionary trade‐offs of insecticide resistance—The fitness costs associated with target‐site mutations in the nAChR of <italic toggle="yes">Drosophila melanogaster</italic>
+</article-title>. <source xml:lang="en">Mol Ecol</source>. <year>2020</year>;<volume>29</volume>:<fpage>2661</fpage>–<lpage>2675</lpage>. <pub-id pub-id-type="doi">10.1111/mec.15503</pub-id>
+<pub-id pub-id-type="pmid">32510730</pub-id><pub-id pub-id-type="pmcid">PMC7496652</pub-id></mixed-citation>
+</p></notes></front><body id="mec15503-body-0001"><sec id="mec15503-sec-0001"><label>1</label><title>INTRODUCTION</title><p>The assumption that resistance to xenobiotics is associated with fitness costs forms the basis of many resistance management strategies in medicine (antimicrobial resistance) (Melnyk, Wong, &amp; Kassen, <xref rid="mec15503-bib-0034" ref-type="ref">2015</xref>), agriculture and disease vector control (pesticide resistance) (Coyne, <xref rid="mec15503-bib-0013" ref-type="ref">1951</xref>; Georghiou, <xref rid="mec15503-bib-0020" ref-type="ref">1994</xref>). Such strategies rely on the alternation of antimicrobial (antibiotic) or pesticide compounds with differing modes of action and presuppose that the accompanying fitness costs will select against resistance to one compound while a second one is in use. Despite playing a central role in the formulation of resistance management strategies, fitness costs associated with specific instances of resistance are still understudied, particularly in the pesticide resistance field (Cloyd, <xref rid="mec15503-bib-0012" ref-type="ref">2010</xref>). The aim of the present study was to investigate whether specific resistance mutations, when introduced into the <italic toggle="yes">D. melanogaster</italic> nicotinic acetylcholine receptor (nAChR), would adversely affect the fitness of flies when they were not under insecticide selection pressure. It is generally perceived that in the absence of insecticides, susceptible individuals retain reproductive or other advantages, and therefore, the proportion of resistant individuals in a population would tend to decrease over time.</p><p>nAChRs are ligand‐gated ion channels that mediate the fast action of acetylcholine (ACh) in synaptic cholinergic transmissions, thus regulating processes such as cell excitability and neuronal integration (Cecchini, <xref rid="mec15503-bib-0011" ref-type="ref">2015</xref>). In insects, nAChRs are restricted to the nervous system, where they are present at high densities and are the targets of several classes of insecticides including neonicotinoids, spinosyns, sulfoxamines and butenolides (Casida, <xref rid="mec15503-bib-0010" ref-type="ref">2018</xref>), which combined account for almost 22% of the insecticide global market (Crossthwaite et al., <xref rid="mec15503-bib-0014" ref-type="ref">2017</xref>).</p><p>Neonicotinoids are highly selective agonists of insect nAChRs and are very effective against a range of important insect pests, particularly piercing‐sucking pests such as aphids, whiteflies and plant hoppers (Jeschke, Nauen, Schindler, &amp; Elbert, <xref rid="mec15503-bib-0026" ref-type="ref">2011</xref>). The success of this class of insecticide can be attributed to their versatility in terms of delivery methods, their high affinity to insect nAChRs and their relatively low toxicity to vertebrates (Casida, <xref rid="mec15503-bib-0010" ref-type="ref">2018</xref>). Despite their widespread use, neonicotinoids have proven to be remarkably resilient to the development of resistance (Bass, Denholm, Williamson, &amp; Nauen, <xref rid="mec15503-bib-0004" ref-type="ref">2015</xref>). In fact, the first field‐evolved target‐site mutation associated with resistance to neonicotinoids was reported only in 2011 (Bass et al., <xref rid="mec15503-bib-0005" ref-type="ref">2011</xref>), 20 years after they were first introduced to the market. This mutation, which leads to an arginine‐to‐threonine substitution at position 81 (R81T) of the nAChR_β1 subunit, was first found in a clone (FRC) of the peach‐potato aphid, <italic toggle="yes">Myzus persicae,</italic> isolated from a peach orchard in the south of France (Bass et al., <xref rid="mec15503-bib-0005" ref-type="ref">2011</xref>) and later in field populations of the cotton aphid, <italic toggle="yes">Aphis gossypii,</italic> sampled across East Asia (Koo, An, Park, Kim, &amp; Kim, <xref rid="mec15503-bib-0027" ref-type="ref">2014</xref>; Shi et al., <xref rid="mec15503-bib-0044" ref-type="ref">2012</xref>). To date, the R81T mutation has only been found in these two species, suggesting that it might carry strong fitness costs in other insects.</p><p>Spinosyns are natural, broad‐spectrum insecticides produced by the microorganism <italic toggle="yes">Saccharopolyspora spinosa</italic> under aerobic fermentation (Sparks et al., <xref rid="mec15503-bib-0049" ref-type="ref">1998</xref>). They act primarily as allosteric agonists of the nAChR, causing involuntary neuronal excitation, muscle contraction, paralysis and death (Salgado &amp; Sparks, <xref rid="mec15503-bib-0043" ref-type="ref">2005</xref>). The nAChR_α6 subunit has been proposed as the main target of this class of insecticides and this is supported by the finding that mutations in the <italic toggle="yes">nAChR_α6</italic> gene of various insects cause insensitivity to spinosad, an insecticide comprising two spinosyns (A and D) (Baxter et al., <xref rid="mec15503-bib-0007" ref-type="ref">2010</xref>; Berger et al., <xref rid="mec15503-bib-0008" ref-type="ref">2016</xref>; Hsu et al., <xref rid="mec15503-bib-0024" ref-type="ref">2012</xref>; Perry, McKenzie, &amp; Batterham, <xref rid="mec15503-bib-0036" ref-type="ref">2007</xref>; Puinean, Elias, et al., <xref rid="mec15503-bib-0038" ref-type="ref">2013</xref>; Rinkevich, Chen, Shelton, &amp; Scott, <xref rid="mec15503-bib-0041" ref-type="ref">2010</xref>; Silva et al., <xref rid="mec15503-bib-0047" ref-type="ref">2016</xref>). Spinosad was first introduced to the market in 1997, and despite efforts to try to mitigate the evolution of resistance, it did not take very long before the first control failures were reported. In the island of Hawaii, it took just over 2.5 years for spinosad to become ineffective against the diamondback moth, <italic toggle="yes">Plutella xylostella</italic> ( Zhao et al., <xref rid="mec15503-bib-0057" ref-type="ref">2002</xref>). An attempt to mitigate against the spread of spinosad resistance led to a voluntary withdrawal from the Hawaiian market whilst newly registered insecticides (emamectin benzoate and indoxacarb) were applied. These efforts were partially successful, with some <italic toggle="yes">P. xylostella</italic> populations showing a moderate increase in susceptibility to spinosad. However, once spinosad was re‐introduced, resistance reappeared very rapidly (Zhao et al., <xref rid="mec15503-bib-0058" ref-type="ref">2006</xref>) and was attributed to frameshift mutations leading to the truncation of the nAChR_α6 subunit (Baxter et al., <xref rid="mec15503-bib-0007" ref-type="ref">2010</xref>; Rinkevich et al., <xref rid="mec15503-bib-0041" ref-type="ref">2010</xref>). It can be speculated that the failure to restore susceptibility in field populations of <italic toggle="yes">P. xylostella</italic> might be due to the lack of fitness costs associated with the absence of the nAChR_α6 subunit in the receptor.</p><p>To test the hypothesis that target‐site resistance to spinosyns carries a much lower fitness cost than does the target‐site resistance to neonicotinoids, CRISPR/Cas9 was used to generate two genome‐edited <italic toggle="yes">D. melanogaster</italic> strains. One strain had a deletion of the <italic toggle="yes">nAChR_α6</italic> gene, and the other had the R81T substitution in the nAChR_β1 subunit. Insecticide bioassays were used to test whether the modified strains exhibited the expected insecticide‐resistant phenotypes, and fecundity, fertility, larval crawling, negative geotaxis (climbing performance) and longevity (lifespan) assays were used to test whether either or both of the mutations conferred a fitness cost.</p></sec><sec sec-type="materials-and-methods" id="mec15503-sec-0002"><label>2</label><title>MATERIALS AND METHODS</title><sec id="mec15503-sec-0003"><label>2.1</label><title>
+<italic toggle="yes">D. melanogaster</italic> strains</title><p>Most strains were kept on standard fly food (Bloomington formulation) at 19°C, 12:12‐hr photoperiod. Due to the low fecundity of the strain, the R81T homozygous stock was kept at 25°C, 12:12‐hr photoperiod and 65% RH. In addition, a strain carrying the R81T mutations over a balanced chromosome (R81T/ TM6B, Tb<sup>1</sup>, Hu<sup>1</sup>) was kept at 19°C, 12:12‐hr photoperiod. The Cas9 strain, used as the control strain, has been described elsewhere (Zimmer et al., <xref rid="mec15503-bib-0060" ref-type="ref">2016</xref>). This strain is deficient for the DNA <italic toggle="yes">ligase 4</italic> gene and expresses <italic toggle="yes">Cas9</italic> under the control of the <italic toggle="yes">vasa</italic> germline‐specific regulatory elements (genotype w1118, Lig4169; PBac{y[+mDint2]=vas‐Cas9}VK00027). All heterozygous strains originated from crosses using the control strain as mothers and the gene‐edited flies as fathers. The balancer strain (genotype w*; Sp/CyO; Sb/TM6B, Tb<sup>1</sup>, Hu<sup>1</sup>) was obtained from Professor David Finnegan, University of Edinburgh, UK.</p></sec><sec id="mec15503-sec-0004"><label>2.2</label><title>CRISPR design and plasmid construction</title><p>Two gRNA expression plasmids were generated—one to “knock‐in” the R81T mutations in the <italic toggle="yes">nAchR_β1</italic> gene and the other to “knock‐out” the <italic toggle="yes">nAchR_</italic>α6 gene. Both constructs used the pCFD4‐U6:1_U6:3 tandem gRNA plasmid (addgene #49411) as a backbone. This plasmid expresses two gRNAs under the control of the <italic toggle="yes">D. melanogaster</italic> U6:1 and U6:3 promoters (Port, Chen, Lee, &amp; Bullock, <xref rid="mec15503-bib-0037" ref-type="ref">2014</xref>). The online platform CHOPCHOP (accessed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://chopchop.cbu.uib.no/">http://chopchop.cbu.uib.no/</ext-link>) (Labun, Montague, Gagnon, Thyme, &amp; Valen, <xref rid="mec15503-bib-0028" ref-type="ref">2016</xref>) was used to screen for suitable gRNA target sites in the latest (release 6) reference genome assembly of <italic toggle="yes">D. melanogaster</italic> (Dos Santos et al., <xref rid="mec15503-bib-0015" ref-type="ref">2015</xref>). Both on‐target activity and off‐target interactions were taken into consideration when choosing the two most suitable gRNAs for each gene. All gRNA target sites were validated by PCR amplification and sequencing. Primers used to amplify the fragments containing the gRNA target sites are listed in Table <xref rid="mec15503-sup-0002" ref-type="supplementary-material">S1</xref>. The gRNAs were cloned into the pCFD4‐U6:1_U6:3 tandem gRNA plasmid as described elsewhere (Port et al., <xref rid="mec15503-bib-0037" ref-type="ref">2014</xref>). Briefly, primers were designed to integrate two gRNA sequences into a single PCR product using pCFD4‐U6:1_U6:3 tandem gRNAs as template in the PCR. The PCR products were then cloned by homology‐directed cloning (Gibson Assembly® Cloning Kit—NEB) into the backbone of the pCFD4‐U6:1_U6:3 tandem gRNA plasmid previously digested with BbsI. These and all other plasmids were propagated in <italic toggle="yes">E. coli</italic> (NEB<sup>®</sup> 5‐alpha) and purified using the GeneJET Plasmid Miniprep Kit (Thermo Fisher Scientific) according to the manufacturer's instructions.</p><p>The R81T donor plasmid was synthesized <italic toggle="yes">in vitro</italic>. A single 1004‐bp homology template containing the desired point mutations was designed using Geneious R8 (Biomatters, Auckland, New Zealand) and sent to GeneArt® Gene Synthesis Service (Thermo Fisher Scientific) for synthesis. This fragment contained nine nucleotide changes; seven synonymous mutations introduced in the gRNA target sites to prevent Cas9‐mediated DNA breaks after integration and two conferring the R81T substitution and creating a HpaI restriction site at that position. The final construct provided by Thermo Fisher Scientific used their standard pMA cloning plasmid as a backbone.</p><p>The α<italic toggle="yes">6</italic> (A6) donor plasmid was generated by standard restriction cloning protocols. Two 1,000‐bp fragments with homology to upstream (5’) and downstream (3’) regions flanking the <italic toggle="yes">nAChR_</italic>α<italic toggle="yes">6</italic> gene were amplified from the genome of the Cas9 strain (control flies) by PCR using Phusion High‐Fidelity DNA polymerase (NEB) (see Table <xref rid="mec15503-sup-0002" ref-type="supplementary-material">S1</xref> for primer sequences). PCR fragments were purified and cloned into pJET1.2/blunt cloning vector using the CloneJET PCR Cloning Kit (Thermo Fisher Scientific). Fragments were excised from subcloned plasmids using EcoRI/SphI for the 5’ fragment and BglII/XhoI for the 3’ fragment and T4 ligated into the multiple cloning sites of a modified pDsRed‐attP plasmid (addgene #51019) called pDsRed‐2attP. This modified plasmid contains a second inverted attP sequence downstream of the DsRed marker and had been generated using primers: attP2_BglII_F and attP2_SpeI_R (Table <xref rid="mec15503-sup-0002" ref-type="supplementary-material">S1</xref>) and standard digestion–ligation cloning protocols. The final A6 donor plasmid (pDsRed‐2attP‐A6_HAs) contained the 3xP3‐DsRed marker flanked by two inverted attP sites, flanked by two 1000‐bp homology arms.</p></sec><sec id="mec15503-sec-0005"><label>2.3</label><title>Embryo microinjections and molecular screening</title><p>Constructs were microinjected into nondecoronated syncytial blastoderm embryos of the Cas9 strain of <italic toggle="yes">D. melanogaster</italic> using an inverted microscope (Eclipse TieU, Nikon, Japan) equipped with a 10x/0.25 lens, 10x/22 eyepiece and fluorescence illumination. Injection mixtures (0.5x phosphate buffer pH 6.8 (0.05 mM sodium phosphate, 2.5 mM KCl), 100 ng/µl of a pCFD4‐U6:1_U6:3 tandem gRNA plasmid, 200 ng/µl of a donor plasmid and 200 mg/L fluorescein sodium salt) were delivered by a FemtoJet express microinjector (Eppendorf, Hamburg, Germany) controlled by a motorized TransferMan NK2 micromanipulator (Eppendorf, Hamburg, Germany). Injection needles were made of quartz and were prepared using a P‐2000 micropipette puller (Sutter Instrument Co, Novato, USA).</p><p>For the generation of Δα6 flies, microinjection survivors were backcrossed to the Cas9 strain in a three‐to‐one (Cas9 strain to microinjection survivor) ratio per vial and kept at 25°C, 12:12‐hr photoperiod 65% RH. The F1 progeny were screened for the expression of DsRed in the eyes and ocelli. DsRed‐positive flies were intercrossed, and F2 flies were screened for a stronger expression of DsRed (homozygous flies carrying two copies of the transgene). F2‐positive flies were then intercrossed to generate homozygous stocks. Screenings were carried out on freshly emerged flies under CO<sub>2</sub> anaesthesia using a dissecting microscope (Leica MZ10 F) equipped with an epifluorescence light source and an ET‐DsRed filter system. Knock‐in of the transgene was validated by PCR and sequencing using primer pairs (Table <xref rid="mec15503-sup-0002" ref-type="supplementary-material">S1</xref>) that could only generate a fragment when the integration had taken place at the expected genomic position (illustrated in Figure <xref rid="mec15503-fig-0002" ref-type="fig">2b</xref>). A6 knock‐out was also validated by RT–PCR. Total RNA was extracted from homozygous Δα6 and control flies using TRIzol (Invitrogen, CA) according to the manufacturer's protocol. cDNA was synthesized using SuperScript™ III Reverse Transcriptase (Thermo Fisher Scientific) following the manufacturer's instructions. 3 µl of 1/10 cDNA dilutions was used in PCRs with primers (A6_RT–PCR_F/R) designed to amplify a 416‐bp fragment including part of exon 11, exon 12 and part of exon 13. PCR products were verified by electrophoresis in 1% w/v agarose gel. Primers to amplify a fragment of the <italic toggle="yes">RpL32</italic> housekeeping gene were used in control reactions.</p><p>A simplified crossing scheme used to generate homozygous R81T flies is shown in Figure <xref rid="mec15503-sup-0001" ref-type="supplementary-material">S1</xref>. First, microinjection survivors were crossed to the double balancer strain in a three‐to‐one (balancer strain to microinjection survivor) ratio per vial and kept at 25°C, 12:12‐hr photoperiod 65% RH. After a week, pools of around 20 pupae were sampled and genotyped by PCR and sequencing. Genomic DNA from these samples was isolated using DNAzol™ Reagent (Thermo Fisher Scientific) following the manufacturer's protocol and used as template in PCRs using the primers B1_Seq_HA_Right_F/R (Figure <xref rid="mec15503-sup-0001" ref-type="supplementary-material">S1</xref>). The 600‐bp fragments amplified from the reactions were gel‐purified and sequenced. Samples were considered positives when sequencing traces showed double peaks at expected positions. This led to the identification of vials containing positive F1 flies. From these vials, all TbHu F1 flies (males and virgins females) were collected and subsequently crossed to the double balancer strain in a three‐to‐one ratio per vial. After F2 larvae were seen in the vials, potentially edited F1 parents were collected and individuals were genotyped by PCR and sequencing as described above. Non‐Sb but TbHu F2 adults (males and virgin females) generated from positive F1 parents were selected and intercrossed. The final R81T homozygous stocks were generated by selecting and intercrossing non‐TbHu F3 flies. Stocks were validated by PCR, sequencing and digestion with the HpaI restriction enzyme.</p></sec><sec id="mec15503-sec-0006"><label>2.4</label><title>Insecticide bioassays</title><p>Analytical grade acetamiprid, flupyradifurone, imidacloprid and spinosad (Sigma‐Aldrich, St. Louis, MO, USA) were resuspended in 100% acetone and serial‐diluted in 50% v/v acetone/ 50% water solution. A commercial formulation of sulfoxaflor (Isoclast™ active—Dow AgroSciences) was serial‐diluted in 100% water. 100 µl of each dilution (fivefold dilutions) was added to the surface of 3ml of 2% w/v agar containing 1.2% w/v sucrose and 0.4% v/v glacial acetic acid (Sigma‐Aldrich, St. Louis, MO, USA) in 5x95mm vials one day prior to use, to allow for the complete distribution of the insecticide and evaporation of the solution.</p><p>Young adult female flies (4–8 days old) were used in the contact/feeding bioassays to assess the impact of each mutation on insecticide resistance. Heterozygous flies were generated from crosses using the control strain as the mother. 20 flies of each genotype were transferred to insecticide‐treated vials, 5 vials were prepared for each concentration and at least 5 concentrations were tested per bioassay. Bioassays were kept at 25°C, 60% RH and 12:12‐hr photoperiod. After 48h, the number of dead flies was counted, and the lethal concentrations necessary to kill 50% of the flies (LC50) were calculated by probit analysis using Genstat version 18 (VSN International). The mode of inheritance was calculated by applying the respective LC values (Stone, <xref rid="mec15503-bib-0050" ref-type="ref">1968</xref>). Nonlinear log dose–response curves were generated in GraphPad Prism 6.0 (GraphPad Software Inc., La Jolla, CA, USA).</p></sec><sec id="mec15503-sec-0007"><label>2.5</label><title>Fecundity and fertility assays</title><p>To calculate fecundity, the number of eggs laid per female over 24 hr was assessed. Around 70 to 100 freshly emerged couples of each genotype were transferred to 25x95mm vials containing 5 ml of red‐coloured fly food (Bloomington formulation plus food dye) at 10 couples per vial. Flies were kept at 20°C and transferred to fresh vials without anaesthesia after three days. 24 hr later, flies were removed from the vials and the number of eggs was recorded. To calculate fertility, the proportion of pupae to eggs was calculated using the vials from the fecundity assay. To calculate larval and pupal survivals, crosses containing around 150 couples were allowed to lay eggs on molasses/agar plates (2% agar, 15% molasses, 0.8% propionic acid) supplemented with yeast paste for a period of 24 hr. Molasses plates were collected and used to randomly select 100 L1 larvae of each genotype, which were transferred to food vials at 10 larvae per vial. The number of pupae and adults in these vials was recorded and used to calculate the pupation and eclosion rates.</p></sec><sec id="mec15503-sec-0008"><label>2.6</label><title>Crawling assays</title><p>Six‐well plates filled with molasses/agar were prepared as arenas for crawling speed assays. Around 20 second instar larvae of each genotype were transferred to the wells of the plate. To stimulate crawling, a drop of yeast solution was placed in the middle of the wells just before video recordings started. Videos were recorded at 25 frames per second for around 60 s using a Sony HandyCam. Video analyses were done using the Ctrax fly tracker software (Branson, Robie, Bender, Perona, &amp; Dickinson, <xref rid="mec15503-bib-0009" ref-type="ref">2009</xref>) (Caltech). The average speeds were calculated in RStudio (RStudio Team, <xref rid="mec15503-bib-0042" ref-type="ref">2020</xref>) using the x, y coordinates over time.</p></sec><sec id="mec15503-sec-0009"><label>2.7</label><title>Climbing assay</title><p>The climbing assay was performed with the use of an automated fly‐climbing system adapted from a previously described set‐up (Willenbrink et al., <xref rid="mec15503-bib-0056" ref-type="ref">2016</xref>). The system employs a two‐storey acrylic tube rack (measuring 550 × 400 × 50 mm) capable of holding 20 standard Drosophila vials. The rack rests on a horizontal camshaft, with asymmetrical cams that cause the rack to rise and fall within a 4mm travel as the shaft rotates. The shaft itself is driven by a Marelli Motori MAA 63MB6 electric motor, at a rate of approx. 200 rpm, resulting in a violent and consistent shaking of the vials. The rack is marked with a horizontal line, at a height of 6cm from the base of each vial, in order to assess fly‐climbing ability.</p><p>Flies used for the assay were kept on standard fly food at 20°C and transferred (by tapping, without the use of CO<sub>2</sub>) to empty vials and loaded into the automated climbing system. The climbing assay was carried out at 20°C and involved 5 s of vial shaking; 8 s for climbing; image capture; 45 s of resting, repeated 13 times during a single experiment. No data were collected during repeats 1–3 to allow for habituation before data collection. Images were captured with a Canon EFS digital camera with an 18‐ to 55‐mm lens, positioned on a tripod at a height level with the centre of the climbing system. Captured images were scored manually to determine the number of flies above the 6cm line in each vial and the score for each vial averaged over the 10 data points.</p></sec><sec id="mec15503-sec-0010"><label>2.8</label><title>Longevity assay</title><p>To measure the longevity of mated flies, around 120 freshly emerged couples of each genotype were collected and placed in food vials. After three days, males and females were separated and transferred to fresh vials in groups of 10 flies per vial. Flies were kept at 25°C, 12:12‐hr photoperiod 65% RH for the entire experiment. Deaths were scored every day, and survivors were transferred to fresh food vials every three to four days.</p></sec><sec id="mec15503-sec-0011"><label>2.9</label><title>Statistical analysis</title><p>All statistical analyses used Genstat (18th Edition, VSN International). Insecticide lethal concentrations (LC50s) were calculated by probit analysis, and LC50s were considered significantly different when 95% confidence intervals (CIs) did not overlap. Data generated from the fecundity, fertility, climbing and crawling assays were analysed using one‐way ANOVA followed by the Bonferroni post hoc test. Larvae pupation and pupae eclosion rates were analysed using the Kruskal–Wallis test. Lifespan data were analysed using the log‐rank (Mantel–Cox) test against the lifespan of the control.</p></sec></sec><sec sec-type="results" id="mec15503-sec-0012"><label>3</label><title>RESULTS</title><sec id="mec15503-sec-0013"><label>3.1</label><title>Genetically engineering the nAChR of <italic toggle="yes">D. melanogaster</italic>
+</title><p>CRISPR/Cas9 was used to edit <italic toggle="yes">D. melanogaster nAChR</italic> genes and generate two fly strains. For the first strain, a precision knock‐in strategy, using two gRNAs (Table <xref rid="mec15503-sup-0002" ref-type="supplementary-material">S1</xref>) and a homology template construct (donor plasmid), introduced two nonsynonymous and seven synonymous point mutations within the <italic toggle="yes">nAChR_β1</italic> gene. The seven synonymous mutations were deliberately sited within the gRNA‐binding sites (three in one and four in the other) to prevent the re‐occurrence of Cas9‐induced double‐strand breaks at those positions once homology‐directed repair took place. The two nonsynonymous mutations were designed to give the replacement of an arginine by a threonine at position 81 and created a <italic toggle="yes">HpaI</italic> restriction site at that position. Donor and gRNA plasmids were co‐injected into syncytial blastoderm embryos of a transgenic strain that expresses the <italic toggle="yes">SpCas9</italic> gene in the germline cells under the control of the <italic toggle="yes">vasa</italic> promoter. Two out of 40 injected survivors transmitted the mutations to their offspring (Figure <xref rid="mec15503-fig-0001" ref-type="fig">1a</xref>). The detailed screening strategy used to identify the genome‐edited flies and to generate R81T homozygous strains is shown in Figure <xref rid="mec15503-sup-0001" ref-type="supplementary-material">S1</xref> (and described in Material and Methods). Further validation, using restriction digests, confirmed the presence of the <italic toggle="yes">HpaI</italic> site in the target region of engineered flies (Figure <xref rid="mec15503-fig-0001" ref-type="fig">1b</xref>). The introduced mutations had no effect on the levels of transcription or splicing of the <italic toggle="yes">nAChR_β1</italic> mRNA, as RT–PCR amplification of a fragment that included parts of exons 2 and 3 and covered all the introduced mutations showed that neither the intensity nor the size of the transcripts changed in the engineered flies compared with control flies (Figure <xref rid="mec15503-fig-0001" ref-type="fig">1c</xref>).</p><fig fig-type="FIGURE" xml:lang="en" id="mec15503-fig-0001" orientation="portrait" position="float"><label>FIGURE 1</label><caption><p>
+<bold>CRISPR‐mediated knock‐in of gene mutations leading to a R81T substitution in the nAChR_β1 subunit.</bold>
+<bold>(a)</bold> Genomic region encompassing the nAChR_β1 gene before and after R81T knock‐in. Red arrows indicate gRNA target sites. The donor plasmid carrying a 1004‐bp homology template fragment was used to introduce the desired mutations through CRISPR‐induced homology‐directed repair. Successful integration was confirmed by DNA sequencing. Nucleotide and amino acid changes are highlighted above the sequencing traces comparing control and R81T homozygous flies. <bold>(b)</bold> HpaI digestion of PCR products amplified from the genome of control, R81T heterozygous and R81T homozygous flies. (I) and (II) correspond to two independently generated R81T strains. Control flies produced a single, nondigested 600‐bp band following gel electrophoresis. Homozygous strains produced two smaller bands (400 and 200 bp) corresponding to a complete digestion of the PCR product. Heterozygous flies (the progeny of crosses between R81T homozygous and control flies) produced a mixture of the two with three bands being present on the gel. <bold>(c)</bold> RT<italic toggle="yes">–</italic>PCR analysis of the R81T region (exons 2 and 3 of <italic toggle="yes">nAChR_β1</italic> gene) from control, R81T heterozygous and R81T homozygous flies. The <italic toggle="yes">RpL32</italic> gene was used as a housekeeping control for standardizing expression levels. Genomic DNA and complementary DNA are abbreviated as gDNA and cDNA, respectively</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-1" position="float" orientation="portrait" xlink:href="MEC-29-2661-g001.jpg"/></fig><p>For the second edited fly strain, a knock‐out of the <italic toggle="yes">nAChR_</italic>α<italic toggle="yes">6</italic> gene (Δα6) was achieved by employing a marker knock‐in/gene knock‐out approach. Two gRNAs, designed to target both ends of the gene, and a donor plasmid carrying two 1‐kb homology arms surrounding the 3xP3‐DsRed marker were used to induce the replacement of the full gene by the fluorescent marker (Figure <xref rid="mec15503-fig-0002" ref-type="fig">2a</xref>). Flies carrying the deletion were identified by screening the F1 generation for the expression of DsRed in the eyes of adult flies (Figure <xref rid="mec15503-fig-0002" ref-type="fig">2b</xref>). F1 heterozygotes were then intercrossed and F2 homozygotes were identified based on the intensity of DsRed, as the intensity of the fluorescence is higher in homozygous strains carrying two copies of the marker. RT–PCRs confirmed the complete knock‐out of the gene in the engineered flies as no transcripts could be detected in two independently generated knock‐out strains (Figure <xref rid="mec15503-fig-0002" ref-type="fig">2c</xref>).</p><fig fig-type="FIGURE" xml:lang="en" id="mec15503-fig-0002" orientation="portrait" position="float"><label>FIGURE 2</label><caption><p>
+<bold>CRISPR‐mediated knock‐out of the <italic toggle="yes">nAChR_α6</italic> gene.</bold>
+<bold>(a)</bold> Genomic region encompassing the <italic toggle="yes">nAChR_α6</italic> gene before and after CRISPR‐mediated knock‐out. Red arrows indicate gRNA target sites. The donor plasmid carrying the 3xP3‐DsRed marker surrounded by two 1‐Kbp homology arms was used to replace the gene by the marker through CRISPR‐induced homology‐directed repair. Primers used to validate the knock‐in/knock‐out event are shown above sequencing traces. Sequencing traces shown in this figure are representative only. <bold>(b)</bold> Heads of a control fly and a nAChR_α<italic toggle="yes">6</italic> knock‐out fly under bright field and epifluorescence light. nAChR_α<italic toggle="yes">6</italic> knock‐out flies express the DsRed marker in the eyes under the control of the 3xP3 promoter. <bold>(c)</bold> RT<italic toggle="yes">–</italic>PCR analysis of a region of the <italic toggle="yes">nAChR_α6</italic> gene (exons 11 to 13) from control and two independently generated α<italic toggle="yes">6</italic> knock‐out strains (Δα<italic toggle="yes">6</italic> I and II). The <italic toggle="yes">RpL32</italic> gene was used as a housekeeping control for the expression levels. gDNA and cDNA stand for genomic and complementary DNA, respectively</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="MEC-29-2661-g002.jpg"/></fig></sec><sec id="mec15503-sec-0014"><label>3.2</label><title>Mutations in the nAChR of <italic toggle="yes">D. melanogaster</italic> alter the levels of resistance to multiple insecticides</title><p>To confirm the role of the mutations in resistance to insecticides, genome‐edited flies from the two strains were tested in dose–response mortality assays using five agonists of the nAChR: imidacloprid, acetamiprid, sulfoxaflor, flupyradifurone and spinosad (Table <xref rid="mec15503-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="mec15503-fig-0003" ref-type="fig">3</xref>). The first four insecticides bind at the α‐β interface of the receptor (Casida, <xref rid="mec15503-bib-0010" ref-type="ref">2018</xref>), whilst spinosad binds to the C‐terminal region of the α6 subunit (Somers, Nguyen, Lumb, Batterham, &amp; Perry, <xref rid="mec15503-bib-0048" ref-type="ref">2015</xref>). All heterozygous flies used originated from crosses using the control as mothers and the genome‐edited flies as fathers.</p><table-wrap id="mec15503-tbl-0001" xml:lang="en" content-type="TABLE" orientation="portrait" position="float"><label>TABLE 1</label><caption><p>Log dose probit mortality data</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><col style="border-right:solid 1px #000000" span="1"/><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Insecticide</th><th align="left" valign="top" rowspan="1" colspan="1">Strain</th><th align="left" valign="top" rowspan="1" colspan="1">LC50 (mg/L)</th><th align="left" valign="top" rowspan="1" colspan="1">95% CI</th><th align="left" valign="top" rowspan="1" colspan="1">Resistance ratio</th><th align="left" valign="top" rowspan="1" colspan="1">Dominance</th></tr></thead><tbody><tr><td align="left" rowspan="3" colspan="1">
+<bold>Imidacloprid</bold>
+</td><td align="left" rowspan="1" colspan="1">Control</td><td align="left" rowspan="1" colspan="1">69.9</td><td align="char" char="–" rowspan="1" colspan="1">53.4–91.5</td><td align="char" char="." rowspan="1" colspan="1">–</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Heter.</td><td align="left" rowspan="1" colspan="1">300.1</td><td align="char" char="–" rowspan="1" colspan="1">256.6–341.6</td><td align="char" char="." rowspan="1" colspan="1">4.3</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Homoz.</td><td align="left" rowspan="1" colspan="1">2,276</td><td align="char" char="–" rowspan="1" colspan="1">1,851–2,791</td><td align="char" char="." rowspan="1" colspan="1">32.6</td><td align="left" rowspan="1" colspan="1">−0.847</td></tr><tr><td align="left" rowspan="3" colspan="1">
+<bold>Acetamiprid</bold>
+</td><td align="left" rowspan="1" colspan="1">Control</td><td align="left" rowspan="1" colspan="1">66.4</td><td align="char" char="–" rowspan="1" colspan="1">45.6–88.8</td><td align="char" char="." rowspan="1" colspan="1">–</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Heter.</td><td align="left" rowspan="1" colspan="1">86.2</td><td align="char" char="–" rowspan="1" colspan="1">76.7–96.3</td><td align="char" char="." rowspan="1" colspan="1">1.3</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Homoz.</td><td align="left" rowspan="1" colspan="1">433</td><td align="char" char="–" rowspan="1" colspan="1">305.6–618</td><td align="char" char="." rowspan="1" colspan="1">6.5</td><td align="left" rowspan="1" colspan="1">−0.892</td></tr><tr><td align="left" rowspan="3" colspan="1">
+<bold>Sulfoxaflor</bold>
+</td><td align="left" rowspan="1" colspan="1">Control</td><td align="left" rowspan="1" colspan="1">571</td><td align="char" char="–" rowspan="1" colspan="1">521.5–620</td><td align="char" char="." rowspan="1" colspan="1">–</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Heter.</td><td align="left" rowspan="1" colspan="1">1,332</td><td align="char" char="–" rowspan="1" colspan="1">1,282–1,411</td><td align="char" char="." rowspan="1" colspan="1">2.3</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Homoz.</td><td align="left" rowspan="1" colspan="1">2,930</td><td align="char" char="–" rowspan="1" colspan="1">2,382–3,736</td><td align="char" char="." rowspan="1" colspan="1">5.1</td><td align="left" rowspan="1" colspan="1">−0.355</td></tr><tr><td align="left" rowspan="3" colspan="1">
+<bold>Flupyradifurone</bold>
+</td><td align="left" rowspan="1" colspan="1">Control</td><td align="left" rowspan="1" colspan="1">479.1</td><td align="char" char="–" rowspan="1" colspan="1">442–514.1</td><td align="char" char="." rowspan="1" colspan="1">–</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Heter.</td><td align="left" rowspan="1" colspan="1">892</td><td align="char" char="–" rowspan="1" colspan="1">802–977</td><td align="char" char="." rowspan="1" colspan="1">1.9</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Homoz.</td><td align="left" rowspan="1" colspan="1">3,290</td><td align="char" char="–" rowspan="1" colspan="1">3,015–3,633</td><td align="char" char="." rowspan="1" colspan="1">6.9</td><td align="left" rowspan="1" colspan="1">−0.706</td></tr><tr><td align="left" rowspan="5" colspan="1">
+<bold>Spinosad</bold>
+</td><td align="left" rowspan="1" colspan="1">Control</td><td align="left" rowspan="1" colspan="1">7.7</td><td align="char" char="–" rowspan="1" colspan="1">6.0–9.7</td><td align="char" char="." rowspan="1" colspan="1">–</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Heter.</td><td align="left" rowspan="1" colspan="1">6.1</td><td align="char" char="–" rowspan="1" colspan="1">5.4–7.0</td><td align="char" char="." rowspan="1" colspan="1">0.8</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">R81T Homoz.</td><td align="left" rowspan="1" colspan="1">3.1</td><td align="char" char="–" rowspan="1" colspan="1">2.2–4.3</td><td align="char" char="." rowspan="1" colspan="1">0.4</td><td align="left" rowspan="1" colspan="1">0.304</td></tr><tr><td align="left" rowspan="1" colspan="1">Δα6 Heter.</td><td align="left" rowspan="1" colspan="1">11.9</td><td align="char" char="–" rowspan="1" colspan="1">7.5–18.9</td><td align="char" char="." rowspan="1" colspan="1">1.6</td><td align="left" rowspan="1" colspan="1">–</td></tr><tr><td align="left" rowspan="1" colspan="1">Δα6 Homoz.</td><td align="left" rowspan="1" colspan="1">986.0</td><td align="char" char="–" rowspan="1" colspan="1">885–1,099</td><td align="char" char="." rowspan="1" colspan="1">164.1</td><td align="left" rowspan="1" colspan="1">−0.991</td></tr></tbody></table><table-wrap-foot id="mec15503-ntgp-0001"><title>Note</title><fn id="mec15503-note-0001"><p>LC50: lethal concentration necessary to kill 50% of the insects; 95% CI: confidence interval at 95% level.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><fig fig-type="FIGURE" xml:lang="en" id="mec15503-fig-0003" orientation="portrait" position="float"><label>FIGURE 3</label><caption><p>
+<bold>Nonlinear log dose–response curves for five agonists of the nAChR.</bold> Mortality of control and genome‐edited female flies after 48 hr exposure to increasing doses of <bold>(a)</bold> imidacloprid <bold>(b)</bold> acetamiprid <bold>(c)</bold> flupyradifurone <bold>(d)</bold> sulfoxaflor and <bold>(e)</bold> spinosad. Error bars represent standard deviations</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="MEC-29-2661-g003.jpg"/></fig><p>Flies homozygous for R81T showed moderate levels of resistance to imidacloprid, an N‐nitroguanidine neonicotinoid. The lethal concentration of imidacloprid necessary to kill 50% (LC50) of homozygous R81T flies was 32.6 times higher than that necessary to kill 50% of control flies with the same genetic background (LC50—resistance ratio (RR) of 32.6) (Table <xref rid="mec15503-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="mec15503-fig-0003" ref-type="fig">3a</xref>). In contrast, only low levels of resistance were seen for the N‐cyanoamidine neonicotinoid, acetamiprid (LC50—RR of 6.5), the sulfoximine, sulfoxaflor (LC50—RR of 5.1) and the butanolide, and flupyradifurone (LC50—RR of 6.9) (Table <xref rid="mec15503-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="mec15503-fig-0003" ref-type="fig">3b–d</xref>). When tested against spinosad, R81T homozygous flies were significantly more susceptible than control flies (LC50—RR of 0.4) (Table <xref rid="mec15503-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="mec15503-fig-0003" ref-type="fig">3e</xref>). Flies that were heterozygous for R81T showed low but significant increases in resistance to imidacloprid (LC50—RR of 4.3), sulfoxaflor (LC50—RR of 2.3) and flupyradifurone (LC50—RR of 1.9) (Table <xref rid="mec15503-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="mec15503-fig-0003" ref-type="fig">3a,c,d</xref>). The resistance caused by the R81T substitution was shown to be inherited as an incompletely recessive trait with dominance levels of −0.847, −0.892, −0.355 and −0.706 for imidacloprid, acetamiprid, sulfoxaflor and flupyradifurone, respectively (Table <xref rid="mec15503-tbl-0001" ref-type="table">1</xref>).</p><p>As has been reported previously (Perry et al., <xref rid="mec15503-bib-0036" ref-type="ref">2007</xref>; Zimmer et al., <xref rid="mec15503-bib-0060" ref-type="ref">2016</xref>), flies with a homozygous deletion of the <italic toggle="yes">nAChR‐α6</italic> gene (Δα6 flies) presented high levels of resistance to spinosad (LC50—RR of 164.1) (Table <xref rid="mec15503-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="mec15503-fig-0003" ref-type="fig">3e</xref>). Also, in accordance with the previous studies, the mode of inheritance of the resistance was almost completely recessive (D = −0.991) (Table <xref rid="mec15503-tbl-0001" ref-type="table">1</xref>).</p></sec><sec id="mec15503-sec-0015"><label>3.3</label><title>The R81T substitution in the nAChR_β1 subunit has a greater impact on the fitness of <italic toggle="yes">D. melanogaster</italic> than the knock‐out of the <italic toggle="yes">nAChR_</italic>α<italic toggle="yes">6</italic> gene</title><p>To investigate whether the resistance mutations confer any fitness costs to flies, strains carrying each of the two mutations, both in homozygosis and in heterozygosis, were assessed in comparison with a control strain for changes in fecundity, fertility, larval crawling, adult climbing and longevity.</p><p>Fecundity, measured by calculating the number of eggs produced by young mated female flies over a 24‐hr laying period, varied significantly between strains (ANOVA F<sub>4,71</sub> = 42.43, <italic toggle="yes">p</italic> = &lt; 0.001). R81T homozygous females laid significantly fewer eggs than the control strain (Bonferroni post hoc test, <italic toggle="yes">p</italic> = &lt; 0.0001, Figure <xref rid="mec15503-fig-0004" ref-type="fig">4a</xref>). Whilst controls laid an average of 10.16 ± 0.67 (mean ± SE) eggs per female, the mean fecundity of R81T females was 2.59 ± 0.43. Δα6 homozygous, R81T heterozygous and Δα6 heterozygous presented a mean fecundity of 8.8 ± 0.58, 10.25 ± 0.43 and 10.4 ± 0.27, respectively (Figure <xref rid="mec15503-fig-0004" ref-type="fig">4a</xref>).</p><fig fig-type="FIGURE" xml:lang="en" id="mec15503-fig-0004" orientation="portrait" position="float"><label>FIGURE 4</label><caption><p>
+<bold>Impact of nAChR resistance‐associated mutations on fecundity and fertility.</bold>
+<bold>(a)</bold> The number of eggs laid by single young mated female flies in a period of 24 hr <bold>(b)</bold> the number of pupae that originated from those eggs <bold>(c)</bold> the proportion of larvae that pupated and <bold>(d)</bold> pupae that eclosed after being transferred to new food vials. Box plots represent the interquartile ranges and the median value (horizontal line within boxes). Whiskers indicate the most extreme data within a 1.5 interquartile range. Error bars represent S.E.M., and statistical significance is indicated by different letter codes above the bars (one‐way ANOVA and Bonferroni multiple comparison test)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-7" position="float" orientation="portrait" xlink:href="MEC-29-2661-g004.jpg"/></fig><p>Fertility, measured by calculating the proportion of pupae generated from the laid eggs, also varied significantly between strains (ANOVA F<sub>4,71</sub> = 148.5, p = &lt; 0.0001). Both homozygous and heterozygous R81T females were significantly less fertile than the control (Bonferroni post hoc test, p = &lt; 0.0001, Figure <xref rid="mec15503-fig-0004" ref-type="fig">4b</xref>). The percentage of fertile eggs laid by each strain was 72.88 ± 3.02% for controls, 1.52 ± 1.04% for R81T homozygous, 73.5 ± 2.19% for Δα6 homozygous, 47.71 ± 3.24% for R81T heterozygous and 76.9 ± 1.62% for Δα6 heterozygous (Figure <xref rid="mec15503-fig-0004" ref-type="fig">4b</xref>). To test whether the differences in fertility were caused by larval mortality, L1 larvae were collected and transferred to new vials to calculate the proportion that went on to pupate. No significant differences between fly strains were detected for pupation rates (Kruskal–Wallis test H = 5.529, 4 <italic toggle="yes">df</italic>, <italic toggle="yes">p</italic> = .2372) (Figure <xref rid="mec15503-fig-0004" ref-type="fig">4c</xref>) or for pupal eclosion rates (Kruskal–Wallis test H = 7.096, 4 <italic toggle="yes">df</italic>, <italic toggle="yes">p</italic> = .1309) (Figure <xref rid="mec15503-fig-0004" ref-type="fig">4d</xref>).</p><p>Larval crawling performance, assessed by measuring the speed of second‐instar larvae moving on 2% agar/molasses plates, varied between strains (ANOVA F<sub>4,79</sub> = 10.98, <italic toggle="yes">p</italic> &lt; .0001). Larvae of the R81T homozygous strain were significantly slower than the control strain (Bonferroni post hoc test, p = &lt; 0.05, Figure <xref rid="mec15503-fig-0005" ref-type="fig">5a</xref>). The mean velocity of R81T homozygous and control larvae was 0.310 ± 0.021 and 0.456 ± 0.025 (mm/sec ± SE), respectively. The other three strains, with mean velocities of 0.525 ± 0.030 mm/sec (Δα6 homozygous), 0.574 ± 0.039 mm/sec (R81T heterozygous) and 0.516 ± 0.031 mm/sec (Δα6 heterozygous), did not significantly differ from the control strain (Figure <xref rid="mec15503-fig-0005" ref-type="fig">5a</xref>).</p><fig fig-type="FIGURE" xml:lang="en" id="mec15503-fig-0005" orientation="portrait" position="float"><label>FIGURE 5</label><caption><p>
+<bold>Impact of nAChR resistance‐associated mutations on mobility.</bold>
+<bold>(a)</bold> The median average speed of crawling larvae <bold>(b)</bold> the percentage of adult female and <bold>(c)</bold> male flies that climbed six centimetres or more in eight seconds after being struck to the bottom of a vial. Box plots represent the interquartile ranges and the median value (horizontal line within boxes). Whiskers indicate the most extreme data within a 1.5 interquartile range. Error bars represent S.E.M., and statistical significance is indicated by different letter codes above the bars (one‐way ANOVA and Bonferroni multiple comparison test)</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-9" position="float" orientation="portrait" xlink:href="MEC-29-2661-g005.jpg"/></fig><p>Climbing performance, assessed by measuring the percentage of adult flies able to cross a mark at a height of 6 cm within 8 s of being forced to the bottom of a vial, varied significantly between strains (ANOVA F<sub>4,30</sub> = 42.00, p = &lt; 0.001). R81T homozygous females were significantly slower than the control strain (Bonferroni post hoc test, p = &lt; 0.0001, Figure <xref rid="mec15503-fig-0005" ref-type="fig">5b</xref>). Whilst just 6.01 ± 1.85% of R81T homozygous female flies managed to climb past the mark, females of the other four strains had a success rate of &gt; 40%, with 43.78 ± 0.81% of control females crossing the line over the same period of time (Figure <xref rid="mec15503-fig-0005" ref-type="fig">5a</xref>). These differences, however, were less clear for males (ANOVA F<sub>4,30</sub> = 4.79, <italic toggle="yes">p</italic> =.004) (Figure <xref rid="mec15503-fig-0005" ref-type="fig">5b</xref>) where R81T homozygous flies were again the slowest, but the proportion that managed to cross the mark was not significantly different from that of controls (29.46 ± 6.34% versus 46.00 ± 2.41%) (Bonferroni post hoc test, p = &gt; 0.05, Figure <xref rid="mec15503-fig-0005" ref-type="fig">5c</xref>). The deletion of the <italic toggle="yes">nAChR_α</italic>6 gene had no effect on climbing performance of males or females. The success rate observed for Δα6 homozygous flies was 46.86 ± 3.30% (females) and 45.23 ± 1.70% (males). For Δα6 heterozygous flies, these were 40.15 ± 2.76% (females) and 38.16 ± 1.26% (males) (Figure <xref rid="mec15503-fig-0005" ref-type="fig">5b‐c</xref>).</p><p>Longevity, or lifespan, measured by scoring mortality of flies over time, was impacted by both mutations (Figure <xref rid="mec15503-fig-0006" ref-type="fig">6a,b</xref>). R81T heterozygous females showed a significant increase in median lifespan when compared to control females (44.5 versus 27.0 days, <italic toggle="yes">p</italic> = .0002, log‐rank (Mantel–Cox) test), but the other strains did not differ from the controls (Figure <xref rid="mec15503-fig-0006" ref-type="fig">6a</xref> and Table <xref rid="mec15503-sup-0003" ref-type="supplementary-material">S2</xref>). In contrast, males of all but the Δα6 heterozygous strain had a significant reduction in lifespan compared with the control males. The median lifespan of Δα6 heterozygous male flies was six days longer than that of control flies (53 versus 47 days, <italic toggle="yes">p</italic> = .0007). R81T homozygous males presented the shortest median lifespan of 16 days (Figure <xref rid="mec15503-fig-0006" ref-type="fig">6b</xref> and Table <xref rid="mec15503-sup-0003" ref-type="supplementary-material">S2</xref>).</p><fig fig-type="FIGURE" xml:lang="en" id="mec15503-fig-0006" orientation="portrait" position="float"><label>FIGURE 6</label><caption><p>
+<bold>Impact of nAChR resistance‐associated mutations on longevity.</bold>
+<bold>(a)</bold> Lifespan of female and <bold>(b)</bold> male flies when maintained under optimal conditions at 25°C. Statistical significance was tested using the log‐rank (Mantel–Cox) test against the survival of control flies (**<italic toggle="yes">p</italic> &lt; .001 and ***<italic toggle="yes">p</italic> &lt; .0001). Statistics for survival curves are also summarized in Table S2</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-11" position="float" orientation="portrait" xlink:href="MEC-29-2661-g006.jpg"/></fig><p>In summary, comparisons against control flies with the same genetic background showed that fecundity, fertility, crawling and climbing performances were all negatively impacted by the R81T substitution, but not by the deletion of the <italic toggle="yes">nAChR_</italic>α<italic toggle="yes">6</italic> gene. Longevity assays suggested that both mutations significantly reduce the lifespan of male flies but have no effect on the lifespan of females.</p></sec></sec><sec sec-type="discussion" id="mec15503-sec-0016"><label>4</label><title>DISCUSSION</title><p>Resistance management strategies for pest insects are often based on rotating and/or combining insecticides with differing modes of action. It is assumed that, as resistance has a genetic basis, the frequency of an allele that confers resistance to one compound (with a presumed associated fitness cost) will decline when a second compound (or no compound) is used (see Cloyd, <xref rid="mec15503-bib-0012" ref-type="ref">2010</xref>). But is resistance always costly and how can this be best assessed? The answers to these questions are central to the formulation of effective pest management strategies (Ffrench‐Constant &amp; Bass, <xref rid="mec15503-bib-0017" ref-type="ref">2017</xref>).</p><p>Previous studies aiming to gain an understanding of the relationship between pesticide resistance and fitness costs have mainly relied on time‐consuming and highly laborious methods to generate near‐isogenic lines (NILs). These methods involved multiple rounds of genotyping and/or selection‐driven backcrosses with the aim of replacing most of the genome of the resistant strain with the genome of the susceptible strain (Tsukamoto, <xref rid="mec15503-bib-0051" ref-type="ref">1983</xref>). Another drawback of NILs is that when alleles are in close proximity on a chromosome, they tend to be inherited together. If such alleles play an additive role in resistance, for example the kdr/ skdr mutations in the voltage‑gated sodium channel (Field,Davies, O’Reilly, Williamson, &amp; Wallace, <xref rid="mec15503-bib-0018" ref-type="ref">2017</xref>), the dissection of the contribution of a particular allele towards resistance and any associated fitness costs becomes unfeasible. However, despite the technical and genetic barriers, the generation of NILs has been successfully used to study insecticide resistance and fitness in a number of arthropod species of economic importance including the Australian sheep blowfly, <italic toggle="yes">Lucilia cuprina</italic> (McKenzie, Whitten, &amp; Adena, <xref rid="mec15503-bib-0033" ref-type="ref">1982</xref>), the fall armyworm, <italic toggle="yes">Spodoptera frugiperda</italic> (Horikoshi et al., <xref rid="mec15503-bib-0023" ref-type="ref">2016</xref>), the diamondback moth, <italic toggle="yes">P. xylostella</italic> (Zhu et al., <xref rid="mec15503-bib-0059" ref-type="ref">2016</xref>), the western flower thrip, <italic toggle="yes">Frankliniella occidentalis</italic> (Li et al., <xref rid="mec15503-bib-0030" ref-type="ref">2017</xref>), the common housefly, <italic toggle="yes">Musca domestica</italic> (Azhar, Khan, &amp; Khan, <xref rid="mec15503-bib-0001" ref-type="ref">2018</xref>), and the two‐spotted spider mite, <italic toggle="yes">Tetranychus urticae</italic> (Bajda et al., <xref rid="mec15503-bib-0002" ref-type="ref">2018</xref>).</p><p>Recent advances in genome‐editing technologies have allowed precision‐targeted modifications in the genome of eukaryotes (Gaj, Gersbach, &amp; Barbas, <xref rid="mec15503-bib-0019" ref-type="ref">2013</xref>). This has proven particularly useful to validate target‐site resistance mutations (reviewed in Homem &amp; Davies, <xref rid="mec15503-bib-0022" ref-type="ref">2018</xref>) and, as presented in this study, to test whether these mutations carry any fitness penalties. By introducing resistance mutations in the same genetic background, comparisons between resistant and susceptible strains can easily and reliably be made. Not surprisingly, the model organism <italic toggle="yes">D. melanogaster</italic> has pioneered these studies. In fact, the first two target‐site resistance mutations edited in the genome of an insect were introduced in the <italic toggle="yes">nAChR_</italic>α<italic toggle="yes">6</italic> gene of <italic toggle="yes">D. melanogaster</italic> using CRISPR/Cas9 (Somers et al., <xref rid="mec15503-bib-0048" ref-type="ref">2015</xref>; Zimmer et al., <xref rid="mec15503-bib-0060" ref-type="ref">2016</xref>).</p><p>Early site‐directed mutagenesis studies using recombinant chicken nAChR proteins suggested that the low affinity of the neonicotinoid imidacloprid towards the vertebrate receptor was due to the presence of a threonine at position 77 (T77) and a glutamic acid at position 79 (E79) of the β2 subunit (Shimomura et al., <xref rid="mec15503-bib-0046" ref-type="ref">2006</xref>). Amino acid replacements that mimic the insect receptor (T77R and E79V) drastically increased the affinity of the receptor to imidacloprid. Based on computational modelling, the study also suggested that the higher affinity towards the mimicked insect receptors was mainly due to the interaction of the nitro group of imidacloprid with the basic residues at position 77. It was therefore interesting when analogous R‐to‐T substitutions were later found in the <italic toggle="yes">nAChR_β1</italic> subunit of neonicotinoid resistant populations of two aphid species, <italic toggle="yes">M. persicae</italic> (Bass et al., <xref rid="mec15503-bib-0005" ref-type="ref">2011</xref>) and <italic toggle="yes">Aphis gossypii</italic> (Koo, An, Park, Kim, &amp; Kim, <xref rid="mec15503-bib-0027" ref-type="ref">2014</xref>; Shi et al., <xref rid="mec15503-bib-0044" ref-type="ref">2012</xref>), suggesting a role for this substitution in resistance to neonicotinoid insecticides.</p><p>The present study confirms that the R81T substitution causes resistance to neonicotinoid insecticides and in accordance with previous studies, there is a greater effect on the resistance to imidacloprid, a N‐nitroguanidine neonicotinoid, compared with acetamiprid, a N‐cyanoamidine neonicotinoid and sulfoxaflor, a sulfoxamine insecticide (Hirata, Jouraku, Kuwazaki, Kanazawa, &amp; Iwasa, <xref rid="mec15503-bib-0021" ref-type="ref">2017</xref>; Wang, Watson, Loso, &amp; Sparks, <xref rid="mec15503-bib-0055" ref-type="ref">2016</xref>). The results also suggest that the R81T substitution causes low levels of cross‐resistance to flupyradifurone, a relatively new butenolide insecticide that has been proposed as an alternative to neonicotinoids (Nauen et al., <xref rid="mec15503-bib-0035" ref-type="ref">2015</xref>). However, differences in the magnitude of the resistance ratios observed for aphids compared to our genome‐edited flies suggest that R81T is not the only mechanism of resistance in the <italic toggle="yes">M. persicae</italic> and <italic toggle="yes">A. gossypii</italic> strains. This is supported by the fact that, at least in <italic toggle="yes">M. persicae</italic>, metabolic resistance mediated by the cytochrome P450 CYP6CY3 plays a major role in neonicotinoid resistance (Bass et al., <xref rid="mec15503-bib-0006" ref-type="ref">2013</xref>; Puinean et al., <xref rid="mec15503-bib-0039" ref-type="ref">2010</xref>).</p><p>In contrast to neonicotinoids, target‐site mutations that confer resistance to spinosyns have already been identified in many insect pest species (Bao et al., <xref rid="mec15503-bib-0003" ref-type="ref">2014</xref>; Baxter et al., <xref rid="mec15503-bib-0007" ref-type="ref">2010</xref>; Berger et al., <xref rid="mec15503-bib-0008" ref-type="ref">2016</xref>; Hsu et al., <xref rid="mec15503-bib-0024" ref-type="ref">2012</xref>; Puinean, Lansdell, Collins, Bielza, &amp; Millar, <xref rid="mec15503-bib-0040" ref-type="ref">2013</xref>; Silva et al., <xref rid="mec15503-bib-0047" ref-type="ref">2016</xref>; Wan et al., <xref rid="mec15503-bib-0053" ref-type="ref">2018</xref>; Wang, Wang, et al., <xref rid="mec15503-bib-0054" ref-type="ref">2016</xref>), the first being a null mutation in the <italic toggle="yes">nAChR_α6</italic> gene of <italic toggle="yes">D. melanogaster</italic> (Perry et al., <xref rid="mec15503-bib-0036" ref-type="ref">2007</xref>). The high degree of conservation of nAChR subunits across insect species, combined with no obvious fitness costs associated with this mutation in <italic toggle="yes">D. melanogaster</italic> (no differences were observed in survival from first‐instar larval stage to adulthood), led Perry et al. (Perry et al., <xref rid="mec15503-bib-0036" ref-type="ref">2007</xref>) to speculate that spinosad resistance in field populations could be caused by loss‐of‐function mutations in <italic toggle="yes">nAChR_α6</italic> orthologs. This was later confirmed in crop pests including the diamondback moth, <italic toggle="yes">P. xylostella</italic> (Baxter et al., <xref rid="mec15503-bib-0007" ref-type="ref">2010</xref>; Wang, Wang et al., <xref rid="mec15503-bib-0054" ref-type="ref">2016</xref>), the oriental fruit fly, <italic toggle="yes">Bactrocera dorsalis</italic> (Hsu et al., <xref rid="mec15503-bib-0024" ref-type="ref">2012</xref>), the tomato leaf miner, <italic toggle="yes">Tuta absoluta</italic> (Berger et al., <xref rid="mec15503-bib-0008" ref-type="ref">2016</xref>), and western flower thrips, <italic toggle="yes">Frankliniella occidentalis</italic> (Wan et al., <xref rid="mec15503-bib-0053" ref-type="ref">2018</xref>).</p><p>In line with data presented here, we speculate that fitness costs (or lack of) may at least partially explain the difference between the rapid and widespread evolution of target‐site resistance to spinosad compared with the slow and restricted evolution of target‐site resistance to neonicotinoids. Our data show that the R81T substitution confers a significant fitness cost to homozygous but not heterozygous <italic toggle="yes">D. melanogaster</italic> strains, with homozygous female flies producing fewer and less fertile eggs. R81T homozygous larvae were also shown to be slower at crawling than the other strains, whilst adults were less responsive in climbing assays. Furthermore, R81T homozygous and heterozygous male flies had a shorter median lifespan when compared to male control flies. Altogether, these results suggest that a strong fitness cost is associated with the R81T substitution in <italic toggle="yes">D. melanogaster</italic>. In contrast, flies resistant to spinosad, which had almost their entire <italic toggle="yes">nAChR_α6</italic> gene deleted, performed similarly to the controls in all but the longevity assay, where both homozygous and heterozygous males presented shorter median lifespans when compared to male control flies. These results suggest a very low fitness cost associated with target‐site resistance to spinosad and are in accordance with what has been observed in other spinosad‐resistant <italic toggle="yes">D. melanogaster</italic> strains (Perry et al., <xref rid="mec15503-bib-0036" ref-type="ref">2007</xref>; Zimmer et al., <xref rid="mec15503-bib-0060" ref-type="ref">2016</xref>).</p><p>But why does a single amino acid change in the β1 subunit seem to be much more detrimental to flies than the deletion of the whole α6 subunit? To answer this question, one must first understand how the receptor assembles and functions. nAChRs are formed of five subunits, each presenting a di‐cysteine loop (Cys‐loop) in the N‐terminal, extracellular domain. The subunits are classified into α and non‐α types according to the presence (α subunits) or absence (non‐α subunits) of vicinal cysteine residues in the loop C. The combination of different subunits forms multiple functional heteropentamers or homopentamers with distinct functional and pharmacological profiles. The interface between two subunits presents six separate loops (A–F) that make up the binding pocket of ACh, the molecule that mediates cholinergic neurotransmission (Matsuda, Shimomura, Ihara, Akamatsu, &amp; Sattelle, <xref rid="mec15503-bib-0032" ref-type="ref">2005</xref>). Competitive inhibition assays using ACh and [<sup>3</sup>H] imidacloprid suggested that imidacloprid and ACh bind to the same pocket in the nAChR (Liu, Latli, &amp; Casida, <xref rid="mec15503-bib-0031" ref-type="ref">1995</xref>). This was later supported by crystallography studies using <italic toggle="yes">Lymnaea stagnalis</italic> acetylcholine‐binding protein (Ls‐AChBP), a protein structurally similar to the extracellular domain of nAChRs and presenting all the six A–F loops that make up the binding site of ACh (Ihara et al., <xref rid="mec15503-bib-0025" ref-type="ref">2008</xref>). Site‐directed mutagenesis of the chicken α7 nAChR subunit expressed in <italic toggle="yes">Xenopus laevis</italic> oocytes showed that mutations of the residue at position 79, equivalent to position 81 in <italic toggle="yes">M. persicae</italic> β1 subunit, not only interfered with the affinity towards neonicotinoids but also, to a lesser extent, affected the interaction with ACh (Shimomura et al., <xref rid="mec15503-bib-0045" ref-type="ref">2002</xref>). Therefore, the phenotypes observed in <italic toggle="yes">D. melanogaster</italic> carrying the R81T substitution could be related to an alteration in the responsiveness of the receptor towards ACh. Such alterations are likely to disturb cholinergic neurotransmission and impair biological functions. The lack of fitness costs associated with the deletion of the <italic toggle="yes">nAChR_α6</italic> gene is probably due to the redundancy of this subunit for the formation of functional receptors. As presented here and by others, this gene is not essential for the viability of insects (Baxter et al., <xref rid="mec15503-bib-0007" ref-type="ref">2010</xref>; Hsu et al., <xref rid="mec15503-bib-0024" ref-type="ref">2012</xref>; Perry et al., <xref rid="mec15503-bib-0036" ref-type="ref">2007</xref>; Rinkevich et al., <xref rid="mec15503-bib-0041" ref-type="ref">2010</xref>; Zimmer et al., <xref rid="mec15503-bib-0060" ref-type="ref">2016</xref>). Conversely, this is unlikely to be true for the <italic toggle="yes">nAChR_β1</italic> gene in which a loss‐of‐function mutation has never been reported. In addition, spinosad has been shown to bind to the C‐terminal region of the α6 subunit (Somers et al., <xref rid="mec15503-bib-0048" ref-type="ref">2015</xref>), away from the ACh binding pocket. Therefore, even spinosad resistance mutations that do not result in loss of function (Puinean, Lansdell, et al., <xref rid="mec15503-bib-0040" ref-type="ref">2013</xref>; Silva et al., <xref rid="mec15503-bib-0047" ref-type="ref">2016</xref>; Somers et al., <xref rid="mec15503-bib-0048" ref-type="ref">2015</xref>) are less likely to interfere with the affinity of the receptor towards ACh.</p><p>Altogether, the results presented here demonstrate that an R81T substitution in the nAChR_β1 subunit of <italic toggle="yes">D. melanogaster</italic> confers a moderate level of resistance to neonicotinoids (and other insecticides that target this receptor) and carries a significant fitness cost to the insect. Combined with the fact that field‐evolved (R81T‐associated) resistance to neonicotinoids has only been detected in two aphid species, despite the long term and widespread use of these insecticides, this suggest that fitness costs associated with such mutations in the nAChR_β1 subunit may have precluded target‐site resistance from evolving in other insect species. By contrast, the apparent low fitness costs combined with the high levels of insecticide resistance caused by loss‐of‐function mutations in the nAChR_α6 subunit might have accelerated the evolution of target‐site resistance to spinosad in multiple insect species. It is important to highlight here, however, that a degree of caution should be applied when extrapolating experimental findings across species as conflicting results have previously been reported using different methodologies. For example, chitin synthases are enzymes involved in chitin biosynthesis and are the target of etoxazole, benzoylurea and buprofezin insecticides/acaricides. Resistance to these compounds has been attributed to mutations (I1017F, I1042M) in the equivalent position on the chitin synthase (<italic toggle="yes">CHS1</italic>) gene of <italic toggle="yes">T. urticae</italic> (Van Leeuwen et al., <xref rid="mec15503-bib-0052" ref-type="ref">2012</xref>) and <italic toggle="yes">P. xylostella</italic> (Douris et al., <xref rid="mec15503-bib-0016" ref-type="ref">2016</xref>). Douris and co‐workers (Douris et al., <xref rid="mec15503-bib-0016" ref-type="ref">2016</xref>) used CRISPR/Cas9 to introduce the equivalent mutations (I1056M/F) in the ortholog <italic toggle="yes">CHS1</italic> gene of <italic toggle="yes">D. melanogaster</italic> and showed that they indeed confer strong levels of resistance against CHS inhibitors. The authors also reported that the mutations had no impact on the fitness of these modified flies in comparison with a control of identical genetic background. However, a latter study using <italic toggle="yes">T. urticae</italic> NILs suggested that the I1017F mutation is associated with a significant fitness cost in spider mites (Bajda et al., <xref rid="mec15503-bib-0002" ref-type="ref">2018</xref>). Therefore, to avoid any possible misinterpretations, trade‐offs between resistance and fitness should ideally always be assessed in the organism in which resistance has evolved. However, this is not always practical; for example, several species of aphid predominantly present a parthenogenetic life cycle and this makes genetic crosses highly challenging and the generation of NILs impractical. Furthermore, despite a recent report on the first successful generation of a genome‐edited aphid strain using CRISPR/Cas9 (Le Trionnaire et al., <xref rid="mec15503-bib-0029" ref-type="ref">2019</xref>), genome editing in aphids remains extremely challenging and laborious. Due to such technical challenges, it has not yet been possible to assess the fitness cost of the R81T substitution directly in aphids. Thus, alternative strategies such as the use of <italic toggle="yes">D. melanogaster</italic> as a model system, although not ideal, are of great value in shedding light on the potential impact of such resistance mutations on fitness. We would also emphasize that since environmental factors can play a significant role in influencing fitness costs associated with resistance, what is observed in a controlled environment laboratory study may not truly reflect what happens in the field. In order to further validate our hypothesis that fitness costs (or the lack of) could play an important role in shaping the spatial and temporal development of target‐site resistance against neonicotinoids and spinosyns, we would need to introduce these mutations into the genome of other insect species. Ideally, these modified strains should then be tested under semi‐realistic field conditions and in competition with insects sharing the same genetic background. Fortunately, recent advances in genetic transformation and genome editing in nonmodel insects (rather than our current reliance on Drosophila) will soon allow scientist to validate these hypotheses in the actual pest insect under semi‐realistic field conditions.</p></sec><sec id="mec15503-sec-0018"><title>AUTHOR CONTRIBUTIONS</title><p>R.A.H., M.W., L.M.F. and T.G.E.D. conceived the project and designed the experiments. R.A.H., B.B., E.R. and Y. T. performed the experiments. R.A.H. analysed the data. R.A.H. and T.G.E.D wrote the manuscript with feedback from all authors.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material content-type="local-data" id="mec15503-sup-0003" position="float" orientation="portrait"><caption><p>FIGURE S1:</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MEC-29-2661-s001.pdf" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="mec15503-sup-0001" position="float" orientation="portrait"><caption><p>TABLE S1:</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MEC-29-2661-s002.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="mec15503-sup-0002" position="float" orientation="portrait"><caption><p>TABLE S2:</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MEC-29-2661-s003.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="mec15503-sec-0017"><title>ACKNOWLEDGEMENTS</title><p>The work at Rothamsted forms part of the Smart Crop Protection (SCP) strategic programme (BBS/OS/CP/000001) funded through the Biotechnology and Biological Sciences Research Council's Industrial Strategy Challenge Fund. ER was supported by a BBSRC‐CASE studentship from Bayer CropScience and BB by a Nottingham BBSRC DTP studentship. YT was supported by the Chinese Scholarship Council (No. 201708150008). We would like to thank Heather Angus (Rothamsted Research) for providing technical support and maintaining the Drosophila stocks, Jess Evans (Rothamsted Research) for writing the R function used to calculate larval crawling speed and David Finnegan (University of Edinburgh) for providing the balancer strain.</p></ack><sec sec-type="data-availability" id="mec15503-sec-0020"><title>DATA AVAILABILITY STATEMENT</title><p>Raw data that support the findings of this study are openly available in Dryad at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://doi:10.5061/dryad.v9s4mw6sc" specific-use="software is-supplemented-by">http://doi:10.5061/dryad.v9s4mw6sc</ext-link>. Primer sequences are provided in Supporting Information. Flies strains will be made available upon request.</p></sec><ref-list content-type="cited-references" id="mec15503-bibl-0001"><title>REFERENCES</title><ref id="mec15503-bib-0001"><mixed-citation publication-type="journal" id="mec15503-cit-0001">
+<string-name name-style="western">
+<surname>Azhar</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Khan</surname>, <given-names>H. A. A.</given-names>
+</string-name> (<year>2018</year>). <article-title>Spinosad resistance affects biological parameters of Musca domestica Linnaeus</article-title>. <source xml:lang="en">Scientific Reports</source>, <volume>8</volume>(<issue>1</issue>), <fpage>1</fpage>–<lpage>7</lpage>. <pub-id pub-id-type="doi">10.1038/s41598-018-32445-8</pub-id>
+<pub-id pub-id-type="pmid">30232466</pub-id><pub-id pub-id-type="pmcid">PMC6145934</pub-id></mixed-citation></ref><ref id="mec15503-bib-0002"><mixed-citation publication-type="journal" id="mec15503-cit-0002">
+<string-name name-style="western">
+<surname>Bajda</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riga</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wybouw</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papadaki</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ouranou</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fotoukkiaii</surname>, <given-names>S. M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Van Leeuwen</surname>, <given-names>T.</given-names>
+</string-name> (<year>2018</year>). <article-title>Fitness costs of key point mutations that underlie acaricide target‐site resistance in the two‐spotted spider mite Tetranychus urticae</article-title>. <source xml:lang="en">Evolutionary Applications</source>, <volume>11</volume>(<issue>9</issue>), <fpage>1540</fpage>–<lpage>1553</lpage>. <pub-id pub-id-type="doi">10.1111/eva.12643</pub-id>
+<pub-id pub-id-type="pmid">30344626</pub-id><pub-id pub-id-type="pmcid">PMC6183448</pub-id></mixed-citation></ref><ref id="mec15503-bib-0003"><mixed-citation publication-type="journal" id="mec15503-cit-0003">
+<string-name name-style="western">
+<surname>Bao</surname>, <given-names>W. X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narai</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakano</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaneda</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murai</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sonoda</surname>, <given-names>S.</given-names>
+</string-name> (<year>2014</year>). <article-title>Spinosad resistance of melon thrips, Thrips palmi, is conferred by G275E mutation in α6 subunit of nicotinic acetylcholine receptor and cytochrome P450 detoxification</article-title>. <source xml:lang="en">Pesticide Biochemistry and Physiology</source>, <volume>112</volume>(<issue>1</issue>), <fpage>51</fpage>–<lpage>55</lpage>. <pub-id pub-id-type="doi">10.1016/j.pestbp.2014.04.013</pub-id>
+<pub-id pub-id-type="pmid">24974117</pub-id></mixed-citation></ref><ref id="mec15503-bib-0004"><mixed-citation publication-type="journal" id="mec15503-cit-0004">
+<string-name name-style="western">
+<surname>Bass</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denholm</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williamson</surname>, <given-names>M. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nauen</surname>, <given-names>R.</given-names>
+</string-name> (<year>2015</year>). <article-title>The global status of insect resistance to neonicotinoid insecticides</article-title>. <source xml:lang="en">Pesticide Biochemistry and Physiology</source>, <volume>121</volume>, <fpage>78</fpage>–<lpage>87</lpage>. <pub-id pub-id-type="doi">10.1016/j.pestbp.2015.04.004</pub-id>
+<pub-id pub-id-type="pmid">26047114</pub-id></mixed-citation></ref><ref id="mec15503-bib-0005"><mixed-citation publication-type="journal" id="mec15503-cit-0005">
+<string-name name-style="western">
+<surname>Bass</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Puinean</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andrews</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cutler</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniels</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elias</surname>, <given-names>J.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Slater</surname>, <given-names>R.</given-names>
+</string-name> (<year>2011</year>). <article-title>Mutation of a nicotinic acetylcholine receptor β subunit is associated with resistance to neonicotinoid insecticides in the aphid Myzus persicae</article-title>. <source xml:lang="en">BMC Neuroscience</source>, <volume>12</volume>(<issue>1</issue>), <fpage>51</fpage>
+<pub-id pub-id-type="doi">10.1186/1471-2202-12-51</pub-id>
+<pub-id pub-id-type="pmid">21627790</pub-id><pub-id pub-id-type="pmcid">PMC3121619</pub-id></mixed-citation></ref><ref id="mec15503-bib-0006"><mixed-citation publication-type="journal" id="mec15503-cit-0006">
+<string-name name-style="western">
+<surname>Bass</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zimmer</surname>, <given-names>C. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riveron</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilding</surname>, <given-names>C. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wondji</surname>, <given-names>C. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaussmann</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Nauen</surname>, <given-names>R.</given-names>
+</string-name> (<year>2013</year>). <article-title>Gene amplification and microsatellite polymorphism underlie a recent insect host shift</article-title>. <source xml:lang="en">Proceedings of the National Academy of Sciences of the United States of America</source>, <volume>110</volume>(<issue>48</issue>), <fpage>19460</fpage>–<lpage>19465</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1314122110</pub-id>
+<pub-id pub-id-type="pmid">24218582</pub-id><pub-id pub-id-type="pmcid">PMC3845143</pub-id></mixed-citation></ref><ref id="mec15503-bib-0007"><mixed-citation publication-type="journal" id="mec15503-cit-0007">
+<string-name name-style="western">
+<surname>Baxter</surname>, <given-names>S. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dawson</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>J.‐Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vogel</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shelton</surname>, <given-names>A. M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Jiggins</surname>, <given-names>C. D.</given-names>
+</string-name> (<year>2010</year>). <article-title>Mis‐spliced transcripts of nicotinic acetylcholine receptor α6 are associated with field evolved spinosad resistance in Plutella xylostella (L.)</article-title>. <source xml:lang="en">PLoS Genetics</source>, <volume>6</volume>(<issue>1</issue>), <elocation-id>e1000802</elocation-id>
+<pub-id pub-id-type="doi">10.1371/journal.pgen.1000802</pub-id>
+<pub-id pub-id-type="pmid">20062520</pub-id><pub-id pub-id-type="pmcid">PMC2792709</pub-id></mixed-citation></ref><ref id="mec15503-bib-0008"><mixed-citation publication-type="journal" id="mec15503-cit-0008">
+<string-name name-style="western">
+<surname>Berger</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Puinean</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Randall</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zimmer</surname>, <given-names>C. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Silva</surname>, <given-names>W. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bielza</surname>, <given-names>P.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Bass</surname>, <given-names>C.</given-names>
+</string-name> (<year>2016</year>). <article-title>Insecticide resistance mediated by an exon skipping event</article-title>. <source xml:lang="en">Molecular Ecology</source>, <volume>25</volume>(<issue>22</issue>), <fpage>5692</fpage>–<lpage>5704</lpage>. <pub-id pub-id-type="doi">10.1111/mec.13882</pub-id>
+<pub-id pub-id-type="pmid">27748560</pub-id><pub-id pub-id-type="pmcid">PMC5111602</pub-id></mixed-citation></ref><ref id="mec15503-bib-0009"><mixed-citation publication-type="journal" id="mec15503-cit-0009">
+<string-name name-style="western">
+<surname>Branson</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robie</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bender</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perona</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Dickinson</surname>, <given-names>M.</given-names>
+</string-name> (<year>2009</year>). <article-title>High‐throughput ethomics in large groups of Drosophila</article-title>. <source xml:lang="en">Nature Methods</source>, <volume>6</volume>(<issue>6</issue>), <fpage>451</fpage>–<lpage>457</lpage>. <pub-id pub-id-type="doi">10.1038/nmeth.1328</pub-id>
+<pub-id pub-id-type="pmid">19412169</pub-id><pub-id pub-id-type="pmcid">PMC2734963</pub-id></mixed-citation></ref><ref id="mec15503-bib-0010"><mixed-citation publication-type="journal" id="mec15503-cit-0010">
+<string-name name-style="western">
+<surname>Casida</surname>, <given-names>J. E.</given-names>
+</string-name> (<year>2018</year>). <article-title>Neonicotinoids and other insect nicotinic receptor competitive modulators: progress and prospects</article-title>. <source xml:lang="en">Annual Review of Entomology</source>, <volume>63</volume>(<issue>1</issue>), <fpage>125</fpage>–<lpage>144</lpage>. <pub-id pub-id-type="doi">10.1146/annurev-ento-020117-043042</pub-id>
+<pub-id pub-id-type="pmid">29324040</pub-id></mixed-citation></ref><ref id="mec15503-bib-0011"><mixed-citation publication-type="journal" id="mec15503-cit-0011">
+<string-name name-style="western">
+<surname>Cecchini</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Changeux</surname>, <given-names>J.‐P.</given-names>
+</string-name> (<year>2015</year>). <article-title>The nicotinic acetylcholine receptor and its prokaryotic homologues: Structure, conformational transitions &amp; allosteric modulation</article-title>. <source xml:lang="en">Neuropharmacology</source>, <volume>96</volume>, <fpage>137</fpage>–<lpage>149</lpage>. <pub-id pub-id-type="doi">10.1016/J.NEUROPHARM.2014.12.006</pub-id>
+<pub-id pub-id-type="pmid">25529272</pub-id></mixed-citation></ref><ref id="mec15503-bib-0012"><mixed-citation publication-type="journal" id="mec15503-cit-0012">
+<string-name name-style="western">
+<surname>Cloyd</surname>, <given-names>R. A.</given-names>
+</string-name> (<year>2010</year>). <article-title>Pesticide mixtures and rotations: Are these viable resistance mitigating strategies?</article-title>
+<source xml:lang="en">Pest Technology</source>, <volume>4</volume>(<issue>1</issue>), <fpage>14</fpage>–<lpage>18</lpage>. Retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.globalsciencebooks.info/Online/GSBOnline/images/2010/PT_4(1)/PT_4(1)14-18o.pdf">http://www.globalsciencebooks.info/Online/GSBOnline/images/2010/PT_4(1)/PT_4(1)14‐18o.pdf</ext-link>
+</mixed-citation></ref><ref id="mec15503-bib-0013"><mixed-citation publication-type="journal" id="mec15503-cit-0013">
+<string-name name-style="western">
+<surname>Coyne</surname>, <given-names>F. P.</given-names>
+</string-name> (<year>1951</year>). <article-title>Proper use of insecticides</article-title>. <source xml:lang="en">British Medical Journal</source>, <volume>2</volume>(<issue>4736</issue>), <fpage>911</fpage>–<lpage>912</lpage>. <pub-id pub-id-type="doi">10.1136/bmj.2.4739.1088-c</pub-id>
+</mixed-citation></ref><ref id="mec15503-bib-0014"><mixed-citation publication-type="journal" id="mec15503-cit-0014">
+<string-name name-style="western">
+<surname>Crossthwaite</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bigot</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camblin</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goodchild</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lind</surname>, <given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slater</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Maienfisch</surname>, <given-names>P.</given-names>
+</string-name> (<year>2017</year>). <article-title>The invertebrate pharmacology of insecticides acting at nicotinic acetylcholine receptors</article-title>. <source xml:lang="en">Journal of Pesticide Science</source>, <volume>42</volume>(<issue>3</issue>), <fpage>67</fpage>–<lpage>83</lpage>. <pub-id pub-id-type="doi">10.1584/jpestics.D17-019</pub-id>
+<pub-id pub-id-type="pmid">30363948</pub-id><pub-id pub-id-type="pmcid">PMC6183333</pub-id></mixed-citation></ref><ref id="mec15503-bib-0015"><mixed-citation publication-type="journal" id="mec15503-cit-0015">
+<string-name name-style="western">
+<surname>dos Santos</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schroeder</surname>, <given-names>A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goodman</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strelets</surname>, <given-names>V. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crosby</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thurmond</surname>, <given-names>J.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Gelbart</surname>, <given-names>W. M.</given-names>
+</string-name> (<year>2015</year>). <article-title>FlyBase: Introduction of the Drosophila melanogaster Release 6 reference genome assembly and large‐scale migration of genome annotations</article-title>. <source xml:lang="en">Nucleic Acids Research</source>, <volume>43</volume>(<issue>D1</issue>), <fpage>D690</fpage>–<lpage>D697</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gku1099</pub-id>
+<pub-id pub-id-type="pmid">25398896</pub-id><pub-id pub-id-type="pmcid">PMC4383921</pub-id></mixed-citation></ref><ref id="mec15503-bib-0016"><mixed-citation publication-type="journal" id="mec15503-cit-0016">
+<string-name name-style="western">
+<surname>Douris</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steinbach</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Panteleri</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Livadaras</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pickett</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Leeuwen</surname>, <given-names>T.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Vontas</surname>, <given-names>J.</given-names>
+</string-name> (<year>2016</year>). <article-title>Resistance mutation conserved between insects and mites unravels the benzoylurea insecticide mode of action on chitin biosynthesis</article-title>. <source xml:lang="en">Proceedings of the National Academy of Sciences</source>, <volume>113</volume>(<issue>51</issue>), <fpage>14692</fpage>–<lpage>14697</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1618258113</pub-id>
+<pub-id pub-id-type="pmcid">PMC5187681</pub-id><pub-id pub-id-type="pmid">27930336</pub-id></mixed-citation></ref><ref id="mec15503-bib-0017"><mixed-citation publication-type="journal" id="mec15503-cit-0017">
+<string-name name-style="western">
+<surname>Ffrench‐Constant</surname>, <given-names>R. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bass</surname>, <given-names>C.</given-names>
+</string-name> (<year>2017</year>). <article-title>Does resistance really carry a fitness cost?</article-title>
+<source xml:lang="en">Current Opinion in Insect Science</source>, <volume>21</volume>, <fpage>39</fpage>–<lpage>46</lpage>. <pub-id pub-id-type="doi">10.1016/j.cois.2017.04.011</pub-id>
+<pub-id pub-id-type="pmid">28822487</pub-id><pub-id pub-id-type="pmcid">PMC5972224</pub-id></mixed-citation></ref><ref id="mec15503-bib-0018"><mixed-citation publication-type="journal" id="mec15503-cit-0018">
+<string-name name-style="western">
+<surname>Field</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>, <given-names>T. G. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Reilly</surname>, <given-names>A. O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williamson</surname>, <given-names>M. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wallace</surname>, <given-names>B. A.</given-names>
+</string-name> (<year>2017</year>). <article-title>Voltage‐gated sodium channels as targets for pyrethroid insecticides</article-title>. <source xml:lang="en">European Biophysics Journal</source>, <volume>46</volume>(<issue>7</issue>), <fpage>675</fpage>–<lpage>679</lpage>. <pub-id pub-id-type="doi">10.1007/s00249-016-1195-1</pub-id>
+<pub-id pub-id-type="pmid">28070661</pub-id><pub-id pub-id-type="pmcid">PMC5599462</pub-id></mixed-citation></ref><ref id="mec15503-bib-0019"><mixed-citation publication-type="journal" id="mec15503-cit-0019">
+<string-name name-style="western">
+<surname>Gaj</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gersbach</surname>, <given-names>C. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Barbas</surname>, <given-names>C. F.</given-names>
+</string-name> (<year>2013</year>). <article-title>ZFN, TALEN, and CRISPR/Cas‐based methods for genome engineering</article-title>. <source xml:lang="en">Trends in Biotechnology</source>, <volume>31</volume>(<issue>7</issue>), <fpage>397</fpage>–<lpage>405</lpage>. <pub-id pub-id-type="doi">10.1016/J.TIBTECH.2013.04.004</pub-id>
+<pub-id pub-id-type="pmid">23664777</pub-id><pub-id pub-id-type="pmcid">PMC3694601</pub-id></mixed-citation></ref><ref id="mec15503-bib-0020"><mixed-citation publication-type="journal" id="mec15503-cit-0020">
+<string-name name-style="western">
+<surname>Georghiou</surname>, <given-names>G. P.</given-names>
+</string-name> (<year>1994</year>). <article-title>Principles of insecticide resistance management</article-title>. <source xml:lang="en">Phytoprotection</source>, <volume>75</volume>(<issue>4</issue>), <fpage>51</fpage>
+<pub-id pub-id-type="doi">10.7202/706071ar</pub-id>
+</mixed-citation></ref><ref id="mec15503-bib-0021"><mixed-citation publication-type="journal" id="mec15503-cit-0021">
+<string-name name-style="western">
+<surname>Hirata</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jouraku</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuwazaki</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kanazawa</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Iwasa</surname>, <given-names>T.</given-names>
+</string-name> (<year>2017</year>). <article-title>The R81T mutation in the nicotinic acetylcholine receptor of Aphis gossypii is associated with neonicotinoid insecticide resistance with differential effects for cyano‐ and nitro‐substituted neonicotinoids</article-title>. <source xml:lang="en">Pesticide Biochemistry and Physiology</source>, <volume>143</volume>(<issue>September</issue>), <fpage>57</fpage>–<lpage>65</lpage>. <pub-id pub-id-type="doi">10.1016/j.pestbp.2017.09.009</pub-id>
+<pub-id pub-id-type="pmid">29183611</pub-id></mixed-citation></ref><ref id="mec15503-bib-0022"><mixed-citation publication-type="journal" id="mec15503-cit-0022">
+<string-name name-style="western">
+<surname>Homem</surname>, <given-names>R. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Davies</surname>, <given-names>T. G. E.</given-names>
+</string-name> (<year>2018</year>). <article-title>An overview of functional genomic tools in deciphering insecticide resistance</article-title>. <source xml:lang="en">Current Opinion in Insect Science</source>, <volume>27</volume>, <fpage>103</fpage>–<lpage>110</lpage>. <pub-id pub-id-type="doi">10.1016/j.cois.2018.04.004</pub-id>
+<pub-id pub-id-type="pmid">30025625</pub-id><pub-id pub-id-type="pmcid">PMC6060081</pub-id></mixed-citation></ref><ref id="mec15503-bib-0023"><mixed-citation publication-type="journal" id="mec15503-cit-0023">
+<string-name name-style="western">
+<surname>Horikoshi</surname>, <given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernardi</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernardi</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okuma</surname>, <given-names>D. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farias</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miraldo</surname>, <given-names>L. L.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Omoto</surname>, <given-names>C.</given-names>
+</string-name> (<year>2016</year>). <article-title>Near‐isogenic Cry1F‐resistant strain of Spodoptera frugiperda (Lepidoptera: Noctuidae) to investigate fitness cost associated with resistance in Brazil</article-title>. <source xml:lang="en">Journal of Economic Entomology</source>, <volume>109</volume>(<issue>2</issue>), <fpage>854</fpage>–<lpage>859</lpage>. <pub-id pub-id-type="doi">10.1093/jee/tov387</pub-id>
+<pub-id pub-id-type="pmid">26719594</pub-id></mixed-citation></ref><ref id="mec15503-bib-0024"><mixed-citation publication-type="journal" id="mec15503-cit-0024">
+<string-name name-style="western">
+<surname>Hsu</surname>, <given-names>J.‐C.‐ C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feng</surname>, <given-names>H.‐T.‐ T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>W.‐J.‐ J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geib</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mao</surname>, <given-names>C.‐H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Vontas</surname>, <given-names>J.</given-names>
+</string-name> (<year>2012</year>). <article-title>Truncated transcripts of nicotinic acetylcholine subunit gene Bdα6 are associated with spinosad resistance in Bactrocera dorsalis</article-title>. <source xml:lang="en">Insect Biochemistry and Molecular Biology</source>, <volume>42</volume>(<issue>10</issue>), <fpage>806</fpage>–<lpage>815</lpage>. <pub-id pub-id-type="doi">10.1016/j.ibmb.2012.07.010</pub-id>
+<pub-id pub-id-type="pmid">22898623</pub-id></mixed-citation></ref><ref id="mec15503-bib-0025"><mixed-citation publication-type="journal" id="mec15503-cit-0025">
+<string-name name-style="western">
+<surname>Ihara</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okajima</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yamashita</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oda</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hirata</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nishiwaki</surname>, <given-names>H.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Matsuda</surname>, <given-names>K.</given-names>
+</string-name> (<year>2008</year>). <article-title>Crystal structures of Lymnaea stagnalis AChBP in complex with neonicotinoid insecticides imidacloprid and clothianidin</article-title>. <source xml:lang="en">Invertebrate Neuroscience</source>, <volume>8</volume>(<issue>2</issue>), <fpage>71</fpage>–<lpage>81</lpage>. <pub-id pub-id-type="doi">10.1007/s10158-008-0069-3</pub-id>
+<pub-id pub-id-type="pmid">18338186</pub-id><pub-id pub-id-type="pmcid">PMC2413115</pub-id></mixed-citation></ref><ref id="mec15503-bib-0026"><mixed-citation publication-type="journal" id="mec15503-cit-0026">
+<string-name name-style="western">
+<surname>Jeschke</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nauen</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schindler</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Elbert</surname>, <given-names>A.</given-names>
+</string-name> (<year>2011</year>). <article-title>Overview of the status and global strategy for neonicotinoids</article-title>. <source xml:lang="en">Journal of Agricultural and Food Chemistry</source>, <volume>59</volume>(<issue>7</issue>), <fpage>2897</fpage>–<lpage>2908</lpage>. <pub-id pub-id-type="doi">10.1021/jf101303g</pub-id>
+<pub-id pub-id-type="pmid">20565065</pub-id></mixed-citation></ref><ref id="mec15503-bib-0027"><mixed-citation publication-type="journal" id="mec15503-cit-0027">
+<string-name name-style="western">
+<surname>Koo</surname>, <given-names>H.‐N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>An</surname>, <given-names>J.‐J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>, <given-names>S.‐E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>J.‐I.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kim</surname>, <given-names>G.‐H.</given-names>
+</string-name> (<year>2014</year>). <article-title>Regional susceptibilities to 12 insecticides of melon and cotton aphid, Aphis gossypii (Hemiptera: Aphididae) and a point mutation associated with imidacloprid resistance</article-title>. <source xml:lang="en">Crop Protection</source>, <volume>55</volume>, <fpage>91</fpage>–<lpage>97</lpage>. <pub-id pub-id-type="doi">10.1016/J.CROPRO.2013.09.010</pub-id>
+</mixed-citation></ref><ref id="mec15503-bib-0028"><mixed-citation publication-type="journal" id="mec15503-cit-0028">
+<string-name name-style="western">
+<surname>Labun</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montague</surname>, <given-names>T. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gagnon</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thyme</surname>, <given-names>S. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Valen</surname>, <given-names>E.</given-names>
+</string-name> (<year>2016</year>). <article-title>CHOPCHOP v2: A web tool for the next generation of CRISPR genome engineering</article-title>. <source xml:lang="en">Nucleic Acids Research</source>, <volume>44</volume>(<issue>W1</issue>), <fpage>W272</fpage>–<lpage>W276</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkw398</pub-id>
+<pub-id pub-id-type="pmid">27185894</pub-id><pub-id pub-id-type="pmcid">PMC4987937</pub-id></mixed-citation></ref><ref id="mec15503-bib-0029"><mixed-citation publication-type="journal" id="mec15503-cit-0029">
+<string-name name-style="western">
+<surname>Le Trionnaire</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanguy</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hudaverdian</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gleonnec</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richard</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cayrol</surname>, <given-names>B.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Tagu</surname>, <given-names>D.</given-names>
+</string-name> (<year>2019</year>). <article-title>An integrated protocol for targeted mutagenesis with CRISPR‐Cas9 system in the pea aphid</article-title>. <source xml:lang="en">Insect Biochemistry and Molecular Biology</source>, <volume>110</volume>(<issue>April</issue>), <fpage>34</fpage>–<lpage>44</lpage>. <pub-id pub-id-type="doi">10.1016/j.ibmb.2019.04.016</pub-id>
+<pub-id pub-id-type="pmid">31015023</pub-id></mixed-citation></ref><ref id="mec15503-bib-0030"><mixed-citation publication-type="journal" id="mec15503-cit-0030">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wan</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuan</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hussain</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xie</surname>, <given-names>W.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Wu</surname>, <given-names>Q.</given-names>
+</string-name> (<year>2017</year>). <article-title>Fitness trade‐off associated with Spinosad resistance in Frankliniella occidentalis (Thysanoptera: Thripidae)</article-title>. <source xml:lang="en">Journal of Economic Entomology</source>, <volume>110</volume>(<issue>4</issue>), <fpage>1755</fpage>–<lpage>1763</lpage>. <pub-id pub-id-type="doi">10.1093/jee/tox122</pub-id>
+<pub-id pub-id-type="pmid">28444324</pub-id></mixed-citation></ref><ref id="mec15503-bib-0031"><mixed-citation publication-type="journal" id="mec15503-cit-0031">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>M. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latli</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Casida</surname>, <given-names>J. E.</given-names>
+</string-name> (<year>1995</year>). <article-title>Imidacloprid binding site in Musca nicotinic acetylcholine receptor: Interactions with physostigmine and a variety of nicotinic agonists with chloropyridyl and chlorothiazolyl substituents</article-title>. <source xml:lang="en">Pesticide Biochemistry and Physiology</source>, <volume>52</volume>(<issue>3</issue>), <fpage>170</fpage>–<lpage>181</lpage>. <pub-id pub-id-type="doi">10.1006/pest.1995.1042</pub-id>
+</mixed-citation></ref><ref id="mec15503-bib-0032"><mixed-citation publication-type="journal" id="mec15503-cit-0032">
+<string-name name-style="western">
+<surname>Matsuda</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shimomura</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ihara</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akamatsu</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sattelle</surname>, <given-names>D. B.</given-names>
+</string-name> (<year>2005</year>). <article-title>Neonicotinoids show selective and diverse actions on their nicotinic receptor targets: Electrophysiology, molecular biology, and receptor modeling studies</article-title>. <source xml:lang="en">Bioscience, Biotechnology, and Biochemistry</source>, <volume>69</volume>(<issue>8</issue>), <fpage>1442</fpage>–<lpage>1452</lpage>. <pub-id pub-id-type="doi">10.1271/bbb.69.1442</pub-id>
+<pub-id pub-id-type="pmid">16116270</pub-id></mixed-citation></ref><ref id="mec15503-bib-0033"><mixed-citation publication-type="journal" id="mec15503-cit-0033">
+<string-name name-style="western">
+<surname>McKenzie</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whitten</surname>, <given-names>M. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Adena</surname>, <given-names>M. A.</given-names>
+</string-name> (<year>1982</year>). <article-title>The effect of genetic background on the fitness of diazinon resistance genotypes of the australian sheep blowfly, Lucilia cuprina</article-title>. <source xml:lang="en">Heredity</source>, <volume>49</volume>(<issue>1</issue>), <fpage>1</fpage>–<lpage>9</lpage>. <pub-id pub-id-type="doi">10.1038/hdy.1982.60</pub-id>
+</mixed-citation></ref><ref id="mec15503-bib-0034"><mixed-citation publication-type="journal" id="mec15503-cit-0034">
+<string-name name-style="western">
+<surname>Melnyk</surname>, <given-names>A. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kassen</surname>, <given-names>R.</given-names>
+</string-name> (<year>2015</year>). <article-title>The fitness costs of antibiotic resistance mutations</article-title>. <source xml:lang="en">Evolutionary Applications</source>, <volume>8</volume>(<issue>3</issue>), <fpage>273</fpage>–<lpage>283</lpage>. <pub-id pub-id-type="doi">10.1111/eva.12196</pub-id>
+<pub-id pub-id-type="pmid">25861385</pub-id><pub-id pub-id-type="pmcid">PMC4380921</pub-id></mixed-citation></ref><ref id="mec15503-bib-0035"><mixed-citation publication-type="journal" id="mec15503-cit-0035">
+<string-name name-style="western">
+<surname>Nauen</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeschke</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Velten</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beck</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebbinghaus‐Kintscher</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thielert</surname>, <given-names>W.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Raupach</surname>, <given-names>G.</given-names>
+</string-name> (<year>2015</year>). <article-title>Flupyradifurone: A brief profile of a new butenolide insecticide</article-title>. <source xml:lang="en">Pest Management Science</source>, <volume>71</volume>(<issue>6</issue>), <fpage>850</fpage>–<lpage>862</lpage>. <pub-id pub-id-type="doi">10.1002/ps.3932</pub-id>
+<pub-id pub-id-type="pmid">25351824</pub-id><pub-id pub-id-type="pmcid">PMC4657471</pub-id></mixed-citation></ref><ref id="mec15503-bib-0036"><mixed-citation publication-type="journal" id="mec15503-cit-0036">
+<string-name name-style="western">
+<surname>Perry</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKenzie</surname>, <given-names>J. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Batterham</surname>, <given-names>P.</given-names>
+</string-name> (<year>2007</year>). <article-title>A Dα6 knockout strain of Drosophila melanogaster confers a high level of resistance to spinosad</article-title>. <source xml:lang="en">Insect Biochemistry and Molecular Biology</source>, <volume>37</volume>(<issue>2</issue>), <fpage>184</fpage>–<lpage>188</lpage>. <pub-id pub-id-type="doi">10.1016/j.ibmb.2006.11.009</pub-id>
+<pub-id pub-id-type="pmid">17244547</pub-id></mixed-citation></ref><ref id="mec15503-bib-0037"><mixed-citation publication-type="journal" id="mec15503-cit-0037">
+<string-name name-style="western">
+<surname>Port</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>H.‐M.‐ H.‐M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bullock</surname>, <given-names>S. L.</given-names>
+</string-name> (<year>2014</year>). <article-title>Optimized CRISPR/Cas tools for efficient germline and somatic genome engineering in Drosophila</article-title>. <source xml:lang="en">Proceedings of the National Academy of Sciences</source>, <volume>111</volume>(<issue>29</issue>), <fpage>E2967</fpage>–<lpage>E2976</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1405500111</pub-id>
+<pub-id pub-id-type="pmcid">PMC4115528</pub-id><pub-id pub-id-type="pmid">25002478</pub-id></mixed-citation></ref><ref id="mec15503-bib-0038"><mixed-citation publication-type="journal" id="mec15503-cit-0038">
+<string-name name-style="western">
+<surname>Puinean</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elias</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slater</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Warren</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Field</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williamson</surname>, <given-names>M. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bass</surname>, <given-names>C.</given-names>
+</string-name> (<year>2013</year>). <article-title>Development of a high‐throughput real‐time PCR assay for the detection of the R81T mutation in the nicotinic acetylcholine receptor of neonicotinoid‐resistant Myzus persicae</article-title>. <source xml:lang="en">Pest Management Science</source>, <volume>69</volume>(<issue>2</issue>), <fpage>195</fpage>–<lpage>199</lpage>. <pub-id pub-id-type="doi">10.1002/ps.3300</pub-id>
+<pub-id pub-id-type="pmid">22528746</pub-id></mixed-citation></ref><ref id="mec15503-bib-0039"><mixed-citation publication-type="journal" id="mec15503-cit-0039">
+<string-name name-style="western">
+<surname>Puinean</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foster</surname>, <given-names>S. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oliphant</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denholm</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Field</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Millar</surname>, <given-names>N. S.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Bass</surname>, <given-names>C.</given-names>
+</string-name> (<year>2010</year>). <article-title>Amplification of a cytochrome P450 gene is associated with resistance to neonicotinoid insecticides in the aphid Myzus persicae</article-title>. <source xml:lang="en">PLoS Genetics</source>, <volume>6</volume>(<issue>6</issue>), <elocation-id>e1000999</elocation-id>
+<pub-id pub-id-type="doi">10.1371/journal.pgen.1000999</pub-id>
+<pub-id pub-id-type="pmid">20585623</pub-id><pub-id pub-id-type="pmcid">PMC2891718</pub-id></mixed-citation></ref><ref id="mec15503-bib-0040"><mixed-citation publication-type="journal" id="mec15503-cit-0040">
+<string-name name-style="western">
+<surname>Puinean</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lansdell</surname>, <given-names>S. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bielza</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Millar</surname>, <given-names>N. S.</given-names>
+</string-name> (<year>2013</year>). <article-title>A nicotinic acetylcholine receptor transmembrane point mutation (G275E) associated with resistance to spinosad in Frankliniella occidentalis</article-title>. <source xml:lang="en">Journal of Neurochemistry</source>, <volume>124</volume>(<issue>5</issue>), <fpage>590</fpage>–<lpage>601</lpage>. <pub-id pub-id-type="doi">10.1111/jnc.12029</pub-id>
+<pub-id pub-id-type="pmid">23016960</pub-id><pub-id pub-id-type="pmcid">PMC3644170</pub-id></mixed-citation></ref><ref id="mec15503-bib-0041"><mixed-citation publication-type="journal" id="mec15503-cit-0041">
+<string-name name-style="western">
+<surname>Rinkevich</surname>, <given-names>F. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shelton</surname>, <given-names>A. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Scott</surname>, <given-names>J. G.</given-names>
+</string-name> (<year>2010</year>). <article-title>Transcripts of the nicotinic acetylcholine receptor subunit gene Pxylα6 with premature stop codons are associated with spinosad resistance in diamondback moth</article-title>. <source xml:lang="en">Invertebrate Neuroscience</source>, <volume>10</volume>(<issue>1</issue>), <fpage>25</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1007/s10158-010-0102-1</pub-id>
+<pub-id pub-id-type="pmid">20499126</pub-id></mixed-citation></ref><ref id="mec15503-bib-0042"><mixed-citation publication-type="book" id="mec15503-cit-0042">
+<collab collab-type="authors">RStudio Team</collab>
+(<year>2020</year>). <source xml:lang="en">RStudio: Integrated Development for R</source>. <publisher-loc>Boston, MA</publisher-loc>: <publisher-name>RStudio, PBC</publisher-name>
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://www.rstudio.com/">http://www.rstudio.com/</ext-link>
+</mixed-citation></ref><ref id="mec15503-bib-0043"><mixed-citation publication-type="book" id="mec15503-cit-0043">
+<string-name name-style="western">
+<surname>Salgado</surname>, <given-names>V. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sparks</surname>, <given-names>T. C.</given-names>
+</string-name> (<year>2005</year>). <chapter-title>The Spinosyns: Chemistry, Biochemistry, Mode of Action, and Resistance</chapter-title>
+<series>Comprehensive Molecular Insect Science</series>, <volume>6</volume>, <fpage>137</fpage>–<lpage>173</lpage>. <publisher-name>Elsevier</publisher-name>
+<pub-id pub-id-type="doi">10.1016/B0-44-451924-6/00078-8</pub-id>
+</mixed-citation></ref><ref id="mec15503-bib-0044"><mixed-citation publication-type="journal" id="mec15503-cit-0044">
+<string-name name-style="western">
+<surname>Shi</surname>, <given-names>X. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>, <given-names>Y. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xia</surname>, <given-names>X. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qiao</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>H. Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wang</surname>, <given-names>K. Y.</given-names>
+</string-name> (<year>2012</year>). <article-title>The mutation in nicotinic acetylcholine receptor β1 subunit may confer resistance to imidacloprid in Aphis gossypii (Glover)</article-title>. <source xml:lang="en">Journal of Food, Agriculture and Environment</source>, <volume>10</volume>(<issue>2</issue>), <fpage>1227</fpage>–<lpage>1230</lpage>. Retrieved from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://www.cabdirect.org/cabdirect/abstract/20123224094">https://www.cabdirect.org/cabdirect/abstract/20123224094</ext-link>
+</mixed-citation></ref><ref id="mec15503-bib-0045"><mixed-citation publication-type="journal" id="mec15503-cit-0045">
+<string-name name-style="western">
+<surname>Shimomura</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okuda</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matsuda</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Komai</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akamatsu</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sattelle</surname>, <given-names>D. B.</given-names>
+</string-name> (<year>2002</year>). <article-title>Effects of mutations of a glutamine residue in loop D of the α7 nicotinic acetylcholine receptor on agonist profiles for neonicotinoid insecticides and related ligands</article-title>. <source xml:lang="en">British Journal of Pharmacology</source>, <volume>137</volume>(<issue>2</issue>), <fpage>162</fpage>–<lpage>169</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0704848</pub-id>
+<pub-id pub-id-type="pmid">12208772</pub-id><pub-id pub-id-type="pmcid">PMC1573474</pub-id></mixed-citation></ref><ref id="mec15503-bib-0046"><mixed-citation publication-type="journal" id="mec15503-cit-0046">
+<string-name name-style="western">
+<surname>Shimomura</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yokota</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ihara</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akamatsu</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sattelle</surname>, <given-names>D. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Matsuda</surname>, <given-names>K.</given-names>
+</string-name> (<year>2006</year>). <article-title>Role in the selectivity of neonicotinoids of insect‐specific basic residues in loop D of the nicotinic acetylcholine receptor agonist binding site</article-title>. <source xml:lang="en">Molecular Pharmacology</source>, <volume>70</volume>(<issue>4</issue>), <fpage>1255</fpage>–<lpage>1263</lpage>. <pub-id pub-id-type="doi">10.1124/mol.106.026815</pub-id>
+<pub-id pub-id-type="pmid">16868180</pub-id></mixed-citation></ref><ref id="mec15503-bib-0047"><mixed-citation publication-type="journal" id="mec15503-cit-0047">
+<string-name name-style="western">
+<surname>Silva</surname>, <given-names>W. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berger</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bass</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williamson</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moura</surname>, <given-names>D. M. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ribeiro</surname>, <given-names>L. M. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Siqueira</surname>, <given-names>H. A. A.</given-names>
+</string-name> (<year>2016</year>). <article-title>Mutation (G275E) of the nicotinic acetylcholine receptor α6 subunit is associated with high levels of resistance to spinosyns in Tuta absoluta (Meyrick) (Lepidoptera: Gelechiidae)</article-title>. <source xml:lang="en">Pesticide Biochemistry and Physiology</source>, <volume>131</volume>, <fpage>1</fpage>–<lpage>8</lpage>. <pub-id pub-id-type="doi">10.1016/j.pestbp.2016.02.006</pub-id>
+<pub-id pub-id-type="pmid">27265820</pub-id></mixed-citation></ref><ref id="mec15503-bib-0048"><mixed-citation publication-type="journal" id="mec15503-cit-0048">
+<string-name name-style="western">
+<surname>Somers</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lumb</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Batterham</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Perry</surname>, <given-names>T.</given-names>
+</string-name> (<year>2015</year>). <article-title>In vivo functional analysis of the Drosophila melanogaster nicotinic acetylcholine receptor Dα6 using the insecticide spinosad</article-title>. <source xml:lang="en">Insect Biochemistry and Molecular Biology</source>, <volume>64</volume>, <fpage>116</fpage>–<lpage>127</lpage>. <pub-id pub-id-type="doi">10.1016/j.ibmb.2015.01.018</pub-id>
+<pub-id pub-id-type="pmid">25747007</pub-id></mixed-citation></ref><ref id="mec15503-bib-0049"><mixed-citation publication-type="journal" id="mec15503-cit-0049">
+<string-name name-style="western">
+<surname>Sparks</surname>, <given-names>T. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>, <given-names>G. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirst</surname>, <given-names>H. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hertlein</surname>, <given-names>M. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larson</surname>, <given-names>L. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Worden</surname>, <given-names>T. V.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Thibault</surname>, <given-names>S. T.</given-names>
+</string-name> (<year>1998</year>). <article-title>Biological activity of the Spinosyns, new fermentation derived insect control agents, on tobacco budworm (Lepidoptera: Noctuidae) larvae</article-title>. <source xml:lang="en">Journal of Economic Entomology</source>, <volume>91</volume>(<issue>6</issue>), <fpage>1277</fpage>–<lpage>1283</lpage>. <pub-id pub-id-type="doi">10.1093/jee/91.6.1277</pub-id>
+</mixed-citation></ref><ref id="mec15503-bib-0050"><mixed-citation publication-type="journal" id="mec15503-cit-0050">
+<string-name name-style="western">
+<surname>Stone</surname>, <given-names>B. F.</given-names>
+</string-name> (<year>1968</year>). <article-title>A formula for determining degree of dominance in cases of monofactorial inheritance of resistance to chemicals</article-title>. <source xml:lang="en">Bulletin of the World Health Organization</source>, <volume>38</volume>(<issue>2</issue>), <fpage>325</fpage>–<lpage>326</lpage>.<pub-id pub-id-type="pmid">5302309</pub-id><pub-id pub-id-type="pmcid">PMC2554319</pub-id></mixed-citation></ref><ref id="mec15503-bib-0051"><mixed-citation publication-type="book" id="mec15503-cit-0051">
+<string-name name-style="western">
+<surname>Tsukamoto</surname>, <given-names>M.</given-names>
+</string-name> (<year>1983</year>). <chapter-title>Methods of Genetic Analysis of Insecticide Resistance</chapter-title> In <person-group person-group-type="editor"><name name-style="western"><surname>Georghiou</surname><given-names>G. P.</given-names></name></person-group>, &amp; <person-group person-group-type="editor"><name name-style="western"><surname>Saito</surname><given-names>T.</given-names></name></person-group> (Eds.), <source xml:lang="en">Pest Resistance to Pesticides</source> (pp. <fpage>71</fpage>–<lpage>98</lpage>). <publisher-loc>Boston, MA</publisher-loc>: <publisher-name>Springer</publisher-name>
+<pub-id pub-id-type="doi">10.1007/978-1-4684-4466-7_3</pub-id>
+</mixed-citation></ref><ref id="mec15503-bib-0052"><mixed-citation publication-type="journal" id="mec15503-cit-0052">
+<string-name name-style="western">
+<surname>Van Leeuwen</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Demaeght</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Osborne</surname>, <given-names>E. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dermauw</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gohlke</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nauen</surname>, <given-names>R.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Clark</surname>, <given-names>R. M.</given-names>
+</string-name> (<year>2012</year>). <article-title>Population bulk segregant mapping uncovers resistance mutations and the mode of action of a chitin synthesis inhibitor in arthropods</article-title>. <source xml:lang="en">Proceedings of the National Academy of Sciences</source>, <volume>109</volume>(<issue>12</issue>), <fpage>4407</fpage>–<lpage>4412</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1200068109</pub-id>
+<pub-id pub-id-type="pmcid">PMC3311382</pub-id><pub-id pub-id-type="pmid">22393009</pub-id></mixed-citation></ref><ref id="mec15503-bib-0053"><mixed-citation publication-type="journal" id="mec15503-cit-0053">
+<string-name name-style="western">
+<surname>Wan</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuan</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xie</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>S.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Zhou</surname>, <given-names>X.</given-names>
+</string-name> (<year>2018</year>). <article-title>Foccα6, a truncated nAChR subunit, positively correlates with spinosad resistance in the western flower thrips, Frankliniella occidentalis (Pergande)</article-title>. <source xml:lang="en">Insect Biochemistry and Molecular Biology</source>, <volume>99</volume>, <fpage>1</fpage>–<lpage>10</lpage>. <pub-id pub-id-type="doi">10.1016/j.ibmb.2018.05.002</pub-id>
+<pub-id pub-id-type="pmid">29753712</pub-id></mixed-citation></ref><ref id="mec15503-bib-0054"><mixed-citation publication-type="journal" id="mec15503-cit-0054">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lansdell</surname>, <given-names>S. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Millar</surname>, <given-names>N. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wu</surname>, <given-names>Y.</given-names>
+</string-name> (<year>2016</year>). <article-title>A three amino acid deletion in the transmembrane domain of the nicotinic acetylcholine receptor α6 subunit confers high‐level resistance to spinosad in Plutella xylostella</article-title>. <source xml:lang="en">Insect Biochemistry and Molecular Biology</source>, <volume>71</volume>, <fpage>29</fpage>–<lpage>36</lpage>. <pub-id pub-id-type="doi">10.1016/j.ibmb.2016.02.001</pub-id>
+<pub-id pub-id-type="pmid">26855198</pub-id><pub-id pub-id-type="pmcid">PMC4821178</pub-id></mixed-citation></ref><ref id="mec15503-bib-0055"><mixed-citation publication-type="journal" id="mec15503-cit-0055">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>N. X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Watson</surname>, <given-names>G. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loso</surname>, <given-names>M. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sparks</surname>, <given-names>T. C.</given-names>
+</string-name> (<year>2016</year>). <article-title>Molecular modeling of sulfoxaflor and neonicotinoid binding in insect nicotinic acetylcholine receptors: Impact of the <italic toggle="yes">Myzus β</italic> 1 R81T mutation</article-title>. <source xml:lang="en">Pest Management Science</source>, <volume>72</volume>(<issue>8</issue>), <fpage>1467</fpage>–<lpage>1474</lpage>. <pub-id pub-id-type="doi">10.1002/ps.4220</pub-id>
+<pub-id pub-id-type="pmid">26732903</pub-id></mixed-citation></ref><ref id="mec15503-bib-0056"><mixed-citation publication-type="journal" id="mec15503-cit-0056">
+<string-name name-style="western">
+<surname>Willenbrink</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gronauer</surname>, <given-names>M. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Toebben</surname>, <given-names>L. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kick</surname>, <given-names>D. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wells</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>B.</given-names>
+</string-name> (<year>2016</year>). <article-title>The Hillary Climber trumps manual testing: An automatic system for studying Drosophila climbing</article-title>. <source xml:lang="en">Journal of Neurogenetics</source>, <volume>30</volume>(<issue>3–4</issue>), <fpage>205</fpage>–<lpage>211</lpage>. <pub-id pub-id-type="doi">10.1080/01677063.2016.1255211</pub-id>
+<pub-id pub-id-type="pmid">27868457</pub-id></mixed-citation></ref><ref id="mec15503-bib-0057"><mixed-citation publication-type="journal" id="mec15503-cit-0057">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>J.‐Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>Y.‐X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>, <given-names>H. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gusukuma‐Minuto</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mau</surname>, <given-names>R. F. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>, <given-names>G. D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Shelton</surname>, <given-names>A. M.</given-names>
+</string-name> (<year>2002</year>). <article-title>Monitoring and characterization of diamondback moth (Lepidoptera: Plutellidae) resistance to Spinosad</article-title>. <source xml:lang="en">Journal of Economic Entomology</source>, <volume>95</volume>(<issue>2</issue>), <fpage>430</fpage>–<lpage>436</lpage>. <pub-id pub-id-type="doi">10.1603/0022-0493-95.2.430</pub-id>
+<pub-id pub-id-type="pmid">12020024</pub-id></mixed-citation></ref><ref id="mec15503-bib-0058"><mixed-citation publication-type="journal" id="mec15503-cit-0058">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>J.‐Z.‐ Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>, <given-names>H. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>Y.‐X.‐ X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mau</surname>, <given-names>R. F. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>, <given-names>G. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hertlein</surname>, <given-names>M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Shelton</surname>, <given-names>A. M.</given-names>
+</string-name> (<year>2006</year>). <article-title>Monitoring of diamondback moth (Lepidoptera: Plutellidae) resistance to spinosad, indoxacarb, and emamectin benzoate</article-title>. <source xml:lang="en">Journal of Economic Entomology</source>, <volume>99</volume>(<issue>1</issue>), <fpage>176</fpage>–<lpage>181</lpage>. <pub-id pub-id-type="doi">10.1603/0022-0493(2006)099[0176:MODMLP]2.0.CO;2</pub-id>
+<pub-id pub-id-type="pmid">16573338</pub-id></mixed-citation></ref><ref id="mec15503-bib-0059"><mixed-citation publication-type="journal" id="mec15503-cit-0059">
+<string-name name-style="western">
+<surname>Zhu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xie</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>, <given-names>Z.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Y.</given-names>
+</string-name> (<year>2016</year>). <article-title>Lack of fitness costs and inheritance of resistance to Bacillus thuringiensis Cry1Ac toxin in a near‐isogenic strain of Plutella xylostella (Lepidoptera: Plutellidae)</article-title>. <source xml:lang="en">Pest Management Science</source>, <volume>72</volume>(<issue>2</issue>), <fpage>289</fpage>–<lpage>297</lpage>. <pub-id pub-id-type="doi">10.1002/ps.3991</pub-id>
+<pub-id pub-id-type="pmid">25684167</pub-id></mixed-citation></ref><ref id="mec15503-bib-0060"><mixed-citation publication-type="journal" id="mec15503-cit-0060">
+<string-name name-style="western">
+<surname>Zimmer</surname>, <given-names>C. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garrood</surname>, <given-names>W. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Puinean</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eckel‐Zimmer</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williamson</surname>, <given-names>M. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>, <given-names>T. G. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bass</surname>, <given-names>C.</given-names>
+</string-name> (<year>2016</year>). <article-title>A CRISPR/Cas9 mediated point mutation in the alpha 6 subunit of the nicotinic acetylcholine receptor confers resistance to spinosad in Drosophila melanogaster</article-title>. <source xml:lang="en">Insect Biochemistry and Molecular Biology</source>, <volume>73</volume>, <fpage>62</fpage>–<lpage>69</lpage>. <pub-id pub-id-type="doi">10.1016/j.ibmb.2016.04.007</pub-id>
+<pub-id pub-id-type="pmid">27117524</pub-id><pub-id pub-id-type="pmcid">PMC4876769</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

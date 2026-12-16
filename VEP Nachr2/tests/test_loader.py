@@ -1,4 +1,4 @@
-"""Verify the loader produces exactly the dataset the runs claim: 760 variants,
+"""Verify the loader produces exactly the dataset the runs claim: 799 variants,
 16 genes, 3 classes, 3 species, with the correct class and species counts."""
 
 from vep_nachr2.config import NACHR_GENES
@@ -6,7 +6,7 @@ from vep_nachr2.data.loader import encode_labels
 
 
 def test_total_rows(loaded_df):
-    assert len(loaded_df) == 760
+    assert len(loaded_df) == 799
 
 
 def test_16_genes(loaded_df):
@@ -19,15 +19,15 @@ def test_three_classes(loaded_df):
 
 def test_class_counts(loaded_df):
     vc = loaded_df["effect"].value_counts().to_dict()
-    assert vc["LOF"] == 377
-    assert vc["GOF"] == 195
-    assert vc["No net effect"] == 188
+    assert vc["LOF"] == 395
+    assert vc["GOF"] == 207
+    assert vc["No net effect"] == 197
 
 
 def test_species_counts(loaded_df):
     sc = loaded_df["species"].value_counts().to_dict()
-    assert sc["human"] == 507
-    assert sc["rat"] == 173
+    assert sc["human"] == 544
+    assert sc["rat"] == 175
     assert sc["mouse"] == 80
 
 

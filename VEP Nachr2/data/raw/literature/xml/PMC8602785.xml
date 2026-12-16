@@ -1,0 +1,1330 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" article-type="research-article" xml:lang="en" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Neuron</journal-id><journal-id journal-id-type="iso-abbrev">Neuron</journal-id><journal-id journal-id-type="pmc-domain-id">319</journal-id><journal-id journal-id-type="pmc-domain">nihpa</journal-id><journal-id journal-id-type="nlm-id">8809320</journal-id><journal-title-group><journal-title>Neuron</journal-title></journal-title-group><issn pub-type="ppub">0896-6273</issn><issn pub-type="epub">1097-4199</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>NIHPA Author Manuscripts</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8602785</article-id><article-id pub-id-type="pmcid-ver">PMC8602785.1</article-id><article-id pub-id-type="pmcaid">8602785</article-id><article-id pub-id-type="pmcaiid">8602785</article-id><article-id pub-id-type="manuscript-id">NIHMS1742529</article-id><article-id pub-id-type="pmid">34555314</article-id><article-id pub-id-type="doi">10.1016/j.neuron.2021.08.035</article-id><article-id pub-id-type="manuscript-id-alternative">NIHMS1742529</article-id><article-id pub-id-type="manuscript-id-alternative">NIHPA1742529</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>The nematode <italic toggle="yes">C. elegans</italic> senses airborne
+sound</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Iliff</surname><given-names initials="AJ">Adam J.</given-names></name><xref ref-type="aff" rid="A1">1</xref><xref ref-type="aff" rid="A2">2</xref><xref ref-type="aff" rid="A7">7</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="C">Can</given-names></name><xref ref-type="aff" rid="A1">1</xref><xref ref-type="aff" rid="A2">2</xref><xref ref-type="aff" rid="A3">3</xref><xref ref-type="aff" rid="A7">7</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ronan</surname><given-names initials="EA">Elizabeth A.</given-names></name><xref ref-type="aff" rid="A1">1</xref><xref ref-type="aff" rid="A2">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Hake</surname><given-names initials="AE">Alison E.</given-names></name><xref ref-type="aff" rid="A4">4</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Guo</surname><given-names initials="Y">Yuling</given-names></name><xref ref-type="aff" rid="A1">1</xref><xref ref-type="aff" rid="A2">2</xref><xref ref-type="aff" rid="A3">3</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="X">Xia</given-names></name><xref ref-type="aff" rid="A1">1</xref><xref ref-type="aff" rid="A2">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="X">Xinxing</given-names></name><xref ref-type="aff" rid="A1">1</xref><xref ref-type="aff" rid="A2">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Zheng</surname><given-names initials="M">Maohua</given-names></name><xref ref-type="aff" rid="A1">1</xref><xref ref-type="aff" rid="A2">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="J">Jianfeng</given-names></name><xref ref-type="aff" rid="A3">3</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Grosh</surname><given-names initials="K">Karl</given-names></name><xref ref-type="aff" rid="A4">4</xref><xref ref-type="aff" rid="A5">5</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Duncan</surname><given-names initials="RK">R. Keith</given-names></name><xref ref-type="aff" rid="A6">6</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="XZS">X.Z. Shawn</given-names></name><xref ref-type="aff" rid="A1">1</xref><xref ref-type="aff" rid="A2">2</xref><xref ref-type="aff" rid="A8">8</xref><xref rid="CR1" ref-type="corresp">*</xref></contrib></contrib-group><aff id="A1"><label>1</label>Life Sciences Institute, University of Michigan, Ann Arbor,
+MI 48109, USA</aff><aff id="A2"><label>2</label>Department of Molecular and Integrative Physiology,
+University of Michigan, Ann Arbor, MI 48109, USA</aff><aff id="A3"><label>3</label>College of Life Science and Technology, Key Laboratory of
+Molecular Biophysics of MOE, Huazhong University of Science and Technology, Wuhan,
+Hubei 430074, China</aff><aff id="A4"><label>4</label>Department of Mechanical Engineering, University of
+Michigan, Ann Arbor, MI 48109, USA</aff><aff id="A5"><label>5</label>Department of Biomedical Engineering, University of
+Michigan, Ann Arbor, MI 48109, USA</aff><aff id="A6"><label>6</label>Department of Otolaryngology-Head and Neck Surgery,
+University of Michigan, Ann Arbor, MI 48109, USA</aff><aff id="A7"><label>7</label>These authors contributed equally</aff><aff id="A8"><label>8</label>Lead contact</aff><author-notes><fn fn-type="con" id="FN1"><p id="P1">AUTHOR CONTRIBUTIONS</p><p id="P2">A.J.I. initiated the project. C.W. and A.J.I. performed most of the
+experiments and analyzed the data. E.A.R. performed laser Doppler vibrometry
+and analyzed the data with assistance from A.E.H. and K.G. C.W. and Y.G.
+performed EMS screens. X.L. performed electrophysiological recordings. X.Z.
+assisted C.W. and Y.G. in analyzing whole-genome sequencing data. R.K.D.
+provided technical assistance to A.J.I. R.K.D. and J.L. participated in the
+early phase of the work. E.A.R. and C.W. prepared the figures. X.Z.S.X.
+supervised the project and wrote the paper with assistance from E.A.R.,
+C.W., A.J.I., J.L., and all other authors.</p></fn><corresp id="CR1"><label>*</label>Correspondence:
+<email>shawnxu@umich.edu</email></corresp></author-notes><pub-date pub-type="epub"><day>22</day><month>9</month><year>2021</year></pub-date><pub-date pub-type="ppub"><day>17</day><month>11</month><year>2021</year></pub-date><volume>109</volume><issue>22</issue><issue-id pub-id-type="pmc-issue-id">394064</issue-id><fpage>3633</fpage><lpage>3646.e7</lpage><pub-history><event event-type="nihms-submitted"><date><day>06</day><month>10</month><year>2021</year></date></event><event event-type="pmc-release"><date><day>19</day><month>11</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>19</day><month>11</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-16 22:11:52.163"><day>16</day><month>10</month><year>2026</year></date></event></pub-history><permissions><license><ns0:license_ref specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ns0:license_ref><license-p>This is an open access article under the CC BY-NC-ND license
+(<ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link>).</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="nihms-1742529.pdf" /><abstract id="ABS1"><title>SUMMARY</title><p id="P3">Unlike olfaction, taste, touch, vision, and proprioception, which are
+widespread across animal phyla, hearing is found only in vertebrates and some
+arthropods. The vast majority of invertebrate species are thus considered
+insensitive to sound. Here, we challenge this conventional view by showing that
+the earless nematode <italic toggle="yes">C. elegans</italic> senses airborne sound at
+frequencies reaching the kHz range. Sound vibrates <italic toggle="yes">C. elegans</italic>
+skin, which acts as a pressure-to-displacement transducer similar to vertebrate
+eardrum, activates sound-sensitive FLP/PVD neurons attached to the skin, and
+evokes phonotaxis behavior. We identified two nAChRs that transduce sound
+signals independently of ACh, revealing an unexpected function of nAChRs in
+mechanosensation. Thus, the ability to sense airborne sound is not restricted to
+vertebrates and arthropods as previously thought, and might have evolved
+multiple times independently in the animal kingdom, suggesting convergent
+evolution. Our studies also demonstrate that animals without ears may not be
+presumed to be sound insensitive.</p></abstract><abstract id="ABS2" abstract-type="summary"><title>In brief</title><p id="P4">Hearing is thought to exist only in vertebrates and some arthropods, but
+not other animal phyla. Here, Xu and colleagues report that the earless nematode
+<italic toggle="yes">C. elegans</italic> senses airborne sound and engages in phonotaxis.
+Thus, hearing might have evolved multiple times independently in the animal
+kingdom, suggesting convergent evolution.</p></abstract><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-manuscript</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="S1"><title>INTRODUCTION</title><p id="P5">To sense the external and internal world, animals and humans have evolved a
+wide array of sensory systems. Among the six common sensory modalities, the senses
+of vision, touch, olfaction, taste, and proprioception are all widespread in the
+animal kingdom and found in most, if not all, animal phyla (<xref rid="R1" ref-type="bibr">Ache and Young, 2005</xref>; <xref rid="R28" ref-type="bibr">Gehring, 2014</xref>; <xref rid="R48" ref-type="bibr">Mill, 1976</xref>; <xref rid="R53" ref-type="bibr">Prescott and Dürr, 2015</xref>; <xref rid="R76" ref-type="bibr">Wicher, 2012</xref>). For example, even simple organisms such as
+cnidarians are capable of sensing light, touch, and chemicals and also possess the
+sense of proprioception (<xref rid="R42" ref-type="bibr">Katsuki and Greenspan,
+2013</xref>). Strikingly, the sense of hearing is found only in vertebrates and
+some arthropods (<xref rid="R11" ref-type="bibr">Budelmann, 1992</xref>; <xref rid="R25" ref-type="bibr">Faure et al., 2009</xref>; <xref rid="R74" ref-type="bibr">Webster, 1992</xref>). Most invertebrate species are, however,
+considered sound insensitive (<xref rid="R11" ref-type="bibr">Budelmann,
+1992</xref>; <xref rid="R25" ref-type="bibr">Faure et al., 2009</xref>; <xref rid="R74" ref-type="bibr">Webster, 1992</xref>).</p><p id="P6">While hearing facilitates intraspecies communications, a more fundamental
+function of this sensory modality is to help the animal to locate predators and prey
+(<xref rid="R27" ref-type="bibr">Gans, 1992</xref>; <xref rid="R74" ref-type="bibr">Webster, 1992</xref>), which would benefit the survival of the
+animal, thereby increasing its fitness. As such, one might envision that hearing
+should have evolved more widely across animal phyla. However, it is difficult to
+test this concept, particularly in aquatic invertebrates, as it is technically
+challenging to distinguish among behavioral responses evoked by sound waves,
+substrate-borne vibrations, and local water movements (<xref rid="R11" ref-type="bibr">Budelmann, 1992</xref>).</p><p id="P7">The nematode <italic toggle="yes">C. elegans</italic> is widely used as a model for the
+study of sensory biology, because of its amenability to genetic manipulations and
+its small and well-annotated nervous system (<xref rid="R39" ref-type="bibr">Iliff
+and Xu, 2020</xref>). Furthermore, to survive the harsh environment, worms have
+evolved a rich repertoire of sensory systems. For example, worms are long known to
+have the senses of touch, olfaction, and taste (<xref rid="R7" ref-type="bibr">Bargmann et al., 1993</xref>; <xref rid="R6" ref-type="bibr">Bargmann and
+Horvitz, 1991</xref>; <xref rid="R12" ref-type="bibr">Chalfie et al.,
+1985</xref>; <xref rid="R71" ref-type="bibr">Ward, 1973</xref>). We and others
+recently reported that worms also possess the sense of light (<xref rid="R24" ref-type="bibr">Edwards et al., 2008</xref>; <xref rid="R72" ref-type="bibr">Ward et al., 2008</xref>), as well as proprioception (<xref rid="R45" ref-type="bibr">Li et al., 2006</xref>). However, as worms do not have
+morphologically distinct ear organs, these animals are presumed to be insensitive to
+airborne sound and thereby lack auditory sensation, which represents the only
+primary sensory modality absent in <italic toggle="yes">C. elegans</italic>.</p><p id="P8">Here, we found that despite the lack of ears, worms respond robustly to
+airborne sound at frequencies reaching the kHz range. Sound vibrates <italic toggle="yes">C.
+elegans</italic> skin that act as a sound pressure-to-displacement transducer
+similar to insect and vertebrate tympanum (eardrum), triggering the activation of
+sound-sensitive FLP and PVD neurons attached to the skin and evoking phonotaxis
+behavior. Interestingly, TRP and TMC mechanotransduction channels that mediate
+auditory sensation in insects and vertebrates, respectively, are not required to
+transduce sound signals in FLP/PVD neurons in <italic toggle="yes">C. elegans</italic>. In an
+activity-based forward genetic screen, we instead identified two nAChR (nicotinic
+acetylcholine receptor) subunits that are required for transducing sound signals,
+and surprisingly, this role of nAChRs is independent of their function as
+acetylcholine (ACh) receptors. Further analysis suggests that these two nAChRs
+function as essential subunits of the sound transduction channel. Thus, the ability
+to sense airborne sound is not restricted to vertebrates and arthropods as
+previously thought, suggesting that auditory sensation might have evolved multiple
+times independently in the animal kingdom. Our work also uncovers an unexpected
+ACh-independent function of nAChRs in mechanosensation and indicates that animals
+without ears may not be presumed to be insensitive to sound. This raises the
+intriguing possibility that other invertebrate animals with soft bodies similar to
+<italic toggle="yes">C. elegans</italic>, such as terrestrial mollusks, annelids, and
+flatworms, might also be capable of sensing airborne sound.</p></sec><sec id="S2"><title>RESULTS</title><sec id="S3"><title>Sound evokes aversive phonotaxis behavior in a frequency-dependent
+manner</title><p id="P9"><italic toggle="yes">C. elegans</italic> was previously thought to live in the soil.
+However, recent work showed that <italic toggle="yes">C. elegans</italic> in fact lives in
+composts and rotting materials above ground (<xref rid="R26" ref-type="bibr">Félix and Braendle, 2010</xref>), suggesting that they are more
+vulnerable to some of their predators (e.g., arthropods) (<xref rid="R43" ref-type="bibr">Kiontke and Fitch, 2013</xref>), whose activities produce
+audible sound. We thus reasoned that worms might exhibit aversive behavioral
+responses to audible sound. Given the small size of the worm, we developed a
+system that allowed us to deliver sound stimuli from a speaker to specific body
+parts of the worm, for example, head versus tail (<xref rid="F1" ref-type="fig">Figure 1A</xref>). We found that worms responded robustly to sound stimuli
+(<xref rid="F1" ref-type="fig">Figures 1B</xref>, <xref rid="F1" ref-type="fig">1C</xref>, and <xref rid="SD3" ref-type="supplementary-material">S1A</xref>). Specifically, sound stimuli
+(2 s, 1 kHz, 80 dB sound pressure level [SPL]) delivered to the head stopped
+worms from moving forward and triggered backward movement (reversals) (<xref rid="F1" ref-type="fig">Figures 1B</xref>, <xref rid="F1" ref-type="fig">1C</xref>, and <xref rid="SD3" ref-type="supplementary-material">S1A</xref>; <xref rid="SD1" ref-type="supplementary-material">Video S1</xref>).
+When we aimed the speaker at the tail of the worm, sound stimuli stimulated
+forward movement (<xref rid="F1" ref-type="fig">Figures 1C</xref> and <xref rid="SD3" ref-type="supplementary-material">S1A</xref>; <xref rid="SD2" ref-type="supplementary-material">Video S2</xref>). Thus, worms avoid sound
+sources, exhibiting aversive phonotaxis behavior. This also demonstrates that
+worms are able to locate sound sources. As it is much easier to score reversals,
+we decided to focus on characterizing the head-avoidance phonotaxis behavior
+(sound-evoked reversals).</p><p id="P10">We examined phonotaxis responses triggered by different frequencies of
+sound (<xref rid="F1" ref-type="fig">Figure 1D</xref>). Worms responded to sound
+at frequencies spanning from 100 Hz to 5 kHz (<xref rid="F1" ref-type="fig">Figure 1D</xref>), a range that is even broader than some vertebrate
+animals (e.g., most fishes and turtles) (<xref rid="R17" ref-type="bibr">Christensen-Dalsgaard et al., 2012</xref>; <xref rid="R58" ref-type="bibr">Schellart and Popper, 1992</xref>). The activation threshold, which is
+defined as the sound intensity needed to trigger phonotaxis responses, varied
+with sound frequencies, reaching the range of 50–60 dB SPL at low
+frequencies (<xref rid="F1" ref-type="fig">Figure 1D</xref>). We did not test
+frequencies below 100 Hz, because of limitations of the speaker setup. At
+frequencies above 5 kHz, no response was detected at the maximum stimulus
+intensity possible in our setup (~110 dB SPL). We thus conclude that worms
+respond to sound stimuli in a frequency-dependent manner. For convenience, we
+chose to use 1 kHz sound in further characterizations.</p></sec><sec id="S4"><title>Phonotaxis behavior is activated by airborne sound rather than
+substrate-borne vibrations</title><p id="P11">As worms were tested on the surface of an agar plate, the substrate on
+which they navigate, one potential concern is that sound might vibrate the
+surface of the agar plate, and such substrate-borne vibrations would then
+trigger behavioral responses in worms. If so, worms might have responded to
+sound-evoked substrate-borne vibrations rather than airborne sound. Indeed, it
+is well known that substrate-borne vibrations trigger behavioral responses in
+worms (<xref rid="R37" ref-type="bibr">Holbrook and Mortimer, 2018</xref>; <xref rid="R77" ref-type="bibr">Wicks and Rankin, 1995</xref>). This
+mechanosensory behavior (i.e., tap responses) has been well characterized, which
+is mediated by touch receptor neurons (<xref rid="R77" ref-type="bibr">Wicks and
+Rankin, 1995</xref>). We thus tested <italic toggle="yes">mec-4(e1611)</italic> mutant
+worms in which touch receptor neurons are degenerated (<xref rid="R22" ref-type="bibr">Driscoll and Chalfie, 1991</xref>). <italic toggle="yes">mec-4</italic>
+mutant worms lacked substrate-borne vibration-activated behavior (<xref rid="SD3" ref-type="supplementary-material">Figure S1B</xref>), yet they
+exhibited normal phonotaxis behavior (<xref rid="F1" ref-type="fig">Figure
+1E</xref>), suggesting that phonotaxis is evoked by airborne sound rather
+than substrate-borne vibrations.</p><p id="P12">To provide further evidence, we directly measured sound-evoked substrate
+vibrations by laser Doppler vibrometry (<xref rid="F2" ref-type="fig">Figure
+2A</xref>). Specifically, we quantified the vibration parameters (i.e.,
+displacement and velocity) of the surface layer of the agar plate. A
+displacement in the micrometer range is required to activate touch receptor
+neurons that mediate substrate-borne vibration-activated behavior (<xref rid="R23" ref-type="bibr">Eastwood et al., 2015</xref>). However, we
+detected minimal, if any, sound-evoked vibrations on the surface of the agar
+plate (<xref rid="F2" ref-type="fig">Figures 2B</xref> and <xref rid="F2" ref-type="fig">2C</xref>). This provides further evidence suggesting that
+phonotaxis behavior is activated by airborne sound rather than substrate-borne
+vibrations.</p></sec><sec id="S5"><title>Sound vibrates <italic toggle="yes">C. elegans</italic> skin to trigger phonotaxis
+behavior</title><p id="P13">We then asked how airborne sound activates phonotaxis behavior. In
+vertebrates and some insects, sound vibrates the tympanum (eardrum), triggering
+a wide range of auditory behavioral responses (<xref rid="R16" ref-type="bibr">Christensen-Dalsgaard and Carr, 2008</xref>; <xref rid="R36" ref-type="bibr">Göpfert and Hennig, 2016</xref>). In this case, the
+eardrum functions as a pressure-to-displacement transducer, converting sound
+pressure waves into mechanical motion. <italic toggle="yes">C. elegans</italic> body is
+covered by the cuticle, a thin (&lt;1 μm thickness), elastic membrane
+composed primarily of collagen (<xref rid="R9" ref-type="bibr">Bercher et al.,
+2001</xref>; <xref rid="R18" ref-type="bibr">Cohen and Sundaram,
+2020</xref>). Using laser Doppler vibrometry, we found that the surface of worm
+cuticle was actively vibrated by sound (<xref rid="F2" ref-type="fig">Figures
+2B</xref> and <xref rid="F2" ref-type="fig">2C</xref>; <xref rid="SD3" ref-type="supplementary-material">Figures S2A</xref>–<xref rid="SD3" ref-type="supplementary-material">S2D</xref>). For example, in response to 1
+kHz sound stimulus, the cuticle vibrated at the same 1 kHz frequency (<xref rid="SD3" ref-type="supplementary-material">Figures S2A</xref> and <xref rid="SD3" ref-type="supplementary-material">S2B</xref>). Further analysis
+showed that the displacement and velocity of sound-evoked cuticle vibrations
+decreased as the sound frequency increased (<xref rid="F2" ref-type="fig">Figures 2D</xref> and <xref rid="F2" ref-type="fig">2E</xref>). No
+vibrations were detected in the cuticle in response to sound at frequencies of
+&gt;5 kHz (<xref rid="F2" ref-type="fig">Figures 2D</xref> and <xref rid="F2" ref-type="fig">2E</xref>), consistent with our phonotaxis behavior
+data (<xref rid="F1" ref-type="fig">Figure 1D</xref>). These results demonstrate
+that sound waves can actively vibrate <italic toggle="yes">C. elegans</italic> cuticle.</p><p id="P14">It should be noted that although sound vibrates the cuticle, this type
+of mechanical stimulus is rather mild, as the cuticle displacement caused by
+sound stimulation is in the nanometer range (<xref rid="F2" ref-type="fig">Figure 2D</xref>). Notably, when evoked by high-frequency sounds (e.g., 3
+kHz, 80 dB SPL sound; <xref rid="F2" ref-type="fig">Figure 2D</xref>), a cuticle
+displacement as small as ~5 nm was sufficient to trigger phonotaxis responses
+(<xref rid="F1" ref-type="fig">Figure 1D</xref>). By contrast, a micrometer
+range of cuticle displacement is required for other types of mechanical stimuli,
+such as gentle touch, to activate mechanosensory behavioral responses in
+<italic toggle="yes">C. elegans</italic> (<xref rid="R23" ref-type="bibr">Eastwood et
+al., 2015</xref>).</p><p id="P15">Are sound-evoked cuticle vibrations important for phonotaxis behavior?
+To address this question, we set out to test mutants with aberrant cuticle
+structure, as they may display a defect in sound-evoked vibrations in the
+cuticle. We focused on <italic toggle="yes">bli-1</italic>, <italic toggle="yes">2</italic>, and
+<italic toggle="yes">6</italic> mutants. Unlike other cuticle mutants that largely
+maintain normal layered cuticle structure, these three cuticle mutants lack
+struts in the intermediate layer of the cuticle and display disrupted cuticle
+structure with the cortical and basal layers detached from each other (<xref rid="R18" ref-type="bibr">Cohen and Sundaram, 2020</xref>). We found that
+<italic toggle="yes">bli-1</italic>, <italic toggle="yes">2</italic>, and <italic toggle="yes">6</italic> mutants
+exhibited a strong defect in sound-evoked vibrations in the cuticle (<xref rid="F2" ref-type="fig">Figures 2F</xref> and <xref rid="F2" ref-type="fig">2G</xref>). Importantly, these cuticle mutants were severely defective in
+sound-evoked phonotaxis behavior (<xref rid="F2" ref-type="fig">Figure
+2H</xref>), though they responded to other aversive cues, such as osmotic shock
+(<xref rid="SD3" ref-type="supplementary-material">Figure S2E</xref>). These
+results together demonstrate that sound vibrates <italic toggle="yes">C. elegans</italic>
+cuticle, which is essential for triggering phonotaxis behavior.</p></sec><sec id="S6"><title>FLP and PVD neurons are sound-sensitive neurons mediating phonotaxis
+behavior</title><p id="P16">Sound is expected to activate sound-sensitive mechanosensory neurons to
+drive phonotaxis behavior. To identify such sound-sensitive neurons, we examined
+<italic toggle="yes">mec-3</italic> mutant worms in which several classes of
+mechanosensory neurons fail to differentiate properly (<xref rid="R73" ref-type="bibr">Way and Chalfie, 1989</xref>), and found that these mutant
+worms were defective in phonotaxis behavior (<xref rid="F3" ref-type="fig">Figure 3A</xref>). Notably, <italic toggle="yes">mec-4</italic> mutants did not express
+such a phonotaxis phenotype (<xref rid="F1" ref-type="fig">Figure 1E</xref>).
+The difference between <italic toggle="yes">mec-3</italic> and <italic toggle="yes">mec-4</italic> mutants
+is that the former but not the latter affects FLP and PVD neurons (<xref rid="R73" ref-type="bibr">Way and Chalfie, 1989</xref>), two mechanosensory
+neurons known to be activated by noxious touch and body stretch (<xref rid="R2" ref-type="bibr">Albeg et al., 2011</xref>; <xref rid="R46" ref-type="bibr">Li et al., 2011</xref>; <xref rid="R64" ref-type="bibr">Tao et al.,
+2019</xref>). Activation of FLP and PVD neurons triggers reversals and
+forward movement, respectively (<xref rid="R38" ref-type="bibr">Husson et al.,
+2012</xref>; <xref rid="R46" ref-type="bibr">Li et al., 2011</xref>). These
+features together suggest FLP and PVD neurons as candidate sound-sensitive
+neurons mediating sound-evoked reversals and forward movement, respectively.
+Indeed, worms with FLP and PVD neurons ablated using a laser micro-beam
+exhibited severe defects in sound-evoked reversals and forward movement,
+respectively (<xref rid="F3" ref-type="fig">Figure 3B</xref>), suggesting that
+these neurons are required for phonotaxis behavior. To provide additional
+evidence, we acutely silenced FLP and PVD neurons with a HisCl transgene, which
+encodes a histamine-gated Cl<sup>−</sup> channel (<xref rid="R52" ref-type="bibr">Pokala et al., 2014</xref>), and found that such acute
+silencing of FLP and PVD yielded a similar defect (<xref rid="F3" ref-type="fig">Figure 3C</xref>). These results demonstrate that FLP and PVD neurons are
+required for mediating phonotaxis behavior, suggesting that they are
+sound-sensitive neurons.</p><p id="P17">To garner further evidence, we recorded the activity of FLP and PVD
+neurons in response to sound stimuli by calcium imaging. Considering the
+mechanosensory nature of FLP and PVD neurons, we imaged freely moving rather
+than immobilized worms, as immobilization may generate mechanical stresses
+affecting these neurons. We found that sound evoked robust calcium responses in
+FLP and PVD neurons (<xref rid="F3" ref-type="fig">Figures 3D</xref>, <xref rid="F3" ref-type="fig">3E</xref>, and <xref rid="SD3" ref-type="supplementary-material">S3</xref>). We repeated the experiments in
+<italic toggle="yes">unc-13</italic> and <italic toggle="yes">unc-31</italic> mutant worms that are
+devoid of neurotransmission mediated by exocytosis from synaptic vesicles (SVs)
+and dense core vesicles (DCVs), respectively (<xref rid="R56" ref-type="bibr">Richmond et al., 1999</xref>; <xref rid="R60" ref-type="bibr">Speese et
+al., 2007</xref>). Sound-evoked calcium responses persisted in FLP neurons
+of <italic toggle="yes">unc-13</italic> and <italic toggle="yes">unc-31</italic> mutant worms (<xref rid="F3" ref-type="fig">Figures 3F</xref> and <xref rid="F3" ref-type="fig">3G</xref>). A similar result was obtained with PVD neurons, though the
+response was slightly reduced in <italic toggle="yes">unc-13</italic> worms (<xref rid="F3" ref-type="fig">Figures 3H</xref> and <xref rid="F3" ref-type="fig">3I</xref>). Thus, the observed responses in FLP and PVD neurons likely arose
+cell-autonomously, suggesting that FLP and PVD neurons are primary
+sound-sensitive neurons mediating phonotaxis behavior. As we focused on the
+head-avoidance phonotaxis behavior (sound-evoked reversals) mediated by FLP
+neurons, we decided to focus on recording FLP neurons in further
+characterizations.</p></sec><sec id="S7"><title>Known mechanotransduction channels are not required for auditory sensation in
+<italic toggle="yes">C. elegans</italic></title><p id="P18">Having identified sound-sensitive neurons driving phonotaxis behavior,
+we next sought to identify the mechanotransduction channel(s) that transduces
+sound signals in these neurons. In insects and vertebrates, TRP (TRPN/NOMPC and
+TRPV) and TMC mechanotransduction channels transduce sound signals in
+sound-sensitive chordotonal neurons and inner ear hair cells, respectively
+(<xref rid="R36" ref-type="bibr">Göpfert and Hennig, 2016</xref>;
+<xref rid="R41" ref-type="bibr">Jia et al., 2020</xref>; <xref rid="R50" ref-type="bibr">Pan et al., 2013</xref>). Mutant worms lacking the
+<italic toggle="yes">C. elegans</italic> TRPN/NOMPC channel TRP-4 and TRPV channel OSM-9
+showed normal phonotaxis behavior (<xref rid="F4" ref-type="fig">Figure
+4A</xref>). FLP neurons also responded normally to sound stimulation in
+<italic toggle="yes">trp-4</italic> and <italic toggle="yes">osm-9</italic> mutant worms (<xref rid="F4" ref-type="fig">Figures 4C</xref> and <xref rid="F4" ref-type="fig">4D</xref>). <italic toggle="yes">C. elegans</italic> encodes two TMC channels: TMC-1 and
+TMC-2 (<xref rid="R69" ref-type="bibr">Wang et al., 2016</xref>); however, no
+defect in phonotaxis behavior or sound-evoked calcium responses was detected in
+<italic toggle="yes">tmc-1 tmc-2</italic> double-mutant worms (<xref rid="F4" ref-type="fig">Figures 4A</xref>, <xref rid="F4" ref-type="fig">4C</xref>,
+and <xref rid="F4" ref-type="fig">4D</xref>). Thus, <italic toggle="yes">C. elegans</italic>
+sound sensing in FLP neurons appears to require mechanotransduction channels
+distinct from those found in insects and vertebrates.</p><p id="P19">We also examined several other mechanotransduction channels, for
+example, the Piezo channel PEZO-1, but did not observe any defect in
+<italic toggle="yes">pezo-1</italic> mutant worms (<xref rid="F4" ref-type="fig">Figures
+4A</xref>, <xref rid="F4" ref-type="fig">4C</xref>, and <xref rid="F4" ref-type="fig">4D</xref>). As FLP/PVD neurons are also activated by harsh
+touch and body stretch, we tested the corresponding mechanotransduction channels
+DEGT-1 and UNC-8/MEC-10/DEL-1, which are activated by these two types of
+mechanical stimuli, respectively (<xref rid="R64" ref-type="bibr">Tao et al.,
+2019</xref>). No defect was observed in <italic toggle="yes">degt-1</italic> and
+<italic toggle="yes">unc-8; mec-10 del-1</italic> mutant worms (<xref rid="F4" ref-type="fig">Figures 4B</xref>, <xref rid="F4" ref-type="fig">4E</xref>,
+and <xref rid="F4" ref-type="fig">4F</xref>). We thus conclude that <italic toggle="yes">C.
+elegans</italic> sound-sensitive FLP/PVD neurons require a distinct type of
+mechanotransduction channel(s) to transduce sound signals.</p></sec><sec id="S8"><title>An unbiased, activity-based genetic screen identifies two nAChR subunits,
+DES-2 and DEG-3, required for auditory sensation</title><p id="P20">The failure to identify mechanotransduction channels that transduce
+sound signals in <italic toggle="yes">C. elegans</italic> with candidate gene approaches
+prompted us to consider an unbiased strategy. We thus opted to perform an
+unbiased forward genetic screen. We first followed the traditional strategy by
+performing a chemical-mutagenesis screen for mutants defective in phonotaxis
+behavior. However, this screen did not turn out to be very fruitful, as further
+characterizations of FLP neurons by calcium imaging revealed that the majority
+of isolated mutants did not show a defect in FLP neurons. This might be
+explained by the fact that behavioral screens usually lack specificity. Thus,
+the phenotype observed in the mutants might simply result from defects in
+sensory processing mediated by downstream neural circuits rather than in sound
+sensing by FLP neurons. We thus sought to design an activity-based genetic
+screen by directly targeting the sound-sensitive neuron FLP.</p><p id="P21">We made the intriguing observation that FLP neurons maintained a low
+basal level of GCaMP fluorescence at the quiescent state but responded robustly
+to sound stimulation by drastically increasing their GCaMP fluorescence
+intensity (<xref rid="F5" ref-type="fig">Figure 5A</xref>). This enabled us to
+conduct a genetic screen by visually screening for mutants in which GCaMP
+fluorescence intensity in FLP failed to increase upon sound stimulation under a
+stereomicroscope. After screening ~20,000 F2 worms, we isolated 13 mutants. We
+focused on 3 strong mutants: <italic toggle="yes">xu119</italic>, <italic toggle="yes">xu121</italic>, and
+<italic toggle="yes">xu126</italic>. As expected, these mutants were also defective in
+phonotaxis behavior (<xref rid="F5" ref-type="fig">Figure 5B</xref>). By
+whole-genome sequencing, we mapped <italic toggle="yes">xu119</italic> and
+<italic toggle="yes">xu126</italic> to the <italic toggle="yes">des-2</italic> gene and
+<italic toggle="yes">xu121</italic> to the <italic toggle="yes">deg-3</italic> gene.
+<italic toggle="yes">des-2</italic> and <italic toggle="yes">deg-3</italic> encode two nAChR subunits
+that function together as a heteromeric channel (<xref rid="R66" ref-type="bibr">Treinin et al., 1998</xref>). These two genes are encoded by the same
+operon (<xref rid="R66" ref-type="bibr">Treinin et al., 1998</xref>). To
+validate the phenotype, we examined null mutants (deletion alleles) generated
+using CRISPR-based genome editing. Null mutants, including
+<italic toggle="yes">des-2</italic> and <italic toggle="yes">deg-3</italic> single mutants
+(<italic toggle="yes">des-2[xu461]</italic> and <italic toggle="yes">deg-3[xu462]</italic>) as well as
+<italic toggle="yes">des-2 deg-3</italic> double mutant (<italic toggle="yes">des-2
+deg-3[xu482]</italic>), all exhibited the same phonotaxis phenotype (<xref rid="F5" ref-type="fig">Figure 5B</xref>). In contrast, <italic toggle="yes">des-2
+deg-3</italic> mutant worms showed normal responses in other aversive
+behaviors, such as tap response, osmotic avoidance, and nose touch response
+(<xref rid="SD3" ref-type="supplementary-material">Figures S1B</xref>, <xref rid="SD3" ref-type="supplementary-material">S4A</xref>, and <xref rid="SD3" ref-type="supplementary-material">S4B</xref>). We then focused on
+<italic toggle="yes">des-2 deg-3</italic> double mutant for further characterizations. We
+recorded FLP neurons in <italic toggle="yes">des-2 deg-3</italic> mutant worms using calcium
+imaging and found that they failed to respond to sound (<xref rid="F5" ref-type="fig">Figures 5C</xref> and <xref rid="F5" ref-type="fig">5D</xref>). Transgenic expression of wild-type (WT) <italic toggle="yes">des-2</italic> and
+<italic toggle="yes">deg-3</italic> genes in FLP neurons rescued both the phonotaxis
+behavior and calcium imaging phenotypes (<xref rid="F5" ref-type="fig">Figures
+5B</xref>–<xref rid="F5" ref-type="fig">5D</xref>), indicating that
+DES-2/DEG-3 acts in FLP neurons to mediate sound sensing.</p><p id="P22">To determine the expression pattern of DES-2/DEG-3, we inserted an
+mNeonGreen (mNG) tag into the endogenous locus of <italic toggle="yes">des-2</italic> and
+<italic toggle="yes">deg-3</italic> using CRISPR-based genome editing. Both
+<italic toggle="yes">des-2::mNG</italic> and <italic toggle="yes">deg-3::mNG</italic> knockin alleles
+were functional, as they responded normally to sound stimuli (<xref rid="SD3" ref-type="supplementary-material">Figures S4C</xref>–<xref rid="SD3" ref-type="supplementary-material">S4E</xref>), indicating that the mNG tag
+does not interfere with the function of DES-2/DEG-3. As described previously
+(<xref rid="R2" ref-type="bibr">Albeg et al., 2011</xref>), we found that
+DES-2 and DEG-3 were expressed throughout the sensory dendrites and soma of FLP
+neurons (<xref rid="F5" ref-type="fig">Figure 5E</xref>). DES-2 and DEG-3 were
+also expressed strongly in PVD neurons and weakly in a few other neurons (<xref rid="F5" ref-type="fig">Figures 5E</xref> and <xref rid="SD3" ref-type="supplementary-material">S4F</xref>). Indeed, similar to FLP
+neurons, PVD neurons in <italic toggle="yes">des-2 deg-3</italic> mutant worms also failed to
+respond to sound (<xref rid="SD3" ref-type="supplementary-material">Figures
+S4G</xref>–<xref rid="SD3" ref-type="supplementary-material">S4I</xref>). Among all the worm neurons, FLP and PVD are unique in that
+they are multi-dendritic neurons with their dendritic trees covering the head
+and body/tail of the worm, respectively, and together these two sound-sensitive
+neurons tile the entire body wall of the worm (<xref rid="F5" ref-type="fig">Figure 5E</xref>) (<xref rid="R2" ref-type="bibr">Albeg et al.,
+2011</xref>; <xref rid="R40" ref-type="bibr">Inberg et al., 2019</xref>; <xref rid="R63" ref-type="bibr">Sundararajan et al., 2019</xref>). Notably,
+FLP/PVD soma are positioned apposed to the epidermis, and their dendrites are
+physically attached to the epidermis (<xref rid="R40" ref-type="bibr">Inberg et
+al., 2019</xref>; <xref rid="R63" ref-type="bibr">Sundararajan et al.,
+2019</xref>), a morphological feature that is well suited to detect
+sound-evoked vibrations in the skin. Thus, it appears that both the morphology
+of FLP/PVD neurons and the expression pattern of DES-2/DEG-3 channels are
+consistent with their roles in mediating sound sensing in <italic toggle="yes">C.
+elegans</italic>.</p></sec><sec id="S9"><title>ACh is not required for the function of DES-2/DEG-3 in auditory
+sensation</title><p id="P23">The identification of the nAChR DES-2/DEG-3 as an essential player in
+sound sensing raises the question about the specific role of DES-2/DEG-3 in this
+sensory modality. As DES-2/DEG-3 is an ACh-gated ion channel (<xref rid="R66" ref-type="bibr">Treinin et al., 1998</xref>), it is conceivable that sound
+stimuli might somehow stimulate ACh release, which in turn would activate the
+nAChR DES-2/DEG-3. If so, DES-2/DEG-3 would play a rather indirect role in the
+process. Indeed, DES-2/DEG-3 has been reported to indirectly regulate
+mechanosensation in an ACh-dependent manner (<xref rid="R19" ref-type="bibr">Cohen et al., 2014</xref>). In this case, one would expect that ACh should
+be important for sound sensing and that inhibiting the synthesis or release of
+ACh will recapitulate the <italic toggle="yes">des-2 deg-3</italic> mutant phenotype. To test
+this model, we examined <italic toggle="yes">cha-1</italic> and <italic toggle="yes">unc-17</italic>
+mutant worms that are deficient in ACh synthesis and release, respectively.
+Specifically, <italic toggle="yes">cha-1</italic> and <italic toggle="yes">unc-17</italic> encode the worm
+ortholog of choline acetyltransferase (ChAT) and vesicular ACh transporter
+(VAChT), respectively, with the former being essential for ACh synthesis and the
+latter required for uploading ACh to SVs and hence ACh release (<xref rid="R3" ref-type="bibr">Alfonso et al., 1993</xref>, <xref rid="R4" ref-type="bibr">1994</xref>). To our surprise, both <italic toggle="yes">cha-1</italic> and
+<italic toggle="yes">unc-17</italic> mutants exhibited normal sound-evoked responses in
+FLP neurons (<xref rid="F6" ref-type="fig">Figures 6A</xref> and <xref rid="F6" ref-type="fig">6B</xref>), indicating that ACh is not required for sound
+sensing. Thus, though DES-2/DEG-3 has the capacity to function as an ACh
+receptor, its ACh receptor function does not contribute to sound sensing,
+suggesting that DES-2/DEG-3 may play a more direct role in auditory sensation in
+<italic toggle="yes">C. elegans</italic>. This also uncovers an ACh-independent function
+of nAChRs.</p></sec><sec id="S10"><title>DES-2/DEG-3 is an essential component of the sound transduction
+channel</title><p id="P24">The lack of a role for the ACh receptor function of DES-2/DEG-3 in sound
+sensing prompted us to ask how DES-2/DEG-3 is involved. In addition to acting as
+an ACh receptor, nAChRs are also ion channels. We thus wondered if the ion
+channel function of DES-2/DEG-3 is important for sound sensing. The
+transmembrane segment M2 lines the channel pore of nAChRs. The point mutations
+G243K and A258R in the M2 segment in mammalian nAChRs (e.g., α7 nAChR)
+are known to abolish the channel conductance (<xref rid="R20" ref-type="bibr">Criado et al., 2011</xref>). The corresponding point mutations are G277K
+and S292R in DES-2 and G305K and S320R in DEG-3 (<xref rid="SD3" ref-type="supplementary-material">Figure S5A</xref>). We recorded
+agonist-evoked currents of DES-2/DEG-3 expressed in HEK293T cells and verified
+that these mutant forms of DES-2/DEG-3 lacked channel activity even in response
+to prolonged agonist application (<xref rid="SD3" ref-type="supplementary-material">Figures S5B</xref> and <xref rid="SD3" ref-type="supplementary-material">S5D</xref>). No reliable mechanically
+activated currents were recorded in DES-2/DEG-3 expressed in HEK293T cells
+(<xref rid="SD3" ref-type="supplementary-material">Figure S5C</xref>). These
+<italic toggle="yes">in vitro</italic> data, however, do not necessarily indicate that
+this channel is mechano-insensitive, as some of the auxiliary proteins required
+for DES-2/DEG-3 mechanosensitivity <italic toggle="yes">in vivo</italic> may be absent in
+HEK293T cells <italic toggle="yes">in vitro</italic>. A similar phenomenon was observed with
+the mechanosensitive ENaC/DEG channel subunits MEC-4/MEC-10 when expressed
+<italic toggle="yes">in vitro</italic> (<xref rid="R10" ref-type="bibr">Bounoutas and
+Chalfie, 2007</xref>; <xref rid="R35" ref-type="bibr">Goodman et al.,
+2002</xref>). We then tested those channel-dead mutant forms of DES-2/DEG-3
+in worms by expressing them as a transgene in FLP neurons and found that they
+failed to rescue the phonotaxis phenotype of <italic toggle="yes">des-2 deg-3</italic> mutant
+worms (<xref rid="F7" ref-type="fig">Figure 7A</xref>), while a transgene
+expressing wild-type DES-2/DEG-3 did (<xref rid="F5" ref-type="fig">Figure
+5B</xref>). This suggests that the ion-conducting activity of DES-2/DEG-3 is
+required for its function in auditory sensation.</p><p id="P25">To provide additional evidence, we introduced the channel-dead mutations
+G277K and S292R into the endogenous <italic toggle="yes">des-2</italic> locus using
+CRISPR-based genome editing to generate two knockin alleles:
+<italic toggle="yes">des-2(G277K)</italic> and <italic toggle="yes">des-2(S292R)</italic>. We
+performed the genome editing in the <italic toggle="yes">des-2::mNG</italic> background, as
+the mNG (mNeonGreen) tag did not affect DES-2 function (<xref rid="SD3" ref-type="supplementary-material">Figures S4C</xref>–<xref rid="SD3" ref-type="supplementary-material">S4E</xref>), yet offered an opportunity to
+assess the potential effect of G277K and S292R mutations on DES-2 expression. As
+expected, these two channel-dead mutations did not notably affect the expression
+of the endogenous DES-2 protein (<xref rid="SD3" ref-type="supplementary-material">Figure S6</xref>). Importantly,
+<italic toggle="yes">des-2(G277K)</italic> and <italic toggle="yes">des-2(S292R)</italic> knockin
+worms, both of which carried channel-dead mutations, were severely defective in
+phonotaxis behavior (<xref rid="F7" ref-type="fig">Figure 7B</xref>) and also
+completely lacked sound-evoked calcium responses in FLP neurons (<xref rid="F7" ref-type="fig">Figures 7C</xref> and <xref rid="F7" ref-type="fig">7D</xref>), a phenotype identical to <italic toggle="yes">des-2 deg-3</italic> null mutant
+worms. This result provides strong evidence that the ion channel function of
+DES-2/DEG-3 is essential for transducing sound signals, suggesting that
+DES-2/DEG-3 is an essential component of the sound transduction channel.</p><p id="P26">To provide further evidence, we sought to perform the converse
+experiment by potentiating the channel activity of DES-2/DEG-3. We reasoned that
+if DES-2/DEG-3 is an essential component of the sound transduction channel, then
+potentiating its channel activity should potentiate the phonotaxis behavior and
+the sound-evoked activity of sound-sensitive neurons. The L-S point mutation
+(L248S in <xref rid="SD3" ref-type="supplementary-material">Figure S5A</xref>)
+in the pore-lining M2 segment of mammalian α7 nAChR is known to slow down
+the channel’s desensitization/inactivation kinetics, thereby prolonging
+the open duration of the channel (<xref rid="R44" ref-type="bibr">Labarca et
+al., 1995</xref>; <xref rid="R55" ref-type="bibr">Revah et al.,
+1991</xref>). We first verified this result in HEK293T cells and found that
+DES-2/DEG-3 carrying the corresponding L-S mutation (DES-2[L282S]/DEG-3 [L310S])
+inactivated much more slowly and thus remained open much longer than WT channel,
+though its amplitude was slightly reduced (<xref rid="SD3" ref-type="supplementary-material">Figures S5B</xref>, <xref rid="SD3" ref-type="supplementary-material">S5D</xref>, and <xref rid="SD3" ref-type="supplementary-material">S5E</xref>). We then introduced this L-S
+point mutation into the endogenous <italic toggle="yes">des-2 deg-3</italic> locus using
+CRISPR-based genome editing. In phonotaxis behavior tests, knockin worms
+carrying the L-S mutation in DES-2/DEG-3, although displaying a response rate
+similar to WT worms (<xref rid="F7" ref-type="fig">Figure 7E</xref>), responded
+with more head swings (i.e., longer reversal distance) in each reversal event
+(<xref rid="F7" ref-type="fig">Figure 7F</xref>), indicating that these
+knockin worms responded more robustly to sound stimuli. A similar phenomenon was
+observed in sound-evoked calcium responses in FLP neurons. Specifically, though
+the amplitude of sound-evoked calcium responses was reduced in L-S knockin worms
+(<xref rid="F7" ref-type="fig">Figures 7G</xref> and <xref rid="F7" ref-type="fig">7H</xref>), upon the cessation of sound stimuli, the
+responses deactivated at a much slower pace than in WT worms (<xref rid="F7" ref-type="fig">Figures 7G</xref> and <xref rid="F7" ref-type="fig">7I</xref>). This provides a neural basis underlying the enhanced phonotaxis
+behavioral responses in L-S knockin worms. Thus, enhancing the channel activity
+of DES-2/DEG-3 potentiated the phonotaxis behavior as well as the sound-evoked
+activity of sound-sensitive neurons. These results, together with those from
+channel-dead knockin worms, suggest that DES-2/DEG-3 functions as an essential
+component of the sound transduction channel and might do so by forming the
+channel pore. This reveals an unexpected ACh-independent function of nAChRs in
+mechanosensation.</p></sec></sec><sec id="S11"><title>DISCUSSION</title><p id="P27">Among the six primary sensory modalities, hearing is unique in that it is
+found only in vertebrates and some arthropods. This has led to the view that all
+non-arthropod invertebrate species are insensitive to sound (<xref rid="R11" ref-type="bibr">Budelmann, 1992</xref>; <xref rid="R25" ref-type="bibr">Faure et
+al., 2009</xref>; <xref rid="R74" ref-type="bibr">Webster, 1992</xref>). On the
+other hand, given that the primary function of hearing is believed to detect
+predators and prey (<xref rid="R27" ref-type="bibr">Gans, 1992</xref>; <xref rid="R74" ref-type="bibr">Webster, 1992</xref>), the ability to sense sound
+would be expected to have evolved more widely across animal phyla. However, the
+search for such sound-sensitive animals has not been very successful (<xref rid="R11" ref-type="bibr">Budelmann, 1992</xref>; <xref rid="R25" ref-type="bibr">Faure et al., 2009</xref>; <xref rid="R74" ref-type="bibr">Webster, 1992</xref>). Here, we show that the nematode <italic toggle="yes">C.
+elegans</italic>, an animal that lacks ear organs, senses airborne sound.
+Interestingly, worms can locate sound sources and engage in aversive phonotaxis
+behavior to avoid sound sources. Thus, the ability to sense airborne sound is not
+restricted to vertebrates and arthropods. Our results also show that animals without
+morphologically distinct ear organs may not be presumed to be insensitive to
+sound.</p><p id="P28"><italic toggle="yes">C. elegans</italic> live primarily in composts and rotting materials
+above ground (<xref rid="R26" ref-type="bibr">Félix and Braendle,
+2010</xref>) and are vulnerable to their predators, such as insects and centipedes
+(<xref rid="R43" ref-type="bibr">Kiontke and Fitch, 2013</xref>). In addition,
+as worms feed on and inhabit decaying materials such as rotting fruits and insect
+host cadavers (for parasitic nematodes), they may fall prey to omnivores and
+scavenger insects (e.g., beetles and ants) indirectly (<xref rid="R68" ref-type="bibr">Ulug et al., 2014</xref>). Many such predatory animals generate
+loud audible sounds through stridulation (e.g., insects and centipedes) and/or wing
+beating (e.g., insects) (<xref rid="R8" ref-type="bibr">Bennet-Clark, 1975</xref>;
+<xref rid="R47" ref-type="bibr">Masters, 1980</xref>), as well as produce loud
+rustling sounds during foraging (e.g., insects and centipedes) (<xref rid="R30" ref-type="bibr">Goerlitz and Siemers, 2007</xref>; <xref rid="R59" ref-type="bibr">Siemers and Güttinger, 2006</xref>). The ability to
+detect sound sources and engage in aversive phonotaxis behavior might potentially
+help worms to evade such predatory animals. Nevertheless, whether this is
+ecologically relevant in the wild remains to be tested.</p><p id="P29">One striking observation is that sound actively vibrates worm skin, which is
+essential for the activation of phonotaxis behavior. In this case, worm skin
+functions as a sound pressure-to-displacement transducer in a manner similar to
+vertebrate/insect tympanum (eardrum). Notably, the displacement values of
+sound-evoked vibrations in worm skin are similar to those reported for human eardrum
+measured at similar frequencies (<xref rid="R33" ref-type="bibr">Goode et al.,
+1993</xref>, <xref rid="R34" ref-type="bibr">1996</xref>). Although the exact
+mechanisms are unclear, the fact that worm cuticle and mammalian eardrum both have
+collagen as a core component might contribute to this phenomenon (<xref rid="R18" ref-type="bibr">Cohen and Sundaram, 2020</xref>; <xref rid="R61" ref-type="bibr">Stenfeldt et al., 2006</xref>). Interestingly, the sound-sensitive neurons FLP
+and PVD are closely associated with the skin, with their soma and sensory dendrites
+attached to the epidermis (<xref rid="R2" ref-type="bibr">Albeg et al., 2011</xref>;
+<xref rid="R40" ref-type="bibr">Inberg et al., 2019</xref>; <xref rid="R63" ref-type="bibr">Sundararajan et al., 2019</xref>). In addition, their sensory
+dendrites form an elaborate net-like structure that tiles and envelopes the entire
+body wall of the worm (<xref rid="R2" ref-type="bibr">Albeg et al., 2011</xref>;
+<xref rid="R40" ref-type="bibr">Inberg et al., 2019</xref>; <xref rid="R63" ref-type="bibr">Sundararajan et al., 2019</xref>). These morphological features
+make FLP and PVD neurons well positioned for detecting sound-evoked vibrations in
+the skin. Moreover, the receptive field of FLP and PVD neurons covers distinct areas
+of the worm body, with the dendrites of FLP enveloping the head and those of PVD
+occupying the body/tail (<xref rid="R2" ref-type="bibr">Albeg et al., 2011</xref>;
+<xref rid="R40" ref-type="bibr">Inberg et al., 2019</xref>; <xref rid="R63" ref-type="bibr">Sundararajan et al., 2019</xref>). As FLP and PVD are coupled to
+distinct downstream interneuron circuits, their activation drives reversals and
+forward movements, respectively (<xref rid="R38" ref-type="bibr">Husson et al.,
+2012</xref>; <xref rid="R46" ref-type="bibr">Li et al., 2011</xref>). These
+characteristics may contribute to worms’ ability to locate and avoid sound
+sources from different directions.</p><p id="P30">Interestingly, FLP/PVD sound-sensitive neurons can also be activated by
+other mechanical stimuli such as noxious touch and body stretch (<xref rid="R2" ref-type="bibr">Albeg et al., 2011</xref>; <xref rid="R46" ref-type="bibr">Li et
+al., 2011</xref>; <xref rid="R64" ref-type="bibr">Tao et al., 2019</xref>).
+However, noxious touch represents a much more intense stimulus than sound waves
+(<xref rid="R13" ref-type="bibr">Cho et al., 2017</xref>; <xref rid="R64" ref-type="bibr">Tao et al., 2019</xref>), and body stretch only weakly activates
+these sound-sensitive neurons (<xref rid="R64" ref-type="bibr">Tao et al.,
+2019</xref>). For example, for noxious touch stimuli, a &gt;20 μm
+cuticle displacement is required to activate PVD neurons (<xref rid="R13" ref-type="bibr">Cho et al., 2017</xref>), whereas for sound waves, a cuticle
+displacement in the nanometer range is sufficient to activate the same PVD neurons
+(<xref rid="F2" ref-type="fig">Figures 2D</xref> and <xref rid="F3" ref-type="fig">3E</xref>). As such, airborne sound likely represents the most
+effective mechanical stimulus that activates FLP/PVD neurons. Perhaps these
+sound-sensitive neurons are geared to high-frequency mechanical stimuli such as
+sound waves, which might underlie their relatively low sensitivity to other
+mechanical stimuli such as touch and stretch. Remarkably, by comparing their
+activation thresholds, worms might potentially be as sensitive or even more
+sensitive to airborne sound than many vertebrate animals such as salamanders,
+lungfish, and some turtles (<xref rid="R17" ref-type="bibr">Christensen-Dalsgaard et
+al., 2012</xref>; <xref rid="R14" ref-type="bibr">Christensen et al.,
+2015a</xref>, <xref rid="R15" ref-type="bibr">2015b</xref>). Worms also respond
+to a wider range of sound frequencies than these vertebrate animals (<xref rid="R17" ref-type="bibr">Christensen-Dalsgaard et al., 2012</xref>; <xref rid="R14" ref-type="bibr">Christensen et al., 2015a</xref>, <xref rid="R15" ref-type="bibr">2015b</xref>).</p><p id="P31">One popular definition of hearing was proposed by Glen Wever as “the
+response of an animal to sound vibrations by means of a special organ for which such
+vibrations are the most effective stimulus” (<xref rid="R75" ref-type="bibr">Wever, 1974</xref>). In light of Wever’s view, worm skin together with
+FLP/PVD sound-sensitive neurons would form a special sensory “organ”
+for sound detection, with sound being the most effective stimulus. We thus propose
+that this sound-sensing “organ,” though morphologically distinct from
+vertebrate and insect ears, possesses functional features similar to its vertebrate
+and insect counterparts.</p><p id="P32">Despite notable similarities, auditory sensation in <italic toggle="yes">C.
+elegans</italic>, insects, and vertebrates manifests clear distinctions. One of
+the most striking such distinctions probably lies at the molecular level. As a
+comparison, all animal species use opsins to detect light (<xref rid="R62" ref-type="bibr">Suga et al., 2008</xref>; <xref rid="R65" ref-type="bibr">Terakita, 2005</xref>), with the exception of worms, which sense light through
+LITE-1, a non-opsin type of photoreceptor (<xref rid="R29" ref-type="bibr">Ghosh et
+al., 2021</xref>; <xref rid="R31" ref-type="bibr">Gong et al., 2016</xref>). In
+contrast, auditory sensation in vertebrates, insects and <italic toggle="yes">C. elegans</italic>
+appear to rely on distinct classes of mechanotransduction channels. Specifically,
+vertebrates depend on TMC channels to transduce sound signals (<xref rid="R41" ref-type="bibr">Jia et al., 2020</xref>; <xref rid="R50" ref-type="bibr">Pan et
+al., 2013</xref>), while insects (e.g., <italic toggle="yes">Drosophila</italic>) require TRP
+family channels for sound sensing (<xref rid="R36" ref-type="bibr">Göpfert
+and Hennig, 2016</xref>). In <italic toggle="yes">C. elegans</italic>, we found that
+sound-sensitive FLP/PVD neurons do not require TMC or TRP family channels, but
+instead depend on a nAChR channel (DES-2/DEG-3). Surprisingly, this role of
+DES-2/DEG-3 is independent of its function as an ACh receptor, indicating that it
+plays a more direct role in the process. Indeed, further analysis shows that this
+nAChR functions as an essential component of the sound transduction channel and
+might do so by forming the channel pore. We thus propose that DES-2/DEG-3 might
+function as pore-forming subunits of a mechanotransduction channel complex/apparatus
+that transduces sound stimuli in sound-sensitive neurons. This role of DES-2/DEG-3
+would be similar to that of the ENaC/DEG channel subunits MEC-4/MEC-10 in the
+mechanotransduction channel complex/apparatus that transduces touch stimuli in
+<italic toggle="yes">C. elegans</italic> touch receptor neurons (<xref rid="R10" ref-type="bibr">Bounoutas and Chalfie, 2007</xref>). nAChRs are best known to
+function as ACh receptors that mediate nicotine dependence in the brain and muscle
+contractions at the neuromuscular junctions. Although nAChRs have been implicated in
+mechanosensation in worms and mammalian cells, such a role is indirect, as it
+depends on ACh (<xref rid="R19" ref-type="bibr">Cohen et al., 2014</xref>; <xref rid="R49" ref-type="bibr">Pan et al., 2012</xref>). Our results unveil an
+unexpected ACh-independent function of nAChRs in mechanosensation.</p><sec id="S12"><title>Concluding remarks</title><p id="P33">In summary, we show that despite the lack of ears, the nematode
+<italic toggle="yes">C. elegans</italic> senses airborne sound. Worms detect sound
+through their skin, which acts in a manner similar to the eardrum in vertebrate
+and insect ears. At the molecular level, worms transduce sound signals through a
+mechanotransduction channel apparatus that is distinct from that used by
+vertebrates and insects. Apparently, auditory sensation in <italic toggle="yes">C.
+elegans</italic>, insects, and vertebrates bears both similarities and
+distinctions. We thus conclude that the ability to sense airborne sound is not
+restricted to vertebrates and arthropods as believed previously. This supports
+the notion that auditory sensation might have evolved multiple times
+independently across animal phyla, suggesting convergent evolution. This stands
+in sharp contrast to the evolution of vision, which, as proposed by Charles
+Darwin, occurred relatively early and probably only once with a monophyletic
+origin (<xref rid="R28" ref-type="bibr">Gehring, 2014</xref>). Our studies also
+raise the intriguing possibility that other earless invertebrates, particularly
+those with soft bodies like <italic toggle="yes">C. elegans</italic>, such as terrestrial
+mollusks, annelids, and flatworms, might also possess the ability to sense
+airborne sound.</p></sec></sec><sec id="S13"><title>STAR⋆METHODS</title><sec id="S14"><title>RESOURCE AVAILABILITY</title><sec id="S15"><title>Lead contact</title><p id="P34">Further information and requests for resources and reagents should
+be directed to and will be fulfilled by the lead contact X.Z. Shawn Xu
+(<email>shawnxu@umich.edu</email>).</p></sec><sec id="S16"><title>Materials availability</title><p id="P35">This study has generated plasmids and <italic toggle="yes">C. elegans</italic>
+strains, which are listed in the <xref rid="T1" ref-type="table">Key
+resources table</xref>. These reagents will be made available upon
+request.</p></sec><sec sec-type="data-availability" id="S17"><title>Data and code availability</title><p id="P36">All data reported in this paper will be shared by the lead contact
+upon request. This paper does not report original code.</p><p id="P37">Any additional information required to reanalyze the data reported
+in this study is available from the lead contact upon request.</p></sec></sec><sec id="S18"><title>EXPERIMENTAL MODEL AND SUBJECT DETAILS</title><sec id="S19"><title>Animals</title><p id="P38"><italic toggle="yes">C. elegans</italic> strains were cultured at 20°C on
+standard nematode growth medium (NGM) plates seeded with OP50 bacteria. In
+general, day 1 adult hermaphrodites were used for experiments unless
+specified otherwise. Please see below in <xref rid="S21" ref-type="sec">Methods details</xref> for further details. The specific genotypes of
+the strains used this study can be found in the <xref rid="T1" ref-type="table">Key resources table</xref>. Transgenic lines were
+generated by injecting plasmid DNA directly into the gonad of hermaphrodite
+worms. Mutant strains and integrated transgenic strains were outcrossed at
+least four times before use.</p></sec><sec id="S20"><title>Cell lines</title><p id="P39">HEK293T cells were cultured in DMEM medium containing 10% fetal
+bovine serum (heat inactivated) in a 37°C incubator containing 5%
+CO2. This cell line was obtained from the ATCC. See <xref rid="T1" ref-type="table">Key resources table</xref> for details.</p></sec></sec><sec id="S21"><title>METHOD DETAILS</title><sec id="S22"><title>Molecular biology and genetics</title><p id="P40">For the experiments using transgenes, at least two independent
+transgenic lines were examined to confirm findings. <italic toggle="yes">des-2</italic>
+and <italic toggle="yes">deg-3</italic> cDNA were cloned by RT-PCR from total RNA
+isolated from WT (N2) worms. Transgene expression was verified by expression
+of a fluorescent marker (CFP, YFP or mCherry), which was driven by SL2 from
+the same transcript.</p></sec><sec id="S23"><title>Genetic screen and genome editing</title><p id="P41">EMS was used to mutagenize worms carrying a transgene expressing
+GCaMP6(f) and mCherry in FLP neurons, which enables real-time visual
+detection of changes in GCaMP fluorescence in response to sound (2 s, 1 kHz
+at 80 dB SPL) using a fluorescent stereomicroscope under a 10x objective
+(Zeiss Discovery V8 with M2Bio). ~2000 F1 parents were plated on
+individually seeded NGM plates as L4 for ~12 hours prior to removal, and the
+offspring on each individual plate were tested (~20,000 F2). Those
+candidates that failed to exhibit increased fluorescence in FLP in response
+to sound were recovered and outcrossed to the parental strain at least five
+times, and both parental and candidate strains underwent whole-genome
+sequencing (WGS). Sequencing results were analyzed as described previously
+(<xref rid="R32" ref-type="bibr">Gong et al., 2019</xref>). By comparing
+the WGS data between parental and mutant strains, we obtained density maps
+for each candidate and mapped the mutations in three candidate strains.
+Molecular lesion: <italic toggle="yes">xu119</italic> carries a G259E mutation in
+<italic toggle="yes">des-2</italic>; <italic toggle="yes">xu126</italic> carries a nonsense
+mutation (W396Stop) in <italic toggle="yes">des-2</italic>; <italic toggle="yes">xu121</italic>
+carries a mutation in the 5′UTR of <italic toggle="yes">deg-3</italic>, and
+complementation tests showed that <italic toggle="yes">xu121</italic> is an allele for
+<italic toggle="yes">deg-3</italic>.</p><p id="P42"><italic toggle="yes">des-2(xu461), deg-3(xu462),</italic> and <italic toggle="yes">des-2
+deg-3(xu482)</italic> are deletion mutants generated by
+CRISPR/Cas9-based genome editing using standard protocol as described
+previously (<xref rid="R5" ref-type="bibr">Arribere et al., 2014</xref>). No
+repair template was included to facilitate isolation of deletion alleles.
+<italic toggle="yes">des-2::mNG</italic> and <italic toggle="yes">deg-3::mNG</italic> knockin
+alleles were generated using standard protocol as described (<xref rid="R21" ref-type="bibr">Dickinson et al., 2015</xref>). The mNG::3xFLAG tag was
+inserted at the C-terminal end of <italic toggle="yes">des-2</italic> and
+<italic toggle="yes">deg-3</italic>. To generate <italic toggle="yes">des-2(G277K)::mNG,
+des-2(S292R)::mNG,</italic> and <italic toggle="yes">des-2(L282S)::mNG
+deg-3(L310S)</italic> knockin strains, the genome editing was performed
+in <italic toggle="yes">des-2::mNG</italic> background using standard protocol (<xref rid="R5" ref-type="bibr">Arribere et al., 2014</xref>). In the case of
+<italic toggle="yes">des-2(L282S)::mNG deg-3(L310S)</italic> knockin strain, the two
+point mutants were introduced sequentially. All knockout and knockin strains
+were outcrossed at least four times prior to use.</p></sec><sec id="S24"><title>Sound generation, delivery and measurement</title><p id="P43">Sinusoidal tones were generated by a computer sound card using
+Multi-Instrument (MI) audio software (Virtins Technology). The signal from
+the computer was amplified (Parasound Zamp v.3) and generated by a
+multi-field magnetic speaker (Tucker-Davis Technologies MF-1) with the
+internal parabolic cone attached. The computer output (via a 3.5mm stereo
+audio jack) was connected to the + and − terminals on a single
+channel of the amplifier. The amplifier is connected to the speaker via an
+RCA cable. The speaker tip was connected to a shortened pipette tip via a
+short length of <sup>1</sup>/<sub>8</sub> ” PVC tubing (see <xref rid="F1" ref-type="fig">Figure 1A</xref>). To protect the speaker, the
+amplifier gain was fixed to produce a maximum output of 10 V peak voltage at
+1 kHz. In some cases, sine waves were generated by a function generator
+(Brüel &amp; Kjær type 4052) connected directly to the speaker
+via BNC to RCA cable.</p><p id="P44">The speaker is mounted to a manual micromanipulator arm (Narishige
+NMN-21). An 8–32 threaded rod attached to the back of the speaker is
+clamped to the manipulator and positioned 30 degrees downward. The
+manipulator and speaker are mounted to a block to bring it up to the
+microscope stage level and stabilize the entire setup.</p><p id="P45">The acoustic properties of the generated sound fields emanating from
+the output port were determined with a small diameter analog electret
+condenser omnidirectional microphone (1 mm inner diameter; Knowles,
+FG-23329-P07) in combination with MI audio software and an external sound
+card (Focusrite Scarlett Solo 2×2 USB Audio Interface) connected to
+the computer. This miniature microphone (mini-microphone) was powered by a
+custom power supply (<xref rid="SD3" ref-type="supplementary-material">Figure S7</xref>), and connected to the external sound card via a BNC
+to ¼” stereo jack adaptor. The external sound card was
+connected to the computer via a USB connection. Sound pressure level (SPL),
+total harmonic distortion, and audio spectra were collected periodically
+throughout the duration of the presented experiments.</p><p id="P46">Initial calibration of the mini-microphone was performed by Kresge
+Hearing Research Institute sound engineers against a 1/8 inch microphone
+(Brüel &amp; Kjær type 4138; type 2619 preamp, and type 2804
+power supply) using a sound source (Krohn-Hite model 4400A Ultra-Low
+Distortion Oscillator) and spectrum analyzer (Stanford Research Systems
+Model SR760). The calibration parameters were input in MI audio software
+following the developer’s instructions. Subsequently, calibration
+parameters were routinely verified using a sound level calibrator standard
+(1 kHz 94 dB SPL; REED Instruments #R8090). We also verified the acoustic
+properties of the generated sounds using two additional microphone systems:
+(1) 6 mm omni-directional electret condenser USB microphone (Virtins VT
+RTA-168B) with the Multi-Instrument audio software; (2) 1/8” CCP
+Pressure Standard Microphone Set (GRAS 46DE) with APx517B amplifier (Audio
+Precision) and APx500 v6.0 Audio Measurement Software (Audio Precision).
+Both methods gave rise to the same measurement values. We recommend using a
+calibrated microphone via USB in combination with Multi-Instrument software
+for the ease of use. We would be pleased to provide technical assistance to
+those who are interested in establishing this system.</p></sec><sec id="S25"><title>Behavioral assays</title><p id="P47">Sound-evoked phonotaxis behavior was performed on day 1 adult
+hermaphrodite worms unless otherwise specified. Animals were tested on NGM
+plates freshly poured within 1–5 days or stored at 4°C before
+use. 50 μL of fresh OP50 bacteria was seeded onto the testing plates
+and dried with the lid off immediately prior to all behavior and calcium
+imaging experiments. Hermaphrodite worms were transferred to the seeded
+testing NGM plates 10 minutes before testing to stabilize behavior. Sound
+was delivered to the worm head or tail using the sound-delivering system
+described above. We typically stimulated worms with a 2 s pulse of 80 dB SPL
+sound (1 kHz). No extra hearing protection is necessary when performing such
+experiments, as only prolonged exposure (≥8 hours) to audible sounds
+at ≥ 85 dB SPL is considered harmful to human ears (<xref rid="R54" ref-type="bibr">Rabinowitz, 2000</xref>). As shown in <xref rid="F1" ref-type="fig">Figure 1A</xref>, the output port of the speaker
+(0.4–0.5 mm inner diameter) was set 0.5 mm above the agar surface.
+Once the height was set, the output port of the speaker was then aimed at
+the head or tail of a slowly-moving worm and was positioned at 1–1.5
+body lengths away from the worm in the X-Y plane. This was achieved by
+slowly and gently moving the NGM plate by hand while the speaker was held
+fixed in place. This protocol did not appear to affect behavior, as the
+converse experiment, in which we moved the speaker with the manipulator
+while holding the NGM plate in place, yielded a similar result (<xref rid="SD3" ref-type="supplementary-material">Figure S1A</xref>). The
+sound stimulus was carefully calibrated with a mini-microphone (1 mm inner
+diameter) described above by mimicking the actual experimental conditions.
+To do so, we placed the mini-microphone on the surface of an NGM assay plate
+at a location where a worm would normally reside during the behavioral test,
+and pointed the output port of the speaker at the mini-microphone in a way
+similar to that described above for the behavioral test. For head-avoidance
+assays, the response was scored if the worm reversed at least half of one
+head-swing within 3 s upon the cessation of sound stimulus (typically 2 s
+pulse of 1 kHz at 80 dB SPL unless otherwise indicated). For tail-avoidance
+assays, the sound stimulus was directed from the side at the tail of worms
+who were moving very slowly. A response was scored if upon sound
+stimulation, the worm increased forward locomotion within 3 s upon the
+cessation of sound stimulus (2 s pulse, 1 kHz at 89dB SPL). Under the same
+stimulus condition, the head of the worm appears to be more sensitive to
+sound than the tail in behavioral tests. To tabulate percent responding,
+each worm was tested five times with a 10-minute interval between trials. We
+focused on assaying the head-avoidance response, as it is much easier to
+score this response.</p><p id="P48">To assay osmotic avoidance behavior, day 1 hermaphrodite worms were
+transferred to the testing plates 10 minutes before testing to stabilize
+behavior. The test was performed by using a glass needle to drop glycerol (2
+M in M13) in front of a forward-moving animal on the agar surface. An
+avoidance response was scored if the worm ceased forward movement and
+reversed backward at least half of a head-swing upon the worm nose tip
+reaching the glycerol drop. To quantify percent responding, we tested each
+worm five times with a 10-minute interval between trials. For both the
+osmotic avoidance and head-avoidance phonotaxis assays related to
+<italic toggle="yes">bli</italic> strains, young day 2 animals were used, as
+<italic toggle="yes">bli</italic> mutants exhibit variable penetrance of blister
+phenotype at day 1, but exhibit larger and more frequent blisters by day 2
+of adulthood. During assays with these strains, care was taken to select
+worms with large blisters covering the head but not the nose tip.</p><p id="P49">The tap response was assayed using day 1 hermaphrodite worms on
+freshly seeded NGM plates (prepared as described for phonotaxis behavior).
+Briefly, the NGM plate (with lid off) was gently lifted 3 cm above the
+microscope surface and released to administer a plate tap. An avoidance
+response was scored if the worm reversed at least half of one head swing
+within 3 s of the tap. Percent responding was calculated by testing each
+worm five times with a 10-minute interval between trials.</p><p id="P50">Histamine-induced neuronal silencing was performed as previously
+described (<xref rid="R52" ref-type="bibr">Pokala et al., 2014</xref>).
+Briefly, full-length cDNA encoding <italic toggle="yes">Drosophila</italic> HisCl1 (a
+gift from Cori Bargmann) was cloned under the <italic toggle="yes">sto-5</italic> or
+<italic toggle="yes">ser-2(prom3</italic>) promoter to drive expression in FLP or
+PVD, respectively (<xref rid="R57" ref-type="bibr">Russell et al.,
+2014</xref>; <xref rid="R67" ref-type="bibr">Tsalik et al.,
+2003</xref>), and injected into N2 animals. For behavior assays, NGM plates
+were treated overnight with either histamine (10 mM) or vehicle
+(ddH<sub>2</sub>O). For testing, plates were freshly seeded with a thin
+lawn of OP50 bacteria, and worms were allowed to habituate for 10 min before
+the phonotaxis assay. Laser ablation was performed on L1-L2 larvae using a
+laser microbeam (Andor) as described previously (<xref rid="R45" ref-type="bibr">Li et al., 2006</xref>), and day 1 adult worms were then
+tested for phonotaxis behavior.</p></sec><sec id="S26"><title>Laser Doppler vibrometry</title><p id="P51">Contactless surface vibrations were measured using a laser Doppler
+vibrometer (LDV; OFV-303, Polytec USA) with a spot size of 10 μm. An
+NI PCI-6123 card was used to measure the LDV response. For all vibration
+measurements, 55 mm NGM plates were allowed to dry overnight at room
+temperature and were used immediately or stored in a cold room wrapped in
+parafilm to prevent desiccation for up to one week. Worms showed normal
+sound-evoked phonotaxis responses under this condition. To prepare for
+measurements, a group of five worms were first paralyzed in 10 mM NaN3 (in
+M13) solution, transferred to an unseeded NGM plate to remove excess liquid,
+and then moved to a testing NGM plate containing 10 mM NaN3. LDV
+measurements were taken by focusing the laser beam spot on each worm at the
+anterior region of the animal right behind the pharynx. The sound stimulus
+from the speaker output port (1.5 mm inner diameter) was delivered to the
+worm as described for the behavior assay. For vibration measurements in
+<xref rid="F2" ref-type="fig">Figures 2B</xref>–<xref rid="F2" ref-type="fig">2E</xref>, day 1 adult worms were used, while for those
+in <xref rid="F2" ref-type="fig">Figures 2F</xref> and <xref rid="F2" ref-type="fig">2G</xref>, day 2 worms were analyzed as the penetrance of
+<italic toggle="yes">bli</italic> mutant phenotype was more pronounced at day 2.
+During assays with <italic toggle="yes">bli</italic> strains, care was taken to select
+worms with blisters large enough in the anterior region to allow the laser
+to focus on the area with a disrupted cuticle. Vibration measurements were
+taken by acquiring voltage (mm/s/V) for 1 s at a sampling rate of 10 kHz for
+sound frequencies &lt; 5 kHz, and at a sampling rate of 15 kHz with a 20
+kHz velocity filter for sound frequencies ≥ 5 kHz. Voltage data
+underwent post-processing in MATLAB using custom scripts and a set
+conversion factor of 10 mm/s/V to obtain displacement and velocity
+measurements with respect to frequency. Ten measurements were taken for each
+plate on the anterior regions of the worm body to obtain the worm surface
+measurements and on the agar surface close to the worms for the agar
+substrate measurements.</p></sec><sec id="S27"><title>Calcium imaging</title><p id="P52">Calcium imaging was performed on freely-moving animals using the
+CARIBN system as previously described (<xref rid="R51" ref-type="bibr">Piggott et al., 2011</xref>). Briefly, imaging was performed in an
+environmentally controlled room (20°C, 30% humidity) on day 1 adult
+hermaphrodites using assay plates prepared as described for the phonotaxis
+assay. Hermaphrodite worms were picked one day before the experiment at L4
+stage. Prior to testing, worms were transferred to freshly seeded NGM plates
+10 minutes before testing. Sound stimulus (10 s) from the output port of the
+speaker (1.5 mm inner diameter) was delivered using the device described
+above. The speaker was adjusted to be 0.5 mm above the agar surface using a
+micromanipulator and at a distance of approximately four body lengths away
+from the worm. The sound stimulus from the speaker was calibrated as
+described for the phonotaxis assay using a mini-microphone (1 mm inner
+diameter) situated in a similar position to the worm on the NGM plate.
+Ratiometric imaging was performed on worms co-expressing GCamp6(f) and
+mCherry, and DR/R was used to quantify changes in fluorescence. We
+quantified the peak calcium response, as peak responses are more consistent
+between experiments.</p></sec><sec id="S28"><title>Electrophysiology</title><p id="P53">HEK293T cells were cultured in DMEM medium containing 10% fetal
+bovine serum (heat inactivated) in a 37°C incubator containing 5%
+CO2. Cells were transferred into 35 mm dishes one day prior to transfection.
+<italic toggle="yes">C. elegans</italic> cDNA for <italic toggle="yes">des-2, deg-3</italic> and
+<italic toggle="yes">ric-3</italic> were cloned into mammalian expression vector
+pcDNA3. Cells were transfected with Lipofectamine2000 (ThermoFisher) for 4
+hours. EGFP and <italic toggle="yes">ric-3</italic> was co-transfected with the genes of
+interest. EGFP functioned as a marker, and RIC-3 is a chaperone to
+facilitate DES-2/DEG-3 trafficking to the cell membrane. The DNA amount
+ratio for <italic toggle="yes">des-2/deg-3/ric-3</italic> was 1:1:1. Cells were recorded
+at 12~18 hours post-transfection.</p><p id="P54">Whole-cell patch-clamping was carried out using an Olympus IX73
+inverted microscope with a Multiclamp 700B amplifier. Transfected cells were
+identified by green fluorescence signal. Choline (10 mM) was diluted in the
+bath solution and perfused toward the cell using a rapid perfusion system
+(RSC-200, Bio-Logic). Pipette resistance was 2–5 MΩ when
+filled with pipette solution. Cell capacitance and series resistance were
+compensated during recording. Voltage was clamped at −70 mV. Bath
+solution (in mM): 140 NaCl, 3 KCl, 2 CaCl2, 1.5 MgCl2, 10 glucose, and 10
+HEPES (pH adjusted to 7.3). Pipette solution (in mM): 145 KCl, 1 MgCl2, 5
+EGTA and 10 HEPES (pH adjusted to 7.2).</p></sec><sec id="S29"><title>Confocal microscopy</title><p id="P55">Images were captured on a Nikon spinning-disk confocal microscope
+using a 60x objective as previously described (<xref rid="R70" ref-type="bibr">Wang et al., 2021</xref>). Briefly, late L4 or young
+adult worms were mounted on a 2% agarose pad (in M13) containing 5 mM
+levamisole to paralyze the worms. Excitation intensity was enhanced to
+clearly show the quaternary branches, which required slightly over-exposing
+the cell body. For each image, approximately 30 Z steps of 0.5
+μm/step were taken to ensure all branches of the PVD/FLP neuron could
+be clearly observed.</p></sec></sec><sec id="S30"><title>QUANTIFICATION AND STATISTICAL ANALYSIS</title><p id="P56">Statistics were performed using GraphPad Prism. P values &lt; 0.05
+were considered significant. The statistical method, error bars, and n number
+were all described in the figure legends. Specifically, for those involving
+multi-group comparisons, we applied ANOVA followed by a post hoc analysis. t
+test was applied to those involving two sample groups.</p></sec></sec><sec sec-type="supplementary-material" id="SM1"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="SD3" position="float" orientation="portrait"><label>1</label><media ns1:href="NIHMS1742529-supplement-Supplement-1.pdf" orientation="portrait" id="d40e1597" position="anchor" /></supplementary-material><supplementary-material content-type="local-data" id="SD1" position="float" orientation="portrait"><label>2</label><media ns1:href="NIHMS1742529-supplement-2.mp4" orientation="portrait" id="d40e1600" position="anchor" mimetype="video" /></supplementary-material><supplementary-material content-type="local-data" id="SD2" position="float" orientation="portrait"><label>3</label><media ns1:href="NIHMS1742529-supplement-3.mp4" orientation="portrait" id="d40e1603" position="anchor" mimetype="video" /></supplementary-material></sec></body><back><ack id="S31"><title>ACKNOWLEDGMENTS</title><p id="P57">We thank Bing Ye for critically reading the manuscript; Teng Yu, Deepak
+Dileepkumar, and Kalynn Bird for technical assistance; and Jonathan Ronan for
+graphic design and video editing. Some strains were obtained from the Caenorhabditis
+Genetics Center (CGC). Some figure graphics were created using <ext-link ext-link-type="uri" ns1:href="http://Biorender.com">Biorender.com</ext-link>. A.J.I. and E.A.R. received stipend support from an
+NIH T32 training grant. A.J.I. received stipend support from an NIH F32 grant. This
+work was first supported by an R35 grant from the National Institute of General
+Medical Sciences (NIGMS) (to X.Z.S.X.) and then jointly by an R01 grant from the
+National Institute on Deafness and Other Communication Disorders (NIDCD) (to
+X.Z.S.X.).</p></ack><fn-group><fn fn-type="COI-statement" id="FN2"><p id="P58">DECLARATION OF INTERESTS</p><p id="P59">The authors declare no competing interests.</p></fn><fn id="FN3"><p id="P60">SUPPLEMENTAL INFORMATION</p><p id="P61"><xref rid="SD3" ref-type="supplementary-material">Supplemental
+information</xref> can be found online at <ext-link ext-link-type="doi" ns1:href="10.1016/j.neuron.2021.08.035">https://doi.org/10.1016/j.neuron.2021.08.035</ext-link>.</p></fn></fn-group><ref-list><title>REFERENCES</title><ref id="R1"><mixed-citation publication-type="journal"><name name-style="western"><surname>Ache</surname><given-names>BW</given-names></name>, and <name name-style="western"><surname>Young</surname><given-names>JM</given-names></name> (<year>2005</year>). <article-title>Olfaction: diverse species,
+conserved principles</article-title>. <source>Neuron</source>
+<volume>48</volume>,
+<fpage>417</fpage>–<lpage>430</lpage>.<pub-id pub-id-type="pmid">16269360</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2005.10.022</pub-id></mixed-citation></ref><ref id="R2"><mixed-citation publication-type="journal"><name name-style="western"><surname>Albeg</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Smith</surname><given-names>CJ</given-names></name>, <name name-style="western"><surname>Chatzigeorgiou</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Feitelson</surname><given-names>DG</given-names></name>, <name name-style="western"><surname>Hall</surname><given-names>DH</given-names></name>, <name name-style="western"><surname>Schafer</surname><given-names>WR</given-names></name>, <name name-style="western"><surname>Miller</surname><given-names>DM</given-names><suffix>3rd</suffix></name>, and <name name-style="western"><surname>Treinin</surname><given-names>M</given-names></name> (<year>2011</year>). <article-title>C. elegans multi-dendritic sensory
+neurons: morphology and function</article-title>. <source>Mol. Cell.
+Neurosci</source>. <volume>46</volume>,
+<fpage>308</fpage>–<lpage>317</lpage>.<pub-id pub-id-type="pmid">20971193</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.mcn.2010.10.001</pub-id><pub-id pub-id-type="pmcid">PMC3018541</pub-id></mixed-citation></ref><ref id="R3"><mixed-citation publication-type="journal"><name name-style="western"><surname>Alfonso</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Grundahl</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Duerr</surname><given-names>JS</given-names></name>, <name name-style="western"><surname>Han</surname><given-names>HP</given-names></name>, and <name name-style="western"><surname>Rand</surname><given-names>JB</given-names></name> (<year>1993</year>). <article-title>The Caenorhabditis elegans unc-17
+gene: a putative vesicular acetylcholine transporter</article-title>.
+<source>Science</source>
+<volume>261</volume>,
+<fpage>617</fpage>–<lpage>619</lpage>.<pub-id pub-id-type="pmid">8342028</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.8342028</pub-id></mixed-citation></ref><ref id="R4"><mixed-citation publication-type="journal"><name name-style="western"><surname>Alfonso</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Grundahl</surname><given-names>K</given-names></name>, <name name-style="western"><surname>McManus</surname><given-names>JR</given-names></name>, and <name name-style="western"><surname>Rand</surname><given-names>JB</given-names></name> (<year>1994</year>). <article-title>Cloning and characterization of the
+choline acetyltransferase structural gene (cha-1) from C.
+elegans</article-title>. <source>J. Neurosci</source>. <volume>14</volume>,
+<fpage>2290</fpage>–<lpage>2300</lpage>.<pub-id pub-id-type="pmid">8158270</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.14-04-02290.1994</pub-id><pub-id pub-id-type="pmcid">PMC6577154</pub-id></mixed-citation></ref><ref id="R5"><mixed-citation publication-type="journal"><name name-style="western"><surname>Arribere</surname><given-names>JA</given-names></name>, <name name-style="western"><surname>Bell</surname><given-names>RT</given-names></name>, <name name-style="western"><surname>Fu</surname><given-names>BX</given-names></name>, <name name-style="western"><surname>Artiles</surname><given-names>KL</given-names></name>, <name name-style="western"><surname>Hartman</surname><given-names>PS</given-names></name>, and <name name-style="western"><surname>Fire</surname><given-names>AZ</given-names></name> (<year>2014</year>). <article-title>Efficient marker-free recovery of
+custom genetic modifications with CRISPR/Cas9 in Caenorhabditis
+elegans</article-title>. <source>Genetics</source>
+<volume>198</volume>,
+<fpage>837</fpage>–<lpage>846</lpage>.<pub-id pub-id-type="pmid">25161212</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1534/genetics.114.169730</pub-id><pub-id pub-id-type="pmcid">PMC4224173</pub-id></mixed-citation></ref><ref id="R6"><mixed-citation publication-type="journal"><name name-style="western"><surname>Bargmann</surname><given-names>CI</given-names></name>, and <name name-style="western"><surname>Horvitz</surname><given-names>HR</given-names></name> (<year>1991</year>). <article-title>Chemosensory neurons with
+overlapping functions direct chemotaxis to multiple chemicals in C.
+elegans</article-title>. <source>Neuron</source>
+<volume>7</volume>,
+<fpage>729</fpage>–<lpage>742</lpage>.<pub-id pub-id-type="pmid">1660283</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0896-6273(91)90276-6</pub-id></mixed-citation></ref><ref id="R7"><mixed-citation publication-type="journal"><name name-style="western"><surname>Bargmann</surname><given-names>CI</given-names></name>, <name name-style="western"><surname>Hartwieg</surname><given-names>E</given-names></name>, and <name name-style="western"><surname>Horvitz</surname><given-names>HR</given-names></name> (<year>1993</year>). <article-title>Odorant-selective genes and neurons
+mediate olfaction in C. elegans</article-title>. <source>Cell</source>
+<volume>74</volume>,
+<fpage>515</fpage>–<lpage>527</lpage>.<pub-id pub-id-type="pmid">8348618</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0092-8674(93)80053-h</pub-id></mixed-citation></ref><ref id="R8"><mixed-citation publication-type="journal"><name name-style="western"><surname>Bennet-Clark</surname><given-names>HC</given-names></name> (<year>1975</year>). <article-title>Sound production in
+insects</article-title>. <source>Sci. Prog</source>. <volume>62</volume>,
+<fpage>263</fpage>–<lpage>283</lpage>.<pub-id pub-id-type="pmid">810885</pub-id></mixed-citation></ref><ref id="R9"><mixed-citation publication-type="journal"><name name-style="western"><surname>Bercher</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Wahl</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Vogel</surname><given-names>BE</given-names></name>, <name name-style="western"><surname>Lu</surname><given-names>C</given-names></name>, <name name-style="western"><surname>Hedgecock</surname><given-names>EM</given-names></name>, <name name-style="western"><surname>Hall</surname><given-names>DH</given-names></name>, and <name name-style="western"><surname>Plenefisch</surname><given-names>JD</given-names></name> (<year>2001</year>). <article-title>mua-3, a gene required for
+mechanical tissue integrity in Caenorhabditis elegans, encodes a novel
+transmembrane protein of epithelial attachment complexes</article-title>.
+<source>J. Cell Biol</source>. <volume>154</volume>,
+<fpage>415</fpage>–<lpage>426</lpage>.<pub-id pub-id-type="pmid">11470828</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1083/jcb.200103035</pub-id><pub-id pub-id-type="pmcid">PMC2150771</pub-id></mixed-citation></ref><ref id="R10"><mixed-citation publication-type="journal"><name name-style="western"><surname>Bounoutas</surname><given-names>A</given-names></name>, and <name name-style="western"><surname>Chalfie</surname><given-names>M</given-names></name> (<year>2007</year>). <article-title>Touch sensitivity in Caenorhabditis
+elegans</article-title>. <source>Pflugers Arch</source>.
+<volume>454</volume>,
+<fpage>691</fpage>–<lpage>702</lpage>.<pub-id pub-id-type="pmid">17285303</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00424-006-0187-x</pub-id></mixed-citation></ref><ref id="R11"><mixed-citation publication-type="book"><name name-style="western"><surname>Budelmann</surname><given-names>BU</given-names></name> (<year>1992</year>). <part-title>Hearing in nonarthropod
+invertebrates</part-title>. In <source>The Evolutionary Biology of
+Hearing</source>, <name name-style="western"><surname>Webster</surname><given-names>DB</given-names></name>, <name name-style="western"><surname>Fay</surname><given-names>RR</given-names></name>, and <name name-style="western"><surname>Popper</surname><given-names>AN</given-names></name>, eds. (<publisher-name>Springer-Verlag</publisher-name>), pp.
+<fpage>141</fpage>–<lpage>155</lpage>.</mixed-citation></ref><ref id="R12"><mixed-citation publication-type="journal"><name name-style="western"><surname>Chalfie</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Sulston</surname><given-names>JE</given-names></name>, <name name-style="western"><surname>White</surname><given-names>JG</given-names></name>, <name name-style="western"><surname>Southgate</surname><given-names>E</given-names></name>, <name name-style="western"><surname>Thomson</surname><given-names>JN</given-names></name>, and <name name-style="western"><surname>Brenner</surname><given-names>S</given-names></name> (<year>1985</year>). <article-title>The neural circuit for touch
+sensitivity in Caenorhabditis elegans</article-title>. <source>J.
+Neurosci</source>. <volume>5</volume>,
+<fpage>956</fpage>–<lpage>964</lpage>.<pub-id pub-id-type="pmid">3981252</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.05-04-00956.1985</pub-id><pub-id pub-id-type="pmcid">PMC6565008</pub-id></mixed-citation></ref><ref id="R13"><mixed-citation publication-type="journal"><name name-style="western"><surname>Cho</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Porto</surname><given-names>DA</given-names></name>, <name name-style="western"><surname>Hwang</surname><given-names>H</given-names></name>, <name name-style="western"><surname>Grundy</surname><given-names>LJ</given-names></name>, <name name-style="western"><surname>Schafer</surname><given-names>WR</given-names></name>, and <name name-style="western"><surname>Lu</surname><given-names>H</given-names></name> (<year>2017</year>). <article-title>Automated and controlled mechanical
+stimulation and functional imaging in vivo in C. elegans</article-title>.
+<source>Lab Chip</source>
+<volume>17</volume>,
+<fpage>2609</fpage>–<lpage>2618</lpage>.<pub-id pub-id-type="pmid">28660945</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1039/c7lc00465f</pub-id><pub-id pub-id-type="pmcid">PMC5575793</pub-id></mixed-citation></ref><ref id="R14"><mixed-citation publication-type="journal"><name name-style="western"><surname>Christensen</surname><given-names>CB</given-names></name>, <name name-style="western"><surname>Christensen-Dalsgaard</surname><given-names>J</given-names></name>, and <name name-style="western"><surname>Madsen</surname><given-names>PT</given-names></name> (<year>2015a</year>). <article-title>Hearing of the African lungfish
+(Protopterus annectens) suggests underwater pressure detection and
+rudimentary aerial hearing in early tetrapods</article-title>. <source>J.
+Exp. Biol</source>. <volume>218</volume>,
+<fpage>381</fpage>–<lpage>387</lpage>.<pub-id pub-id-type="pmid">25653420</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1242/jeb.116012</pub-id></mixed-citation></ref><ref id="R15"><mixed-citation publication-type="journal"><name name-style="western"><surname>Christensen</surname><given-names>CB</given-names></name>, <name name-style="western"><surname>Lauridsen</surname><given-names>H</given-names></name>, <name name-style="western"><surname>Christensen-Dalsgaard</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Pedersen</surname><given-names>M</given-names></name>, and <name name-style="western"><surname>Madsen</surname><given-names>PT</given-names></name> (<year>2015b</year>). <article-title>Better than fish on land? Hearing
+across metamorphosis in salamanders</article-title>. <source>Proc. Biol.
+Sci</source>. <volume>282</volume>,
+<fpage>20141943</fpage>.<pub-id pub-id-type="pmid">25652830</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1098/rspb.2014.1943</pub-id><pub-id pub-id-type="pmcid">PMC4344139</pub-id></mixed-citation></ref><ref id="R16"><mixed-citation publication-type="journal"><name name-style="western"><surname>Christensen-Dalsgaard</surname><given-names>J</given-names></name>, and <name name-style="western"><surname>Carr</surname><given-names>CE</given-names></name> (<year>2008</year>). <article-title>Evolution of a sensory novelty:
+tympanic ears and the associated neural processing</article-title>.
+<source>Brain Res. Bull</source>. <volume>75</volume>,
+<fpage>365</fpage>–<lpage>370</lpage>.<pub-id pub-id-type="pmid">18331899</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.brainresbull.2007.10.044</pub-id><pub-id pub-id-type="pmcid">PMC3269633</pub-id></mixed-citation></ref><ref id="R17"><mixed-citation publication-type="journal"><name name-style="western"><surname>Christensen-Dalsgaard</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Brandt</surname><given-names>C</given-names></name>, <name name-style="western"><surname>Willis</surname><given-names>KL</given-names></name>, <name name-style="western"><surname>Christensen</surname><given-names>CB</given-names></name>, <name name-style="western"><surname>Ketten</surname><given-names>D</given-names></name>, <name name-style="western"><surname>Edds-Walton</surname><given-names>P</given-names></name>, <name name-style="western"><surname>Fay</surname><given-names>RR</given-names></name>, <name name-style="western"><surname>Madsen</surname><given-names>PT</given-names></name>, and <name name-style="western"><surname>Carr</surname><given-names>CE</given-names></name> (<year>2012</year>). <article-title>Specialization for underwater
+hearing by the tympanic middle ear of the turtle, Trachemys scripta
+elegans</article-title>. <source>Proc. Biol. Sci</source>.
+<volume>279</volume>,
+<fpage>2816</fpage>–<lpage>2824</lpage>.<pub-id pub-id-type="pmid">22438494</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1098/rspb.2012.0290</pub-id><pub-id pub-id-type="pmcid">PMC3367789</pub-id></mixed-citation></ref><ref id="R18"><mixed-citation publication-type="journal"><name name-style="western"><surname>Cohen</surname><given-names>JD</given-names></name>, and <name name-style="western"><surname>Sundaram</surname><given-names>MV</given-names></name> (<year>2020</year>). <article-title><italic toggle="yes">C. elegans</italic> apical
+extracellular matrices shape epithelia</article-title>. <source>J. Dev.
+Biol</source>. <volume>8</volume>, <fpage>E23</fpage>.<pub-id pub-id-type="pmid">33036165</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jdb8040023</pub-id><pub-id pub-id-type="pmcid">PMC7712855</pub-id></mixed-citation></ref><ref id="R19"><mixed-citation publication-type="journal"><name name-style="western"><surname>Cohen</surname><given-names>E</given-names></name>, <name name-style="western"><surname>Chatzigeorgiou</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Husson</surname><given-names>SJ</given-names></name>, <name name-style="western"><surname>Steuer-Costa</surname><given-names>W</given-names></name>, <name name-style="western"><surname>Gottschalk</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Schafer</surname><given-names>WR</given-names></name>, and <name name-style="western"><surname>Treinin</surname><given-names>M</given-names></name> (<year>2014</year>). <article-title>Caenorhabditis elegans nicotinic
+acetylcholine receptors are required for nociception</article-title>.
+<source>Mol. Cell. Neurosci</source>. <volume>59</volume>,
+<fpage>85</fpage>–<lpage>96</lpage>.<pub-id pub-id-type="pmid">24518198</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.mcn.2014.02.001</pub-id><pub-id pub-id-type="pmcid">PMC4258610</pub-id></mixed-citation></ref><ref id="R20"><mixed-citation publication-type="journal"><name name-style="western"><surname>Criado</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Svobodová</surname><given-names>L</given-names></name>, <name name-style="western"><surname>Mulet</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Sala</surname><given-names>F</given-names></name>, and <name name-style="western"><surname>Sala</surname><given-names>S</given-names></name> (<year>2011</year>). <article-title>Substitutions of amino acids in the
+pore domain of homomeric α7 nicotinic receptors for analogous
+residues present in heteromeric receptors modify gating, rectification and
+binding properties</article-title>. <source>J. Neurochem</source>.
+<volume>119</volume>,
+<fpage>40</fpage>–<lpage>49</lpage>.<pub-id pub-id-type="pmid">21790604</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1471-4159.2011.07398.x</pub-id></mixed-citation></ref><ref id="R21"><mixed-citation publication-type="journal"><name name-style="western"><surname>Dickinson</surname><given-names>DJ</given-names></name>, <name name-style="western"><surname>Pani</surname><given-names>AM</given-names></name>, <name name-style="western"><surname>Heppert</surname><given-names>JK</given-names></name>, <name name-style="western"><surname>Higgins</surname><given-names>CD</given-names></name>, and <name name-style="western"><surname>Goldstein</surname><given-names>B</given-names></name> (<year>2015</year>). <article-title>Streamlined genome engineering with
+a self-excising drug selection cassette</article-title>.
+<source>Genetics</source>
+<volume>200</volume>,
+<fpage>1035</fpage>–<lpage>1049</lpage>.<pub-id pub-id-type="pmid">26044593</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1534/genetics.115.178335</pub-id><pub-id pub-id-type="pmcid">PMC4574250</pub-id></mixed-citation></ref><ref id="R22"><mixed-citation publication-type="journal"><name name-style="western"><surname>Driscoll</surname><given-names>M</given-names></name>, and <name name-style="western"><surname>Chalfie</surname><given-names>M</given-names></name> (<year>1991</year>). <article-title>The mec-4 gene is a member of a
+family of Caenorhabditis elegans genes that can mutate to induce neuronal
+degeneration</article-title>. <source>Nature</source>
+<volume>349</volume>,
+<fpage>588</fpage>–<lpage>593</lpage>.<pub-id pub-id-type="pmid">1672038</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/349588a0</pub-id></mixed-citation></ref><ref id="R23"><mixed-citation publication-type="journal"><name name-style="western"><surname>Eastwood</surname><given-names>AL</given-names></name>, <name name-style="western"><surname>Sanzeni</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Petzold</surname><given-names>BC</given-names></name>, <name name-style="western"><surname>Park</surname><given-names>SJ</given-names></name>, <name name-style="western"><surname>Vergassola</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Pruitt</surname><given-names>BL</given-names></name>, and <name name-style="western"><surname>Goodman</surname><given-names>MB</given-names></name> (<year>2015</year>). <article-title>Tissue mechanics govern the rapidly
+adapting and symmetrical response to touch</article-title>. <source>Proc.
+Natl. Acad. Sci. U S A</source>
+<volume>112</volume>,
+<fpage>E6955</fpage>–<lpage>E6963</lpage>.<pub-id pub-id-type="pmid">26627717</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1514138112</pub-id><pub-id pub-id-type="pmcid">PMC4687575</pub-id></mixed-citation></ref><ref id="R24"><mixed-citation publication-type="journal"><name name-style="western"><surname>Edwards</surname><given-names>SL</given-names></name>, <name name-style="western"><surname>Charlie</surname><given-names>NK</given-names></name>, <name name-style="western"><surname>Milfort</surname><given-names>MC</given-names></name>, <name name-style="western"><surname>Brown</surname><given-names>BS</given-names></name>, <name name-style="western"><surname>Gravlin</surname><given-names>CN</given-names></name>, <name name-style="western"><surname>Knecht</surname><given-names>JE</given-names></name>, and <name name-style="western"><surname>Miller</surname><given-names>KG</given-names></name> (<year>2008</year>). <article-title>A novel molecular solution for
+ultraviolet light detection in Caenorhabditis elegans</article-title>.
+<source>PLoS Biol</source>. <volume>6</volume>,
+<fpage>e198</fpage>.<pub-id pub-id-type="pmid">18687026</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pbio.0060198</pub-id><pub-id pub-id-type="pmcid">PMC2494560</pub-id></mixed-citation></ref><ref id="R25"><mixed-citation publication-type="book"><name name-style="western"><surname>Faure</surname><given-names>PA</given-names></name>, <name name-style="western"><surname>Mason</surname><given-names>AC</given-names></name>, and <name name-style="western"><surname>Yack</surname><given-names>JE</given-names></name> (<year>2009</year>). <part-title>Invertebrate ears and
+hearing</part-title>. In <source>Encyclopedia of the
+Neuroscience</source>, <name name-style="western"><surname>Squire</surname><given-names>LR</given-names></name>, ed. (<publisher-name>Elsevier</publisher-name>), pp.
+<fpage>2035</fpage>–<lpage>2042</lpage>.</mixed-citation></ref><ref id="R26"><mixed-citation publication-type="journal"><name name-style="western"><surname>Félix</surname><given-names>MA</given-names></name>, and <name name-style="western"><surname>Braendle</surname><given-names>C</given-names></name> (<year>2010</year>). <article-title>The natural history of
+Caenorhabditis elegans</article-title>. <source>Curr. Biol</source>.
+<volume>20</volume>,
+<fpage>R965</fpage>–<lpage>R969</lpage>.<pub-id pub-id-type="pmid">21093785</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cub.2010.09.050</pub-id></mixed-citation></ref><ref id="R27"><mixed-citation publication-type="book"><name name-style="western"><surname>Gans</surname><given-names>C</given-names></name> (<year>1992</year>). <part-title>An overview of the evolutionary
+biology of hearing</part-title>. In <source>The Evolutionary Biology of
+Hearing</source>, <name name-style="western"><surname>Webster</surname><given-names>DB</given-names></name>, <name name-style="western"><surname>Fay</surname><given-names>RR</given-names></name>, and <name name-style="western"><surname>Popper</surname><given-names>AN</given-names></name>, eds. (<publisher-name>Springer-Verlag</publisher-name>), pp.
+<fpage>3</fpage>–<lpage>13</lpage>.</mixed-citation></ref><ref id="R28"><mixed-citation publication-type="journal"><name name-style="western"><surname>Gehring</surname><given-names>WJ</given-names></name> (<year>2014</year>). <article-title>The evolution of
+vision</article-title>. <source>Wiley Interdiscip. Rev. Dev. Biol</source>.
+<volume>3</volume>,
+<fpage>1</fpage>–<lpage>40</lpage>.<pub-id pub-id-type="pmid">24902832</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/wdev.96</pub-id></mixed-citation></ref><ref id="R29"><mixed-citation publication-type="journal"><name name-style="western"><surname>Ghosh</surname><given-names>DD</given-names></name>, <name name-style="western"><surname>Lee</surname><given-names>D</given-names></name>, <name name-style="western"><surname>Jin</surname><given-names>X</given-names></name>, <name name-style="western"><surname>Horvitz</surname><given-names>HR</given-names></name>, and <name name-style="western"><surname>Nitabach</surname><given-names>MN</given-names></name> (<year>2021</year>). <article-title><italic toggle="yes">C. elegans</italic>
+discriminates colors to guide foraging</article-title>.
+<source>Science</source>
+<volume>371</volume>,
+<fpage>1059</fpage>–<lpage>1063</lpage>.<pub-id pub-id-type="pmid">33674494</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.abd3010</pub-id><pub-id pub-id-type="pmcid">PMC8554940</pub-id></mixed-citation></ref><ref id="R30"><mixed-citation publication-type="journal"><name name-style="western"><surname>Goerlitz</surname><given-names>HR</given-names></name>, and <name name-style="western"><surname>Siemers</surname><given-names>BM</given-names></name> (<year>2007</year>). <article-title>Sensory ecology of prey rustling
+sounds: acoustical features and their classification by wild grey mouse
+lemurs</article-title>. <source>Funct. Ecol</source>. <volume>21</volume>,
+<fpage>143</fpage>–<lpage>153</lpage>.</mixed-citation></ref><ref id="R31"><mixed-citation publication-type="journal"><name name-style="western"><surname>Gong</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Yuan</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Ward</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Kang</surname><given-names>L</given-names></name>, <name name-style="western"><surname>Zhang</surname><given-names>B</given-names></name>, <name name-style="western"><surname>Wu</surname><given-names>Z</given-names></name>, <name name-style="western"><surname>Peng</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Feng</surname><given-names>Z</given-names></name>, <name name-style="western"><surname>Liu</surname><given-names>J</given-names></name>, and <name name-style="western"><surname>Xu</surname><given-names>XZS</given-names></name> (<year>2016</year>). <article-title>The C. elegans taste receptor
+homolog LITE-1 is a photoreceptor</article-title>. <source>Cell</source>
+<volume>167</volume>,
+<fpage>1252</fpage>–<lpage>1263.e10</lpage>.<pub-id pub-id-type="pmid">27863243</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2016.10.053</pub-id><pub-id pub-id-type="pmcid">PMC5388352</pub-id></mixed-citation></ref><ref id="R32"><mixed-citation publication-type="journal"><name name-style="western"><surname>Gong</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Liu</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Ronan</surname><given-names>EA</given-names></name>, <name name-style="western"><surname>He</surname><given-names>F</given-names></name>, <name name-style="western"><surname>Cai</surname><given-names>W</given-names></name>, <name name-style="western"><surname>Fatima</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Zhang</surname><given-names>W</given-names></name>, <name name-style="western"><surname>Lee</surname><given-names>H</given-names></name>, <name name-style="western"><surname>Li</surname><given-names>Z</given-names></name>, <name name-style="western"><surname>Kim</surname><given-names>GH</given-names></name>, <etal /> (<year>2019</year>). <article-title>A cold-sensing receptor
+encoded by a glutamate receptor gene</article-title>. <source>Cell</source>
+<volume>178</volume>,
+<fpage>1375</fpage>–<lpage>1386.e11</lpage>.<pub-id pub-id-type="pmid">31474366</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2019.07.034</pub-id><pub-id pub-id-type="pmcid">PMC6743979</pub-id></mixed-citation></ref><ref id="R33"><mixed-citation publication-type="journal"><name name-style="western"><surname>Goode</surname><given-names>RL</given-names></name>, <name name-style="western"><surname>Ball</surname><given-names>G</given-names></name>, and <name name-style="western"><surname>Nishihara</surname><given-names>S</given-names></name> (<year>1993</year>). <article-title>Measurement of umbo vibration in
+human subjects–method and possible clinical
+applications</article-title>. <source>Am. J. Otol</source>.
+<volume>14</volume>,
+<fpage>247</fpage>–<lpage>251</lpage>.<pub-id pub-id-type="pmid">8372921</pub-id></mixed-citation></ref><ref id="R34"><mixed-citation publication-type="journal"><name name-style="western"><surname>Goode</surname><given-names>RL</given-names></name>, <name name-style="western"><surname>Ball</surname><given-names>G</given-names></name>, <name name-style="western"><surname>Nishihara</surname><given-names>S</given-names></name>, and <name name-style="western"><surname>Nakamura</surname><given-names>K</given-names></name> (<year>1996</year>). <article-title>Laser Doppler vibrometer
+(LDV)—a new clinical tool for the otologist</article-title>.
+<source>Am. J. Otol</source>. <volume>17</volume>,
+<fpage>813</fpage>–<lpage>822</lpage>.<pub-id pub-id-type="pmid">8915406</pub-id></mixed-citation></ref><ref id="R35"><mixed-citation publication-type="journal"><name name-style="western"><surname>Goodman</surname><given-names>MB</given-names></name>, <name name-style="western"><surname>Ernstrom</surname><given-names>GG</given-names></name>, <name name-style="western"><surname>Chelur</surname><given-names>DS</given-names></name>, <name name-style="western"><surname>O’Hagan</surname><given-names>R</given-names></name>, <name name-style="western"><surname>Yao</surname><given-names>CA</given-names></name>, and <name name-style="western"><surname>Chalfie</surname><given-names>M</given-names></name> (<year>2002</year>). <article-title>MEC-2 regulates C. elegans DEG/ENaC
+channels needed for mechanosensation</article-title>.
+<source>Nature</source>
+<volume>415</volume>,
+<fpage>1039</fpage>–<lpage>1042</lpage>.<pub-id pub-id-type="pmid">11875573</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/4151039a</pub-id></mixed-citation></ref><ref id="R36"><mixed-citation publication-type="journal"><name name-style="western"><surname>Göpfert</surname><given-names>MC</given-names></name>, and <name name-style="western"><surname>Hennig</surname><given-names>RM</given-names></name> (<year>2016</year>). <article-title>Hearing in insects</article-title>.
+<source>Annu. Rev. Entomol</source>. <volume>61</volume>,
+<fpage>257</fpage>–<lpage>276</lpage>.<pub-id pub-id-type="pmid">26667273</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-ento-010715-023631</pub-id></mixed-citation></ref><ref id="R37"><mixed-citation publication-type="journal"><name name-style="western"><surname>Holbrook</surname><given-names>RI</given-names></name>, and <name name-style="western"><surname>Mortimer</surname><given-names>B</given-names></name> (<year>2018</year>). <article-title>Vibration sensitivity found in
+<italic toggle="yes">Caenorhabditis elegans</italic></article-title>. <source>J. Exp.
+Biol</source>. <volume>221</volume>,
+<fpage>jeb178947</fpage>.<pub-id pub-id-type="pmid">29903836</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1242/jeb.178947</pub-id></mixed-citation></ref><ref id="R38"><mixed-citation publication-type="journal"><name name-style="western"><surname>Husson</surname><given-names>SJ</given-names></name>, <name name-style="western"><surname>Costa</surname><given-names>WS</given-names></name>, <name name-style="western"><surname>Wabnig</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Stirman</surname><given-names>JN</given-names></name>, <name name-style="western"><surname>Watson</surname><given-names>JD</given-names></name>, <name name-style="western"><surname>Spencer</surname><given-names>WC</given-names></name>, <name name-style="western"><surname>Akerboom</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Looger</surname><given-names>LL</given-names></name>, <name name-style="western"><surname>Treinin</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Miller</surname><given-names>DM</given-names><suffix>3rd</suffix></name>, <etal /> (<year>2012</year>). <article-title>Optogenetic analysis of a
+nociceptor neuron and network reveals ion channels acting downstream of
+primary sensors</article-title>. <source>Curr. Biol</source>.
+<volume>22</volume>,
+<fpage>743</fpage>–<lpage>752</lpage>.<pub-id pub-id-type="pmid">22483941</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cub.2012.02.066</pub-id><pub-id pub-id-type="pmcid">PMC3350619</pub-id></mixed-citation></ref><ref id="R39"><mixed-citation publication-type="journal"><name name-style="western"><surname>Iliff</surname><given-names>AJ</given-names></name>, and <name name-style="western"><surname>Xu</surname><given-names>XZS</given-names></name> (<year>2020</year>). <article-title><italic toggle="yes">C. elegans:</italic> a
+sensible model for sensory biology</article-title>. <source>J.
+Neurogenet</source>. <volume>34</volume>,
+<fpage>347</fpage>–<lpage>350</lpage>.<pub-id pub-id-type="pmid">33191820</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1080/01677063.2020.1823386</pub-id><pub-id pub-id-type="pmcid">PMC7856205</pub-id></mixed-citation></ref><ref id="R40"><mixed-citation publication-type="journal"><name name-style="western"><surname>Inberg</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Meledin</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Kravtsov</surname><given-names>V</given-names></name>, <name name-style="western"><surname>Iosilevskii</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Oren-Suissa</surname><given-names>M</given-names></name>, and <name name-style="western"><surname>Podbilewicz</surname><given-names>B</given-names></name> (<year>2019</year>). <article-title>Lessons from worm dendritic
+patterning</article-title>. <source>Annu. Rev. Neurosci</source>.
+<volume>42</volume>,
+<fpage>365</fpage>–<lpage>383</lpage>.<pub-id pub-id-type="pmid">30939099</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-neuro-072116-031437</pub-id></mixed-citation></ref><ref id="R41"><mixed-citation publication-type="journal"><name name-style="western"><surname>Jia</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Zhao</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Kusakizako</surname><given-names>T</given-names></name>, <name name-style="western"><surname>Wang</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Pan</surname><given-names>C</given-names></name>, <name name-style="western"><surname>Zhang</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Nureki</surname><given-names>O</given-names></name>, <name name-style="western"><surname>Hattori</surname><given-names>M</given-names></name>, and <name name-style="western"><surname>Yan</surname><given-names>Z</given-names></name> (<year>2020</year>). <article-title>TMC1 and TMC2 proteins are
+pore-forming subunits of mechanosensitive ion channels</article-title>.
+<source>Neuron</source>
+<volume>105</volume>,
+<fpage>310</fpage>–<lpage>321.e3</lpage>.<pub-id pub-id-type="pmid">31761710</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2019.10.017</pub-id></mixed-citation></ref><ref id="R42"><mixed-citation publication-type="journal"><name name-style="western"><surname>Katsuki</surname><given-names>T</given-names></name>, and <name name-style="western"><surname>Greenspan</surname><given-names>RJ</given-names></name> (<year>2013</year>). <article-title>Jellyfish nervous
+systems</article-title>. <source>Curr. Biol</source>. <volume>23</volume>,
+<fpage>R592</fpage>–<lpage>R594</lpage>.<pub-id pub-id-type="pmid">23885868</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cub.2013.03.057</pub-id></mixed-citation></ref><ref id="R43"><mixed-citation publication-type="journal"><name name-style="western"><surname>Kiontke</surname><given-names>K</given-names></name>, and <name name-style="western"><surname>Fitch</surname><given-names>DH</given-names></name> (<year>2013</year>). <article-title>Nematodes</article-title>.
+<source>Curr. Biol</source>. <volume>23</volume>,
+<fpage>R862</fpage>–<lpage>R864</lpage>.<pub-id pub-id-type="pmid">24112976</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cub.2013.08.009</pub-id><pub-id pub-id-type="pmcid">PMC6827559</pub-id></mixed-citation></ref><ref id="R44"><mixed-citation publication-type="journal"><name name-style="western"><surname>Labarca</surname><given-names>C</given-names></name>, <name name-style="western"><surname>Nowak</surname><given-names>MW</given-names></name>, <name name-style="western"><surname>Zhang</surname><given-names>H</given-names></name>, <name name-style="western"><surname>Tang</surname><given-names>L</given-names></name>, <name name-style="western"><surname>Deshpande</surname><given-names>P</given-names></name>, and <name name-style="western"><surname>Lester</surname><given-names>HA</given-names></name> (<year>1995</year>). <article-title>Channel gating governed
+symmetrically by conserved leucine residues in the M2 domain of nicotinic
+receptors</article-title>. <source>Nature</source>
+<volume>376</volume>,
+<fpage>514</fpage>–<lpage>516</lpage>.<pub-id pub-id-type="pmid">7637783</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/376514a0</pub-id></mixed-citation></ref><ref id="R45"><mixed-citation publication-type="journal"><name name-style="western"><surname>Li</surname><given-names>W</given-names></name>, <name name-style="western"><surname>Feng</surname><given-names>Z</given-names></name>, <name name-style="western"><surname>Sternberg</surname><given-names>PW</given-names></name>, and <name name-style="western"><surname>Xu</surname><given-names>XZS</given-names></name> (<year>2006</year>). <article-title>A C. elegans stretch receptor neuron
+revealed by a mechanosensitive TRP channel homologue</article-title>.
+<source>Nature</source>
+<volume>440</volume>,
+<fpage>684</fpage>–<lpage>687</lpage>.<pub-id pub-id-type="pmid">16572173</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature04538</pub-id><pub-id pub-id-type="pmcid">PMC2865900</pub-id></mixed-citation></ref><ref id="R46"><mixed-citation publication-type="journal"><name name-style="western"><surname>Li</surname><given-names>W</given-names></name>, <name name-style="western"><surname>Kang</surname><given-names>L</given-names></name>, <name name-style="western"><surname>Piggott</surname><given-names>BJ</given-names></name>, <name name-style="western"><surname>Feng</surname><given-names>Z</given-names></name>, and <name name-style="western"><surname>Xu</surname><given-names>XZS</given-names></name> (<year>2011</year>). <article-title>The neural circuits and sensory
+channels mediating harsh touch sensation in Caenorhabditis
+elegans</article-title>. <source>Nat. Commun</source>. <volume>2</volume>,
+<fpage>315</fpage>.<pub-id pub-id-type="pmid">21587232</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms1308</pub-id><pub-id pub-id-type="pmcid">PMC3098610</pub-id></mixed-citation></ref><ref id="R47"><mixed-citation publication-type="journal"><name name-style="western"><surname>Masters</surname><given-names>WM</given-names></name> (<year>1980</year>). <article-title>Insect disturbance
+stridulation—characterization of airborne and vibrational components
+of the sound</article-title>. <source>J. Comp. Physiol</source>.
+<volume>135</volume>,
+<fpage>259</fpage>–<lpage>268</lpage>.</mixed-citation></ref><ref id="R48"><mixed-citation publication-type="book"><name name-style="western"><surname>Mill</surname><given-names>PJ</given-names></name> (<year>1976</year>). <source>Structure and Function of Proprioceptors in
+the Invertebrates</source> (<publisher-name>Chapman &amp;
+Hall</publisher-name>).</mixed-citation></ref><ref id="R49"><mixed-citation publication-type="journal"><name name-style="western"><surname>Pan</surname><given-names>NC</given-names></name>, <name name-style="western"><surname>Ma</surname><given-names>JJ</given-names></name>, and <name name-style="western"><surname>Peng</surname><given-names>HB</given-names></name> (<year>2012</year>). <article-title>Mechanosensitivity of nicotinic
+receptors</article-title>. <source>Pflugers Arch</source>.
+<volume>464</volume>,
+<fpage>193</fpage>–<lpage>203</lpage>.<pub-id pub-id-type="pmid">22733356</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00424-012-1132-9</pub-id><pub-id pub-id-type="pmcid">PMC3395360</pub-id></mixed-citation></ref><ref id="R50"><mixed-citation publication-type="journal"><name name-style="western"><surname>Pan</surname><given-names>B</given-names></name>, <name name-style="western"><surname>Géléoc</surname><given-names>GS</given-names></name>, <name name-style="western"><surname>Asai</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Horwitz</surname><given-names>GC</given-names></name>, <name name-style="western"><surname>Kurima</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Ishikawa</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Kawashima</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Griffith</surname><given-names>AJ</given-names></name>, and <name name-style="western"><surname>Holt</surname><given-names>JR</given-names></name> (<year>2013</year>). <article-title>TMC1 and TMC2 are components of the
+mechanotransduction channel in hair cells of the mammalian inner
+ear</article-title>. <source>Neuron</source>
+<volume>79</volume>,
+<fpage>504</fpage>–<lpage>515</lpage>.<pub-id pub-id-type="pmid">23871232</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2013.06.019</pub-id><pub-id pub-id-type="pmcid">PMC3827726</pub-id></mixed-citation></ref><ref id="R51"><mixed-citation publication-type="journal"><name name-style="western"><surname>Piggott</surname><given-names>BJ</given-names></name>, <name name-style="western"><surname>Liu</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Feng</surname><given-names>Z</given-names></name>, <name name-style="western"><surname>Wescott</surname><given-names>SA</given-names></name>, and <name name-style="western"><surname>Xu</surname><given-names>XZS</given-names></name> (<year>2011</year>). <article-title>The neural circuits and synaptic
+mechanisms underlying motor initiation in C. elegans</article-title>.
+<source>Cell</source>
+<volume>147</volume>,
+<fpage>922</fpage>–<lpage>933</lpage>.<pub-id pub-id-type="pmid">22078887</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2011.08.053</pub-id><pub-id pub-id-type="pmcid">PMC3233480</pub-id></mixed-citation></ref><ref id="R52"><mixed-citation publication-type="journal"><name name-style="western"><surname>Pokala</surname><given-names>N</given-names></name>, <name name-style="western"><surname>Liu</surname><given-names>Q</given-names></name>, <name name-style="western"><surname>Gordus</surname><given-names>A</given-names></name>, and <name name-style="western"><surname>Bargmann</surname><given-names>CI</given-names></name> (<year>2014</year>). <article-title>Inducible and titratable silencing
+of Caenorhabditis elegans neurons in vivo with histamine-gated chloride
+channels</article-title>. <source>Proc. Natl. Acad. Sci. U S A</source>
+<volume>111</volume>,
+<fpage>2770</fpage>–<lpage>2775</lpage>.<pub-id pub-id-type="pmid">24550306</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1400615111</pub-id><pub-id pub-id-type="pmcid">PMC3932931</pub-id></mixed-citation></ref><ref id="R53"><mixed-citation publication-type="journal"><name name-style="western"><surname>Prescott</surname><given-names>TJ</given-names></name>, and <name name-style="western"><surname>Dürr</surname><given-names>V</given-names></name> (<year>2015</year>). <article-title>The world of touch</article-title>.
+<source>Scholarpedia</source>
+<volume>10</volume>, <fpage>32688</fpage>.</mixed-citation></ref><ref id="R54"><mixed-citation publication-type="journal"><name name-style="western"><surname>Rabinowitz</surname><given-names>PM</given-names></name> (<year>2000</year>). <article-title>Noise-induced hearing
+loss</article-title>. <source>Am. Fam. Physician</source>
+<volume>61</volume>, <fpage>2749</fpage>–<lpage>2756</lpage>,
+<comment>2759–2760</comment>.<pub-id pub-id-type="pmid">10821155</pub-id></mixed-citation></ref><ref id="R55"><mixed-citation publication-type="journal"><name name-style="western"><surname>Revah</surname><given-names>F</given-names></name>, <name name-style="western"><surname>Bertrand</surname><given-names>D</given-names></name>, <name name-style="western"><surname>Galzi</surname><given-names>JL</given-names></name>, <name name-style="western"><surname>Devillers-Thiéry</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Mulle</surname><given-names>C</given-names></name>, <name name-style="western"><surname>Hussy</surname><given-names>N</given-names></name>, <name name-style="western"><surname>Bertrand</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Ballivet</surname><given-names>M</given-names></name>, and <name name-style="western"><surname>Changeux</surname><given-names>JP</given-names></name> (<year>1991</year>). <article-title>Mutations in the channel domain
+alter desensitization of a neuronal nicotinic receptor</article-title>.
+<source>Nature</source>
+<volume>353</volume>,
+<fpage>846</fpage>–<lpage>849</lpage>.<pub-id pub-id-type="pmid">1719423</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/353846a0</pub-id></mixed-citation></ref><ref id="R56"><mixed-citation publication-type="journal"><name name-style="western"><surname>Richmond</surname><given-names>JE</given-names></name>, <name name-style="western"><surname>Davis</surname><given-names>WS</given-names></name>, and <name name-style="western"><surname>Jorgensen</surname><given-names>EM</given-names></name> (<year>1999</year>). <article-title>UNC-13 is required for synaptic
+vesicle fusion in C. elegans</article-title>. <source>Nat.
+Neurosci</source>. <volume>2</volume>,
+<fpage>959</fpage>–<lpage>964</lpage>.<pub-id pub-id-type="pmid">10526333</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/14755</pub-id><pub-id pub-id-type="pmcid">PMC2585767</pub-id></mixed-citation></ref><ref id="R57"><mixed-citation publication-type="journal"><name name-style="western"><surname>Russell</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Vidal-Gadea</surname><given-names>AG</given-names></name>, <name name-style="western"><surname>Makay</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Lanam</surname><given-names>C</given-names></name>, and <name name-style="western"><surname>Pierce-Shimomura</surname><given-names>JT</given-names></name> (<year>2014</year>). <article-title>Humidity sensation requires both
+mechanosensory and thermos-sensory pathways in Caenorhabditis
+elegans</article-title>. <source>Proc. Natl. Acad. Sci. U S A</source>
+<volume>111</volume>,
+<fpage>8269</fpage>–<lpage>8274</lpage>.<pub-id pub-id-type="pmid">24843133</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1322512111</pub-id><pub-id pub-id-type="pmcid">PMC4050571</pub-id></mixed-citation></ref><ref id="R58"><mixed-citation publication-type="book"><name name-style="western"><surname>Schellart</surname><given-names>NAM</given-names></name>, and <name name-style="western"><surname>Popper</surname><given-names>AN</given-names></name> (<year>1992</year>). <part-title>Functional aspects of the evolution
+of the auditory system of actinopterygian fish</part-title>. In
+<source>The Evolutionary Biology of Hearing</source>, <name name-style="western"><surname>Webster</surname><given-names>DB</given-names></name>, <name name-style="western"><surname>Fay</surname><given-names>RR</given-names></name>, and <name name-style="western"><surname>Popper</surname><given-names>AN</given-names></name>, eds. (<publisher-name>Springer-Verlag</publisher-name>), pp.
+<fpage>295</fpage>–<lpage>322</lpage>.</mixed-citation></ref><ref id="R59"><mixed-citation publication-type="journal"><name name-style="western"><surname>Siemers</surname><given-names>BM</given-names></name>, and <name name-style="western"><surname>Güttinger</surname><given-names>R</given-names></name> (<year>2006</year>). <article-title>Prey conspicuousness can explain
+apparent prey selectivity</article-title>. <source>Curr. Biol</source>.
+<volume>16</volume>,
+<fpage>R157</fpage>–<lpage>R159</lpage>.<pub-id pub-id-type="pmid">16527730</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cub.2006.02.056</pub-id></mixed-citation></ref><ref id="R60"><mixed-citation publication-type="journal"><name name-style="western"><surname>Speese</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Petrie</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Schuske</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Ailion</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Ann</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Iwasaki</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Jorgensen</surname><given-names>EM</given-names></name>, and <name name-style="western"><surname>Martin</surname><given-names>TF</given-names></name> (<year>2007</year>). <article-title>UNC-31 (CAPS) is required for
+dense-core vesicle but not synaptic vesicle exocytosis in Caenorhabditis
+elegans</article-title>. <source>J. Neurosci</source>. <volume>27</volume>,
+<fpage>6150</fpage>–<lpage>6162</lpage>.<pub-id pub-id-type="pmid">17553987</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.1466-07.2007</pub-id><pub-id pub-id-type="pmcid">PMC6672138</pub-id></mixed-citation></ref><ref id="R61"><mixed-citation publication-type="journal"><name name-style="western"><surname>Stenfeldt</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Johansson</surname><given-names>C</given-names></name>, and <name name-style="western"><surname>Hellström</surname><given-names>S</given-names></name> (<year>2006</year>). <article-title>The collagen structure of the
+tympanic membrane: collagen types I, II, and III in the healthy tympanic
+membrane, during healing of a perforation, and during
+infection</article-title>. <source>Arch. Otolaryngol. Head Neck
+Surg</source>. <volume>132</volume>,
+<fpage>293</fpage>–<lpage>298</lpage>.<pub-id pub-id-type="pmid">16549750</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archotol.132.3.293</pub-id></mixed-citation></ref><ref id="R62"><mixed-citation publication-type="journal"><name name-style="western"><surname>Suga</surname><given-names>H</given-names></name>, <name name-style="western"><surname>Schmid</surname><given-names>V</given-names></name>, and <name name-style="western"><surname>Gehring</surname><given-names>WJ</given-names></name> (<year>2008</year>). <article-title>Evolution and functional diversity
+of jellyfish opsins</article-title>. <source>Curr. Biol</source>.
+<volume>18</volume>,
+<fpage>51</fpage>–<lpage>55</lpage>.<pub-id pub-id-type="pmid">18160295</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cub.2007.11.059</pub-id></mixed-citation></ref><ref id="R63"><mixed-citation publication-type="journal"><name name-style="western"><surname>Sundararajan</surname><given-names>L</given-names></name>, <name name-style="western"><surname>Stern</surname><given-names>J</given-names></name>, and <name name-style="western"><surname>Miller</surname><given-names>DM</given-names><suffix>3rd</suffix></name> (<year>2019</year>). <article-title>Mechanisms that regulate
+morphogenesis of a highly branched neuron in C. elegans</article-title>.
+<source>Dev. Biol</source>. <volume>451</volume>,
+<fpage>53</fpage>–<lpage>67</lpage>.<pub-id pub-id-type="pmid">31004567</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ydbio.2019.04.002</pub-id><pub-id pub-id-type="pmcid">PMC7755292</pub-id></mixed-citation></ref><ref id="R64"><mixed-citation publication-type="journal"><name name-style="western"><surname>Tao</surname><given-names>L</given-names></name>, <name name-style="western"><surname>Porto</surname><given-names>D</given-names></name>, <name name-style="western"><surname>Li</surname><given-names>Z</given-names></name>, <name name-style="western"><surname>Fechner</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Lee</surname><given-names>SA</given-names></name>, <name name-style="western"><surname>Goodman</surname><given-names>MB</given-names></name>, <name name-style="western"><surname>Xu</surname><given-names>XZS</given-names></name>, <name name-style="western"><surname>Lu</surname><given-names>H</given-names></name>, and <name name-style="western"><surname>Shen</surname><given-names>K</given-names></name> (<year>2019</year>). <article-title>Parallel Processing of Two
+Mechanosensory Modalities by a Single Neuron in C. elegans</article-title>.
+<source>Dev. Cell</source>
+<volume>51</volume>,
+<fpage>617</fpage>–<lpage>631.e3</lpage>.<pub-id pub-id-type="pmid">31735664</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.devcel.2019.10.008</pub-id><pub-id pub-id-type="pmcid">PMC8635448</pub-id></mixed-citation></ref><ref id="R65"><mixed-citation publication-type="journal"><name name-style="western"><surname>Terakita</surname><given-names>A</given-names></name> (<year>2005</year>). <article-title>The opsins</article-title>.
+<source>Genome Biol</source>. <volume>6</volume>,
+<fpage>213</fpage>.<pub-id pub-id-type="pmid">15774036</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/gb-2005-6-3-213</pub-id><pub-id pub-id-type="pmcid">PMC1088937</pub-id></mixed-citation></ref><ref id="R66"><mixed-citation publication-type="journal"><name name-style="western"><surname>Treinin</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Gillo</surname><given-names>B</given-names></name>, <name name-style="western"><surname>Liebman</surname><given-names>L</given-names></name>, and <name name-style="western"><surname>Chalfie</surname><given-names>M</given-names></name> (<year>1998</year>). <article-title>Two functionally dependent
+acetylcholine subunits are encoded in a single Caenorhabditis elegans
+operon</article-title>. <source>Proc. Natl. Acad. Sci. U S A</source>
+<volume>95</volume>,
+<fpage>15492</fpage>–<lpage>15495</lpage>.<pub-id pub-id-type="pmid">9860996</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.95.26.15492</pub-id><pub-id pub-id-type="pmcid">PMC28070</pub-id></mixed-citation></ref><ref id="R67"><mixed-citation publication-type="journal"><name name-style="western"><surname>Tsalik</surname><given-names>EL</given-names></name>, <name name-style="western"><surname>Niacaris</surname><given-names>T</given-names></name>, <name name-style="western"><surname>Wenick</surname><given-names>AS</given-names></name>, <name name-style="western"><surname>Pau</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Avery</surname><given-names>L</given-names></name>, and <name name-style="western"><surname>Hobert</surname><given-names>O</given-names></name> (<year>2003</year>). <article-title>LIM homeobox gene-dependent
+expression of biogenic amine receptors in restricted regions of the C.
+elegans nervous system</article-title>. <source>Dev. Biol</source>.
+<volume>263</volume>,
+<fpage>81</fpage>–<lpage>102</lpage>.<pub-id pub-id-type="pmid">14568548</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0012-1606(03)00447-0</pub-id><pub-id pub-id-type="pmcid">PMC4445141</pub-id></mixed-citation></ref><ref id="R68"><mixed-citation publication-type="journal"><name name-style="western"><surname>Ulug</surname><given-names>D</given-names></name>, <name name-style="western"><surname>Hazir</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Kaya</surname><given-names>HK</given-names></name>, and <name name-style="western"><surname>Lewis</surname><given-names>E</given-names></name> (<year>2014</year>). <article-title>Natural enemies of natural enemies:
+the potential top-down impact of predators on entomopathogenic nematode
+populations</article-title>. <source>Ecol. Entomol</source>.
+<volume>39</volume>,
+<fpage>462</fpage>–<lpage>469</lpage>.</mixed-citation></ref><ref id="R69"><mixed-citation publication-type="journal"><name name-style="western"><surname>Wang</surname><given-names>X</given-names></name>, <name name-style="western"><surname>Li</surname><given-names>G</given-names></name>, <name name-style="western"><surname>Liu</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Liu</surname><given-names>J</given-names></name>, and <name name-style="western"><surname>Xu</surname><given-names>XZ</given-names></name> (<year>2016</year>). <article-title>TMC-1 mediates alkaline sensation in
+C. elegans through nociceptive neurons</article-title>.
+<source>Neuron</source>
+<volume>91</volume>,
+<fpage>146</fpage>–<lpage>154</lpage>.<pub-id pub-id-type="pmid">27321925</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2016.05.023</pub-id><pub-id pub-id-type="pmcid">PMC4938749</pub-id></mixed-citation></ref><ref id="R70"><mixed-citation publication-type="journal"><name name-style="western"><surname>Wang</surname><given-names>X</given-names></name>, <name name-style="western"><surname>Li</surname><given-names>T</given-names></name>, <name name-style="western"><surname>Hu</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Feng</surname><given-names>Z</given-names></name>, <name name-style="western"><surname>Zhong</surname><given-names>R</given-names></name>, <name name-style="western"><surname>Nie</surname><given-names>W</given-names></name>, <name name-style="western"><surname>Yang</surname><given-names>X</given-names></name>, and <name name-style="western"><surname>Zou</surname><given-names>Y</given-names></name> (<year>2021</year>). <article-title><italic toggle="yes">In vivo</italic> imaging of
+a PVD neuron in <italic toggle="yes">Caenorhabditis elegans</italic></article-title>.
+<source>STAR Protoc</source>
+<volume>2</volume>, <fpage>100309</fpage>.<pub-id pub-id-type="pmid">33598656</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.xpro.2021.100309</pub-id><pub-id pub-id-type="pmcid">PMC7868634</pub-id></mixed-citation></ref><ref id="R71"><mixed-citation publication-type="journal"><name name-style="western"><surname>Ward</surname><given-names>S</given-names></name> (<year>1973</year>). <article-title>Chemotaxis by the nematode
+Caenorhabditis elegans: identification of attractants and analysis of the
+response by use of mutants</article-title>. <source>Proc. Natl. Acad. Sci. U
+S A</source>
+<volume>70</volume>,
+<fpage>817</fpage>–<lpage>821</lpage>.<pub-id pub-id-type="pmid">4351805</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.70.3.817</pub-id><pub-id pub-id-type="pmcid">PMC433366</pub-id></mixed-citation></ref><ref id="R72"><mixed-citation publication-type="journal"><name name-style="western"><surname>Ward</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Liu</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Feng</surname><given-names>Z</given-names></name>, and <name name-style="western"><surname>Xu</surname><given-names>XZ</given-names></name> (<year>2008</year>). <article-title>Light-sensitive neurons and channels
+mediate phototaxis in C. elegans</article-title>. <source>Nat.
+Neurosci</source>. <volume>11</volume>,
+<fpage>916</fpage>–<lpage>922</lpage>.<pub-id pub-id-type="pmid">18604203</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nn.2215</pub-id><pub-id pub-id-type="pmcid">PMC2652401</pub-id></mixed-citation></ref><ref id="R73"><mixed-citation publication-type="journal"><name name-style="western"><surname>Way</surname><given-names>JC</given-names></name>, and <name name-style="western"><surname>Chalfie</surname><given-names>M</given-names></name> (<year>1989</year>). <article-title>The mec-3 gene of Caenorhabditis
+elegans requires its own product for maintained expression and is expressed
+in three neuronal cell types</article-title>. <source>Genes Dev</source>.
+<volume>3</volume> (<issue>12A</issue>),
+<fpage>1823</fpage>–<lpage>1833</lpage>.<pub-id pub-id-type="pmid">2576011</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gad.3.12a.1823</pub-id></mixed-citation></ref><ref id="R74"><mixed-citation publication-type="book"><name name-style="western"><surname>Webster</surname><given-names>DB</given-names></name> (<year>1992</year>). <part-title>Epilogue to the conference on the
+evolutionary biology of hearing</part-title>. In <source>The Evolutionary
+Biology of Hearing</source>, <name name-style="western"><surname>Webster</surname><given-names>DB</given-names></name>, <name name-style="western"><surname>Fay</surname><given-names>RR</given-names></name>, and <name name-style="western"><surname>Popper</surname><given-names>AN</given-names></name>, eds. (<publisher-name>Springer-Verlag</publisher-name>), pp.
+<fpage>787</fpage>–<lpage>793</lpage>.</mixed-citation></ref><ref id="R75"><mixed-citation publication-type="book"><name name-style="western"><surname>Wever</surname><given-names>EG</given-names></name> (<year>1974</year>). <part-title>The evolution of vertebrate
+hearing</part-title>. In <source>Handbook of Sensory Physiology</source>, <name name-style="western"><surname>Keidel</surname><given-names>WD</given-names></name> and <name name-style="western"><surname>Neff</surname><given-names>WD</given-names></name>, eds. (<publisher-name>Springer-Verlag</publisher-name>), pp.
+<fpage>423</fpage>–<lpage>454</lpage>.</mixed-citation></ref><ref id="R76"><mixed-citation publication-type="journal"><name name-style="western"><surname>Wicher</surname><given-names>D</given-names></name> (<year>2012</year>). <article-title>Functional and evolutionary aspects
+of chemoreceptors</article-title>. <source>Front. Cell. Neurosci</source>.
+<volume>6</volume>, <fpage>48</fpage>.<pub-id pub-id-type="pmid">23112762</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fncel.2012.00048</pub-id><pub-id pub-id-type="pmcid">PMC3481119</pub-id></mixed-citation></ref><ref id="R77"><mixed-citation publication-type="journal"><name name-style="western"><surname>Wicks</surname><given-names>SR</given-names></name>, and <name name-style="western"><surname>Rankin</surname><given-names>CH</given-names></name> (<year>1995</year>). <article-title>Integration of mechanosensory
+stimuli in Caenorhabditis elegans</article-title>. <source>J.
+Neurosci</source>. <volume>15</volume>,
+<fpage>2434</fpage>–<lpage>2444</lpage>.<pub-id pub-id-type="pmid">7891178</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.15-03-02434.1995</pub-id><pub-id pub-id-type="pmcid">PMC6578104</pub-id></mixed-citation></ref></ref-list></back><floats-group><fig id="F1" orientation="portrait" position="float"><label>Figure 1.</label><caption><title>Sound evokes aversive phonotaxis behavior in <italic toggle="yes">C. elegans</italic> in a
+frequency-dependent manner</title><p id="P62">(A) Schematic describing the assay. The speaker was mounted on a
+micromanipulator and fitted with an output port, a configuration that allows one
+to deliver sound stimuli to specific body parts of the worm (e.g., head versus
+tail) under a stereomicroscope. Speaker output was carefully calibrated with a
+mini-microphone to accurately reflect the sound pressure levels (SPLs) received
+by the worm. See <xref rid="S13" ref-type="sec">STAR Methods</xref> for
+details.</p><p id="P63">(B) Snapshot images showing that sound stimuli triggered an avoidance
+response in a worm moving forward. A brief pulse of sound (2 s, 1 kHz, 80 dB
+SPL) was delivered to the head of the worm. The animal immediately halted
+forward locomotion and initiated a reversal. The dotted red line indicates the
+position of the worm in the field.</p><p id="P64">(C) Worms avoid sound sources. The low basal response in the control
+groups arose from spontaneous reversals or acceleration of forward movement.
+***p &lt; 0.0001 (t test). n ≥ 10.</p><p id="P65">(D) Worms respond to sound in a frequency-dependent manner. Sound
+stimuli (2 s) of varying frequency and SPL were tested for the head-avoidance
+phonotaxis behavior. Threshold was defined as the SPL of the stimulus that
+triggered a 50% response rate.</p><p id="P66">(E) <italic toggle="yes">mec-4(e1611)</italic> mutant worms show no defect in
+phonotaxis behavior. p &gt; 0.05 (t test). n ≥ 10.</p><p id="P67">All error bars denote SEM. See also <xref rid="SD3" ref-type="supplementary-material">Figure S1</xref>.</p></caption><graphic position="float" orientation="portrait" ns1:href="nihms-1742529-f0001.jpg" /></fig><fig id="F2" orientation="portrait" position="float"><label>Figure 2.</label><caption><title>Airborne sound vibrates <italic toggle="yes">C. elegans</italic> skin to trigger
+phonotaxis behavior</title><p id="P68">(A) Schematic describing the laser Doppler vibrometry system used to
+measure non-contact surface vibration. The laser beam was directed at the
+surface of either the anterior region of the worm or the agar substrate. The
+vibration amplitude and frequency were extracted from the Doppler shift of the
+reflected laser beam frequency caused by surface vibration.</p><p id="P69">(B and C) Displacement and velocity values of sound-evoked vibrations.
+Sound (1 kHz) at the specified sound pressure levels (SPLs) was applied. (B)
+Displacement graph. (C) Velocity graph. ***p &lt; 0.0001 (ANOVA with
+Bonferroni test). n ≥ 10.</p><p id="P70">(D and E) Displacement and velocity values of agar surface vibrations
+evoked by sounds of varying frequencies. Sound frequencies lower than 1 kHz were
+not tested because of limitations of the system. (D) Worm skin displacement
+plot. (E) Worm skin velocity plot. n ≥ 10.</p><p id="P71">(F and G) <italic toggle="yes">bli</italic> mutants show a strong defect in
+sound-evoked vibrations in the cuticle. Worms were tested with 1 kHz sound (80
+dB SPL). (F) Worm skin displacement graph. (G) Worm skin velocity graph. ***p
+&lt; 0.0001 (ANOVA with Bonferroni test). n ≥ 10</p><p id="P72">(H) <italic toggle="yes">bli</italic> mutants are defective in phonotaxis behavior.
+Head-avoidance responses were tested (2 s, 1 kHz at 80 dB SPL). ***p &lt;
+0.0001 (ANOVA with Bonferroni). n ≥ 10.</p><p id="P73">All error bars denote SEM. See also <xref rid="SD3" ref-type="supplementary-material">Figure S2</xref>.</p></caption><graphic position="float" orientation="portrait" ns1:href="nihms-1742529-f0002.jpg" /></fig><fig id="F3" orientation="portrait" position="float"><label>Figure 3.</label><caption><title>FLP and PVD neurons are sound-sensitive neurons mediating phonotaxis
+behavior</title><p id="P74">(A) <italic toggle="yes">mec-3(e1338)</italic> mutant worms are defective in
+phonotaxis behavior. Head-avoidance response was tested. Sound stimulus: 2 s, 1
+kHz at 80 dB SPL. ***p &lt; 0.0001 (t test). n ≥ 10.</p><p id="P75">(B) Laser ablation of FLP and PVD neurons leads to a severe defect in
+sound-evoked reversals and forward movement, respectively. ***p &lt; 0.0001
+(t test).n ≥ 10.</p><p id="P76">(C) Acute silencing of FLP and PVD neurons with a HisCl transgene leads
+to a severe defect in sound-evoked reversals and forward movement, respectively.
+***p &lt; 0.0001 (t test). n ≥ 10.</p><p id="P77">(D and E) FLP and PVD neurons are sound sensitive. Sound evoked robust
+calcium responses in FLP (D) and PVD (E) neurons. Worms carried a transgene
+expressing GCaMP6 in FLP or PVD neurons using the <italic toggle="yes">sto-5</italic> or
+<italic toggle="yes">ser-2(prom3)</italic> promoter, respectively (<xref rid="R57" ref-type="bibr">Russell et al., 2014</xref>; <xref rid="R67" ref-type="bibr">Tsalik et al., 2003</xref>). mCherry was co-expressed with GCaMP6f to
+enable ratiometric imaging. Sound stimulus: 10 s, 1 kHz at 89 dB SPL. Shown are
+averaged traces. Shades along the traces indicate error bars (SEM). n ≥
+10.</p><p id="P78">(F and G) Sound-evoked FLP calcium responses persist in
+<italic toggle="yes">unc-13</italic> and <italic toggle="yes">unc-31</italic> mutant backgrounds. (F)
+Average traces. (G) Bar graphs. p &gt; 0.05 (ANOVA with Bonferroni test). n
+≥ 10.</p><p id="P79">(H and I) Sound-evoked PVD calcium responses persist in
+<italic toggle="yes">unc-13</italic> and <italic toggle="yes">unc-31</italic> mutant backgrounds. (H)
+Average traces. (I) Bar graphs. Responses in <italic toggle="yes">unc-13</italic> mutant
+background were slightly reduced, though such a reduction was not statistically
+significant. p &gt; 0.05 (ANOVA with Bonferroni test). n ≥ 10.</p><p id="P80">All error bars denote SEM. See also <xref rid="SD3" ref-type="supplementary-material">Figure S3</xref>.</p></caption><graphic position="float" orientation="portrait" ns1:href="nihms-1742529-f0003.jpg" /></fig><fig id="F4" orientation="portrait" position="float"><label>Figure 4.</label><caption><title>Known mechanotransduction channels are not required for auditory sensation in
+<italic toggle="yes">C. elegans.</italic></title><p id="P81">(A) TRP, TMC, and Piezo channel mutants show no defect in phonotaxis
+behavior. Sound-evoked head-avoidance response was tested. Sound stimulus: 2 s,
+1 kHz at 80 dB SPL. p &gt; 0.05 (ANOVA with Bonferroni test). n ≥
+10.</p><p id="P82">(B) Mutants lacking the harsh touch-sensitive DEGT-1 and
+stretch-sensitive MEC-10/DEL-1/UNC-8 channels do not show a defect in phonotaxis
+behavior. p &gt; 0.05 (ANOVA with Bonferroni test). n ≥ 10.</p><p id="P83">(C and D) TRP, TMC, and Piezo channel mutants show no defect in
+sound-evoked calcium responses in FLP neurons. (C) Average traces. (D) Bar
+graph. p &gt; 0.05 (ANOVA with Bonferroni test). n ≥ 10</p><p id="P84">(E and F) DEGT-1 and MEC-10/DEL-1/UNC-8 channel mutants show no defect
+in sound-evoked calcium responses in FLP neurons. (E) Average traces. (F) Bar
+graphs. p &gt; 0.05 (ANOVA with Bonferroni test). n ≥ 10</p><p id="P85">All error bars denote SEM.</p></caption><graphic position="float" orientation="portrait" ns1:href="nihms-1742529-f0004.jpg" /></fig><fig id="F5" orientation="portrait" position="float"><label>Figure 5.</label><caption><title>An unbiased, activity-based genetic screen identifies two nAChR subunits
+DES-2 and DEG-3 that are required for auditory sensation in <italic toggle="yes">C.
+elegans</italic></title><p id="P86">(A) Design of the screen. Left panel: a transgenic worm expressing
+GCaMP6 showed a very low level of basal fluorescence in FLP neuron. Right panel:
+upon sound simulation, FLP fluorescence intensity in the same worm increased
+drastically. Images were taken under a fluorescence stereomicroscope from a
+freely moving worm placed in an NGM plate. Arrowheads point to FLP.</p><p id="P87">(B) <italic toggle="yes">des-2 deg-3</italic> mutant worms show a severe defect in
+phonotaxis behavior. Head-avoidance responses were tested. <italic toggle="yes">des-2
+deg-3</italic> mutant phenotype was rescued with wild-type
+<italic toggle="yes">des-2</italic> and <italic toggle="yes">deg-3</italic> cDNA expressed as a
+transgene in FLP neurons. See <xref rid="S13" ref-type="sec">STAR Methods</xref>
+for the molecular lesions in mutant alleles. ***p &lt; 0.0001 (ANOVA with
+Bonferroni test). n ≥ 10.</p><p id="P88">(C and D) FLP neurons in <italic toggle="yes">des-2 deg-3</italic> mutant worms do
+not show sound-evoked calcium responses, a phenotype rescued by transgenic
+expression of wild-type <italic toggle="yes">des-2</italic> and <italic toggle="yes">deg-3</italic> genes
+in FLP neurons. (C) Average traces. Shades along the traces indicated error bars
+(SEM). (D) Bar graph. ***p &lt; 0.0001 (ANOVA with Bonferroni test). n
+≥ 10.</p><p id="P89">(E) DES-2 and DEG-3 are expressed in FLP and PVD neurons. Shown in the
+top panel is a schematic illustrating the morphology of FLP and PVD neurons.
+Shown in the lower panels are confocal images of <italic toggle="yes">des-2::mNG</italic> and
+<italic toggle="yes">deg-3::mNG</italic> knockin worms. Scale bars, 10 μm.</p><p id="P90">All error bars denote SEM. See also <xref rid="SD3" ref-type="supplementary-material">Figure S4</xref>.</p></caption><graphic position="float" orientation="portrait" ns1:href="nihms-1742529-f0005.jpg" /></fig><fig id="F6" orientation="portrait" position="float"><label>Figure 6.</label><caption><title>Acetylcholine (ACh) is not required for the function of DES-2/DEG-3 in
+auditory sensation</title><p id="P91">(A and B) <italic toggle="yes">cha-1</italic> and <italic toggle="yes">unc-17</italic> mutants
+lack the synthesis and release of ACh, respectively. FLP neurons in these two
+mutant worms responded normally to sound. (A) Average calcium imaging traces.
+Shades along the traces denote error bars (SEM). (B) Bar graphs. Error bars
+denote SEM. p &gt; 0.05 (ANOVA with Bonferroni test). n ≥ 10.</p></caption><graphic position="float" orientation="portrait" ns1:href="nihms-1742529-f0006.jpg" /></fig><fig id="F7" orientation="portrait" position="float"><label>Figure 7.</label><caption><title>DES-2/DEG-3 is an essential component of the sound transduction
+channel</title><p id="P92">(A) Channel-dead mutant forms of DES-2/DEG-3 fail to rescue
+<italic toggle="yes">des-2 deg-3</italic> phonotaxis mutant phenotype. Transgenes were
+expressed in <italic toggle="yes">des-2 deg-3</italic> mutant background. Head-avoidance
+phonotaxis behavior was tested. ***p &lt; 0.0001 (ANOVA with Bonferroni
+test). n ≥ 10.</p><p id="P93">(B) <italic toggle="yes">des-2(G277K)</italic> and <italic toggle="yes">des-2(S292R)</italic>
+knockin worms carrying channel-dead mutations are severely defective in
+phonotaxis behavior. G277K and S292R mutations were introduced into
+<italic toggle="yes">des-2::mNG</italic> knockin background by CRISPR. ***p &lt;
+0.0001 (ANOVA with Bonferroni test). n ≥ 10. Note that in
+<italic toggle="yes">des-2::mNG</italic> knockin worms, the <italic toggle="yes">deg-3</italic> locus
+was left intact. <italic toggle="yes">deg-3</italic> should also be functionally expressed in
+<italic toggle="yes">des-2::mNG</italic> knockin worms, as these knockin worms and their
+FLP neurons responded normally to sound in phonotaxis behavior and calcium
+imaging assays, respectively (<xref rid="SD3" ref-type="supplementary-material">Figures S4C</xref>–<xref rid="SD3" ref-type="supplementary-material">S4E</xref>).</p><p id="P94">(C and D) FLP neurons in <italic toggle="yes">des-2(G277K)</italic> and
+<italic toggle="yes">des-2(S292R)</italic> knockin worms, which carry channel-dead
+mutations, do not respond to sound. (C) Average calcium imaging traces. Shades
+along the traces denote error bars (SEM). (D) Bar graph. ***p &lt; 0.0001
+(ANOVA with Bonferroni test). n ≥ 10</p><p id="P95">(E and F) Knockin worms carrying mutations that enhance the channel
+function of DES-2/DEG-3 respond more robustly to sound in phonotaxis behavior.
+The L-S mutation L282S and L310S was introduced into the endogenous
+<italic toggle="yes">des-2</italic> and <italic toggle="yes">deg-3</italic> locus using CRISPR,
+respectively. Although the response rate in L-S knockin mutant worms was similar
+to that in wild-type (E), mutant worms responded more robustly to sound by
+executing more head swings (reversal duration) during reversal than wild-type
+worms (F). ***p &lt; 0.0001 (ANOVA with Bonferroni test). n ≥ 10.</p><p id="P96">(G–I) Knockin worms carrying mutations that enhance the channel
+function of DES-2/DEG-3 show enhanced sound-evoked calcium responses in FLP
+neurons. (G) Average traces. (H) Bar graph showing the amplitude of calcium
+responses. (I) Bar graph showing the deactivation kinetics of calcium responses.
+*p &lt; 0.05; **p &lt; 0.005 (t test). n ≥ 10.</p><p id="P97">All error bars denote SEM. See also <xref rid="SD3" ref-type="supplementary-material">Figures S5</xref> and <xref rid="SD3" ref-type="supplementary-material">S6</xref>.</p></caption><graphic position="float" orientation="portrait" ns1:href="nihms-1742529-f0007.jpg" /></fig><table-wrap id="T1" position="float" orientation="portrait"><label>KEY RESOURCES TABLE</label><table frame="hsides" rules="none"><colgroup span="1"><col align="left" valign="middle" span="1" /><col align="left" valign="middle" span="1" /><col align="left" valign="middle" span="1" /></colgroup><thead><tr><th align="left" valign="top" rowspan="1" colspan="1">REAGENT or RESOURCE</th><th align="left" valign="top" rowspan="1" colspan="1">SOURCE</th><th align="left" valign="top" rowspan="1" colspan="1">IDENTIFIER</th></tr><tr><th align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="1" colspan="1">Bacterial and virus strains</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"><italic toggle="yes">E. coli:</italic> OP50</td><td align="left" valign="top" rowspan="1" colspan="1">Caenorhabditis Genetics Center</td><td align="left" valign="top" rowspan="1" colspan="1">OP50</td></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Experimental models: Cell lines</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">HEK293T</td><td align="left" valign="top" rowspan="1" colspan="1">ATCC</td><td align="left" valign="top" rowspan="1" colspan="1">ACS-4500</td></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Experimental models: Organisms/strains</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Wild type: N2.</td><td align="left" valign="top" rowspan="1" colspan="1">Caenorhabditis Genetics Center</td><td align="left" valign="top" rowspan="1" colspan="1">WB strain: N2.</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">mec-4(e1611).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Caenorhabditis Genetics Center</td><td align="left" valign="top" rowspan="1" colspan="1">TQ528</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">bli-1(e769).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Caenorhabditis Genetics Center</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10560</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">bli-2(e768).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Caenorhabditis Genetics Center</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10419</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">bli-6(sc16).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Caenorhabditis Genetics Center</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10421</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">mec-3(e1338).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Caenorhabditis Genetics Center</td><td align="left" valign="top" rowspan="1" colspan="1">TQ526</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">xuEx3483[Psto-5::dHisCl::YFP].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10245</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">xuEx3484[Pser-2(prom3)::dHisCl::YFP].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10246</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9905</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">xuIs531[Pser-2(prom3)::GCaMP6(f) +
+Pser-2(prom3)::mCherry].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9910</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">unc-13(e51);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9193</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">unc-31(e169);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9197</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"><italic toggle="yes">unc-13(e51);
+xuIs531[Pser-2(prom3)::GCaMP6(f) +
+Pser-2(prom3)::mCherry]</italic>.</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9372</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"><italic toggle="yes">unc-31(e169);
+xuIs542[Pser-2(prom3)::GCaMP6(f) +
+Pser-2(prom3)::mCherry]</italic>.</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10558</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">pezo-1(xu112)</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ4342</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">trp-4(sy695).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">(<xref rid="R45" ref-type="bibr">Li et al.,
+2006</xref>)</td><td align="left" valign="top" rowspan="1" colspan="1">TQ109</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">tmc-1(ok1859)
+tmc-2(ok1302).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ3369</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">osm-9(ky10).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Caenorhabditis Genetics Center</td><td align="left" valign="top" rowspan="1" colspan="1">TQ472</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">del-1(ok150); mec-10(tm1552);
+unc-8(tm2071).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">(<xref rid="R64" ref-type="bibr">Tao et al.,
+2019</xref>)</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10553</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">degt-1(ok3307).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">Caenorhabditis Genetics Center</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9155</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">pezo-1(xu112);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9866</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">trp-4(sy695);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10429</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">tmc-1(ok1859) tmc-2(ok1302);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10425</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">osm-9(ky10);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10475</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">del-1(ok150); mec-10(tm1552);
+unc-8(tm2071);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9590</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">degt-1(ok3307);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9199</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2(xu461).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ7712</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">deg-3(xu462).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ7713</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2 deg-3(xu482).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ7723</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2 deg-3(xu482);
+xuEx3317[Psto-5::des-2::sl2::CFP+Psto-5::deg-3::sl2::CFP].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9922</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2 deg-3(xu482);
+xuEx2708[Psto-5::GCaMP6(f) + Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ8026</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des2 deg3(xu482);
+xuEx2708[Psto-5::GCaMP6(f)+Psto 5::mCherry2];
+xuEx3317[Psto-5::des-2::sl2::CFP+Psto-5::deg-3::sl2::CFP].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9909</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2(xu644[des-2::mNeoGreen::flag])</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10430</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">deg-3(xu676[deg-3::mNeoGreen::flag])</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9812</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">unc-17(e245);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9597</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">cha-1(p1152);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9596</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2 deg-3(xu482);
+xuEx3355[Psto-5::des2(S292R)::sl2::CFP+Psto-5::deg3(S320R)::sl2::CFP].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9973</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2 deg-3(xu482);
+xuEx3378[Psto-5::des2(G277K)::sl2::CFP+Psto-5::deg3(G305K)::sl2::CFP].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ9975</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2(S292R)::mNeonGreen::flag.</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10438</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2(G277K)::mNeonGreen::flag.</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10433</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2(G277K)::mNeonGreen;
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10338</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2(S292R)::mNeonGreen;
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10339</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2::mNeonGreen;
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10337</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2(L282S)::mNeonGreen;
+deg-3(L310S).</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10434</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2(L282S)::mNeonGreen deg-3(L310S);
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10340</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">des-2 deg-3(xu482);
+xuIs531[Pser-2(prom3)::GCaMP6(f) +
+Pser-2(prom3)::mCherry].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ8918</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">deg-3::mNeonGreen;
+xuEx2708[Psto-5::GCaMP6(f)+Psto-5::mCherry2].</italic>
+</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">TQ10552</td></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Oligonucleotides</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">des-2</italic> mNeongreen
+knockin: guide RNA fwd: CAAGCTGGTGTTG AATATGG GTTTTAGAGCTAGAAATAGC</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">des-2</italic> mNeongreen
+knockin: 5′ arm fwd: acgttgtaaaacgacggccagtcgccggcaatcta
+ctagaacaatccaac</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">des-2</italic> mNeongreen
+knockin: 5′ arm rev: CATCGATGCTCCTGAGGCTCCCGATGCTCCTCC
+TCCGTACTCTACTCCTGCTTG ATGCCAGTGAA TGAAACCAATG</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">des-2</italic> mNeongreen
+knockin: 3′ arm fwd: CGTGATTACAAGGATGACGATGACAAGAGA
+TGAacattctcattttcatc</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">des-2</italic> mNeongreen
+knockin: 3′ arm rev: ggaaacagctatgaccatgttatcgatttc
+gagtctgggaatactcaccg</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">deg-3</italic> mNeongreen
+knockin: guide RNA fwd: CACAATACAGTTATGACCACCGTTTTAGAGCTAGAAATAGC</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">deg-3</italic> mNeongreen
+knockin: 5′ arm fwd:
+acgttgtaaaacgacggccagtcgccggcaaatttcagGTCCACATTGCG</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">deg-3</italic> mNeongreen
+knockin: 5′ arm rev: CATCGATGCTCCTGAGGCTCCCGATGCTCC
+GACATTAAAGAATCGGTCATCT</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">deg-3</italic> mNeongreen
+knockin: 3′ arm fwd: CGTGATTACAAGGATGACGATGACAAGAGA
+TAAaacttatctcttttttcc</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Primer: for <italic toggle="yes">deg-3</italic> mNeongreen
+knockin: 3′ arm rev:
+ggaaacagctatgaccatgttatcgatttcctgaactaacaatacggaag</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Recombinant DNA</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pcDNA3.0::Flag::deg-3(cDNA)</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2507</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pcDNA3.0::Flag::des-2(cDNA)</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX3236</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid:
+pBS77::Psto-5::des-2(c)::sl2::CFP</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2782</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: Psto-5::deg-3(c)::sl2::CFP</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2829</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pcDNA3.0::flag::des-2(L282S)</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2905</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pcDNA3.0::flag::des-2(G277K)</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2908</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pcDNA3.0::flag::des-2(S292R)</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2910</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pcDNA3.0::flag::deg-3(L310S)</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2914</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pcDNA3.0::flag::deg-3(G305K)</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2917</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pcDNA3.0::flag::deg-3(S320R)</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2919</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: Psto-5::des-2(G277K)::sl2::CFP</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2954</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: Psto-5::deg-3(G305K)::sl2::CFP</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2955</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: Psto-5::des-2(S292R)::sl2::CFP</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2958</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: Psto-5::deg-3(S320R)::sl2::CFP</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX2959</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: Psto-5::dHicCL::sl2::YFP</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX3116</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: Pser-2(3)::dHisCl::sl2::YFP</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX3235</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pBS77::pSto-5::GCaMP6f</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX1788</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Plasmid: pBS77:: Psto-5::SL2::mCherry2</td><td align="left" valign="top" rowspan="1" colspan="1">This paper</td><td align="left" valign="top" rowspan="1" colspan="1">pSX1784</td></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Software and algorithms</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GraphPad</td><td align="left" valign="top" rowspan="1" colspan="1">GraphPad Software, Inc</td><td align="left" valign="top" rowspan="1" colspan="1">N/A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Multi-Instrument Standard 3.9 audio
+software</td><td align="left" valign="top" rowspan="1" colspan="1">Virtins Technology</td><td align="left" valign="top" rowspan="1" colspan="1">
+<ext-link ext-link-type="uri" ns1:href="https://www.virtins.com/multi-instrument.shtml">https://www.virtins.com/multi-instrument.shtml</ext-link>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">MATLAB</td><td align="left" valign="top" rowspan="1" colspan="1">MathWorks</td><td align="left" valign="top" rowspan="1" colspan="1">R2017b</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">APx500 v6.0 Audio Measurement Software</td><td align="left" valign="top" rowspan="1" colspan="1">Audio Precision</td><td align="left" valign="top" rowspan="1" colspan="1">
+<ext-link ext-link-type="uri" ns1:href="https://www.ap.com/download/apx500-measurement-software-18/">https://www.ap.com/download/apx500-measurement-software-18/</ext-link>
+</td></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Other</td><td align="left" valign="top" rowspan="1" colspan="1" /><td align="left" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" colspan="3" rowspan="1">
+<hr />
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Multi-field speakers</td><td align="left" valign="top" rowspan="1" colspan="1">Tucker-Davis Technologies (TDT)</td><td align="left" valign="top" rowspan="1" colspan="1">MF-1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Audio amplifier</td><td align="left" valign="top" rowspan="1" colspan="1">Parasound</td><td align="left" valign="top" rowspan="1" colspan="1">Zamp v.3</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Function Arbitrary Waveform Generator</td><td align="left" valign="top" rowspan="1" colspan="1">Brüel &amp; Kjær</td><td align="left" valign="top" rowspan="1" colspan="1">Type 4052</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1/8 inch microphone</td><td align="left" valign="top" rowspan="1" colspan="1">Brüel &amp; Kjær</td><td align="left" valign="top" rowspan="1" colspan="1">Type 4183</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Microphone preamp</td><td align="left" valign="top" rowspan="1" colspan="1">Brüel &amp; Kjær</td><td align="left" valign="top" rowspan="1" colspan="1">Type 2619</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Microphone power supply</td><td align="left" valign="top" rowspan="1" colspan="1">Brüel &amp; Kjær</td><td align="left" valign="top" rowspan="1" colspan="1">Type 2804</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Analog electret condenser omnidirectional
+microphone</td><td align="left" valign="top" rowspan="1" colspan="1">Knowles</td><td align="left" valign="top" rowspan="1" colspan="1">FG-23329-P07</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">USB Audio Interface</td><td align="left" valign="top" rowspan="1" colspan="1">Focusrite</td><td align="left" valign="top" rowspan="1" colspan="1">SCARLETT-SOLO-3G</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Ultra-Low Distortion Oscillator</td><td align="left" valign="top" rowspan="1" colspan="1">Krohn-Hite</td><td align="left" valign="top" rowspan="1" colspan="1">Model 4400A</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Spectrum analyzer</td><td align="left" valign="top" rowspan="1" colspan="1">Stanford Research Systems</td><td align="left" valign="top" rowspan="1" colspan="1">Model SR760</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">6 mm omni-directional electret condenser USB
+microphone</td><td align="left" valign="top" rowspan="1" colspan="1">Virtins</td><td align="left" valign="top" rowspan="1" colspan="1">VT RTA-168B</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">1/8 inch CCP Pressure Standard Microphone
+Set</td><td align="left" valign="top" rowspan="1" colspan="1">GRAS</td><td align="left" valign="top" rowspan="1" colspan="1">46DE</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Sound level calibrator</td><td align="left" valign="top" rowspan="1" colspan="1">REED Instruments</td><td align="left" valign="top" rowspan="1" colspan="1">R8090</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Acoustic audio analyzer/amplifier</td><td align="left" valign="top" rowspan="1" colspan="1">Audio Precision</td><td align="left" valign="top" rowspan="1" colspan="1">APx517B</td></tr></tbody></table></table-wrap><boxed-text id="BX1" position="float" orientation="portrait"><caption><title>Highlights</title></caption><list list-type="bullet" id="L1"><list-item><p id="P98">Hearing is thought to only exist in vertebrates and some
+arthropods</p></list-item><list-item><p id="P99">Here we show that the earless nematode <italic toggle="yes">C. elegans</italic>
+senses airborne sound</p></list-item><list-item><p id="P100">Sound vibrates worm skin, activates sound-sensitive neurons, and
+triggers phonotaxis</p></list-item><list-item><p id="P101">Worm sound-sensitive neurons transduce sound via nAChRs
+independently of ACh</p></list-item></list></boxed-text></floats-group></article>

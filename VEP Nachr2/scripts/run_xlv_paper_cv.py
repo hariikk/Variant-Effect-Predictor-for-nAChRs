@@ -168,6 +168,8 @@ def main():
     ap.add_argument("--part", default="0/1",
                     help="k/N: run only every N-th task starting at k (parallel processes)")
     ap.add_argument("--stats-only", action="store_true")
+    ap.add_argument("--arms-cv", default="paper", choices=["paper", "standard", "subunit"],
+                    help="CV mode for the GO/tissue/PPI arms (default paper; 'standard' = random folds)")
     args = ap.parse_args()
 
     if args.stats_only:
@@ -191,9 +193,9 @@ def main():
         ]
     if "arms" in args.phases:
         for name in ["GO", "tissue", "PPI"]:
-            tasks.append(("arms", f"paper | + {name}", np.hstack([Xd, B[name]]), y_dd, df_dd, "paper"))
-        tasks.append(("arms", "paper | + GO + tissue + PPI",
-                      np.hstack([Xd, B["GO"], B["tissue"], B["PPI"]]), y_dd, df_dd, "paper"))
+            tasks.append(("arms", f"{args.arms_cv} | + {name}", np.hstack([Xd, B[name]]), y_dd, df_dd, args.arms_cv))
+        tasks.append(("arms", f"{args.arms_cv} | + GO + tissue + PPI",
+                      np.hstack([Xd, B["GO"], B["tissue"], B["PPI"]]), y_dd, df_dd, args.arms_cv))
     if "ablation" in args.phases:
         for g, (s_, e_) in FEATURE_GROUPS.items():
             tasks.append(("ablation", f"paper | drop_{g}",

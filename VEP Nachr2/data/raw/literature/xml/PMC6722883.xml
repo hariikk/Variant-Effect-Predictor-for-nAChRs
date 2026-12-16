@@ -1,0 +1,640 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" xmlns:ns2="http://www.w3.org/1998/Math/MathML" article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">FEBS Open Bio</journal-id><journal-id journal-id-type="iso-abbrev">FEBS Open Bio</journal-id><journal-id journal-id-type="pmc-domain-id">2013</journal-id><journal-id journal-id-type="pmc-domain">febsopenbio</journal-id><journal-id journal-id-type="nlm-id">101580716</journal-id><journal-id journal-id-type="publisher-id">FEB4</journal-id><journal-title-group><journal-title>FEBS Open Bio</journal-title></journal-title-group><issn pub-type="epub">2211-5463</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC6722883</article-id><article-id pub-id-type="pmcid-ver">PMC6722883.1</article-id><article-id pub-id-type="pmcaid">6722883</article-id><article-id pub-id-type="pmcaiid">6722883</article-id><article-id pub-id-type="pmid">31278882</article-id><article-id pub-id-type="doi">10.1002/2211-5463.12697</article-id><article-id pub-id-type="publisher-id">FEB412697</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Articles</subject></subj-group></article-categories><title-group><article-title>Degradation kinetics of α‐conotoxin TxID</article-title><alt-title alt-title-type="right-running-head">Stability of TxID <italic toggle="yes">in vitro</italic></alt-title><alt-title alt-title-type="left-running-head">P. Xu <italic toggle="yes">et al</italic>.</alt-title></title-group><contrib-group><contrib id="feb412697-cr-0001" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="P">Pan</given-names></name><xref ref-type="aff" rid="feb412697-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="feb412697-cr-0002" contrib-type="author"><name name-style="western"><surname>Xiong</surname><given-names initials="Y">Yang</given-names></name><xref ref-type="aff" rid="feb412697-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="feb412697-cr-0003" contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="Y">Yiqiao</given-names></name><xref ref-type="aff" rid="feb412697-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="feb412697-cr-0004" contrib-type="author"><name name-style="western"><surname>Yu</surname><given-names initials="S">Shurun</given-names></name><xref ref-type="aff" rid="feb412697-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="feb412697-cr-0005" contrib-type="author"><name name-style="western"><surname>Zhangsun</surname><given-names initials="D">Dongting</given-names></name><xref ref-type="aff" rid="feb412697-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="feb412697-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wu</surname><given-names initials="Y">Yong</given-names></name><address><email>wuyong@hainanu.edu.cn</email></address><xref ref-type="aff" rid="feb412697-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="feb412697-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Luo</surname><given-names initials="S">Sulan</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9358-5970</contrib-id><address><email>luosulan2003@163.com</email></address><xref ref-type="aff" rid="feb412697-aff-0001">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="feb412697-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Key Laboratory of Tropical Biological Resources of Ministry of Education</named-content>
+<named-content content-type="organisation-division">Key Lab for Marine Drugs of Haikou</named-content>
+<named-content content-type="organisation-division">School of Life and Pharmaceutical Sciences</named-content>
+<institution>Hainan University</institution>
+<named-content content-type="city">Haikou</named-content>
+<named-content content-type="country-part">Hainan</named-content>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break />
+Y. Wu and S. Luo, Key Laboratory of Tropical Biological Resources of Ministry of Education, Key Lab for Marine Drugs of Haikou, School of Life and Pharmaceutical Sciences, Hainan University, Haikou 570228, Hainan, China<break />
+E‐mails: <email>wuyong@hainanu.edu.cn</email> (YW); <email>luosulan2003@163.com</email> (SL)<break /></corresp></author-notes><pub-date pub-type="epub"><day>02</day><month>8</month><year>2019</year></pub-date><pub-date pub-type="collection"><month>9</month><year>2019</year></pub-date><volume>9</volume><issue>9</issue><issue-id pub-id-type="pmc-issue-id">341300</issue-id><issue-id pub-id-type="doi">10.1002/feb4.v9.9</issue-id><fpage>1561</fpage><lpage>1572</lpage><history><date date-type="received"><day>15</day><month>4</month><year>2019</year></date><date date-type="rev-recd"><day>27</day><month>6</month><year>2019</year></date><date date-type="accepted"><day>04</day><month>7</month><year>2019</year></date></history><pub-history><event event-type="pmc-release"><date><day>02</day><month>08</month><year>2019</year></date></event><event event-type="pmc-live"><date><day>10</day><month>09</month><year>2019</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-04-19 17:25:29.660"><day>19</day><month>04</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2019 The Authors. Published by FEBS Press and John Wiley &amp; Sons Ltd.</copyright-statement><license license-type="creativeCommonsBy"><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="FEB4-9-1561.pdf" /><self-uri content-type="pdf" ns1:href="file:FEB4-9-1561.pdf" /><abstract id="feb412697-abs-0001"><p>α‐Conotoxin (CTx) TxID is a potent α3β4 nicotinic acetylcholine receptor (nAChR) antagonist that has been suggested as a potential drug candidate to treat addiction and small cell lung cancer. The function and structure of TxID have been well‐studied, but analyses of its stability have not previously been reported. The purpose of this study was to analyze the stability and forced degradation of TxID under various conditions: acid, alkali, water hydrolysis, oxidation, light, thiols, temperature, ionic strength and buffer pH. Different degradation products were formed under various conditions, and the degradation patterns of TxID showed pseudo‐first‐order kinetics. TxID degraded slowest at pH 3 within a pH range of 2–8. The major degradation products were analyzed using liquid chromatography–tandem mass spectrometry and the activity of the main product with α3β4 nAChR was analyzed using electrophysiological methods. Our analysis of TxID stability may aid the selection of appropriate conditions for peptide production, packaging and storage.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="feb412697-kwd-0001">activity assay</kwd><kwd id="feb412697-kwd-0002">stability and degradation kinetics</kwd><kwd id="feb412697-kwd-0003">UPLC</kwd><kwd id="feb412697-kwd-0004">α3β4 nAChR</kwd><kwd id="feb412697-kwd-0005">α‐Conotoxin TxID</kwd></kwd-group><funding-group><award-group><funding-source>National Natural Science Foundation of China</funding-source><award-id>81872794</award-id><award-id>81660585</award-id></award-group><award-group><funding-source>the Major Science and Technology Project of Hainan Province</funding-source><award-id>ZDKJ2016002</award-id></award-group><award-group><funding-source>Changjiang Scholars and Innovative Research Team in University Grant</funding-source><award-id>IRT_15R15</award-id></award-group></funding-group><counts><fig-count count="10" /><table-count count="5" /><page-count count="12" /><word-count count="6490" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>component-id</meta-name><meta-value>feb412697</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2019</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_NLMPMC version:5.6.8 mode:remove_FC converted:04.09.2019</meta-value></custom-meta></custom-meta-group></article-meta></front><body><def-list list-content="abbreviations" id="feb412697-dl-0001"><title>Abbreviations</title><def-item><term>ACN</term><def><p>acetonitrile</p></def></def-item><def-item><term>CTx</term><def><p>conotoxin</p></def></def-item><def-item><term>ESI</term><def><p>electrospray ionization</p></def></def-item><def-item><term>GSH</term><def><p>reduced glutathione</p></def></def-item><def-item><term>HSA</term><def><p>human serum albumin</p></def></def-item><def-item><term>ICH</term><def><p>International Conference on Harmonisation</p></def></def-item><def-item><term>LC</term><def><p>liquid chromatography</p></def></def-item><def-item><term>MS/MS</term><def><p>tandem mass spectrometry</p></def></def-item><def-item><term>nAChR</term><def><p>nicotinic acetylcholine receptor</p></def></def-item><def-item><term>RSD</term><def><p>relative standard deviation</p></def></def-item><def-item><term>RT</term><def><p>retention time</p></def></def-item><def-item><term><italic toggle="yes">t</italic><sub>0.5</sub></term><def><p>half‐life period</p></def></def-item><def-item><term><italic toggle="yes">t</italic><sub>0.9</sub></term><def><p>validity period</p></def></def-item><def-item><term>TFA</term><def><p>trifluoroacetic acid</p></def></def-item><def-item><term>UPLC</term><def><p>ultra‐performance liquid chromatography</p></def></def-item></def-list><p>Nicotinic acetylcholine receptors (nAChRs) are widely distributed throughout the central and peripheral nervous systems. They are important in normal physiology and have been found to be involved in many diseases <xref rid="feb412697-bib-0001" ref-type="ref">1</xref>, such as epilepsy, pain, addiction, Alzheimer's disease, Parkinson's disease, schizophrenia, and breast and lung carcinoma <xref rid="feb412697-bib-0002" ref-type="ref">2</xref>, <xref rid="feb412697-bib-0003" ref-type="ref">3</xref>, <xref rid="feb412697-bib-0004" ref-type="ref">4</xref>, <xref rid="feb412697-bib-0005" ref-type="ref">5</xref>, <xref rid="feb412697-bib-0006" ref-type="ref">6</xref>, <xref rid="feb412697-bib-0007" ref-type="ref">7</xref>. nAChRs are assembled as pentamers from α (α1–α7, α9, α10) and/or β (β2–β4) subunits to form a variety of subtypes in mammalian cells <xref rid="feb412697-bib-0008" ref-type="ref">8</xref>, <xref rid="feb412697-bib-0009" ref-type="ref">9</xref>. The α3β4 nAChR subtype is mainly expressed in the medial habenula of the central and peripheral nervous systems. It is the most prevalent subtype in the brain and is associated with nicotine addiction <xref rid="feb412697-bib-0010" ref-type="ref">10</xref>, neuropathic pain <xref rid="feb412697-bib-0011" ref-type="ref">11</xref> and small cell lung cancer <xref rid="feb412697-bib-0012" ref-type="ref">12</xref>. Ligands of α3β4 nAChR have certain effects in tobacco and alcohol addiction, and it is expected to become a new target for treating addiction <xref rid="feb412697-bib-0013" ref-type="ref">13</xref>.</p><p>α‐Conotoxins (α‐CTxs) were first obtained from the venom of cone snails and specifically inhibit various nAChR subtypes <xref rid="feb412697-bib-0014" ref-type="ref">14</xref>, <xref rid="feb412697-bib-0015" ref-type="ref">15</xref>. They can be developed as useful probes to detect the mechanism of ligand–nAChR interaction and to study specific physiological functions of nAChRs <xref rid="feb412697-bib-0016" ref-type="ref">16</xref>, <xref rid="feb412697-bib-0017" ref-type="ref">17</xref>.</p><p>α‐Conotoxin TxID, which blocks the rat α3β4 nAChR subtype with an IC<sub>50</sub> of 12.5 n<sc>m</sc>, was discovered in our lab. It is one of the most potent α3β4 nAChR antagonists to date <xref rid="feb412697-bib-0018" ref-type="ref">18</xref>. α‐CTx AuIB, which also showed an effect on α3β4 nAChRs, has a lower potency but can reduce mechanical allodynia, suggesting that CTx acting on α3‐containing nAChRs may have a role in the treatment of neuralgia <xref rid="feb412697-bib-0011" ref-type="ref">11</xref>. These studies suggested that TxID may have possibilities for the treatment of nicotine addiction, neuralgia, etc.</p><p>Previous studies mainly focused on the structure and activity of TxID, while its stability remains unknown. Peptides are considered to be unstable and have multiple degradation pathways under various conditions <xref rid="feb412697-bib-0019" ref-type="ref">19</xref>, such as light exposure, oxidation, temperature and pH. An investigation of stability would help to elucidate degradation mechanisms and pathways of the peptide <xref rid="feb412697-bib-0020" ref-type="ref">20</xref>. Through these studies, it should be possible to select suitable storage conditions for the peptide to improve its stability <xref rid="feb412697-bib-0021" ref-type="ref">21</xref>. Such studies will also help in understanding changes in the purity and characteristics of the peptide <xref rid="feb412697-bib-0022" ref-type="ref">22</xref>.</p><p>The purpose of this work was to (a) determine the stability of TxID under International Conference on Harmonization of Technical Requirements for Registration of Pharmaceuticals for Human Use (ICH) recommended conditions, (b) assess the degradation kinetics of TxID, and (c) identify the main degradation products using liquid chromatography (LC)–tandem mass spectrometry (MS/MS) analysis.</p><sec id="feb412697-sec-0002"><title>Results and Discussion</title><sec id="feb412697-sec-0003"><title>Chemical synthesis and oxidative folding of TxID isomers</title><p>Three isomers of TxID were synthesized by the regioselective two‐step oxidation method as described in ‘Materials and methods’. The bridging pattern of CysI–III and CysII–IV is that of native TxID (globular isomer), and alternative connectivity CysI–IV and CysII–III gives a ribbon isomer and CysI–II and CysIII–IV gives the bead isomer (Fig. <xref rid="feb412697-fig-0001" ref-type="fig">1</xref>A). After each folding step, the final oxidized peptide was purified by preparative reverse‐phase HPLC. The co‐elution of the three isomers is shown in Fig. <xref rid="feb412697-fig-0001" ref-type="fig">1</xref>B, where the globular isomer has the longest retention time (RT). The observed molecular mass (1489.8 Da) of the final oxidation product of the globular isomer is consistent with the calculated mass (1490.1 Da) (Fig. <xref rid="feb412697-fig-0001" ref-type="fig">1</xref>C). Luo <italic toggle="yes">et al</italic>. <xref rid="feb412697-bib-0018" ref-type="ref">18</xref> obtained the three‐dimensional solution structure of the globular isomer of TxID by NMR, and this, generated using the program <sc>molmol</sc>, is shown in Fig. <xref rid="feb412697-fig-0001" ref-type="fig">1</xref>D.</p><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>UPLC, ESI‐MS and structure profile of TxID. (A) Schematic representation of globular (native), ribbon and bead isomer disulfide connectivities of TxID. Asterisks represent amidated C terminus. (B) Overlay of UPLC traces for globular isomer (green), ribbon isomer (red) and bead isomer (black). (C) ESI‐MS data for globular isomer. (D) NMR analysis showing the 3D structure of TxID. Inten, Intensity.</p></caption><graphic id="nlm-graphic-3" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g001.jpg" /></fig></sec><sec id="feb412697-sec-0004"><title>Validation</title><p>This result is a verification of the ultra‐performance liquid chromatography (UPLC) quantification method. The linearity of an analytical procedure is its ability to obtain test results that are directly proportional to the concentration of the analyte in the sample. TxID showed linearity in the tested concentration range of 1–100 μg·mL<sup>−1</sup>. A very high correlation coefficient (<italic toggle="yes">r</italic>
+<sup><italic toggle="yes">2</italic></sup>) of 0.9999 was obtained. The equation of the line was <italic toggle="yes">y</italic> = 22808<italic toggle="yes">x </italic>− 66473. This equation was used to determine the amount of TxID present in a stable sample. For UPLC evaluation, the intraday and interday accuracies are shown in Table <xref rid="feb412697-tbl-0001" ref-type="table">1</xref>. The relative standard deviation (RSD) for intraday precision was found to be in the range of 0.58–1.20%, whereas the RSD for interday precision was in the range of 0.76–3.30%. Also, good recoveries were obtained at three concentrations.</p><table-wrap id="feb412697-tbl-0001" xml:lang="en" orientation="portrait" position="float"><label>Table 1</label><caption><p>Intraday and interday precision and accuracy (%) of standards at 5, 40, 80 μg·mL<sup>−1</sup> of TxID. Conc, concentration. RSD (%): SD/mean × 100.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="2" valign="top" colspan="1">Theoretical Conc (μg·mL<sup>−1</sup>)</th><th align="left" colspan="3" style="border-bottom:solid 1px #000000" valign="top" rowspan="1">Intraday (<italic toggle="yes">n</italic> = 3)</th><th align="left" colspan="3" style="border-bottom:solid 1px #000000" valign="top" rowspan="1">Interday (<italic toggle="yes">n</italic> = 5)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Mean Conc ± SD (μg·mL<sup>−1</sup>)</th><th align="left" valign="top" rowspan="1" colspan="1">RSD (%)</th><th align="left" valign="top" rowspan="1" colspan="1">Accuracy (%)</th><th align="left" valign="top" rowspan="1" colspan="1">Mean Conc ± SD (μg·mL<sup>−1</sup>)</th><th align="left" valign="top" rowspan="1" colspan="1">RSD (%)</th><th align="left" valign="top" rowspan="1" colspan="1">Accuracy (%)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">5</td><td align="char" char="±" rowspan="1" colspan="1">5.06 ± 0.06</td><td align="char" char="." rowspan="1" colspan="1">1.20</td><td align="char" char="±" rowspan="1" colspan="1">100.5 ± 0.010</td><td align="char" char="±" rowspan="1" colspan="1">4.98 ± 0.16</td><td align="char" char="." rowspan="1" colspan="1">3.30</td><td align="char" char="±" rowspan="1" colspan="1">99.60 ± 0.03</td></tr><tr><td align="left" rowspan="1" colspan="1">40</td><td align="char" char="±" rowspan="1" colspan="1">39.35 ± 0.23</td><td align="char" char="." rowspan="1" colspan="1">0.58</td><td align="char" char="±" rowspan="1" colspan="1">98.4 ± 0.006</td><td align="char" char="±" rowspan="1" colspan="1">40.72 ± 1.17</td><td align="char" char="." rowspan="1" colspan="1">2.80</td><td align="char" char="±" rowspan="1" colspan="1">101.80 ± 0.03</td></tr><tr><td align="left" rowspan="1" colspan="1">80</td><td align="char" char="±" rowspan="1" colspan="1">81.48 ± 0.60</td><td align="char" char="." rowspan="1" colspan="1">0.73</td><td align="char" char="±" rowspan="1" colspan="1">101.8 ± 0.007</td><td align="char" char="±" rowspan="1" colspan="1">79.96 ± 0.01</td><td align="char" char="." rowspan="1" colspan="1">0.76</td><td align="char" char="±" rowspan="1" colspan="1">99.90 ± 0.007</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap></sec><sec id="feb412697-sec-0005"><title>Stability and major degradation products</title><sec id="feb412697-sec-0006"><title>Influence of light and oxidation conditions</title><p>In both wrapped and unwrapped states, light had no significant effect on the stability of TxID in solid form under UV light. There were no degradation products formed from photolytic degradation (Fig. <xref rid="feb412697-fig-0002" ref-type="fig">2</xref>A).</p><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>UPLC chromatograms and mass spectra of TxID. (A) light condition. (B) Electrospray ionization mass spectrometry (ESI‐MS) of TxID. (C) 30% H<sub>2</sub>O<sub>2</sub> condition. (D) ESI‐MS data for degradation product I of TxID in 30% H<sub>2</sub>O<sub>2</sub>.</p></caption><graphic id="nlm-graphic-5" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g002.jpg" /></fig><p>The stability of TxID in 3%, 10% and 30% H<sub>2</sub>O<sub>2</sub> during 24 h is shown in Figs <xref rid="feb412697-fig-0003" ref-type="fig">3</xref> and <xref rid="feb412697-fig-0004" ref-type="fig">4</xref> and Table <xref rid="feb412697-tbl-0002" ref-type="table">2</xref>. The remaining amount of TxID decreased with increasing H<sub>2</sub>O<sub>2</sub> concentration and incubation time extension (Table <xref rid="feb412697-tbl-0002" ref-type="table">2</xref>, Fig. <xref rid="feb412697-fig-0003" ref-type="fig">3</xref>).</p><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>TxID stability in oxidative conditions of three different concentrations of H<sub>2</sub>O<sub>2</sub> (3%, 10%, 30%) at room temperature. Data points are means ± SEM of three experiments (<italic toggle="yes">n</italic> = 3). The error bars are not visible because they are smaller than the symbols.</p></caption><graphic id="nlm-graphic-7" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g003.jpg" /></fig><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p>Chromatograms showing the degradation behavior of TxID and unknown products at different times (red lines represent samples at time 0) under various stress conditions: (A) standard solution of TxID; (B) 100 M HCl; (C) 100 M NaOH; and (D) water.</p></caption><graphic id="nlm-graphic-9" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g004.jpg" /></fig><table-wrap id="feb412697-tbl-0002" xml:lang="en" orientation="portrait" position="float"><label>Table 2</label><caption><p>Effects of various stress conditions on stability of TxID.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Stress condition</th><th align="left" valign="top" rowspan="1" colspan="1">Time</th><th align="left" valign="top" rowspan="1" colspan="1">TxID remaining (%)</th><th align="char" char=" " valign="top" rowspan="1" colspan="1">Incubation temperature (°C)</th><th align="left" valign="top" rowspan="1" colspan="1">Product no.: retention time (min)</th></tr></thead><tbody><tr><td align="left" colspan="5" rowspan="1"> </td></tr><tr><td align="left" rowspan="1" colspan="1">Light: 4500 Lx</td><td align="left" rowspan="1" colspan="1">7 days</td><td align="left" rowspan="1" colspan="1">95</td><td align="left" rowspan="1" colspan="1">25</td><td align="left" rowspan="1" colspan="1">—</td></tr><tr><td align="left" colspan="5" rowspan="1">Oxidation</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">3%, v/v H<sub>2</sub>O<sub>2</sub>
+</td><td align="left" rowspan="3" colspan="1">24 h</td><td align="left" rowspan="1" colspan="1">85</td><td align="left" rowspan="3" colspan="1">25</td><td align="left" rowspan="3" colspan="1">I: 2.37</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">10%, v/v H<sub>2</sub>O<sub>2</sub>
+</td><td align="left" rowspan="1" colspan="1">58</td></tr><tr><td align="left" style="padding-left:10%" rowspan="1" colspan="1">30%, v/v H<sub>2</sub>O<sub>2</sub>
+</td><td align="left" rowspan="1" colspan="1">7</td></tr><tr><td align="left" rowspan="1" colspan="1">Acidic: 100 mM</td><td align="left" rowspan="1" colspan="1">8 h</td><td align="left" rowspan="1" colspan="1">36</td><td align="left" rowspan="1" colspan="1">80</td><td align="left" rowspan="1" colspan="1">I: 2.37; II: 3.10; III: 2.53</td></tr><tr><td align="left" rowspan="1" colspan="1">Alkaline: 100 mM</td><td align="left" rowspan="1" colspan="1">1 min</td><td align="left" rowspan="1" colspan="1">71</td><td align="left" rowspan="1" colspan="1">80</td><td align="left" rowspan="1" colspan="1">II:3.10; IV:2.86; V:2.75</td></tr><tr><td align="left" rowspan="1" colspan="1">Water</td><td align="left" rowspan="1" colspan="1">16 h</td><td align="left" rowspan="1" colspan="1">63</td><td align="left" rowspan="1" colspan="1">80</td><td align="left" rowspan="1" colspan="1">I: 2.37; II: 3.10; IV:2.86; V:2.75; VI: 3.02</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><p>There was only one degradation product (I) of TxID in the incubation in H<sub>2</sub>O<sub>2</sub> for 24 h, which was the peak with 2.37 min RT in Fig. <xref rid="feb412697-fig-0002" ref-type="fig">2</xref>C. It showed the precursor (<italic toggle="yes">m/z</italic> 746.09 (M+H)<sup>+</sup>) and fragment ions (<italic toggle="yes">m/z</italic> 754.09) with observed molecular mass of 1506.18 Da (Fig. <xref rid="feb412697-fig-0002" ref-type="fig">2</xref>D), which had a mass shift of 16 Da compared with native TxID with molecular mass of 1490.18 Da (Fig. <xref rid="feb412697-fig-0002" ref-type="fig">2</xref>B). The addition of oxygen to TxID when it was incubated in H<sub>2</sub>O<sub>2</sub> was clearly indicated. TxID degraded in the presence of oxygen owing to the methionine (Met) in its sequence. The Met of TxID was oxidized in H<sub>2</sub>O<sub>2</sub>. The side chain group of Met has a sulfur atom, which is susceptible to electron transfer oxidation to give sulfoxide <xref rid="feb412697-bib-0023" ref-type="ref">23</xref>. When Met was oxidized to form methionine sulfoxide in TxID, the inhibition on α3β4 nAChR decreased 13‐fold in potency compared to native TxID <xref rid="feb412697-bib-0024" ref-type="ref">24</xref>. Some researchers have suggested that adding antioxidants to react with oxidants could prevent degradation <xref rid="feb412697-bib-0025" ref-type="ref">25</xref>.</p></sec><sec id="feb412697-sec-0007"><title>Influence of acidic, alkaline and neutral conditions</title><p>The chromatogram of TxID standard solution showed a peak with RT of 3.19 min (Fig. <xref rid="feb412697-fig-0004" ref-type="fig">4</xref>A). Under strong acidic conditions, TxID was degraded to three major products, i.e. I, II and III (Table <xref rid="feb412697-tbl-0002" ref-type="table">2</xref>, Fig. <xref rid="feb412697-fig-0004" ref-type="fig">4</xref>B). A significant amount of degradation product II was observed with a molecular mass of 1508.4 Da, which was 18 Da more than that of the native TxID (Fig. <xref rid="feb412697-fig-0005" ref-type="fig">5</xref>). We hypothesized that one of the amide bonds in TxID might have undergone hydrolytic cleavage in which the carbonyl group plus a hydroxide ion had become a carboxyl group and the amino group plus a hydrogen ion had become an amino group, while disulfide bonds remained intact.</p><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0005" orientation="portrait" position="float"><label>Figure 5</label><caption><p>ESI‐MS data for degradation product II of TxID in 100 m<sc>m</sc> HCl and NaOH. Inten, Intensity.</p></caption><graphic id="nlm-graphic-11" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g005.jpg" /></fig><p>TxID degraded much more rapidly in the alkaline solution than in acidic conditions. In 100 m<sc>m</sc> NaOH solution, TxID was rapidly degraded during sample preparation. The main degradation products were II, IV and V, in which product II had the same RT as that in acidic conditions (Table <xref rid="feb412697-tbl-0002" ref-type="table">2</xref>, Figs <xref rid="feb412697-fig-0004" ref-type="fig">4</xref>C and Fig. <xref rid="feb412697-fig-0005" ref-type="fig">5</xref>).</p><p>Compared with acidic and alkaline conditions, degradation of TxID in water for 16 h occurred at a slower rate, forming five main products I, II, IV, V and VI (Fig. <xref rid="feb412697-fig-0004" ref-type="fig">4</xref>D). There were two products with the same RT and molecular mass observed both in water and in alkaline conditions (Table <xref rid="feb412697-tbl-0002" ref-type="table">2</xref>, Fig. <xref rid="feb412697-fig-0004" ref-type="fig">4</xref>D). Because the amount of degradation products III, IV, V and VI was very small, their molecular masses were not detected.</p></sec><sec id="feb412697-sec-0008"><title>Thiol stability</title><p>TxID was dissolved in reduced glutathione (GSH) solution to investigate the effect of external thiols on the scrambling of the TxID disulfide framework. Under this condition, the disulfide bond framework of the globular TxID isomer was scrambled immediately, as shown in Fig. <xref rid="feb412697-fig-0006" ref-type="fig">6</xref>A. The globular isomer underwent GSH‐assisted shuffling. About 50% of globular TxID remained after 4 h of incubation, and in addition, the ribbon and bead isomers were produced subsequently and increased to 40% and 10% of the total, respectively. The final content of the three isomers tended to balance (Fig. <xref rid="feb412697-fig-0006" ref-type="fig">6</xref>A).</p><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0006" orientation="portrait" position="float"><label>Figure 6</label><caption><p>Scrambling analysis of TxID's disulfide bonds. (A) In GSH solution. (B) In HSA solution. G, R and B represent globular, ribbon and bead isomers of TxID, respectively. Data points are means ± SEM of three experiments (<italic toggle="yes">n</italic> = 3). The error bars are not visible because they are smaller than the symbols.</p></caption><graphic id="nlm-graphic-13" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g006.jpg" /></fig><p>Albumin is the main component of plasma proteins, usually present at more than 50% <xref rid="feb412697-bib-0026" ref-type="ref">26</xref>. It can disrupt disulfide bonds significantly in peptides that contain them, such as AM‐336 and human atrial natriuretic peptide <xref rid="feb412697-bib-0027" ref-type="ref">27</xref>. Similarly, TxID was shown to undergo disulfide scrambling in human serum albumin (HSA) solution (Fig. <xref rid="feb412697-fig-0006" ref-type="fig">6</xref>B). After a 6 h incubation, the globular isomer remaining was 75% of the total, and the ribbon and bead isomers were 20% and 5%, respectively (Fig. <xref rid="feb412697-fig-0006" ref-type="fig">6</xref>B). Among all the conditions, the production of the bead isomer was the lowest. In a thiol‐containing environment, disulfide bonds are kinetically unstable <xref rid="feb412697-bib-0028" ref-type="ref">28</xref>. Therefore, the stability of disulfide bonds in α‐CTx can be evaluated using a thiol‐containing molecule, such as glutathione or serum albumin <xref rid="feb412697-bib-0027" ref-type="ref">27</xref>.</p></sec></sec><sec id="feb412697-sec-0009"><title>Degradation kinetics of TxID</title><sec id="feb412697-sec-0010"><title>Influence of pH</title><p>The high linearity (<italic toggle="yes">r </italic>&gt;<italic toggle="yes"> </italic>0.99) of the change in concentration <italic toggle="yes">vs</italic> time, and the degradation of TxID followed first‐order kinetics within the pH range of 2.0–8.0 at 80 °C (Fig. <xref rid="feb412697-fig-0007" ref-type="fig">7</xref>). Based on the V‐shaped pH–rate curve, the natural logarithm of <italic toggle="yes">K</italic>
+<sub>obs</sub> was plotted against pH in Fig. <xref rid="feb412697-fig-0008" ref-type="fig">8</xref>. It can be seen from Fig. <xref rid="feb412697-fig-0008" ref-type="fig">8</xref>A,B that the trends of the V‐shaped pH–rate profiles at the two temperatures (80 and 25 °C) are similar, which indicated that TxID was stable at pH 3.0 in potassium phosphate buffer. The results showed that the catalytic hydrolysis rate was much faster in alkaline than in acidic condition. At pH 3.0, the reaction rate was roughly 14 times slower than that at pH 2.0, indicating that TxID is more stable than at pH 2.0. It showed a stability 280 times higher than at pH 8.0. In other words, TxID is relatively more stable in acidic conditions than in alkaline conditions.</p><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0007" orientation="portrait" position="float"><label>Figure 7</label><caption><p>First‐order plots showing degradation of TxID at 80 °C in pH 2, 3, 4, 5, 6, 7 and 8 buffers. Data points are means ± SEM of three experiments (<italic toggle="yes">n</italic> = 3). The error bars are not visible because they are smaller than the symbols.</p></caption><graphic id="nlm-graphic-15" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g007.jpg" /></fig><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0008" orientation="portrait" position="float"><label>Figure 8</label><caption><p>The pH–rate (<italic toggle="yes">K</italic>
+<sub>obs</sub>) profiles of TxID degradation. (A) Reaction at 80 °C. (B) Reaction at 25 °C (room temperature). Data points are means ± SEM of three experiments (<italic toggle="yes">n</italic> = 3). The error bars are not visible because they are smaller than the symbols.</p></caption><graphic id="nlm-graphic-17" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g008.jpg" /></fig><p>The catalytic rate constants of H<sup>+</sup> and OH<sup>−</sup> ions (<italic toggle="yes">K</italic>
+<sub>H</sub> and <italic toggle="yes">K</italic>
+<sub>OH</sub>) of TxID in aqueous solutions were 5.1 and 39 000, respectively (Table <xref rid="feb412697-tbl-0003" ref-type="table">3</xref>). <italic toggle="yes">K</italic>
+<sub>OH</sub> was 7781 times higher than <italic toggle="yes">K</italic>
+<sub>H</sub>. This indicated that hydrolysis of TxID by OH<sup>−</sup> was much more complete than that by H<sup>+</sup>. Since TxID has different degradation rates under the three hydrolysis conditions, different degradation products were observed in Fig. <xref rid="feb412697-fig-0004" ref-type="fig">4</xref>.</p><table-wrap id="feb412697-tbl-0003" xml:lang="en" orientation="portrait" position="float"><label>Table 3</label><caption><p>Catalytic rate constants and degradation rate constants of TxID.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" colspan="2" valign="top" rowspan="1">Catalytic rate constants (1/Mh)</th><th align="left" colspan="4" valign="top" rowspan="1">Degradation rate constant at four Temperatures (1/Mh)</th><th align="left" colspan="3" valign="top" rowspan="1">Degradation rate constant at three ionic strengths (1/Mh)</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">K</italic>
+<sub>H</sub>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">K</italic>
+<sub>OH</sub>
+</th><th align="char" char=" " valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">K</italic>
+<sub>obs</sub> (50 °C)</th><th align="char" char=" " valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">K</italic>
+<sub>obs</sub> (60 °C)</th><th align="char" char=" " valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">K</italic>
+<sub>obs</sub> (70 °C)</th><th align="char" char=" " valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">K</italic>
+<sub>obs</sub> (80 °C)</th><th align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">K</italic>
+<sub>obs</sub> (0.3 <sc>m</sc>)</th><th align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">K</italic>
+<sub>obs</sub> (0.5 <sc>m</sc>)</th><th align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">K</italic>
+<sub>obs</sub> (0.7 <sc>m</sc>)</th></tr></thead><tbody><tr><td align="char" char="." rowspan="1" colspan="1">5.01</td><td align="char" char="×" rowspan="1" colspan="1">3.90 × 10<sup>4</sup>
+</td><td align="char" char=" " rowspan="1" colspan="1">1.01 × 10<sup>−3</sup>
+</td><td align="char" char=" " rowspan="1" colspan="1">2.42 × 10<sup>−3</sup>
+</td><td align="char" char=" " rowspan="1" colspan="1">5.54 × 10<sup>−3</sup>
+</td><td align="char" char=" " rowspan="1" colspan="1">2.02 × 10<sup>−2</sup>
+</td><td align="char" char=" " rowspan="1" colspan="1">5.06 × 10<sup>−2</sup>
+</td><td align="char" char=" " rowspan="1" colspan="1">5.07 × 10<sup>−2</sup>
+</td><td align="char" char=" " rowspan="1" colspan="1">5.07 × 10<sup>−2</sup>
+</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap></sec><sec id="feb412697-sec-0011"><title>Influence of temperature</title><p>The most stable pH value was 3.0’. Therefore, TxID stability was evaluated at four temperatures (50, 60, 70 and 80 °C) with pH 3.0 buffer. It was clear that when the temperature increased by 10 °C, the degradation rate increased by at least two‐fold (Table <xref rid="feb412697-tbl-0003" ref-type="table">3</xref>). An Arrhenius plot was constructed with high linearity (<italic toggle="yes">r</italic> &gt; 0.99, Fig. <xref rid="feb412697-fig-0009" ref-type="fig">9</xref>). The degradation rate increased with temperature. High temperature accelerated the reaction. The <italic toggle="yes">E</italic>
+<sub>a</sub> value can provide a theoretical basis for predicting the half‐life period (<italic toggle="yes">t</italic>
+<sub>0.5</sub>) and validity period (<italic toggle="yes">t</italic>
+<sub>0.9</sub>) of TxID solution at 25 °C, which were 707 and 107 days, respectively (Table <xref rid="feb412697-tbl-0004" ref-type="table">4</xref>).</p><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0009" orientation="portrait" position="float"><label>Figure 9</label><caption><p>Arrhenius plot for the degradation rate constant of TxID in aqueous solution. Data points are shown as means ± SEM of three experiments (<italic toggle="yes">n</italic> = 3). The error bars are not visible because they are smaller than the symbols.</p></caption><graphic id="nlm-graphic-19" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g009.jpg" /></fig><table-wrap id="feb412697-tbl-0004" xml:lang="en" orientation="portrait" position="float"><label>Table 4</label><caption><p>Activation energy and shelf lives of TxID in aqueous buffer with pH 3.0.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">pH</th><th align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">A</italic> (1/h)<xref ref-type="fn" rid="feb412697-note-0001">a</xref>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">E</italic>
+<sub>a</sub> (kJ·mol<sup>−1</sup>)<xref ref-type="fn" rid="feb412697-note-0001">b</xref>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<ns2:math id="nlm-math-1" overflow="scroll"><ns2:msubsup><ns2:mi>t</ns2:mi><ns2:mrow><ns2:mn>0.9</ns2:mn></ns2:mrow><ns2:mrow><ns2:msup><ns2:mn>25</ns2:mn><ns2:mo>∘</ns2:mo></ns2:msup><ns2:mi mathvariant="normal">C</ns2:mi></ns2:mrow></ns2:msubsup></ns2:math>
+<xref ref-type="fn" rid="feb412697-note-0001">c</xref>
+</th><th align="left" valign="top" rowspan="1" colspan="1">
+<ns2:math id="nlm-math-2" overflow="scroll"><ns2:msubsup><ns2:mi>t</ns2:mi><ns2:mrow><ns2:mn>0.5</ns2:mn></ns2:mrow><ns2:mrow><ns2:msup><ns2:mn>25</ns2:mn><ns2:mo>∘</ns2:mo></ns2:msup><ns2:mi mathvariant="normal">C</ns2:mi></ns2:mrow></ns2:msubsup></ns2:math>
+<xref ref-type="fn" rid="feb412697-note-0001">d</xref>
+</th></tr></thead><tbody><tr><td align="char" char="." rowspan="1" colspan="1">3</td><td align="char" char="×" rowspan="1" colspan="1">1.22 × 10<sup>16</sup>
+</td><td align="char" char="." rowspan="1" colspan="1">117.086</td><td align="char" char="." rowspan="1" colspan="1">107</td><td align="char" char="." rowspan="1" colspan="1">707</td></tr></tbody></table><table-wrap-foot><fn id="feb412697-note-0001"><p>
+<sup>a</sup>Frequency factor. <sup>b</sup>Activation energy. <sup>c</sup>Validity period at 25 °C. <sup>d</sup>Half‐life period at 25 °C.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap></sec><sec id="feb412697-sec-0012"><title>Influence of ionic strength</title><p>The ionic strength had no significant effect on stability of TxID (Table <xref rid="feb412697-tbl-0003" ref-type="table">3</xref>). Previous research has shown that salt ions may have an effect on the electrostatic interactions of peptides <xref rid="feb412697-bib-0029" ref-type="ref">29</xref>. At low salt concentration, there was reduced attraction of heterogeneous charges and repulsion of the same charge within the peptide. TxID was stable in neutral NaCl solution. With increasing NaCl added, TxID stability was not affected by the charge–charge interactions.</p></sec></sec><sec id="feb412697-sec-0013"><title>Activities of degradation products of TxID on the α3β4 nAChR</title><p>To investigate whether the remaining TxID (TxID′) observed by the hydrolysis reaction exhibits the same inhibitory activity as the parent TxID, we purified the TxID after hydrolysis by HPLC to test with α3β4 nAChR. At the same time, we also tested the two most abundant impurity products, product I and product II, purified by HPLC. As shown in Table <xref rid="feb412697-tbl-0005" ref-type="table">5</xref> and Fig. <xref rid="feb412697-fig-0010" ref-type="fig">10</xref>E, both TxID′ and product II displayed similar inhibitory activities to native TxID. Though there was about 14‐fold decrease in the IC<sub>50</sub> value of product I relative to native TxID, the result was similar to that reported previously <xref rid="feb412697-bib-0024" ref-type="ref">24</xref>. Representative traces of these four peptides on α3β4 nAChR are shown in Fig. <xref rid="feb412697-fig-0010" ref-type="fig">10</xref>. Product I was only potent with 15% response at 100 n<sc>m</sc> (Fig. <xref rid="feb412697-fig-0010" ref-type="fig">10</xref>C) and the other three peptides blocked α3β4 nAChR with 24–29% response at 100 n<sc>m</sc> (Fig. <xref rid="feb412697-fig-0010" ref-type="fig">10</xref>A,B,D). These results indicated that the cleavage of the amide bond in TxID has no effect on the activity of the α3β4 nAChR subtype, but the oxidation of Met affects the binding activity of this subtype. Ren <italic toggle="yes">et al</italic>. <xref rid="feb412697-bib-0024" ref-type="ref">24</xref> used molecular dynamics simulations to show that the Met residue can establish a hydrophobic interaction with the residues in the binding pocket; when Met is oxidized, the hydrophobic interaction between the peptide and the receptor is weakened, resulting in decreased binding activity to α3β4 nAChR.</p><table-wrap id="feb412697-tbl-0005" xml:lang="en" orientation="portrait" position="float"><label>Table 5</label><caption><p>Effect of TxID and its degradation products on α3β4 nAChR expressed in <italic toggle="yes">Xenopus</italic> oocytes.</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Toxin</th><th align="left" valign="top" rowspan="1" colspan="1">IC<sub>50</sub> (n<sc>m</sc>)<xref ref-type="fn" rid="feb412697-note-0002">a</xref>
+</th><th align="left" valign="top" rowspan="1" colspan="1">Hill slope<xref ref-type="fn" rid="feb412697-note-0002">a</xref>
+</th><th align="left" valign="top" rowspan="1" colspan="1">Ratio<xref ref-type="fn" rid="feb412697-note-0002">b</xref>
+</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">TxID</td><td align="char" char=" " rowspan="1" colspan="1">35.9 (28.9–44.7)</td><td align="char" char=" " rowspan="1" colspan="1">1.17 (0.87–1.46)</td><td align="char" char="." rowspan="1" colspan="1">1</td></tr><tr><td align="left" rowspan="1" colspan="1">TxID′</td><td align="char" char=" " rowspan="1" colspan="1">38.7 (32.5–46.2)</td><td align="char" char=" " rowspan="1" colspan="1">1.29 (0.99–1.59)</td><td align="char" char="." rowspan="1" colspan="1">1.1</td></tr><tr><td align="left" rowspan="1" colspan="1">Product I</td><td align="char" char=" " rowspan="1" colspan="1">503.4 (412.9–613.7)</td><td align="char" char=" " rowspan="1" colspan="1">0.76 (0.65–0.86)</td><td align="char" char="." rowspan="1" colspan="1">14.0</td></tr><tr><td align="left" rowspan="1" colspan="1">Product II</td><td align="char" char=" " rowspan="1" colspan="1">39.8 (31.8–49.9)</td><td align="char" char=" " rowspan="1" colspan="1">1.03 (0.89–1.27)</td><td align="char" char="." rowspan="1" colspan="1">1.1</td></tr></tbody></table><table-wrap-foot><fn id="feb412697-note-0002"><p>
+<sup>a</sup>IC<sub>50</sub> values with 95% confidence interval. <sup>b</sup>Indicates the ratio of IC<sub>50</sub> values relative to TxID.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><fig fig-type="Figure" xml:lang="en" id="feb412697-fig-0010" orientation="portrait" position="float"><label>Figure 10</label><caption><p>Activity of TxID and it degradation products at α3β4 nAChR expressed in <italic toggle="yes">Xenopus</italic> oocytes. Oocytes were voltage‐clamped at −70 mV, and current responses were induced by 1 s 100 μ<sc>m</sc> ACh. (A) TxID at 100 n<sc>m</sc>. (B) TxID′ at 100 n<sc>m</sc>. (C) Product I at 100 n<sc>m</sc>. (D) Product II at 100 n<sc>m</sc>. (E) Concentration‐dependent response curves of α3β4 nAChR. Values are mean ± SEM from three to four separate oocytes.</p></caption><graphic id="nlm-graphic-21" position="float" orientation="portrait" ns1:href="FEB4-9-1561-g010.jpg" /></fig></sec></sec><sec id="feb412697-sec-0014"><title>Conclusions</title><p>In conclusion, this study was an analysis by UPLC based on ICH recommendations. The analytical method used to evaluate the stabilities of TxID under various conditions was precise and accurate. The results showed that (a) temperature, pH and an oxidative environment affected the stability of TxID significantly; (b) the TxID disulfide framework was influenced obviously by external thiols; (c) there was no impact of ionic strength and light; (d) based on mass spectrometry analysis, two main degradation products of TxID were identified: TxID′ and product II had similar activity to the native TxID, while activity of product I decrease 14‐fold with α3β4 nAChR; and (e) the degradation of TxID in the aqueous system followed first order kinetics. Assessing the impact of different factors on TxID stability would help to select the right conditions for peptide production, packaging and storage.</p></sec><sec sec-type="materials-and-methods" id="feb412697-sec-0015"><title>Materials and methods</title><sec id="feb412697-sec-0016"><title>Material</title><p>TxID linear peptide was synthesized by GL Biochem Co. Ltd (Shanghai, China). Water was from ELGA (Lane End, High Wycombe, UK). Trifluoroacetic acid (TFA) and acetonitrile (ACN) were HPLC grade, obtained from Tedia Company (Fairfield, OH, USA) and Thermo Fisher Scientific (Waltham, MA, USA), respectively. Diethyl ether, phenol, and triisopropylsilane were from Tedia Company Reduced glutathione was from Sigma (St. Louis, MO, USA) . Other reagents were analytical grade.</p></sec><sec id="feb412697-sec-0017"><title>Instrumentation and chromatographic conditions</title><p>A UPLC system along with Acquity™ UPLC BEH 300 C<sub>18</sub> column (1.7 μm, 2.1 × 50 mm) at 40 °C was used for analysis of TxID, and was equipped with a Waters Acquity UPLC photodiode array detector, a Waters Acquity UPLC class sample manager (set at 4 °C), and a Waters Acquity UPLC quaternary solvent manager (Milford, MA, USA). <sc>empower</sc> 3.0 software was developed by Waters for data acquisition (Milford, MA, USA). The linear gradient program was as follows: 0–3.5 min 10–40% buffer B. The wavelength was monitored at 214 nm, and the flow rate was at 0.5 mL·min<sup>−1</sup>. The injection volume was 10 μL. Buffer A was 0.65% TFA in water, and buffer B was 0.5% TFA in 90% ACN and 10% water, degassed through sonication before use.</p><p>A Waters XEVO TQD equipped with an electrospray ionization (ESI) source is a triple‐quadrupole tandem mass spectrometer detector.</p><p>The optimal MS parameters were cone voltage of 28 V, capillary voltage of 0.5 kV, and desolvation temperature of 600 °C. The desolvation flow rate was 800 L·h<sup>−1</sup> and the cone flow was 50 L·h<sup>−1</sup>. The collision voltages was 3 V.</p><p>
+<sc>masslynx</sc> software version 4.1 was developed by Waters for data acquisition and instrument control (Milford, MA, USA).</p></sec><sec id="feb412697-sec-0018"><title>Peptide synthesis and folding</title><p>All peptides were synthesized by solid‐phase methodology using Fomc (<italic toggle="yes">N</italic>‐(9‐fluorenyl) methoxycarbonyl) chemistry and standard side‐chain protection, except for cysteine residues, which were protected in pairs with either an <italic toggle="yes">S‐</italic>trityl group (S‐Trt) on CysI–III (globular), CysII–III (ribbon) and CysI–II (bead) or an <italic toggle="yes">S‐</italic>acetamidomethyl group (S‐Acm) on CysII–IV (globular), CysI–IV (ribbon) and CysIII–IV (bead). The three isomers of TxID were synthesized and purified as previously described <xref rid="feb412697-bib-0030" ref-type="ref">30</xref>. A Two‐step oxidation method was used to form two disulfides for each isomer of TxID. The first disulfide bond was performed in 20 m<sc>m</sc> potassium ferricyanide (K<sub>3</sub>[Fe(CN)<sub>6</sub>]) for 45 min at room temperature, and the monocyclic peptide was purified by reversed‐phase (RP)‐HPLC. The second disulfide bond was formed by removal of <italic toggle="yes">S</italic>‐Acm‐protected groups using iodine oxidation. The monocyclic peptide was dropped into an equal volume of iodine (10 m<sc>m</sc>) in water : TFA : ACN (73 : 3 : 24 by volume) and allowed to react for 5 min. The reaction was quenched by adding ascorbic acid, resulting in decolorization of the solution. Peptides was then purified by RP‐HPLC using a gradient of 10–50% buffer B for 30 min. Buffer A was 0.1% TFA in water and buffer B was 0.09% TFA in 90% ACN. Absorbance was monitored at 214 nm. The final purified peptides were analyzed and confirmed by RP‐UPLC and ESI‐MS. The active globular isomer of TxID with two disulfide bonds of Cys I‐III and CysII‐IV connectivities was used for all the following experiments.</p></sec><sec id="feb412697-sec-0019"><title>Stock solutions of TxID</title><p>TxID was dissolved in distilled water to obtain a stock solution with concentration of 1 mg·mL<sup>−1</sup>. Different concentrations of working solutions were prepared from the experimental stock solutions.</p></sec><sec id="feb412697-sec-0020"><title>Validation method</title><p>The validation method was performed in accordance with the ICH guidelines <xref rid="feb412697-bib-0031" ref-type="ref">31</xref>. The stock solution was diluted to six levels (1, 5, 10, 25, 50 and 100 μg·mL<sup>−1</sup>) for establishing a standard curve. The intraday and interday precisions were measured with three different concentrations (5, 40, 80 μg·mL<sup>−1</sup>) of solution on the same day and three consecutive days, respectively. All solutions were performed in triplicate and analyzed by UPLC by injecting 10 μL. The accuracy was evaluated with the above three different concentrations.</p></sec><sec id="feb412697-sec-0021"><title>Stability studies</title><p>Stability studies can help to identify the possible degradation products that help in understanding the pathway of degradation. All reactions were performed with a final concentration of 100 μg·mL<sup>−1</sup> TxID, which was prepared by diluting stock solution with the appropriate experimental solutions. Forced degradation studies were conducted in accordance with the ICH Q1A (R2) guidelines <xref rid="feb412697-bib-0032" ref-type="ref">32</xref>, while drug and product light stability testing was in accordance with the ICH Q1B guidelines <xref rid="feb412697-bib-0033" ref-type="ref">33</xref>.</p><sec id="feb412697-sec-0022"><title>Influence of light</title><p>The degradation under light was performed by exposing the TxID powder in a photostability chamber with 4500 Lx for 1, 3, 5 and 7 days, respectively. The control samples were wrapped in light‐proof material to ensure that they remained in the dark in the same environment.</p></sec><sec id="feb412697-sec-0023"><title>Influence of oxidation conditions</title><p>TxID was dissolved in H<sub>2</sub>O<sub>2</sub> solution at three different concentrations of 3%, 10%, and 30% at room temperature. It was removed from the reaction mixture at 0, 1, 2, 4, 6, 8, 12 and 24 h sequentially for UPLC analysis.</p></sec><sec id="feb412697-sec-0024"><title>Influence of acidic, alkaline and neutral conditions</title><p>TxID solution was prepared in an acidic condition (0.1 <sc>m</sc> HCl), an alkaline condition (0.1 <sc>m</sc> NaOH) and a neutral condition (water) and bathed at room temperature (~25 °C) or 80 °C. Aliquots were taken at appropriate times and immediately cooled with ice. The samples were analyzed by UPLC after neutralization and dilution. They were taken out of the reaction mixture at 0, 1, 2, 4, 6, 8, 12 and 24 h sequentially.</p></sec><sec id="feb412697-sec-0025"><title>Thiol stability assay</title><p>Peptides were dissolved in a solution with 100 μL volume that contained 100 n<sc>m</sc> reduced glutathione (GSH) and HSA in 100 m<sc>m</sc> phosphate buffer plus 1 m<sc>m</sc> EDTA (pH 7.2). The samples were incubated at 37 °C. They were taken out of the reaction mixture at 0, 5 min, 1, 2, 4, 8 and 24 h sequentially and quenched immediately with 0.5% formic acid.</p></sec></sec><sec id="feb412697-sec-0026"><title>Degradation kinetics examination</title><sec id="feb412697-sec-0027"><title>Influence of pH</title><p>The degradation rate constant (<italic toggle="yes">K</italic>
+<sub>obs</sub>) was determined with different pH values (pH 2.0–8.0) in 0.1 <sc>m</sc> PBS. The ionic strength (0.3 <sc>m</sc>) and temperature (25 and 80 °C) were constant. A pH meter was used to measure solution pH at room temperature. The stock solution of TxID was quickly added in a preheated buffer solution (80 °C). An aliquot was removed immediately to analyze the starting concentration (<italic toggle="yes">C</italic>
+<sub>0</sub>). The slope of the natural logarithmic (ln) plot of the remaining TxID score <italic toggle="yes">vs</italic> time (<italic toggle="yes">t</italic>) was in accordance with the following equation:<disp-formula id="feb412697-disp-0001"><ns2:math id="nlm-math-3" overflow="scroll"><ns2:mrow><ns2:msub><ns2:mi>k</ns2:mi><ns2:mi mathvariant="normal">obs</ns2:mi></ns2:msub><ns2:mo>=</ns2:mo><ns2:mrow><ns2:mo stretchy="false">[</ns2:mo><ns2:mtext>ln</ns2:mtext><ns2:mrow><ns2:mo stretchy="false">(</ns2:mo><ns2:msub><ns2:mi>C</ns2:mi><ns2:mn>0</ns2:mn></ns2:msub><ns2:mo>-</ns2:mo><ns2:msub><ns2:mi>C</ns2:mi><ns2:mi>t</ns2:mi></ns2:msub><ns2:mo stretchy="false">)</ns2:mo></ns2:mrow><ns2:mo stretchy="false">]</ns2:mo></ns2:mrow><ns2:mo stretchy="false">/</ns2:mo><ns2:mi>t</ns2:mi></ns2:mrow></ns2:math></disp-formula>where the initial concentration of TxID is <italic toggle="yes">C</italic>
+<sub>0</sub>, and <italic toggle="yes">C</italic>
+<sub><italic toggle="yes">t</italic></sub> is the remaining concentration at <italic toggle="yes">t</italic> time.</p><p>Catalytic rate constants were calculated according to the equation:<disp-formula id="feb412697-disp-0002"><ns2:math id="nlm-math-4" overflow="scroll"><ns2:mrow><ns2:msub><ns2:mi>k</ns2:mi><ns2:mi mathvariant="normal">obs</ns2:mi></ns2:msub><ns2:mo>=</ns2:mo><ns2:msub><ns2:mi>K</ns2:mi><ns2:mn>0</ns2:mn></ns2:msub><ns2:mo>+</ns2:mo><ns2:msubsup><ns2:mi>K</ns2:mi><ns2:mrow><ns2:mi mathvariant="normal">H</ns2:mi></ns2:mrow><ns2:mo>+</ns2:mo></ns2:msubsup><ns2:mo>+</ns2:mo><ns2:mrow><ns2:mo stretchy="false">[</ns2:mo><ns2:msup><ns2:mtext>H</ns2:mtext><ns2:mo>+</ns2:mo></ns2:msup><ns2:mo stretchy="false">]</ns2:mo></ns2:mrow><ns2:mo>+</ns2:mo><ns2:msub><ns2:mi>K</ns2:mi><ns2:msup><ns2:mrow><ns2:mi mathvariant="normal">OH</ns2:mi></ns2:mrow><ns2:mo>-</ns2:mo></ns2:msup></ns2:msub><ns2:mrow><ns2:mo stretchy="false">[</ns2:mo><ns2:msup><ns2:mtext>OH</ns2:mtext><ns2:mo>-</ns2:mo></ns2:msup><ns2:mo stretchy="false">]</ns2:mo></ns2:mrow></ns2:mrow></ns2:math></disp-formula>where the catalytic rate constant of the water molecules involved in the reaction is <italic toggle="yes">K</italic>
+<sub>0</sub>, <ns2:math id="nlm-math-5" overflow="scroll"><ns2:msubsup><ns2:mi>K</ns2:mi><ns2:mrow><ns2:mi mathvariant="normal">H</ns2:mi></ns2:mrow><ns2:mo>+</ns2:mo></ns2:msubsup></ns2:math> and <ns2:math id="nlm-math-6" overflow="scroll"><ns2:msub><ns2:mi>K</ns2:mi><ns2:msup><ns2:mrow><ns2:mi mathvariant="normal">OH</ns2:mi></ns2:mrow><ns2:mo>-</ns2:mo></ns2:msup></ns2:msub></ns2:math> are the catalytic rate constants of H<sup>+</sup> and OH<sup>−</sup> ions, respectively.</p></sec><sec id="feb412697-sec-0028"><title>Influence of temperature</title><p>The degradation rate of TxID was studied at 50, 60, 70 and 80 °C, respectively. An Arrhenius plot was used to analyze the effect of temperature on the degradation rate of TxID:<disp-formula id="feb412697-disp-0003"><ns2:math id="nlm-math-7" overflow="scroll"><ns2:mrow><ns2:mtext>ln</ns2:mtext><ns2:msub><ns2:mi>k</ns2:mi><ns2:mi mathvariant="normal">obs</ns2:mi></ns2:msub><ns2:mo>=</ns2:mo><ns2:mtext>lnA</ns2:mtext><ns2:mo>-</ns2:mo><ns2:msub><ns2:mi>E</ns2:mi><ns2:mi mathvariant="normal">a</ns2:mi></ns2:msub><ns2:mo stretchy="false">/</ns2:mo><ns2:mrow><ns2:mo stretchy="false">(</ns2:mo><ns2:mtext>RT</ns2:mtext><ns2:mo stretchy="false">)</ns2:mo></ns2:mrow></ns2:mrow></ns2:math></disp-formula>where <italic toggle="yes">A</italic> is the frequency factor, <italic toggle="yes">E</italic>
+<sub>a</sub> is the activation energy (J·mol<sup>−1</sup>), <italic toggle="yes">R</italic> is the universal gas constant (8.314 J·K<sup>−1</sup>·mol<sup>−1</sup>) and <italic toggle="yes">T</italic> is the absolute temperature (K). The half‐life period of degradation (<italic toggle="yes">t</italic>
+<sub>0.5</sub>) was calculated according to the equation:<disp-formula id="feb412697-disp-0004"><ns2:math id="nlm-math-8" overflow="scroll"><ns2:mrow><ns2:msub><ns2:mi>t</ns2:mi><ns2:mrow><ns2:mn>0.5</ns2:mn></ns2:mrow></ns2:msub><ns2:mo>=</ns2:mo><ns2:mn>0.693</ns2:mn><ns2:mo stretchy="false">/</ns2:mo><ns2:msub><ns2:mi>k</ns2:mi><ns2:mi mathvariant="normal">obs</ns2:mi></ns2:msub></ns2:mrow></ns2:math></disp-formula>
+</p><p>The <italic toggle="yes">t</italic>
+<sub>0.9</sub> was used as follows Eq:<disp-formula id="feb412697-disp-0005"><ns2:math id="nlm-math-9" overflow="scroll"><ns2:mrow><ns2:msub><ns2:mi>t</ns2:mi><ns2:mrow><ns2:mn>0.9</ns2:mn></ns2:mrow></ns2:msub><ns2:mo>=</ns2:mo><ns2:mn>0.1054</ns2:mn><ns2:mo stretchy="false">/</ns2:mo><ns2:msub><ns2:mi>k</ns2:mi><ns2:mi mathvariant="normal">obs</ns2:mi></ns2:msub></ns2:mrow></ns2:math></disp-formula>
+</p></sec><sec id="feb412697-sec-0029"><title>Influence of ionic strength</title><p>Ionic strength solutions were adjusted to 0.3, 0.5 and 0.7 <sc>m</sc> with NaCl. To investigate the effect on TxID of different ionic strengths (μ) in distilled water at 80 °C, ionic strength was calculated according to the equation:<disp-formula id="feb412697-disp-0006"><ns2:math id="nlm-math-10" overflow="scroll"><ns2:mrow><ns2:mi mathvariant="normal">μ</ns2:mi><ns2:mo>=</ns2:mo><ns2:mo stretchy="false">[</ns2:mo><ns2:mi mathvariant="normal">∑</ns2:mi><ns2:mrow><ns2:mo stretchy="false">(</ns2:mo><ns2:msub><ns2:mi>m</ns2:mi><ns2:mi>n</ns2:mi></ns2:msub><ns2:mo>×</ns2:mo><ns2:msubsup><ns2:mi>z</ns2:mi><ns2:mi>n</ns2:mi><ns2:mn>2</ns2:mn></ns2:msubsup><ns2:mo stretchy="false">)</ns2:mo></ns2:mrow><ns2:mo stretchy="false">]</ns2:mo><ns2:mo stretchy="false">/</ns2:mo><ns2:mn>2</ns2:mn></ns2:mrow></ns2:math></disp-formula>where <italic toggle="yes">m</italic> represents the molar concentration of ion, <italic toggle="yes">z</italic> is the charge of ion, and <italic toggle="yes">n</italic> is the kind of ion.</p><p>The modified Debye–Huckel equation was used to evaluate the effect of μ on the degradation rate on TxID:<disp-formula id="feb412697-disp-0007"><ns2:math id="nlm-math-11" overflow="scroll"><ns2:mrow><ns2:mtext>log</ns2:mtext><ns2:msub><ns2:mi>k</ns2:mi><ns2:mi mathvariant="normal">obs</ns2:mi></ns2:msub><ns2:mo>=</ns2:mo><ns2:mtext>log</ns2:mtext><ns2:msub><ns2:mi>k</ns2:mi><ns2:mn>0</ns2:mn></ns2:msub><ns2:mo>+</ns2:mo><ns2:mi mathvariant="normal">α</ns2:mi><ns2:msub><ns2:mi>Z</ns2:mi><ns2:mi mathvariant="normal">A</ns2:mi></ns2:msub><ns2:msub><ns2:mi>Z</ns2:mi><ns2:mi mathvariant="normal">B</ns2:mi></ns2:msub><ns2:mfrac><ns2:mrow><ns2:mi>√</ns2:mi><ns2:mi mathvariant="normal">μ</ns2:mi></ns2:mrow><ns2:mrow><ns2:mn>1</ns2:mn><ns2:mo>+</ns2:mo><ns2:mi>√</ns2:mi><ns2:mi mathvariant="normal">μ</ns2:mi></ns2:mrow></ns2:mfrac></ns2:mrow></ns2:math></disp-formula>where <italic toggle="yes">k</italic>
+<sub>obs</sub> is the observed rate constant, <italic toggle="yes">k</italic>
+<sub>0</sub> is the rate constant at zero ionic strength, α is a constant for the solvent at a given temperature (α = 1.026 at 30 °C), and <italic toggle="yes">Z</italic>
+<sub>A</sub> and <italic toggle="yes">Z</italic>
+<sub>B</sub> are the charges on reactants A and B, respectively.</p></sec></sec><sec id="feb412697-sec-0030"><title>Electrospray ionization mass spectrometry</title><p>The degradation products of TxID were analyzed using the UPLC and UPLC‐MS/MS. The chromatographic conditions for UPLC‐MS/MS study were the same as those for the UPLC method. The UPLC‐MS/MS study was carried out using ESI mode.</p></sec><sec id="feb412697-sec-0031"><title>Electrophysiology</title><p>Capped cRNA for the α3 and β4 subunits was made using the mMessage mMachine SP6 transcription kit <italic toggle="yes">in vitro</italic> (Thermo Fisher Scientific, Ambion, Austin, TX, USA). Then the cRNA was purified by using MEGAclear™ kit. Each <italic toggle="yes">Xenopus</italic> oocyte was injected with at least 20 ng of cRNA and incubated with ND96 buffer (96 m<sc>m</sc> NaCl, 5 m<sc>m</sc> HEPES, 2.0 m<sc>m</sc> KCl, 1.8 m<sc>m</sc> CaCl<sub>2</sub> and 1.0 m<sc>m</sc> MgCl<sub>2</sub>, pH 7.0–7.5) and incubated at 17 °C. Two‐electrode voltage clamp recordings were performed in oocytes 2–4 days after cRNA injection at a holding potential of −70 mV. Pipets were pulled from borosilicate glass and filled with 3 <sc>m</sc> KCl. Membrane currents were recorded using an Axoclamp 900A amplifier (Molecular Devices Corp., Sunnyvale, CA, USA). The oocytes were gravity‐perfused in a recording chamber (50 μL) with ND96 containing 1 <sc>m</sc> atropine and 0.1 mg·mL<sup>−1</sup> BSA at a rate of 2 mL·min<sup>−1</sup>. A 100 μ<sc>m</sc> ACh pulse was applied for 1 s at 5 min intervals. All recordings were done at room temperature. To obtain estimates of potency, concentration–response curves were fitted to the data by the equation: response (%) = 100/[1 + ([toxin]/IC<sub>50</sub>)<sup><italic toggle="yes">n</italic></sup>], using <sc>prism</sc> 6.0 (GraphPad Software, Inc., San Diego, CA, USA).</p></sec></sec><sec sec-type="COI-statement" id="feb412697-sec-0033"><title>Conflict of interest</title><p>The authors declare no conflict of interest.</p></sec><sec id="feb412697-sec-0034"><title>Author contributions</title><p>PX, YW, DZ and SL conceived and designed this study; PX performed the major experiments and wrote the manuscript; PX and YX acquired the data; PX, YX, YL and SY analyzed and interpreted the data; YW and SL participated in critically discussing and revising the manuscript.</p></sec></body><back><ack id="feb412697-sec-0032"><title>Acknowledgements</title><p>This work was supported in part by National Natural Science Foundation of China (No. 81872794, No. 81660585), the Major Science and Technology Project of Hainan Province (grant No. ZDKJ2016002), and Changjiang Scholars and Innovative Research Team in University Grant (IRT_15R15).</p></ack><ref-list content-type="cited-references" id="feb412697-bibl-0001"><title>References</title><ref id="feb412697-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="feb412697-cit-0001">
+<string-name name-style="western">
+<surname>Zoli</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pistillo</surname>
+<given-names>F</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Gotti</surname>
+<given-names>C</given-names>
+</string-name> (<year>2015</year>) <article-title>Diversity of native nicotinic receptor subtypes in mammalian brain</article-title>. <source xml:lang="en">Neuropharmacology</source>
+<volume>96</volume>, <fpage>302</fpage>–<lpage>311</lpage>.<pub-id pub-id-type="pmid">25460185</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuropharm.2014.11.003</pub-id></mixed-citation></ref><ref id="feb412697-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="feb412697-cit-0002">
+<string-name name-style="western">
+<surname>Gotti</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moretti</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bohr</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ziabreva</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vailati</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Longhi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riganti</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaimarri</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKeith</surname>
+<given-names>IG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perry</surname>
+<given-names>RH</given-names>
+</string-name>
+<italic toggle="yes">et al</italic> (<year>2006</year>) <article-title>Selective nicotinic acetylcholine receptor subunit deficits identified in Alzheimer's disease, Parkinson's disease and dementia with Lewy bodies by immunoprecipitation</article-title>. <source xml:lang="en">Neurobiol Dis</source>
+<volume>23</volume>, <fpage>481</fpage>–<lpage>489</lpage>.<pub-id pub-id-type="pmid">16759874</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.nbd.2006.04.005</pub-id></mixed-citation></ref><ref id="feb412697-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="feb412697-cit-0003">
+<string-name name-style="western">
+<surname>Becchetti</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aracri</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meneghini</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brusco</surname>
+<given-names>S</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Amadeo</surname>
+<given-names>A</given-names>
+</string-name> (<year>2015</year>) <article-title>The role of nicotinic acetylcholine receptors in autosomal dominant nocturnal frontal lobe epilepsy</article-title>. <source xml:lang="en">Front Physiol</source>
+<volume>6</volume>, <fpage>22</fpage>–<lpage>34</lpage>.<pub-id pub-id-type="pmid">25717303</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphys.2015.00022</pub-id><pub-id pub-id-type="pmcid">PMC4324070</pub-id></mixed-citation></ref><ref id="feb412697-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="feb412697-cit-0004">
+<string-name name-style="western">
+<surname>Beinat</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Banister</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herrera</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Law</surname>
+<given-names>V</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Kassiou</surname>
+<given-names>M</given-names>
+</string-name> (<year>2015</year>) <article-title>The therapeutic potential of alpha7 nicotinic acetylcholine receptor (alpha7 nAChR) agonists for the treatment of the cognitive deficits associated with schizophrenia</article-title>. <source xml:lang="en">CNS Drugs</source>
+<volume>29</volume>, <fpage>529</fpage>–<lpage>542</lpage>.<pub-id pub-id-type="pmid">26242477</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40263-015-0260-0</pub-id></mixed-citation></ref><ref id="feb412697-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="feb412697-cit-0005">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>YC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>CS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tu</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>YJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>LC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>YJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wei</surname>
+<given-names>PL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>HW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>CH</given-names>
+</string-name>
+<italic toggle="yes">et al</italic> (<year>2011</year>) <article-title>Crosstalk between nicotine and estrogen‐induced estrogen receptor activation induces alpha9‐nicotinic acetylcholine receptor expression in human breast cancer cells</article-title>. <source xml:lang="en">Breast Cancer Res Tr</source>
+<volume>129</volume>, <fpage>331</fpage>–<lpage>345</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10549-010-1209-0</pub-id><pub-id pub-id-type="pmid">20953833</pub-id></mixed-citation></ref><ref id="feb412697-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="feb412697-cit-0006">
+<string-name name-style="western">
+<surname>Chernyavsky</surname>
+<given-names>AI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shchepotin</surname>
+<given-names>IB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galitovkiy</surname>
+<given-names>V</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Grando</surname>
+<given-names>SA</given-names>
+</string-name> (<year>2015</year>) <article-title>Mechanisms of tumor‐promoting activities of nicotine in lung cancer: synergistic effects of cell membrane and mitochondrial nicotinic acetylcholine receptors</article-title>. <source xml:lang="en">BMC Cancer</source>
+<volume>15</volume>, <fpage>152</fpage>–<lpage>164</lpage>.<pub-id pub-id-type="pmid">25885699</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12885-015-1158-4</pub-id><pub-id pub-id-type="pmcid">PMC4369089</pub-id></mixed-citation></ref><ref id="feb412697-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="feb412697-cit-0007">
+<string-name name-style="western">
+<surname>Hurst</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rollema</surname>
+<given-names>H</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Bertrand</surname>
+<given-names>D</given-names>
+</string-name> (<year>2013</year>) <article-title>Nicotinic acetylcholine receptors: from basic science to therapeutics</article-title>. <source xml:lang="en">Pharmacol Therapeut</source>
+<volume>137</volume>, <fpage>22</fpage>–<lpage>54</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pharmthera.2012.08.012</pub-id><pub-id pub-id-type="pmid">22925690</pub-id></mixed-citation></ref><ref id="feb412697-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="feb412697-cit-0008">
+<string-name name-style="western">
+<surname>Elgoyhen</surname>
+<given-names>AB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vetter</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katz</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rothlin</surname>
+<given-names>CV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heinemann</surname>
+<given-names>SF</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Boulter</surname>
+<given-names>J</given-names>
+</string-name> (<year>2001</year>) <article-title>alpha10: a determinant of nicotinic cholinergic receptor function in mammalian vestibular and cochlear mechanosensory hair cells</article-title>. <source xml:lang="en">Proc Natl Acad Sci USA</source>
+<volume>98</volume>, <fpage>3501</fpage>–<lpage>3506</lpage>.<pub-id pub-id-type="pmid">11248107</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.051622798</pub-id><pub-id pub-id-type="pmcid">PMC30682</pub-id></mixed-citation></ref><ref id="feb412697-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="feb412697-cit-0009">
+<string-name name-style="western">
+<surname>McGehee</surname>
+<given-names>DS</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Role</surname>
+<given-names>LW</given-names>
+</string-name> (<year>1995</year>) <article-title>Physiological diversity of nicotinic acetylcholine receptors expressed by vertebrate neurons</article-title>. <source xml:lang="en">Annu Rev Physiol</source>
+<volume>57</volume>, <fpage>521</fpage>–<lpage>546</lpage>.<pub-id pub-id-type="pmid">7778876</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev.ph.57.030195.002513</pub-id></mixed-citation></ref><ref id="feb412697-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="feb412697-cit-0010">
+<string-name name-style="western">
+<surname>Berrettini</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tozzi</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Song</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Francks</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chilcoat</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waterworth</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muglia</surname>
+<given-names>P</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Mooser</surname>
+<given-names>V</given-names>
+</string-name> (<year>2008</year>) <article-title>Alpha‐5/alpha‐3 nicotinic receptor subunit alleles increase risk for heavy smoking</article-title>. <source xml:lang="en">Mol Psychiatry</source>
+<volume>13</volume>, <fpage>368</fpage>–<lpage>373</lpage>.<pub-id pub-id-type="pmid">18227835</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/sj.mp.4002154</pub-id><pub-id pub-id-type="pmcid">PMC2507863</pub-id></mixed-citation></ref><ref id="feb412697-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="feb412697-cit-0011">
+<string-name name-style="western">
+<surname>Napier</surname>
+<given-names>IA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klimis</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rycroft</surname>
+<given-names>BK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jin</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alewood</surname>
+<given-names>PF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Motin</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adams</surname>
+<given-names>DJ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Christie</surname>
+<given-names>MJ</given-names>
+</string-name> (<year>2012</year>) <article-title>Intrathecal alpha‐conotoxins Vc1.1, AuIB and MII acting on distinct nicotinic receptor subtypes reverse signs of neuropathic pain</article-title>. <source xml:lang="en">Neuropharmacology</source>
+<volume>62</volume>, <fpage>2202</fpage>–<lpage>2207</lpage>.<pub-id pub-id-type="pmid">22306793</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuropharm.2012.01.016</pub-id></mixed-citation></ref><ref id="feb412697-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="feb412697-cit-0012">
+<string-name name-style="western">
+<surname>Improgo</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Soll</surname>
+<given-names>LG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tapper</surname>
+<given-names>AR</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Gardner</surname>
+<given-names>PD</given-names>
+</string-name> (<year>2013</year>) <article-title>Nicotinic acetylcholine receptors mediate lung cancer growth</article-title>. <source xml:lang="en">Front Physiol</source>
+<volume>4</volume>, <fpage>251</fpage>–<lpage>257</lpage>.<pub-id pub-id-type="pmid">24062692</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphys.2013.00251</pub-id><pub-id pub-id-type="pmcid">PMC3774984</pub-id></mixed-citation></ref><ref id="feb412697-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="feb412697-cit-0013">
+<string-name name-style="western">
+<surname>Chatterjee</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steensland</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simms</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holgate</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coe</surname>
+<given-names>JW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hurst</surname>
+<given-names>RS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaffer</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lowe</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rollema</surname>
+<given-names>H</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Bartlett</surname>
+<given-names>SE</given-names>
+</string-name> (<year>2011</year>) <article-title>Partial agonists of the alpha3beta4* neuronal nicotinic acetylcholine receptor reduce ethanol consumption and seeking in rats</article-title>. <source xml:lang="en">Neuropsychopharmacol</source>
+<volume>36</volume>, <fpage>603</fpage>–<lpage>615</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/npp.2010.191</pub-id><pub-id pub-id-type="pmcid">PMC3055681</pub-id><pub-id pub-id-type="pmid">21048701</pub-id></mixed-citation></ref><ref id="feb412697-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="feb412697-cit-0014">
+<string-name name-style="western">
+<surname>Azam</surname>
+<given-names>L</given-names>
+</string-name> and <string-name name-style="western">
+<surname>McIntosh</surname>
+<given-names>JM</given-names>
+</string-name> (<year>2009</year>) <article-title>Alpha‐conotoxins as pharmacological probes of nicotinic acetylcholine receptors</article-title>. <source xml:lang="en">Acta Pharmacol Sin</source>
+<volume>30</volume>, <fpage>771</fpage>–<lpage>783</lpage>.<pub-id pub-id-type="pmid">19448650</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/aps.2009.47</pub-id><pub-id pub-id-type="pmcid">PMC2814007</pub-id></mixed-citation></ref><ref id="feb412697-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="feb412697-cit-0015">
+<string-name name-style="western">
+<surname>Lebbe</surname>
+<given-names>EK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peigneur</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wijesekara</surname>
+<given-names>I</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Tytgat</surname>
+<given-names>J</given-names>
+</string-name> (<year>2014</year>) <article-title>Conotoxins targeting nicotinic acetylcholine receptors: an overview</article-title>. <source xml:lang="en">Mar Drugs</source>
+<volume>12</volume>, <fpage>2970</fpage>–<lpage>3004</lpage>.<pub-id pub-id-type="pmid">24857959</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/md12052970</pub-id><pub-id pub-id-type="pmcid">PMC4052327</pub-id></mixed-citation></ref><ref id="feb412697-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="feb412697-cit-0016">
+<string-name name-style="western">
+<surname>Dutertre</surname>
+<given-names>S</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Lewis</surname>
+<given-names>RJ</given-names>
+</string-name> (<year>2006</year>) <article-title>Toxin insights into nicotinic acetylcholine receptors</article-title>. <source xml:lang="en">Biochem Pharmacol</source>
+<volume>72</volume>, <fpage>661</fpage>–<lpage>670</lpage>.<pub-id pub-id-type="pmid">16716265</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bcp.2006.03.027</pub-id></mixed-citation></ref><ref id="feb412697-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="feb412697-cit-0017">
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xiang</surname>
+<given-names>S</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Li</surname>
+<given-names>M</given-names>
+</string-name> (<year>2016</year>) <article-title>Residues responsible for the selectivity of alpha‐conotoxins for Ac‐AChBP or nAChRs</article-title>. <source xml:lang="en">Mar Drugs</source>
+<volume>14</volume>, <fpage>173</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/md14100173</pub-id><pub-id pub-id-type="pmcid">PMC5082321</pub-id><pub-id pub-id-type="pmid">27727162</pub-id></mixed-citation></ref><ref id="feb412697-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="feb412697-cit-0018">
+<string-name name-style="western">
+<surname>Luo</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhangsun</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christensen</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harvey</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akcan</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Craik</surname>
+<given-names>DJ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>McIntosh</surname>
+<given-names>JM</given-names>
+</string-name> (<year>2013</year>) <article-title>Characterization of a novel alpha‐conotoxin TxID from Conus textile that potently blocks rat alpha3beta4 nicotinic acetylcholine receptors</article-title>. <source xml:lang="en">J Med Chem</source>
+<volume>56</volume>, <fpage>9655</fpage>–<lpage>9663</lpage>.<pub-id pub-id-type="pmid">24200193</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jm401254c</pub-id><pub-id pub-id-type="pmcid">PMC4033315</pub-id></mixed-citation></ref><ref id="feb412697-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="feb412697-cit-0019">
+<string-name name-style="western">
+<surname>Manning</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chou</surname>
+<given-names>DK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murphy</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Payne</surname>
+<given-names>RW</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Katayama</surname>
+<given-names>DS</given-names>
+</string-name> (<year>2010</year>) <article-title>Stability of protein pharmaceuticals: an update</article-title>. <source xml:lang="en">Pharmaceut Res</source>
+<volume>27</volume>, <fpage>544</fpage>–<lpage>575</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11095-009-0045-6</pub-id><pub-id pub-id-type="pmid">20143256</pub-id></mixed-citation></ref><ref id="feb412697-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="feb412697-cit-0020">
+<string-name name-style="western">
+<surname>Blessy</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patel</surname>
+<given-names>RD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prajapati</surname>
+<given-names>PN</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Agrawal</surname>
+<given-names>YK</given-names>
+</string-name> (<year>2014</year>) <article-title>Development of forced degradation and stability indicating studies of drugs—A review</article-title>. <source xml:lang="en">J Pharma Analy</source>
+<volume>4</volume>, <fpage>159</fpage>–<lpage>165</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jpha.2013.09.003</pub-id><pub-id pub-id-type="pmcid">PMC5761119</pub-id><pub-id pub-id-type="pmid">29403878</pub-id></mixed-citation></ref><ref id="feb412697-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="feb412697-cit-0021">
+<string-name name-style="western">
+<surname>Maggio</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vignaduzzo</surname>
+<given-names>SE</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Kaufman</surname>
+<given-names>TS</given-names>
+</string-name> (<year>2013</year>) <article-title>Practical and regulatory considerations for stability‐indicating methods for the assay of bulk drugs and drug formulations</article-title>. <source xml:lang="en">Trac‐Trends Analyt Chem</source>
+<volume>49</volume>, <fpage>57</fpage>–<lpage>70</lpage>.</mixed-citation></ref><ref id="feb412697-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="feb412697-cit-0022">
+<string-name name-style="western">
+<surname>Bakshi</surname>
+<given-names>M</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>S</given-names>
+</string-name> (<year>2002</year>) <article-title>Development of validated stability‐indicating assay methods—critical review</article-title>. <source xml:lang="en">J Pharma Biomed Analysis</source>
+<volume>28</volume>, <fpage>1011</fpage>–<lpage>1040</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0731-7085(02)00047-x</pub-id><pub-id pub-id-type="pmid">12049968</pub-id></mixed-citation></ref><ref id="feb412697-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="feb412697-cit-0023">
+<string-name name-style="western">
+<surname>Gupta</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rajkumar</surname>
+<given-names>Yadav V</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Rawat</surname>
+<given-names>S</given-names>
+</string-name> (<year>2011</year>) <article-title>Method development and alkali degradation study of doxofylline by RP‐HPLC and LC‐MS/MS</article-title>. <source xml:lang="en">Drug Invent Today</source>
+<volume>33</volume>, <fpage>1248</fpage>–<lpage>1250</lpage>.</mixed-citation></ref><ref id="feb412697-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="feb412697-cit-0024">
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ning</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhangsun</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Y</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Luo</surname>
+<given-names>S</given-names>
+</string-name> (<year>2018</year>) <article-title>Effect of methionine oxidation and substitution of alpha‐conotoxin TxID on alpha3beta4 nicotinic acetylcholine receptor</article-title>. <source xml:lang="en">Mar Drugs</source>
+<volume>16, pii</volume>, <fpage>E125</fpage>.<pub-id pub-id-type="pmid">29925760</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/md16060215</pub-id><pub-id pub-id-type="pmcid">PMC6025358</pub-id></mixed-citation></ref><ref id="feb412697-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="feb412697-cit-0025">
+<string-name name-style="western">
+<surname>Sajeesh</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arunachalam</surname>
+<given-names>K</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Parimelazhagan</surname>
+<given-names>T</given-names>
+</string-name> (<year>2011</year>) <article-title>Antioxidant and antipyretic studies on Pothos scandens L</article-title>. <source xml:lang="en">Asian Pac J Trop Med</source>
+<volume>4</volume>, <fpage>889</fpage>–<lpage>899</lpage>.<pub-id pub-id-type="pmid">22078952</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1995-7645(11)60214-9</pub-id></mixed-citation></ref><ref id="feb412697-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="feb412697-cit-0026">
+<string-name name-style="western">
+<surname>Quinlan</surname>
+<given-names>GJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>
+<given-names>GS</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Evans</surname>
+<given-names>TW</given-names>
+</string-name> (<year>2005</year>) <article-title>Albumin: biological properties and therapeutic potential</article-title>. <source xml:lang="en">Hepatology</source>
+<volume>41</volume>, <fpage>1211</fpage>–<lpage>1219</lpage>.<pub-id pub-id-type="pmid">15915465</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hep.20720</pub-id></mixed-citation></ref><ref id="feb412697-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="feb412697-cit-0027">
+<string-name name-style="western">
+<surname>Armishaw</surname>
+<given-names>CJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daly</surname>
+<given-names>NL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nevin</surname>
+<given-names>ST</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adams</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Craik</surname>
+<given-names>DJ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Alewood</surname>
+<given-names>PF</given-names>
+</string-name> (<year>2006</year>) <article-title>Alpha‐selenoconotoxins, a new class of potent alpha7 neuronal nicotinic receptor antagonists</article-title>. <source xml:lang="en">J Biol Chem</source>
+<volume>281</volume>, <fpage>14136</fpage>–<lpage>14143</lpage>.<pub-id pub-id-type="pmid">16500898</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M512419200</pub-id></mixed-citation></ref><ref id="feb412697-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="feb412697-cit-0028">
+<string-name name-style="western">
+<surname>Chandrasekhar</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moorthy</surname>
+<given-names>BS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xie</surname>
+<given-names>R</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Topp</surname>
+<given-names>EM</given-names>
+</string-name> (<year>2016</year>) <article-title>Thiol‐disulfide exchange in human growth hormone</article-title>. <source xml:lang="en">Pharm Res</source>
+<volume>33</volume>, <fpage>1370</fpage>–<lpage>1382</lpage>.<pub-id pub-id-type="pmid">26887678</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11095-016-1879-3</pub-id><pub-id pub-id-type="pmcid">PMC4854756</pub-id></mixed-citation></ref><ref id="feb412697-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="feb412697-cit-0029">
+<string-name name-style="western">
+<surname>Jeong</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jin</surname>
+<given-names>GW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jung</surname>
+<given-names>JH</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Park</surname>
+<given-names>JS</given-names>
+</string-name> (<year>2011</year>) <article-title>Effect of deoxycholate conjugation on stability of pDNA/polyamidoamine‐diethylentriamine (PAM‐DET) polyplex against ionic strength</article-title>. <source xml:lang="en">Int J Pharmaceut</source>
+<volume>420</volume>, <fpage>366</fpage>–<lpage>370</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijpharm.2011.08.048</pub-id><pub-id pub-id-type="pmid">21907775</pub-id></mixed-citation></ref><ref id="feb412697-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="feb412697-cit-0030">
+<string-name name-style="western">
+<surname>Luo</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhangsun</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIntyre</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christensen</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akcan</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Craik</surname>
+<given-names>DJ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>McIntosh</surname>
+<given-names>JM</given-names>
+</string-name> (<year>2013</year>) <article-title>Characterization of a novel alpha‐conotoxin from conus textile that selectively targets alpha6/alpha3beta2beta3 nicotinic acetylcholine receptors</article-title>. <source xml:lang="en">J Biol Chem</source>
+<volume>288</volume>, <fpage>894</fpage>–<lpage>902</lpage>.<pub-id pub-id-type="pmid">23184959</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M112.427898</pub-id><pub-id pub-id-type="pmcid">PMC3543038</pub-id></mixed-citation></ref><ref id="feb412697-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="feb412697-cit-0031">
+<string-name name-style="western">
+<surname>Walfish</surname>
+<given-names>S</given-names>
+</string-name> (<year>2006</year>) <article-title>A statistical perspective on the ICH Q2A and Q2B guidelines for validation of analytical methods</article-title>. <source xml:lang="en">Biopharm Int</source>
+<volume>19</volume>, <fpage>28</fpage>–<lpage>36</lpage>.</mixed-citation></ref><ref id="feb412697-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="feb412697-cit-0032">
+<collab collab-type="authors">Food and Drug Administration</collab>
+(<year>2003</year>) <article-title>HHS International Conference on Harmonisation; Stability data package for registration applications in climatic zones III and IV; Stability testing of new drug substances and products; availability. Notice.</article-title>
+<source xml:lang="en">Fed Regis</source>
+<volume>68</volume>, <fpage>65717</fpage>–<lpage>65718</lpage>.<pub-id pub-id-type="pmid">14631936</pub-id></mixed-citation></ref><ref id="feb412697-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="feb412697-cit-0033">
+<string-name name-style="western">
+<surname>Maheswaran</surname>
+<given-names>R</given-names>
+</string-name> (<year>2012</year>) <article-title>FDA perspectives: scientific considerations of forced degradation studies in ANDA submissions</article-title>. <source xml:lang="en">Pharm Technol</source>
+<volume>36</volume>, <fpage>1</fpage>–<lpage>5</lpage>.</mixed-citation></ref></ref-list></back></article>

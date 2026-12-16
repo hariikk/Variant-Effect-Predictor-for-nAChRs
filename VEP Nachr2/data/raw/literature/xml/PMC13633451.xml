@@ -1,0 +1,1170 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="da6981320" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Depress Anxiety</journal-id><journal-id journal-id-type="iso-abbrev">Depress Anxiety</journal-id><journal-id journal-id-type="pmc-domain-id">4658</journal-id><journal-id journal-id-type="pmc-domain">depranx</journal-id><journal-id journal-id-type="nlm-id">9708816</journal-id><journal-id journal-id-type="publisher-id">DA</journal-id><journal-title-group><journal-title>Depression and Anxiety</journal-title></journal-title-group><issn pub-type="ppub">1091-4269</issn><issn pub-type="epub">1520-6394</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13633451</article-id><article-id pub-id-type="pmcid-ver">PMC13633451.1</article-id><article-id pub-id-type="pmcaid">13633451</article-id><article-id pub-id-type="pmcaiid">13633451</article-id><article-id pub-id-type="pmid">42829528</article-id><article-id pub-id-type="doi">10.1155/da/6981320</article-id><article-id pub-id-type="publisher-id">DA6981320</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Comparative Analysis of Antidepressant Mechanisms and Side Effects: Network Pharmacology and Molecular Docking Study of Amitriptyline, Mirtazapine, and Escitalopram for Treating Major Depressive Disorder</article-title></title-group><contrib-group><contrib id="cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Zhuo</surname><given-names initials="C">Chuanjun</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3793-550X</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>chuanjunzhuotjmh@163.com</email><email>zhuochuanjun@tmu.edu.cn</email></address></contrib><contrib id="cr-0002" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="Q">Qiuyu</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-2794-6777</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0003" contrib-type="author"><name name-style="western"><surname>Song</surname><given-names initials="H">Haitao</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0004" contrib-type="author"><name name-style="western"><surname>Zou</surname><given-names initials="J">Jiatong</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="cr-0005" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="R">Ranli</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0006" contrib-type="author"><name name-style="western"><surname>Ma</surname><given-names initials="X">Xiaoyan</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0007" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="X">Ximing</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0000-8349-1551</contrib-id><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0008" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="Y">Yachen</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0009" contrib-type="author"><name name-style="western"><surname>Yang</surname><given-names initials="L">Lei</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0010" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="L">Lina</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="cr-0011" contrib-type="author" corresp="yes"><name name-style="western"><surname>Li</surname><given-names initials="C">Chao</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>lichaotjmh@163.com</email></address></contrib><contrib id="cr-0012" contrib-type="author" corresp="yes"><name name-style="western"><surname>Tian</surname><given-names initials="H">Hongjun</given-names></name><xref rid="aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>hongjuntiantjmh@163.com</email></address></contrib></contrib-group><aff id="aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Laboratory of Computational and Computational Psychiatry (CBCP_Lab)</named-content>
+<named-content content-type="organisation-division">Tianjin Anding Hospital</named-content>
+<institution>Mental Health Center of Tianjin Medical University</institution>
+<city>Tianjin</city>
+<country country="CN">China</country>
+</aff><aff id="aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Laboratory of Psychiatric-Neuroimaging-Genetic and Co-Morbidity (PGNC_Lab)</named-content>
+<named-content content-type="organisation-division">Tianjin Anding Hospital</named-content>
+<institution>Mental Health Center of Tianjin Medical University</institution>
+<city>Tianjin</city>
+<country country="CN">China</country>
+</aff><aff id="aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Department of Psychiatry</named-content>
+<named-content content-type="organisation-division">Tianjin Fourth Center Hospital</named-content>
+<city>Tianjin</city>
+<country country="CN">China</country>
+</aff><pub-date pub-type="epub"><day>02</day><month>10</month><year>2026</year></pub-date><pub-date pub-type="collection"><year>2026</year></pub-date><volume>2026</volume><issue-id pub-id-type="pmc-issue-id">504437</issue-id><elocation-id>6981320</elocation-id><history><date date-type="rev-recd"><day>24</day><month>8</month><year>2026</year></date><date date-type="received"><day>21</day><month>10</month><year>2024</year></date><date date-type="accepted"><day>27</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>02</day><month>10</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>04</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-04 09:10:51.620"><day>04</day><month>10</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">Copyright © 2026 Chuanjun Zhuo et al. Depression and Anxiety published by John Wiley &amp; Sons Ltd.</copyright-statement><copyright-year>2026</copyright-year><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="DA-2026-6981320.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:DA-2026-6981320.pdf"/><abstract><sec id="sec-0001"><title>Background</title><p>Amitriptyline, mirtazapine, and escitalopram are effective antidepressants for treating major depressive disorder (MDD). Our study aimed to use computational biology to understand the mechanisms for the similarities and differences in efficacies and side effects of these drugs.</p></sec><sec id="sec-0002"><title>Methods</title><p>Potential targets for MDD and the three drugs were obtained using public databases. Venn diagrams and protein–protein interaction (PPI) networks were constructed. Drug‐target‐pathway (D‐T‐P) networks were built using Cytoscape, and core targets were filtered using CytoNCA and CytoHubba plugins. Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway analyses were conducted using the Database for Annotation, Visualization, and Integrated Discovery. Ligand compounds and receptor proteins were processed with PyMOL and AutoDock. The binding of amitriptyline, mirtazapine, and escitalopram with core targets was predicted by molecular docking using AutoDock Vina. The results were visualized using PyMOL and protein–ligand interaction profiler (PLIP).</p></sec><sec id="sec-0003"><title>Results</title><p>Forty‐eight overlapping targets and 66, 50, and 30 individual targets for MDD treatment were identified for amitriptyline, mirtazapine, and escitalopram, respectively. Critical pathways included “Neuroactive ligand–receptor interaction,” “Calcium signaling pathway,” and “Serotonergic synapse.” Key targets, indicating a wide range of effects on cellular activities and signaling mechanisms, included D(2) dopamine receptor (DRD2), CYP2D6, monoamine oxidase type B (MAOB), solute carrier family 6 member 3 (SLC6A3), solute carrier family 6 member 4 (SLC6A4), 5‐hydroxytryptamine receptor 2C (HTR2C), and CHRNA4. MAOB had the highest binding affinity with amitriptyline, followed by SLC6A4 and DRD2. Binding stability was enhanced by salt bridges and π‐stacking interactions. Mirtazapine formed strong binding affinities with HTR2C, SLC6A4, and CHRNA4 through hydrogen bonds and π‐stacking interactions. Escitalopram exhibited the highest affinity for SLC6A3, followed by HTR2C.</p></sec><sec id="sec-0004"><title>Conclusion</title><p>All three drugs regulated serotonin, norepinephrine (NE), and dopamine, but target specificity, pathways, and binding patterns differed. Amitriptyline exhibited stronger antidepressant effects and broader mechanisms but a higher risk of side effects. Mirtazapine’s dual mechanism regulates broad targets with reliable efficacy and fewer side effects. Escitalopram selectively acts on serotonin‐related targets, with narrow actions and potentially fewer side effects. These findings align with the clinical profiles of the antidepressant efficacy and side effects.</p></sec></abstract><kwd-group><title>Keywords</title><kwd id="kwd-0001">amitriptyline</kwd><kwd id="kwd-0002">escitalopram</kwd><kwd id="kwd-0003">major depressive disorder</kwd><kwd id="kwd-0004">mirtazapine</kwd><kwd id="kwd-0005">molecular docking</kwd><kwd id="kwd-0006">network pharmacology</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>National Natural Science Foundation of China</institution><institution-id institution-id-type="doi">10.13039/501100001809</institution-id></institution-wrap>
+</funding-source><award-id>82171503</award-id><award-id>81871052</award-id></award-group></funding-group><counts><fig-count count="11"/><table-count count="6"/><ref-count count="84"/><page-count count="23"/><word-count count="8368"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.8 mode:remove_FC converted:03.10.2026</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec-0005"><title>1. Introduction</title><p>Major depressive disorder (MDD) is one of the most common and severe mental illnesses globally. According to data from the Global Burden of Disease 2021 study, the age‐standardized prevalence rate of depressive disorder was 3440.1 per 100,000 people [<xref rid="bib-0001" ref-type="bibr">1</xref>]. Between 2010 and 2021, anxiety disorders (16.7%) and depression (16.4%) were the leading causes of increased age‐standardized disability‐adjusted life year rates [<xref rid="bib-0002" ref-type="bibr">2</xref>]. MDD causes significant psychological and physical distress to patients and imposes a heavy burden on healthcare systems and the economy [<xref rid="bib-0003" ref-type="bibr">3</xref>]. Antidepressant medications are currently available for clinical treatment; however, patient responses and tolerance to these medications vary, resulting in less‐than‐ideal therapeutic outcomes.</p><p>In clinical practice, the efficacy of a drug is based on the degree of symptom reduction. Tricyclic antidepressants (TCAs), the earliest antidepressants, are still among the most effective drugs for treating MDD. However, TCAs are rarely used today due to their significant side effects. Selective serotonin reuptake inhibitors (SSRIs) are the first‐line antidepressants, although their efficacy is not outstanding. SSRIs may take several weeks to produce noticeable benefits, and their side effects, including dry mouth, nausea, constipation, and sexual dysfunction, are significant. A meta‐analysis in <italic toggle="yes">The Lancet</italic> analyzing the efficacy and acceptability of 21 antidepressants for MDD, which included 116,477 participants, demonstrated that amitriptyline, mirtazapine, and escitalopram are among the most effective antidepressants [<xref rid="bib-0004" ref-type="bibr">4</xref>]. Based on this analysis, we aimed to explore the specific mechanisms and differences in the antidepressant effects of these three drugs using network pharmacology (NP) and molecular docking methods. Amitriptyline, a TCA, exhibits broad‐spectrum pharmacological effects and has been used to treat different types of depression. However, the use of amitriptyline has decreased due to the significant side effects [<xref rid="bib-0005" ref-type="bibr">5</xref>–<xref rid="bib-0007" ref-type="bibr">7</xref>]. Mirtazapine, a noradrenergic and specific serotonergic antidepressant, is well‐regarded for its efficacy and tolerance, particularly in patients with depression accompanied by anxiety symptoms [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0009" ref-type="bibr">9</xref>]. Escitalopram, a SSRI, is widely used for treating different types of depression due to its relatively few side effects and rapid onset of action [<xref rid="bib-0010" ref-type="bibr">10</xref>, <xref rid="bib-0011" ref-type="bibr">11</xref>]. Despite the clinical effectiveness of these medications, individual variability in therapeutic outcomes, drug tolerance, and persistent side effects are a challenge [<xref rid="bib-0012" ref-type="bibr">12</xref>].</p><p>Emerging research methods such as NP and molecular docking have been applied to study and develop antidepressant drugs [<xref rid="bib-0013" ref-type="bibr">13</xref>–<xref rid="bib-0016" ref-type="bibr">16</xref>]. NP involves constructing multilayer networks of diseases and drugs to reveal the multitarget and multipathway mechanisms of drug actions [<xref rid="bib-0017" ref-type="bibr">17</xref>, <xref rid="bib-0018" ref-type="bibr">18</xref>]. Molecular docking uses computer simulations to model the interactions between drug molecules and target proteins, predict binding modes and affinities, and identify potential drug candidates. Molecular docking can shorten drug development timelines, reduce the number of experiments and resource consumption, and improve research reproducibility. Thus, NP and molecular docking are promising methods for exploring the pathogenesis and identifying new therapeutic targets for MDD [<xref rid="bib-0019" ref-type="bibr">19</xref>]. This study employed NP and molecular docking techniques to explore the characteristics and differences in the effects of amitriptyline, mirtazapine, and escitalopram. The goal was to understand the reasons for differences in efficacy to develop personalized and prospective treatment strategies tailored to different preferences and individual variations. The research flowchart is shown in Figure <xref rid="fig-0001" ref-type="fig">1</xref>.</p><fig position="float" fig-type="Figure" id="fig-0001" orientation="portrait"><label>Figure 1</label><caption><p>Network pharmacology flowchart. Step 1: Relevant targets of the three drugs and MDD were collected from multiple online public databases. Core targets were screened based on the PPI network diagram. GO and KEGG enrichment analyses were used to identify key biological processes and pathways. Step 2: The three drug molecules were docked with the 30 key targets (before filtering) obtained in the previous step for molecular docking validation.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="DA-2026-6981320-g002.webp"/></fig><p>Although previous studies have investigated the mechanisms of individual antidepressants using NP or molecular docking, few have conducted a systematic comparison of antidepressants representing different pharmacological classes within a unified analytical framework. To address this gap, our study uniquely integrates NP and molecular docking to compare amitriptyline, mirtazapine, and escitalopram at the target, pathway, and binding‐affinity levels. This approach allows us to identify both shared and drug‐specific mechanisms that may underlie their differences in clinical efficacy and tolerability. Accordingly, the main research questions of this study are as follows: (1) What are the common and distinct molecular targets and pathways associated with these three antidepressants? (2) How do their predicted binding affinities and interactions with key targets differ? (3) How might these mechanistic differences explain variations in therapeutic responses among patients?</p><p>Finally, at the end of this section, we briefly outline the structure of the article. Section <xref rid="sec-0006" ref-type="sec">2</xref> describes the data sources and analytical procedures used in the NP and molecular docking analyses. Section <xref rid="sec-0015" ref-type="sec">3</xref> presents the identified targets, enrichment analyses, and docking findings, followed by a detailed discussion of their implications. The article concludes with a summary of the main findings and future research directions.</p></sec><sec id="sec-0006"><title>2. Methods</title><sec id="sec-0007"><title>2.1. Screening of Related Targets for MDD and Drugs</title><p>The drug targets for amitriptyline, mirtazapine, and escitalopram were identified using the DrugBank (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://go.drugbank.com/" ext-link-type="uri">https://go.drugbank.com/</ext-link>) [<xref rid="bib-0020" ref-type="bibr">20</xref>], Therapeutic Target (TTD: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://db.idrblab.net/ttd/" ext-link-type="uri">https://db.idrblab.net/ttd/</ext-link>) [<xref rid="bib-0021" ref-type="bibr">21</xref>], Traditional Chinese Medicine Systems Pharmacology (TCMSP: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://tcmsp-e.com/" ext-link-type="uri">https://tcmsp-e.com/</ext-link>) [<xref rid="bib-0022" ref-type="bibr">22</xref>], UniProt platform (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.uniprot.org/" ext-link-type="uri">https://www.uniprot.org/</ext-link>) [<xref rid="bib-0023" ref-type="bibr">23</xref>], Drug–Gene Interaction (DGIdb: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.dgidb.org/" ext-link-type="uri">https://www.dgidb.org/</ext-link>) [<xref rid="bib-0024" ref-type="bibr">24</xref>], and TargetNet (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://targetnet.scbdd.com/" ext-link-type="uri">http://targetnet.scbdd.com/</ext-link>) databases [<xref rid="bib-0025" ref-type="bibr">25</xref>]. The Simplified Molecular Input Line Entry System (SMILES) numbers for these drugs were obtained from PubChem (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubchem.ncbi.nlm.nih.gov/" ext-link-type="uri">https://pubchem.ncbi.nlm.nih.gov/</ext-link>) [<xref rid="bib-0026" ref-type="bibr">26</xref>] and entered into the SwissTargetPrediction database [<xref rid="bib-0027" ref-type="bibr">27</xref>] (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://swisstargetprediction.ch/" ext-link-type="uri">http://swisstargetprediction.ch/</ext-link>) to predict related protein targets. The relevant targets of the three drugs were retrieved from these databases, and duplicates were removed to obtain three distinct drug target datasets.</p><p>To identify disease‐related targets in <italic toggle="yes">Homo sapiens</italic>, the keyword “Major Depressive Disorder” was searched in DrugBank, TTD, GeneCards (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.genecards.org/" ext-link-type="uri">https://www.genecards.org/</ext-link>) [<xref rid="bib-0028" ref-type="bibr">28</xref>], DisGeNET (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.disgenet.org/" ext-link-type="uri">https://www.disgenet.org/</ext-link>) [<xref rid="bib-0029" ref-type="bibr">29</xref>], Online Mendelian Inheritance in Man (OMIM: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://omim.org/" ext-link-type="uri">https://omim.org/</ext-link>) [<xref rid="bib-0030" ref-type="bibr">30</xref>], and Pharmacogenomics Knowledgebase (PharmGKB: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.pharmgkb.org/" ext-link-type="uri">https://www.pharmgkb.org/</ext-link>) [<xref rid="bib-0031" ref-type="bibr">31</xref>]. All potential targets were combined, and duplicates were removed to obtain the “Major Depressive Disorder” disease‐related target dataset. A Venn diagram was created using the Venny_v2.1.0 platform (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://bioinfogp.cnb.csic.es/tools/venny/index.html" ext-link-type="uri">https://bioinfogp.cnb.csic.es/tools/venny/index.html</ext-link>) to visualize the connections between the disease targets for amitriptyline, mirtazapine, and escitalopram.</p></sec><sec id="sec-0008"><title>2.2. Construction of the Protein–Protein Interaction (PPI) Networks and the Drug‐Target‐Pathway (D‐T‐P) Network</title><p>Shared targets were designated as the therapeutic targets for drugs to treat MDD, and PPI networks were built using the STRING_v12.0 database (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://string-db.org/" ext-link-type="uri">https://string-db.org/</ext-link>) [<xref rid="bib-0032" ref-type="bibr">32</xref>]. The data were exported in the TSV format and imported into Cytoscape_v3.9.0 software [<xref rid="bib-0033" ref-type="bibr">33</xref>] for visualization and analysis. Key topological parameters, including the degree of centrality [<xref rid="bib-0034" ref-type="bibr">34</xref>], closeness centrality [<xref rid="bib-0035" ref-type="bibr">35</xref>], and betweenness [<xref rid="bib-0036" ref-type="bibr">36</xref>], were analyzed through the CytoNCA [<xref rid="bib-0037" ref-type="bibr">37</xref>] plug‐in within Cytoscape to prioritize the targets. The prioritized targets were used to construct an undirected network. Core genes were identified based on the maximum cluster centrality and maximum neighborhood composition metrics using the CytoHubba [<xref rid="bib-0036" ref-type="bibr">36</xref>] plug‐in. The top 10 core targets for the treatment of MDD with amitriptyline, mirtazapine, and escitalopram were selected based on the PPI networks, the D‐T‐P network, and core target screening results.</p></sec><sec id="sec-0009"><title>2.3. Enrichment Analysis of Target Genes Involved in MDD Treatment With Amitriptyline, Mirtazapine, and Escitalopram</title><p>Gene Ontology (GO) enrichment analyses were conducted using the Database for Annotation, Visualization, and Integrated Discovery [<xref rid="bib-0038" ref-type="bibr">38</xref>, <xref rid="bib-0039" ref-type="bibr">39</xref>] (DAVID_v6.8: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://david.ncifcrf.gov/" ext-link-type="uri">https://david.ncifcrf.gov/</ext-link>), which offers detailed and systematic annotation of the biological functions of large‐scale genes or proteins. The biological processes (BPs), cellular components (CCs), and molecular functions (MFs) with significant biological annotations (<italic toggle="yes">p</italic>‐value &lt; 0.05) and a false discovery rate (FDR) &lt;0.1 were selected for further analysis. Pathway enrichment analysis was performed using the Kyoto Encyclopedia of Genes and Genomes (KEGG) [<xref rid="bib-0040" ref-type="bibr">40</xref>] (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.kegg.jp/" ext-link-type="uri">http://www.kegg.jp/</ext-link>) database. The enrichment analysis results were visualized using an online bioinformatics analysis platform (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.bioinformatics.com.cn/" ext-link-type="uri">http://www.bioinformatics.com.cn/</ext-link>).</p></sec><sec id="sec-0010"><title>2.4. Molecular Docking Verification</title><p>Molecular docking was performed to predict the binding affinities between the three antidepressants (amitriptyline, mirtazapine, and escitalopram) and the core target proteins using AutoDock Tools 1.5.6 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://autodock.scripps.edu/" ext-link-type="uri">https://autodock.scripps.edu/</ext-link>) and AutoDock Vina (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://vina.scripps.edu/" ext-link-type="uri">https://vina.scripps.edu/</ext-link>) [<xref rid="bib-0041" ref-type="bibr">41</xref>].</p></sec><sec id="sec-0011"><title>2.5. Ligand Preparation</title><p>The three‐dimensional structures of amitriptyline, mirtazapine, and escitalopram were obtained from the PubChem database in the SDF format. Each ligand was converted to MOL2 format, imported into ChemBio3D Ultra 14.0 for energy minimization using the MM2 force field, and then saved as a Protein Data Bank (PDB) file. Finally, the ligands were processed with AutoDock Tools 1.5.6 and saved in PDBQT file.</p></sec><sec id="sec-0012"><title>2.6. Protein Preparation</title><p>The crystal structures of the core target proteins were obtained from the RCSB PDB (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.rcsb.org/" ext-link-type="uri">https://www.rcsb.org/</ext-link>) [<xref rid="bib-0042" ref-type="bibr">42</xref>]. Using PyMOL v2.4.1 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pymol.org/2/" ext-link-type="uri">https://pymol.org/2/</ext-link>), all water molecules and cocrystallized ligands were removed. The protein structures were then imported into AutoDock Tools 1.5.6, where hydrogen atoms were added, charges were calculated, and atom types were assigned. The resulting structures were saved in the PDBQT format.</p></sec><sec id="sec-0013"><title>2.7. Grid Preparation</title><p>Binding pockets for each target protein were predicted using POCASA v1.1 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://g6altair.sci.hokudai.ac.jp/g6/service/pocasa/" ext-link-type="uri">https://g6altair.sci.hokudai.ac.jp/g6/service/pocasa/</ext-link>). Using AutoDock Tools, the grid box center coordinates and box dimensions were manually adjusted to ensure that the grid box fully enclosed the predicted pocket.</p></sec><sec id="sec-0014"><title>2.8. Molecular Docking</title><p>Molecular docking was performed using AutoDock Vina. The exhaustiveness parameter was set to 100, and the num_modes parameter was explicitly set to 9, generating nine binding conformations per ligand–protein pair. The conformation with the highest binding affinity (i.e., the most negative binding energy score, kcal/mol) was selected for subsequent analyses. The results were visualized using PyMOL_v2.4.1 and the online protein–ligand interaction profiler (PLIP) platform [<xref rid="bib-0043" ref-type="bibr">43</xref>].</p></sec></sec><sec id="sec-0015"><title>3. Results</title><sec id="sec-0016"><title>3.1. Drug Targets for Treating MDD and the Venn Diagrams</title><p>A comprehensive search of the DrugBank, TTD, TCMSP, UniProt, DGIdb, TargetNet, and SwissTargetPrediction databases was performed, and duplicates were removed, resulting in 220 targets for amitriptyline, 166 targets for mirtazapine, and 131 targets for escitalopram. After merging the screening results for the six databases and removing duplicates, 3696 disease‐related targets for MDD were identified. The targets of amitriptyline, mirtazapine, and escitalopram were compared with the MDD gene set, and overlapping targets were identified. Target information was validated via the UniProt database (Figure <xref rid="fig-0002" ref-type="fig">2</xref>A), yielding 66 targets for amitriptyline, 50 targets for mirtazapine, and 30 targets for escitalopram. Eighteen common targets for amitriptyline and mirtazapine, 12 for amitriptyline and escitalopram, six for mirtazapine and escitalopram, and 48 for all three drugs for treating MDD were identified, as shown in Table <xref rid="tbl-0001" ref-type="table">1</xref>.</p><fig-group position="float" id="fig-0002" content-type="Figure" orientation="portrait"><label>Figure 2</label><caption><p>Potential targets of amitriptyline, mirtazapine, and escitalopram in the treatment of MDD. (A) The Venn diagram of the intersection of MDD targets and the targets of the three drugs shows 48 overlapping targets, with 18 targets shared between amitriptyline and mirtazapine, six targets shared between mirtazapine and escitalopram, and 12 targets shared between amitriptyline and escitalopram. PPI networks for amitriptyline (B), mirtazapine (C), and escitalopram (D). CytoNCA was used to identify the core drug targets for MDD treatment for amitriptyline (E), mirtazapine (F), and escitalopram (G). CytoHubba was used to screen core drug targets, specifically MCC for amitriptyline (H), MHC for amitriptyline (I), MCC for mirtazapine (J), MHC for mirtazapine (K), MCC for escitalopram (L), and MHC for escitalopram (M).</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="DA-2026-6981320-g001.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0002" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="DA-2026-6981320-g003.webp"/></fig></fig-group><table-wrap position="float" id="tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Related targets for drugs treating MDD.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Drugs</th><th align="center" rowspan="1" colspan="1">Targets</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Common targets of the three drugs</td><td align="center" rowspan="1" colspan="1">ADRA1A, ADRA1B, ADRA1D, ADRA2A, ADRA2B, ADRA2C, CASP9, CHRM1, CHRM2, CHRM4, CYP19A1, CYP2C19, CYP2C9, CYP2D6, CYP3A4, DRD1, DRD2, DRD3, DRD4, DRD5, GALR3, HRH1, HRH2, HRH3, HRH4, HSD11B1, HTR1A, HTR1B, HTR1D, HTR1E, HTR1F, HTR2A, HTR2B, HTR2C, HTR3A, HTR5A, KCNH2, MAOA, MAOB, MAPK14, NOS3, OPRL1, RORA, SIGMAR1, SLC6A2, SLC6A3, SLC6A4, TAAR1</td></tr><tr><td align="left" rowspan="1" colspan="1">Amitriptyline and mirtazapine</td><td align="center" rowspan="1" colspan="1">ADRB1, ADRB2, AHR, CACNA1B, CHRM3, CHRM5, CHRNA4, CYP1A2, GRIN2B, HTR6, HTR7, JAK3, NR2F2, OPRK1, OPRM1, PLA2G1B, PRL, SMO</td></tr><tr><td align="left" rowspan="1" colspan="1">Amitriptyline and escitalopram</td><td align="center" rowspan="1" colspan="1">ABCB1, APP, CYP17A1, DPP4, GRIK2, GRIK4, KIF11, MIF, P2RX7, PGR, SCN5A, SMPD1</td></tr><tr><td align="left" rowspan="1" colspan="1">Mirtazapine and escitalopram</td><td align="center" rowspan="1" colspan="1">GSK3B, JAK2, NOS1, NPY5R, PRCP, SIRT2</td></tr><tr><td align="left" rowspan="1" colspan="1">Amitriptyline</td><td align="center" rowspan="1" colspan="1">AANAT, AARS1, ABCG2, ACHE, ADA, ADRB3, AKT1, ALB, ALOX5, ALPL, AMD1, AMPD3, BCHE, BCL2A1, BDNF, CACNG2, CASR, CDK4, COMT, CRHR1, CYBB, CYP2B6, CYP2C8, CYP3A5, DDIT4, DNMT1, FGFR1, GNAS, GSTA1, GSTM1, GSTP1, HDAC4, HPGDS, HSD17B3, IFNG, KCNA1, KCNK2, KCNQ2, KCNQ3, KDM1A, KDR, NMDAR, NR1H3, NTRK1, NTRK2, OPRD1, ORM1, PDGFRA, PDGFRB, PRKCB, PRKCE, PRKCG, PRNP, RCOR1, RELA, RET, RGS4, SCN2A, SCN9A, SLC18A2, TBXA2R, TERT, TRPV1, UGT1A4, UGT2B10, UGT2B7</td></tr><tr><td align="left" rowspan="1" colspan="1">Mirtazapine</td><td align="center" rowspan="1" colspan="1">ABL1, ACE, ADORA2A, CACNA1H, CCR5, CHRFAM7A, CHRNA3, CHRNA7, CPT2, CSNK1D, CSNK1E, CTSK, CYP11B1, CYP11B2, DYRK1A, EPHX2, GABRA1, GABRA2, GABRA5, GABRB3, GAL, GRM2, GRM4, HCRTR1, HCRTR2, HTR4, LEP, MAPK9, MET, MME, MMP1, MMP3, MMP9, MPO, MYLK, NOS2, PDE2A, PDE4B, PIK3CD, PIK3CG, PPARG, PREP, PSEN2, PTGS2, SCD, SLC22A2, TGFBR1, THRB, TPH2, TSPO</td></tr><tr><td align="left" rowspan="1" colspan="1">Escitalopram</td><td align="center" rowspan="1" colspan="1">AOX1, AR, BMP5, CACNA1C, CDK9, CHRNA1, CREB1, CRHR2, CSNK2A1, DTNBP1, ERICH3, FKBP5, GLDC, GRIA3, GRK5, GRM5, IL11, JAK1, KDM4A, MAP2K1, NR3C1, NR3C2, PARP1, REEP5, SERPINE1, SRC, TACR1, TNF, TPH1, XIAP</td></tr></tbody></table></table-wrap><p>The potential targets for treating MDD with the three drugs were imported into the STRING database to generate three PPI network diagrams (Figure <xref rid="fig-0002" ref-type="fig">2</xref>B,D). The downloaded TSV files were input into Cytoscape for PPI network reconstruction. The network for amitriptyline consisted of 141 connected key nodes and 1218 edges. The core targets were screened using the CytoNCA plugin based on betweenness, closeness, and degree centrality greater than the median (51·781, 0·455, and 14). Targets with all three values greater than the median (17·176, 0·610, and 18) were further screened, resulting in 18 potential core MDD targets for amitriptyline (Figure <xref rid="fig-0002" ref-type="fig">2</xref>E). The network for mirtazapine consisted of 119 nodes and 820 edges, and the two‐step screening process yielded 14 potential core targets for treating MDD (betweenness, closeness, and degree values: 58.187, 0.435, and 10 and 18.528, 0.603, and 14, respectively, for the two steps) (Figure <xref rid="fig-0002" ref-type="fig">2</xref>F). The network for escitalopram consisted of 89 nodes and 637 edges, and 13 potential core targets for escitalopram were obtained through the two‐step screening process (betweenness, closeness, and degree values: 30.165, 0.486, and 12; and 12.510, 0.639, and 14, respectively, for the two steps) (Figure <xref rid="fig-0002" ref-type="fig">2</xref>G). The CytoHubba plugin was used to screen the core targets for the three drugs, and maximum cluster centrality and maximum neighborhood composition metrics were used to identify the six core target clusters for amitriptyline (Figure <xref rid="fig-0002" ref-type="fig">2</xref>H,I), mirtazapine (Figure <xref rid="fig-0002" ref-type="fig">2</xref>J,K), and escitalopram (Figure <xref rid="fig-0002" ref-type="fig">2</xref>L,M).</p></sec><sec id="sec-0017"><title>3.2. MDD Drug Target Enrichment Analysis and the D‐T‐P Compound Network Diagram</title><p>GO enrichment analysis indicated that “chemical synaptic transmission” and “G protein‐coupled receptor signaling pathway” are the most significant BPs affected by amitriptyline, mirtazapine, and escitalopram (Figure <xref rid="fig-0003" ref-type="fig">3</xref>A,E,I). “Plasma membrane,” “dendrite,” and “synapse” are the most critical CCs (Figure <xref rid="fig-0003" ref-type="fig">3</xref>B,F,J), and “cytoplasm” also plays a key role for escitalopram. “G protein‐coupled serotonin receptor activity,” “serotonin binding,” and “neurotransmitter receptor activity” are the most prominent MFs (Figure <xref rid="fig-0003" ref-type="fig">3</xref>C,G,K). “Neuroactive ligand–receptor interaction” (Figure <xref rid="fig-0004" ref-type="fig">4</xref>B) is the most important pathway for all three drugs (Figure <xref rid="fig-0003" ref-type="fig">3</xref>D,H,L and Table <xref rid="tbl-0002" ref-type="table">2</xref>). “Calcium signaling pathway” (Figure <xref rid="fig-0004" ref-type="fig">4</xref>C) and “Serotonergic synapse” are almost equally important for amitriptyline and mirtazapine, and “Serotonergic synapse” is crucial for the effects of escitalopram (Figure <xref rid="fig-0004" ref-type="fig">4</xref>A).</p><fig-group position="float" id="fig-0003" content-type="Figure" orientation="portrait"><label>Figure 3</label><caption><p>GO and KEGG analyses. (A–D) GO biological process (BP), cellular component (CC), molecular function (MF), and KEGG pathway analysis of amitriptyline’s antidepressant action. (E–H) BP, CC, MF, and KEGG analyses of mirtazapine’s antidepressant action. (I–L) BP, CC, MF, and KEGG analyses of escitalopram’s antidepressant action. The larger the bubble, the more genes are enriched, and the redder the color, the more significant the enrichment. (M) “Drug‐Target‐Pathway” network diagram. Red represents the disease, green represents the drugs, yellow and orange represent the potential targets, and pink represents the pathways. The three yellow sectors show the independent targets of the three drugs, and the three yellow hollow circles represent shared targets between two adjacent drugs. The orange double circle in the center represents the common potential targets of all three drugs for treating MDD.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0003" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="DA-2026-6981320-g004.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0004" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="DA-2026-6981320-g005.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0005" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="DA-2026-6981320-g011.webp"/></fig></fig-group><fig-group position="float" id="fig-0004" content-type="Figure" orientation="portrait"><label>Figure 4</label><caption><p>(A) “Neuroactive ligand–receptor interaction” pathway diagram. (B) “Calcium signaling pathway” pathway diagram. Red represents the targets influenced by all three drugs, pink represents the targets influenced by two drugs, and green represents the targets influenced by one drug. (C) “Serotonergic synapse” pathway diagram. Red represents the targets influenced by escitalopram.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0006" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="DA-2026-6981320-g007.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0007" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="DA-2026-6981320-g006.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0008" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="DA-2026-6981320-g010.webp"/></fig></fig-group><table-wrap position="float" id="tbl-0002" content-type="Table" orientation="portrait"><label>Table 2</label><caption><p>KEGG enrichment results of key genes.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Drug</th><th align="center" rowspan="1" colspan="1">ID</th><th align="center" rowspan="1" colspan="1">Term</th><th align="center" rowspan="1" colspan="1">Count</th><th align="center" rowspan="1" colspan="1">Gene</th></tr></thead><tbody><tr><td rowspan="7" align="left" colspan="1">Common pathways of three drugs</td><td align="center" rowspan="1" colspan="1">hsa04080</td><td align="center" rowspan="1" colspan="1">Neuroactive ligand–receptor interaction</td><td align="center" rowspan="1" colspan="1">73</td><td align="center" rowspan="1" colspan="1">TAAR1, ADRA2A, OPRL1, HRH1, GALR3, HRH3, HRH2, HRH4, DRD1, DRD2, DRD3, DRD4, DRD5, HTR1E, HTR1F, HTR1D, HTR1A, HTR1B, HTR5A, CHRM3, CHRM5, PRL, HTR6, HTR7, OPRM1, CHRNA4, ADRB1, ADRB2, OPRK1, GRIN2B, GRIK4, GRIK2, P2RX7, NPY5R, ADRB3, OPRD1, CRHR1, TBXA2R, TRPV1, GABRB3, THRB, HTR4, GRM2, GRM4, TSPO, GAL, ADORA2A, CHRNA3, CHRNA7, GABRA2, GABRA1, GABRA5, HCRTR2, HCRTR1, LEP, CHRFAM7A, CHRNA1, NR3C1, CRHR2, GRM5, GRIA3, TACR1</td></tr><tr><td align="center" rowspan="1" colspan="1">hsa04020</td><td align="center" rowspan="1" colspan="1">Calcium signaling pathway</td><td align="center" rowspan="1" colspan="1">47</td><td align="center" rowspan="1" colspan="1">CHRM2, CHRM1, HTR2B, HTR2C, ADRA1D, HTR2A, ADRA1B, ADRA1A, HRH1, HRH2, DRD1, DRD5, NOS3, HTR5A, CHRM3, CHRM5, CACNA1B, ADRB1, ADRB2, HTR6, HTR7, GRIN2B, P2RX7, NOS1, RET, TBXA2R, KDR, PRKCG, PDGFRB, NTRK1, PDGFRA, NTRK2, PRKCB, ADRB3, GNAS, FGFR1, CHRNA7, HTR4, CACNA1H, MYLK, NOS2, ADORA2A, CHRFAM7A, MET, CACNA1C, TACR1, GRM5</td></tr><tr><td align="center" rowspan="1" colspan="1">hsa04726</td><td align="center" rowspan="1" colspan="1">Serotonergic synapse</td><td align="center" rowspan="1" colspan="1">33</td><td align="center" rowspan="1" colspan="1">MAOB, MAOA, HTR2B, HTR2C, HTR2A, CYP2C19, SLC6A4, CYP2D6, HTR1E, HTR1F, HTR1D, HTR1A, HTR1B, HTR3A, HTR5A, CYP2C9, CACNA1B, HTR6, HTR7, APP, ALOX5, SLC18A2, PRKCG, PRKCB, CYP2C8, GNAS, GABRB3, TPH2, HTR4, PTGS2, MAP2K1, TPH1, CACNA1C</td></tr><tr><td align="center" rowspan="1" colspan="1">hsa05207</td><td align="center" rowspan="1" colspan="1">Chemical carcinogenesis–receptor activation</td><td align="center" rowspan="1" colspan="1">32</td><td align="center" rowspan="1" colspan="1">CYP3A4, CHRNA4, CACNA1B, ADRB1, AHR, ADRB2, CYP1A2, PGR, JAK2, UGT2B10, PRKCG, GSTM1, PRKCB, RELA, CYP2B6, ADRB3, GSTA1, GNAS, UGT1A4, AKT1, UGT2B7, CHRNA3, EPHX2, CHRNA7, PIK3CD, CHRFAM7A, AR, MAP2K1, CREB1, SRC, XIAP, CACNA1C</td></tr><tr><td align="center" rowspan="1" colspan="1">hsa04024</td><td align="center" rowspan="1" colspan="1">cAMP signaling pathway</td><td align="center" rowspan="1" colspan="1">30</td><td align="center" rowspan="1" colspan="1">CHRM2, CHRM1, HTR1E, HTR1F, HTR1D, HTR1A, HTR1B, DRD1, DRD2, DRD5, ADRB1, ADRB2, GRIN2B, HTR6, BDNF, RELA, CRHR1, GNAS, AKT1, KCNK2, PIK3CD, HTR4, MAPK9, ADORA2A, PDE4B, MAP2K1, CACNA1C, CRHR2, CREB1, GRIA3</td></tr><tr><td align="center" rowspan="1" colspan="1">hsa05022</td><td align="center" rowspan="1" colspan="1">Pathways of neurodegeneration–multiple diseases</td><td align="center" rowspan="1" colspan="1">30</td><td align="center" rowspan="1" colspan="1">CHRM1, SIGMAR1, MAPK14, SLC6A3, CASP9, CHRM3, CHRM5, CACNA1B, GRIN2B, APP, GSK3B, PRKCG, PRNP, PRKCB, BDNF, CYBB, RELA, NOS2, CHRNA7, PSEN2, CSNK1E, PTGS2, MAPK9, MAP2K1, CSNK2A1, CACNA1C, TNF, GRM5, NOS1, GRIA3</td></tr><tr><td align="center" rowspan="1" colspan="1">hsa04728</td><td align="center" rowspan="1" colspan="1">Dopaminergic synapse</td><td align="center" rowspan="1" colspan="1">22</td><td align="center" rowspan="1" colspan="1">MAOB, MAOA, MAPK14, SLC6A3, DRD1, DRD2, DRD3, DRD4, DRD5, CACNA1B, GRIN2B, GSK3B, PRKCG, PRKCB, COMT, GNAS, AKT1, SLC18A2, MAPK9, CACNA1C, CREB1, GRIA3</td></tr><tr><td align="left" rowspan="1" colspan="1">Amitriptyline and mirtazapine</td><td align="center" rowspan="1" colspan="1">hsa05200</td><td align="center" rowspan="1" colspan="1">Pathways in cancer</td><td align="center" rowspan="1" colspan="1">31</td><td align="center" rowspan="1" colspan="1">CASP9, SMO, JAK3, PDGFRB, PRKCG, NTRK1, RET, PDGFRA, GSTM1, PRKCB, GSTP1, RELA, IFNG, TERT, CDK4, GSTA1, GNAS, AKT1, FGFR1, GSK3B, NOS2, MMP1, PIK3CD, PTGS2, MMP9, TGFBR1, MAPK9, ABL1, PPARG, JAK2, MET</td></tr><tr><td align="left" rowspan="1" colspan="1">Amitriptyline and escitalopram</td><td align="center" rowspan="1" colspan="1">hsa04151</td><td align="center" rowspan="1" colspan="1">PI3K‐Akt signaling pathway</td><td align="center" rowspan="1" colspan="1">23</td><td align="center" rowspan="1" colspan="1">CHRM2, CHRM1, NOS3, CASP9, PDGFRB, NTRK1, RET, PDGFRA, NTRK2, BDNF, PRL, RELA, CDK4, DDIT4, KDR, AKT1, JAK3, FGFR1, GSK3B, MAP2K1, CREB1, JAK2, JAK1</td></tr><tr><td align="left" rowspan="1" colspan="1">Mirtazapine and escitalopram</td><td align="center" rowspan="1" colspan="1">hsa05010</td><td align="center" rowspan="1" colspan="1">Alzheimer disease</td><td align="center" rowspan="1" colspan="1">22</td><td align="center" rowspan="1" colspan="1">GSK3B, CHRM1, CASP9, NOS1, CHRM3, NOS2, MME, CHRNA7, CHRM5, PSEN2, PIK3CD, CSNK1E, PTGS2, GRIN2B, MAPK9, CHRFAM7A, APP, GRM5, MAP2K1, CSNK2A1, CACNA1C, TNF</td></tr><tr><td align="left" rowspan="1" colspan="1">Amitriptyline</td><td align="center" rowspan="1" colspan="1">hsa00982</td><td align="center" rowspan="1" colspan="1">Drug metabolism–cytochrome P450</td><td align="center" rowspan="1" colspan="1">17</td><td align="center" rowspan="1" colspan="1">UGT2B10, GSTM1, MAOB, MAOA, GSTP1, CYP3A4, CYP2C19, CYP3A5, CYP2C9, HPGDS, CYP2C8, CYP2B6, CYP2D6, CYP1A2, GSTA1, UGT1A4, UGT2B7</td></tr><tr><td align="left" rowspan="1" colspan="1">Mirtazapine</td><td align="center" rowspan="1" colspan="1">hsa04725</td><td align="center" rowspan="1" colspan="1">Cholinergic synapse</td><td align="center" rowspan="1" colspan="1">13</td><td align="center" rowspan="1" colspan="1">CHRM2, CHRM3, CHRNA3, CHRM1, CHRNA4, CHRM4, CHRNA7, CHRM5, CACNA1B, PIK3CD, PIK3CG, CHRFAM7A, JAK2</td></tr><tr><td align="left" rowspan="1" colspan="1">Escitalopram</td><td align="center" rowspan="1" colspan="1">hsa04022</td><td align="center" rowspan="1" colspan="1">cGMP‐PKG signaling pathway</td><td align="center" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">MAP2K1, CREB1, NOS3, ADRA1D, CACNA1C, ADRA1B, ADRA2C, ADRA1A, ADRA2B, ADRA2A</td></tr></tbody></table></table-wrap><p>The basic mechanism of action for most antidepressants is based on the theory of neurotransmitter synaptic transmission. Escitalopram is a typical serotonin (5‐HT) reuptake inhibitor. The activation of the 5‐HT1A receptor may be involved in the action of many antidepressants, including SSRIs. Amitriptyline blocks 5‐HT and norepinephrine (NE) reuptake, thereby increasing the concentration of these neurotransmitters in the synaptic cleft. Amitriptyline also antagonizes other neurotransmitter receptors, including the 5‐HT2, NE α1, and histamine H1 receptors. Mirtazapine primarily blocks α2 receptors, increasing the release of NE and 5‐HT. All of these receptors belong to the G protein‐coupled receptor (GPCR) family, and the BPs involved in the actions of antidepressants are closely related to ligand‐receptor interactions within the nervous system.</p><p>A D‐T‐P network diagram (Figure <xref rid="fig-0003" ref-type="fig">3</xref>M) that includes the disease, three drugs, 48 common targets, 36 common targets of two drugs, 146 interconnected independent targets, and 13 significant potential pathways was constructed. The network consists of 247 nodes and 747 edges.</p></sec><sec id="sec-0018"><title>3.3. Molecular Docking Verification</title><p>The top 10 target proteins were selected based on their degree values for molecular docking with amitriptyline, mirtazapine, and escitalopram. Tables <xref rid="tbl-0003" ref-type="table">3</xref>–<xref rid="tbl-0005" ref-type="table">5</xref> show the best binding affinities between receptors and ligands, ranging from −5.7 to −9.9 kcal/mol. The average binding energy for the top 10 target proteins with amitriptyline was −7.52 kcal/mol (range −5.7 to −9.9 kcal/mol). Monoamine oxidase type B (MAOB) had the strongest affinity for amitriptyline, with a binding energy of −9.9 kcal/mol. Sodium‐dependent serotonin transporter (solute carrier family 6 member 4 [SLC6A4]) and D(2) dopamine receptor (DRD2) also exhibited strong binding affinities (binding energies of −8.8 and −8.2 kcal/mol, respectively). These results indicate that MAOB is the most important target for amitriptyline, followed by SLC6A4 and DRD2. These molecules may play key roles in the antidepressant effects of amitriptyline. As shown in Table <xref rid="tbl-0004" ref-type="table">4</xref>, the average binding energies of the 10 target proteins with mirtazapine were −7.68 kcal/mol (range −7.0 to −8.6 kcal/mol). Mirtazapine exhibited the highest binding affinity for 5‐hydroxytryptamine receptor 2C (HTR2C) (−8.6 kcal/mol). As shown in Table <xref rid="tbl-0005" ref-type="table">5</xref>, the average binding energy of the 10 target proteins with escitalopram was −7.17 kcal/mol (range −6.1 to −8.1 kcal/mol). Sodium‐dependent dopamine transporter (solute carrier family 6 member 3 [SLC6A3]) had the strongest affinity for escitalopram (−8.1 kcal/mol).</p><table-wrap position="float" id="tbl-0003" content-type="Table" orientation="portrait"><label>Table 3</label><caption><p>The docking results of the 10 core proteins with amitriptyline.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Number</th><th align="center" rowspan="1" colspan="1">Gene symbol</th><th align="center" rowspan="1" colspan="1">PDB ID</th><th align="center" rowspan="1" colspan="1">Degree</th><th align="center" rowspan="1" colspan="1">Affinity</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">MAOA</td><td align="center" rowspan="1" colspan="1">2z5y</td><td align="center" rowspan="1" colspan="1">34</td><td align="center" rowspan="1" colspan="1">−7·1</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">COMT</td><td align="center" rowspan="1" colspan="1">6i3c</td><td align="center" rowspan="1" colspan="1">33</td><td align="center" rowspan="1" colspan="1">−6·0</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">BDNF</td><td align="center" rowspan="1" colspan="1">1bnd</td><td align="center" rowspan="1" colspan="1">31</td><td align="center" rowspan="1" colspan="1">−5·7</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">MAOB</td><td align="center" rowspan="1" colspan="1">1s3e</td><td align="center" rowspan="1" colspan="1">31</td><td align="center" rowspan="1" colspan="1">−9·9</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">SLC6A4</td><td align="center" rowspan="1" colspan="1">5i6x</td><td align="center" rowspan="1" colspan="1">29</td><td align="center" rowspan="1" colspan="1">−8·8</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">SLC6A3</td><td align="center" rowspan="1" colspan="1">8y2e</td><td align="center" rowspan="1" colspan="1">28</td><td align="center" rowspan="1" colspan="1">−7·8</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">DRD2</td><td align="center" rowspan="1" colspan="1">6cm4</td><td align="center" rowspan="1" colspan="1">28</td><td align="center" rowspan="1" colspan="1">−8·2</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">HTR1A</td><td align="center" rowspan="1" colspan="1">8fyt</td><td align="center" rowspan="1" colspan="1">28</td><td align="center" rowspan="1" colspan="1">−6·4</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">CYP2D6</td><td align="center" rowspan="1" colspan="1">6csd</td><td align="center" rowspan="1" colspan="1">27</td><td align="center" rowspan="1" colspan="1">−7·7</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">HTR2A</td><td align="center" rowspan="1" colspan="1">7wc8</td><td align="center" rowspan="1" colspan="1">27</td><td align="center" rowspan="1" colspan="1">−7·6</td></tr></tbody></table></table-wrap><table-wrap position="float" id="tbl-0004" content-type="Table" orientation="portrait"><label>Table 4</label><caption><p>The docking results of the 10 core proteins with mirtazapine.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Number</th><th align="center" rowspan="1" colspan="1">Gene symbol</th><th align="center" rowspan="1" colspan="1">PDB ID</th><th align="center" rowspan="1" colspan="1">Degree</th><th align="center" rowspan="1" colspan="1">Affinity</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">MAOB</td><td align="center" rowspan="1" colspan="1">1s3e</td><td align="center" rowspan="1" colspan="1">29</td><td align="center" rowspan="1" colspan="1">−7·5</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">MAOA</td><td align="center" rowspan="1" colspan="1">2z5y</td><td align="center" rowspan="1" colspan="1">29</td><td align="center" rowspan="1" colspan="1">−7·1</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">SLC6A4</td><td align="center" rowspan="1" colspan="1">5i6x</td><td align="center" rowspan="1" colspan="1">28</td><td align="center" rowspan="1" colspan="1">−7·9</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">HTR2C</td><td align="center" rowspan="1" colspan="1">6bqh</td><td align="center" rowspan="1" colspan="1">26</td><td align="center" rowspan="1" colspan="1">−8·6</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">HTR2A</td><td align="center" rowspan="1" colspan="1">7wc8</td><td align="center" rowspan="1" colspan="1">26</td><td align="center" rowspan="1" colspan="1">−7·6</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">DRD2</td><td align="center" rowspan="1" colspan="1">6cm4</td><td align="center" rowspan="1" colspan="1">26</td><td align="center" rowspan="1" colspan="1">−8·0</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">HTR1A</td><td align="center" rowspan="1" colspan="1">8fyt</td><td align="center" rowspan="1" colspan="1">25</td><td align="center" rowspan="1" colspan="1">−7·0</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">CYP2D6</td><td align="center" rowspan="1" colspan="1">6csd</td><td align="center" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">−7·8</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">CHRNA4</td><td align="center" rowspan="1" colspan="1">5kxi</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">−7·8</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">GRIN2B</td><td align="center" rowspan="1" colspan="1">7ujr</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">−7·5</td></tr></tbody></table></table-wrap><table-wrap position="float" id="tbl-0005" content-type="Table" orientation="portrait"><label>Table 5</label><caption><p>The docking results of the 10 core proteins with escitalopram.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Number</th><th align="center" rowspan="1" colspan="1">Gene symbol</th><th align="center" rowspan="1" colspan="1">PDB ID</th><th align="center" rowspan="1" colspan="1">Degree</th><th align="center" rowspan="1" colspan="1">Affinity</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">1</td><td align="center" rowspan="1" colspan="1">MAOB</td><td align="center" rowspan="1" colspan="1">1s3e</td><td align="center" rowspan="1" colspan="1">23</td><td align="center" rowspan="1" colspan="1">−6·9</td></tr><tr><td align="left" rowspan="1" colspan="1">2</td><td align="center" rowspan="1" colspan="1">MAOA</td><td align="center" rowspan="1" colspan="1">2z5y</td><td align="center" rowspan="1" colspan="1">22</td><td align="center" rowspan="1" colspan="1">−7·2</td></tr><tr><td align="left" rowspan="1" colspan="1">3</td><td align="center" rowspan="1" colspan="1">SLC6A4</td><td align="center" rowspan="1" colspan="1">5i6x</td><td align="center" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">−7·2</td></tr><tr><td align="left" rowspan="1" colspan="1">4</td><td align="center" rowspan="1" colspan="1">HTR2A</td><td align="center" rowspan="1" colspan="1">7wc8</td><td align="center" rowspan="1" colspan="1">21</td><td align="center" rowspan="1" colspan="1">−7·0</td></tr><tr><td align="left" rowspan="1" colspan="1">5</td><td align="center" rowspan="1" colspan="1">DRD2</td><td align="center" rowspan="1" colspan="1">6cm4</td><td align="center" rowspan="1" colspan="1">20</td><td align="center" rowspan="1" colspan="1">−7·4</td></tr><tr><td align="left" rowspan="1" colspan="1">6</td><td align="center" rowspan="1" colspan="1">HTR2C</td><td align="center" rowspan="1" colspan="1">6bqh</td><td align="center" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">−7·4</td></tr><tr><td align="left" rowspan="1" colspan="1">7</td><td align="center" rowspan="1" colspan="1">HTR1A</td><td align="center" rowspan="1" colspan="1">8fyt</td><td align="center" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">−6·1</td></tr><tr><td align="left" rowspan="1" colspan="1">8</td><td align="center" rowspan="1" colspan="1">SLC6A3</td><td align="center" rowspan="1" colspan="1">8y2e</td><td align="center" rowspan="1" colspan="1">19</td><td align="center" rowspan="1" colspan="1">−8·1</td></tr><tr><td align="left" rowspan="1" colspan="1">9</td><td align="center" rowspan="1" colspan="1">NR3C1</td><td align="center" rowspan="1" colspan="1">4udd</td><td align="center" rowspan="1" colspan="1">18</td><td align="center" rowspan="1" colspan="1">−7·6</td></tr><tr><td align="left" rowspan="1" colspan="1">10</td><td align="center" rowspan="1" colspan="1">SRC</td><td align="center" rowspan="1" colspan="1">1y57</td><td align="center" rowspan="1" colspan="1">18</td><td align="center" rowspan="1" colspan="1">−6·8</td></tr></tbody></table></table-wrap><p>The molecular docking results indicate that MAOB and SLC6A4 are the most significant targets for amitriptyline treatment of MDD. The affinities of amitriptyline for these targets suggest that the strong antidepressant effects of amitriptyline are related to 5‐HT and monoamine oxidase transport and function. The core targets exhibit strong binding affinities with mirtazapine, suggesting that mirtazapine has reliable antidepressant effects and may be effective in a wider range of patients; however, the side effects should be monitored. The molecular docking results for escitalopram demonstrate that the binding of the drug to the core targets is not as strong as amitriptyline and mirtazapine binding to the core targets. However, escitalopram still shows good affinities for DA and 5‐HT signaling. Although the molecular docking results align with clinical experience, the high affinity of mirtazapine for many targets was unexpected. Given the higher incidence of side effects associated with amitriptyline, mirtazapine should be considered more in clinical practice, provided that contraindications are ruled out and side effects are monitored.</p><p>Figure <xref rid="fig-0005" ref-type="fig">5</xref>A–N shows the binding energy results. As shown in Table <xref rid="tbl-0006" ref-type="table">6</xref>, amitriptyline binds to SLC6A4 and DRD2 through salt bridge, π‐stacking (perpendicular), and hydrophobic interactions. Thus, amitriptyline forms stable ionic bonds and perpendicular aromatic ring interactions with amino acid residues of the targets and forms hydrophobic contacts, which enhance the binding stability between the drug and the target. Amitriptyline also interacts with MAOB and SLC6A3 through π‐stacking (parallel) and hydrophobic interactions, suggesting that amitriptyline’s aromatic ring stacks in a parallel manner with the aromatic residues of the protein targets. Combined with the hydrophobic interactions, the π‐stacking increases the binding affinity of amitriptyline. These findings support the strong antidepressant effects and multiple mechanisms of action of amitriptyline, including the regulation of SLC6A4 (related to 5‐HT transport), DRD2 (dopamine receptor), MAOB (monoamine oxidase B), and SLC6A3 (dopamine transporter), which are likely key targets for the antidepressant effects of amitriptyline.</p><fig-group position="float" id="fig-0005" content-type="Figure" orientation="portrait"><label>Figure 5</label><caption><p>(A–N) 3D docking mode diagram of amitriptyline, mirtazapine, and escitalopram with target proteins. Amitriptyline with (A) MAOB, (B) SLC6A4, (C) SCL6A3, (D) DRD2, and (E) CYP2D6. Mirtazapine with (F) SLC6A4, (G) HTR2C, (H) DRD2, (I) CYP2D6, and (J) CHRNA4. Escitalopram with (K) DRD2, (L) HTR2C, (M) SLC6A3, and (N) NR3C1.</p></caption><fig position="anchor" fig-type="Figure" id="figpt-0009" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-19" orientation="portrait" xlink:href="DA-2026-6981320-g009.webp"/></fig><fig position="anchor" fig-type="Figure" id="figpt-0010" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-21" orientation="portrait" xlink:href="DA-2026-6981320-g008.webp"/></fig></fig-group><table-wrap position="float" id="tbl-0006" content-type="Table" orientation="portrait"><label>Table 6</label><caption><p>Molecular interaction of small molecules with target proteins.</p></caption><table frame="hsides" rules="groups"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><thead><tr><th align="left" rowspan="1" colspan="1">Drugs</th><th align="center" rowspan="1" colspan="1">MAOB</th><th align="center" rowspan="1" colspan="1">SLC6A4</th><th align="center" rowspan="1" colspan="1">SLC6A3</th><th align="center" rowspan="1" colspan="1">DRD2</th><th align="center" rowspan="1" colspan="1">CYP2D6</th><th align="center" rowspan="1" colspan="1">HTR2C</th><th align="center" rowspan="1" colspan="1">CHRNA4</th><th align="center" rowspan="1" colspan="1">NR3C1</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Amitriptyline</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗∗∗∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗∗∗∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1"> <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Mirtazapine</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1">—</td></tr><tr><td align="left" rowspan="1" colspan="1">Escitalopram</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1"> <sup>∗</sup>
+</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗∗∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗</sup>
+</td><td align="center" rowspan="1" colspan="1">—</td><td align="center" rowspan="1" colspan="1"> <sup>∗∗</sup>
+</td></tr></tbody></table><table-wrap-foot><fn id="da6981320-note-0001"><p>
+<italic toggle="yes">Note:</italic>  <sup>∗</sup>: Hydrophobic interaction;  <sup>∗∗</sup>: hydrogen bond and hydrophobic interaction;  <sup>∗∗∗</sup>: π‐stacking (parallel) and hydrophobic interaction;  <sup>∗∗∗∗</sup>: salt bridge and hydrophobic interaction;  <sup>∗∗∗∗∗</sup>: π‐stacking (perpendicular), hydrogen bond, and hydrophobic interaction; and  <sup>∗∗∗∗∗∗</sup>: salt bridge, π‐stacking (perpendicular), and hydrophobic interaction.</p></fn></table-wrap-foot></table-wrap><p>Mirtazapine interacts with SLC6A4 and CHRNA4 through π‐stacking (parallel) and hydrophobic interactions. Mirtazapine interacts with HTR2C through salt bridge and hydrophobic interactions and interacts with DRD2 and CYP2D6 through hydrogen bond and hydrophobic interactions. These interactions suggest that mirtazapine can bind to different targets through noncovalent interactions, including π‐stacking, salt bridges, and hydrophobic interactions, which generally mediate strong binding abilities. SLC6A4 (serotonin transporter), CHRNA4 (nicotinic acetylcholine receptor subtype), and HTR2C (serotonin receptor subtype) are all key targets involved in the regulation of neurotransmission. The antidepressant effects of mirtazapine are closely related to the functional modulation of these targets. Escitalopram interacts with DRD2 through π‐stacking (perpendicular), hydrogen bond, and hydrophobic interactions and interacts with HTR2C and NR3C1 through hydrogen bond and hydrophobic interactions. These targets are involved in serotonin, dopamine, and glucocorticoid signaling pathways. These interactions suggest that escitalopram can bind to multiple neurotransmitter and hormone receptors regulating the serotonin system, dopamine system, and stress response through noncovalent interactions. Thus, the antidepressant effects of escitalopram may be related to the modulation of multiple neurotransmission and stress regulation mechanisms.</p></sec></sec><sec id="sec-0019"><title>4. Discussion</title><p>Cipriani and colleagues conducted a comprehensive evaluation of 21 commonly used antidepressants for the acute treatment of MDD in adults, based on the best available evidence. The study assessed the efficacy (measured by remission rates) and tolerability (measured by dropout rates) of these medications. Their analyses found that amitriptyline, mirtazapine, and escitalopram were among the most effective drugs for treating MDD, while fluoxetine and trazodone ranked lower [<xref rid="bib-0004" ref-type="bibr">4</xref>]. In our study, we further explored the mechanisms of action of these three most effective antidepressants using NP and molecular docking techniques. Venn diagram analysis revealed both overlapping and distinct targets for amitriptyline, mirtazapine, and escitalopram in the treatment of MDD. A total of 48 common targets were identified, which were likely crucial for the antidepressant effects of these drugs. These common targets primarily involved pathways closely related to antidepressant activity, including serotonergic (5‐HT) and dopaminergic pathways. Antidepressants work by inhibiting serotonin reuptake or directly acting on these receptors, thereby increasing serotonin concentration in the synaptic cleft [<xref rid="bib-0044" ref-type="bibr">44</xref>]. Additionally, antidepressants like amitriptyline regulate mood by modulating dopamine receptors (DRD1, DRD2, DRD3, DRD4, and DRD5), which play key roles in motivation, pleasure, and reward systems. Monoamine transporters responsible for the reuptake of NE (SLC6A2), dopamine (SLC6A3), and serotonin (SLC6A4) are also key targets for antidepressant action. TCAs, such as amitriptyline, primarily enhance NE and serotonin neurotransmission by inhibiting the reuptake of SLC6A2 and SLC6A4. This multitarget mechanism likely contributes to the higher efficacy of these drugs in the treatment of MDD.</p><sec id="sec-0020"><title>4.1. Common Targets and Shared Mechanisms</title><p>The common targets of the three drugs are also associated with the side effects of antidepressants. For instance, blocking adrenergic receptors (ADRA1A, ADRA1B, ADRA1D, ADRA2A, ADRA2B, and ADRA2C) may result in hypotension, dizziness, and bradycardia [<xref rid="bib-0045" ref-type="bibr">45</xref>]. Excessive activation of dopamine receptors can lead to motor disturbances, tremors, anxiety, and agitation [<xref rid="bib-0046" ref-type="bibr">46</xref>]. Long‐term use of these drugs, particularly TCAs such as amitriptyline or antipsychotics, may result in drug‐induced extrapyramidal symptoms. Some antidepressants, such as mirtazapine, have sedative and anxiolytic effects; however, drowsiness, weight gain, and increased appetite are caused by the blockage of HRH1 receptors [<xref rid="bib-0047" ref-type="bibr">47</xref>, <xref rid="bib-0048" ref-type="bibr">48</xref>]. Overactivation of postsynaptic serotonin receptors can result in sexual dysfunction, weight gain, nausea, anxiety, and insomnia [<xref rid="bib-0044" ref-type="bibr">44</xref>]. Specifically, HTR2C is linked to weight gain, while HTR3A is associated with nausea and vomiting. Inhibition of monoamine transporters, such as SLC6A4, may also lead to sexual dysfunction, including reduced libido and erectile dysfunction. MAPK14 is involved in cell proliferation and inflammation, and antidepressants may regulate this pathway to reduce depression‐related neuroinflammation [<xref rid="bib-0049" ref-type="bibr">49</xref>, <xref rid="bib-0050" ref-type="bibr">50</xref>].</p></sec><sec id="sec-0021"><title>4.2. Functional Roles of Core Targets in Depression Pathophysiology and Clinical Relevance</title><p>To bridge the gap between molecular mechanisms and clinical applications, we further analyzed the depression‐related functions of four core targets (DRD2, CYP2D6, MAOB, and SLC6A4).</p><p>Dopamine D2 receptor–targeting agents are widely used to treat neuropsychiatric disorders, including depression. In depression, impaired DRD2 signaling is closely linked with anhedonia and psychomotor retardation—two hallmark symptoms. A neuroimaging study shows that sustained D2/D3 receptor blockade in healthy volunteers induces these negative symptoms, which are correlated with reduced striatal responses to reward cues [<xref rid="bib-0051" ref-type="bibr">51</xref>]. Thus, targeting DRD2 may help alleviate reward‐related deficits in depression.</p><p>As a major drug‐metabolizing enzyme, CYP2D6 plays a critical role in antidepressant metabolism. A large prospective cohort study of 921 patients demonstrates that poor efficacy of paroxetine is associated with ultrarapid metabolizer status, while lower CYP2D6 activity scores are correlated with a higher risk of adverse reactions [<xref rid="bib-0052" ref-type="bibr">52</xref>]. These findings highlight the clinical value of CYP2D6 metabolic phenotype for personalized antidepressant therapy. Elevated MAOB distribution volume, an index of MAOB density, is reported in the prefrontal cortex of patients with major depressive episodes [<xref rid="bib-0053" ref-type="bibr">53</xref>]. Increased MAOB activity reduces dopamine availability and increases oxidative stress—changes that are poorly addressed by standard SSRIs. Thus, MAOB inhibition may benefit patients with depression who exhibit anhedonia or other dopamine‐related symptoms, supporting the use of MAOB inhibitors as adjunctive treatment for SSRI‐resistant depression.</p><p>The serotonin transporter (5‐HTT), encoded by SLC6A4, terminates serotonergic signaling by recycling serotonin from the synaptic space into presynaptic neurons [<xref rid="bib-0054" ref-type="bibr">54</xref>]. Many antidepressants (e.g., SSRIs and SNRIs) act by binding to 5‐HTT and inhibiting this reuptake process. Carriers of the serotonin‐transporter‐linked polymorphic region (5‐HTTLPR) long (L) allele show better antidepressant response and fewer adverse reactions, particularly with SSRIs and in European populations [<xref rid="bib-0055" ref-type="bibr">55</xref>], suggesting that 5‐HTTLPR genotyping may guide personalized antidepressant treatment.</p></sec><sec id="sec-0022"><title>4.3. Drug‐Specific Mechanisms and Key Targets</title><sec id="sec-0023"><title>4.3.1. Amitriptyline</title><p>Screening results of the core targets indicate that the key targets mediating the effects of the three drugs on MDD differ. In addition to acting on monoamine receptors, amitriptyline interacts with CYP450 enzymes (such as CYP3A4, CYP2C19, CYP1A2, CYP2C9, and CYP3A5), thereby affecting the metabolism of drugs by these enzymes. This interaction may lead to increased plasma concentrations of amitriptyline, which can cause side effects such as drowsiness, dry mouth, or arrhythmias. Due to the significant polymorphism of CYP450 enzymes [<xref rid="bib-0056" ref-type="bibr">56</xref>], individuals with high CYP2D6 activity (ultrarapid metabolizers) may clear the drug too quickly, reducing its therapeutic efficacy [<xref rid="bib-0057" ref-type="bibr">57</xref>]. Amitriptyline is metabolized by CYP2C19 into its active metabolite nortriptyline, which is also a pharmacologically active TCA.</p></sec><sec id="sec-0024"><title>4.3.2. Mirtazapine</title><p>Unlike amitriptyline and escitalopram, the key targets of mirtazapine are monoamine transporters (SLC6A3, SLC6A4, and SLC6A2) and serotonin receptors (HTR1A, HTR2A, HTR2C, and HTR3A). This finding supports the known mechanism of action of mirtazapine. Mirtazapine is an α2‐adrenergic receptor antagonist, which has an indirect effect on NE and 5‐HT levels in the brain [<xref rid="bib-0058" ref-type="bibr">58</xref>]. By inhibiting α2 autoreceptors, mirtazapine increases NE release, which contributes to improved sleep [<xref rid="bib-0059" ref-type="bibr">59</xref>]. Unlike other SSRIs, mirtazapine enhances sleep efficiency and continuity without suppressing rapid eye movement (REM) sleep [<xref rid="bib-0060" ref-type="bibr">60</xref>]. Additionally, by inhibiting α2 heteroreceptors, mirtazapine further promotes serotonin release in the brain. Mirtazapine also antagonizes HTR2 and HTR3 receptors; HTR2 antagonists help alleviate serotonin‐related anxiety symptoms, while HTR3 antagonists help prevent side effects like nausea and gastrointestinal side effects [<xref rid="bib-0061" ref-type="bibr">61</xref>, <xref rid="bib-0062" ref-type="bibr">62</xref>]. As a result, mirtazapine enhances the transmission of serotonin in mood‐improving pathways while avoiding some of the negative side effects associated with other serotonin receptor subtypes, such as sexual dysfunction or nausea [<xref rid="bib-0059" ref-type="bibr">59</xref>]. This dual mechanism may contribute to mirtazapine’s antidepressant and anxiolytic properties.</p></sec><sec id="sec-0025"><title>4.3.3. Escitalopram</title><p>The primary targets of escitalopram include serotonin (5‐HT) receptors (HTR2A, HTR1A, HTR1B, HTR2C, and HTR3A), monoamine transporters (SLC6A4), and SRC. Escitalopram inhibits SLC6A4, leading to an increase in serotonin levels in the synaptic cleft [<xref rid="bib-0063" ref-type="bibr">63</xref>]. This elevation in synaptic serotonin desensitizes postsynaptic HTR2A and HTR1A receptors [<xref rid="bib-0064" ref-type="bibr">64</xref>], which results in a reduction in anxiety and depression in patients with MDD [<xref rid="bib-0065" ref-type="bibr">65</xref>, <xref rid="bib-0066" ref-type="bibr">66</xref>]. Additionally, the rise in serotonin levels activates HTR1B receptors, reducing aggression and impulsivity in depressive patients. The high polymorphism in the SLC6A4 gene affects the efficacy of escitalopram, posing challenges for personalized clinical treatment [<xref rid="bib-0067" ref-type="bibr">67</xref>]. Escitalopram indirectly modulates HTR2C and HTR3A receptors. Desensitization of HTR2C may improve anxiety symptoms and appetite, potentially leading to weight gain [<xref rid="bib-0068" ref-type="bibr">68</xref>]. Modulating HTR3A‐related pathways can reduce common SSRI side effects, including nausea and gastrointestinal disturbances [<xref rid="bib-0069" ref-type="bibr">69</xref>]. SRC is involved in intracellular pathways related to cell growth, survival, and differentiation, which are crucial for brain development and neuroplasticity. Escitalopram’s interaction with SRC may improve cognitive functions such as memory and attention in MDD patients, although specific evidence supporting SRC’s role in escitalopram‐mediated effects on MDD is lacking. These findings underscore the importance of target differences among these drugs in treating MDD and provide new insights for personalized treatment strategies.</p></sec></sec><sec id="sec-0026"><title>4.4. Pathway Enrichment Analysis</title><p>The enrichment analysis indicated that the antidepressant effects of the three drugs involve GPCRs, and the key 5‐HT receptors are all GPCRs, highlighting their crucial role in regulating mood and alleviating depressive symptoms. The three antidepressants influence synaptic transmission, primarily by increasing neurotransmitter levels (5‐HT and NE) in the synaptic cleft. For example, escitalopram increases serotonin levels by inhibiting the SLC6A4‐mediated serotonin reuptake. Amitriptyline affects both serotonin and NE, and mirtazapine enhances NE and serotonin release by antagonizing α2 receptors. The “neuroactive ligand–receptor interaction” pathway, which plays a key role in transmitting signals between neurons via neurotransmitters, is central to the functions of all three drugs. However, the mechanisms of action of the three drugs differ. Escitalopram affects 5‐HT receptors, especially HTR3A. The highly selective mechanism of action of escitalopram results in reduced SSRI side effects. Thus, escitalopram is a first‐line treatment for anxiety and depression. In contrast, amitriptyline has broader effects, including effects on calcium signaling, which contribute to the effects of amitriptyline on complex depressive symptoms. However, the broad effects of amitriptyline result in more side effects. Amitriptyline antagonizes histamine H1 and α1‐adrenergic receptors, leading to sedation and weight gain. Mirtazapine blocks α2‐adrenergic receptors, leading to more NE release and faster sleep improvements compared with the other two drugs [<xref rid="bib-0070" ref-type="bibr">70</xref>]. Mirtazapine improves sleep efficiency and continuity, and, in contrast to other SSRIs, mirtazapine does not suppress REM sleep. Mirtazapine induces both serotonin and NE release, striking a balance between efficacy and fewer serotonin‐related side effects [<xref rid="bib-0071" ref-type="bibr">71</xref>].</p><p>Enrichment analysis indicates that the antidepressant effects of all three drugs involve GPCRs, with key 5‐HT receptors being GPCRs [<xref rid="bib-0072" ref-type="bibr">72</xref>, <xref rid="bib-0073" ref-type="bibr">73</xref>], highlighting their critical role in mood regulation and alleviation of depressive symptoms. As described, these antidepressants intervene in synaptic transmission primarily by affecting neurotransmitter levels in the synaptic cleft (serotonin and NE). The “Neuroactive Ligand–Receptor Interaction” pathway plays a crucial role in neurotransmitter signaling between neurons and is central to the function of all three drugs [<xref rid="bib-0045" ref-type="bibr">45</xref>, <xref rid="bib-0074" ref-type="bibr">74</xref>]. However, the mechanisms of these drugs differ. Escitalopram primarily affects 5‐HT receptors, particularly HTR3A, with its highly selective action reducing SSRI‐associated side effects, making escitalopram a first‐line treatment for anxiety and depression [<xref rid="bib-0004" ref-type="bibr">4</xref>, <xref rid="bib-0075" ref-type="bibr">75</xref>]. In contrast, amitriptyline has a broader mechanism of action, including effects on calcium signaling, which contribute to its impact on complex depressive symptoms. Amitriptyline antagonizes histamine H1 and α1‐adrenergic receptors, leading to sedation and weight gain.</p></sec><sec id="sec-0027"><title>4.5. Molecular Docking Results</title><p>The molecular docking results revealed similarities in how the three drugs bind to their targets. All three drugs show good affinity for SLC6A4, suggesting that their antidepressant effects are largely driven by regulating serotonin reuptake, thereby increasing serotonin concentration in the synaptic cleft. The binding interactions involve π‐stacking, hydrogen bonds, and hydrophobic interactions, which contribute to the stability of the drug‐target complexes. Stable binding enhances both affinity and efficacy. However, the docking results also showed differences among the three drugs. Amitriptyline exhibited stronger affinity for MAOB and DRD2, highlighting its dual role in regulating dopamine and serotonin transport, which supports its potent antidepressant effects [<xref rid="bib-0076" ref-type="bibr">76</xref>]. Amitriptyline, mirtazapine, and escitalopram may indirectly influence MAO activity through their modulation of neurotransmitters such as serotonin, dopamine, and NE. On the one hand, the broad action of amitriptyline contributes to its more frequent side effects. Mirtazapine, on the other hand, targets both 5‐HT receptors and the cholinergic system [<xref rid="bib-0008" ref-type="bibr">8</xref>, <xref rid="bib-0045" ref-type="bibr">45</xref>], with a relatively balanced affinity. This suggests that mirtazapine’s broad antidepressant mechanism may benefit different types of patients. Compared with the other two drugs, escitalopram’s target affinity was slightly lower. However, it binds effectively to serotonin system regulators, such as SLC6A4 and HTR2C, supporting its function as an SSRI. Additionally, escitalopram’s interaction with the glucocorticoid receptor NR3C1 is associated with its role in stress regulation, mood stabilization, and anxiety relief [<xref rid="bib-0077" ref-type="bibr">77</xref>], extending escitalopram’s effects beyond the serotonin system.</p></sec><sec id="sec-0028"><title>4.6. Clinical Implications and Personalized Antidepressant Therapy</title><p>This study explored the key targets and mechanisms of action of three antidepressants: amitriptyline, mirtazapine, and escitalopram. These drugs reflect distinct antidepressant mechanisms through different targets and interactions. Amitriptyline demonstrates broader and stronger target binding, making it more effective for patients with more severe depression, but it also causes more side effects [<xref rid="bib-0078" ref-type="bibr">78</xref>]. Mirtazapine has a wider range of target distribution and fewer side effects [<xref rid="bib-0079" ref-type="bibr">79</xref>], potentially making it effective for a broader range of patients. Escitalopram, as an SSRI, is well‐suited for patients with serotonin system dysfunction and has better tolerability compared to the other two drugs [<xref rid="bib-0080" ref-type="bibr">80</xref>]. The molecular docking results in this study highlight the differences in target binding, providing valuable insights for further drug optimization. As a result, combining different antidepressants can enhance therapeutic effects while balancing potential side effects [<xref rid="bib-0081" ref-type="bibr">81</xref>]. For example, the well‐known “California rocket fuel” combination of mirtazapine (an α2 antagonist and 5‐HT2/5‐HT3 blocker) with venlafaxine (a serotonin‐NE reuptake inhibitor) has shown favorable outcomes for treatment‐resistant depression [<xref rid="bib-0082" ref-type="bibr">82</xref>–<xref rid="bib-0084" ref-type="bibr">84</xref>]. Given the slow progress in developing new antidepressants, future research should focus on exploring targets to develop more precise antidepressants. Emphasizing the clinical application of existing effective drugs can quickly benefit patients with MDD. Future drug development should aim to produce medications with both high efficacy and better tolerability. Additionally, exploring more individualized treatment approaches based on patient differences is a viable direction for future studies.</p></sec></sec><sec id="sec-0029"><title>5. Limitations</title><p>This study provides valuable insights into the similarities and differences in the antidepressant mechanisms of amitriptyline, mirtazapine, and escitalopram. However, the study has several limitations. The computational biology methods used in the study rely on existing data resources and may overlook the complexity of drug interactions in vivo. Future studies should refine experimental validation through in vitro or in vivo research to confirm the computational predictions of this study and ensure clinical relevance. While focusing on key targets and pathways is important, the potential influence of other targets and mechanisms on antidepressant effects cannot be ruled out. Molecular docking reveals binding affinities between drugs and their targets but does not account for dynamic interactions over time, protein flexibility, or potential in vivo conformational changes. Antidepressant treatments require extended treatment; thus, factors such as patient willingness, tolerance to side effects, personality traits, financial situations, and family support also impact the effectiveness of treatment. This study considered the genetic specificity of metabolic enzymes and receptor polymorphisms but did not include them in the research due to the limitations of the study’s scope. Additionally, environmental, psychological, and comorbid factors are not sufficiently reflected in computational models, which is a common limitation of such studies.</p></sec><sec id="sec-0030"><title>6. Conclusions</title><p>The similarities and differences in antidepressant effects and side‐effect mechanisms of amitriptyline, mirtazapine, and escitalopram were explored using NP. Online databases were leveraged to identify overlapping and independent targets for the three drugs in the treatment of MDD. The targets primarily involved “chemical synaptic transmission” and “G protein‐coupled receptor signaling pathway.“ Key pathways, including “Neuroactive ligand‐receptor interaction,” “Calcium signaling pathway,” and “Serotonergic synapse,” played crucial roles. Molecular docking indicates that specific binding of amitriptyline, mirtazapine, and escitalopram to multiple targets, including MAOB, SLC6A4, DRD2, HTR2C, and SLC6A3, contributes to their antidepressant effects and potential side effects. These drugs share common mechanisms of action, such as the regulation of 5‐HT, NE, and dopamine. However, the drugs differ in target specificity, pathways, and binding modes. Amitriptyline exhibits stronger antidepressant effects and broader binding sites, making it suitable for complex MDD cases but also causing more side effects like drowsiness, dry mouth, and arrhythmia. Individual variations in metabolism also impact the efficacy of amitriptyline. The effects of mirtazapine are elicited through monoamine transporters and 5‐HT receptors. Thus, mirtazapine evokes broad target modulation, reliable efficacy, and fewer serotonin‐related side effects, such as gastrointestinal issues and sexual dysfunction. The unique blockade of α2‐adrenergic receptors by mirtazapine improves sleep, supporting its clinical use as a first‐line treatment for depression and anxiety. Escitalopram specifically targets 5‐HT‐related receptors and has a narrower scope than amitriptyline, with fewer side effects. Escitalopram may also improve attention and memory. These findings provide important evidence for the first‐line use of these drugs in treating MDD and support the development of personalized treatment strategies.</p></sec><sec id="sec-0031"><title>Author Contributions</title><p>Qiuyu Zhang contributed to the acquisition and interpretation of data, and drafted the manuscript. Chuanjun Zhuo contributed to the conception and design of the work, interpretation of data, drafting of the manuscript, and critical revision for important intellectual content. Haitao Song, Jiatong Zou, Ranli Li, Xiaoyan Ma, Ximing Chen, Yachen Li, Lei Yang, Lina Wang, Chao Li, and Hongjun Tian contributed to the acquisition and interpretation of data and critically revised the manuscript for important intellectual content.</p></sec><sec id="sec-0032"><title>Funding</title><p>This work was supported by grants from the National Natural Science Foundation of China (Grants 82171503 and 81871052) awarded to Chuanjun Zhuo.</p></sec><sec id="sec-0033"><title>Disclosure</title><p>All authors have read and approved the final manuscript.</p></sec><sec sec-type="COI-statement" id="sec-0034"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec></body><back><sec sec-type="data-availability" id="sec-0036"><title>Data Availability Statement</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list><ref id="bib-0001"><label>1</label><mixed-citation publication-type="journal" id="cit-0001">
+<string-name name-style="western">
+<surname>GBD Mental Disorders Collaborators</surname>
+</string-name>, <article-title>Global, Regional, and National Burden of 12 Mental Disorders in 204 Countries and Territories, 1990–2019: A Systematic Analysis for the Global Burden of Disease Study 2019</article-title>, <source>Lancet Psychiatry</source>. (<year>2022</year>) <volume>9</volume>, no. 2, <fpage>137</fpage>–<lpage>150</lpage>, <pub-id pub-id-type="doi">10.1016/S2215-0366(21)00395-3</pub-id>.<pub-id pub-id-type="pmcid">PMC8776563</pub-id><pub-id pub-id-type="pmid">35026139</pub-id></mixed-citation></ref><ref id="bib-0002"><label>2</label><mixed-citation publication-type="journal" id="cit-0002">
+<string-name name-style="western">
+<surname>GBD 2021 Diseases and Injuries Collaborators</surname>
+</string-name>, <article-title>Global Incidence, Prevalence, Years Lived With Disability (YLDs), Disability-Adjusted Life-Years (DALYs), and Healthy Life Expectancy (HALE) for 371 Diseases and Injuries in 204 Countries and Territories and 811 Subnational Locations, 1990–2021: A Systematic Analysis for the Global Burden of Disease Study 2021</article-title>, <source>The Lancet</source>. (<year>2024</year>) <volume>403</volume>, no. 10440, <fpage>2133</fpage>–<lpage>2161</lpage>, <pub-id pub-id-type="doi">10.1016/S0140-6736(24)00757-8</pub-id>.<pub-id pub-id-type="pmcid">PMC11122111</pub-id><pub-id pub-id-type="pmid">38642570</pub-id></mixed-citation></ref><ref id="bib-0003"><label>3</label><mixed-citation publication-type="journal" id="cit-0003">
+<string-name name-style="western">
+<surname>García-Velázquez</surname>
+<given-names>R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Jokela</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Rosenström</surname>
+<given-names>T. H.</given-names>
+</string-name>, <article-title>The Varying Burden of Depressive Symptoms Across Adulthood: Results From Six NHANES Cohorts</article-title>, <source>Journal of Affective Disorders</source>. (<year>2019</year>) <volume>246</volume>, <fpage>290</fpage>–<lpage>299</lpage>, <pub-id pub-id-type="doi">10.1016/j.jad.2018.12.059</pub-id>.<pub-id pub-id-type="pmid">30594042</pub-id></mixed-citation></ref><ref id="bib-0004"><label>4</label><mixed-citation publication-type="journal" id="cit-0004">
+<string-name name-style="western">
+<surname>Cipriani</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Furukawa</surname>
+<given-names>T. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Salanti</surname>
+<given-names>G.</given-names>
+</string-name>, et al.<article-title>Comparative Efficacy and Acceptability of 21 Antidepressant Drugs for the Acute Treatment of Adults With Major Depressive Disorder: A Systematic Review and Network Meta-Analysis</article-title>, <source>Lancet</source>. (<year>2018</year>) <volume>391</volume>, no. 10128, <fpage>1357</fpage>–<lpage>1366</lpage>, <pub-id pub-id-type="doi">10.1016/S0140-6736(17)32802-7</pub-id>.<pub-id pub-id-type="pmcid">PMC5889788</pub-id><pub-id pub-id-type="pmid">29477251</pub-id></mixed-citation></ref><ref id="bib-0005"><label>5</label><mixed-citation publication-type="journal" id="cit-0005">
+<string-name name-style="western">
+<surname>Larrey</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Amouyal</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Pessayre</surname>
+<given-names>D.</given-names>
+</string-name>, et al.<article-title>Amitriptyline-Induced Prolonged Cholestasis</article-title>, <source>Gastroenterology</source>. (<year>1988</year>) <volume>94</volume>, no. 1, <fpage>200</fpage>–<lpage>203</lpage>, <pub-id pub-id-type="doi">10.1016/0016-5085(88)90631-2</pub-id>.<pub-id pub-id-type="pmid">3335290</pub-id></mixed-citation></ref><ref id="bib-0006"><label>6</label><mixed-citation publication-type="journal" id="cit-0006">
+<string-name name-style="western">
+<surname>Scollins</surname>
+<given-names>M. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Robinson</surname>
+<given-names>D. S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nies</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>Cardiotoxicity of Amitriptyline</article-title>, <source>The Lancet</source>. (<year>1972</year>) <volume>300</volume>, no. 7788, <pub-id pub-id-type="doi">10.1016/S0140-6736(72)92631-1</pub-id>, <elocation-id>1202</elocation-id>.<pub-id pub-id-type="pmid">4117629</pub-id></mixed-citation></ref><ref id="bib-0007"><label>7</label><mixed-citation publication-type="journal" id="cit-0007">
+<string-name name-style="western">
+<surname>Brueckle</surname>
+<given-names>M. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Thomas</surname>
+<given-names>E. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Seide</surname>
+<given-names>S. E.</given-names>
+</string-name>, et al.<article-title>Amitriptyline’s Anticholinergic Adverse Drug Reactions—A Systematic Multiple-Indication Review and Meta-Analysis</article-title>, <source>PLoS ONE</source>. (<year>2023</year>) <volume>18</volume>, no. 4, <pub-id pub-id-type="doi">10.1371/journal.pone.0284168</pub-id>, <elocation-id>e0284168</elocation-id>.<pub-id pub-id-type="pmcid">PMC10075391</pub-id><pub-id pub-id-type="pmid">37018325</pub-id></mixed-citation></ref><ref id="bib-0008"><label>8</label><mixed-citation publication-type="journal" id="cit-0008">
+<string-name name-style="western">
+<surname>Anttila</surname>
+<given-names>S. A. K.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Leinonen</surname>
+<given-names>E. V. J.</given-names>
+</string-name>, <article-title>A Review of the Pharmacological and Clinical Profile of Mirtazapine</article-title>, <source>CNS Drug Reviews</source>. (<year>2001</year>) <volume>7</volume>, no. 3, <fpage>249</fpage>–<lpage>264</lpage>, <pub-id pub-id-type="doi">10.1111/j.1527-3458.2001.tb00198.x</pub-id>.<pub-id pub-id-type="pmcid">PMC6494141</pub-id><pub-id pub-id-type="pmid">11607047</pub-id></mixed-citation></ref><ref id="bib-0009"><label>9</label><mixed-citation publication-type="journal" id="cit-0009">
+<string-name name-style="western">
+<surname>Watanabe</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Omori</surname>
+<given-names>I. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Nakagawa</surname>
+<given-names>A.</given-names>
+</string-name>, et al.<article-title>Mirtazapine Versus Other Antidepressive Agents for Depression</article-title>, <source>Cochrane Database of Systematic Reviews</source>. (<year>2011</year>) <volume>2011</volume>, no. 12, <pub-id pub-id-type="doi">10.1002/14651858.CD006528.pub2</pub-id>, <elocation-id>CD006528</elocation-id>.<pub-id pub-id-type="pmcid">PMC4158430</pub-id><pub-id pub-id-type="pmid">22161405</pub-id></mixed-citation></ref><ref id="bib-0010"><label>10</label><mixed-citation publication-type="journal" id="cit-0010">
+<string-name name-style="western">
+<surname>Cipriani</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Santilli</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Furukawa</surname>
+<given-names>T. A.</given-names>
+</string-name>, et al.<article-title>Escitalopram Versus Other Antidepressive Agents for Depression</article-title>, <source>Cochrane Database of Systematic Reviews</source>. (<year>2016</year>) <volume>2016</volume>, no. 5, <pub-id pub-id-type="doi">10.1002/14651858.CD006532.pub2</pub-id>, <elocation-id>CD006532</elocation-id>.<pub-id pub-id-type="pmcid">PMC4164382</pub-id><pub-id pub-id-type="pmid">19370639</pub-id></mixed-citation></ref><ref id="bib-0011"><label>11</label><mixed-citation publication-type="journal" id="cit-0011">
+<string-name name-style="western">
+<surname>Baldwin</surname>
+<given-names>D. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Reines</surname>
+<given-names>E. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Guiton</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Weiller</surname>
+<given-names>E.</given-names>
+</string-name>, <article-title>Escitalopram Therapy for Major Depression and Anxiety Disorders</article-title>, <source>Annals of Pharmacotherapy</source>. (<year>2007</year>) <volume>41</volume>, no. 10, <fpage>1583</fpage>–<lpage>1592</lpage>, <pub-id pub-id-type="doi">10.1345/aph.1K089</pub-id>.<pub-id pub-id-type="pmid">17848424</pub-id></mixed-citation></ref><ref id="bib-0012"><label>12</label><mixed-citation publication-type="journal" id="cit-0012">
+<string-name name-style="western">
+<surname>Warden</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rush</surname>
+<given-names>A. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Trivedi</surname>
+<given-names>M. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Fava</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wisniewski</surname>
+<given-names>S. R.</given-names>
+</string-name>, <article-title>The STAR∗D Project Results: A Comprehensive Review of Findings</article-title>, <source>Current Psychiatry Reports</source>. (<year>2007</year>) <volume>9</volume>, no. 6, <fpage>449</fpage>–<lpage>459</lpage>, <pub-id pub-id-type="doi">10.1007/s11920-007-0061-3</pub-id>.<pub-id pub-id-type="pmid">18221624</pub-id></mixed-citation></ref><ref id="bib-0013"><label>13</label><mixed-citation publication-type="journal" id="cit-0013">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Qin</surname>
+<given-names>X.-M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tian</surname>
+<given-names>J.-S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>X.-X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Du</surname>
+<given-names>G.-H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Y.-Z.</given-names>
+</string-name>, <article-title>Integrated Network Pharmacology and Metabolomics to Dissect the Combination Mechanisms of <italic toggle="yes">Bupleurum Chinense</italic> DC-<italic toggle="yes">Paeonia lactiflora</italic> Pall Herb Pair for Treating Depression</article-title>, <source>Journal of Ethnopharmacology</source>. (<year>2021</year>) <volume>264</volume>, <pub-id pub-id-type="doi">10.1016/j.jep.2020.113281</pub-id>, <elocation-id>113281</elocation-id>.<pub-id pub-id-type="pmid">32810624</pub-id></mixed-citation></ref><ref id="bib-0014"><label>14</label><mixed-citation publication-type="journal" id="cit-0014">
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>Q.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>W.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>H.</given-names>
+</string-name>, et al.<article-title>Network Pharmacology and Molecular Docking Analysis on the Mechanism of Baihe Zhimu Decoction in the Treatment of Postpartum Depression</article-title>, <source>Medicine</source>. (<year>2022</year>) <volume>101</volume>, no. 43, <pub-id pub-id-type="doi">10.1097/MD.0000000000029323</pub-id>, <elocation-id>e29323</elocation-id>.<pub-id pub-id-type="pmcid">PMC9622608</pub-id><pub-id pub-id-type="pmid">36316904</pub-id></mixed-citation></ref><ref id="bib-0015"><label>15</label><mixed-citation publication-type="journal" id="cit-0015">
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Su</surname>
+<given-names>L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Shi</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>Network Pharmacology and Transcriptomics to Explore the Pharmacological Mechanisms of 20(S)-Protopanaxatriol in the Treatment of Depression</article-title>, <source>International Journal of Molecular Sciences</source>. (<year>2024</year>) <volume>25</volume>, no. 14, <pub-id pub-id-type="doi">10.3390/ijms25147574</pub-id>, <elocation-id>7574</elocation-id>.<pub-id pub-id-type="pmcid">PMC11276827</pub-id><pub-id pub-id-type="pmid">39062817</pub-id></mixed-citation></ref><ref id="bib-0016"><label>16</label><mixed-citation publication-type="journal" id="cit-0016">
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tian</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>R.</given-names>
+</string-name>, et al.<article-title>Molecular Mechanisms of Quetiapine Bidirectional Regulation of Bipolar Depression and Mania Based on Network Pharmacology and Molecular Docking: Evidence From Computational Biology</article-title>, <source>Journal of Affective Disorders</source>. (<year>2024</year>) <volume>355</volume>, <fpage>528</fpage>–<lpage>539</lpage>, <pub-id pub-id-type="doi">10.1016/j.jad.2024.03.096</pub-id>.<pub-id pub-id-type="pmid">38518857</pub-id></mixed-citation></ref><ref id="bib-0017"><label>17</label><mixed-citation publication-type="journal" id="cit-0017">
+<string-name name-style="western">
+<surname>Hopkins</surname>
+<given-names>A. L.</given-names>
+</string-name>, <article-title>Network Pharmacology: The Next Paradigm in Drug Discovery</article-title>, <source>Nature Chemical Biology</source>. (<year>2008</year>) <volume>4</volume>, no. 11, <fpage>682</fpage>–<lpage>690</lpage>, <pub-id pub-id-type="doi">10.1038/nchembio.118</pub-id>.<pub-id pub-id-type="pmid">18936753</pub-id></mixed-citation></ref><ref id="bib-0018"><label>18</label><mixed-citation publication-type="journal" id="cit-0018">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>D.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>W.</given-names>
+</string-name>, et al.<article-title>Network Pharmacology: Towards the Artificial Intelligence-Based Precision Traditional Chinese Medicine</article-title>, <source>Briefings in Bioinformatics</source>. (<year>2024</year>) <volume>25</volume>, no. 1, <pub-id pub-id-type="doi">10.1093/bib/bbad518</pub-id>, <elocation-id>bbad518</elocation-id>.<pub-id pub-id-type="pmcid">PMC10777171</pub-id><pub-id pub-id-type="pmid">38197310</pub-id></mixed-citation></ref><ref id="bib-0019"><label>19</label><mixed-citation publication-type="journal" id="cit-0019">
+<string-name name-style="western">
+<surname>Nogales</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mamdouh</surname>
+<given-names>Z. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>List</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kiel</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Casas</surname>
+<given-names>A. I.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Schmidt</surname>
+<given-names>H. H. H. W.</given-names>
+</string-name>, <article-title>Network Pharmacology: Curing Causal Mechanisms Instead of Treating Symptoms</article-title>, <source>Trends in Pharmacological Sciences</source>. (<year>2022</year>) <volume>43</volume>, no. 2, <fpage>136</fpage>–<lpage>150</lpage>, <pub-id pub-id-type="doi">10.1016/j.tips.2021.11.004</pub-id>.<pub-id pub-id-type="pmid">34895945</pub-id></mixed-citation></ref><ref id="bib-0020"><label>20</label><mixed-citation publication-type="journal" id="cit-0020">
+<string-name name-style="western">
+<surname>Wishart</surname>
+<given-names>D. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Knox</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>A. C.</given-names>
+</string-name>, et al.<article-title>DrugBank: A Comprehensive Resource for in Silico Drug Discovery and Exploration</article-title>, <source>Nucleic Acids Research</source>. (<year>2006</year>) <volume>34</volume>, no. 90001, <fpage>D668</fpage>–<lpage>D672</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkj067</pub-id>.<pub-id pub-id-type="pmcid">PMC1347430</pub-id><pub-id pub-id-type="pmid">16381955</pub-id></mixed-citation></ref><ref id="bib-0021"><label>21</label><mixed-citation publication-type="journal" id="cit-0021">
+<string-name name-style="western">
+<surname>Zhou</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>D.</given-names>
+</string-name>, et al.<article-title>TTD: <italic toggle="yes">Therapeutic Target Database</italic> Describing Target Druggability Information</article-title>, <source>Nucleic Acids Research</source>. (<year>2024</year>) <volume>52</volume>, no. D1, <fpage>D1465</fpage>–<lpage>D1477</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkad751</pub-id>.<pub-id pub-id-type="pmcid">PMC10767903</pub-id><pub-id pub-id-type="pmid">37713619</pub-id></mixed-citation></ref><ref id="bib-0022"><label>22</label><mixed-citation publication-type="journal" id="cit-0022">
+<string-name name-style="western">
+<surname>Ru</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>P.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>TCMSP: A Database of Systems Pharmacology for Drug Discovery From Herbal Medicines</article-title>, <source>Journal of Cheminformatics</source>. (<year>2014</year>) <volume>6</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/1758-2946-6-13</pub-id>, <elocation-id>13</elocation-id>.<pub-id pub-id-type="pmcid">PMC4001360</pub-id><pub-id pub-id-type="pmid">24735618</pub-id></mixed-citation></ref><ref id="bib-0023"><label>23</label><mixed-citation publication-type="journal" id="cit-0023">
+<string-name name-style="western">
+<surname>UniProt Consortium</surname>
+</string-name>, <article-title>UniProt: The Universal Protein Knowledgebase in 2023</article-title>, <source>Nucleic Acids Research</source>. (<year>2023</year>) <volume>51</volume>, no. D1, <fpage>D523</fpage>–<lpage>D531</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkac1052</pub-id>.<pub-id pub-id-type="pmcid">PMC9825514</pub-id><pub-id pub-id-type="pmid">36408920</pub-id></mixed-citation></ref><ref id="bib-0024"><label>24</label><mixed-citation publication-type="journal" id="cit-0024">
+<string-name name-style="western">
+<surname>Freshour</surname>
+<given-names>S. L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kiwala</surname>
+<given-names>S.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cotto</surname>
+<given-names>K. C.</given-names>
+</string-name>, et al.<article-title>Integration of the Drug-Gene Interaction Database (DGIdb 4.0) With Open Crowdsource Efforts</article-title>, <source>Nucleic Acids Research</source>. (<year>2021</year>) <volume>49</volume>, no. D1, <fpage>D1144</fpage>–<lpage>D1151</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkaa1084</pub-id>.<pub-id pub-id-type="pmcid">PMC7778926</pub-id><pub-id pub-id-type="pmid">33237278</pub-id></mixed-citation></ref><ref id="bib-0025"><label>25</label><mixed-citation publication-type="journal" id="cit-0025">
+<string-name name-style="western">
+<surname>Yao</surname>
+<given-names>Z.-J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Dong</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Che</surname>
+<given-names>Y.-J.</given-names>
+</string-name>, et al.<article-title>TargetNet: A Web Service for Predicting Potential Drug-Target Interaction Profiling via Multi-Target SAR Models</article-title>, <source>Journal of Computer-Aided Molecular Design</source>. (<year>2016</year>) <volume>30</volume>, no. 5, <fpage>413</fpage>–<lpage>424</lpage>, <pub-id pub-id-type="doi">10.1007/s10822-016-9915-2</pub-id>.<pub-id pub-id-type="pmid">27167132</pub-id></mixed-citation></ref><ref id="bib-0026"><label>26</label><mixed-citation publication-type="journal" id="cit-0026">
+<string-name name-style="western">
+<surname>Kim</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>T.</given-names>
+</string-name>, et al.<article-title>PubChem 2023 Update</article-title>, <source>Nucleic Acids Research</source>. (<year>2023</year>) <volume>51</volume>, no. D1, <fpage>D1373</fpage>–<lpage>D1380</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkac956</pub-id>.<pub-id pub-id-type="pmcid">PMC9825602</pub-id><pub-id pub-id-type="pmid">36305812</pub-id></mixed-citation></ref><ref id="bib-0027"><label>27</label><mixed-citation publication-type="journal" id="cit-0027">
+<string-name name-style="western">
+<surname>Daina</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Michielin</surname>
+<given-names>O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Zoete</surname>
+<given-names>V.</given-names>
+</string-name>, <article-title>SwissTargetPrediction: Updated Data and New Features for Efficient Prediction of Protein Targets of Small Molecules</article-title>, <source>Nucleic Acids Research</source>. (<year>2019</year>) <volume>47</volume>, no. W1, <fpage>W357</fpage>–<lpage>W364</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkz382</pub-id>.<pub-id pub-id-type="pmcid">PMC6602486</pub-id><pub-id pub-id-type="pmid">31106366</pub-id></mixed-citation></ref><ref id="bib-0028"><label>28</label><mixed-citation publication-type="journal" id="cit-0028">
+<string-name name-style="western">
+<surname>Stelzer</surname>
+<given-names>G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rosen</surname>
+<given-names>N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Plaschkes</surname>
+<given-names>I.</given-names>
+</string-name>, et al.<article-title>The GeneCards Suite: From Gene Data Mining to Disease Genome Sequence Analyses</article-title>, <source>Current Protocols in Bioinformatics</source>. (<year>2016</year>) <volume>54</volume>, no. 1, <fpage>1.30.1</fpage>–<lpage>1.30.33</lpage>, <pub-id pub-id-type="doi">10.1002/cpbi.5</pub-id>.<pub-id pub-id-type="pmid">27322403</pub-id></mixed-citation></ref><ref id="bib-0029"><label>29</label><mixed-citation publication-type="journal" id="cit-0029">
+<string-name name-style="western">
+<surname>Piñero</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ramírez-Anguita</surname>
+<given-names>J. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Saüch-Pitarch</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>The DisGeNET Knowledge Platform for Disease Genomics: 2019 Update</article-title>, <source>Nucleic Acids Research</source>. (<year>2019</year>) <volume>48</volume>, no. D1, <fpage>D845</fpage>–<lpage>D855</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkz1021</pub-id>.<pub-id pub-id-type="pmcid">PMC7145631</pub-id><pub-id pub-id-type="pmid">31680165</pub-id></mixed-citation></ref><ref id="bib-0030"><label>30</label><mixed-citation publication-type="journal" id="cit-0030">
+<string-name name-style="western">
+<surname>Amberger</surname>
+<given-names>J. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bocchini</surname>
+<given-names>C. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Schiettecatte</surname>
+<given-names>F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Scott</surname>
+<given-names>A. F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Hamosh</surname>
+<given-names>A.</given-names>
+</string-name>, <article-title>OMIM.org: Online Mendelian Inheritance in Man (OMIM), an Online Catalog of Human Genes and Genetic Disorders</article-title>, <source>Nucleic Acids Research</source>. (<year>2015</year>) <volume>43</volume>, no. D1, <fpage>D789</fpage>–<lpage>D798</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gku1205</pub-id>.<pub-id pub-id-type="pmcid">PMC4383985</pub-id><pub-id pub-id-type="pmid">25428349</pub-id></mixed-citation></ref><ref id="bib-0031"><label>31</label><mixed-citation publication-type="journal" id="cit-0031">
+<string-name name-style="western">
+<surname>Whirl-Carrillo</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Huddart</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Gong</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>An Evidence-Based Framework for Evaluating Pharmacogenomics Knowledge for Personalized Medicine</article-title>, <source>Clinical Pharmacology &amp; Therapeutics</source>. (<year>2021</year>) <volume>110</volume>, no. 3, <fpage>563</fpage>–<lpage>572</lpage>, <pub-id pub-id-type="doi">10.1002/cpt.2350</pub-id>.<pub-id pub-id-type="pmcid">PMC8457105</pub-id><pub-id pub-id-type="pmid">34216021</pub-id></mixed-citation></ref><ref id="bib-0032"><label>32</label><mixed-citation publication-type="journal" id="cit-0032">
+<string-name name-style="western">
+<surname>Szklarczyk</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Kirsch</surname>
+<given-names>R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Koutrouli</surname>
+<given-names>M.</given-names>
+</string-name>, et al.<article-title>The STRING Database in 2023: Protein-Protein Association Networks and Functional Enrichment Analyses for Any Sequenced Genome of Interest</article-title>, <source>Nucleic Acids Research</source>. (<year>2023</year>) <volume>51</volume>, no. D1, <fpage>D638</fpage>–<lpage>D646</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkac1000</pub-id>.<pub-id pub-id-type="pmcid">PMC9825434</pub-id><pub-id pub-id-type="pmid">36370105</pub-id></mixed-citation></ref><ref id="bib-0033"><label>33</label><mixed-citation publication-type="journal" id="cit-0033">
+<string-name name-style="western">
+<surname>Shannon</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Markiel</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ozier</surname>
+<given-names>O.</given-names>
+</string-name>, et al.<article-title>Cytoscape: A Software Environment for Integrated Models of Biomolecular Interaction Networks</article-title>, <source>Genome Research</source>. (<year>2003</year>) <volume>13</volume>, no. 11, <fpage>2498</fpage>–<lpage>2504</lpage>, <pub-id pub-id-type="doi">10.1101/gr.1239303</pub-id>.<pub-id pub-id-type="pmcid">PMC403769</pub-id><pub-id pub-id-type="pmid">14597658</pub-id></mixed-citation></ref><ref id="bib-0034"><label>34</label><mixed-citation publication-type="journal" id="cit-0034">
+<string-name name-style="western">
+<surname>Jeong</surname>
+<given-names>H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Mason</surname>
+<given-names>S. P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Barabási</surname>
+<given-names>A.-L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Oltvai</surname>
+<given-names>Z. N.</given-names>
+</string-name>, <article-title>Lethality and Centrality in Protein Networks</article-title>, <source>Nature</source>. (<year>2001</year>) <volume>411</volume>, no. 6833, <fpage>41</fpage>–<lpage>42</lpage>, <pub-id pub-id-type="doi">10.1038/35075138</pub-id>.<pub-id pub-id-type="pmid">11333967</pub-id></mixed-citation></ref><ref id="bib-0035"><label>35</label><mixed-citation publication-type="journal" id="cit-0035">
+<string-name name-style="western">
+<surname>Karim</surname>
+<given-names>M. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Morshed</surname>
+<given-names>M. N.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Iqbal</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>A Network Pharmacology and Molecular-Docking-Based Approach to Identify the Probable Targets of Short-Chain Fatty-Acid-Producing Microbial Metabolites Against Kidney Cancer and Inflammation</article-title>, <source>Biomolecules</source>. (<year>2023</year>) <volume>13</volume>, no. 11, <pub-id pub-id-type="doi">10.3390/biom13111678</pub-id>, <elocation-id>1678</elocation-id>.<pub-id pub-id-type="pmcid">PMC10669250</pub-id><pub-id pub-id-type="pmid">38002360</pub-id></mixed-citation></ref><ref id="bib-0036"><label>36</label><mixed-citation publication-type="journal" id="cit-0036">
+<string-name name-style="western">
+<surname>Newman</surname>
+<given-names>M. E. J.</given-names>
+</string-name>, <article-title>A Measure of Betweenness Centrality Based on Random Walks</article-title>, <source>Social Networks</source>. (<year>2005</year>) <volume>27</volume>, no. 1, <fpage>39</fpage>–<lpage>54</lpage>, <pub-id pub-id-type="doi">10.1016/j.socnet.2004.11.009</pub-id>.</mixed-citation></ref><ref id="bib-0037"><label>37</label><mixed-citation publication-type="journal" id="cit-0037">
+<string-name name-style="western">
+<surname>Tang</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pan</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wu</surname>
+<given-names>F.-X.</given-names>
+</string-name>, <article-title>CytoNCA: A Cytoscape Plugin for Centrality Analysis and Evaluation of Protein Interaction Networks</article-title>, <source>Biosystems</source>. (<year>2015</year>) <volume>127</volume>, <fpage>67</fpage>–<lpage>72</lpage>, <pub-id pub-id-type="doi">10.1016/j.biosystems.2014.11.005</pub-id>.<pub-id pub-id-type="pmid">25451770</pub-id></mixed-citation></ref><ref id="bib-0038"><label>38</label><mixed-citation publication-type="journal" id="cit-0038">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>D. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sherman</surname>
+<given-names>B. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lempicki</surname>
+<given-names>R. A.</given-names>
+</string-name>, <article-title>Systematic and Integrative Analysis of Large Gene Lists Using DAVID Bioinformatics Resources</article-title>, <source>Nature Protocols</source>. (<year>2009</year>) <volume>4</volume>, no. 1, <fpage>44</fpage>–<lpage>57</lpage>, <pub-id pub-id-type="doi">10.1038/nprot.2008.211</pub-id>.<pub-id pub-id-type="pmid">19131956</pub-id></mixed-citation></ref><ref id="bib-0039"><label>39</label><mixed-citation publication-type="journal" id="cit-0039">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>D. W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sherman</surname>
+<given-names>B. T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lempicki</surname>
+<given-names>R. A.</given-names>
+</string-name>, <article-title>Bioinformatics Enrichment Tools: Paths Toward the Comprehensive Functional Analysis of Large Gene Lists</article-title>, <source>Nucleic Acids Research</source>. (<year>2009</year>) <volume>37</volume>, no. 1, <fpage>1</fpage>–<lpage>13</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkn923</pub-id>.<pub-id pub-id-type="pmcid">PMC2615629</pub-id><pub-id pub-id-type="pmid">19033363</pub-id></mixed-citation></ref><ref id="bib-0040"><label>40</label><mixed-citation publication-type="journal" id="cit-0040">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y.-H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>S. P.</given-names>
+</string-name>, et al.<article-title>Prediction and Analysis of Essential Genes Using the Enrichments of Gene Ontology and KEGG Pathways</article-title>, <source>PLoS ONE</source>. (<year>2017</year>) <volume>12</volume>, no. 9, <pub-id pub-id-type="doi">10.1371/journal.pone.0184129</pub-id>, <elocation-id>e0184129</elocation-id>.<pub-id pub-id-type="pmcid">PMC5584762</pub-id><pub-id pub-id-type="pmid">28873455</pub-id></mixed-citation></ref><ref id="bib-0041"><label>41</label><mixed-citation publication-type="journal" id="cit-0041">
+<string-name name-style="western">
+<surname>Trott</surname>
+<given-names>O.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Olson</surname>
+<given-names>A. J.</given-names>
+</string-name>, <article-title>AutoDock Vina: Improving the Speed and Accuracy of Docking With a New Scoring Function, Efficient Optimization, and Multithreading</article-title>, <source>Journal of Computational Chemistry</source>. (<year>2010</year>) <volume>31</volume>, no. 2, <fpage>455</fpage>–<lpage>461</lpage>, <pub-id pub-id-type="doi">10.1002/jcc.21334</pub-id>.<pub-id pub-id-type="pmcid">PMC3041641</pub-id><pub-id pub-id-type="pmid">19499576</pub-id></mixed-citation></ref><ref id="bib-0042"><label>42</label><mixed-citation publication-type="journal" id="cit-0042">
+<string-name name-style="western">
+<surname>Berman</surname>
+<given-names>H. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Westbrook</surname>
+<given-names>J.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Feng</surname>
+<given-names>Z.</given-names>
+</string-name>, et al.<article-title>The Protein Data Bank</article-title>, <source>Nucleic Acids Research</source>. (<year>2000</year>) <volume>28</volume>, no. 1, <fpage>235</fpage>–<lpage>242</lpage>, <pub-id pub-id-type="doi">10.1093/nar/28.1.235</pub-id>.<pub-id pub-id-type="pmcid">PMC102472</pub-id><pub-id pub-id-type="pmid">10592235</pub-id></mixed-citation></ref><ref id="bib-0043"><label>43</label><mixed-citation publication-type="journal" id="cit-0043">
+<string-name name-style="western">
+<surname>Adasme</surname>
+<given-names>M. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Linnemann</surname>
+<given-names>K. L.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bolz</surname>
+<given-names>S. N.</given-names>
+</string-name>, et al.<article-title>PLIP 2021: Expanding the Scope of the Protein-Ligand Interaction Profiler to DNA and RNA</article-title>, <source>Nucleic Acids Research</source>. (<year>2021</year>) <volume>49</volume>, no. W1, <fpage>W530</fpage>–<lpage>W534</lpage>, <pub-id pub-id-type="doi">10.1093/nar/gkab294</pub-id>.<pub-id pub-id-type="pmcid">PMC8262720</pub-id><pub-id pub-id-type="pmid">33950214</pub-id></mixed-citation></ref><ref id="bib-0044"><label>44</label><mixed-citation publication-type="journal" id="cit-0044">
+<string-name name-style="western">
+<surname>Blier</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Pharmacology of Rapid-Onset Antidepressant Treatment Strategies</article-title>, <source>The Journal of Clinical Psychiatry</source>. (<year>2001</year>) <volume>62</volume>, <fpage>12</fpage>–<lpage>17</lpage>.<pub-id pub-id-type="pmid">11444761</pub-id></mixed-citation></ref><ref id="bib-0045"><label>45</label><mixed-citation publication-type="journal" id="cit-0045">
+<string-name name-style="western">
+<surname>Millan</surname>
+<given-names>M. J.</given-names>
+</string-name>, <article-title>Multi-Target Strategies for the Improved Treatment of Depressive States: Conceptual Foundations and Neuronal Substrates, Drug Discovery and Therapeutic Application</article-title>, <source>Pharmacology &amp; Therapeutics</source>. (<year>2006</year>) <volume>110</volume>, no. 2, <fpage>135</fpage>–<lpage>370</lpage>, <pub-id pub-id-type="doi">10.1016/j.pharmthera.2005.11.006</pub-id>.<pub-id pub-id-type="pmid">16522330</pub-id></mixed-citation></ref><ref id="bib-0046"><label>46</label><mixed-citation publication-type="journal" id="cit-0046">
+<string-name name-style="western">
+<surname>Ashok</surname>
+<given-names>A. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Marques</surname>
+<given-names>T. R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jauhar</surname>
+<given-names>S.</given-names>
+</string-name>, et al.<article-title>The Dopamine Hypothesis of Bipolar Affective Disorder: The State of the Art and Implications for Treatment</article-title>, <source>Molecular Psychiatry</source>. (<year>2017</year>) <volume>22</volume>, no. 5, <fpage>666</fpage>–<lpage>679</lpage>, <pub-id pub-id-type="doi">10.1038/mp.2017.16</pub-id>.<pub-id pub-id-type="pmcid">PMC5401767</pub-id><pub-id pub-id-type="pmid">28289283</pub-id></mixed-citation></ref><ref id="bib-0047"><label>47</label><mixed-citation publication-type="journal" id="cit-0047">
+<string-name name-style="western">
+<surname>Schwartz</surname>
+<given-names>J. C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Arrang</surname>
+<given-names>J. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Garbarg</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Pollard</surname>
+<given-names>H.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ruat</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Histaminergic Transmission in the Mammalian Brain</article-title>, <source>Physiological Reviews</source>. (<year>1991</year>) <volume>71</volume>, no. 1, <fpage>1</fpage>–<lpage>51</lpage>, <pub-id pub-id-type="doi">10.1152/physrev.1991.71.1.1</pub-id>.<pub-id pub-id-type="pmid">1846044</pub-id></mixed-citation></ref><ref id="bib-0048"><label>48</label><mixed-citation publication-type="journal" id="cit-0048">
+<string-name name-style="western">
+<surname>Munari</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Provensi</surname>
+<given-names>G.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Passani</surname>
+<given-names>M. B.</given-names>
+</string-name>, et al.<article-title>Brain Histamine Is Crucial for Selective Serotonin Reuptake Inhibitors’ Behavioral and Neurochemical Effects</article-title>, <source>International Journal of Neuropsychopharmacology</source>. (<year>2015</year>) <volume>18</volume>, no. 10, <pub-id pub-id-type="doi">10.1093/ijnp/pyv045</pub-id>, <elocation-id>pyv045</elocation-id>.<pub-id pub-id-type="pmcid">PMC4648163</pub-id><pub-id pub-id-type="pmid">25899065</pub-id></mixed-citation></ref><ref id="bib-0049"><label>49</label><mixed-citation publication-type="journal" id="cit-0049">
+<string-name name-style="western">
+<surname>Behl</surname>
+<given-names>T.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rana</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Alotaibi</surname>
+<given-names>G. H.</given-names>
+</string-name>, et al.<article-title>Polyphenols Inhibiting MAPK Signalling Pathway Mediated Oxidative Stress and Inflammation in Depression</article-title>, <source>Biomedicine &amp; Pharmacotherapy</source>. (<year>2022</year>) <volume>146</volume>, <pub-id pub-id-type="doi">10.1016/j.biopha.2021.112545</pub-id>, <elocation-id>112545</elocation-id>.<pub-id pub-id-type="pmid">34922112</pub-id></mixed-citation></ref><ref id="bib-0050"><label>50</label><mixed-citation publication-type="journal" id="cit-0050">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>X.-L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>W.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>S.-X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gao</surname>
+<given-names>G. F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>L.</given-names>
+</string-name>, <article-title>Regulation of Circadian Genes by the MAPK Pathway: Implications for Rapid Antidepressant Action</article-title>, <source>Neuroscience Bulletin</source>. (<year>2020</year>) <volume>36</volume>, no. 1, <fpage>66</fpage>–<lpage>76</lpage>, <pub-id pub-id-type="doi">10.1007/s12264-019-00358-9</pub-id>.<pub-id pub-id-type="pmcid">PMC6940409</pub-id><pub-id pub-id-type="pmid">30859414</pub-id></mixed-citation></ref><ref id="bib-0051"><label>51</label><mixed-citation publication-type="journal" id="cit-0051">
+<string-name name-style="western">
+<surname>Osugo</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wall</surname>
+<given-names>M. B.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Selvaggi</surname>
+<given-names>P.</given-names>
+</string-name>, et al.<article-title>Striatal Dopamine D2/D3 Receptor Regulation of Human Reward Processing and Behaviour</article-title>, <source>Nature Communications</source>. (<year>2025</year>) <volume>16</volume>, no. 1, <pub-id pub-id-type="doi">10.1038/s41467-025-56663-7</pub-id>, <elocation-id>1852</elocation-id>.<pub-id pub-id-type="pmcid">PMC11845780</pub-id><pub-id pub-id-type="pmid">39984436</pub-id></mixed-citation></ref><ref id="bib-0052"><label>52</label><mixed-citation publication-type="journal" id="cit-0052">
+<string-name name-style="western">
+<surname>Liao</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sun</surname>
+<given-names>Y.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Guo</surname>
+<given-names>J.</given-names>
+</string-name>, et al.<article-title>Dose Adjustment of Paroxetine Based on CYP2D6 Activity Score Inferred Metabolizer Status in Chinese Han Patients With Depressive or Anxiety Disorders: A Prospective Study and Cross-Ethnic Meta-Analysis</article-title>, <source>eBioMedicine</source>. (<year>2024</year>) <volume>104</volume>, <pub-id pub-id-type="doi">10.1016/j.ebiom.2024.105165</pub-id>, <elocation-id>105165</elocation-id>.<pub-id pub-id-type="pmcid">PMC11141156</pub-id><pub-id pub-id-type="pmid">38776596</pub-id></mixed-citation></ref><ref id="bib-0053"><label>53</label><mixed-citation publication-type="journal" id="cit-0053">
+<string-name name-style="western">
+<surname>Moriguchi</surname>
+<given-names>S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>A. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Miler</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Monoamine Oxidase B Total Distribution Volume in the Prefrontal Cortex of Major Depressive Disorder: An [11C]SL25.1188 Positron Emission Tomography Study</article-title>, <source>JAMA Psychiatry</source>. (<year>2019</year>) <volume>76</volume>, no. 6, <fpage>634</fpage>–<lpage>641</lpage>, <pub-id pub-id-type="doi">10.1001/jamapsychiatry.2019.0044</pub-id>.<pub-id pub-id-type="pmcid">PMC6551845</pub-id><pub-id pub-id-type="pmid">30840042</pub-id></mixed-citation></ref><ref id="bib-0054"><label>54</label><mixed-citation publication-type="journal" id="cit-0054">
+<string-name name-style="western">
+<surname>Bousman</surname>
+<given-names>C. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Stevenson</surname>
+<given-names>J. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ramsey</surname>
+<given-names>L. B.</given-names>
+</string-name>, et al.<article-title>Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for <italic toggle="yes">CYP2D6</italic>, <italic toggle="yes">CYP2C19</italic>, <italic toggle="yes">CYP2B6</italic>, <italic toggle="yes">SLC6A4</italic>, and <italic toggle="yes">HTR2A</italic> Genotypes and Serotonin Reuptake Inhibitor Antidepressants</article-title>, <source>Clinical Pharmacology &amp; Therapeutics</source>. (<year>2023</year>) <volume>114</volume>, no. 1, <fpage>51</fpage>–<lpage>68</lpage>, <pub-id pub-id-type="doi">10.1002/cpt.2903</pub-id>.<pub-id pub-id-type="pmcid">PMC10564324</pub-id><pub-id pub-id-type="pmid">37032427</pub-id></mixed-citation></ref><ref id="bib-0055"><label>55</label><mixed-citation publication-type="journal" id="cit-0055">
+<string-name name-style="western">
+<surname>Stein</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Maruf</surname>
+<given-names>A. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Müller</surname>
+<given-names>D. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bishop</surname>
+<given-names>J. R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bousman</surname>
+<given-names>C. A.</given-names>
+</string-name>, <article-title>Serotonin Transporter Genetic Variation and Antidepressant Response and Tolerability: A Systematic Review and Meta-Analysis</article-title>, <source>Journal of Personalized Medicine</source>. (<year>2021</year>) <volume>11</volume>, no. 12, <pub-id pub-id-type="doi">10.3390/jpm11121334</pub-id>, <elocation-id>1334</elocation-id>.<pub-id pub-id-type="pmcid">PMC8707702</pub-id><pub-id pub-id-type="pmid">34945806</pub-id></mixed-citation></ref><ref id="bib-0056"><label>56</label><mixed-citation publication-type="journal" id="cit-0056">
+<string-name name-style="western">
+<surname>Gaedigk</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sangkuhl</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Whirl-Carrillo</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Klein</surname>
+<given-names>T.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Leeder</surname>
+<given-names>J. S.</given-names>
+</string-name>, <article-title>Prediction of CYP2D6 Phenotype From Genotype Across World Populations</article-title>, <source>Genetics in Medicine</source>. (<year>2017</year>) <volume>19</volume>, no. 1, <fpage>69</fpage>–<lpage>76</lpage>, <pub-id pub-id-type="doi">10.1038/gim.2016.80</pub-id>.<pub-id pub-id-type="pmcid">PMC5292679</pub-id><pub-id pub-id-type="pmid">27388693</pub-id></mixed-citation></ref><ref id="bib-0057"><label>57</label><mixed-citation publication-type="book" id="cit-0057">
+<string-name name-style="western">
+<surname>Dean</surname>
+<given-names>L.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Kane</surname>
+<given-names>M.</given-names>
+</string-name>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Pratt</surname>
+<given-names>V. M.</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Scott</surname>
+<given-names>S. A.</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Pirmohamed</surname>
+<given-names>M.</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Esquivel</surname>
+<given-names>B.</given-names>
+</string-name>
+</person-group>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Kattman</surname>
+<given-names>B. L.</given-names>
+</string-name>
+</person-group>, and <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Malheiro</surname>
+<given-names>A. J.</given-names>
+</string-name>
+</person-group>, <part-title>Amitriptyline Therapy and CYP2D6 and CYP2C19 Genotype</part-title>, <source>MINI Medical Genetics Summaries</source>, <year>2017</year>, <publisher-name>National Center for Biotechnology Information (US)</publisher-name>.<pub-id pub-id-type="pmid">28520380</pub-id></mixed-citation></ref><ref id="bib-0058"><label>58</label><mixed-citation publication-type="journal" id="cit-0058">
+<string-name name-style="western">
+<surname>Hassanein</surname>
+<given-names>E. H. M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Althagafy</surname>
+<given-names>H. S.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Baraka</surname>
+<given-names>M. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Abd-Alhameed</surname>
+<given-names>E. K.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Ibrahim</surname>
+<given-names>I. M.</given-names>
+</string-name>, <article-title>Pharmacological Update of Mirtazapine: A Narrative Literature Review</article-title>, <source>Naunyn-Schmiedeberg’s Archives of Pharmacology</source>. (<year>2024</year>) <volume>397</volume>, no. 5, <fpage>2603</fpage>–<lpage>2619</lpage>, <pub-id pub-id-type="doi">10.1007/s00210-023-02818-6</pub-id>.<pub-id pub-id-type="pmcid">PMC11074035</pub-id><pub-id pub-id-type="pmid">37943296</pub-id></mixed-citation></ref><ref id="bib-0059"><label>59</label><mixed-citation publication-type="journal" id="cit-0059">
+<string-name name-style="western">
+<surname>Coutens</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Yrondi</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Rampon</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Guiard</surname>
+<given-names>B. P.</given-names>
+</string-name>, <article-title>Psychopharmacological Properties and Therapeutic Profile of the Antidepressant Venlafaxine</article-title>, <source>Psychopharmacology</source>. (<year>2022</year>) <volume>239</volume>, no. 9, <fpage>2735</fpage>–<lpage>2752</lpage>, <pub-id pub-id-type="doi">10.1007/s00213-022-06203-8</pub-id>.<pub-id pub-id-type="pmid">35947166</pub-id></mixed-citation></ref><ref id="bib-0060"><label>60</label><mixed-citation publication-type="journal" id="cit-0060">
+<string-name name-style="western">
+<surname>Shen</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Chung</surname>
+<given-names>S. A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Kayumov</surname>
+<given-names>L.</given-names>
+</string-name>, et al.<article-title>Polysomnographic and Symptomatological Analyses of Major Depressive Disorder Patients Treated With Mirtazapine</article-title>, <source>The Canadian Journal of Psychiatry</source>. (<year>2006</year>) <volume>51</volume>, no. 1, <fpage>27</fpage>–<lpage>34</lpage>, <pub-id pub-id-type="doi">10.1177/070674370605100106</pub-id>.<pub-id pub-id-type="pmid">16491981</pub-id></mixed-citation></ref><ref id="bib-0061"><label>61</label><mixed-citation publication-type="journal" id="cit-0061">
+<string-name name-style="western">
+<surname>Timmer</surname>
+<given-names>C. J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Sitsen</surname>
+<given-names>J. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Delbressine</surname>
+<given-names>L. P.</given-names>
+</string-name>, <article-title>Clinical Pharmacokinetics of Mirtazapine</article-title>, <source>Clinical Pharmacokinetics</source>. (<year>2000</year>) <volume>38</volume>, no. 6, <fpage>461</fpage>–<lpage>474</lpage>, <pub-id pub-id-type="doi">10.2165/00003088-200038060-00001</pub-id>.<pub-id pub-id-type="pmid">10885584</pub-id></mixed-citation></ref><ref id="bib-0062"><label>62</label><mixed-citation publication-type="journal" id="cit-0062">
+<string-name name-style="western">
+<surname>Davis</surname>
+<given-names>R.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Wilde</surname>
+<given-names>M. I.</given-names>
+</string-name>, <article-title>Mirtazapine: A Review of Its Pharmacology and Therapeutic Potential in the Management of Major Depression</article-title>, <source>CNS Drugs</source>. (<year>1996</year>) <volume>5</volume>, no. 5, <fpage>389</fpage>–<lpage>402</lpage>, <pub-id pub-id-type="doi">10.2165/00023210-199605050-00007</pub-id>.<pub-id pub-id-type="pmid">26071050</pub-id></mixed-citation></ref><ref id="bib-0063"><label>63</label><mixed-citation publication-type="journal" id="cit-0063">
+<string-name name-style="western">
+<surname>Hamon</surname>
+<given-names>M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Blier</surname>
+<given-names>P.</given-names>
+</string-name>, <article-title>Monoamine Neurocircuitry in Depression and Strategies for New Treatments</article-title>, <source>Progress in Neuro-Psychopharmacology and Biological Psychiatry</source>. (<year>2013</year>) <volume>45</volume>, <fpage>54</fpage>–<lpage>63</lpage>, <pub-id pub-id-type="doi">10.1016/j.pnpbp.2013.04.009</pub-id>.<pub-id pub-id-type="pmid">23602950</pub-id></mixed-citation></ref><ref id="bib-0064"><label>64</label><mixed-citation publication-type="journal" id="cit-0064">
+<string-name name-style="western">
+<surname>Blier</surname>
+<given-names>P.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Ward</surname>
+<given-names>N. M.</given-names>
+</string-name>, <article-title>Is There a Role for 5-HT1A Agonists in the Treatment of Depression?</article-title>, <source>Biological Psychiatry</source>. (<year>2003</year>) <volume>53</volume>, no. 3, <fpage>193</fpage>–<lpage>203</lpage>, <pub-id pub-id-type="doi">10.1016/S0006-3223(02)01643-8</pub-id>.<pub-id pub-id-type="pmid">12559651</pub-id></mixed-citation></ref><ref id="bib-0065"><label>65</label><mixed-citation publication-type="journal" id="cit-0065">
+<string-name name-style="western">
+<surname>Stahl</surname>
+<given-names>S. M.</given-names>
+</string-name>, <article-title>Mechanism of Action of Serotonin Selective Reuptake Inhibitors. Serotonin Receptors and Pathways Mediate Therapeutic Effects and Side Effects</article-title>, <source>Journal of Affective Disorders</source>. (<year>1998</year>) <volume>51</volume>, no. 3, <fpage>215</fpage>–<lpage>235</lpage>, <pub-id pub-id-type="doi">10.1016/S0165-0327(98)00221-3</pub-id>.<pub-id pub-id-type="pmid">10333979</pub-id></mixed-citation></ref><ref id="bib-0066"><label>66</label><mixed-citation publication-type="book" id="cit-0066">
+<string-name name-style="western">
+<surname>Carine</surname>
+<given-names>B.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Philippe</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Joël</surname>
+<given-names>B.</given-names>
+</string-name>, <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Choi</surname>
+<given-names>S.</given-names>
+</string-name>
+</person-group>, <part-title>5-Hydroxytryptamine Receptor 2C</part-title>, <source>Encyclopedia of Signaling Molecules</source>, <year>2018</year>, <publisher-name>Springer International Publishing</publisher-name>, <fpage>24</fpage>–<lpage>35</lpage>.</mixed-citation></ref><ref id="bib-0067"><label>67</label><mixed-citation publication-type="journal" id="cit-0067">
+<string-name name-style="western">
+<surname>Holsboer</surname>
+<given-names>F.</given-names>
+</string-name>, <article-title>How Can We Realize the Promise of Personalized Antidepressant Medicines?</article-title>, <source>Nature Reviews Neuroscience</source>. (<year>2008</year>) <volume>9</volume>, no. 8, <fpage>638</fpage>–<lpage>646</lpage>, <pub-id pub-id-type="doi">10.1038/nrn2453</pub-id>.<pub-id pub-id-type="pmid">18628772</pub-id></mixed-citation></ref><ref id="bib-0068"><label>68</label><mixed-citation publication-type="journal" id="cit-0068">
+<string-name name-style="western">
+<surname>Quilter</surname>
+<given-names>C. R.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Bagga</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Moinie</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Junaid</surname>
+<given-names>F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Sargent</surname>
+<given-names>C. A.</given-names>
+</string-name>, <article-title>Gene Structure and Expression of Serotonin Receptor HTR2C in Hypothalamic Samples From Infanticidal and Control Sows</article-title>, <source>BMC Neuroscience</source>. (<year>2012</year>) <volume>13</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/1471-2202-13-37</pub-id>, <elocation-id>37</elocation-id>.<pub-id pub-id-type="pmcid">PMC3350401</pub-id><pub-id pub-id-type="pmid">22471812</pub-id></mixed-citation></ref><ref id="bib-0069"><label>69</label><mixed-citation publication-type="journal" id="cit-0069">
+<string-name name-style="western">
+<surname>Spiller</surname>
+<given-names>R.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Garsed</surname>
+<given-names>K.</given-names>
+</string-name>, <article-title>Postinfectious Irritable Bowel Syndrome</article-title>, <source>Gastroenterology</source>. (<year>2009</year>) <volume>136</volume>, no. 6, <fpage>1979</fpage>–<lpage>1988</lpage>, <pub-id pub-id-type="doi">10.1053/j.gastro.2009.02.074</pub-id>.<pub-id pub-id-type="pmid">19457422</pub-id></mixed-citation></ref><ref id="bib-0070"><label>70</label><mixed-citation publication-type="journal" id="cit-0070">
+<string-name name-style="western">
+<surname>Wichniak</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wierzbicka</surname>
+<given-names>A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Walęcka</surname>
+<given-names>M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Jernajczyk</surname>
+<given-names>W.</given-names>
+</string-name>, <article-title>Effects of Antidepressants on Sleep</article-title>, <source>Current Psychiatry Reports</source>. (<year>2017</year>) <volume>19</volume>, no. 9, <pub-id pub-id-type="doi">10.1007/s11920-017-0816-4</pub-id>, <elocation-id>63</elocation-id>.<pub-id pub-id-type="pmcid">PMC5548844</pub-id><pub-id pub-id-type="pmid">28791566</pub-id></mixed-citation></ref><ref id="bib-0071"><label>71</label><mixed-citation publication-type="journal" id="cit-0071">
+<string-name name-style="western">
+<surname>Croom</surname>
+<given-names>K. F.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Perry</surname>
+<given-names>C. M.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Plosker</surname>
+<given-names>G. L.</given-names>
+</string-name>, <article-title>Mirtazapine: A Review of Its Use in Major Depression and Other Psychiatric Disorders</article-title>, <source>CNS Drugs</source>. (<year>2009</year>) <volume>23</volume>, no. 5, <fpage>427</fpage>–<lpage>452</lpage>, <pub-id pub-id-type="doi">10.2165/00023210-200923050-00006</pub-id>.<pub-id pub-id-type="pmid">19453203</pub-id></mixed-citation></ref><ref id="bib-0072"><label>72</label><mixed-citation publication-type="journal" id="cit-0072">
+<string-name name-style="western">
+<surname>Barnes</surname>
+<given-names>N. M.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Sharp</surname>
+<given-names>T.</given-names>
+</string-name>, <article-title>A Review of Central 5-HT Receptors and Their Function</article-title>, <source>Neuropharmacology</source>. (<year>1999</year>) <volume>38</volume>, no. 8, <fpage>1083</fpage>–<lpage>1152</lpage>, <pub-id pub-id-type="doi">10.1016/S0028-3908(99)00010-6</pub-id>.<pub-id pub-id-type="pmid">10462127</pub-id></mixed-citation></ref><ref id="bib-0073"><label>73</label><mixed-citation publication-type="journal" id="cit-0073">
+<string-name name-style="western">
+<surname>Carhart-Harris</surname>
+<given-names>R. L.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Nutt</surname>
+<given-names>D. J.</given-names>
+</string-name>, <article-title>Serotonin and Brain Function: A Tale of Two Receptors</article-title>, <source>Journal of Psychopharmacology</source>. (<year>2017</year>) <volume>31</volume>, no. 9, <fpage>1091</fpage>–<lpage>1120</lpage>, <pub-id pub-id-type="doi">10.1177/0269881117725915</pub-id>.<pub-id pub-id-type="pmcid">PMC5606297</pub-id><pub-id pub-id-type="pmid">28858536</pub-id></mixed-citation></ref><ref id="bib-0074"><label>74</label><mixed-citation publication-type="journal" id="cit-0074">
+<string-name name-style="western">
+<surname>Yu</surname>
+<given-names>Y.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Li</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Teng</surname>
+<given-names>T.</given-names>
+</string-name>, et al.<article-title>Comparative Analysis of the Nucleus Accumbens Transcriptional Features in Multiple Depressive Animal Models</article-title>, <source>Behavioural Brain Research</source>. (<year>2024</year>) <volume>463</volume>, <pub-id pub-id-type="doi">10.1016/j.bbr.2024.114890</pub-id>, <elocation-id>114890</elocation-id>.<pub-id pub-id-type="pmid">38309372</pub-id></mixed-citation></ref><ref id="bib-0075"><label>75</label><mixed-citation publication-type="journal" id="cit-0075">
+<string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>S. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Andersen</surname>
+<given-names>H. F.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Thase</surname>
+<given-names>M. E.</given-names>
+</string-name>, <article-title>Escitalopram in the Treatment of Major Depressive Disorder: A Meta-Analysis</article-title>, <source>Current Medical Research and Opinion</source>. (<year>2009</year>) <volume>25</volume>, no. 1, <fpage>161</fpage>–<lpage>175</lpage>, <pub-id pub-id-type="doi">10.1185/03007990802622726</pub-id>.<pub-id pub-id-type="pmid">19210149</pub-id></mixed-citation></ref><ref id="bib-0076"><label>76</label><mixed-citation publication-type="journal" id="cit-0076">
+<string-name name-style="western">
+<surname>Baldessarini</surname>
+<given-names>R. J.</given-names>
+</string-name>, <article-title>Current Status of Antidepressants: Clinical Pharmacology and Therapy</article-title>, <source>The Journal of Clinical Psychiatry</source>. (<year>1989</year>) <volume>50</volume>, no. 4, <fpage>117</fpage>–<lpage>126</lpage>.<pub-id pub-id-type="pmid">2647712</pub-id></mixed-citation></ref><ref id="bib-0077"><label>77</label><mixed-citation publication-type="journal" id="cit-0077">
+<string-name name-style="western">
+<surname>Klok</surname>
+<given-names>M. D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Vreeburg</surname>
+<given-names>S. A.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Penninx</surname>
+<given-names>B. W. J. H.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zitman</surname>
+<given-names>F. G.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>de Kloet</surname>
+<given-names>E. R.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>DeRijk</surname>
+<given-names>R. H.</given-names>
+</string-name>, <article-title>Common Functional Mineralocorticoid Receptor Polymorphisms Modulate the Cortisol Awakening Response: Interaction With SSRIs</article-title>, <source>Psychoneuroendocrinology</source>. (<year>2011</year>) <volume>36</volume>, no. 4, <fpage>484</fpage>–<lpage>494</lpage>, <pub-id pub-id-type="doi">10.1016/j.psyneuen.2010.07.024</pub-id>.<pub-id pub-id-type="pmid">20884124</pub-id></mixed-citation></ref><ref id="bib-0078"><label>78</label><mixed-citation publication-type="journal" id="cit-0078">
+<string-name name-style="western">
+<surname>Gillman</surname>
+<given-names>P. K.</given-names>
+</string-name>, <article-title>Tricyclic Antidepressant Pharmacology and Therapeutic Drug Interactions Updated</article-title>, <source>British Journal of Pharmacology</source>. (<year>2007</year>) <volume>151</volume>, no. 6, <fpage>737</fpage>–<lpage>748</lpage>, <pub-id pub-id-type="doi">10.1038/sj.bjp.0707253</pub-id>.<pub-id pub-id-type="pmcid">PMC2014120</pub-id><pub-id pub-id-type="pmid">17471183</pub-id></mixed-citation></ref><ref id="bib-0079"><label>79</label><mixed-citation publication-type="journal" id="cit-0079">
+<string-name name-style="western">
+<surname>Fawcett</surname>
+<given-names>J.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Barkin</surname>
+<given-names>R. L.</given-names>
+</string-name>, <article-title>Review of the Results From Clinical Studies on the Efficacy, Safety and Tolerability of Mirtazapine for the Treatment of Patients With Major Depression</article-title>, <source>Journal of Affective Disorders</source>. (<year>1998</year>) <volume>51</volume>, no. 3, <fpage>267</fpage>–<lpage>285</lpage>, <pub-id pub-id-type="doi">10.1016/S0165-0327(98)00224-9</pub-id>.<pub-id pub-id-type="pmid">10333982</pub-id></mixed-citation></ref><ref id="bib-0080"><label>80</label><mixed-citation publication-type="journal" id="cit-0080">
+<string-name name-style="western">
+<surname>Yin</surname>
+<given-names>J.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Song</surname>
+<given-names>X.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>C.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Lin</surname>
+<given-names>X.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Miao</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Escitalopram Versus Other Antidepressive Agents for Major Depressive Disorder: A Systematic Review and Meta-Analysis</article-title>, <source>BMC Psychiatry</source>. (<year>2023</year>) <volume>23</volume>, no. 1, <pub-id pub-id-type="doi">10.1186/s12888-023-05382-8</pub-id>, <elocation-id>876</elocation-id>.<pub-id pub-id-type="pmcid">PMC10675869</pub-id><pub-id pub-id-type="pmid">38001423</pub-id></mixed-citation></ref><ref id="bib-0081"><label>81</label><mixed-citation publication-type="book" id="cit-0081">
+<string-name name-style="western">
+<surname>Stephen</surname>
+<given-names>M. S.</given-names>
+</string-name> and 
+<string-name name-style="western">
+<surname>Stephen</surname>
+<given-names>M. S.</given-names>
+</string-name>, <source>Essential Psychopharmacology: Neuroscientific Basis and Practical Applications</source>, <year>2000</year>, <publisher-name>Cambridge University Press</publisher-name>.</mixed-citation></ref><ref id="bib-0082"><label>82</label><mixed-citation publication-type="journal" id="cit-0082">
+<string-name name-style="western">
+<surname>Hannan</surname>
+<given-names>N.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hamzah</surname>
+<given-names>Z.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Akinpeloye</surname>
+<given-names>H. O.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Meagher</surname>
+<given-names>D.</given-names>
+</string-name>, <article-title>Venlafaxine—Mirtazapine Combination in the Treatment of Persistent Depressive Illness</article-title>, <source>Journal of Psychopharmacology</source>. (<year>2007</year>) <volume>21</volume>, no. 2, <fpage>161</fpage>–<lpage>164</lpage>, <pub-id pub-id-type="doi">10.1177/0269881107065738</pub-id>.<pub-id pub-id-type="pmid">17329295</pub-id></mixed-citation></ref><ref id="bib-0083"><label>83</label><mixed-citation publication-type="journal" id="cit-0083">
+<string-name name-style="western">
+<surname>Blier</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Ward</surname>
+<given-names>H. E.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Tremblay</surname>
+<given-names>P.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Laberge</surname>
+<given-names>L.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Hébert</surname>
+<given-names>C.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Bergeron</surname>
+<given-names>R.</given-names>
+</string-name>, <article-title>Combination of Antidepressant Medications From Treatment Initiation for Major Depressive Disorder: A Double-Blind Randomized Study</article-title>, <source>American Journal of Psychiatry</source>. (<year>2010</year>) <volume>167</volume>, no. 3, <fpage>281</fpage>–<lpage>288</lpage>, <pub-id pub-id-type="doi">10.1176/appi.ajp.2009.09020186</pub-id>.<pub-id pub-id-type="pmid">20008946</pub-id></mixed-citation></ref><ref id="bib-0084"><label>84</label><mixed-citation publication-type="journal" id="cit-0084">
+<string-name name-style="western">
+<surname>Gawliński</surname>
+<given-names>D.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Smaga</surname>
+<given-names>I.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Zaniewska</surname>
+<given-names>M.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Gawlińska</surname>
+<given-names>K.</given-names>
+</string-name>, 
+<string-name name-style="western">
+<surname>Faron-Górecka</surname>
+<given-names>A.</given-names>
+</string-name>, and 
+<string-name name-style="western">
+<surname>Filip</surname>
+<given-names>M.</given-names>
+</string-name>, <article-title>Adaptive Mechanisms Following Antidepressant Drugs: Focus on Serotonin 5-HT2A Receptors</article-title>, <source>Pharmacological Reports</source>. (<year>2019</year>) <volume>71</volume>, no. 6, <fpage>994</fpage>–<lpage>1000</lpage>, <pub-id pub-id-type="doi">10.1016/j.pharep.2019.05.012</pub-id>.<pub-id pub-id-type="pmid">31546158</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

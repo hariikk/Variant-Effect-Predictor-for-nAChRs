@@ -1,0 +1,26 @@
+[
+ {
+  "row_id": 646,
+  "found": "exact",
+  "paper_name": "G211V (written G221V in Results, G211V in Discussion)",
+  "paper_effect": "NNE",
+  "numbers": "No significant effect on ivermectin allosteric modulation (WT potentiation 4.6 +/- 0.6-fold at EC20 ACh); per-variant Table 2 values not in text",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "medium",
+  "quote": "four (G221V, L230Y, M260L, and F455A) had no significant effect on allosteric modulation by ivermectin",
+  "reason": "Paper lists this mutation among those with no significant effect; position typo (221 vs 211) but same wt->mut. Measures ivermectin modulation, not intrinsic gating."
+ },
+ {
+  "row_id": 657,
+  "found": "renumbered",
+  "paper_name": "F455A",
+  "paper_effect": "NNE",
+  "numbers": "No significant effect on ivermectin allosteric modulation (WT potentiation 4.6 +/- 0.6-fold at EC20 ACh); per-variant Table 2 values not in text",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "medium",
+  "quote": "four (G221V, L230Y, M260L, and F455A) had no significant effect on allosteric modulation by ivermectin",
+  "reason": "Paper has F455A (not F445A), same wt->mut, listed as no significant effect. Measures ivermectin modulation, not intrinsic gating."
+ }
+]

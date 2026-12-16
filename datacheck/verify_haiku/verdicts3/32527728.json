@@ -1,0 +1,80 @@
+[
+  {
+    "row_id": 884,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "variant_not_in_text",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "",
+    "quote": "In total, 36 Ala mutations were generated, starting at Trp399 and ending at Gly437.",
+    "reason": "G437A is only implied in the 36-mutant scan; Table 1 values are not in the text and no sentence reports its EC50, so no direction can be verified."
+  },
+  {
+    "row_id": 896,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "variant_not_in_text",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "",
+    "quote": "Only one residue, Thr133, in the Cys loop was found to have coevolved to some extent with a residue on αM4, Val413",
+    "reason": "Val413 appears only in the coevolution analysis; no EC50 or current for V413A is given in the text."
+  },
+  {
+    "row_id": 899,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "variant_not_in_text",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "F426A 3.8-fold gain of function; M415A <2-fold change",
+    "quote": "The Ala substitutions for the two aromatic residues, Phe414 and Phe426, lead to 1.7-fold and 3.8-fold gains of function, respectively",
+    "reason": "Paper has Phe426 (not Met426); M426A does not exist. Row wild-type or position is mismatched, so no defensible label for this substitution."
+  },
+  {
+    "row_id": 934,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "no_functional_data",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "low",
+    "numbers": "",
+    "quote": "two of these (Lys400 and Tyr401) likely should be considered as being part of αMA and project toward the cytoplasm",
+    "reason": "Tyr401 is counted among the 13 significant EC50 changes but its fold change and direction are not stated in the text, so NNE cannot be confirmed."
+  },
+  {
+    "row_id": 935,
+    "usable": "yes",
+    "paper_effect": "NNE",
+    "db_supported": "yes",
+    "why_unusable": "",
+    "recommend": "keep",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "L410A EC50 change < 2-fold vs WT 7.61 uM ACh",
+    "quote": "each leads to a statistically significant change in the EC 50 value, although all changes are less than 2-fold.",
+    "reason": "Leu410 is among aliphatic core residues whose Ala substitution shifts ACh EC50 under 2-fold; by the under-2-fold rule this is NNE."
+  },
+  {
+    "row_id": 945,
+    "usable": "yes",
+    "paper_effect": "NNE",
+    "db_supported": "yes",
+    "why_unusable": "",
+    "recommend": "keep",
+    "suggested_label": "",
+    "confidence": "high",
+    "numbers": "Y277A 1.5-fold loss of function (ACh EC50, WT 7.61 uM)",
+    "quote": "Y277A and F280A leading to a 1.5-fold loss and a 1.8-fold gain of function, respectively",
+    "reason": "Y277A in human adult muscle nAChR shifts ACh EC50 only 1.5-fold, under the 2-fold threshold and called minimal by the authors."
+  }
+]

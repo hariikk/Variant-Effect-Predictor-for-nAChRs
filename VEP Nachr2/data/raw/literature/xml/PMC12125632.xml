@@ -1,0 +1,538 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" xml:lang="en" article-type="brief-report" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">MicroPubl Biol</journal-id><journal-id journal-id-type="iso-abbrev">MicroPubl Biol</journal-id><journal-id journal-id-type="pmc-domain-id">3859</journal-id><journal-id journal-id-type="pmc-domain">micropubbio</journal-id><journal-id journal-id-type="nlm-id">101759238</journal-id><journal-title-group><journal-title>microPublication Biology</journal-title></journal-title-group><issn pub-type="epub">2578-9430</issn><publisher><publisher-name>California Institute of Technology</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12125632</article-id><article-id pub-id-type="pmcid-ver">PMC12125632.1</article-id><article-id pub-id-type="pmcaid">12125632</article-id><article-id pub-id-type="pmcaiid">12125632</article-id><article-id pub-id-type="pmid">40452866</article-id><article-id pub-id-type="doi">10.17912/micropub.biology.001533</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Methodology</subject></subj-group><subj-group subj-group-type="subject"><subject>Methods</subject></subj-group><subj-group subj-group-type="subject"><subject>Phenotype Data</subject></subj-group><subj-group subj-group-type="species"><subject>C. Elegans</subject></subj-group></article-categories><title-group><article-title>
+A comparative analysis of distinct assays for the investigation of
+<italic toggle="yes">Caenorhabditis elegans</italic>
+behavior during organophosphate exposure
+</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Haszczyn</surname><given-names initials="J">Johanna</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/onceptualization">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Data curation" vocab-term-identifier="https://credit.niso.org/contributor-roles/data-curation">Data curation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Formal analysis" vocab-term-identifier="https://credit.niso.org/contributor-roles/formal-analysis">Formal analysis</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing - original draft" vocab-term-identifier="https://credit.niso.org/contributor-roles/writing-original-draft">Writing - original draft</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Validation" vocab-term-identifier="https://credit.niso.org/contributor-roles/validation">Validation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization">Visualization</role><xref rid="aff1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>O'Connor</surname><given-names initials="V">Vincent</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/onceptualization">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing - review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing-review-editing">Writing - review &amp; editing</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision">Supervision</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition">Funding acquisition</role><xref rid="aff1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Holden-Dye</surname><given-names initials="L">Lindy</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/onceptualization">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing - review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing-review-editing">Writing - review &amp; editing</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition">Funding acquisition</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision">Supervision</role><xref rid="aff1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Green</surname><given-names initials="AC">A. Christopher</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/onceptualization">Conceptualization</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Investigation" vocab-term-identifier="https://credit.niso.org/contributor-roles/investigation">Investigation</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Methodology" vocab-term-identifier="https://credit.niso.org/contributor-roles/methodology">Methodology</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Writing - review &amp; editing" vocab-term-identifier="https://credit.niso.org/contributor-roles/Writing-review-editing">Writing - review &amp; editing</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Funding acquisition" vocab-term-identifier="https://credit.niso.org/contributor-roles/funding-acquisition">Funding acquisition</role><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Supervision" vocab-term-identifier="https://credit.niso.org/contributor-roles/supervision">Supervision</role><xref rid="aff2" ref-type="aff">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Kearn</surname><given-names initials="J">James</given-names></name><role vocab="credit" vocab-identifier="https://credit.niso.org/" vocab-term="Conceptualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/onceptualization">Conceptualization</role><xref rid="aff2" ref-type="aff">2</xref><xref rid="cor1" ref-type="corresp">§</xref></contrib><aff id="aff1">
+<label>1</label>
+Biological Sciences, University of Southampton, Southampton, England, United Kingdom
+</aff><aff id="aff2">
+<label>2</label>
+Defence Science and Technology Laboratory, Salisbury, England, United Kingdom
+</aff></contrib-group><contrib-group><contrib contrib-type="reviewer"><anonymous /></contrib></contrib-group><author-notes><corresp id="cor1">
+<label>§</label>
+Correspondence to: James Kearn (
+<email>jkearn@dstl.gov.uk</email>
+)
+</corresp><fn fn-type="COI-statement"><p>The authors declare that there are no conflicts of interest present.</p></fn></author-notes><pub-date date-type="pub" publication-format="electronic"><day>16</day><month>5</month><year>2025</year></pub-date><pub-date date-type="collection" publication-format="electronic"><year>2025</year></pub-date><volume>2025</volume><issue-id pub-id-type="pmc-issue-id">479498</issue-id><elocation-id>10.17912/micropub.biology.001533</elocation-id><history><date date-type="received"><day>7</day><month>2</month><year>2025</year></date><date date-type="rev-recd"><day>9</day><month>4</month><year>2025</year></date><date date-type="accepted"><day>16</day><month>4</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>16</day><month>05</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>31</day><month>05</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-12-12 19:15:43.717"><day>12</day><month>12</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>Copyright: © 2025 by the authors</copyright-statement><copyright-year>2025</copyright-year><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="25789430-2025-micropub.biology.001533.pdf" /><abstract><p>
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+motility is a convenient paradigm to describe the behavioral outcome of genetic- and drug-induced changes in neural circuits. Motility may be parameterized by scoring movement on solid medium or in liquid. In addition, body wall muscle contraction inhibits pharyngeal pumping, providing an indirect measure of motility. Here, the ability of these different experimental approaches to resolve organophosphate-related effects over time was investigated. In addition, two genetic mutations that alter neuromuscular function at the L-type body wall muscle were also investigated using these assays. This work highlights the benefits and limitations of distinct screening approaches for
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+behavior when analysing organophosphate mode of action on neuromuscular signalling. In particular, this work showed that pharyngeal pumping was able to resolve acute and chronic organophosphate-related effects, however liquid-based assays were best suited to resolve the phenotype of the genetic mutant L-AChR (
+<italic toggle="yes">ufis6).</italic>
+</p></abstract><funding-group><funding-statement>This work was conducted at the University of Southampton (United Kingdom) and the Defence Science and Technology Laboratory, Porton Down, Wiltshire (United Kingdom). This work was funded by the South Coast Biosciences Doctoral Training Programme as part of the Biotechnology and Biological Sciences Research Council (BBSRC), and the Defence Science and Technology Laboratory, Porton Down, Wiltshire (United Kingdom).</funding-statement></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><fig position="anchor" id="f1" orientation="portrait"><label>
+Figure 1.
+<bold>Behavioral readouts of body wall muscle function in the face of organophosphate exposure (A-D) or a genetic gain-of-function mutation in the body wall muscle levamisole receptor (E-H)</bold>
+</label><caption><p>
+Time course effects of paraoxon on WT and mutant
+<italic toggle="yes">lev-1</italic>
+(
+<italic toggle="yes">e211</italic>
+) behavior in each assay (A-D)
+</p><p>
+WT
+<italic toggle="yes">C. elegans</italic>
+were exposed to either control (black), an IC
+<sub>50</sub>
+concentration (blue) or a supra-maximal concentration of 500 μM of paraoxon (pink) in the
+<bold>A </bold>
+WMicrotrackerONE motility,
+<bold>B </bold>
+thrashing,
+<bold>C </bold>
+body-length and
+<bold>D </bold>
+pharyngeal pumping assays. IC
+<sub>50</sub>
+was calculated from a concentration-response curve of WT behavior at 3-hours in each assay to allow comparison between assays. The acute resistance of the mutant
+<italic toggle="yes">lev-1(e211</italic>
+) was measured relative to WT at IC
+<sub>50</sub>
+concentrations of paraoxon (blue) in the
+<bold>A </bold>
+WMicrotrackerONE motility,
+<bold>B </bold>
+thrashing and
+<bold>D </bold>
+pharyngeal pumping assays. The IC
+<sub>50</sub>
+of body-length could not be measured as concentrations could not reach a 50% inhibition with acute exposure. Chronic mitigation was observed and measured at a supramaximal concentration (pink) at 6-hours in agar-based assays and the mutant effects were compared relative to WT.
+</p><p>
+Phenotypic effects of genetic mutants in each assay (E-H)
+</p><p>
+In the absence of drug, the mutant
+<italic toggle="yes">lev-1</italic>
+(
+<italic toggle="yes">e211</italic>
+) did not exhibit a background phenotype in any of the assays relative to WT behavior (E-H). The transgenic strain
+<italic toggle="yes">L-AChR </italic>
+(
+<italic toggle="yes">ufis6</italic>
+) exhibited a severe reduction of motility in liquid-based assays (E and F), that wasn't observed in agar-based assays (G and H). This suggests that liquid-based assays are more sensitive to mutant defects of neuromuscular function. The
+<italic toggle="yes">lev-1(e211)</italic>
+is a single amino acid change in TM4 that reduces the function of the L-type receptor. L-AChR
+<italic toggle="yes">ufis6 </italic>
+is a
+gain of function transgenic strain expressing receptor subunits that have three amino acid changes in LEV-1, UNC-38, and UNC-63 in TM2 that cause the recombinantly expressed L-type receptor to be constitutively open.
+</p><p>The data is presented as a mean +/- SEM. Statistical analysis was analysed with Prism 9 using two-way ANOVA with Bonferroni corrections. N is the number of assays of at least two worms. * P&lt;0.05; **P&lt;0.01; ***P&lt;0.001.</p></caption><graphic position="float" orientation="portrait" ns1:href="25789430-2025-micropub.biology.001533.jpg" /></fig><sec><title>Description</title><p>
+Cholinergic transmission in
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+causes an excitation of muscle and controls behaviors including locomotion and feeding (Avery &amp; You, 2012; Hughes &amp; Vidal-Gadea, 2022; Hunt, 2017; Maglioni &amp; Ventura, 2016; Sofela et al., 2021; Thapliyal &amp; Babu, 2018). These behaviors can be directly measured by quantifying movement on agar or in liquid; measuring body-length and the feeding of the animal (termed pharyngeal pumping), respectively (Avery &amp; You, 2012; Izquierdo et al., 2021). These assays have been widely deployed to parameterize drug- and mutant-related effects that alter cholinergic neurotransmission and have provided key insight into the molecular determinants underpinning neuromuscular function (Brenner, 1974; Fleming et al., 1997; Florin et al., 2023; Holden-Dye et al., 2013; Hughes &amp; Vidal-Gadea, 2022; Hunt, 2017; Lewis, Elmer, Skimming, McLafferty, et al., 1987; Lewis, Elmer, Skimming, Mclafferty, et al., 1987; Mulcahy et al., 2013).
+</p><p>
+The aim of this study was to investigate the benefits and limitations of different assays that measure
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+motility. In recent years, higher-throughput assays have been developed, such that the movement of
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+in a liquid-based system can be used to measure both mutant- and drug-related effects on motility on a large scale with minimal labour. This high-throughput approach was used to build on our previous work that used more medium-throughput agar-based assays to assess organophosphate (OP) related effects on neuromuscular function and motility in wild-type (WT) and mutant worms (Izquierdo et al., 2021, 2022).
+</p><p>
+To assess the capabilities of
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+for OP studies, multiple assays were compared. Firstly, movement in liquid was measured using either an automated WMicrotrackerONE system or by counting the rate of thrashing through visual observation of the C-bend(s) that individual
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+perform when in liquid. This differs to the WMicrotrackerONE, which measures the frequency with which a population of
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+disrupt infrared beams that pass through the wells of a plate. Two measures were also used as a proxy for contraction of body wall muscle which impacts motility: body-length (Mulcahy et al., 2013) and the rate of pharyngeal pumping (Izquierdo et al., 2021). These distinct assays were used to resolve the effects of drugs over a time-course. During these assays, both acute and longer-term effects (described here as chronic) were observed, which relate to body wall muscle function in response to application of the OP paraoxon. In addition, the ability of the assays to measure mutant effects in the absence and presence of OP exposure was assessed. This was scored against mutants in the L-type nicotinic acetylcholine receptor (nAChR) in the body wall muscle. This receptor contributes to motility and has been thoroughly evidenced to contribute to levamisole, carbamate and OP resistance in mutants that lack or reduce receptor function (Davis et al. 2022, Chaya et al., 2021, Towers et al., 2005, Fleming et al., 1997; Florin et al., 2023; Holden-Dye et al., 2013; Hughes &amp; Vidal-Gadea, 2022; Hunt, 2017; Lewis, Elmer, Skimming, McLafferty, et al., 1987; Lewis et al., 1987; Mulcahy et al., 2013). The use of other mutants in this receptor has found paraoxon-dependent mitigation in the presence of chronic, super-maximal concentrations (Izquierdo et al., 2023). The
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+(
+<ext-link ns1:href="WBVar00143038" ext-link-type="wormbase">e211</ext-link>
+</italic>
+) and
+<italic toggle="yes">ufis6</italic>
+mutants were used as controls to measure reduced or enhanced receptor function, respectively. This comparative approach was used to investigate these different assays to assess changes in behavior during organophosphate exposure across a time course in each assay. Across the time-course, this work assessed whether the assay could measure mutant phenotypic effects, acute resistance to WT OP-inhibited behavior, but also a mitigation of behavior found in WT and mutant strains at 6-hours with longer-term exposure. This aimed to find a suitable assay to measure mutant- and OP-related effects on neuromuscular dependent behavior.
+</p><p>
+Measurement of motility in liquid either using the WMicrotrackerONE assay (
+<xref rid="f1" ref-type="fig">Figure 1A</xref>
+) or by visual observation of thrashing (
+<xref rid="f1" ref-type="fig">Figure 1B</xref>
+) both showed a time-dependent decrease in activity over the course of 24-hours in the unexposed WT. The decline in activity was more rapid with the WMicrotrackerONE assay compared to the thrashing assay. In the face of OP exposure both assays revealed an OP inhibition of motility. The rapid and virtually complete inhibition of activity using both assays at the high concentration of paraoxon was similar, however the inhibition of activity observed with the WMicrotrackerONE assay was not complete compared to complete inhibition of thrashing. It was suspected that the automated WMicrotrackerONE detects any movement whereas the visual observation of thrashing only scores coordinated flexion of the body by a C-bend. This discrepancy in measuring movement in liquid may suggest that motility is reduced in both assays, but the greater inhibition observed in thrashing relative to the WMicrotrackerONE suggests that the movement is uncoordinated. The gradual decline of baseline activity in both WMicrotrackerONE and thrashing assays, reported previously by other authors, suggests that movement in liquid is a measure that loses discriminatory power in our hands after 3-hours (Bianchi et al., 2015; Gunderson et al., 2020; Hahnel et al., 2021; Jones et al., 2011; Spensley et al., 2018). For this reason, the WMicrotrackerONE and thrashing assays are less useful to measure OP related effects beyond the 3-hour time point.
+</p><p>
+The decrease in motility observed in the presence of paraoxon is accompanied by a hypercontraction of body wall muscle as measured by body-length (
+<xref rid="f1" ref-type="fig">Figure 1C</xref>
+). Body-length was used to measure hypercontraction of the worm to observe acute and chronic effects of paraoxon. An IC
+<sub>50</sub>
+at 3-hours could not be calculated as a high concentration only achieved a 50% inhibition at 24-hours. Other work has used pharyngeal pumping as a tractable assay to measure OP-induced hypercontraction of body wall muscle, which we used as a read out of body-length (Izquierdo et al., 2022). In this work, pharyngeal pumping exhibited a concentration-dependent inhibition over time (
+<xref rid="f1" ref-type="fig">Figure 1D</xref>
+). The low concentrations were measurable and achieved a 50% inhibition at 3-hours. The IC
+<sub>50</sub>
+for pharyngeal pumping was greater (50 μM) than liquid-based assays (5 μM). It is suspected that this was a result of paraoxon being added to NGM for 24-hours prior to exposure in pharyngeal pumping assays, compared to paraoxon addition at the time of exposure in the liquid assay. A supra-maximal concentration was used for both body-length and pharyngeal pumping to measure high-concentration chronic effects. At the higher concentration, body-length and pharyngeal pumping exhibited a similar time-course. The body-length initially revealed an OP-induced hypercontraction in the WT evidenced by an inhibition to 60% up until 3-hours, reflected in a maximal inhibition in pharyngeal pumping. Surprisingly, at the later 6-hour time point, the body-length and pharyngeal pumping partially recovered, before a final inhibition at 24-hours. This suggests that both body-length and pharyngeal pumping are more suitable to score chronic OP effects relative to liquid-based assays. In addition, pharyngeal pumping is also able to score measurable acute effects at earlier time points relative to body-length.
+</p><p>
+Acute resistance of genetic mutants was investigated using the 0–3-hour window, where motility is retained. WT and
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+</italic>
+(
+<italic toggle="yes">
+<ext-link ns1:href="WBVar00143038" ext-link-type="wormbase">e211</ext-link>
+</italic>
+) worms were exposed to a WT IC
+<sub>50</sub>
+concentration of paraoxon at 3-hours in all assays. The behavior of the mutant strains was compared as a percentage to the WT to measure resistance in each assay. The WMicrotrackerONE assay retained a good ability to resolve the
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+(
+<ext-link ns1:href="WBVar00143038" ext-link-type="wormbase">e211</ext-link>
+</italic>
+) acute resistance, as
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+(
+<ext-link ns1:href="WBVar00143038" ext-link-type="wormbase">e211</ext-link>
+</italic>
+) in the presence of an IC
+<sub>50</sub>
+concentration of paraoxon did not exhibit inhibited motility relative to a 50% inhibition in the WT (
+<xref rid="f1" ref-type="fig">Figure 1A</xref>
+). This was partially observed in thrashing however, there was less of a difference between control and OP-treated mutant worms (
+<xref rid="f1" ref-type="fig">Figure 1B</xref>
+). This indicates that the
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+</italic>
+(
+<italic toggle="yes">
+<ext-link ns1:href="WBVar00143038" ext-link-type="wormbase">e211</ext-link>
+</italic>
+) mutant is still able to move in liquid, but not in a coordinated manner. This acute resistance was also replicated in the agar-based assay pharyngeal pumping (
+<xref rid="f1" ref-type="fig">Figure 1D</xref>
+), but not in body-length (
+<xref rid="f1" ref-type="fig">Figure 1C</xref>
+). We suspect the dynamic range of pharyngeal pumping is representative of the reduced contraction at the body wall muscle, which body-length shows a trend towards (
+<xref rid="f1" ref-type="fig">Figure 1C</xref>
+). Altogether, our data suggests that the WMicrotrackerONE and pharyngeal pumping assays are best suited to measure acute resistance to paraoxon.
+</p><p>
+It was previously observed that chronic mitigation occurred in the presence of paraoxon in WT worms, as measured by body-length and pharyngeal pumping, at 6-hours. Importantly, the agar-based assays identified the more unexpected observation that there was an emergent mitigation of the reduced body-length and pharyngeal pumping in face of persistent and chronic exposure of drug in mutants of the
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+</italic>
+(
+<italic toggle="yes">
+<ext-link ns1:href="WBVar00143038" ext-link-type="wormbase">e211</ext-link>
+</italic>
+) mutant. In particular, at high concentrations this assay identified that mutants in
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+</italic>
+can impart chronic mitigation from 6-hours up until 24-hours, which we also observed in this work (
+<xref rid="f1" ref-type="fig">Figure 1C </xref>
+and 1D). This exposure-induced mitigation of inhibition was also found to be receptor signalling organized (Izquierdo et al., 2023). The value of this is that the OP effects are revealed in face of otherwise normal WT and mutant pharyngeal pumping, and they allow difficult to resolve sub-responses in an otherwise paralysed worm where normal measures of motility provide little or no signal. The restriction of the 0–3-hour time window in the liquid-based assays limits the time in which chronic drug-dependent effects can be resolved at 6-hours in the WT background (
+<xref rid="f1" ref-type="fig">Figure 1A </xref>
+and 1B). In addition, the liquid assays failed to identify the exacerbated mitigation of drug-induced inhibition in the WT or
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+</italic>
+mutants otherwise resolved in the pumping and body-length assays on agar (
+<xref rid="f1" ref-type="fig">Figure 1A </xref>
+and 1B). This resolution is confounded by either i. the assays in solution failing to express the phenotype or ii. the loss of dynamic range and the fall in control motility after 3-hours. Altogether, this suggests that liquid-based assays are unsuitable for investigating chronic OP-related effects on both WT and mutant backgrounds, which can be resolved using pharyngeal pumping. This suggests that pharyngeal pumping may be a useful addition to OP/genetic investigations that shape acute and chronic drug effects to inform mode of action, neural plasticity and underpinning of toxicology and resistance (Izquierdo et al., 2021, 2022, 2023).
+</p><p>
+Although the liquid motility failed to resolve important OP-induced effects, it did reveal phenotypes associated with genetic mutations not identified in the pharyngeal pump assay (
+<xref rid="f1" ref-type="fig">Figure 1E-</xref>
+H). The ability to resolve otherwise stealth phenotypes is highlighted by analysis of gain–of-function lines expressing hyper-functional body wall muscle receptors (L-AChR
+<italic toggle="yes"> (ufis6</italic>
+)). This strain appears normal in their pumping and has a subtle change in on food motility (Bhattacharya et al., 2014). This highlights that the ability to resolve genetic- and OP-dependent changes in motility is dependent on the assay used. To highlight this effect, we have indicated if the selected assay can resolve genetic (
+<xref rid="f1" ref-type="fig">Figure 1E-</xref>
+H), acute and chronic OP effects (
+<xref rid="f1" ref-type="fig">Figure 1A-</xref>
+D) in the figure above to direct where the pros and cons of each assay lies.
+</p><p>
+<bold>Conclusion</bold>
+</p><p>In this work, we have compared agar-based and liquid-based assays to assess OP and mutant effects on the body wall neuromuscular function. The different methods assessed OP-dependent acute and chronic effects on behavior that may be pertinent in other analysis of acute and chronic effects of OPs read out through neuromuscular junction. This suggests that the selection of bioassay has important consequences for biological read out. This echoes earlier studies that resolved how chronic exposure of distinct classes of cholinergic drugs resolve differing concentration- and time-dependent effects that resolve both drug mediation and modulation. As highlighted here the more modulatory effects that follow the initial acute engagement or drug receptors require assay formats that sustain the organism and the control readouts against which supporting modulation can be scored. This highlights that pharyngeal pumping is a useful bioassay as a readout of OP induced body wall muscle hypercontraction and recovery, but also the value of liquid-based assays to measure phenotypic measurements.</p></sec><sec><title>Methods</title><p>
+<bold>
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+maintenance
+</bold>
+</p><p>
+<ext-link ns1:href="WBStrain00000001" ext-link-type="wormbase">N2</ext-link>
+Wild-type
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+strain obtained from
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6237" ext-link-type="uri">Caenorhabditis</ext-link>
+Genetics Center (CGC) were maintained under standard conditions (Brenner, 1974).
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+were grown at 20°C on Nematode Growth Medium (NGM) agar plates seeded with
+<italic toggle="yes">E. coli</italic>
+<ext-link ns1:href="WBStrain00041969" ext-link-type="wormbase">OP50</ext-link>
+as a source of food. The strains
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+(
+<ext-link ns1:href="WBVar00143038" ext-link-type="wormbase">e211</ext-link>
+</italic>
+) was acquired from the CGC. The transgenic line
+<ext-link ns1:href="WBStrain00043506" ext-link-type="wormbase">IZ236</ext-link>
+ufIs6 [
+<italic toggle="yes">
+Pmyo-3::
+<ext-link ns1:href="WBGene00006774" ext-link-type="wormbase">unc-38</ext-link>
+(V/S
+</italic>
+),
+<italic toggle="yes">
+Pmyo-3::
+<ext-link ns1:href="WBGene00006765" ext-link-type="wormbase">unc-29</ext-link>
+(L/S)
+</italic>
+,
+<italic toggle="yes">
+Pmyo-3::
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+(L/S)
+</italic>
+] was kindly provided by Francis Lab (UMass Chan Medical School).
+</p><p>
+<bold>Drug stocks</bold>
+</p><p>1M Paraoxon-ethyl (Merck) dissolved in DMSO. A 100% DMSO stock was diluted into assay agar or liquid such that vehicle concentration was no higher than 0.1% (Calahorro et al., 2021). The drug stocks were kept at 4 ᵒC.</p><p>
+<bold>Behavioral assays for motility and/or body wall muscle function</bold>
+</p><p>
+All behavioral experiments described here were performed on a standard developmental stage L4 + 1 day young adults at room temperature (20ᵒC).
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+were viewed under a Nikon SMZ800 binocular zoom microscope. L4 worms were recognised based on the vulva saddle, which were selected 16−24 hours before the experiment and placed on fresh
+<italic toggle="yes">E. coli</italic>
+<ext-link ns1:href="WBStrain00041969" ext-link-type="wormbase">OP50</ext-link>
+seeded plates.
+</p><p>
+<underline>Thrashing</underline>
+</p><p>Thrashing was counted as previously described. For control and OP exposed groups, thrashes were counted at indicated times for 30 seconds. Any change in the midbody bending direction was referred to as a thrash (Miller et al., 1996). L4+ 1 adults were removed and placed in 100 ml M9 of a 96-well plate, left for 30 seconds to adapt and then thrashing was measured for 30 seconds. L4+1 worms were prepared either by picking or through bleaching protocol used in the WMicrotrackerONE assay.</p><p>
+<underline>WMicrotrackerONE</underline>
+</p><p>The WMicrotrackerONE measures worm movement through infrared-based tracking.</p><p>
+A bleaching protocol was used to make a synchronised population of synchronised L4 + 1/adult
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+(Hibshman et al., 2021). Each plate contained five gravid adults that were left for three days before bleaching. This generated around 10,000 worms from fifteen 9 cm well plates. These were washed off into a falcon tube and washed three times with M9 in a total volume of 15 ml and on the final wash the supernatant was removed until 3 ml. Then, 10 μl of this solution was pipetted into each well of a 96 well plate. Number of worms per well (typically 10-15 worms per well) were counted by visual inspection and recorded for normalisation. Total volume in each well was 100 μl (80 μl M9, 10 μl worms and 10μl drug/vehicle). The plate was added into the WMicrotrackerONE to record the baseline level of
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+activity (AU) for 30 minutes before 1000-fold drug stocks were added into each well. The assay was left to run for 1400 minutes. Data was normalised to the number of worms in each well. The
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+activity was then plotted as a percentage of the baseline activity taken from 0-30 minutes.
+</p><p>
+Estimates of IC
+<sub>50 </sub>
+were made by measuring the
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+activity at indicated drug concentrations after a 3-hour incubation relative to worms placed on drug free vehicle control plates. The percentages of inhibition relative to these controls were used to measure the IC
+<sub>50</sub>
+.
+</p><p>
+<underline>Pharyngeal pumping</underline>
+</p><p>
+Pharyngeal pumping on food was scored at indicated times after transferring worms to drug or vehicle control plates.
+<italic toggle="yes">
+<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=6239" ext-link-type="uri">C. elegans</ext-link>
+</italic>
+that left the patch of food during the experiment were picked back to the bacterial lawn and their pump rate recorded 10 minutes after return to food. Pumping was quantified by counting the number of grinder movements observed under binocular microscope using a counter. In our experiments we note that in reduced drug inhibited pumping is more varied therefore the pump rate was quantified for a minimum of 2 minutes per worm at each time point and plotted as pumps per minute.
+</p><p>
+The estimates of IC
+<sub>50</sub>
+were made by measuring the pharyngeal function at indicated drug concentrations after a 180-minute incubation relative to worms placed on drug free vehicle control plates. The percentages of inhibition relative to these controls were used to measure the IC
+<sub>50</sub>
+.
+</p><p>
+<underline>Body-Length</underline>
+</p><p>The body length was measured as previously described (Izquierdo et al., 2021; Mulcahy et al., 2013). Briefly, images of the worms were acquired through a Nikon SMZ800 binocular zoom microscope. These images were binarized and skeletonized using ImageJ software. The length of the skeleton was used to determine the body length of the nematodes. % inhibition was calculated relative to WT control at time 0.</p><p>
+<bold>Plate Husbandry</bold>
+</p><p>
+<underline>Agar plates</underline>
+</p><p>
+Experiments were performed in 6-well plates containing a final NGM volume of 3 ml as previously reported (Izquierdo et al., 2023). Organophosphate-containing plates were prepared the day before by adding an aliquot of a concentrated drug stock into the melted NGM. 50 μl of
+<italic toggle="yes">E. coli</italic>
+<ext-link ns1:href="WBStrain00041969" ext-link-type="wormbase">OP50</ext-link>
+bacteria was added on the plate when the media was solidified. After 1 hour in a fume cupboard, the dried bacterial plates were sealed and kept in dark at 4 ᵒC until next day.
+</p><p>Plates were left at room temperature for at least 30 minutes before starting the experiment. Neither vehicle concentration alone had any effect in the phenotypes tested.</p><p>
+<underline>Liquid plates</underline>
+</p><p>Experiments were performed in 96-well plates containing a final M9 volume of 100 μl. Worms were picked directly from an unseeded plate into each well. A 10 μl aliquot of a concentrated stock of vehicle or organophosphate was added to plates already containing 90 μl M9 after the baseline recording in the WMicrotrackerONE.</p><p>
+<bold>Statistical analysis</bold>
+</p><p>All statistical analyses were performed using GraphPad Prism 9 and are displayed as the mean ± SD. Statistical significance was measured using either a one-way or two-way ANOVA test followed by Bonferroni post hoc analysis. Bonferroni corrections were selected to avoid false positives. The sample size N of each experiment is specified in the result figures.</p></sec><sec><title>Reagents</title><table-wrap position="float" id="d67e653" orientation="portrait"><table frame="hsides" rules="groups"><tbody><tr><td rowspan="1" colspan="1">
+<p>Strain</p>
+</td><td rowspan="1" colspan="1">
+<p>Genotype</p>
+</td><td rowspan="1" colspan="1">
+<p>Source</p>
+</td></tr><tr><td rowspan="1" colspan="1">
+<p>
+<ext-link ns1:href="WBStrain00004129" ext-link-type="wormbase">CB211</ext-link>
+</p>
+</td><td rowspan="1" colspan="1">
+<p>
+<italic toggle="yes">
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+</italic>
+(
+<italic toggle="yes">
+<ext-link ns1:href="WBVar00143038" ext-link-type="wormbase">e211</ext-link>
+</italic>
+)
+</p>
+</td><td rowspan="1" colspan="1">
+<p>CGC</p>
+</td></tr><tr><td rowspan="1" colspan="1">
+<p>
+<ext-link ns1:href="WBStrain00043506" ext-link-type="wormbase">IZ236</ext-link>
+</p>
+</td><td rowspan="1" colspan="1">
+<p>
+ufIs6 [
+<italic toggle="yes">
+Pmyo-3::
+<ext-link ns1:href="WBGene00006774" ext-link-type="wormbase">unc-38</ext-link>
+(V/S
+</italic>
+),
+<italic toggle="yes">
+Pmyo-3::
+<ext-link ns1:href="WBGene00006765" ext-link-type="wormbase">unc-29</ext-link>
+(L/S)
+</italic>
+,
+<italic toggle="yes">
+Pmyo-3::
+<ext-link ns1:href="WBGene00002974" ext-link-type="wormbase">lev-1</ext-link>
+(L/S)
+</italic>
+]
+</p>
+</td><td rowspan="1" colspan="1">
+<p>Francis Lab, UMass Chan Medical School</p>
+</td></tr></tbody></table></table-wrap></sec></body><back><ack><p>
+We thank Dr Michael Francis, University of Massachusetts Medical School for the L-AChR (
+<italic toggle="yes">ufis6</italic>
+) strain. We additionally thank Dr Tim Etheridge at the University of Exeter for advice on the WMicrotracker protocol. Additional
+<italic toggle="yes">C. elegans</italic>
+strains were provided by the CGC, which is funded by NIH Office of Research Infrastructure Programs (
+<ext-link ns1:href="https://www.sciencedirect.com/science/article/pii/S0021925821012758?via%3Dihub#gs1" ext-link-type="uri">P40 OD010440</ext-link>
+).
+</p></ack><ref-list><ref id="R1"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Avery</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>You</surname><given-names>YJ</given-names></name>
+</person-group><year>2012</year><month>5</month><day>21</day><article-title>C. elegans feeding.</article-title><source>WormBook</source><fpage>1</fpage><lpage>23</lpage><pub-id pub-id-type="doi">10.1895/wormbook.1.150.1</pub-id><pub-id pub-id-type="pmid">22628186</pub-id><pub-id pub-id-type="pmcid">PMC3590810</pub-id></element-citation></ref><ref id="R2"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bhattacharya</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Touroutine</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Barbagallo</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Climer</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Lambert</surname><given-names>CM</given-names></name>
+<name name-style="western"><surname>Clark</surname><given-names>CM</given-names></name>
+<name name-style="western"><surname>Alkema</surname><given-names>MJ</given-names></name>
+<name name-style="western"><surname>Francis</surname><given-names>MM</given-names></name>
+</person-group><year>2014</year><month>8</month><day>28</day><article-title>A conserved dopamine-cholecystokinin signaling pathway shapes context-dependent Caenorhabditis elegans behavior.</article-title><source>PLoS Genet</source><volume>10</volume><issue>8</issue><issn>1553-7390</issn><fpage>e1004584</fpage><lpage>e1004584</lpage><pub-id pub-id-type="doi">10.1371/journal.pgen.1004584</pub-id><pub-id pub-id-type="pmid">25167143</pub-id><pub-id pub-id-type="pmcid">PMC4148232</pub-id></element-citation></ref><ref id="R3"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bianchi</surname><given-names>JI</given-names></name>
+<name name-style="western"><surname>Stockert</surname><given-names>JC</given-names></name>
+<name name-style="western"><surname>Buzzi</surname><given-names>LI</given-names></name>
+<name name-style="western"><surname>Blázquez-Castro</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Simonetta</surname><given-names>SH</given-names></name>
+</person-group><year>2015</year><month>6</month><day>3</day><article-title>Reliable Screening of Dye Phototoxicity by Using a Caenorhabditis elegans Fast Bioassay.</article-title><source>PLoS One</source><volume>10</volume><issue>6</issue><fpage>e0128898</fpage><lpage>e0128898</lpage><pub-id pub-id-type="doi">10.1371/journal.pone.0128898</pub-id><pub-id pub-id-type="pmid">26039060</pub-id><pub-id pub-id-type="pmcid">PMC4454604</pub-id></element-citation></ref><ref id="R4"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Brenner</surname><given-names>S</given-names></name>
+</person-group><year>1974</year><month>5</month><day>1</day><article-title>The genetics of Caenorhabditis elegans.</article-title><source>Genetics</source><volume>77</volume><issue>1</issue><issn>0016-6731</issn><fpage>71</fpage><lpage>94</lpage><pub-id pub-id-type="doi">10.1093/genetics/77.1.71</pub-id><pub-id pub-id-type="pmid">4366476</pub-id><pub-id pub-id-type="pmcid">PMC1213120</pub-id></element-citation></ref><ref id="R5"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Calahorro</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Holden-Dye</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>O'Connor</surname><given-names>V</given-names></name>
+</person-group><year>2021</year><month>6</month><day>17</day><article-title>
+Impact of drug solvents on
+<italic toggle="yes">C. elegans</italic>
+pharyngeal pumping.
+</article-title><source>Toxicol Rep</source><volume>8</volume><fpage>1240</fpage><lpage>1247</lpage><pub-id pub-id-type="doi">10.1016/j.toxrep.2021.06.007</pub-id><pub-id pub-id-type="pmid">34195015</pub-id><pub-id pub-id-type="pmcid">PMC8233170</pub-id></element-citation></ref><ref id="R6"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Fleming</surname><given-names>JT</given-names></name>
+<name name-style="western"><surname>Squire</surname><given-names>MD</given-names></name>
+<name name-style="western"><surname>Barnes</surname><given-names>TM</given-names></name>
+<name name-style="western"><surname>Tornoe</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Matsuda</surname><given-names>K</given-names></name>
+<name name-style="western"><surname>Ahnn</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Fire</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Sulston</surname><given-names>JE</given-names></name>
+<name name-style="western"><surname>Barnard</surname><given-names>EA</given-names></name>
+<name name-style="western"><surname>Sattelle</surname><given-names>DB</given-names></name>
+<name name-style="western"><surname>Lewis</surname><given-names>JA</given-names></name>
+</person-group><year>1997</year><month>8</month><day>1</day><article-title>Caenorhabditis elegans levamisole resistance genes lev-1, unc-29, and unc-38 encode functional nicotinic acetylcholine receptor subunits.</article-title><source>J Neurosci</source><volume>17</volume><issue>15</issue><issn>0270-6474</issn><fpage>5843</fpage><lpage>5857</lpage><pub-id pub-id-type="doi">10.1523/JNEUROSCI.17-15-05843.1997</pub-id><pub-id pub-id-type="pmid">9221782</pub-id><pub-id pub-id-type="pmcid">PMC6573193</pub-id></element-citation></ref><ref id="R7"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Florin</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Bonneau</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Briseño-Roa</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Bessereau</surname><given-names>JL</given-names></name>
+<name name-style="western"><surname>Jospin</surname><given-names>M</given-names></name>
+</person-group><year>2023</year><month>9</month><day>3</day><article-title>Calcineurin-Dependent Homeostatic Response of C. elegans Muscle Cells upon Prolonged Activation of Acetylcholine Receptors.</article-title><source>Cells</source><volume>12</volume><issue>17</issue><pub-id pub-id-type="doi">10.3390/cells12172201</pub-id><pub-id pub-id-type="pmid">37681933</pub-id><pub-id pub-id-type="pmcid">PMC10486475</pub-id></element-citation></ref><ref id="R8"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Gunderson</surname><given-names>E</given-names></name>
+<name name-style="western"><surname>Bulman</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Luo</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Sakanari</surname><given-names>J</given-names></name>
+</person-group><year>2020</year><month>7</month><day>20</day><article-title>
+<italic toggle="yes">In vitro</italic>
+screening methods for parasites: the wMicroTracker &amp; the WormAssay.
+</article-title><source>MicroPubl Biol</source><volume>2020</volume><pub-id pub-id-type="doi">10.17912/micropub.biology.000279</pub-id><pub-id pub-id-type="pmid">32705078</pub-id><pub-id pub-id-type="pmcid">PMC7371462</pub-id></element-citation></ref><ref id="R9"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hahnel</surname><given-names>SR</given-names></name>
+<name name-style="western"><surname>Roberts</surname><given-names>WM</given-names></name>
+<name name-style="western"><surname>Heisler</surname><given-names>I</given-names></name>
+<name name-style="western"><surname>Kulke</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Weeks</surname><given-names>JC</given-names></name>
+</person-group><year>2021</year><month>7</month><day>2</day><article-title>Comparison of electrophysiological and motility assays to study anthelmintic effects in Caenorhabditis elegans.</article-title><source>Int J Parasitol Drugs Drug Resist</source><volume>16</volume><fpage>174</fpage><lpage>187</lpage><pub-id pub-id-type="doi">10.1016/j.ijpddr.2021.05.005</pub-id><pub-id pub-id-type="pmid">34252686</pub-id><pub-id pub-id-type="pmcid">PMC8350797</pub-id></element-citation></ref><ref id="R10"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hibshman</surname><given-names>JD</given-names></name>
+<name name-style="western"><surname>Webster</surname><given-names>AK</given-names></name>
+<name name-style="western"><surname>Baugh</surname><given-names>LR</given-names></name>
+</person-group><year>2021</year><month>1</month><day>14</day><article-title>Liquid-culture protocols for synchronous starvation, growth, dauer formation, and dietary restriction of Caenorhabditis elegans.</article-title><source>STAR Protoc</source><volume>2</volume><issue>1</issue><fpage>100276</fpage><lpage>100276</lpage><pub-id pub-id-type="doi">10.1016/j.xpro.2020.100276</pub-id><pub-id pub-id-type="pmid">33490989</pub-id><pub-id pub-id-type="pmcid">PMC7811050</pub-id></element-citation></ref><ref id="R11"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Holden-Dye</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Joyner</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>O'Connor</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Walker</surname><given-names>RJ</given-names></name>
+</person-group><year>2013</year><month>3</month><day>15</day><article-title>Nicotinic acetylcholine receptors: a comparison of the nAChRs of Caenorhabditis elegans and parasitic nematodes.</article-title><source>Parasitol Int</source><volume>62</volume><issue>6</issue><issn>1383-5769</issn><fpage>606</fpage><lpage>615</lpage><pub-id pub-id-type="doi">10.1016/j.parint.2013.03.004</pub-id><pub-id pub-id-type="pmid">23500392</pub-id></element-citation></ref><ref id="R12"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hughes</surname><given-names>KJ</given-names></name>
+<name name-style="western"><surname>Vidal-Gadea</surname><given-names>AG</given-names></name>
+</person-group><year>2022</year><article-title>Methods for Modulating and Measuring Neuromuscular Exertion in C. elegans.</article-title><source>Methods Mol Biol</source><volume>2468</volume><issn>1064-3745</issn><fpage>339</fpage><lpage>356</lpage><pub-id pub-id-type="doi">10.1007/978-1-0716-2181-3_19</pub-id><pub-id pub-id-type="pmid">35320575</pub-id></element-citation></ref><ref id="R13"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hunt</surname><given-names>PR</given-names></name>
+</person-group><year>2016</year><month>7</month><day>22</day><article-title>The C. elegans model in toxicity testing.</article-title><source>J Appl Toxicol</source><volume>37</volume><issue>1</issue><issn>0260-437X</issn><fpage>50</fpage><lpage>59</lpage><pub-id pub-id-type="doi">10.1002/jat.3357</pub-id><pub-id pub-id-type="pmid">27443595</pub-id><pub-id pub-id-type="pmcid">PMC5132335</pub-id></element-citation></ref><ref id="R14"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Izquierdo</surname><given-names>PG</given-names></name>
+<name name-style="western"><surname>Calahorro</surname><given-names>F</given-names></name>
+<name name-style="western"><surname>Thisainathan</surname><given-names>T</given-names></name>
+<name name-style="western"><surname>Atkins</surname><given-names>JH</given-names></name>
+<name name-style="western"><surname>Haszczyn</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>Lewis</surname><given-names>CJ</given-names></name>
+<name name-style="western"><surname>Tattersall</surname><given-names>JEH</given-names></name>
+<name name-style="western"><surname>Green</surname><given-names>AC</given-names></name>
+<name name-style="western"><surname>Holden-Dye</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>O'Connor</surname><given-names>V</given-names></name>
+</person-group><year>2021</year><month>12</month><day>3</day><article-title>Cholinergic signaling at the body wall neuromuscular junction distally inhibits feeding behavior in Caenorhabditis elegans.</article-title><source>J Biol Chem</source><volume>298</volume><issue>1</issue><issn>0021-9258</issn><fpage>101466</fpage><lpage>101466</lpage><pub-id pub-id-type="doi">10.1016/j.jbc.2021.101466</pub-id><pub-id pub-id-type="pmid">34864060</pub-id><pub-id pub-id-type="pmcid">PMC8801469</pub-id></element-citation></ref><ref id="R15"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Izquierdo</surname><given-names>PG</given-names></name>
+<name name-style="western"><surname>Charvet</surname><given-names>CL</given-names></name>
+<name name-style="western"><surname>Neveu</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Green</surname><given-names>AC</given-names></name>
+<name name-style="western"><surname>Tattersall</surname><given-names>JEH</given-names></name>
+<name name-style="western"><surname>Holden-Dye</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>O'Connor</surname><given-names>V</given-names></name>
+</person-group><year>2023</year><month>4</month><day>21</day><article-title>Modelling organophosphate intoxication in C. elegans highlights nicotinic acetylcholine receptor determinants that mitigate poisoning.</article-title><source>PLoS One</source><volume>18</volume><issue>4</issue><fpage>e0284786</fpage><lpage>e0284786</lpage><pub-id pub-id-type="doi">10.1371/journal.pone.0284786</pub-id><pub-id pub-id-type="pmid">37083685</pub-id><pub-id pub-id-type="pmcid">PMC10121051</pub-id></element-citation></ref><ref id="R16"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Izquierdo</surname><given-names>PG</given-names></name>
+<name name-style="western"><surname>O'Connor</surname><given-names>V</given-names></name>
+<name name-style="western"><surname>Green</surname><given-names>AC</given-names></name>
+<name name-style="western"><surname>Holden-Dye</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>Tattersall</surname><given-names>JEH</given-names></name>
+</person-group><year>2020</year><month>11</month><day>8</day><article-title>C. elegans pharyngeal pumping provides a whole organism bio-assay to investigate anti-cholinesterase intoxication and antidotes.</article-title><source>Neurotoxicology</source><volume>82</volume><issn>0161-813X</issn><fpage>50</fpage><lpage>62</lpage><pub-id pub-id-type="doi">10.1016/j.neuro.2020.11.001</pub-id><pub-id pub-id-type="pmid">33176172</pub-id></element-citation></ref><ref id="R17"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Jones</surname><given-names>AK</given-names></name>
+<name name-style="western"><surname>Rayes</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Al-Diwani</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Maynard</surname><given-names>TP</given-names></name>
+<name name-style="western"><surname>Jones</surname><given-names>R</given-names></name>
+<name name-style="western"><surname>Hernando</surname><given-names>G</given-names></name>
+<name name-style="western"><surname>Buckingham</surname><given-names>SD</given-names></name>
+<name name-style="western"><surname>Bouzat</surname><given-names>C</given-names></name>
+<name name-style="western"><surname>Sattelle</surname><given-names>DB</given-names></name>
+</person-group><year>2010</year><month>10</month><day>21</day><article-title>A Cys-loop mutation in the Caenorhabditis elegans nicotinic receptor subunit UNC-63 impairs but does not abolish channel function.</article-title><source>J Biol Chem</source><volume>286</volume><issue>4</issue><issn>0021-9258</issn><fpage>2550</fpage><lpage>2558</lpage><pub-id pub-id-type="doi">10.1074/jbc.M110.177238</pub-id><pub-id pub-id-type="pmid">20966081</pub-id><pub-id pub-id-type="pmcid">PMC3024750</pub-id></element-citation></ref><ref id="R18"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Lewis</surname><given-names>JA</given-names></name>
+<name name-style="western"><surname>Elmer</surname><given-names>JS</given-names></name>
+<name name-style="western"><surname>Skimming</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>McLafferty</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Fleming</surname><given-names>J</given-names></name>
+<name name-style="western"><surname>McGee</surname><given-names>T</given-names></name>
+</person-group><year>1987</year><month>10</month><day>1</day><article-title>Cholinergic receptor mutants of the nematode Caenorhabditis elegans.</article-title><source>J Neurosci</source><volume>7</volume><issue>10</issue><issn>0270-6474</issn><fpage>3059</fpage><lpage>3071</lpage><pub-id pub-id-type="doi">10.1523/JNEUROSCI.07-10-03059.1987</pub-id><pub-id pub-id-type="pmid">3668616</pub-id><pub-id pub-id-type="pmcid">PMC6569184</pub-id></element-citation></ref><ref id="R19"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Maglioni</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Ventura</surname><given-names>N</given-names></name>
+</person-group><year>2016</year><month>2</month><day>21</day><article-title>C. elegans as a model organism for human mitochondrial associated disorders.</article-title><source>Mitochondrion</source><volume>30</volume><issn>1567-7249</issn><fpage>117</fpage><lpage>125</lpage><pub-id pub-id-type="doi">10.1016/j.mito.2016.02.003</pub-id><pub-id pub-id-type="pmid">26906059</pub-id></element-citation></ref><ref id="R20"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Miller</surname><given-names>KG</given-names></name>
+<name name-style="western"><surname>Alfonso</surname><given-names>A</given-names></name>
+<name name-style="western"><surname>Nguyen</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Crowell</surname><given-names>JA</given-names></name>
+<name name-style="western"><surname>Johnson</surname><given-names>CD</given-names></name>
+<name name-style="western"><surname>Rand</surname><given-names>JB</given-names></name>
+</person-group><year>1996</year><month>10</month><day>29</day><article-title>A genetic selection for Caenorhabditis elegans synaptic transmission mutants.</article-title><source>Proc Natl Acad Sci U S A</source><volume>93</volume><issue>22</issue><issn>0027-8424</issn><fpage>12593</fpage><lpage>12598</lpage><pub-id pub-id-type="doi">10.1073/pnas.93.22.12593</pub-id><pub-id pub-id-type="pmid">8901627</pub-id><pub-id pub-id-type="pmcid">PMC38037</pub-id></element-citation></ref><ref id="R21"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Mulcahy</surname><given-names>B</given-names></name>
+<name name-style="western"><surname>Holden-Dye</surname><given-names>L</given-names></name>
+<name name-style="western"><surname>O'Connor</surname><given-names>V</given-names></name>
+</person-group><year>2012</year><month>10</month><day>4</day><article-title>Pharmacological assays reveal age-related changes in synaptic transmission at the Caenorhabditis elegans neuromuscular junction that are modified by reduced insulin signalling.</article-title><source>J Exp Biol</source><volume>216</volume><issue>Pt 3</issue><issn>0022-0949</issn><fpage>492</fpage><lpage>501</lpage><pub-id pub-id-type="doi">10.1242/jeb.068734</pub-id><pub-id pub-id-type="pmid">23038730</pub-id></element-citation></ref><ref id="R22"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Sofela</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Sahloul</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Song</surname><given-names>YA</given-names></name>
+</person-group><year>2021</year><month>6</month><day>11</day><article-title>Biophysical analysis of drug efficacy on C. elegans models for neurodegenerative and neuromuscular diseases.</article-title><source>PLoS One</source><volume>16</volume><issue>6</issue><fpage>e0246496</fpage><lpage>e0246496</lpage><pub-id pub-id-type="doi">10.1371/journal.pone.0246496</pub-id><pub-id pub-id-type="pmid">34115761</pub-id><pub-id pub-id-type="pmcid">PMC8195402</pub-id></element-citation></ref><ref id="R23"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Spensley</surname><given-names>M</given-names></name>
+<name name-style="western"><surname>Del Borrello</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Pajkic</surname><given-names>D</given-names></name>
+<name name-style="western"><surname>Fraser</surname><given-names>AG</given-names></name>
+</person-group><year>2018</year><month>8</month><day>30</day><article-title>
+Acute Effects of Drugs on
+<italic toggle="yes">Caenorhabditis elegans</italic>
+Movement Reveal Complex Responses and Plasticity.
+</article-title><source>G3 (Bethesda)</source><volume>8</volume><issue>9</issue><fpage>2941</fpage><lpage>2952</lpage><pub-id pub-id-type="doi">10.1534/g3.118.200374</pub-id><pub-id pub-id-type="pmid">30061375</pub-id><pub-id pub-id-type="pmcid">PMC6118317</pub-id></element-citation></ref><ref id="R24"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Thapliyal</surname><given-names>S</given-names></name>
+<name name-style="western"><surname>Babu</surname><given-names>K</given-names></name>
+</person-group><year>2018</year><article-title>C. elegans Locomotion: Finding Balance in Imbalance.</article-title><source>Adv Exp Med Biol</source><volume>1112</volume><issn>0065-2598</issn><fpage>185</fpage><lpage>196</lpage><pub-id pub-id-type="doi">10.1007/978-981-13-3065-0_14</pub-id><pub-id pub-id-type="pmid">30637699</pub-id></element-citation></ref></ref-list></back></article>

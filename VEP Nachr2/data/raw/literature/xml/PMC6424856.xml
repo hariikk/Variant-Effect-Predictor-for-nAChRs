@@ -1,0 +1,809 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Physiol Rep</journal-id><journal-id journal-id-type="iso-abbrev">Physiol Rep</journal-id><journal-id journal-id-type="pmc-domain-id">2252</journal-id><journal-id journal-id-type="pmc-domain">physrep</journal-id><journal-id journal-id-type="nlm-id">101607800</journal-id><journal-id journal-id-type="publisher-id">PHY2</journal-id><journal-title-group><journal-title>Physiological Reports</journal-title></journal-title-group><issn pub-type="epub">2051-817X</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC6424856</article-id><article-id pub-id-type="pmcid-ver">PMC6424856.1</article-id><article-id pub-id-type="pmcaid">6424856</article-id><article-id pub-id-type="pmcaiid">6424856</article-id><article-id pub-id-type="pmid">30891952</article-id><article-id pub-id-type="doi">10.14814/phy2.14023</article-id><article-id pub-id-type="publisher-id">PHY214023</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="article-subject-classification"><subject>Neuroscience</subject></subj-group><subj-group subj-group-type="article-subject-classification"><subject>Signalling Pathways</subject></subj-group><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></article-categories><title-group><article-title>The role of the nAChR subunits <italic toggle="yes">α</italic>5, <italic toggle="yes">β</italic>2, and <italic toggle="yes">β</italic>4 on synaptic transmission in the mouse superior cervical ganglion</article-title><alt-title alt-title-type="left-running-head">X. Simeone <italic toggle="yes">et al</italic>.</alt-title></title-group><contrib-group><contrib id="phy214023-cr-0001" contrib-type="author"><name name-style="western"><surname>Simeone</surname><given-names initials="X">Xenia</given-names></name><xref ref-type="aff" rid="phy214023-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="phy214023-cr-0002" contrib-type="author"><name name-style="western"><surname>Karch</surname><given-names initials="R">Rudolf</given-names></name><xref ref-type="aff" rid="phy214023-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="phy214023-cr-0003" contrib-type="author"><name name-style="western"><surname>Ciuraszkiewicz</surname><given-names initials="A">Anna</given-names></name><xref ref-type="aff" rid="phy214023-aff-0001">
+<sup>1</sup>
+</xref><xref ref-type="aff" rid="phy214023-curr-0001">
+<sup>5</sup>
+</xref></contrib><contrib id="phy214023-cr-0004" contrib-type="author"><name name-style="western"><surname>Orr‐Urtreger</surname><given-names initials="A">Avi</given-names></name><xref ref-type="aff" rid="phy214023-aff-0003">
+<sup>3</sup>
+</xref></contrib><contrib id="phy214023-cr-0005" contrib-type="author"><name name-style="western"><surname>Lemmens‐Gruber</surname><given-names initials="R">Rosa</given-names></name><xref ref-type="aff" rid="phy214023-aff-0004">
+<sup>4</sup>
+</xref></contrib><contrib id="phy214023-cr-0006" contrib-type="author"><name name-style="western"><surname>Scholze</surname><given-names initials="P">Petra</given-names></name><xref ref-type="aff" rid="phy214023-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="phy214023-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Huck</surname><given-names initials="S">Sigismund</given-names></name><address><email>sigismund.huck@meduniwien.ac.at</email></address><xref ref-type="aff" rid="phy214023-aff-0001">
+<sup>1</sup>
+</xref></contrib></contrib-group><aff id="phy214023-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">Division of Pathobiology of the Nervous System</named-content>
+<named-content content-type="organisation-division">Center for Brain Research</named-content>
+<institution>Medical University of Vienna</institution>
+<named-content content-type="city">Vienna</named-content>
+<country country="AT">Austria</country>
+</aff><aff id="phy214023-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Institute of Biosimulation and Bioinformatics</named-content>
+<named-content content-type="organisation-division">Center for Medical Statistics, Informatics, and Intelligent Systems</named-content>
+<institution>Medical University of Vienna</institution>
+<named-content content-type="city">Vienna</named-content>
+<country country="AT">Austria</country>
+</aff><aff id="phy214023-aff-0003">
+<label><sup>3</sup></label>
+<named-content content-type="organisation-division">Genetic Institute</named-content>
+<named-content content-type="organisation-division">Tel Aviv Sourasky Medical Center and Sackler School of Medicine</named-content>
+<institution>Tel Aviv University</institution>
+<named-content content-type="city">Tel Aviv</named-content>
+<country country="IL">Israel</country>
+</aff><aff id="phy214023-aff-0004">
+<label><sup>4</sup></label>
+<named-content content-type="organisation-division">Department of Pharmacology and Toxicology</named-content>
+<institution>University of Vienna</institution>
+<named-content content-type="city">Vienna</named-content>
+<country country="AT">Austria</country>
+</aff><aff id="phy214023-curr-0001"><label><sup>5</sup></label>Present address:
+<named-content content-type="organisation-division">Research Group Molecular Physiology</named-content>
+<institution>Leibniz Institute for Neurobiology</institution>
+<named-content content-type="street">Brenneckestraße 6</named-content>
+<named-content content-type="post-code">D‐39118</named-content>
+<named-content content-type="city">Magdeburg</named-content>
+<country country="DE">Germany</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><bold>Correspondence</bold><break/>
+Sigismund Huck, Division of Pathobiology of the Nervous System, Center for Brain Research, Medical University of Vienna, Spitalgasse 4, 1090 Vienna, Austria. <break/>
+Tel: +43 40160 34090<break/>
+Fax: +43 40160 34093<break/>
+E‐mail: <email>sigismund.huck@meduniwien.ac.at</email><break/></corresp></author-notes><pub-date pub-type="epub"><day>19</day><month>3</month><year>2019</year></pub-date><pub-date pub-type="collection"><month>3</month><year>2019</year></pub-date><volume>7</volume><issue>6</issue><issue-id pub-id-type="pmc-issue-id">331039</issue-id><issue-id pub-id-type="doi">10.1002/phy2.2019.7.issue-6</issue-id><elocation-id>e14023</elocation-id><history><date date-type="received"><day>08</day><month>2</month><year>2019</year></date><date date-type="accepted"><day>12</day><month>2</month><year>2019</year></date></history><pub-history><event event-type="pmc-release"><date><day>19</day><month>03</month><year>2019</year></date></event><event event-type="pmc-live"><date><day>29</day><month>03</month><year>2019</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-07-13 17:25:33.307"><day>13</day><month>07</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2019 The Authors. <italic toggle="yes">Physiological Reports</italic> published by Wiley Periodicals, Inc. on behalf of The Physiological Society and the American Physiological Society.</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PHY2-7-e14023.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PHY2-7-e14023.pdf"/><abstract id="phy214023-abs-0001"><title>Abstract</title><p>Our previous immunoprecipitation analysis of nicotinic acetylcholine receptors (<styled-content style="fixed-case">nAChR</styled-content>s) in the mouse superior cervical ganglion (<styled-content style="fixed-case">SCG</styled-content>) revealed that approximately 55%, 24%, and 21% of receptors are comprised of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4, <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5, and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">β</italic>2 subunits, respectively. Moreover, mice lacking <italic toggle="yes">β</italic>4 subunits do not express <italic toggle="yes">α</italic>5‐containing receptors but still express a small number of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>2 receptors. Here, we investigated how synaptic transmission is affected in the <styled-content style="fixed-case">SCG</styled-content> of <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> mice. Using an ex vivo <styled-content style="fixed-case">SCG</styled-content> preparation, we stimulated the preganglionic cervical sympathetic trunk and measured compound action potentials (<styled-content style="fixed-case">CAP</styled-content>s) in the postganglionic internal carotid nerve. We found that <styled-content style="fixed-case">CAP</styled-content> amplitude was unaffected in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> ganglia, whereas the stimulation threshold for eliciting <styled-content style="fixed-case">CAP</styled-content>s was significantly higher in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> ganglia. Moreover, intracellular recordings in <styled-content style="fixed-case">SCG</styled-content> neurons revealed no difference in <styled-content style="fixed-case">EPSP</styled-content> amplitude. We also found that the ganglionic blocking agent hexamethonium was the most potent in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> ganglia (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub>: 22.1 <italic toggle="yes">μ</italic>mol/L), followed by <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub>: 126.7 <italic toggle="yes">μ</italic>mol/L) and <styled-content style="fixed-case">WT</styled-content> ganglia (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub>: 389.2 <italic toggle="yes">μ</italic>mol/L). Based on these data, we estimated an <styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> of 568.6 <italic toggle="yes">μ</italic>mol/L for a receptor population consisting solely of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors; and we estimated that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors comprise 72% of <styled-content style="fixed-case">nAChR</styled-content>s expressed in the mouse <styled-content style="fixed-case">SCG</styled-content>. Similarly, by measuring the effects of hexamethonium on <styled-content style="fixed-case">AC</styled-content>h‐induced currents in cultured <styled-content style="fixed-case">SCG</styled-content> neurons, we found that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors comprise 63% of <styled-content style="fixed-case">nAChR</styled-content>s. Thus, in contrast to our results obtained using immunoprecipitation, these data indicate that the majority of receptors at the cell surface of <styled-content style="fixed-case">SCG</styled-content> neurons consist of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="phy214023-kwd-0001">Compound action potential</kwd><kwd id="phy214023-kwd-0002"><styled-content style="fixed-case">EPSP</styled-content></kwd><kwd id="phy214023-kwd-0003">Hexamethonium</kwd><kwd id="phy214023-kwd-0004">knockout mice</kwd><kwd id="phy214023-kwd-0005">nicotinic <styled-content style="fixed-case">AC</styled-content>h receptor</kwd><kwd id="phy214023-kwd-0006">superior cervical ganglion</kwd><kwd id="phy214023-kwd-0007">synaptic transmission</kwd></kwd-group><funding-group><award-group><funding-source>Austrian Science Fund</funding-source><award-id>P19325‐B09</award-id></award-group><award-group><funding-source>Austrian Friends of Tel Aviv University</funding-source></award-group></funding-group><counts><fig-count count="6"/><table-count count="0"/><page-count count="15"/><word-count count="9458"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>component-id</meta-name><meta-value>phy214023</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2019</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_NLMPMC version:5.6.1 mode:remove_FC converted:19.03.2019</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="phy214023-cit-1001">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Simeone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Karch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ciuraszkiewicz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Lemmens‐Gruber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Scholze</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Huck</surname>
+</string-name>. <article-title>The role of the nAChR subunits <italic toggle="yes">α</italic>5, <italic toggle="yes">β</italic>2, and <italic toggle="yes">β</italic>4 on synaptic transmission in the mouse superior cervical ganglion</article-title>. <source xml:lang="en">Physiol Rep</source>, <volume>7</volume> (<issue>6</issue>), <year>2019</year>, <elocation-id>e14023</elocation-id>, <pub-id pub-id-type="doi">10.14814/phy2.14023</pub-id>
+<pub-id pub-id-type="pmcid">PMC6424856</pub-id><pub-id pub-id-type="pmid">30891952</pub-id></mixed-citation>
+</p><fn-group id="phy214023-ntgp-0001"><fn fn-type="funding" id="phy214023-note-1001"><p>
+<bold>Funding Information</bold>
+</p><p>This study was supported by the Austrian Science Fund, Project P19325‐B09, and a grant from the Austrian Friends of Tel Aviv University.</p></fn></fn-group></notes></front><body><sec id="phy214023-sec-0001"><title>Introduction</title><p>Ganglia in the autonomic nervous system—particularly the sympathetic superior cervical ganglion (SCG)—have long been favored for studying neuronal nicotinic cholinergic synapses. The nicotinic acetylcholine receptors (nAChRs) expressed in the rodent SCG consist of homo‐pentameric <italic toggle="yes">α</italic>7 subunits, which bind <italic toggle="yes">α</italic>‐bungarotoxin (Brown and Fumagalli <xref rid="phy214023-bib-0007" ref-type="ref">1977</xref>), and hetero‐pentameric receptors containing <italic toggle="yes">α</italic>3, <italic toggle="yes">β</italic>4, <italic toggle="yes">β</italic>2, and/or <italic toggle="yes">α</italic>5 subunits (Mao et al. <xref rid="phy214023-bib-0027" ref-type="ref">2006</xref>; David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>). All hetero‐pentameric nAChRs in the SCG contain the “core” subunits <italic toggle="yes">α</italic>3 and <italic toggle="yes">β</italic>4, with <italic toggle="yes">β</italic>2 and <italic toggle="yes">α</italic>5 subunits serving as mutually exclusive accessory subunits (David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>) that confer distinct single‐channel properties to the receptor (Ciuraszkiewicz et al. <xref rid="phy214023-bib-0010" ref-type="ref">2013</xref>).</p><p>Mice that lack the <italic toggle="yes">α</italic>3 nAChR subunit, and double‐knockout mice lacking both the <italic toggle="yes">β</italic>2 and <italic toggle="yes">β</italic>4 subunits, display symptoms of autonomic deficiency and have impaired growth and increased perinatal mortality (Xu et al. <xref rid="phy214023-bib-0045" ref-type="ref">1999a</xref>,<xref rid="phy214023-bib-0046" ref-type="ref">1999b</xref>). Disrupting the gene that encodes the <italic toggle="yes">α</italic>3 subunit eliminates both fast excitatory synaptic potentials in postganglionic sympathetic SCG neurons and eliminates ACh‐induced currents in SCG neurons cultured from 7‐day‐old mouse pups, thus establishing that <italic toggle="yes">α</italic>3‐containing postsynaptic nAChRs play a critical role in synaptic transmission (Rassadi et al. <xref rid="phy214023-bib-0035" ref-type="ref">2005</xref>). On the other hand, mice lacking the <italic toggle="yes">β</italic>4 subunit grow to adulthood and do not develop any visible phenotypic abnormalities, suggesting that <italic toggle="yes">β</italic>2 can replace <italic toggle="yes">β</italic>4 as a core receptor subunit (Xu et al. <xref rid="phy214023-bib-0046" ref-type="ref">1999b</xref>). Interestingly, however, deleting the <italic toggle="yes">β</italic>4 subunit not only dramatically reduces the total number of nAChRs measured using an immunoprecipitation assay (to &lt;15% of control levels), but also eliminates all <italic toggle="yes">α</italic>5‐containing receptors (David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>). Mice lacking the <italic toggle="yes">β</italic>4 subunit have a reduced bradycardic response to high‐frequency (&gt;40 pulses/s) vagal stimulation and are more sensitive to the ganglionic blocking compound hexamethonium (HM) (Wang et al. <xref rid="phy214023-bib-0042" ref-type="ref">2003</xref>). Similarly, mice lacking the <italic toggle="yes">α</italic>5 nAChR subunit also have an attenuated bradycardic response to high‐frequency vagal stimulation and are more sensitive to HM (Wang et al. <xref rid="phy214023-bib-0041" ref-type="ref">2002</xref>).</p><p>There is a more general interest in <italic toggle="yes">α</italic>5‐containing nAChRs co‐assembling with <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 or <italic toggle="yes">α</italic>4<italic toggle="yes">β</italic>2 in that these receptors play a key role in nicotine dependence (see e.g. Bierut et al. <xref rid="phy214023-bib-0003" ref-type="ref">2008</xref>; Forget et al. <xref rid="phy214023-bib-0017" ref-type="ref">2018</xref>). Genome‐wide association studies have indicated that single‐nucleotide polymorphisms (SNPs) within genes encoding nAChR subunits can substantially affect nAChR‐mediated smoking behavior in humans. Most prominent are the SNPs located within the CHRNA5/CHRNA3/CHRNB4 locus on chromosome 15q25, which encodes the <italic toggle="yes">α</italic>5, <italic toggle="yes">α</italic>3, and <italic toggle="yes">β</italic>4 nAChR subunits (see George et al. <xref rid="phy214023-bib-0021" ref-type="ref">2012</xref>). A non‐synonymous polymorphism (rs16969968), which changes the aspartic acid at position 398 in the <italic toggle="yes">α</italic>5 subunit to an asparagine (D398N), is strongly associated with a higher risk of increased nicotine consumption (Bierut et al. <xref rid="phy214023-bib-0003" ref-type="ref">2008</xref>).</p><p>It is therefore important to determine how the <italic toggle="yes">α</italic>5 subunit contributes to the function of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 and/or of <italic toggle="yes">α</italic>4<italic toggle="yes">β</italic>2 nAChRs (see e.g. Tapia et al. <xref rid="phy214023-bib-0039" ref-type="ref">2007</xref>; Fowler et al. <xref rid="phy214023-bib-0018" ref-type="ref">2011</xref>; Frahm et al. <xref rid="phy214023-bib-0019" ref-type="ref">2011</xref>; Tammimaki et al. <xref rid="phy214023-bib-0038" ref-type="ref">2012</xref>; Chatterjee et al. <xref rid="phy214023-bib-0008" ref-type="ref">2013</xref>; Sciaccaluga et al. <xref rid="phy214023-bib-0037" ref-type="ref">2015</xref>; Deflorio et al. <xref rid="phy214023-bib-0014" ref-type="ref">2016</xref>). Here, we found that contrary to observations based on IP experiments (Mao et al. <xref rid="phy214023-bib-0027" ref-type="ref">2006</xref>; David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>), the majority of receptors at the cell surface of SCG neurons consist of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5, strengthening <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptor‐mediated cellular signaling.</p></sec><sec id="phy214023-sec-0002"><title>Methods</title><sec id="phy214023-sec-0003"><title>Ethics approval</title><p>All experiments involving animals were performed in accordance with the European Communities Council directive (86/609/EEC) and Austrian federal law governing animal experimentation (Tierversuchsgesetz TVG 501/1989).</p></sec><sec id="phy214023-sec-0004"><title>Animals</title><p>Experiments were performed using either an intact SCG ex vivo preparation or in vitro cultured SCG neurons isolated from wild‐type C57BL/6J mice and mice carrying genetic deletions in the genes encoding the <italic toggle="yes">α</italic>5 (Wang et al. <xref rid="phy214023-bib-0041" ref-type="ref">2002</xref>), <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4 (Kedmi et al. <xref rid="phy214023-bib-0025" ref-type="ref">2004</xref>), and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2 nAChR subunits. <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO mice were generated by crossing <italic toggle="yes">α</italic>5‐KO and <italic toggle="yes">β</italic>2‐KO mice (generously provided by J.‐P. Changeux, Pasteur Institute, Paris, Picciotto et al. <xref rid="phy214023-bib-0033" ref-type="ref">1995</xref>). The mice used in this study were backcrossed onto the C57BL/6J background for six (<italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4), seven (<italic toggle="yes">α</italic>5), or 12 (<italic toggle="yes">β</italic>2) generations after germ line transmission. All animals were group‐housed in a climate‐controlled room at 21°C with a light:dark schedule of 10:14 h with free access to food and water.</p></sec><sec id="phy214023-sec-0005"><title>Cell culture of SCG neurons and ex vivo SCG preparation</title><p>For SCG neurons, mouse pups (3–5 days old) were killed by decapitation, and the SCGs were removed and treated with enzyme; dissociated neurons were plated on poly‐D‐lysine/laminin‐coated tissue culture dishes (Thermo Scientific‐Nunc) and cultured in 5% CO<sub>2</sub> at 36.5°C with neurobasal medium supplemented with B27 (Gibco/Thermo Fisher Scientific) for 3–5 days prior to recording (Fischer et al. <xref rid="phy214023-bib-0016" ref-type="ref">2005</xref>).</p><p>For ex vivo SCG experiments, adult mice (4–6 weeks old; 6–8 weeks old for intracellular recordings from <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO mice) were anesthetized with CO<sub>2</sub> and quickly decapitated with scissors. The head was immediately immersed in oxygenated Locke's solution (see below), pinned down to a Sylgard‐coated polystyrene preparation receptacle using four hypodermic needles, and carefully rinsed with Locke's solution until the liquid was completely clear. Using a stereo microscope, the innervating cervical sympathetic nerve was separated from the surrounding tissue. Next, the postganglionic internal carotid nerve was cut as far as possible from the body of the SCG. By grasping the connective tissue surrounding the SCG body and cutting the tissue behind the SCG, the ganglion was isolated from the neck and placed into a Petri dish filled with fresh oxygenated Locke's solution. For extracellular recordings of compound action potentials (CAPs), the ganglion was only roughly cleaned of excess fatty and connective tissue that would have floated around the superfused ganglion and possibly disturb the recording (see Fig. <xref rid="phy214023-fig-0001" ref-type="fig">1</xref>). For intracellular recordings of excitatory postsynaptic potentials (EPSPs), the protruding muscle and connective tissue were carefully removed from the ganglia, and the SCG was tightly pinned down on a Sylgard‐coated Petri dish using tungsten wire needles (25‐micron diameter).</p><fig fig-type="Figure" xml:lang="en" id="phy214023-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>
+<styled-content style="fixed-case">CAP</styled-content> amplitudes do not differ between <styled-content style="fixed-case">WT</styled-content>,<italic toggle="yes"> α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content>, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO SCG</styled-content> ganglia. (A) Image showing the experimental setup for recording <styled-content style="fixed-case">CAP</styled-content>s in the isolated mouse <styled-content style="fixed-case">SCG</styled-content>. The suction electrode for stimulating the preganglionic sympathetic nerve is indicated as electrode 1, and the suction electrode for recording the postganglionic internal carotid nerve is indicated as electrode 2. (B) Summary of <styled-content style="fixed-case">CAP</styled-content> amplitude (left) and the stimulus threshold for inducing a <styled-content style="fixed-case">CAP</styled-content> (right) on <styled-content style="fixed-case">WT</styled-content>,<italic toggle="yes"> α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content>, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> ganglia. <styled-content style="fixed-case">CAP</styled-content> amplitude induced by supramaximal stimulation at 0.033 Hz was similar between genotypes (one‐way <styled-content style="fixed-case">ANOVA</styled-content>,<italic toggle="yes"> F</italic>
+<sub>2,96</sub> = 0.75; <italic toggle="yes">P </italic>=<italic toggle="yes"> </italic>0.48). In contrast, the stimulus threshold for eliciting a discernible <styled-content style="fixed-case">CAP</styled-content> with an amplitude of 15–20 <italic toggle="yes">μ</italic>V was significantly higher in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> compared to both <styled-content style="fixed-case">WT</styled-content> and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> mice (one‐way <styled-content style="fixed-case">ANOVA</styled-content>, followed by Bonferroni's post hoc test, <italic toggle="yes">P </italic>&lt;<italic toggle="yes"> </italic>0.0001). In this and subsequent figures, summary data are presented as the mean ± <styled-content style="fixed-case">SEM</styled-content>. See Figure <xref rid="phy214023-fig-0004" ref-type="fig">4</xref> for example <styled-content style="fixed-case">CAP</styled-content> recordings.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="PHY2-7-e14023-g001.jpg"/></fig></sec><sec id="phy214023-sec-0006"><title>Solutions and reagents</title><p>Physiological Locke's solution containing (in mM) 136 NaCl, 20 NaHCO<sub>3</sub>, 8 glucose, 5.6 KCl, 1.2 NaH<sub>2</sub>PO<sub>4</sub>, 2.2 CaCl<sub>2</sub>•2H<sub>2</sub>O, and 1.2 MgCl<sub>2</sub>•6H<sub>2</sub>O was prepared as described previously (Briggs and McAfee <xref rid="phy214023-bib-0006" ref-type="ref">1988</xref>). The Locke's solution was bubbled with 95% O<sub>2</sub>/5% CO<sub>2</sub> for at least 15–30 min before each experiment. At room temperature (21–23°C), the oxygenated Locke's solution had a pH value of 7.2.</p><p>The superfusion system consisted of silicone tubing (1 mm inner diameter) connected to two model 2120 Varioperpex II peristaltic pumps (LKB Instruments, Bromma, Sweden); one pump was used for the inflow of the superfusion solution and the other pump was used for the outflow. To minimize the electrical noise, a 2‐cm long stainless‐steel hypodermic needle connected to ground was intercalated in each tube. The superfusion flow rate was approximately 1 mL/min. All CAP and EPSP recordings were performed at room temperature. Where indicated, nicotine or hexamethonium (HM) was added to the oxygenated Locke's solution. During the experiments, all solutions were kept in 50‐mL centrifuge tubes and continuously bubbled with 95% O<sub>2</sub>/5% CO<sub>2</sub>. (−)‐Nicotine (N‐3876) and hexamethonium bromide (H‐0879) were purchased from Sigma‐Aldrich (St. Louis, MO), and all general chemical reagents were purchased from Merck‐VWR (Radnor, PA).</p></sec><sec id="phy214023-sec-0007"><title>Electrophysiological recordings</title><p>A Diaphot 300 phase‐contrast inverted microscope (Nikon) mounted on an anti‐vibration table was used to visualize the ganglia, nerves, and electrode tips. CAPs and EPSPs were induced by applying electrical pulses to the preganglionic cervical sympathetic trunk using a Master‐8 pulse stimulator (AMPI, Jerusalem, Israel) connected to an ISO‐Flex stimulus isolator (AMPI). CAPs were recorded from the postganglionic internal carotid nerve via a suction electrode connected to a differential electrometer (MetaMetrics AK47). Unless stated otherwise, we stimulated the preganglionic nerve using 50‐<italic toggle="yes">μ</italic>sec current pulses of variable amplitude delivered at 0.033 Hz. Starting with the smallest current amplitude, the stimulus intensity was slowly increased until the first discernible CAP appeared. To ensure that all possible fibers were activated, the experiments were performed at supramaximal intensity (i.e., the stimulus amplitude was increased to 110–115% of the stimulus amplitude that produced maximal CAPs). Prior to collecting data, the ganglia were recorded for 20 min to ensure that CAP amplitude was stable. Unstable CAPs and CAPs with diminishing amplitude indicated a loose fit between the nerve(s) and/or suction electrode(s); in such cases, the suction was re‐established, together with spare fat/connective tissue.</p><p>EPSPs were recorded from the ganglion body using a sharp intracellular electrode positioned with a 3‐axis stage micromanipulator (SM LN 1, Luigs &amp; Neumann, Ratingen, Germany). The signal was pre‐amplified using a head stage (NPI, Tamm, Germany) and amplified using a single‐electrode amplifier (SEC 05 LX, NPI). The signals and the electrode potential were additionally monitored using two model HM 205‐3 storage oscilloscopes (HAMEG, Mainhausen, Germany). Data were digitized using a Digidata 1200 interface (Molecular Devices, Sunnyvale, CA) and stored on a personal computer via pClamp (Clampex, v.10.2, Molecular Devices). We recorded from neurons lying at the rostral part of the SCG, as this is the location of neurons that innervate the internal carotid nerve (Bowers and Zigmond <xref rid="phy214023-bib-0005" ref-type="ref">1979</xref>). Cells were considered suitable for use if the resting membrane potential (RMP) was stable at a value between −45 and −65 mV for 10 min; neurons with an RMP more positive than −45 mV, as well as neurons that had an overshoot that failed to reach 0 mV, were excluded. All recordings were considered stable if the baseline did not drift by more than 3%. EPSPs were induced using 50‐<italic toggle="yes">μ</italic>sec current pulses of variable amplitude delivered at 0.33 Hz. The stimulus was set to 100 msec after the start of the recording. To monitor membrane resistance, a 20‐msec depolarizing current pulse was applied after the action potential (AP) or EPSP returned to RMP (i.e., 350 msec from the start of the recording sweep).</p><p>Patch‐clamp recordings of cultured SCG neurons were performed at room temperature using the perforated‐patch technique (Rae et al. <xref rid="phy214023-bib-0034" ref-type="ref">1991</xref>). The recording equipment, superfusion system, and bath and pipette solutions for these experiments have been described previously (Fischer et al. <xref rid="phy214023-bib-0016" ref-type="ref">2005</xref>).</p></sec><sec id="phy214023-sec-0008"><title>Data analysis</title><p>All data were recorded using Clampex 10.2 and analyzed with Clampfit 10.2 (pClamp 10, Molecular Devices). To measure CAP amplitude, 30 traces were averaged and low‐pass filtered at 2 kHz (Gaussian). CAP amplitude was measured between one cursor set just before the onset of the stimulus artifact and a second cursor set at the maximum value.</p><p>To measure EPSP amplitude, the membrane was hyperpolarized to −100 mV, and 20 traces were averaged and low‐pass filtered at 2 kHz (Gaussian). EPSP amplitude was measured between one cursor set just before the onset of the stimulus artifact and a second cursor set at the maximum value. The slope of the EPSP decay was measured between a cursor set 4 msec after the maximum value (corresponding to approximately 90% of the amplitude) and a cursor set approximately 350 msec from the start of the sweep (i.e., just before the onset of the depolarizing step used to monitor membrane resistance). The decay phase was fit to a double‐exponential equation using the least‐squares Levenberg Marquardt algorithm as follows:<disp-formula id="phy214023-disp-0001"><label>(1)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-1" overflow="scroll"><mml:mrow><mml:mi>f</mml:mi><mml:mrow><mml:mo stretchy="false">(</mml:mo><mml:mi>t</mml:mi><mml:mo stretchy="false">)</mml:mo></mml:mrow><mml:mo>=</mml:mo><mml:munderover><mml:mo movablelimits="false">∑</mml:mo><mml:mrow><mml:mrow><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>1</mml:mn></mml:mrow></mml:mrow><mml:mi>n</mml:mi></mml:munderover><mml:msub><mml:mi>A</mml:mi><mml:mi>i</mml:mi></mml:msub><mml:msup><mml:mi mathvariant="normal">e</mml:mi><mml:mrow><mml:mo>−</mml:mo><mml:mi>t</mml:mi><mml:mo stretchy="false">/</mml:mo><mml:msub><mml:mi>τ</mml:mi><mml:mi>i</mml:mi></mml:msub></mml:mrow></mml:msup><mml:mo>+</mml:mo><mml:mi>C</mml:mi></mml:mrow></mml:math></disp-formula>where <italic toggle="yes">n</italic> is 2, <italic toggle="yes">A</italic> is the amplitude, and <italic toggle="yes">τ</italic> the time constant, respectively, for each component <italic toggle="yes">i</italic>, and <italic toggle="yes">C</italic> is the constant <italic toggle="yes">y</italic>‐offset.</p></sec><sec id="phy214023-sec-0009"><title>Statistics</title><p>Statistics and curve‐fitting analysis were performed using GraphPad Prism (v7.04, GraphPad Software, La Jolla, CA). Data were then exported into SigmaPlot (v13, Systat Software Inc., San Jose, CA) in order to draw the plots. All data were assessed for normality using the D'Agostino &amp; Pearson test and thereafter analyzed using either an ANOVA or Student's <italic toggle="yes">t</italic>‐test. CAP amplitude, CAP threshold, and EPSP amplitude and decay were analyzed using a one‐way independent measures ANOVA followed by Bonferroni's multiple comparison in order to assess the effect of genotype and/or treatment. For the CAP experiments with increasing pulse frequency, the data were analyzed using a two‐way repeated measures ANOVA (with pulse number as the repeated factor) followed by Bonferroni's multiple comparison. The data points in the concentration‐response curves were fitted using nonweighted nonlinear regression. An <italic toggle="yes">F</italic>‐test was used to test for different versus shared (identical) IC<sub>50</sub> values. Differences are considered significant at <italic toggle="yes">P </italic>≤<italic toggle="yes"> </italic>0.05. In the figures, *<italic toggle="yes">P </italic>≤<italic toggle="yes"> </italic>0.05, **<italic toggle="yes">P </italic>≤<italic toggle="yes"> </italic>0.01, ***<italic toggle="yes">P </italic>≤<italic toggle="yes"> </italic>0.001, and ****<italic toggle="yes">P </italic>≤<italic toggle="yes"> </italic>0.0001. Details regarding our algorithm for estimating the IC<sub>50</sub> of HM on <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors, and the relative contribution of these receptors to the total number of hetero‐pentameric nAChRs in the SCG, are provided in the Results section.</p></sec></sec><sec id="phy214023-sec-0010"><title>Results</title><sec id="phy214023-sec-0011"><title>CAPs in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia differ from CAPs in WT and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO ganglia with respect to the activation threshold but not amplitude</title><p>Here, we included wild‐type (WT) mice and mice lacking <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4 (<italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO) and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2 (<italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO) receptors (expressing <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>2 and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 hetero‐pentameric receptors, respectively). We also studied mice lacking <italic toggle="yes">α</italic>7 subunits, but because we found no difference between these mice and WT mice with respect to CAP recordings (data not shown), the data obtained with <italic toggle="yes">α</italic>7‐KO mice are not discussed further (see also Brown and Fumagalli <xref rid="phy214023-bib-0007" ref-type="ref">1977</xref>).</p><p>First, we addressed the question of how synaptic transmission is maintained in mice lacking the <italic toggle="yes">β</italic>4 subunit, as all hetero‐pentameric receptors in the SCG contain this subunit. Using immunoprecipitation (IP), we previously reported that loss of the <italic toggle="yes">β</italic>4 subunit also eliminates <italic toggle="yes">α</italic>5‐containing receptors and reduces the number of nAChRs by &gt;85 (David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>). Nevertheless, for this study, we used SCGs from <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4 double‐KO mice, which express exclusively <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>2 hetero‐pentameric nAChRs.</p><p>Interestingly, supramaximal stimulation of the afferent cervical sympathetic trunk in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO SCG induced CAPs with an amplitude that did not differ significantly from either WT or <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO SCG (Fig. <xref rid="phy214023-fig-0001" ref-type="fig">1</xref>). Thus, because the CAP represents the sum of all APs in the postganglionic nerve, postganglionic neurons are activated to the same extent in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO and WT ganglia, despite a significant reduction in nAChRs in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia. Interestingly, however, the threshold required to elicit a CAP in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia was higher than in both <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO and WT ganglia (Fig. <xref rid="phy214023-fig-0001" ref-type="fig">1</xref>).</p></sec><sec id="phy214023-sec-0012"><title>Varying stimulation frequency reveals differences in pulse‐dependent CAP amplitude between WT and KO SCG</title><p>Using our standard stimulation protocol of 0.033 Hz (i.e., delivering pulses at 30‐sec intervals), we produced stable responses with respect to CAP amplitude in all three genotypes (see Fig. <xref rid="phy214023-fig-0004" ref-type="fig">4</xref>A1 for representative examples). We therefore examined whether increasing stimulation frequency could reveal any differences between WT and KO ganglia. To address this question, we stimulated the SCG using six frequencies (0.5, 1, 5, 10, 20, and 40 Hz) and measured normalized CAP amplitude elicited by the first, second, third, 10th, and 30th pulses (Fig. <xref rid="phy214023-fig-0002" ref-type="fig">2</xref>). We found that stimuli delivered at 0.5 Hz and 1 Hz had no significant effect on CAP amplitude in all three genotypes. Interestingly, however, stimuli delivered at 5 Hz (i.e., at 200‐msec intervals) caused a significant increase in CAP amplitude in WT ganglia, had no effect in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO ganglia, and significantly decreased CAP amplitude in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia. Applying stimuli at the highest frequencies (20 Hz and 40 Hz) significantly decreased CAP amplitude in all three genotypes, with the strongest effect in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia (Fig. <xref rid="phy214023-fig-0002" ref-type="fig">2</xref>C).</p><fig fig-type="Figure" xml:lang="en" id="phy214023-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>Synaptic transmission is more susceptible to increasing stimulation frequency in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> ganglia than in <styled-content style="fixed-case">WT</styled-content> ganglia. <styled-content style="fixed-case">CAP</styled-content> amplitude was measured in <styled-content style="fixed-case">WT</styled-content> (A), <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> (B), and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> (C) ganglia in response to a train of 30 supramaximal pulses delivered at increasing frequency and normalized to the amplitude of the first <styled-content style="fixed-case">CAP</styled-content> (<italic toggle="yes">n</italic> = 7 ganglia per genotype). For clarity, only the first, second, third, 10th, and 30th pulses are shown. Two‐way repeated <styled-content style="fixed-case">ANOVA</styled-content> using the frequency as the group factor and the pulse numbers as repeated factor showed highly significant pulse effects for (A) <styled-content style="fixed-case">WT</styled-content> ganglia (<italic toggle="yes">F</italic>
+<sub>4, 144</sub> = 60.76; <italic toggle="yes">P </italic>&lt;<italic toggle="yes"> </italic>0.0001), (B) <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> ganglia (<italic toggle="yes">F</italic>
+<sub>4, 144</sub> = 163.6; <italic toggle="yes">P </italic>&lt;<italic toggle="yes"> </italic>0.0001), and (C) <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> ganglia (<italic toggle="yes">F</italic>
+<sub>4, 144</sub> = 204.1; <italic toggle="yes">P </italic>&lt;<italic toggle="yes"> </italic>0.0001). Significant differences to the first pulse were calculated by Bonferroni's post hoc test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="PHY2-7-e14023-g002.jpg"/></fig><p>Next, we focused on the first two pulses delivered at 5 Hz (i.e., we applied a paired‐pulse paradigm with a 200‐msec interval between pulses). We then re‐analyzed the data in order to compare the difference in CAP amplitude between the first and second pulses using a paired Student's <italic toggle="yes">t</italic>‐test. Our analysis revealed significant paired‐pulse facilitation in WT ganglia (P2/P1 = 1.12 ± 0.03; <italic toggle="yes">P </italic>=<italic toggle="yes"> </italic>0.0094, <italic toggle="yes">n</italic> = 7); in contrast, no paired‐pulse facilitation or depression was observed in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO ganglia (P2/P1 = 0.97 ± 0.02; <italic toggle="yes">P </italic>=<italic toggle="yes"> </italic>0.31, <italic toggle="yes">n</italic> = 7), whereas significant paired‐pulse depression was observed in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia (P2/P1 = 0.84 ± 0.08; <italic toggle="yes">P </italic>=<italic toggle="yes"> </italic>0.04, <italic toggle="yes">n</italic> = 7).</p></sec><sec id="phy214023-sec-0013"><title>The potency of nicotine at inhibiting CAP amplitude differs between <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO, and WT ganglia</title><p>Next, we examined the effect of increasing concentrations of nicotine at reducing CAP amplitude. Our analysis revealed that nicotine decreased CAP amplitude in a concentration‐dependent manner, consistent with desensitization of the nAChRs expressed in SCG neurons (Fig. <xref rid="phy214023-fig-0003" ref-type="fig">3</xref>). Calculating the IC<sub>50</sub> values revealed that nicotine was more potent in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia (i.e., ganglia expressing <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>2 receptors) compared to both <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO and WT ganglia, with IC<sub>50</sub> values of 0.93, 3.01, and 3.67 <italic toggle="yes">μ</italic>mol/L, respectively. Thus, the IC<sub>50</sub> differed significantly between <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia (<italic toggle="yes">F</italic>
+<sub>1,145</sub> = 137.3, <italic toggle="yes">P </italic>&lt;<italic toggle="yes"> </italic>0.0001, <italic toggle="yes">F</italic>‐test) and between <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO and WT ganglia (<italic toggle="yes">F</italic>
+<sub>1,139</sub> = 21.0, <italic toggle="yes">P </italic>&lt;<italic toggle="yes"> </italic>0.0001, <italic toggle="yes">F</italic>‐test).</p><fig fig-type="Figure" xml:lang="en" id="phy214023-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>The potency of nicotine at inhibiting <styled-content style="fixed-case">CAP</styled-content> amplitude differs between <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content>,<italic toggle="yes"> α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content>, and <styled-content style="fixed-case">WT</styled-content> ganglia. Nicotine is more potent at inhibiting <styled-content style="fixed-case">CAP</styled-content> amplitude in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> ganglia (squares) compared to both <styled-content style="fixed-case">WT</styled-content> (circles) and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> (up‐triangles) ganglia. Nicotine concentration‐response curves show that <styled-content style="fixed-case">CAP</styled-content>s following supramaximal stimulation at 0.033 Hz were most potently reduced in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> = 0.93 <italic toggle="yes">μ</italic>mol/L, confidence interval: 0.78–1.11 <italic toggle="yes">μ</italic>mol/L, <italic toggle="yes">n</italic> = 15), followed by <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> (3.01 <italic toggle="yes">μ</italic>mol/L, confidence interval: 2.80–3.23 <italic toggle="yes">μ</italic>mol/L, <italic toggle="yes">n</italic> = 14) and <styled-content style="fixed-case">WT</styled-content> ganglia (3.67 <italic toggle="yes">μ</italic>mol/L, confidence interval: 3.50–3.85 <italic toggle="yes">μ</italic>mol/L, <italic toggle="yes">n</italic> = 13). The <styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> values for <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> (<italic toggle="yes">F</italic>
+<sub>1,145</sub> = 69.1, <italic toggle="yes">P </italic>&lt;<italic toggle="yes"> </italic>0.0001, <italic toggle="yes">F</italic>‐test), and for <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> and <styled-content style="fixed-case">WT</styled-content> differ significantly (<italic toggle="yes">F</italic>
+<sub>1,139</sub> = 21.0, <italic toggle="yes">P = &lt;</italic>0.0001, <italic toggle="yes">F</italic>‐test).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-7" position="float" orientation="portrait" xlink:href="PHY2-7-e14023-g003.jpg"/></fig></sec><sec id="phy214023-sec-0014"><title>The difference in hexamethonium (HM) potency allows conclusions regarding <italic toggle="yes">α</italic>5‐containing receptors at the neuronal cell surface</title><p>Wang et al. (<xref rid="phy214023-bib-0041" ref-type="ref">2002</xref>) previously reported that compared to WT mice, mice lacking the <italic toggle="yes">α</italic>5 nAChR subunit were more sensitive to the classic nAChR antagonist hexamethonium (HM) with respect to preventing bradycardia induced by high‐frequency stimulation of the vagus nerve. Our data derived directly from measuring synaptic transmission confirm these observations and provide further insight into the properties of nAChRs in the SCG. By applying suprathreshold stimuli to the preganglionic nerve, we recorded CAPs that were followed by prominent afterdepolarization (Fig. <xref rid="phy214023-fig-0004" ref-type="fig">4</xref>A1). Relatively low concentrations of HM inhibited this afterdepolarization and revealed an additional hyperpolarizing component, which was inhibited by high concentrations of HM (Fig. <xref rid="phy214023-fig-0004" ref-type="fig">4</xref>A1). The depolarization and the hyperpolarization are likely due to Ca<sup>2+</sup>‐activated Cl<sup>−</sup> channels and Ca<sup>2+</sup>‐activated K<sup>+</sup> channels, respectively (Martinez‐Pinna et al. <xref rid="phy214023-bib-0028" ref-type="ref">2000</xref>). We found that HM is significantly more potent at inhibiting CAPs in <italic toggle="yes">α</italic>5‐KO ganglia (IC<sub>50</sub>: 119.0 <italic toggle="yes">μ</italic>mol/L) compared to WT ganglia (IC<sub>50</sub>: 389.2 <italic toggle="yes">μ</italic>mol/L) (Fig. <xref rid="phy214023-fig-0004" ref-type="fig">4</xref>A2). The additional deletion of the <italic toggle="yes">β</italic>2 subunit (i.e., <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO) had no further effect on the potency of HM (IC<sub>50</sub>: 126.7 <italic toggle="yes">μ</italic>mol/L), indicating that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">β</italic>2 receptors do not contribute to the effects of HM and are—at least in this respect—similar to <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors. In contrast, deleting the <italic toggle="yes">β</italic>4 subunit (i.e., <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO) caused a significant left‐shift in the dose‐response curve, resulting in significantly higher potency (IC<sub>50</sub>: 22.1 <italic toggle="yes">μ</italic>mol/L) compared to <italic toggle="yes">α</italic>5‐KO ganglia (Fig. <xref rid="phy214023-fig-0004" ref-type="fig">4</xref>A2).</p><fig fig-type="Figure" xml:lang="en" id="phy214023-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p>Hexamethonium (<styled-content style="fixed-case">HM</styled-content>) inhibits <styled-content style="fixed-case">CAP</styled-content> amplitude (in <styled-content style="fixed-case">SCG</styled-content> ganglia) and <styled-content style="fixed-case">AC</styled-content>h‐induced current (in cultured neurons) differently between <styled-content style="fixed-case">WT</styled-content>,<italic toggle="yes"> α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content>, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content>. Example traces and <styled-content style="fixed-case">HM</styled-content> concentration‐response curves measured in <styled-content style="fixed-case">WT</styled-content> (circles), <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> (up‐triangles), and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> (squares) ganglia/neurons. (A1) Example traces of <styled-content style="fixed-case">CAP</styled-content>s recorded in the absence or presence of <styled-content style="fixed-case">HM</styled-content>. <styled-content style="fixed-case">HM</styled-content> concentrations were 200 <italic toggle="yes">μ</italic>mol/L (1), 800 <italic toggle="yes">μ</italic>mol/L (2), and 1600 <italic toggle="yes">μ</italic>mol/L (3) in <styled-content style="fixed-case">WT</styled-content> ganglia; 100 <italic toggle="yes">μ</italic>mol/L (1), 200 <italic toggle="yes">μ</italic>mol/L (2), and 400 <italic toggle="yes">μ</italic>mol/L (3) in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> ganglia; and 25 <italic toggle="yes">μ</italic>mol/L (1), 50 <italic toggle="yes">μ</italic>mol/L (2), and 100 <italic toggle="yes">μ</italic>mol/L (3) in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> ganglia. Afterdepolarization (<styled-content style="fixed-case">AD</styled-content>, prominent in the absence of <styled-content style="fixed-case">HM</styled-content>) and afterhyperpolarization (<styled-content style="fixed-case">AH</styled-content>, prominent in the presence of low <styled-content style="fixed-case">HM</styled-content> concentrations) are likely due to Ca<sup>2+</sup>‐dependent activation of Cl<sup>−</sup> and K<sup>+</sup> channels, respectively (Martinez‐Pinna et al. <xref rid="phy214023-bib-0028" ref-type="ref">2000</xref>). The horizontal and vertical scale bars represent 20 msec and 100 <italic toggle="yes">μ</italic>V, respectively. (A2) <styled-content style="fixed-case">HM</styled-content> concentration‐response curves of <styled-content style="fixed-case">CAP</styled-content> inhibition. <styled-content style="fixed-case">CAP</styled-content>s as shown in panel A1 were most potently inhibited in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> ganglia (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> = 22.1 <italic toggle="yes">μ</italic>mol/L, confidence interval: 18.7–25.3 <italic toggle="yes">μ</italic>mol/L; Hill coefficient: −1.54; <italic toggle="yes">n</italic> = 10), followed by <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> ganglia (126.7 <italic toggle="yes">μ</italic>mol/L, confidence interval: 120.2–133.5 <italic toggle="yes">μ</italic>mol/L; Hill coefficient: −1.9; <italic toggle="yes">n</italic> = 11) and <styled-content style="fixed-case">WT</styled-content> ganglia (389.2 <italic toggle="yes">μ</italic>mol/L, confidence interval: 356.0–425.5 <italic toggle="yes">μ</italic>mol/L; Hill coefficient: −1.43; <italic toggle="yes">n</italic> = 10). The <styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> values for <styled-content style="fixed-case">WT</styled-content> and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> ganglia differed significantly (<italic toggle="yes">F</italic>
+<sub>1,111</sub> = 424.5, <italic toggle="yes">P </italic>&lt;<italic toggle="yes"> </italic>0.0001, <italic toggle="yes">F</italic>‐test). The <styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> of <italic toggle="yes">α</italic>5 single <styled-content style="fixed-case">KO</styled-content> ganglia (119.0 <italic toggle="yes">μ</italic>mol/L, confidence interval: 109.3–129.6 <italic toggle="yes">μ</italic>mol/L, <italic toggle="yes">n</italic> = 6; down‐triangles, blue dotted line) did not differ from the <styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> of <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> ganglia (<italic toggle="yes">F</italic>
+<sub>1,113</sub> = 1.716, <italic toggle="yes">P </italic>=<italic toggle="yes"> </italic>0.193, <italic toggle="yes">F</italic>‐test). (B1) Example traces of currents induced by 2 sec pulses of 300 <italic toggle="yes">μ</italic>mol/L <styled-content style="fixed-case">AC</styled-content>h in the absence or presence of <styled-content style="fixed-case">HM</styled-content>. <styled-content style="fixed-case">HM</styled-content> concentrations were 10 <italic toggle="yes">μ</italic>mol/L (1), 40 <italic toggle="yes">μ</italic>mol/L (2), and 160 <italic toggle="yes">μ</italic>mol/L (3) in <styled-content style="fixed-case">WT</styled-content> neurons; 2.5 <italic toggle="yes">μ</italic>mol/L (1), 10 <italic toggle="yes">μ</italic>mol/L (2), and 40 <italic toggle="yes">μ</italic>mol/L (3) in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> neurons; and 0.625 <italic toggle="yes">μ</italic>mol/L (1), 2.5 <italic toggle="yes">μ</italic>mol/L (2), and 10 <italic toggle="yes">μ</italic>mol/L (3) in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> neurons. The horizontal scale bar represents 1 s. The vertical scale bar represents 2 <styled-content style="fixed-case">nA</styled-content> and 1 <styled-content style="fixed-case">nA</styled-content> for <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> neurons, respectively. (B2) <styled-content style="fixed-case">HM</styled-content> concentration‐response curves of peak current inhibition. Currents as shown in panel B1 were most potently inhibited in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> neurons (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> = 0.73 <italic toggle="yes">μ</italic>mol/L, confidence interval: 0.59–0.89 <italic toggle="yes">μ</italic>mol/L, Hill coefficient: −0.77; <italic toggle="yes">n</italic> = 17 neurons), followed by <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> (9.28 <italic toggle="yes">μ</italic>mol/L, confidence interval: 8.07–10.79 <italic toggle="yes">μ</italic>mol/L: Hill coefficient: −1.8; <italic toggle="yes">n</italic> = 8) and <styled-content style="fixed-case">WT</styled-content> (35.08 <italic toggle="yes">μ</italic>mol/L, confidence interval: 30.61–40.15 <italic toggle="yes">μ</italic>mol/L; Hill coefficient: −1.13; <italic toggle="yes">n</italic> = 20). The <styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> values in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> and <styled-content style="fixed-case">WT</styled-content> differ significantly (<italic toggle="yes">F</italic>
+<sub>1,86</sub> = 146, <italic toggle="yes">P </italic>&lt;<italic toggle="yes"> </italic>0.0001, <italic toggle="yes">F</italic>‐test).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-9" position="float" orientation="portrait" xlink:href="PHY2-7-e14023-g004.jpg"/></fig><p>Using IP, we previously showed that all hetero‐pentameric nAChRs in the SCG of WT animals contain <italic toggle="yes">α</italic>3 and <italic toggle="yes">β</italic>4 subunits, and that 21% and 24% of nAChRs also contain the <italic toggle="yes">β</italic>2 or <italic toggle="yes">α</italic>5 subunit, respectively; moreover, we found that the <italic toggle="yes">α</italic>5 and <italic toggle="yes">β</italic>2 subunits are mutually exclusive and are never present in the same receptor (David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>). The difference in the potency of HM between WT ganglia and <italic toggle="yes">α</italic>5‐KO (and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO) ganglia enabled us to estimate how many <italic toggle="yes">α</italic>5‐containing receptors in the WT SCG are required for the observed right‐shift in the HM concentration‐response curve for <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors.</p><p>To model the concentration‐response curve of HM‐induced CAP inhibition for a combination of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors (i.e., in the WT SCG), we applied a weighted sum of two Hill functions as follows:<disp-formula id="phy214023-disp-0002"><label>(2)</label><mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="nlm-math-2" overflow="scroll"><mml:mrow><mml:mi>y</mml:mi><mml:mo>=</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mn>1</mml:mn></mml:msub><mml:mo>·</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>y</mml:mi><mml:mi mathvariant="normal">max</mml:mi></mml:msub><mml:mo>·</mml:mo><mml:msup><mml:mi>x</mml:mi><mml:mi>n</mml:mi></mml:msup></mml:mrow><mml:mrow><mml:mtext>IC</mml:mtext><mml:msubsup><mml:mn>50</mml:mn><mml:mi>a</mml:mi><mml:mi>n</mml:mi></mml:msubsup><mml:mo>+</mml:mo><mml:msup><mml:mi>x</mml:mi><mml:mi>n</mml:mi></mml:msup></mml:mrow></mml:mfrac><mml:mo>+</mml:mo><mml:mfenced close=")" open="(" separators=""><mml:mrow><mml:mn>1</mml:mn><mml:mo>−</mml:mo><mml:msub><mml:mi>f</mml:mi><mml:mn>1</mml:mn></mml:msub></mml:mrow></mml:mfenced><mml:mo>·</mml:mo><mml:mfrac><mml:mrow><mml:msub><mml:mi>y</mml:mi><mml:mi mathvariant="normal">max</mml:mi></mml:msub><mml:mo>·</mml:mo><mml:msup><mml:mi>x</mml:mi><mml:mi>n</mml:mi></mml:msup></mml:mrow><mml:mrow><mml:mtext>IC</mml:mtext><mml:msubsup><mml:mn>50</mml:mn><mml:mi>b</mml:mi><mml:mi>n</mml:mi></mml:msubsup><mml:mo>+</mml:mo><mml:msup><mml:mi>x</mml:mi><mml:mi>n</mml:mi></mml:msup></mml:mrow></mml:mfrac></mml:mrow></mml:math></disp-formula>where <italic toggle="yes">x</italic> is the concentration of HM, <italic toggle="yes">y</italic> is the CAP amplitude (expressed as a percent), <italic toggle="yes">f</italic>
+<sub>1</sub> is the fraction of the effect contributed by <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors, (1‐<italic toggle="yes">f</italic>
+<sub>1</sub>) is the fraction of the effect contributed by <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors, <italic toggle="yes">n</italic> is the Hill coefficient, and <italic toggle="yes">y</italic>
+<sub>max</sub> is normalized to the maximum CAP amplitude measured in the absence of HM (i.e., 100%). IC<sub>50a</sub> and IC<sub>50b</sub> are the HM concentrations that produce a 50% inhibition of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors (data derived from the <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO) and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors (determined as a fit parameter), respectively. The above model was fitted to the experimental data obtained for WT mice using the <italic toggle="yes">nlinfit</italic> function of the <italic toggle="yes">Statistics and Machine Learning Toolbox</italic> of MATLAB (R2018a, MathWorks, Natick, MA, USA). The fit parameters were <italic toggle="yes">f</italic>
+<sub>1</sub> and the IC<sub>50b</sub>, whereas the Hill coefficient <italic toggle="yes">n</italic> was taken from <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO and is assumed to be the same for both <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 (the first term) and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 (the second term). Goodness‐of‐fit was assessed by visual inspection of the observed (in WT) and predicted (by the model) responses and by the asymptotic standard errors of parameter estimates.</p><p>Applying the IC<sub>50a</sub> for <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors (126.7 <italic toggle="yes">μ</italic>mol/L) and a fixed Hill coefficient (<italic toggle="yes">n</italic>) of −1.9 yielded a fit that converged with the estimated values of <italic toggle="yes">f</italic>
+<sub>1</sub> = 0.28 and an IC<sub>50b</sub> = 568.6 <italic toggle="yes">μ</italic>mol/L (see Fig. <xref rid="phy214023-fig-0005" ref-type="fig">5</xref>A1 for details). Thus, the potency of HM differs between <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 (119.0 <italic toggle="yes">μ</italic>mol/L) and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors (568.6 <italic toggle="yes">μ</italic>mol/L) by a factor of approximately 5. More importantly, our modeling results suggest that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors outnumber <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors at synapses (72% vs. 28%, respectively), which is the opposite of what our IP experiments showed (David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>). When assigning 0.75 as a fixed value for <italic toggle="yes">f</italic>
+<sub>1</sub> (i.e., 75% receptors lacking <italic toggle="yes">α</italic>5, based on our IP observations), the fit did converge, but with an HM IC<sub>50b</sub> of 2.35 mmol/L for <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors. Moreover, the fitted curve clearly deviated from the experimental data obtained in WT mice (Fig. <xref rid="phy214023-fig-0005" ref-type="fig">5</xref>A2).</p><fig fig-type="Figure" xml:lang="en" id="phy214023-fig-0005" orientation="portrait" position="float"><label>Figure 5</label><caption><p>Modeling of the contribution of <italic toggle="yes">α</italic>5‐containing receptors in synaptic transmission and <styled-content style="fixed-case">AC</styled-content>h‐induced currents in <styled-content style="fixed-case">WT SCG</styled-content>. (A1) <styled-content style="fixed-case">HM</styled-content> concentration‐response curves of <styled-content style="fixed-case">CAP</styled-content> inhibition for <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> and <styled-content style="fixed-case">WT</styled-content> ganglia are taken from Fig. 4A2. Circles are the individual data points observed in <styled-content style="fixed-case">WT</styled-content> ganglia. The blue dashed curve was generated for the <styled-content style="fixed-case">HM</styled-content> inhibition of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors by applying a Hill coefficient −1.9 and the fit parameter <styled-content style="fixed-case">IC</styled-content>
+<sub>50b</sub> = 568.6 <italic toggle="yes">μ</italic>mol/L derived from Function (2) to the Hill function. The red dotted curve was generated by applying the following values to Function (2): <italic toggle="yes">f</italic>1 = 0.28 (the contribution of receptors lacking <italic toggle="yes">α</italic>5, derived from the fitting routine), (1‐f1) = 0.72 (the complementary contribution of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors), <styled-content style="fixed-case">IC</styled-content>
+<sub>50a</sub> = 126.7 <italic toggle="yes">μ</italic>mol/L (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> for <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors), <styled-content style="fixed-case">IC</styled-content>
+<sub>50b</sub> = 568.6 <italic toggle="yes">μ</italic>mol/L (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> for <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors, derived from the fitting routine), and the Hill coefficient −1.9. Please note the almost perfect overlay of the red dotted curve and the <styled-content style="fixed-case">HM</styled-content> concentration‐response curve in <styled-content style="fixed-case">WT</styled-content> ganglia. Based on this modeling approach, <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors contribute 72% to overall <styled-content style="fixed-case">nAChR</styled-content>s that mediate synaptic transmission in the mouse <styled-content style="fixed-case">SCG</styled-content>. Details of the fitting routine: <styled-content style="fixed-case">IC</styled-content>
+<sub>50b</sub> = 568.6 <italic toggle="yes">μ</italic>mol/L ± 58.24 <italic toggle="yes">μ</italic>mol/L (10.2%); <italic toggle="yes">f</italic>
+<sub>1</sub> = 0.28 ± 0.05 (19%); final sum of squares of residuals: 2498.46; degrees of freedom: 48; rms of residuals: 7.21466; variance of residuals: 52.0514. (A2) The plot differs from the plot shown in A1 by the blue dashed and the red dotted curves. Here, the fitting routine was constrained by inserting a fixed f<sub>1</sub> of 0.75 into Function (2), which reflects the proportion of receptors lacking the <italic toggle="yes">α</italic>5 subunit (as determined by previous <styled-content style="fixed-case">IP</styled-content> experiments, David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>). Even with this constraint, the fit converged by calculating a <styled-content style="fixed-case">HM IC</styled-content>
+<sub>50b</sub> of 2.35 <styled-content style="fixed-case">mM</styled-content> (for <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors, blue dashed curve). The red dotted curve was thereafter generated by applying the following values to Function (2): f1 = 0.75, (1‐f1) = 0.25, <styled-content style="fixed-case">IC</styled-content>
+<sub>50a</sub> = 126.7 <italic toggle="yes">μ</italic>mol/L, <styled-content style="fixed-case">IC</styled-content>
+<sub>50b</sub> = 2.35 <styled-content style="fixed-case">mM</styled-content>, and the Hill coefficient −1.9. Please note that the red dotted curve clearly deviates from the data observed in <styled-content style="fixed-case">WT</styled-content> ganglia. Details of the fitting routine: <styled-content style="fixed-case">IC</styled-content>
+<sub>50b</sub> = 2.35 <styled-content style="fixed-case">mM</styled-content> ± 1.11 <italic toggle="yes">μ</italic>mol/L (47.3%); f<sub>1</sub> = fixed (0.75); final sum of squares of residuals: 12082; degrees of freedom: 49; rms of residuals: 15.70; variance of residuals: 246.57. Besides the (calculated) high <styled-content style="fixed-case">IC</styled-content>
+<sub>50b</sub> for <styled-content style="fixed-case">HM</styled-content>, please also note its high variability. (B) <styled-content style="fixed-case">HM</styled-content> concentration‐response curves of peak current inhibition in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content> and <styled-content style="fixed-case">WT</styled-content> neurons are taken from Fig. 4B2. Circles are the individual data points observed in <styled-content style="fixed-case">WT SCG</styled-content> neurons. The blue dashed curve was generated for the <styled-content style="fixed-case">HM</styled-content> inhibition of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors by applying a Hill coefficient ‐1.8 and the fit parameter <styled-content style="fixed-case">IC</styled-content>
+<sub>50b</sub> = 72.02 <italic toggle="yes">μ</italic>mol/L derived from Function (2). The red dotted curve was generated by applying the following values to Function (2): f1 = 0.37 (the contribution of receptors lacking <italic toggle="yes">α</italic>5, derived from the fitting routine), (1‐f1) = 0.63 (the complementary contribution of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors), <styled-content style="fixed-case">IC</styled-content>
+<sub>50a</sub> = 9.28 <italic toggle="yes">μ</italic>mol/L (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> for <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors), <styled-content style="fixed-case">IC</styled-content>
+<sub>50b</sub> = 72.02 <italic toggle="yes">μ</italic>mol/L (<styled-content style="fixed-case">IC</styled-content>
+<sub>50</sub> for <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors, derived from the fitting routine), and the Hill coefficient −1.8. Please note the almost perfect overlay of the red dotted curve and the <styled-content style="fixed-case">HM</styled-content> concentration‐response curve in <styled-content style="fixed-case">WT</styled-content> ganglia. Based on this modeling approach, <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors contribute 63% to overall <styled-content style="fixed-case">nAChR</styled-content>s that mediate synaptic transmission in the mouse <styled-content style="fixed-case">SCG</styled-content>. Details of the fitting routine: <styled-content style="fixed-case">IC</styled-content>
+<sub>50b</sub> = 72.02 <italic toggle="yes">μ</italic>mol/L ± 10.57 <italic toggle="yes">μ</italic>mol/L (14.7%); f<sub>1</sub> = 0.37 ± 0.04 (12.5%); final sum of squares of residuals: 6641; degrees of freedom: 59; rms of residuals: 10.61; variance of residuals: 112.0.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-11" position="float" orientation="portrait" xlink:href="PHY2-7-e14023-g005.jpg"/></fig><p>Based on these results, our modeling approach suggests that the percentage of <italic toggle="yes">α</italic>5‐containing receptors at synaptic sites in the SCG is considerably higher than was predicted based on analyzing solubilized receptors. We therefore investigated whether this observation applies only to synaptic sites, or whether the <italic toggle="yes">α</italic>5‐containing receptors on the cell surface are also expressed at a higher percentage than was predicted by our IP experiments. To address this question, we cultured SCG neurons for 3–5 days, measured the peak currents induced by 2‐sec pulses of 300 <italic toggle="yes">μ</italic>mol/L ACh (in the presence of 0.1 <italic toggle="yes">μ</italic>mol/L atropine), and determined the effects of applying increasing concentrations of HM (Fig. <xref rid="phy214023-fig-0004" ref-type="fig">4</xref>B).</p><p>Similar to our ex vivo results obtained with intact ganglia, our in vitro experiments revealed that HM was most potent in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO neurons (IC<sub>50</sub> = 0.73 <italic toggle="yes">μ</italic>mol/L), followed by <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO neurons (9.28 <italic toggle="yes">μ</italic>mol/L) and WT (35.08 <italic toggle="yes">μ</italic>mol/L) neurons (Fig. <xref rid="phy214023-fig-0004" ref-type="fig">4</xref>B2). Thus, HM is approximately four times more potent in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO neurons compared to WT neurons, which is similar to the fivefold difference measured in intact ganglia.</p><p>Applying the abovementioned modeling approach to the in vitro data, the fit converged with a fixed Hill coefficient (<italic toggle="yes">n</italic>) of −1.8 (similar to the <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors measured in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO ganglia), an <italic toggle="yes">f</italic>
+<sub>1</sub> value of 0.37, and an IC<sub>50b</sub> of 72.02 <italic toggle="yes">μ</italic>mol/L (see Fig. <xref rid="phy214023-fig-0005" ref-type="fig">5</xref>B for details). Thus, the potency of HM differed between <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 (9.28 <italic toggle="yes">μ</italic>mol/L) and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors (72.02 <italic toggle="yes">μ</italic>mol/L) by a factor of approximately 8. Moreover, and similar to our results based on synaptic receptors, our modeling approach suggests that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors also outnumber receptors lacking <italic toggle="yes">α</italic>5 (<italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">β</italic>2) at the cell surface in general (63% vs. 37%, respectively). Taken together, the two distinct preparations (CAP measurements using an ex vivo system and whole‐cell recordings in cultured neurons) yielded similar results, indicating that approximately 63–72% of functional nAChRs in the WT SCG contain the <italic toggle="yes">α</italic>5 subunit.</p></sec><sec id="phy214023-sec-0015"><title>EPSP amplitude is not altered in SCG lacking specific nAChR subunits</title><p>Next, we measured synaptic transmission at the single‐cell level in our three genotypes by recording excitatory postsynaptic potentials (EPSPs). To elicit a postsynaptic response, we applied 50‐<italic toggle="yes">μ</italic>sec pulses of approximately 15–20 <italic toggle="yes">μ</italic>A to the preganglionic nerve (the mean current amplitude required to induce an EPSP in WT, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia was 20.6 ± 8.5, 15.6 ± 2.7, and 18.6 ± 8.2 <italic toggle="yes">μ</italic>A, respectively), which is approximately half the current required to elicit a discernible CAP (see Fig. <xref rid="phy214023-fig-0001" ref-type="fig">1</xref>). Unlike our CAP recordings, we found no significant difference in stimulation thresholds between genotypes. Similarly, we found that RMP was similar between WT, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO neurons, with mean RMP values of −49.3 ± 2.3, −48.5 ± 2.3, and −53.3 ± 2.9 mV, respectively). When tested at their RMP, all responding cells produced an action potential (AP) at the threshold stimulus amplitude, which indicates that either all inputs triggered by the minimal stimulus were “strong”, or that multiple EPSPs (resulting from “weak” inputs) were activated simultaneously (Wang et al. <xref rid="phy214023-bib-0044" ref-type="ref">2010</xref>). Nevertheless, we found that the amplitude of APs was similar between WT, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO neurons (64.5 ± 4.3, 65.8 ± 3.2, and 63.7 ± 3.3 mV, respectively).</p><p>Next, we measured both the amplitude and time course of EPSPs by hyperpolarizing the cells from their RMP to −100 mV, thus increasing the cell's threshold for generating an AP. Under these conditions, the EPSP amplitude in WT, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO neurons was 8.00 ± 0.91, 8.90 ± 2.03, and 11.77 ± 0.89 mV, respectively (Fig. <xref rid="phy214023-fig-0006" ref-type="fig">6</xref>). We also fit the declining phase of the EPSPs using a double‐exponential function (Fig. <xref rid="phy214023-fig-0006" ref-type="fig">6</xref>B). Although the time constant for the slow component was similar between all three genotypes (<italic toggle="yes">F</italic>
+<sub>2, 10</sub> = 2.43, <italic toggle="yes">P </italic>=<italic toggle="yes"> </italic>0.1382), the fast component significantly differed between <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO neurons (one‐way ANOVA: <italic toggle="yes">F</italic>
+<sub>2, 12</sub> = 5.714, <italic toggle="yes">P </italic>=<italic toggle="yes"> </italic>0.0181; Bonferroni's post hoc multiple comparisons test: <italic toggle="yes">P </italic>=<italic toggle="yes"> </italic>0.0269). Interestingly, however, despite this moderate increase in the fast time constant, the markedly slower decay in the EPSPs in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO neurons was determined primarily by the significantly larger amplitude for the slow component (Fig. <xref rid="phy214023-fig-0006" ref-type="fig">6</xref>B3).</p><fig fig-type="Figure" xml:lang="en" id="phy214023-fig-0006" orientation="portrait" position="float"><label>Figure 6</label><caption><p>
+<styled-content style="fixed-case">EPSP</styled-content> amplitudes do not differ between <styled-content style="fixed-case">WT</styled-content>,<italic toggle="yes"> α</italic>5<italic toggle="yes">β</italic>2‐<styled-content style="fixed-case">KO</styled-content>, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐<styled-content style="fixed-case">KO</styled-content> SCG neurons. (A) Example EPSPs recorded in WT, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia; the decay phase was fit to a double‐exponential function (red lines). The cells were hyperpolarized to −100 mV with current injection, and EPSPs were induced by stimulating the preganglionic nerve. The horizontal and vertical scale bars represent 100 msec and 4 mV, respectively. (B) Box plots summarizing amplitudes (B1) and the fitting parameters for the decay phase of the EPSPs recorded in WT, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO neurons (<italic toggle="yes">n</italic> = 5 per genotype). In panel B2, the open and hatched boxes represent the fast and slow time constants, respectively; in panel B3, the open and hatched boxes represent the amplitudes corresponding to the fast and slow time constants, respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-13" position="float" orientation="portrait" xlink:href="PHY2-7-e14023-g006.jpg"/></fig></sec></sec><sec id="phy214023-sec-0016"><title>Discussion</title><p>Neurotransmission in both sympathetic and parasympathetic ganglia is mediated by ACh acting on nAChRs. In the SCG, our group and others found that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4, <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5, and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">β</italic>2 receptors account for 55%, 24%, and 21%, respectively, of hetero‐pentameric nAChRs in the mouse SCG (Mao et al. <xref rid="phy214023-bib-0027" ref-type="ref">2006</xref>; David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>). Moreover, we previously found that loss of both the <italic toggle="yes">β</italic>2 and <italic toggle="yes">α</italic>5 subunits results in a pure population of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors in the SCG, whereas deleting either <italic toggle="yes">β</italic>4 alone or both the <italic toggle="yes">α</italic>5 and <italic toggle="yes">β</italic>4 subunits results in a pure population of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>2 receptors (David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>).</p><p>Based on these findings, the <italic toggle="yes">α</italic>3 subunit is believed to be indispensable, and synaptic transmission in the SCG is believed to require the presence of <italic toggle="yes">β</italic>4 and/or <italic toggle="yes">β</italic>2 subunits. Consistent with this notion, SCG neurons isolated from mice lacking both the <italic toggle="yes">β</italic>2 and <italic toggle="yes">β</italic>4 subunits do not produce ACh‐activated whole‐cell currents (Xu et al. <xref rid="phy214023-bib-0046" ref-type="ref">1999b</xref>). Moreover, the putative critical role of the <italic toggle="yes">α</italic>3 subunit has been confirmed in the mouse SCG in a series of elegant experiments by Cooper and colleagues (Rassadi et al. <xref rid="phy214023-bib-0035" ref-type="ref">2005</xref>). Krishnaswamy and Cooper also reported that <italic toggle="yes">α</italic>3‐KO mice lack high‐affinity choline transporters at presynaptic terminals, suggesting that an activity‐dependent retrograde signal is required for maintaining presynaptic choline transport (Krishnaswamy and Cooper <xref rid="phy214023-bib-0026" ref-type="ref">2009</xref>).</p><sec id="phy214023-sec-0017"><title>Why is CAP amplitude not affected in <italic toggle="yes">β</italic>4‐KO mice?</title><p>Xu et al. (<xref rid="phy214023-bib-0046" ref-type="ref">1999b</xref>) previously reported major deficits in the autonomic nervous system of <italic toggle="yes">β</italic>4‐KO mice; in contrast, our data indicate that loss of this subunit has only a subtle effect on transmission in the SCG. Specifically, despite an 85% reduction in nAChRs in the SCG of <italic toggle="yes">β</italic>4‐KO mice, we found no difference between WT, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO SCG with respect to CAP amplitude. Given that CAP amplitude reflects the number of activated postsynaptic nerves, this finding suggests that despite the significant reduction of nAChRs in the <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO SCG, synaptic receptors still activate the same number of postsynaptic neurons as in the WT SCG. We envision three possible explanations for this observation. First, postsynaptic sites in the SCG may contain considerably more nAChRs than are required for inducing an AP. Second, the relatively few receptors remaining in the <italic toggle="yes">β</italic>4‐KO ganglion may be sufficiently concentrated at the synapse in order to overcome the 85% reduction in overall receptor number. Finally, the number of receptors measured using IP may not provide an accurate measure of the actual number of receptors present in the membrane under normal physiological conditions.</p><p>With respect to the first possibility, this might be the case if a nonsaturating concentration of transmitter—and if the receptor's intrinsic properties—determines the magnitude of the postsynaptic current (Walmsley et al. <xref rid="phy214023-bib-0040" ref-type="ref">1998</xref>). In other words, with different numbers of postsynaptic receptors, a saturating concentration of transmitter would induce EPSPs of different amplitudes. Our finding that EPSP amplitude did not differ significantly between WT and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia is consistent with this mechanism. On the other hand, our modeling approach based on the effects of the nAChR antagonist HM supports the second and/or third possibilities listed above. Thus, both the nonsaturating concentration hypothesis and a higher number of cell‐surface receptors than predicted by IP could explain why CAP amplitude was similar between WT and <italic toggle="yes">β</italic>4‐KO ganglia.</p><p>Nevertheless, although CAP amplitude was not affected by deleting the <italic toggle="yes">β</italic>4 subunit, we found that deleting <italic toggle="yes">β</italic>4 significantly increased the threshold for generating CAPs. Given that the properties of the afferent nerve (for example, thickness of the myelin sheath) determine the stimulation threshold (Chen and Sandkuhler <xref rid="phy214023-bib-0009" ref-type="ref">2000</xref>; Hayami et al. <xref rid="phy214023-bib-0023" ref-type="ref">2010</xref>), we propose that in addition to reducing the overall number of nAChRs in the SCG, deleting the <italic toggle="yes">β</italic>4 subunit may also affect the properties of the cervical sympathetic trunk.</p></sec><sec id="phy214023-sec-0018"><title>Synaptic transmission is more susceptible to increasing stimulation frequency in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia than in WT ganglia</title><p>At relatively low frequencies (i.e., ≤1 Hz), repeatedly stimulating the afferent nerve has little effect on EPSP amplitude. However, with increasingly higher frequencies, EPSP amplitude passes the following three stages: (1) initial facilitation (or depression) (Birks and Isacoff <xref rid="phy214023-bib-0004" ref-type="ref">1988</xref>), which is followed by (2) depression due to the depletion of presynaptic ACh stores (Bennett and McLachlan <xref rid="phy214023-bib-0001" ref-type="ref">1972a</xref>), followed by (3) steady‐state activity maintained by the synthesis of new ACh molecules (Bennett and McLachlan <xref rid="phy214023-bib-0002" ref-type="ref">1972b</xref>). In addition, synaptic transmission can also be affected by receptor desensitization (Papke et al. <xref rid="phy214023-bib-0032" ref-type="ref">2011</xref>) and/or by an extracellular buildup of K<sup>+</sup> or decrease in extracellular Ca<sup>2+</sup> (Galvan et al. <xref rid="phy214023-bib-0020" ref-type="ref">1979</xref>).</p><p>We measured synaptic transmission by recording CAP amplitude in response to increasing stimulation rate (up to 40 Hz) and found significant differences between the three genotypes. Specifically, high‐frequency stimulation had the largest effect on CAP amplitude in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO ganglia, followed by <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO ganglia. Wang and colleagues previously reported that high‐frequency stimulation of the vagus nerve affects heart rate to a greater extent in WT mice than in <italic toggle="yes">α</italic>5‐KO and <italic toggle="yes">β</italic>4‐KO mice (Wang et al. <xref rid="phy214023-bib-0041" ref-type="ref">2002</xref>, <xref rid="phy214023-bib-0042" ref-type="ref">2003</xref>). Therefore, our findings support the view that receptor desensitization plays a critical role in the synaptic control of action potential‐mediated transmission (Papke et al. <xref rid="phy214023-bib-0032" ref-type="ref">2011</xref>), as do presynaptic mechanisms of transmitter release (Bennett and McLachlan <xref rid="phy214023-bib-0001" ref-type="ref">1972a</xref>,<xref rid="phy214023-bib-0002" ref-type="ref">1972b</xref>).</p><p>Our unexpected finding that 5‐Hz stimulation causes paired‐pulse facilitation and increased CAP amplitude in WT ganglia—but not in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO or <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO ganglia—are more difficult to explain. Given that an increase in CAP amplitude means that additional postganglionic neurons are recruited, it is reasonable to speculate that some postsynaptic neurons may have lost their presynaptic input during sample preparation. In WT mice, and specifically at a stimulation frequency of 5 Hz, these neurons could become activated by an overflow of ACh, whereas this mechanism might not play a role in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO or <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO mice due to increased concomitant receptor desensitization occurring. Moreover, although retrograde signaling by postsynaptic receptor activation has been reported in the mouse SCG (Krishnaswamy and Cooper <xref rid="phy214023-bib-0026" ref-type="ref">2009</xref>), we currently have no evidence to suggest that this mechanism is affected in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO or <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO mice.</p><p>The recruitment of additional postganglionic neurons—and thus the increased CAP amplitude in WT SCG ganglion—may also arise if a single presynaptic AP induces only subthreshold EPSPs in postganglionic neurons. This type of so‐called “weak input” could be particularly relevant in the <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO SCG due to the dramatically reduced levels of nAChRs (David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>, but see above). However, under our experimental conditions, EPSP amplitude was similar between WT, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO, and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO ganglia. Furthermore, preganglionic stimuli delivered to neurons at their resting membrane potential always induced a suprathreshold EPSP, regardless of the genotype. On the other hand, the time constant of the EPSP decay in <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO neurons differed significantly from both WT and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO neurons. Although the reason for this difference is unclear, the decay rate of cholinergic synaptic events may be affected by the burst duration of individual channels and/or repetitive ACh binding to receptors due to slowed ACh degradation (Katz and Miledi <xref rid="phy214023-bib-0024" ref-type="ref">1973</xref>; for review see Edmonds et al. <xref rid="phy214023-bib-0015" ref-type="ref">1995</xref>). However, the burst duration of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 nAChRs was longer than <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>2 receptors when expressed in expressed in <italic toggle="yes">Xenopus</italic> oocytes (Nelson and Lindstrom <xref rid="phy214023-bib-0029" ref-type="ref">1999</xref>), and the potency of ACh at activating <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>2 receptors was similar to <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 and <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors (Nelson et al. <xref rid="phy214023-bib-0030" ref-type="ref">2001</xref>; David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>).</p></sec><sec id="phy214023-sec-0019"><title>
+<italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors outnumber receptors that lack <italic toggle="yes">α</italic>5 subunits at the cell surface of WT SCG neurons</title><p>The nAChR blocker HM was previously shown to inhibit vagal stimulation–induced bradycardia more potently in mice that lack <italic toggle="yes">α</italic>5 subunits than in WT mice (Wang et al. <xref rid="phy214023-bib-0041" ref-type="ref">2002</xref>); in contrast, no such effect was observed in mice that lack <italic toggle="yes">β</italic>2 subunits (Wang et al. <xref rid="phy214023-bib-0043" ref-type="ref">2005</xref>). We can confirm the lack of effect of the <italic toggle="yes">β</italic>2 subunit (at least in this respect) by showing that the increased potency of HM at inhibiting CAP amplitude was similar between <italic toggle="yes">α</italic>5‐KO and <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO ganglia.</p><p>Using a modeling‐based approach, we capitalized on the right‐shift in the HM concentration‐response curve in the presence of <italic toggle="yes">α</italic>5‐containing receptors in order to estimate both the IC<sub>50</sub> of HM for a pure population of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors and the relative percentage of functional <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors in WT ganglia. Our model revealed that HM inhibits <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors with an IC<sub>50</sub> of 568.6 <italic toggle="yes">μ</italic>M and that these receptors comprise 72% of nAChRs in the WT SCG; this latter finding is strikingly different from our data obtained using IP, in which only 24% of the nAChRs in WT SCG neurons were <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 (David et al. <xref rid="phy214023-bib-0013" ref-type="ref">2010</xref>).</p><p>Our results obtained with cultured SCG neurons support our ex vivo physiological data obtained using intact ganglia. Specifically, our modeling approach with culture neurons revealed that HM inhibits <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors with an IC<sub>50</sub> of 72.02 <italic toggle="yes">μ</italic>mol/L and that these receptors comprise 63% of functional nAChRs expressed in WT neurons. Based on both our ex vivo and in vitro data, we conclude that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors in WT SCG neurons greatly outnumber <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors both at synaptic sites and across the entire cell surface.</p><p>Contrary to our observations, HM was slightly more potent in inhibiting currents in response the ACh in <italic toggle="yes">Xenopus</italic> oocytes expressing <italic toggle="yes">α</italic>5‐containing receptors (IC<sub>50</sub>: 3.5 <italic toggle="yes">μ</italic>mol/L), compared to oocytes expressing just <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 (IC<sub>50</sub>: 15.6 <italic toggle="yes">μ</italic>mol/L) (Papke et al. <xref rid="phy214023-bib-0031" ref-type="ref">2010</xref>). For the expression of receptors, Papke et al. (<xref rid="phy214023-bib-0031" ref-type="ref">2010</xref>) injected <italic toggle="yes">α</italic>3:<italic toggle="yes">β</italic>4 and <italic toggle="yes">α</italic>3:<italic toggle="yes">β</italic>4:<italic toggle="yes">α</italic>5 RNA in a 1:1 or 1:1:1 ratio, respectively. However, the stoichiometry and the frequency of subtypes of the resulting receptors are unclear and may differ from receptors in the SCG.</p><p>Our conclusions are also at odds with a recent report showing that (<italic toggle="yes">α</italic>3)<sub>2</sub>(<italic toggle="yes">β</italic>4)<sub>3</sub>, but not (<italic toggle="yes">α</italic>3)<sub>3</sub>(<italic toggle="yes">β</italic>4)<sub>2</sub> or (<italic toggle="yes">α</italic>3)<sub>2</sub>(<italic toggle="yes">β</italic>4)<sub>2</sub>
+<italic toggle="yes">α</italic>5 receptors, are efficiently expressed in the plasma membrane of transiently transfected normal rat kidney cells (Crespi et al. <xref rid="phy214023-bib-0012" ref-type="ref">2018b</xref>). Whereas (<italic toggle="yes">α</italic>3)<sub>3</sub>(<italic toggle="yes">β</italic>4)<sub>2</sub> receptors are retained in the endoplasmic reticulum because of the missing third <italic toggle="yes">β</italic>4 subunit carrying a LXM export motif, this motif is present in the <italic toggle="yes">α</italic>5 subunit. Still, (<italic toggle="yes">α</italic>3)<sub>2</sub>(<italic toggle="yes">β</italic>4)<sub>2</sub>
+<italic toggle="yes">α</italic>5 receptors seem to be retained by a second limiting step at the level of the Golgi, thus preventing transport to the plasma membrane. We find, on the contrary, that (<italic toggle="yes">α</italic>3)<sub>2</sub>(<italic toggle="yes">β</italic>4)<sub>2</sub>
+<italic toggle="yes">α</italic>5 clearly outnumber <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors on the cell surface of SCG neurons and thus reason that experimental conditions with heterologously expressed receptors may not properly match receptor assembly, trafficking, targeting, and/or turnover of nAChRs in SCG neurons. As recently reviewed, the efficiency of assembly and trafficking varies widely depending on the nAChR subtypes and the cell type in which they are expressed (Crespi et al. <xref rid="phy214023-bib-0011" ref-type="ref">2018a</xref>).</p><p>The <italic toggle="yes">α</italic>5 nAChR subunit is expressed at much lower levels in the medial habenula (2.5% in rats, 6% in mice) than in the SCG, where it also co‐assembles with <italic toggle="yes">α</italic>3 and <italic toggle="yes">β</italic>4 (Scholze et al. <xref rid="phy214023-bib-0036" ref-type="ref">2012</xref>); moreover, this brain structure is critically important in nicotine dependence (Fowler et al. <xref rid="phy214023-bib-0018" ref-type="ref">2011</xref>; Frahm et al. <xref rid="phy214023-bib-0019" ref-type="ref">2011</xref>). Based on our observations in the SCG, it is reasonable to speculate that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors are likely expressed at the cell surface of medial habenula neurons at considerably higher levels than predicted from IP experiments (Grady et al. <xref rid="phy214023-bib-0022" ref-type="ref">2009</xref>; Scholze et al. <xref rid="phy214023-bib-0036" ref-type="ref">2012</xref>), which may explain the robust effect that the <italic toggle="yes">α</italic>5 subunit has on drug‐seeking behavior (Fowler et al. <xref rid="phy214023-bib-0018" ref-type="ref">2011</xref>; Frahm et al. <xref rid="phy214023-bib-0019" ref-type="ref">2011</xref>).</p></sec></sec><sec id="phy214023-sec-0020"><title>Conclusions</title><p>By measuring synaptic transmission in isolated mouse SCG, we found significant differences between <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>4‐KO, <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO, and WT mice with respect to inducing CAPs at increasing stimulation frequency and when exposing the ganglia to nicotine. Interestingly, however, the EPSP amplitude recorded in SCG neurons was similar between all three genotypes. By comparing the effects of HM between <italic toggle="yes">α</italic>5<italic toggle="yes">β</italic>2‐KO and WT ganglia and cultured SCG neurons, and by modeling the IC<sub>50</sub> of a pure population of <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors, we found that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors contribute to approximately 70% of CAP amplitude and ACh‐induced currents in the WT SCG. Thus, these physiological data provide compelling evidence that <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4<italic toggle="yes">α</italic>5 receptors clearly outnumber <italic toggle="yes">α</italic>3<italic toggle="yes">β</italic>4 receptors at both synaptic sites and the cell surface of SCG neurons.</p></sec><sec sec-type="COI-statement" id="phy214023-sec-0022"><title>Conflict of Interest</title><p>None declared.</p></sec></body><back><ack id="phy214023-sec-0021"><title>Acknowledgments</title><p>The authors are grateful to Elspeth M. McLachlan, who provided significant advice, particularly during the early phase of this project.</p></ack><ref-list content-type="cited-references" id="phy214023-bibl-0001"><title>References</title><ref id="phy214023-bib-0001"><mixed-citation publication-type="journal" id="phy214023-cit-0001">
+<string-name name-style="western">
+<surname>Bennett</surname>, <given-names>M. R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>McLachlan</surname>
+</string-name>. <year>1972a</year>
+<article-title>An electrophysiological analysis of the storage of acetylcholine in preganglionic nerve terminals</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>221</volume>:<fpage>657</fpage>–<lpage>668</lpage>.<pub-id pub-id-type="pmid">4335804</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1972.sp009774</pub-id><pub-id pub-id-type="pmcid">PMC1331358</pub-id></mixed-citation></ref><ref id="phy214023-bib-0002"><mixed-citation publication-type="journal" id="phy214023-cit-0002">
+<string-name name-style="western">
+<surname>Bennett</surname>, <given-names>M. R.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>McLachlan</surname>
+</string-name>. <year>1972b</year>
+<article-title>An electrophysiological analysis of the synthesis of acetylcholine in preganglionic nerve terminals</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>221</volume>:<fpage>669</fpage>–<lpage>682</lpage>.<pub-id pub-id-type="pmid">5016365</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1972.sp009775</pub-id><pub-id pub-id-type="pmcid">PMC1331359</pub-id></mixed-citation></ref><ref id="phy214023-bib-0003"><mixed-citation publication-type="journal" id="phy214023-cit-0003">
+<string-name name-style="western">
+<surname>Bierut</surname>, <given-names>L. J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Stitzel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Hinrichs</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Grucza</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Xuei</surname>
+</string-name>, et al. <year>2008</year>
+<article-title>Variants in nicotinic receptors and risk for nicotine dependence</article-title>. <source xml:lang="en">Am. J. Psychiatry</source>
+<volume>165</volume>:<fpage>1163</fpage>–<lpage>1171</lpage>.<pub-id pub-id-type="pmid">18519524</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1176/appi.ajp.2008.07111711</pub-id><pub-id pub-id-type="pmcid">PMC2574742</pub-id></mixed-citation></ref><ref id="phy214023-bib-0004"><mixed-citation publication-type="journal" id="phy214023-cit-0004">
+<string-name name-style="western">
+<surname>Birks</surname>, <given-names>R. I.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E. Y.</given-names>
+<surname>Isacoff</surname>
+</string-name>. <year>1988</year>
+<article-title>Burst‐patterned stimulation promotes nicotinic transmission in isolated perfused rat sympathetic ganglia</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>402</volume>:<fpage>515</fpage>–<lpage>532</lpage>.<pub-id pub-id-type="pmid">2907049</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1988.sp017218</pub-id><pub-id pub-id-type="pmcid">PMC1191905</pub-id></mixed-citation></ref><ref id="phy214023-bib-0005"><mixed-citation publication-type="journal" id="phy214023-cit-0005">
+<string-name name-style="western">
+<surname>Bowers</surname>, <given-names>C. W.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Zigmond</surname>
+</string-name>. <year>1979</year>
+<article-title>Localization of neurons in the rat superior cervical ganglion that project into different postganglionic trunks</article-title>. <source xml:lang="en">J. Comp. Neurol.</source>
+<volume>185</volume>:<fpage>381</fpage>–<lpage>391</lpage>.<pub-id pub-id-type="pmid">429622</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cne.901850211</pub-id></mixed-citation></ref><ref id="phy214023-bib-0006"><mixed-citation publication-type="journal" id="phy214023-cit-0006">
+<string-name name-style="western">
+<surname>Briggs</surname>, <given-names>C. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>D. A.</given-names>
+<surname>McAfee</surname>
+</string-name>. <year>1988</year>
+<article-title>Long‐term potentiation at nicotinic synapses in the rat superior cervical ganglion</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>404</volume>:<fpage>129</fpage>–<lpage>144</lpage>.<pub-id pub-id-type="pmid">2855347</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1988.sp017282</pub-id><pub-id pub-id-type="pmcid">PMC1190818</pub-id></mixed-citation></ref><ref id="phy214023-bib-0007"><mixed-citation publication-type="journal" id="phy214023-cit-0007">
+<string-name name-style="western">
+<surname>Brown</surname>, <given-names>D. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Fumagalli</surname>
+</string-name>. <year>1977</year>
+<article-title>Dissociation of bungarotoxin binding and receptor block in the rat superior cervical ganglion</article-title>. <source xml:lang="en">Brain Res.</source>
+<volume>129</volume>:<fpage>165</fpage>–<lpage>168</lpage>.194659</mixed-citation></ref><ref id="phy214023-bib-0008"><mixed-citation publication-type="journal" id="phy214023-cit-0008">
+<string-name name-style="western">
+<surname>Chatterjee</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Santos</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Holgate</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. L.</given-names>
+<surname>Haass‐Koffler</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F. W.</given-names>
+<surname>Hopf</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Kharazia</surname>
+</string-name>, et al. <year>2013</year>
+<article-title>The <italic toggle="yes">α</italic>5 subunit regulates the expression and function of <italic toggle="yes">α</italic>4*‐containing neuronal nicotinic acetylcholine receptors in the ventral‐tegmental area</article-title>. <source xml:lang="en">PLoS One</source>
+<volume>8</volume>:<fpage>e68300</fpage>.<pub-id pub-id-type="pmid">23869214</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0068300</pub-id><pub-id pub-id-type="pmcid">PMC3712017</pub-id></mixed-citation></ref><ref id="phy214023-bib-0009"><mixed-citation publication-type="journal" id="phy214023-cit-0009">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Sandkuhler</surname>
+</string-name>. <year>2000</year>
+<article-title>Induction of homosynaptic long‐term depression at spinal synapses of sensory a delta‐fibers requires activation of metabotropic glutamate receptors</article-title>. <source xml:lang="en">Neuroscience</source>
+<volume>98</volume>:<fpage>141</fpage>–<lpage>148</lpage>.<pub-id pub-id-type="pmid">10858620</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0306-4522(00)00080-4</pub-id></mixed-citation></ref><ref id="phy214023-bib-0010"><mixed-citation publication-type="journal" id="phy214023-cit-0010">
+<string-name name-style="western">
+<surname>Ciuraszkiewicz</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Schreibmayer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Platzer</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Scholze</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Huck</surname>
+</string-name>. <year>2013</year>
+<article-title>Single‐channel properties of α3β4, α3β4α5 and α3β4β2 nicotinic acetylcholine receptors in mice lacking specific nicotinic acetylcholine receptor subunits</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>591</volume>:<fpage>3271</fpage>–<lpage>3288</lpage>.<pub-id pub-id-type="pmid">23613527</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.2012.246595</pub-id><pub-id pub-id-type="pmcid">PMC3717227</pub-id></mixed-citation></ref><ref id="phy214023-bib-0011"><mixed-citation publication-type="journal" id="phy214023-cit-0011">
+<string-name name-style="western">
+<surname>Crespi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S. F.</given-names>
+<surname>Colombo</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Gotti</surname>
+</string-name>. <year>2018a</year>
+<article-title>Proteins and chemical chaperones involved in neuronal nicotinic receptor expression and function: an update</article-title>. <source xml:lang="en">Br. J. Pharmacol.</source>
+<volume>175</volume>:<fpage>1869</fpage>–<lpage>1879</lpage>.<pub-id pub-id-type="pmid">28294298</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/bph.13777</pub-id><pub-id pub-id-type="pmcid">PMC5978959</pub-id></mixed-citation></ref><ref id="phy214023-bib-0012"><mixed-citation publication-type="journal" id="phy214023-cit-0012">
+<string-name name-style="western">
+<surname>Crespi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Plutino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Sciaccaluga</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Righi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Borgese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Fucile</surname>
+</string-name>, et al. <year>2018b</year>
+<article-title>The fifth subunit in α3β4 nicotinic receptor is more than an accessory subunit</article-title>. <source xml:lang="en">FASEB J.</source>
+<volume>32</volume>:<fpage>4190</fpage>–<lpage>4202</lpage>.<pub-id pub-id-type="pmid">29505300</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1096/fj.201701377R</pub-id></mixed-citation></ref><ref id="phy214023-bib-0013"><mixed-citation publication-type="journal" id="phy214023-cit-0013">
+<string-name name-style="western">
+<surname>David</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Ciuraszkiewicz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Simeone</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Papke</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>McIntosh</surname>
+</string-name>, et al. <year>2010</year>
+<article-title>Biochemical and functional properties of distinct nicotinic acetylcholine receptors in the superior cervical ganglion of mice with targeted deletions of nAChR subunit genes</article-title>. <source xml:lang="en">Eur. J. Neurosci.</source>
+<volume>31</volume>:<fpage>978</fpage>–<lpage>993</lpage>.<pub-id pub-id-type="pmid">20377613</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9568.2010.07133.x</pub-id><pub-id pub-id-type="pmcid">PMC2989642</pub-id></mixed-citation></ref><ref id="phy214023-bib-0014"><mixed-citation publication-type="journal" id="phy214023-cit-0014">
+<string-name name-style="western">
+<surname>Deflorio</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Blanchard</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. C.</given-names>
+<surname>Carisi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Bohl</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>U.</given-names>
+<surname>Maskos</surname>
+</string-name>. <year>2016</year>
+<article-title>Human polymorphisms in nicotinic receptors: a functional analysis in iPS‐derived dopaminergic neurons</article-title>. <source xml:lang="en">FASEB J.</source>
+<volume>31</volume>:<fpage>828</fpage>–<lpage>839</lpage>.<pub-id pub-id-type="pmid">27856558</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1096/fj.201600932R</pub-id></mixed-citation></ref><ref id="phy214023-bib-0015"><mixed-citation publication-type="journal" id="phy214023-cit-0015">
+<string-name name-style="western">
+<surname>Edmonds</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. J.</given-names>
+<surname>Gibb</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Colquhoun</surname>
+</string-name>. <year>1995</year>
+<article-title>Mechanisms of activation of muscle nicotinic acetylcholine receptors and the time course of endplate currents</article-title>. <source xml:lang="en">Annu. Rev. Physiol.</source>
+<volume>57</volume>:<fpage>469</fpage>–<lpage>493</lpage>.<pub-id pub-id-type="pmid">7539991</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev.ph.57.030195.002345</pub-id></mixed-citation></ref><ref id="phy214023-bib-0016"><mixed-citation publication-type="journal" id="phy214023-cit-0016">
+<string-name name-style="western">
+<surname>Fischer</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L. W.</given-names>
+<surname>Role</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Huck</surname>
+</string-name>. <year>2005</year>
+<article-title>Selective deletion of the α5 subunit differentially affects somatic‐dendritic versus axonally targeted nicotinic ACh receptors in mouse</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>563</volume>:<fpage>119</fpage>–<lpage>137</lpage>.<pub-id pub-id-type="pmid">15611037</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.2004.075788</pub-id><pub-id pub-id-type="pmcid">PMC1665561</pub-id></mixed-citation></ref><ref id="phy214023-bib-0017"><mixed-citation publication-type="journal" id="phy214023-cit-0017">
+<string-name name-style="western">
+<surname>Forget</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Scholze</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Langa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Morel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Pons</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Mondoloni</surname>
+</string-name>, et al. <year>2018</year>
+<article-title>A Human polymorphism in CHRNA5 is linked to relapse to nicotine seeking in transgenic rats</article-title>. <source xml:lang="en">Curr. Biol.</source>
+<volume>28</volume>:<fpage>3244</fpage>–<lpage>3253.e3247</lpage>.<pub-id pub-id-type="pmid">30293722</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cub.2018.08.044</pub-id></mixed-citation></ref><ref id="phy214023-bib-0018"><mixed-citation publication-type="journal" id="phy214023-cit-0018">
+<string-name name-style="western">
+<surname>Fowler</surname>, <given-names>C. D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Lu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P. M.</given-names>
+<surname>Johnson</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Marks</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P. J.</given-names>
+<surname>Kenny</surname>
+</string-name>. <year>2011</year>
+<article-title>Habenular α5 nicotinic receptor subunit signalling controls nicotine intake</article-title>. <source xml:lang="en">Nature</source>
+<volume>471</volume>:<fpage>597</fpage>–<lpage>601</lpage>.<pub-id pub-id-type="pmid">21278726</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature09797</pub-id><pub-id pub-id-type="pmcid">PMC3079537</pub-id></mixed-citation></ref><ref id="phy214023-bib-0019"><mixed-citation publication-type="journal" id="phy214023-cit-0019">
+<string-name name-style="western">
+<surname>Frahm</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M. A.</given-names>
+<surname>Slimak</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ferrarese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Santos‐Torres</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Antolin‐Fontes</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Auer</surname>
+</string-name>, et al. <year>2011</year>
+<article-title>Aversion to nicotine is regulated by the balanced activity of β4 and α5 nicotinic receptor subunits in the medial habenula</article-title>. <source xml:lang="en">Neuron</source>
+<volume>70</volume>:<fpage>522</fpage>–<lpage>535</lpage>.<pub-id pub-id-type="pmid">21555077</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2011.04.013</pub-id></mixed-citation></ref><ref id="phy214023-bib-0020"><mixed-citation publication-type="journal" id="phy214023-cit-0020">
+<string-name name-style="western">
+<surname>Galvan</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G. T.</given-names>
+<surname>Bruggencate</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Senekowitsch</surname>
+</string-name>. <year>1979</year>
+<article-title>The effects of neuronal stimulation and ouabain upon extracellular K+ and Ca2 + levels in rat isolated sympathetic ganglia</article-title>. <source xml:lang="en">Brain Res.</source>
+<volume>160</volume>:<fpage>544</fpage>–<lpage>548</lpage>.<pub-id pub-id-type="pmid">217484</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0006-8993(79)91084-9</pub-id></mixed-citation></ref><ref id="phy214023-bib-0021"><mixed-citation publication-type="journal" id="phy214023-cit-0021">
+<string-name name-style="western">
+<surname>George</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L. M.</given-names>
+<surname>Lucero</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. I.</given-names>
+<surname>Damaj</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. J.</given-names>
+<surname>Lukas</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Whiteaker</surname>
+</string-name>. <year>2012</year>
+<article-title>Function of human α3β4α5 nicotinic acetylcholine receptors is reduced by the α5(D398N) variant</article-title>. <source xml:lang="en">J. Biol. Chem.</source>
+<volume>287</volume>:<fpage>25151</fpage>–<lpage>25162</lpage>.<pub-id pub-id-type="pmid">22665477</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M112.379339</pub-id><pub-id pub-id-type="pmcid">PMC3408138</pub-id></mixed-citation></ref><ref id="phy214023-bib-0022"><mixed-citation publication-type="journal" id="phy214023-cit-0022">
+<string-name name-style="western">
+<surname>Grady</surname>, <given-names>S. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Moretti</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zoli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. J.</given-names>
+<surname>Marks</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Zanardi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Pucci</surname>
+</string-name>, et al. <year>2009</year>
+<article-title>Rodent habenulo‐interpeduncular pathway expresses a large variety of uncommon nAChR subtypes, but only the α3β4* and α3β3β4* subtypes mediate acetylcholine release</article-title>. <source xml:lang="en">J. Neurosci.</source>
+<volume>29</volume>:<fpage>2272</fpage>–<lpage>2282</lpage>.<pub-id pub-id-type="pmid">19228980</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.5121-08.2009</pub-id><pub-id pub-id-type="pmcid">PMC2680386</pub-id></mixed-citation></ref><ref id="phy214023-bib-0023"><mixed-citation publication-type="journal" id="phy214023-cit-0023">
+<string-name name-style="western">
+<surname>Hayami</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Iramina</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Chen</surname>
+</string-name>. <year>2010</year>
+<article-title>Effect of external tissue resistivity on threshold level of myelinated nerve fiber</article-title>. <source xml:lang="en">Electr Commun Jpn</source>
+<volume>93</volume>:<fpage>50</fpage>–<lpage>56</lpage>.</mixed-citation></ref><ref id="phy214023-bib-0024"><mixed-citation publication-type="journal" id="phy214023-cit-0024">
+<string-name name-style="western">
+<surname>Katz</surname>, <given-names>B.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Miledi</surname>
+</string-name>. <year>1973</year>
+<article-title>The binding of acetylcholine to receptors and its removal from the synaptic cleft</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>231</volume>:<fpage>549</fpage>–<lpage>574</lpage>.<pub-id pub-id-type="pmid">4361216</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1973.sp010248</pub-id><pub-id pub-id-type="pmcid">PMC1350679</pub-id></mixed-citation></ref><ref id="phy214023-bib-0025"><mixed-citation publication-type="journal" id="phy214023-cit-0025">
+<string-name name-style="western">
+<surname>Kedmi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A. L.</given-names>
+<surname>Beaudet</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>. <year>2004</year>
+<article-title>Mice lacking neuronal acetylcholine receptor β4‐subunit and mice lacking both α5‐ and β4‐subunits are highly resistant to nicotine‐induced seizures</article-title>. <source xml:lang="en">Physiol. Genomics</source>
+<volume>17</volume>:<fpage>221</fpage>–<lpage>229</lpage>.<pub-id pub-id-type="pmid">14996991</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physiolgenomics.00202.2003</pub-id></mixed-citation></ref><ref id="phy214023-bib-0026"><mixed-citation publication-type="journal" id="phy214023-cit-0026">
+<string-name name-style="western">
+<surname>Krishnaswamy</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Cooper</surname>
+</string-name>. <year>2009</year>
+<article-title>An activity‐dependent retrograde signal induces the expression of the high‐affinity choline transporter in cholinergic neurons</article-title>. <source xml:lang="en">Neuron</source>
+<volume>61</volume>:<fpage>272</fpage>–<lpage>286</lpage>.<pub-id pub-id-type="pmid">19186169</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2008.11.025</pub-id></mixed-citation></ref><ref id="phy214023-bib-0027"><mixed-citation publication-type="journal" id="phy214023-cit-0027">
+<string-name name-style="western">
+<surname>Mao</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>R. P.</given-names>
+<surname>Yasuda</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Fan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B. B.</given-names>
+<surname>Wolfe</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>K. J.</given-names>
+<surname>Kellar</surname>
+</string-name>. <year>2006</year>
+<article-title>Heterogeneity of nicotinic cholinergic receptors in rat superior cervical and nodosa ganglia</article-title>. <source xml:lang="en">Mol. Pharmacol.</source>
+<volume>70</volume>:<fpage>1693</fpage>–<lpage>1699</lpage>.<pub-id pub-id-type="pmid">16882879</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/mol.106.027458</pub-id></mixed-citation></ref><ref id="phy214023-bib-0028"><mixed-citation publication-type="journal" id="phy214023-cit-0028">
+<string-name name-style="western">
+<surname>Martinez‐Pinna</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>E. M.</given-names>
+<surname>McLachlan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gallego</surname>
+</string-name>. <year>2000</year>
+<article-title>Distinct mechanisms for activation of Cl‐ and K+ currents by Ca2 + from different sources in mouse sympathetic neurones</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>527</volume>(<issue>Pt 2</issue>):<fpage>249</fpage>–<lpage>264</lpage>.<pub-id pub-id-type="pmid">10970427</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1469-7793.2000.00249.x</pub-id><pub-id pub-id-type="pmcid">PMC2270065</pub-id></mixed-citation></ref><ref id="phy214023-bib-0029"><mixed-citation publication-type="journal" id="phy214023-cit-0029">
+<string-name name-style="western">
+<surname>Nelson</surname>, <given-names>M. E.</given-names>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lindstrom</surname>
+</string-name>. <year>1999</year>
+<article-title>Single channel properties of human α3 AChRs: impact of β2, β4 and α5 subunits</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>516</volume>:<fpage>657</fpage>–<lpage>678</lpage>.<pub-id pub-id-type="pmid">10200416</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1469-7793.1999.0657u.x</pub-id><pub-id pub-id-type="pmcid">PMC2269285</pub-id></mixed-citation></ref><ref id="phy214023-bib-0030"><mixed-citation publication-type="journal" id="phy214023-cit-0030">
+<string-name name-style="western">
+<surname>Nelson</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kuryatov</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. H.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Gerzanich</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lindstrom</surname>
+</string-name>. <year>2001</year>
+<article-title>Functional properties of human nicotinic AChRs expressed by IMR‐32 neuroblastoma cells resemble those of α3β4 AChRs expressed in permanently transfected HEK cells</article-title>. <source xml:lang="en">J. Gen. Physiol.</source>
+<volume>118</volume>:<fpage>563</fpage>–<lpage>582</lpage>.<pub-id pub-id-type="pmid">11696612</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.118.5.563</pub-id><pub-id pub-id-type="pmcid">PMC2233843</pub-id></mixed-citation></ref><ref id="phy214023-bib-0031"><mixed-citation publication-type="journal" id="phy214023-cit-0031">
+<string-name name-style="western">
+<surname>Papke</surname>, <given-names>R. L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wecker</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Stitzel</surname>
+</string-name>. <year>2010</year>
+<article-title>Activation and inhibition of mouse muscle and neuronal nicotinic acetylcholine receptors expressed in Xenopus oocytes</article-title>. <source xml:lang="en">J. Pharmacol. Exp. Ther.</source>
+<volume>333</volume>:<fpage>501</fpage>–<lpage>518</lpage>.<pub-id pub-id-type="pmid">20100906</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/jpet.109.164566</pub-id><pub-id pub-id-type="pmcid">PMC2872959</pub-id></mixed-citation></ref><ref id="phy214023-bib-0032"><mixed-citation publication-type="journal" id="phy214023-cit-0032">
+<string-name name-style="western">
+<surname>Papke</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Gonzalez‐Gutierrez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Grosman</surname>
+</string-name>. <year>2011</year>
+<article-title>Desensitization of neurotransmitter‐gated ion channels during high‐frequency stimulation: a comparative study of Cys‐loop AMPA and Purinergic Receptors</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>589</volume>:<fpage>1571</fpage>–<lpage>1585</lpage>.<pub-id pub-id-type="pmid">21300749</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.2010.203315</pub-id><pub-id pub-id-type="pmcid">PMC3099016</pub-id></mixed-citation></ref><ref id="phy214023-bib-0033"><mixed-citation publication-type="journal" id="phy214023-cit-0033">
+<string-name name-style="western">
+<surname>Picciotto</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Zoli</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Lena</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Bessis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Lallemand</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Le Novere</surname>
+</string-name>, et al. <year>1995</year>
+<article-title>Abnormal avoidance learning in mice lacking functional high‐affinity nicotine receptor in the brain</article-title>. <source xml:lang="en">Nature</source>
+<volume>374</volume>:<fpage>65</fpage>–<lpage>67</lpage>.<pub-id pub-id-type="pmid">7870173</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/374065a0</pub-id></mixed-citation></ref><ref id="phy214023-bib-0034"><mixed-citation publication-type="journal" id="phy214023-cit-0034">
+<string-name name-style="western">
+<surname>Rae</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Cooper</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Gates</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Watsky</surname>
+</string-name>. <year>1991</year>
+<article-title>Low access resistance perforated patch recordings using amphotericin B</article-title>. <source xml:lang="en">J. Neurosci. Methods</source>
+<volume>37</volume>:<fpage>15</fpage>–<lpage>26</lpage>.<pub-id pub-id-type="pmid">2072734</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0165-0270(91)90017-t</pub-id></mixed-citation></ref><ref id="phy214023-bib-0035"><mixed-citation publication-type="journal" id="phy214023-cit-0035">
+<string-name name-style="western">
+<surname>Rassadi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Krishnaswamy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Pie</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>McConnell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. H.</given-names>
+<surname>Jacob</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Cooper</surname>
+</string-name>. <year>2005</year>
+<article-title>A null mutation for the α3 nicotinic acetylcholine (ACh) receptor gene abolishes fast synaptic activity and reveals that ACh output from developing preganglionic terminals is regulated in an activity‐dependent manner</article-title>. <source xml:lang="en">J. Neurosci.</source>
+<volume>25</volume>:<fpage>8555</fpage>–<lpage>8566</lpage>.<pub-id pub-id-type="pmid">16162937</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.1983-05.2005</pub-id><pub-id pub-id-type="pmcid">PMC6725660</pub-id></mixed-citation></ref><ref id="phy214023-bib-0036"><mixed-citation publication-type="journal" id="phy214023-cit-0036">
+<string-name name-style="western">
+<surname>Scholze</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Koth</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Huck</surname>
+</string-name>. <year>2012</year>
+<article-title>Subunit composition of α5‐containing nicotinic receptors in the rodent habenula</article-title>. <source xml:lang="en">J. Neurochem.</source>
+<volume>121</volume>:<fpage>551</fpage>–<lpage>560</lpage>.<pub-id pub-id-type="pmid">22380605</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1471-4159.2012.07714.x</pub-id><pub-id pub-id-type="pmcid">PMC3350326</pub-id></mixed-citation></ref><ref id="phy214023-bib-0037"><mixed-citation publication-type="journal" id="phy214023-cit-0037">
+<string-name name-style="western">
+<surname>Sciaccaluga</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Moriconi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Martinello</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Catalano</surname>
+</string-name>, <string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Bermudez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. A.</given-names>
+<surname>Stitzel</surname>
+</string-name>, et al. <year>2015</year>
+<article-title>Crucial role of nicotinic α5 subunit variants for Ca2 + fluxes in ventral midbrain neurons</article-title>. <source xml:lang="en">FASEB J.</source>
+<volume>29</volume>:<fpage>3389</fpage>–<lpage>3398</lpage>.<pub-id pub-id-type="pmid">25911614</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1096/fj.14-268102</pub-id><pub-id pub-id-type="pmcid">PMC4511205</pub-id></mixed-citation></ref><ref id="phy214023-bib-0038"><mixed-citation publication-type="journal" id="phy214023-cit-0038">
+<string-name name-style="western">
+<surname>Tammimaki</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Herder</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Esch</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. R.</given-names>
+<surname>Laughlin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Akk</surname>
+</string-name>, et al. <year>2012</year>
+<article-title>Impact of human D398N single nucleotide polymorphism on intracellular calcium response mediated by α3β4α5 nicotinic acetylcholine receptors</article-title>. <source xml:lang="en">Neuropharmacology</source>
+<volume>63</volume>:<fpage>1002</fpage>–<lpage>1011</lpage>.<pub-id pub-id-type="pmid">22820273</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuropharm.2012.07.022</pub-id><pub-id pub-id-type="pmcid">PMC3661904</pub-id></mixed-citation></ref><ref id="phy214023-bib-0039"><mixed-citation publication-type="journal" id="phy214023-cit-0039">
+<string-name name-style="western">
+<surname>Tapia</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kuryatov</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Lindstrom</surname>
+</string-name>. <year>2007</year>
+<article-title>Ca2 + permeability of the (α4)(3)(β2)(2) stoichiometry greatly exceeds that of (α4)(2)(β2)(3) human acetylcholine receptors</article-title>. <source xml:lang="en">Mol. Pharmacol.</source>
+<volume>71</volume>:<fpage>769</fpage>–<lpage>776</lpage>.<pub-id pub-id-type="pmid">17132685</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/mol.106.030445</pub-id></mixed-citation></ref><ref id="phy214023-bib-0040"><mixed-citation publication-type="journal" id="phy214023-cit-0040">
+<string-name name-style="western">
+<surname>Walmsley</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>F. J.</given-names>
+<surname>Alvarez</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R. E.</given-names>
+<surname>Fyffe</surname>
+</string-name>. <year>1998</year>
+<article-title>Diversity of structure and function at mammalian central synapses</article-title>. <source xml:lang="en">Trends Neurosci.</source>
+<volume>21</volume>:<fpage>81</fpage>–<lpage>88</lpage>.<pub-id pub-id-type="pmid">9498304</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0166-2236(97)01170-3</pub-id></mixed-citation></ref><ref id="phy214023-bib-0041"><mixed-citation publication-type="journal" id="phy214023-cit-0041">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chapman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Rabinowitz</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Nachmann</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Korczyn</surname>
+</string-name>. <year>2002</year>
+<article-title>Autonomic function in mice lacking α5 neuronal nicotinic acetylcholine receptor subunit</article-title>. <source xml:lang="en">J. Physiol.</source>
+<volume>542</volume>:<fpage>347</fpage>–<lpage>354</lpage>.<pub-id pub-id-type="pmid">12122136</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.2001.013456</pub-id><pub-id pub-id-type="pmcid">PMC2316148</pub-id></mixed-citation></ref><ref id="phy214023-bib-0042"><mixed-citation publication-type="journal" id="phy214023-cit-0042">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chapman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Rabinowitz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Korczyn</surname>
+</string-name>. <year>2003</year>
+<article-title>Deficiency of nicotinic acetylcholine receptor β4 subunit causes autonomic cardiac and intestinal dysfunction</article-title>. <source xml:lang="en">Mol. Pharmacol.</source>
+<volume>63</volume>:<fpage>574</fpage>–<lpage>580</lpage>.<pub-id pub-id-type="pmid">12606764</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/mol.63.3.574</pub-id></mixed-citation></ref><ref id="phy214023-bib-0043"><mixed-citation publication-type="journal" id="phy214023-cit-0043">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chapman</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ergun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Rabinowitz</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Korczyn</surname>
+</string-name>. <year>2005</year>
+<article-title>Hidden function of neuronal nicotinic acetylcholine receptor β2 subunits in ganglionic transmission: comparison to α5 and β4 subunits</article-title>. <source xml:lang="en">J. Neurol. Sci.</source>
+<volume>228</volume>:<fpage>167</fpage>–<lpage>177</lpage>.<pub-id pub-id-type="pmid">15694199</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jns.2004.11.050</pub-id></mixed-citation></ref><ref id="phy214023-bib-0044"><mixed-citation publication-type="journal" id="phy214023-cit-0044">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>P. A.</given-names>
+<surname>Low</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Vernino</surname>
+</string-name>. <year>2010</year>
+<article-title>Antibody‐mediated impairment and homeostatic plasticity of autonomic ganglionic synaptic transmission</article-title>. <source xml:lang="en">Exp. Neurol.</source>
+<volume>222</volume>:<fpage>114</fpage>–<lpage>119</lpage>.<pub-id pub-id-type="pmid">20044994</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.expneurol.2009.12.016</pub-id><pub-id pub-id-type="pmcid">PMC2829424</pub-id></mixed-citation></ref><ref id="phy214023-bib-0045"><mixed-citation publication-type="journal" id="phy214023-cit-0045">
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gelber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Armstrong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. A.</given-names>
+<surname>Lewis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. N.</given-names>
+<surname>Ou</surname>
+</string-name>, et al. <year>1999a</year>
+<article-title>Megacystis, mydriasis, and ion channel defect in mice lacking the α3 neuronal nicotinic acetylcholine receptor</article-title>. <source xml:lang="en">Proc. Natl Acad. Sci.</source>
+<volume>96</volume>:<fpage>5746</fpage>–<lpage>5751</lpage>.<pub-id pub-id-type="pmid">10318955</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.96.10.5746</pub-id><pub-id pub-id-type="pmcid">PMC21931</pub-id></mixed-citation></ref><ref id="phy214023-bib-0046"><mixed-citation publication-type="journal" id="phy214023-cit-0046">
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Orr‐Urtreger</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Nigro</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Gelber</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. B.</given-names>
+<surname>Sutcliffe</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Armstrong</surname>
+</string-name>, et al. <year>1999b</year>
+<article-title>Multiorgan autonomic dysfunction in mice lacking the β2 and the β4 subunits of neuronal nicotinic acetylcholine receptors</article-title>. <source xml:lang="en">J. Neurosci.</source>
+<volume>19</volume>:<fpage>9298</fpage>–<lpage>9305</lpage>.<pub-id pub-id-type="pmid">10531434</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.19-21-09298.1999</pub-id><pub-id pub-id-type="pmcid">PMC6782888</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

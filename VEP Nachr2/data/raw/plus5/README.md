@@ -1,0 +1,4 @@
+# plus5 - training table v5 (2026-12-14)
+`final_mapped.xlsx` (sheet `unique_variants`, 1045 raw rows -> 950 after `load_mutation_data` + `dedupe_variants`): plus4 + 20 rows from the hunt (`new_literature/pending_hunt_20261214{b,c,d}.csv`): human alpha1 M4 Ala scan (PMID 32527728), human beta/delta/epsilon M4 Ala scan (PMID 35679899), beta1 L9'S GOF (PMID 43104092), epsilon D138R / R218D LOF (PMID 29367459).
+Build: `python scripts/assemble_new_rows_v5.py && python scripts/build_final_plus5.py && python scripts/build_plus_features.py plus5 plus4`. Features `results/plus5_X.npz`, `results/d3_plus5.npy`, `results/plus5_rows.csv`. Flags `datacheck/output/plus5_row_flags.xlsx`.
+Headline CV (final ET + neighbour blocks, 10 seeds): macro 0.7061 / micro 0.7264 (plus4: 0.6937 / 0.7171). Not like-for-like: the new rows are mostly easy M4 NNE rows.

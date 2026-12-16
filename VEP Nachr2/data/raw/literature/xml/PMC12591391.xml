@@ -1,0 +1,783 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">RSC Med Chem</journal-id><journal-id journal-id-type="iso-abbrev">RSC Med Chem</journal-id><journal-id journal-id-type="pmc-domain-id">3795</journal-id><journal-id journal-id-type="pmc-domain">rscmedchem</journal-id><journal-id journal-id-type="nlm-id">101759460</journal-id><journal-id journal-id-type="publisher-id">MD</journal-id><journal-title-group><journal-title>RSC Medicinal Chemistry</journal-title></journal-title-group><issn pub-type="epub">2632-8682</issn><publisher><publisher-name>Royal Society of Chemistry</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12591391</article-id><article-id pub-id-type="pmcid-ver">PMC12591391.2</article-id><article-id pub-id-type="pmcaid">12591391</article-id><article-id pub-id-type="pmcaiid">12693280</article-id><article-id pub-id-type="pmid">41209296</article-id><article-id pub-id-type="doi">10.1039/d5md00686d</article-id><article-id pub-id-type="publisher-id">d5md00686d</article-id><article-version article-version-type="pmc-version">2</article-version><article-categories><subj-group subj-group-type="heading"><subject>Chemistry</subject></subj-group></article-categories><title-group><article-title>Data-driven assessment of bioisosteric replacements and their influence on off-target activity profiles</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0003-8393-9047</contrib-id><name name-style="western"><surname>Helmke</surname><given-names initials="PS">Palle S.</given-names></name><xref rid="affa" ref-type="aff">a</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0009-5211-0029</contrib-id><name name-style="western"><surname>Kandler</surname><given-names initials="J">Julia</given-names></name><xref rid="affa" ref-type="aff">a</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ilie</surname><given-names initials="S">Sara</given-names></name><xref rid="affa" ref-type="aff">a</xref></contrib><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0009-3412-147X</contrib-id><name name-style="western"><surname>Gaskin</surname><given-names initials="L">Leo</given-names></name><xref rid="affa" ref-type="aff">a</xref></contrib><contrib contrib-type="author" corresp="yes"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4209-6883</contrib-id><name name-style="western"><surname>Ecker</surname><given-names initials="GF">Gerhard F.</given-names></name><xref rid="affa" ref-type="aff">a</xref></contrib><aff id="affa">
+<label>a</label>
+<institution>University of Vienna, Department of Pharmaceutical Sciences</institution>
+<city>Vienna</city>
+<country>Austria</country>
+<email>gerhard.f.ecker@univie.ac.at</email>
+</aff></contrib-group><pub-date publication-format="electronic" date-type="pub" iso-8601-date="2025-11-06"><day>6</day><month>11</month><year>2025</year></pub-date><pub-date publication-format="electronic" date-type="collection" iso-8601-date="2025-12-10"><day>10</day><month>12</month><year>2025</year></pub-date><volume>16</volume><issue>12</issue><issue-id pub-id-type="pmc-issue-id">502241</issue-id><fpage>6048</fpage><lpage>6058</lpage><history><date date-type="received" iso-8601-date="2025-08-01"><day>1</day><month>8</month><year>2025</year></date><date date-type="accepted" iso-8601-date="2025-10-26"><day>26</day><month>10</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>06</day><month>11</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>11</day><month>12</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-12-11 11:25:13.273"><day>11</day><month>12</month><year>2025</year></date></event><event event-type="pmc-version" specific-use="live"><article-id pub-id-type="pmcaiid">12591391</article-id><article-id pub-id-type="doi">10.1039/d5md00686d</article-id><article-version>1</article-version><pub-date><day>06</day><month>11</month><year>2025</year></pub-date></event><event event-type="pmc-version" specific-use="live"><article-id pub-id-type="pmcaiid">12693280</article-id><article-id pub-id-type="doi">10.1039/d5md00686d</article-id><article-version>2</article-version><pub-date><day>06</day><month>11</month><year>2025</year></pub-date></event></pub-history><permissions><copyright-statement>This journal is © The Royal Society of Chemistry</copyright-statement><copyright-year>2025</copyright-year><copyright-holder>RSC</copyright-holder><ali:free_to_read xmlns:ali="http://www.niso.org/schemas/ali/1.0/"/><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense" start_date="2025-11-06">https://creativecommons.org/licenses/by/3.0/</ali:license_ref><license-p>This article is licensed under a <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/3.0/">Creative Commons Attribution 3.0 Unported Licence</ext-link>. You can use material from this article in other publications without requesting further permissions from the RSC, provided that the correct acknowledgement is given.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MD-016-D5MD00686D.pdf"/><abstract><p>Bioisosterism, a fundamental concept in medicinal chemistry, involves the substitution of chemical groups with structural analogs that preserve similar physicochemical properties while potentially modulating potency or toxicity. To systematically investigate shifts in pChEMBL values upon such substitutions, we developed a KNIME workflow that extracts and analyzes compound pairs featuring literature-curated common bioisosteric exchanges. The workflow retrieves pChEMBL values across 88 off-targets from ChEMBL and supports decision-making through pair-level quality metrics such as the document consistency ratio and assay context consistency ratio, which assess the consistency of the source data. Our analysis revealed that ester-to-secondary-amide replacements at the muscarinic acetylcholine receptor M2 (CHMR2) result in a significant mean decrease in pChEMBL of 1.26 across 14 compound pairs (<italic toggle="yes">p</italic> &lt; 0.01). In contrast, phenyl-to-furanyl substitutions at the adenosine A2A receptor (ADORA2A) led to a mean increase in pChEMBL of 0.58 across 88 compound pairs (<italic toggle="yes">p</italic> &lt; 0.01). Furthermore, a second KNIME workflow was developed to assess selectivity profiles by analyzing pChEMBL shifts at secondary targets. Among 66 compound pairs active at both ADORA2A and ADORA1, the mean change at ADORA1 was only +0.14 ± 0.52, indicating a selective potency increase at ADORA2A. This exemplifies a potential case of increased potency at an off-target associated with adverse effects, while maintaining activity at a pharmacologically desirable target. Conversely, furanyl-to-phenyl replacements may selectively reduce undesired potency at ADORA2A while preserving potency at ADORA1. This framework enables systematic, data-driven evaluation of potency shifts induced by bioisosteric replacements, aiding in the identification of substitutions associated with off-target potency increases or decreases during lead optimization. The workflow offers a semi-automated, reproducible approach that integrates bioisostere generation, activity mapping, and statistical assessment in a single platform, making it readily adaptable to other compound series and target panels. In addition, it evaluates whether activity at other known targets remains unchanged, thereby providing an assessment of selectivity of the replacements. The workflow can be applied to prioritize replacement strategies that reduce off-target risks, evaluate selectivity profiles, and generate curated potency shift data to support predictive modeling efforts.</p></abstract><abstract abstract-type="toc"><p>Literature-curated classical and non-classical bioisosteric replacements from ChEMBL reveal their impact on off-target potency <italic toggle="yes">via</italic> a KNIME workflow.<graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ga" position="float" orientation="portrait" xlink:href="d5md00686d-ga.jpg"/></p></abstract><counts><page-count count="11"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>pubstatus</meta-name><meta-value>Paginated Article</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec><label>1</label><title>Introduction</title><p>Bioisosterism, rooted in the concept of isosterism, involves replacing one molecular fragment with another that retains similar steric or electronic characteristics.<sup><xref rid="cit1" ref-type="bibr">1</xref></sup> In medicinal chemistry, such replacements are widely employed to improve potency, selectivity, and pharmacokinetic profiles.<sup><xref rid="cit2" ref-type="bibr">2</xref></sup> Classical bioisosteres, such as –OH and –NH<sub>2</sub>, share valency and size, whereas non-classical bioisosteres mimic biological effects through spatial or electrostatic similarity.<sup><xref rid="cit1" ref-type="bibr">1,3</xref></sup> Beyond optimizing primary target interactions, these transformations can also modulate off-target binding and reduce toxicity.<sup><xref rid="cit4" ref-type="bibr">4,5</xref></sup> Systematic evaluation of defined bioisosteric replacements, such as esters-to-secondary-amides, across pharmacologically relevant proteins thus supports a more rational design of safer drugs.</p><p>Computational tools have become indispensable for the systematic identification and analysis of bioisosteric replacements, enabling medicinal chemists to explore structure–activity relationships and optimize molecular properties efficiently. Among these tools, matched molecular pair (MMP) analysis, originally introduced by Hussain and Rea,<sup><xref rid="cit6" ref-type="bibr">6</xref></sup> has become one of the most widely used approaches. It has been implemented in platforms such as mmpdb,<sup><xref rid="cit7" ref-type="bibr">7</xref></sup> the Matcher web application,<sup><xref rid="cit8" ref-type="bibr">8</xref></sup> and workflow based environments like KNIME<sup><xref rid="cit9" ref-type="bibr">9</xref></sup> using RDKit and Vernalis nodes.<sup><xref rid="cit10" ref-type="bibr">10</xref></sup> Several other resources leverage MMP analysis to extract and organize bioisosteric replacements: the SwissBioisostere database catalogs transformations and their impact on potency,<sup><xref rid="cit11" ref-type="bibr">11</xref></sup> the Base of Bioisosterically Exchangeable Replacements (BoBER) mines curated bioisosteric and scaffold hopping replacements from ChEMBL using MMP analysis and similarity calculations,<sup><xref rid="cit12" ref-type="bibr">12</xref></sup> and BioisoIdentifier extracts bioisosteric replacements from the Protein Data Bank (PDB) and clusters them using unsupervised machine learning.<sup><xref rid="cit13" ref-type="bibr">13</xref></sup> Bajorath and colleagues have made significant contributions to the advancement of MMP analog analysis. This includes matched molecular series, which consider broader sets of structurally related compounds, enabling the derivation of structure–activity relationship (SAR) rules and exploration of potency modifying changes across large compound sets.<sup><xref rid="cit14" ref-type="bibr">14–17</xref></sup> Ertl and coworkers have developed cheminformatics-based methods for systematically identifying bioisosteric and scaffold-hopping replacements, and for proposing new core structures in lead optimization.<sup><xref rid="cit18" ref-type="bibr">18–20</xref></sup> Collectively, these tools and methodologies underpin contemporary approaches for rational compound design and optimization.</p><p>Existing computational approaches often analyze bioisosteric replacements at scale, covering wide chemical and biological spaces. In contrast, our method applies a focused strategy by examining a predefined set of well-established medicinal chemistry transformations across a curated panel of safety-relevant off-target proteins, as defined by Brennan <italic toggle="yes">et al.</italic><sup><xref rid="cit21" ref-type="bibr">21</xref></sup> This focus on off-target pharmacology is particularly important, because unintended protein interactions frequently cause adverse drug reactions and contribute to clinical failure. Within this context, our analysis captures not only large potency shifts but also more moderate yet consistent changes. Some bioisosteric replacements alter potency at one off-target protein while leaving activity unchanged at another known target, an effect newly captured by our KNIME workflow, providing deeper insights into selective modulation across off-targets. Another key feature of the workflow is the use of decision-making ratios, which systematically capture and contextualize these effects, enabling transparent evaluation of bioisosteric replacements across proteins. Notably, when only a small number of bioisosteric replacement pairs are available for an off-target protein, meaningful trends can still emerge. To our knowledge, such combined analysis of differential activity and decision-making ratios has not been reported in other data-driven studies.</p><p>To enable broader applicability, we developed a semi-automated, modular KNIME workflow. It streamlines the analysis, allows easy adaptation to other datasets and bioisosteric transformations, and facilitates the identification of replacements that may contribute to the design of safer compounds. By systematically linking bioisosteric substitutions to changes in potency and off-target profiles, and providing quantitative decision-making ratios, this workflow can help medicinal chemists prioritize modifications, optimize compound selectivity, and make data-driven decisions during early-stage drug design.</p></sec><sec><label>2</label><title>Results and discussion</title><sec><label>2.1</label><title>Overview of compound selection and bioisosteric replacements for 88 off-targets</title><p>Notably, after applying filters for exact molecular weight (≤600 Da), exclusion of <sup>2</sup>H-, <sup>3</sup>H-, and <sup>11</sup>C-labeled isotopes, and removal of tripeptides and larger peptides, most compounds matching <italic toggle="yes">para</italic>-phenylene were found in the ChEMBL database, as shown in <xref rid="tab1" ref-type="table">Table 1</xref>. Among the panel of 88 off-targets, <italic toggle="yes">para</italic>-phenylene was also associated with the highest number of unique bioactive compounds, totaling 42 811, including 38 756 with inhibitory activity and 4055 with activation. Furthermore, phenyl exhibited the highest number of original-bioisosteric replacement pairs with a total of 5278 pairs, comprising 4862 with inhibitory activity and 416 with activation.</p><table-wrap position="float" id="tab1" orientation="portrait"><label>Table 1</label><caption><title>Compounds from the ChEMBL database containing the specified functional groups, represented across 88 off-targets, along with the corresponding bioisosteric pairs</title></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="2" colspan="1"/><th rowspan="2" colspan="1">Compounds in ChEMBL</th><th colspan="2" rowspan="1">Unique bioactive compounds (at 88 off-targets)</th><th colspan="2" rowspan="1">Bioisosteric pairs (at 88 off-targets)</th></tr><tr><th rowspan="1" colspan="1">Activation</th><th rowspan="1" colspan="1">Inhibition</th><th rowspan="1" colspan="1">Activation</th><th rowspan="1" colspan="1">Inhibition</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Ester</td><td rowspan="1" colspan="1">187 417</td><td align="char" char="." rowspan="1" colspan="1">774</td><td align="char" char="." rowspan="1" colspan="1">5330</td><td align="char" char="." rowspan="1" colspan="1">44</td><td align="char" char="." rowspan="1" colspan="1">400</td></tr><tr><td rowspan="1" colspan="1">Secondary amide</td><td rowspan="1" colspan="1">596 202</td><td align="char" char="." rowspan="1" colspan="1">3778</td><td align="char" char="." rowspan="1" colspan="1">30 281</td><td align="char" char="." rowspan="1" colspan="1">71</td><td align="char" char="." rowspan="1" colspan="1">810</td></tr><tr><td rowspan="1" colspan="1">Carboxylic acid</td><td rowspan="1" colspan="1">193 693</td><td align="char" char="." rowspan="1" colspan="1">759</td><td align="char" char="." rowspan="1" colspan="1">4268</td><td align="char" char="." rowspan="1" colspan="1">47</td><td align="char" char="." rowspan="1" colspan="1">403</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">Ortho</italic>-Phenylene</td><td rowspan="1" colspan="1">189 149</td><td align="char" char="." rowspan="1" colspan="1">1583</td><td align="char" char="." rowspan="1" colspan="1">10 780</td><td align="char" char="." rowspan="1" colspan="1">228</td><td align="char" char="." rowspan="1" colspan="1">2223</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">Meta</italic>-Phenylene</td><td rowspan="1" colspan="1">228 400</td><td align="char" char="." rowspan="1" colspan="1">1554</td><td align="char" char="." rowspan="1" colspan="1">17 560</td><td align="char" char="." rowspan="1" colspan="1">172</td><td align="char" char="." rowspan="1" colspan="1">2558</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">Para</italic>-Phenylene</td><td rowspan="1" colspan="1">645 053</td><td align="char" char="." rowspan="1" colspan="1">4055</td><td align="char" char="." rowspan="1" colspan="1">38 756</td><td align="char" char="." rowspan="1" colspan="1">229</td><td align="char" char="." rowspan="1" colspan="1">3149</td></tr><tr><td rowspan="1" colspan="1">Phenyl</td><td rowspan="1" colspan="1">433 700</td><td align="char" char="." rowspan="1" colspan="1">2935</td><td align="char" char="." rowspan="1" colspan="1">26 440</td><td align="char" char="." rowspan="1" colspan="1">416</td><td align="char" char="." rowspan="1" colspan="1">4862</td></tr></tbody></table></table-wrap></sec><sec><label>2.2</label><title>Compound-target pair statistics and off-target coverage</title><p>Within the panel of 88 off-target proteins and the predefined replacement set, no bioisosteric compound pairs were identified for the Mas-related G-protein coupled receptor member X2, serine/threonine-protein kinase 35, and voltage-gated <sc>l</sc>-type calcium channel alpha1C subunit. As shown in <xref rid="fig1" ref-type="fig">Fig. 1</xref>, the vascular endothelial growth factor receptor 2 (VEGFR2) exhibited the highest number of bioisosteric replacement pairs and the most potency shifting substitutions (ΔpChEMBL ≥ 0.5). Among the top 10 off-targets with the highest number of bioisosteric replacement pairs, the distribution comprised five G protein-coupled receptors (GPCRs), two kinases, two enzymes of other classes, and one transporter. Notably, the human Ether-à-go-go-Related Gene (hERG) potassium channel, a common off-target protein known to cause preclinical and clinical safety failures due to its association with cardiotoxicity, particularly QT interval prolongation and risk of Torsade de Pointes, was ranked 12th.<sup><xref rid="cit22" ref-type="bibr">22,23</xref></sup></p><fig position="float" id="fig1" orientation="portrait"><label>Fig. 1</label><caption><title>Top 10 off-targets ranked by frequency of bioisosteric replacement pairs and number of pairs with potency shifting substitutions (ΔpChEMBL ≥ 0.5).</title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="d5md00686d-f1.jpg"/></fig></sec><sec><label>2.3</label><title>Assessment of bioisosteric effects on off-target potency</title><p>In the evaluated off-target panel and bioisosteric replacement space, 58 off-target replacement cases involving more than ten compound pairs exhibited statistically significant potency shifts (<italic toggle="yes">p</italic> &lt; 0.1), with 56 of these reaching higher significance (<italic toggle="yes">p</italic> &lt; 0.05). Among the 58 cases, 53 were associated with inhibition and five with activation. Significant cases included five cases for esters, six for secondary amides, four for carboxylic acids, 19 for phenyl, 12 for <italic toggle="yes">ortho</italic>-phenylene, nine for <italic toggle="yes">meta</italic>-phenylene, and three for <italic toggle="yes">para</italic>-phenylene. Importantly, all bioisosteric replacements can be interpreted in both directions. This means that ester-to-secondary-amide and secondary-amide-to-ester replacements were counted separately, even though they represent the same compound pairs evaluated in opposite directions.</p></sec><sec><label>2.4</label><title>Examples of bioisosteric shifts at selected off-target proteins</title><p>Three representative examples were selected for further analysis and discussion based on the relevance of the off-target protein, the number of available bioisosteric replacement pairs, and the magnitude of the observed mean change in bioactivity. These examples highlight cases where bioisosteric substitutions led to notable shifts in potency. The mean change in pChEMBL values and the associated significance reported in <xref rid="tab2" ref-type="table">Table 2</xref> were calculated as the average of the individual differences between each original-replacement compound pair.</p><table-wrap position="float" id="tab2" orientation="portrait"><label>Table 2</label><caption><title>Impact of bioisosteric replacements on potency at off-target proteins, showing mean pChEMBL changes with pair counts, statistical significance (<italic toggle="yes">p</italic>-values) and decision-making ratios. (mean orig. pChEMBL = mean pChEMBL value of the original compounds; mean repl. pChEMBL = mean pChEMBL value of the replacement compounds; SD = standard deviation; ACCR = assay context consistency ratio; STCR = standard type consistency ratio; SFCR = salt form consistency ratio; DCR (unique docs.) = document consistency ratio based on unique sources)</title></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="1" colspan="1">Replacement</th><th rowspan="1" colspan="1">Target</th><th rowspan="1" colspan="1">Mean orig. pChEMBL</th><th rowspan="1" colspan="1">Mean repl. pChEMBL</th><th rowspan="1" colspan="1">Mean change of pChEMBL ± SD</th><th rowspan="1" colspan="1">Pair count</th><th rowspan="1" colspan="1">
+<italic toggle="yes">p</italic>-Value</th><th rowspan="1" colspan="1">Test</th><th rowspan="1" colspan="1">Mechanism of action</th><th rowspan="1" colspan="1">ACCR</th><th rowspan="1" colspan="1">STCR</th><th rowspan="1" colspan="1">SFCR</th><th rowspan="1" colspan="1">DCR (unique docs.)</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Ester-to-secondary-amide</td><td rowspan="1" colspan="1">CHRM2</td><td align="char" char="." rowspan="1" colspan="1">7.55</td><td align="char" char="." rowspan="1" colspan="1">6.28</td><td align="char" char="xb1" rowspan="1" colspan="1">−1.26 ± 0.70</td><td rowspan="1" colspan="1">14</td><td rowspan="1" colspan="1">1.4 × 10<sup>−5</sup></td><td rowspan="1" colspan="1">Paired <italic toggle="yes">t</italic>-test</td><td rowspan="1" colspan="1">Inhibition</td><td align="char" char="." rowspan="1" colspan="1">0.93</td><td rowspan="1" colspan="1">0.93</td><td rowspan="1" colspan="1">1</td><td align="char" char="(" rowspan="1" colspan="1">0.50 (5)</td></tr><tr><td rowspan="1" colspan="1">Phenyl-to-cyclohexyl</td><td rowspan="1" colspan="1">ADORA2A</td><td align="char" char="." rowspan="1" colspan="1">7.26</td><td align="char" char="." rowspan="1" colspan="1">6.41</td><td align="char" char="xb1" rowspan="1" colspan="1">−0.86 ± 0.85</td><td rowspan="1" colspan="1">17</td><td rowspan="1" colspan="1">1.0 × 10<sup>−3</sup></td><td rowspan="1" colspan="1">Paired <italic toggle="yes">t</italic>-test</td><td rowspan="1" colspan="1">Inhibition</td><td align="char" char="." rowspan="1" colspan="1">0.94</td><td rowspan="1" colspan="1">1</td><td rowspan="1" colspan="1">1</td><td align="char" char="(" rowspan="1" colspan="1">0.94 (13)</td></tr><tr><td rowspan="1" colspan="1">Phenyl-to-furanyl</td><td rowspan="1" colspan="1">ADORA2A</td><td align="char" char="." rowspan="1" colspan="1">7.07</td><td align="char" char="." rowspan="1" colspan="1">7.65</td><td align="char" char="xb1" rowspan="1" colspan="1">+0.58 ± 0.87</td><td rowspan="1" colspan="1">88</td><td rowspan="1" colspan="1">1.3 × 10<sup>−8</sup></td><td rowspan="1" colspan="1">Paired <italic toggle="yes">t</italic>-test</td><td rowspan="1" colspan="1">Inhibition</td><td align="char" char="." rowspan="1" colspan="1">0.90</td><td rowspan="1" colspan="1">0.92</td><td rowspan="1" colspan="1">1</td><td align="char" char="(" rowspan="1" colspan="1">0.67 (52)</td></tr></tbody></table></table-wrap><p>At the muscarinic acetylcholine receptor M2 (CHRM2), replacement of an ester with a secondary amide resulted in an approximate one order of magnitude decrease in activity across 14 compound pairs. Furthermore, substituting a phenyl with a cyclohexyl ring at the adenosine A2a receptor (ADORA2A) resulted in a mean pChEMBL decrease of 0.86 across 17 compound pairs. These substitutions are thus pointing towards a decrease in off-target potency. Also, at ADORA2A, replacing a phenyl with a furanyl group resulted in a mean pChEMBL increase of 0.58 across 88 compound pairs. Importantly, reversing these substitutions resulted in the opposite effects. Detailed statistics for all 58 cases are provided in the SI (Table S1). To support informed decision-making, four metrics were developed to assess the reliability of observed potency shifts: assay context (ACCR), standard type (STCR), salt form (SFCR), and document consistency (DCR) ratios. For example, in the phenyl-to-furanyl replacement set at ADORA2A, the assay context consistency ratio was 0.90, the standard type consistency ratio was 0.92, the salt form consistency ratio was 1.00, and the document consistency ratio was 0.67, based on data from 52 publications (<xref rid="tab2" ref-type="table">Table 2</xref>). The observed potency increase is supported by high consistency in assay conditions, standard types, and compound forms, while some variability across sources (document consistency) informs the confidence level of this observation. Low consistency ratios or cases where all replacement pairs were measured in a single document suggest that potency changes should be interpreted with caution, as they may reflect experimental variability or study-specific biases, respectively, rather than true effects. A shift may be considered highly reliable if all consistency ratios equal 1 and the number of unique source documents matches the number of compound pairs, while the degree of confidence for other cases can be judged on these metrics.</p></sec><sec><label>2.5</label><title>Extended evaluation of potency shifts at an off-target while preserving activity at a known target</title><p>For all bioisosteric replacements with significant pChEMBL shifts, a second workflow was established to assess whether the same compound pairs also retained activity at another known target (<italic toggle="yes">i.e.</italic>, a target with experimentally reported interactions; non-shift target in <xref rid="tab3" ref-type="table">Table 3</xref>). For example, the substitution of phenyl with furanyl at ADORA2A led to a mean pChEMBL increase of 0.58 across 88 compound pairs. Analysis of compounds from these groups at the Adenosine A1 receptor (ADORA1) revealed a smaller difference of 0.14 ± 0.52 in 66 compound pairs. A third exchange, replacing a phenyl with a cyclohexyl ring, yielded a mean pChEMBL decrease of 0.86, however within this group, a smaller difference of 0.21 ± 0.82 (statistically not significant due to high standard deviation) was observed at ADORA1 for 11 compound pairs. Notably, ADORA1 is not included in the 88 off-targets reported by Brennan <italic toggle="yes">et al.</italic>, representing a scenario in which potency at this target is maintained while off-target potency decreases. All 16 cases showing shifts at an off-target protein, accompanied by only minor changes at another known target (based on more than five compound pairs), are summarized in the SI (Table S2).</p><table-wrap position="float" id="tab3" orientation="portrait"><label>Table 3</label><caption><title>Summary of bioisosteric exchanges with target-specific shifts in pChEMBL, showing minimal changes at other known targets. (mean orig. pChEMBL at non-shift target = mean pChEMBL value of the original compounds at the known non-shifting target; mean repl. pChEMBL = mean pChEMBL value of the replacement compounds at the known non-shifting target; SD = standard deviation)</title></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="1" colspan="1">Replacement</th><th rowspan="1" colspan="1">Shift target</th><th rowspan="1" colspan="1">Shift target mean change</th><th rowspan="1" colspan="1">Non-shift target</th><th rowspan="1" colspan="1">Mean orig. pChEMBL at non-shift target</th><th rowspan="1" colspan="1">Mean repl. pChEMBL at non-shift target</th><th rowspan="1" colspan="1">Pair count at non-shift target</th><th rowspan="1" colspan="1">Non-shift target mean change ± SD</th><th rowspan="1" colspan="1">Mechanism of action at non-shift target</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Phenyl-to-cyclohexyl</td><td rowspan="1" colspan="1">ADORA2A</td><td align="char" char="." rowspan="1" colspan="1">−0.86</td><td rowspan="1" colspan="1">ADORA1</td><td align="char" char="." rowspan="1" colspan="1">6.93</td><td align="char" char="." rowspan="1" colspan="1">6.73</td><td rowspan="1" colspan="1">11</td><td align="char" char="xb1" rowspan="1" colspan="1">−0.21 ± 0.82</td><td rowspan="1" colspan="1">Inhibition</td></tr><tr><td rowspan="1" colspan="1">Phenyl-to-furanyl</td><td rowspan="1" colspan="1">ADORA2A</td><td align="char" char="." rowspan="1" colspan="1">+0.58</td><td rowspan="1" colspan="1">ADORA1</td><td align="char" char="." rowspan="1" colspan="1">7.11</td><td align="char" char="." rowspan="1" colspan="1">7.25</td><td rowspan="1" colspan="1">66</td><td align="char" char="xb1" rowspan="1" colspan="1">0.14 ± 0.52</td><td rowspan="1" colspan="1">Inhibition</td></tr></tbody></table></table-wrap></sec><sec><label>2.6</label><title>Docking into muscarinic acetylcholine receptor M2</title><p>In 14 cases involving bioisosteric substitutions of esters with secondary amides at CHRM2, a decrease in potency was observed, with mean pChEMBL values dropping from 7.55 (0.028 μMolar, esters) to 6.28 (0.53 μMolar, secondary amides). To explore the structural basis of this effect, two representative compounds – CHEMBL558910 (ester), which was co-crystallized in CHRM2 (PDB ID: <uri>3UON</uri>)<sup><xref rid="cit24" ref-type="bibr">24</xref></sup> and CHEMBL3401640 (amide) – were docked into the receptor using Maestro (Schrödinger Release 2022-4). CHRM2 was selected for this analysis because the availability of a co-crystallized ester ligand from the 14 pairs allowed redocking of the ester and docking of the corresponding amide, providing a rapid proof-of-concept validation of the workflow.</p><p>
+<xref rid="fig2" ref-type="fig">Fig. 2</xref> summarizes the docking scores and hydrogen bonding interactions with Asn404 for the same enantiomers of the ester and its corresponding amide. The amide consistently exhibits higher (less favorable) docking scores and weaker hydrogen bonding with Asn404 compared to the ester. The corresponding docking poses and molecular interactions are illustrated in <xref rid="fig3" ref-type="fig">Fig. 3</xref> (ester: carbon atoms shown in yellow, amide: carbon atoms shown in purple). Both compounds engage in a salt bridge with Asp103 and π-cation interactions with Tyr104, Trp400, and Tyr403, alongside hydrogen bonding with Asn404. In addition to these shared interactions, the amide forms a π–π stacking between one of its phenyl rings and Tyr104, as well as a hydrogen bond to the carbonyl oxygen of Asp103. Conversely, the ester's positively charged nitrogen establishes an additional hydrogen bond with Ser107.</p><fig position="float" id="fig2" orientation="portrait"><label>Fig. 2</label><caption><title>Docking scores for the same enantiomers of CHEMBL558910 (ester) and CHEMBL3401640 (secondary amide) at CHRM2, illustrating reduced binding affinity and weaker hydrogen bonding with Asn404 of the amide analog.</title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="d5md00686d-f2.jpg"/></fig><fig position="float" id="fig3" orientation="portrait"><label>Fig. 3</label><caption><title>Docking poses of the ester (CHEMBL558910, yellow carbon atoms) and its corresponding amide (CHEMBL341640, purple carbon atoms) in CHRM2 (PDB ID: <uri>3UON</uri>),<sup><xref rid="cit24" ref-type="bibr">24</xref></sup> generated using Maestro (Schrödinger Release 2022-4). Key residues involved in binding are shown with their interactions color-coded as follows: hydrogen bonds in yellow, salt bridges in pink, π–π stacking in turquoise, and π-cation interactions in green.</title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="d5md00686d-f3.jpg"/></fig><p>In this study, we applied commonly used bioisosteric replacements from medicinal chemistry to systematically investigate their effects on a defined panel of 88 off-target proteins. This study aimed to assess whether consistent bioisosteric replacement trends in the ChEMBL dataset could help reduce off-target activity for specific targets across groups of compounds. To this end, we examined compound pairs differing only by a single bioisosteric substitution and evaluated off-target potency decreases or increases, with three representative cases illustrated. Of these, two exemplify a particularly informative scenario in which a bioisosteric exchange preserves potency at a known target while reducing potency at a secondary off-target. The observed potency shifts were further examined with respect to the underlying mechanistic rationale associated with the bioisosteric replacements, thereby illustrating the applicability of the KNIME workflow as a systematic approach to investigating such structure–activity relationships.</p><p>The muscarinic acetylcholine receptor M2 (CHRM2), part of the Gi/Go family of G protein-coupled receptors, is central to parasymphathetic regulation of cardiovascular function <italic toggle="yes">via</italic> activation of G protein-coupled inwardly-rectifying potassium (GIRK) channels.<sup><xref rid="cit24" ref-type="bibr">24</xref></sup> It is the only muscarinic acetylcholine receptor subtype known to directly modulate cardiac parameters such as heart rate and contractility.<sup><xref rid="cit25" ref-type="bibr">25</xref></sup> The receptor is widely expressed in the heart, brain, urinary bladder, and gastrointestinal tract, and has been extensively characterized pharmacologically, with both orthosteric and allosteric ligands.<sup><xref rid="cit24" ref-type="bibr">24,26</xref></sup> The physiological relevance of muscarinic receptors has made them important targets in the development of drugs for conditions such as Parkinson's and Alzheimer's disease.<sup><xref rid="cit27" ref-type="bibr">27</xref></sup> However, M2-selective antagonists are not widely used clinically due to poor selectivity and the risk of cardiac side effects, particularly tachycardia.<sup><xref rid="cit28" ref-type="bibr">28</xref></sup></p><p>Replacing an ester with a secondary amide at CHRM2 led in 14 cases to a potency decrease of slightly more than one order of magnitude in pChEMBL. Docking scores indicate higher binding affinity for the ester-containing compound (CHEMBL558910) compared to its amide analogue (CHEMBL341640), consistent with weaker hydrogen bonding of the amide to Asn404 (<xref rid="fig3" ref-type="fig">Fig. 3</xref>). It has been proposed by Haga <italic toggle="yes">et al.</italic> that Asn404<sup>6.52</sup> forms a stabilizing hydrogen bond with the ester group of 3-quinuclidinyl-benzilate (CHEMBL558910).<sup><xref rid="cit24" ref-type="bibr">24</xref></sup> However, Korczynska <italic toggle="yes">et al.</italic> reported that switching from an ester to an amide had little effect on total antagonist binding. Nevertheless, more broadly, they observed that compounds lacking the ester R1-moiety lost binding cooperativity.<sup><xref rid="cit29" ref-type="bibr">29</xref></sup> The discrepancy with our results, which show a potency decrease of more than one order of magnitude upon ester-to-secondary amide substitution, can be explained by differences in compound coverage and experimental readouts: the triazolo-quinazoline analogs studied by Korczynska <italic toggle="yes">et al.</italic> were not part of the ChEMBL dataset analyzed here, and they reported allosteric EC50 values, whereas the observed potency decrease in our study refers specifically to inhibitory activity measured by IC<sub>50</sub> and <italic toggle="yes">K</italic><sub>i</sub> values.</p><p>Similarly, Barlow <italic toggle="yes">et al.</italic> showed that replacing the ester with an amide in a series of diphenylacetic acid derivatives reduced affinity for muscarine-sensitive acetylcholine receptors in the guinea-pig ileum by 40- to 100-fold. With similar series of phenylacetic acid derivatives, the reduction had been only 2- to 4-fold. They suggested that the onium moiety bound the receptor in a similar manner in both esters and their corresponding amides, and that the difference in affinity primarily arose from reduced contributions of the phenyl groups in amides. According to their interpretation, this diminished binding may have resulted from the increased stiffness of the amide bond, which restricted the optimal positioning of the phenyl rings. This effect was more pronounced, in their analysis, in compounds that included two phenyl groups than in those with only one.<sup><xref rid="cit30" ref-type="bibr">30</xref></sup></p><p>At ADORA2A, replacing a phenyl group with a cyclohexyl moiety consistently reduced binding affinity by approximately one order of magnitude across 17 compound pairs. Structural studies indicate that the role of aromatic interactions at this site depends on the ligand binding mode. Jaakola <italic toggle="yes">et al.</italic> showed that the phenyl ring of the antagonist ZM241385 primarily forms hydrophobic interactions with Leu267<sup>7.32</sup> and Met270<sup>7.35</sup>, suggesting that aromaticity may be less critical in this region.<sup><xref rid="cit31" ref-type="bibr">31</xref></sup> Supporting this, a ZM41385 derivative (LUF5477) with a cycloalkyl instead of a phenylmethylene group maintained high affinity, highlighting substituent flexibility in solvent-exposed-hydrophobic regions of the binding pocket.<sup><xref rid="cit31" ref-type="bibr">31–33</xref></sup> In contrast, co-crystal structures of other ADORA2A antagonists reveal key aromatic interactions involving the phenyl ring, such as π–π stacking with His250<sup>6.52</sup> (T-shaped) and Trp246<sup>6.48</sup> (stacked).<sup><xref rid="cit34" ref-type="bibr">34</xref></sup> Additionally, some ligands access an adjacent binding pocket stabilized by conformational changes in aromatic residues like Tyr9<sup>1.35</sup> and Tyr271<sup>7.36</sup>.<sup><xref rid="cit33" ref-type="bibr">33</xref></sup> Substituting aromatic groups, such as methoxyphenyl, with aliphatic rings (<italic toggle="yes">e.g.</italic> cyclopropyl) disrupts these interactions and pocket engagements, often resulting in potency loss.<sup><xref rid="cit31" ref-type="bibr">31,33,35</xref></sup> These observations indicate that although some regions tolerate cycloalkyl groups, the variable position and orientation of the ADORA2A binding pocket can disrupt essential aromatic contacts upon phenyl-to-cyclohexyl substitution, resulting in pronounced, context-dependent losses of potency.<sup><xref rid="cit31" ref-type="bibr">31</xref></sup></p><p>In contrast to ADORA2A, where 17 compound pairs showed a significant potency shift upon substituting a phenyl with a cyclohexyl group, the same modification resulted in only a small change in potency in 11 pairs at the ADORA1 receptor. This observation is consistent with previous structural studies. Cheng <italic toggle="yes">et al.</italic> and Glukhova <italic toggle="yes">et al.</italic> identified a key structural variation at residue 270<sup>7.35</sup>: ADORA1 contains a threonine that allows access to a hydrophobic pocket, whereas the bulkier methionine in ADORA2A blocks it. This single residue variation functions as a “gatekeeper” and is thought to contribute to ligand selectivity between the subtypes.<sup><xref rid="cit36" ref-type="bibr">36,37</xref></sup> As a result, the hydrophobic pocket accommodating the cyclohexane moiety, observed in compounds like DU172 and other C-8 substituted ADORA1-selective antagonists, is accessible in ADORA1 but occluded in ADORA2A, limiting interactions with other key residues such as Met177<sup>5.35</sup>, Leu253<sup>6.54</sup> and Thr257<sup>6.57</sup>.<sup><xref rid="cit36" ref-type="bibr">36,38,39</xref></sup></p><p>Another notable substitution involving ADORA2A was the replacement of a phenyl ring with a furanyl moiety, which resulted in an average increase in pChEMBL of approximately 0.6 across 88 compound pairs (<xref rid="tab2" ref-type="table">Table 2</xref>). This observation suggests a potential potency increase through the furanyl moiety. Bolteau <italic toggle="yes">et al.</italic> reported an alternative binding mode in which the aromatic furanyl ring, positioned at the C4 of their compound, is oriented toward the bottom of the binding pocket. This configuration allows the oxygen atom of the furan ring to form a hydrogen bond with Asn253, thereby strengthening the interaction.<sup><xref rid="cit35" ref-type="bibr">35,40</xref></sup></p><p>Glukhova <italic toggle="yes">et al.</italic> showed that in their ADORA1 model, the residue Asn254<sup>6.55</sup> (equivalent to Asn253<sup>6.55</sup> in ADORA2A) interacts with the 6-oxy and N7 atoms of the xanthine-based ligand DU172, whereas in ADORA2A, the corresponding Asn253<sup>6.55</sup> forms a hydrogen bond with the oxygen of the furan ring in ZM241385. This difference in hydrogen bonding pattern repositions DU172 deeper in the ADORA1 orthosteric site and is further stabilized by an interaction with Tyr12<sup>1.35</sup>, as well as multiple hydrophobic interactions.<sup><xref rid="cit36" ref-type="bibr">36</xref></sup> Therefore, a different ligand orientation within the ADORA1 binding pocket likely contributes to the smaller effect of furanyl substitution, as this pocket does not support the same interactions as ADORA2A, consistent with the modest average pChEMBL difference of 0.14 observed for the corresponding 66 compound pairs.</p><p>Substituting a phenyl with a furanyl moiety led to increased potency at ADORA2A, while the reversed substitution led to a decrease. This may mitigate ADORA2A-mediated side effects such as elevated blood pressure, increased heart rate, platelet aggregation, and aggression as reported by Lynch <italic toggle="yes">et al.</italic><sup><xref rid="cit41" ref-type="bibr">41</xref></sup> This effect is relevant given the widespread expression of ADORA2A in the striatum, immune cells, spleen, thymus, blood platelets, heart, lung, and blood vessels, where it regulates inflammation, vascular tone, and neurotransmission.<sup><xref rid="cit42" ref-type="bibr">42–46</xref></sup> Importantly, this replacement preserves antagonistic activity at ADORA1, enabling diuretic effects useful in the treatment of fluid-retention disorders including congestive heart failure.<sup><xref rid="cit42" ref-type="bibr">42,47</xref></sup> In contrast, ADORA2A, when considered the intended target, benefits from enhanced antagonism upon replacement of a phenyl with a furanyl group. In the context of Parkinson's disease, ADORA2A antagonists slow down dopaminergic neurodegeneration, and demonstrate antidepressant properties.<sup><xref rid="cit47" ref-type="bibr">47–49</xref></sup> Replacing a phenyl with a cyclohexyl group similarly reduced activity at ADORA2A while retaining activity at ADORA1.</p><p>Trends in potency shifts across sets of bioisosteric replacements were analyzed using <italic toggle="yes">p</italic>-values to assess statistical significance. To support confident decision-making, four additional metrics were calculated. The assay context consistency ratio reflects how often replacements were tested under the same BioAssay Ontology (BAO) label, which organizes and standardizes high-throughput (HTS) assay data to improve comparability and interpretation.<sup><xref rid="cit50" ref-type="bibr">50</xref></sup> The salt form consistency ratio shows how often the same salt form or parent compound (non-salt) was used within the bioisosteric compound pairs, providing a sense of formulation-related variability. While salt forms do not typically alter the intrinsic potency at the molecular target, they can influence solubility, stability, or bioavailability.<sup><xref rid="cit51" ref-type="bibr">51–53</xref></sup> The standard type consistency ratio captures the proportion of replacements reported using the same activity type (<italic toggle="yes">e.g.</italic>, IC<sub>50</sub><italic toggle="yes">vs.</italic> IC<sub>50</sub>), ensuring comparability of potency values. This is essential as IC<sub>50</sub> and <italic toggle="yes">K</italic><sub>i</sub> may not be directly comparable without accounting for assay conditions and inhibition mechanisms.<sup><xref rid="cit54" ref-type="bibr">54</xref></sup> Notably, combining IC<sub>50</sub> and <italic toggle="yes">K</italic><sub>i</sub> data from multiple sources can introduce significant noise, as demonstrated by Landrum and Riniker.<sup><xref rid="cit55" ref-type="bibr">55</xref></sup> To address this, the document consistency ratio captures how often data points for bioisosteric replacement pairs originate from the same publication. This metric helps distinguish between inter-assay variability, differences arising from experiments conducted under varying conditions in different laboratories, and more systematic effects. In contrast, when potency changes are mainly reported from a single publication or laboratory, intralaboratory variability or lab-specific biases may be sources of uncertainty.<sup><xref rid="cit56" ref-type="bibr">56</xref></sup> To assess such variability, it is useful to examine how consistently these effects are reported across studies. A higher number of unique documents supporting a given replacement may increase confidence in the observation and improve the generalizability of these findings, while also increasing inter-assay variability. Together, the four described metrics provide critical context on the consistency, comparability, and scope of the underlying data, enabling decision-makers to better judge the reliability of observed potency shifts.</p></sec></sec><sec><label>3</label><title>Conclusion</title><p>We developed a semi-automated KNIME workflow to analyze frequently used classical and non-classical literature-curated bioisosteric replacements across a panel of 88 off-targets. By identifying subtle yet significant potency shifts, we uncovered 58 cases in which bioisosteric replacement pairs led to either increased or decreased off-target potency (ΔpChEMBL ≥ 0.5). Additional cases showed significant potency changes at an off-target without corresponding shifts at another known target. These findings provide a valuable resource for guiding safer bioisosteric design by highlighting sometimes nuanced off-target effects that might otherwise be overlooked. To support robust decision-making, we provide four metrics – assay context, standard type, salt form, and document consistency ratios between bioisosteric compound pairs, along with the number of unique source documents. Limitations of this study include the limited number of compound pairs available, which restricts the statistical power of the analysis. Moreover, only ChEMBL was used as a data source, and validation with additional databases would strengthen the findings. Furthermore, it remains uncertain whether the annotated off-target interactions truly represent off-targets for each compound. Finally, the observed trends in potency do not necessarily translate into differences in absorption, distribution, metabolism, excretion, or toxicity (ADMET) profiles, nor can it be concluded that they would lead to reduction in side effects, so the clinical relevance of the findings remains uncertain. Future work could explore its application to larger compound collections and integration with pharmacokinetic and safety profiling to further support medicinal chemistry efforts. In addition, coupling the workflow with data imputation and regression modeling approaches could help to fill in missing bioactivity values and better capture quantitative potency differences, thereby amplifying the effect size and reliability of reported changes between bioisosteric pairs. Ultimately, these computational extensions should be complemented by prospective experimental validation, providing direct evidence of whether the observed increases or decreases in potency translate into meaningful differences in biological systems and, ultimately, clinical outcomes. Beyond this, our analysis provides medicinal chemists with guidance in early drug discovery, enabling rapid analysis of their datasets to prioritize compound modifications to improve potency and reduce off-target effects.</p></sec><sec><label>4</label><title>Materials and methods</title><sec><label>4.1</label><title>KNIME</title><p>KNIME (Konstanz Information Miner) Analytics Platform (version 4.7.7) was used for data processing, conducting bioisosteric replacements, and analysis. This open-source software provides a robust environment for data science through an intuitive, node-based interface.<sup><xref rid="cit9" ref-type="bibr">9</xref></sup></p></sec><sec><label>4.2</label><title>Data collection</title><p>Bioactivity data were retrieved from ChEMBL version 34.<sup><xref rid="cit57" ref-type="bibr">57</xref></sup> The dataset was filtered to include only bioactivity measurements for human targets with a standard relation of ‘=’. To ensure a precise distinction between different modes of action and their potential implications for side effects and toxicity, either inhibitory data (IC<sub>50</sub>, <italic toggle="yes">K</italic><sub>i</sub>) or activation data (EC50) were selected. For compounds with multiple pChEMBL entries for a given target, the maximum pChEMBL value was selected within the defined mode of action to reflect the strongest reported potency. This choice may bias results toward higher apparent potency, while using the mean or median could underestimate high-potency interactions or be influenced by outliers. The maximum was chosen to ensure that the strongest observed potency, which is the most relevant for assessing potential off-target effects, is captured. Tripeptides and larger peptides were excluded, and only compounds with molecular weight equal or below 600 Da were retained to align with drug-like chemical space. Salts and charged forms were included as reported in ChEMBL. Compounds labeled with stable or radioactive isotopes such as deuterium (<sup>2</sup>H), tritium (<sup>3</sup>H), or carbon-11 (<sup>11</sup>C) were excluded from the analysis.</p></sec><sec><label>4.3</label><title>Functional group identification</title><p>Compounds containing predefined functional groups were identified using the RDKit<sup><xref rid="cit58" ref-type="bibr">58</xref></sup> substructure filter node in KNIME. SMARTS patterns were used to filter acyclic esters, secondary amides, carboxylic acids, as well as phenyl and phenylene groups as shown in <xref rid="tab4" ref-type="table">Table 4</xref>. Cyclic esters (lactones) and amides (lactams) were excluded from the analysis. The list of functional groups can be extended as required.</p><table-wrap position="float" id="tab4" orientation="portrait"><label>Table 4</label><caption><title>Substructures and their corresponding query SMARTS patterns used for substructure filtering</title></caption><table frame="hsides" rules="groups"><colgroup span="1"><col span="1"/><col span="1"/></colgroup><thead><tr><th rowspan="1" colspan="1">Substructure</th><th rowspan="1" colspan="1">Query SMARTS for substructure filter</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Ester</td><td rowspan="1" colspan="1">[c,C:0]–[C;!r](<private-char name="DOUBLE BOND, LENGTH AS M-DASH" description="double bond, length as m-dash"><glyph-data id="z.dbd" format="SVG" resolution="300" x-size="8" y-size="10" xml:space="preserve">
+
+&lt;svg xmlns="http://www.w3.org/2000/svg" version="1.0" width="13.200000pt" height="16.000000pt" viewBox="0 0 13.200000 16.000000" preserveAspectRatio="xMidYMid meet"&gt;&lt;metadata&gt;
+Created by potrace 1.16, written by Peter Selinger 2001-2019
+&lt;/metadata&gt;&lt;g transform="translate(1.000000,15.000000) scale(0.017500,-0.017500)" fill="currentColor" stroke="none"&gt;&lt;path d="M0 440 l0 -40 320 0 320 0 0 40 0 40 -320 0 -320 0 0 -40z M0 280 l0 -40 320 0 320 0 0 40 0 40 -320 0 -320 0 0 -40z"/&gt;&lt;/g&gt;&lt;/svg&gt;
+
+
+</glyph-data></private-char>O)–O–[c,C:1]</td></tr><tr><td rowspan="1" colspan="1">Secondary amide</td><td rowspan="1" colspan="1">[c,C:0]–[C;!r](<private-char name="DOUBLE BOND, LENGTH AS M-DASH" description="double bond, length as m-dash"><glyph-ref glyph-data="z.dbd"/></private-char>O)–[NH;!r]–[c,C!$(C(<private-char name="DOUBLE BOND, LENGTH AS M-DASH" description="double bond, length as m-dash"><glyph-ref glyph-data="z.dbd"/></private-char>O))]</td></tr><tr><td rowspan="1" colspan="1">Carboxylic acid</td><td rowspan="1" colspan="1">[*:0]–C(<private-char name="DOUBLE BOND, LENGTH AS M-DASH" description="double bond, length as m-dash"><glyph-ref glyph-data="z.dbd"/></private-char>O)–[OH]</td></tr><tr><td rowspan="1" colspan="1">Phenyl</td><td rowspan="1" colspan="1">c1(:[cH1]:[cH1]:[cH1]:[cH1]:[cH1]:1)[*:1]</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">Ortho</italic>-Phenylene</td><td rowspan="1" colspan="1">[c;R1]1([*:1]):[c;R1]([*:0]):[cH1;R1]:[cH1;R1]:[cH1;R1]:[cH1;R1]:1</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">Meta</italic>-Phenylene</td><td rowspan="1" colspan="1">c1(:[cH1]:c(:[cH1]:[cH1]:[cH1]:1)–[*:1])–[*:0]</td></tr><tr><td rowspan="1" colspan="1">
+<italic toggle="yes">Para</italic>-Phenylene</td><td rowspan="1" colspan="1">c1(:[cH1]:[cH1]:c(:[cH1]:[cH1]:1)–[*:1])–[*:0]</td></tr></tbody></table></table-wrap></sec><sec><label>4.4</label><title>Safety-relevant off-target panel</title><p>Only compounds containing the predefined substructures and reported bioactivity against at least one of the 88 human off-targets from Brennan <italic toggle="yes">et al.</italic> were retained for generating bioisosteric replacements. This curated panel includes pharmacologically important proteins frequently associated with adverse drug reactions, such as GPCRs, ion channels, and nuclear receptors.<sup><xref rid="cit21" ref-type="bibr">21</xref></sup> The list of targets can be adapted as needed to suit different toxicological profiling objectives.</p></sec><sec><label>4.5</label><title>Defining SMARTS reaction patterns (SMIRKS)</title><p>Bioisosteric replacements were generated using the RDKit one component reaction node in KNIME. For this purpose, eight SMIRKS patterns were defined for esters, five for secondary amides, seven for carboxylic acids, six for phenyl and 17 for phenylene groups: seven, six, and four for <italic toggle="yes">ortho</italic>-, <italic toggle="yes">meta</italic>-, and <italic toggle="yes">para</italic>-phenylene groups, respectively, as depicted in <xref rid="fig4" ref-type="fig">Fig. 4</xref>. SMIRKS (SMILES reaction extensions) encode generic reaction transformations using a text-based notation.<sup><xref rid="cit59" ref-type="bibr">59</xref></sup> These patterns were curated from three sources: the Cambridge MedChem Consulting bioisostere database,<sup><xref rid="cit60" ref-type="bibr">60</xref></sup> Jayashree <italic toggle="yes">et al.</italic>,<sup><xref rid="cit3" ref-type="bibr">3</xref></sup> and Stepan <italic toggle="yes">et al.</italic><sup><xref rid="cit61" ref-type="bibr">61</xref></sup> To identify and correct false replacements, molecular weight differences between original and substituted compounds were calculated using RDKit descriptor nodes, as the expected weight difference for a given replacement type (<italic toggle="yes">e.g.</italic> ester-to-secondary-amide) is fixed between each original and replacement compound. The list of defined SMIRKS can be extended and adapted depending on the specific research focus.</p><fig position="float" id="fig4" orientation="portrait"><label>Fig. 4</label><caption><title>Workflow overview illustrating substructure retrieval, bioactivity annotation from ChEMBL, application of predefined bioisosteric replacement SMIRKS, and analysis of ΔpChEMBL values per off-target and per replacement to assess increases and decreases in off-target potency.</title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="d5md00686d-f4.jpg"/></fig></sec><sec><label>4.6</label><title>Compound identifier retrieval and off-target activity mapping</title><p>Following bioisosteric replacements, the chemical structures of the new compounds were converted to InChI keys using the RDKit to InChI node. These InChI keys were mapped to ChEMBL IDs and subsequently linked to bioactivity data specifically reported for the panel of 88 off-target proteins (<xref rid="fig4" ref-type="fig">Fig. 4</xref>). If InChI keys were incorrectly generated, the corresponding InChI codes were used instead. Compound pairs consisting of an original molecule (<italic toggle="yes">e.g.</italic>, ester) and its bioisosteric replacement (<italic toggle="yes">e.g.</italic>, secondary amide) were identified based on the availability of reported bioactivity values for both compounds against the same off-target. Compound pairs were discarded when InChi key or InChi code information was missing for either the original or the replacement in ChEMBL. If both the parent (non-salt) and salt form pairs were present for a given off-target replacement combination, only the non-salt form pair was retained. All compound pairs representing the same type of bioisosteric replacement were then grouped by off-target, for example, all ester-to-secondary-amide pairs were grouped for CHRM2.</p></sec><sec><label>4.7</label><title>Statistical analysis</title><p>For each compound pair within the same replacement type and off-target protein, the difference in pChEMBL values between the original and replacement compound was separately calculated. Afterwards, these pairwise differences were averaged to obtain a mean shift in potency for each bioisosteric replacement type and off-target protein. A Shapiro–Wilk test assessed the normality of the distribution of these differences. If normality was confirmed, a paired <italic toggle="yes">t</italic>-test was applied; otherwise, the non-parametric Wilcoxon signed-rank test was used. Only combinations with more than 10 compound pairs, a statistically significant result (<italic toggle="yes">p</italic> &lt; 0.1), and mean pChEMBL shifts larger than 0.5 were considered for further interpretation. A significance threshold of <italic toggle="yes">p</italic> &lt; 0.1 was chosen to allow detection of subtle potency shifts in small compound pair sets. This relatively lenient threshold provides sensitivity for exploratory analysis while maintaining a minimum standard for statistical confidence. For more stringent evaluation, a stricter threshold of <italic toggle="yes">p</italic> &lt; 0.05 was also applied.</p></sec><sec><label>4.8</label><title>Decision-making ratios</title><p>To ensure confident interpretation of bioactivity changes following bioisosteric replacements, four additional ratios were calculated per replacement type-off-target combination. First, the assay context consistency ratio assessed whether both the original and replacement compounds were tested under the same BioAssay Ontology (BAO) label (<italic toggle="yes">e.g.</italic>, cell-based <italic toggle="yes">vs.</italic> cell-based), which reflects the experimental format. Second, the standard type consistency ratio evaluated whether compounds were measured using the same bioactivity endpoint (<italic toggle="yes">e.g.</italic>, IC<sub>50</sub><italic toggle="yes">vs.</italic> IC<sub>50</sub>). Third, the salt form consistency ratio determined if both compounds were either in salt form or non-salt form. Fourth, the document consistency ratio was calculated, indicating the proportion of bioisosteric replacement pairs whose bioactivity values originated from the same document. Additionally, the total number of unique documents per replacement and off-target protein was determined. All documents reporting either the original or replacement compound with a pChEMBL value were considered when counting unique documents per replacement type-off-target combination. Importantly, to isolate the effect of the structural replacement itself, only compound pairs with matching stereochemistry at all chiral centers were included in the analysis.</p></sec><sec><label>4.9</label><title>Extended evaluation of potency shifts at an off-target while preserving activity at a known target</title><p>To evaluate changes in off-target potency associated with bioisosteric replacements, we analyzed shifts in pChEMBL values between sets of compound-bioisostere pairs. There are increases and decreases in off-target potency associated with bioisosteric replacements. To further support this analysis, the KNIME workflow was extended to assess the number of compound pairs within each replacement-off-target combination that showed increased or decreased activity at an off-target but maintained potency at a known target.</p></sec><sec><label>4.10</label><title>Docking into M2 muscarinic acetylcholine receptor</title><p>To support the analysis of a significant off-target potency decrease involving the substitution of an ester with a secondary amide at CHRM2, a structure-based analysis was conducted. The docking protocol involved extracting the ligand from the crystal structure of CHRM2 (PDB ID: <uri>3UON</uri>),<sup><xref rid="cit24" ref-type="bibr">24</xref></sup> duplicating it, and modifying one copy by replacing the ester group with a secondary amide. Both ligands were prepared using LigPrep (Schrödinger Release 2022-4: LigPrep, Schrödinger, LLC, New York, NY, 2022.) with default settings, except for the ionization, where the pH was set to 7.4 ± 0.4. Chirality was determined from the 3D structure. The receptor (PDB ID: <uri>3UON</uri>) was prepared using the protein preparation (Schrödinger Release 2022-4: protein preparation workflow; Epik, Schrödinger, LLC New York, NY, 2022; Impact, Schrödinger, LLC, New York, NY; Prime, Schrödinger, LLC, New York, NY, 2022.) with default settings. The receptor grid was centered around the co-crystallized ligand and the grid size was set to “Dock ligands similar in size to the workspace ligand”. Docking was performed in Glide<sup><xref rid="cit62" ref-type="bibr">62,63</xref></sup> (Schrödinger Release 2022-4: Glide, Schrödinger, LLC New York, NY, 2022.) first in standard precision (SP) and subsequently in extra precision (XP) mode, both with default parameters. In contrast to SP, XP utilizes a different scoring function and conformational sampling protocol, which is computationally more expensive and assigns higher penalties on poor conformational complementarity between the ligand and the protein.<sup><xref rid="cit64" ref-type="bibr">64</xref></sup> The OPLS4 (ref. <xref rid="cit65" ref-type="bibr">65</xref>) forcefield was used in all preparation and docking steps.</p></sec></sec><sec><title>Author contributions</title><p>Palle S. Helmke conducted the study and wrote the manuscript. Julia Kandler performed the docking studies and wrote the corresponding sections. Sara Ilie and Leo Gaskin assisted with computational work. Gerhard F. Ecker conceptualized and supervised the project. All authors discussed the results and contributed to the final manuscript.</p></sec><sec sec-type="COI-statement"><title>Conflicts of interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material id="MD-016-D5MD00686D-s001" position="float" content-type="local-data" orientation="portrait"><label>MD-016-D5MD00686D-s001</label><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="MD-016-D5MD00686D-s001.pdf" id="d67e1197" position="anchor" orientation="portrait"/></supplementary-material></sec></body><back><sec sec-type="data-availability"><title>Data availability</title><p>The datasets and the KNIME workflow are available at PHAIDRA at <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://phaidra.univie.ac.at/detail/o:2163182">https://phaidra.univie.ac.at/detail/o:2163182</uri>.</p><p>Supplementary information (SI) providing a summary of significant pChEMBL increase and decrease cases is available. See DOI: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1039/d5md00686d">https://doi.org/10.1039/d5md00686d</uri>.</p></sec><ref-list><title>References</title><ref id="cit1"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Patani</surname><given-names>G. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>LaVoie</surname><given-names>E. J.</given-names></name>
+</person-group><source>Chem. Rev.</source><year>1996</year><volume>96</volume><fpage>3147</fpage><lpage>3176</lpage><pub-id pub-id-type="doi">10.1021/cr950066q</pub-id><pub-id pub-id-type="pmid">11848856</pub-id></element-citation></ref><ref id="cit2"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kumari</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Carmona</surname><given-names>A. V.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Tiwari</surname><given-names>A. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Trippier</surname><given-names>P. C.</given-names></name>
+</person-group><source>J. Med. Chem.</source><year>2020</year><volume>63</volume><fpage>12290</fpage><lpage>12358</lpage><pub-id pub-id-type="doi">10.1021/acs.jmedchem.0c00530</pub-id><pub-id pub-id-type="pmid">32686940</pub-id><pub-id pub-id-type="pmcid">PMC7666045</pub-id></element-citation></ref><ref id="cit3"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Jayashree</surname><given-names>B. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Nikhil</surname><given-names>P. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Paul</surname><given-names>S.</given-names></name>
+</person-group><source>Med. Chem.</source><year>2022</year><volume>18</volume><fpage>915</fpage><lpage>925</lpage><pub-id pub-id-type="doi">10.2174/1573406418666220127124228</pub-id><pub-id pub-id-type="pmid">35086456</pub-id></element-citation></ref><ref id="cit4"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Sharma</surname><given-names>N.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Chauhan</surname><given-names>A. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Jain</surname><given-names>V.</given-names></name>
+</person-group><source>Curr. Trends Pharm. Pharm. Chem.</source><year>2025</year><volume>7</volume><fpage>6</fpage><lpage>9</lpage><pub-id pub-id-type="doi">10.18231/j.ctppc.2025.002</pub-id></element-citation></ref><ref id="cit5"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Meanwell</surname><given-names>N. A.</given-names></name>
+</person-group><source>J. Agric. Food Chem.</source><year>2023</year><volume>71</volume><fpage>18087</fpage><lpage>18122</lpage><pub-id pub-id-type="doi">10.1021/acs.jafc.3c00765</pub-id><pub-id pub-id-type="pmid">36961953</pub-id></element-citation></ref><ref id="cit6"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hussain</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Rea</surname><given-names>C.</given-names></name>
+</person-group><source>J. Chem. Inf. Model.</source><year>2010</year><volume>50</volume><fpage>339</fpage><lpage>348</lpage><pub-id pub-id-type="doi">10.1021/ci900450m</pub-id><pub-id pub-id-type="pmid">20121045</pub-id></element-citation></ref><ref id="cit7"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Dalke</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hert</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kramer</surname><given-names>C.</given-names></name>
+</person-group><source>J. Chem. Inf. Model.</source><year>2018</year><volume>58</volume><fpage>902</fpage><lpage>910</lpage><pub-id pub-id-type="doi">10.1021/acs.jcim.8b00173</pub-id><pub-id pub-id-type="pmid">29770697</pub-id></element-citation></ref><ref id="cit8"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hoover</surname><given-names>A. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Spale</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Lahue</surname><given-names>B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bitton</surname><given-names>D. A.</given-names></name>
+</person-group><source>J. Chem. Inf. Model.</source><year>2023</year><volume>63</volume><fpage>1852</fpage><lpage>1857</lpage><pub-id pub-id-type="doi">10.1021/acs.jcim.3c00015</pub-id><pub-id pub-id-type="pmid">36977316</pub-id></element-citation></ref><ref id="cit9"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Berthold</surname><given-names>M. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Cebron</surname><given-names>N.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Dill</surname><given-names>F.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Gabriel</surname><given-names>T. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Meinl</surname><given-names>T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ohl</surname><given-names>P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Thiel</surname><given-names>K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Wiswedel</surname><given-names>B.</given-names></name>
+</person-group><source>ACM SIGKDD Explor. Newsl.</source><year>2009</year><volume>11</volume><fpage>26</fpage><lpage>31</lpage><pub-id pub-id-type="doi">10.1145/1656274.1656280</pub-id></element-citation></ref><ref id="cit10"><mixed-citation publication-type="other">
+<person-group person-group-type="author">
+<name name-style="western"><surname>Krebs</surname><given-names>A.</given-names></name>
+</person-group> and <person-group person-group-type="author"><name name-style="western"><surname>Goldmann</surname><given-names>D.</given-names></name></person-group>, Matched Molecular Pair Analysis with KNIME, <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.knime.com/blog/matched-molecular-pair-analysis-with-knime">https://www.knime.com/blog/matched-molecular-pair-analysis-with-knime</uri></mixed-citation></ref><ref id="cit11"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Cuozzo</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Daina</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Perez</surname><given-names>M. A. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Michielin</surname><given-names>O.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Zoete</surname><given-names>V.</given-names></name>
+</person-group><source>Nucleic Acids Res.</source><year>2022</year><volume>50</volume><fpage>D1382</fpage><lpage>D1390</lpage><pub-id pub-id-type="doi">10.1093/nar/gkab1047</pub-id><pub-id pub-id-type="pmid">34788840</pub-id><pub-id pub-id-type="pmcid">PMC8728117</pub-id></element-citation></ref><ref id="cit12"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Lešnik</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Škrlj</surname><given-names>B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Eržen</surname><given-names>N.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bren</surname><given-names>U.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Gobec</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Konc</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Janežič</surname><given-names>D.</given-names></name>
+</person-group><source>J. Cheminf.</source><year>2017</year><volume>9</volume><fpage>62</fpage><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13321-017-0251-x</pub-id><pub-id pub-id-type="pmcid">PMC5727005</pub-id><pub-id pub-id-type="pmid">29234984</pub-id></element-citation></ref><ref id="cit13"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Zhang</surname><given-names>T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sun</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Li</surname><given-names>T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Gan</surname><given-names>B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Zhang</surname><given-names>Y.</given-names></name>
+</person-group><source>J. Cheminf.</source><year>2024</year><volume>16</volume><fpage>7</fpage><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13321-024-00801-8</pub-id><pub-id pub-id-type="pmcid">PMC10788035</pub-id><pub-id pub-id-type="pmid">38218937</pub-id></element-citation></ref><ref id="cit14"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>de la Vega de León</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hu</surname><given-names>Y.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bajorath</surname><given-names>J.</given-names></name>
+</person-group><source>Mol. Inf.</source><year>2014</year><volume>33</volume><fpage>257</fpage><lpage>263</lpage><pub-id pub-id-type="doi">10.1002/minf.201400017</pub-id><pub-id pub-id-type="pmid">27485771</pub-id></element-citation></ref><ref id="cit15"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Ghosh</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Dimova</surname><given-names>D.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bajorath</surname><given-names>J.</given-names></name>
+</person-group><source>MedChemComm</source><year>2016</year><volume>7</volume><fpage>237</fpage><lpage>246</lpage><pub-id pub-id-type="doi">10.1039/C5MD00566C</pub-id></element-citation></ref><ref id="cit16"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Hu</surname><given-names>X.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hu</surname><given-names>Y.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vogt</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Stumpfe</surname><given-names>D.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bajorath</surname><given-names>J.</given-names></name>
+</person-group><source>J. Chem. Inf. Model.</source><year>2012</year><volume>52</volume><fpage>1138</fpage><lpage>1145</lpage><pub-id pub-id-type="doi">10.1021/ci3001138</pub-id><pub-id pub-id-type="pmid">22489665</pub-id></element-citation></ref><ref id="cit17"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wassermann</surname><given-names>A. M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bajorath</surname><given-names>J.</given-names></name>
+</person-group><source>J. Chem. Inf. Model.</source><year>2010</year><volume>50</volume><fpage>1248</fpage><lpage>1256</lpage><pub-id pub-id-type="doi">10.1021/ci1001845</pub-id><pub-id pub-id-type="pmid">20608746</pub-id></element-citation></ref><ref id="cit18"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Ertl</surname><given-names>P.</given-names></name>
+</person-group><source>J. Chem. Inf. Model.</source><year>2020</year><volume>60</volume><fpage>3369</fpage><lpage>3375</lpage><pub-id pub-id-type="doi">10.1021/acs.jcim.0c00290</pub-id><pub-id pub-id-type="pmid">32539382</pub-id></element-citation></ref><ref id="cit19"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Ertl</surname><given-names>P.</given-names></name>
+</person-group><source>J. Chem. Inf. Model.</source><year>2014</year><volume>54</volume><fpage>1617</fpage><lpage>1622</lpage><pub-id pub-id-type="doi">10.1021/ci5001983</pub-id><pub-id pub-id-type="pmid">24846291</pub-id></element-citation></ref><ref id="cit20"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Langdon</surname><given-names>S. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ertl</surname><given-names>P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Brown</surname><given-names>N.</given-names></name>
+</person-group><source>Mol. Inf.</source><year>2010</year><volume>29</volume><fpage>366</fpage><lpage>385</lpage><pub-id pub-id-type="doi">10.1002/minf.201000019</pub-id><pub-id pub-id-type="pmid">27463193</pub-id></element-citation></ref><ref id="cit21"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Brennan</surname><given-names>R. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Jenkinson</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Brown</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Delaunois</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Dumotier</surname><given-names>B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Pannirselvam</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Rao</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ribeiro</surname><given-names>L. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Schmidt</surname><given-names>F.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sibony</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Timsit</surname><given-names>Y.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sales</surname><given-names>V. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Armstrong</surname><given-names>D.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Lagrutta</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Mittlestadt</surname><given-names>S. W.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Naven</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Peri</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Roberts</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vergis</surname><given-names>J. M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Valentin</surname><given-names>J.-P.</given-names></name>
+</person-group><source>Nat. Rev. Drug Discovery</source><year>2024</year><volume>23</volume><fpage>525</fpage><lpage>545</lpage><pub-id pub-id-type="doi">10.1038/s41573-024-00942-3</pub-id><pub-id pub-id-type="pmid">38773351</pub-id></element-citation></ref><ref id="cit22"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Redfern</surname><given-names>W. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Carlsson</surname><given-names>L.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Lynch</surname><given-names>W.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>MacKenzie</surname><given-names>I.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Palethorpe</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Siegl</surname><given-names>P. K. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Strang</surname><given-names>I.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sullivan</surname><given-names>A. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Wallis</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Camm</surname><given-names>A. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hammond</surname><given-names>T. G.</given-names></name>
+</person-group><source>Cardiovasc. Res.</source><year>2003</year><volume>58</volume><fpage>32</fpage><lpage>45</lpage><pub-id pub-id-type="doi">10.1016/S0008-6363(02)00846-5</pub-id><pub-id pub-id-type="pmid">12667944</pub-id></element-citation></ref><ref id="cit23"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Sanguinetti</surname><given-names>M. C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Tristani-Firouzi</surname><given-names>M.</given-names></name>
+</person-group><source>Nature</source><year>2006</year><volume>440</volume><fpage>463</fpage><lpage>469</lpage><pub-id pub-id-type="doi">10.1038/nature04710</pub-id><pub-id pub-id-type="pmid">16554806</pub-id></element-citation></ref><ref id="cit24"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Haga</surname><given-names>K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kruse</surname><given-names>A. C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Asada</surname><given-names>H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Yurugi-Kobayashi</surname><given-names>T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Shiroishi</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Zhang</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Weis</surname><given-names>W. I.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Okada</surname><given-names>T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kobilka</surname><given-names>B. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Haga</surname><given-names>T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kobayashi</surname><given-names>T.</given-names></name>
+</person-group><source>Nature</source><year>2012</year><volume>482</volume><fpage>547</fpage><lpage>551</lpage><pub-id pub-id-type="doi">10.1038/nature10753</pub-id><pub-id pub-id-type="pmid">22278061</pub-id><pub-id pub-id-type="pmcid">PMC3345277</pub-id></element-citation></ref><ref id="cit25"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Ockenga</surname><given-names>W.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kühne</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bocksberger</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Banning</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Tikkanen</surname><given-names>R.</given-names></name>
+</person-group><source>Genes</source><year>2013</year><volume>4</volume><fpage>171</fpage><lpage>197</lpage><pub-id pub-id-type="doi">10.3390/genes4020171</pub-id><pub-id pub-id-type="pmid">24705159</pub-id><pub-id pub-id-type="pmcid">PMC3899973</pub-id></element-citation></ref><ref id="cit26"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Palma</surname><given-names>J.-A.</given-names></name>
+</person-group><source>Clin. Auton. Res.</source><year>2024</year><volume>34</volume><fpage>31</fpage><lpage>44</lpage><pub-id pub-id-type="doi">10.1007/s10286-024-01016-5</pub-id><pub-id pub-id-type="pmid">38305989</pub-id><pub-id pub-id-type="pmcid">PMC10994193</pub-id></element-citation></ref><ref id="cit27"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Gainetdinov</surname><given-names>R. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Caron</surname><given-names>M. G.</given-names></name>
+</person-group><source>Proc. Natl. Acad. Sci. U. S. A.</source><year>1999</year><volume>96</volume><fpage>12222</fpage><lpage>12223</lpage><pub-id pub-id-type="doi">10.1073/pnas.96.22.12222</pub-id><pub-id pub-id-type="pmid">10535900</pub-id><pub-id pub-id-type="pmcid">PMC34253</pub-id></element-citation></ref><ref id="cit28"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Andersson</surname><given-names>K.-E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Campeau</surname><given-names>L.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Olshansky</surname><given-names>B.</given-names></name>
+</person-group><source>Br. J. Clin. Pharmacol.</source><year>2011</year><volume>72</volume><fpage>186</fpage><lpage>196</lpage><pub-id pub-id-type="doi">10.1111/j.1365-2125.2010.03813.x</pub-id><pub-id pub-id-type="pmid">21595741</pub-id><pub-id pub-id-type="pmcid">PMC3162648</pub-id></element-citation></ref><ref id="cit29"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Korczynska</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Clark</surname><given-names>M. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Valant</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Xu</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Moo</surname><given-names>E. V.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Albold</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Weiss</surname><given-names>D. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Torosyan</surname><given-names>H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Huang</surname><given-names>W.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kruse</surname><given-names>A. C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Lyda</surname><given-names>B. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>May</surname><given-names>L. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Baltos</surname><given-names>J.-A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sexton</surname><given-names>P. M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kobilka</surname><given-names>B. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Christopoulos</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Shoichet</surname><given-names>B. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sunahara</surname><given-names>R. K.</given-names></name>
+</person-group><source>Proc. Natl. Acad. Sci. U. S. A.</source><year>2018</year><volume>115</volume><fpage>E2419</fpage><lpage>E2428</lpage><pub-id pub-id-type="doi">10.1073/pnas.1718037115</pub-id><pub-id pub-id-type="pmid">29453275</pub-id><pub-id pub-id-type="pmcid">PMC5877965</pub-id></element-citation></ref><ref id="cit30"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Barlow</surname><given-names>R. B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bremner</surname><given-names>J. B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Soh</surname><given-names>K. S.</given-names></name>
+</person-group><source>Br. J. Pharmacol.</source><year>1978</year><volume>62</volume><fpage>39</fpage><lpage>50</lpage><pub-id pub-id-type="doi">10.1111/j.1476-5381.1978.tb07004.x</pub-id><pub-id pub-id-type="pmid">304369</pub-id><pub-id pub-id-type="pmcid">PMC1667776</pub-id></element-citation></ref><ref id="cit31"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Jaakola</surname><given-names>V.-P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Griffith</surname><given-names>M. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hanson</surname><given-names>M. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Cherezov</surname><given-names>V.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Chien</surname><given-names>E. Y. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Lane</surname><given-names>J. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>IJzerman</surname><given-names>A. P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Stevens</surname><given-names>R. C.</given-names></name>
+</person-group><source>Science</source><year>2008</year><volume>322</volume><fpage>1211</fpage><lpage>1217</lpage><pub-id pub-id-type="doi">10.1126/science.1164772</pub-id><pub-id pub-id-type="pmid">18832607</pub-id><pub-id pub-id-type="pmcid">PMC2586971</pub-id></element-citation></ref><ref id="cit32"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Mantri</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>de Graaf</surname><given-names>O.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>van Veldhoven</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Göblyös</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>von Frijtag Drabbe Künzel</surname><given-names>J. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Mulder-Krieger</surname><given-names>T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Link</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>de Vries</surname><given-names>H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Beukers</surname><given-names>M. W.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Brussee</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>IJzerman</surname><given-names>A. P.</given-names></name>
+</person-group><source>J. Med. Chem.</source><year>2008</year><volume>51</volume><fpage>4449</fpage><lpage>4455</lpage><pub-id pub-id-type="doi">10.1021/jm701594y</pub-id><pub-id pub-id-type="pmid">18637670</pub-id></element-citation></ref><ref id="cit33"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Sun</surname><given-names>B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bachhawat</surname><given-names>P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Chu</surname><given-names>M. L.-H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Wood</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ceska</surname><given-names>T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sands</surname><given-names>Z. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Mercier</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Lebon</surname><given-names>F.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kobilka</surname><given-names>T. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kobilka</surname><given-names>B. K.</given-names></name>
+</person-group><source>Proc. Natl. Acad. Sci. U. S. A.</source><year>2017</year><volume>114</volume><fpage>2066</fpage><lpage>2071</lpage><pub-id pub-id-type="doi">10.1073/pnas.1621423114</pub-id><pub-id pub-id-type="pmid">28167788</pub-id><pub-id pub-id-type="pmcid">PMC5338372</pub-id></element-citation></ref><ref id="cit34"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Claff</surname><given-names>T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Schlegel</surname><given-names>J. G.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Voss</surname><given-names>J. H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vaaßen</surname><given-names>V. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Weiße</surname><given-names>R. H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Cheng</surname><given-names>R. K. Y.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Markovic-Mueller</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bucher</surname><given-names>D.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sträter</surname><given-names>N.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Müller</surname><given-names>C. E.</given-names></name>
+</person-group><source>Commun. Chem.</source><year>2023</year><volume>6</volume><fpage>106</fpage><pub-id pub-id-type="doi">10.1038/s42004-023-00894-6</pub-id><pub-id pub-id-type="pmid">37264098</pub-id><pub-id pub-id-type="pmcid">PMC10235125</pub-id></element-citation></ref><ref id="cit35"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Doré</surname><given-names>A. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Robertson</surname><given-names>N.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Errey</surname><given-names>J. C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ng</surname><given-names>I.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hollenstein</surname><given-names>K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Tehan</surname><given-names>B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hurrell</surname><given-names>E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bennett</surname><given-names>K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Congreve</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Magnani</surname><given-names>F.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Tate</surname><given-names>C. G.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Weir</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Marshall</surname><given-names>F. H.</given-names></name>
+</person-group><source>Structure</source><year>2011</year><volume>19</volume><fpage>1283</fpage><lpage>1293</lpage><pub-id pub-id-type="doi">10.1016/j.str.2011.06.014</pub-id><pub-id pub-id-type="pmid">21885291</pub-id><pub-id pub-id-type="pmcid">PMC3732996</pub-id></element-citation></ref><ref id="cit36"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Glukhova</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Thal</surname><given-names>D. M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Nguyen</surname><given-names>A. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vecchio</surname><given-names>E. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Jörg</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Scammells</surname><given-names>P. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>May</surname><given-names>L. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sexton</surname><given-names>P. M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Christopoulos</surname><given-names>A.</given-names></name>
+</person-group><source>Cell</source><year>2017</year><volume>168</volume><fpage>867</fpage><lpage>877</lpage><pub-id pub-id-type="doi">10.1016/j.cell.2017.01.042</pub-id><pub-id pub-id-type="pmid">28235198</pub-id></element-citation></ref><ref id="cit37"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Cheng</surname><given-names>R. K. Y.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Segala</surname><given-names>E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Robertson</surname><given-names>N.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Deflorian</surname><given-names>F.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Doré</surname><given-names>A. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Errey</surname><given-names>J. C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Fiez-Vandal</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Marshall</surname><given-names>F.
+H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Cooke</surname><given-names>R. M.</given-names></name>
+</person-group><source>Structure</source><year>2017</year><volume>25</volume><fpage>1275</fpage><lpage>1285</lpage><pub-id pub-id-type="doi">10.1016/j.str.2017.06.012</pub-id><pub-id pub-id-type="pmid">28712806</pub-id></element-citation></ref><ref id="cit38"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Matricon</surname><given-names>P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Tn. Nguyen</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vo</surname><given-names>D. D.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Baltos</surname><given-names>J.-A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Jaiteh</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Luttens</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kampen</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Christopoulos</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kihlberg</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>May</surname><given-names>L. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Carlsson</surname><given-names>J.</given-names></name>
+</person-group><source>Eur. J. Med. Chem.</source><year>2023</year><volume>257</volume><fpage>115419</fpage><pub-id pub-id-type="doi">10.1016/j.ejmech.2023.115419</pub-id><pub-id pub-id-type="pmid">37301076</pub-id></element-citation></ref><ref id="cit39"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Ijzerman</surname><given-names>A. P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>van Galen</surname><given-names>P. J. M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Jacobson</surname><given-names>K. A.</given-names></name>
+</person-group><source>Drug Des. Discovery</source><year>1992</year><volume>9</volume><fpage>49</fpage><lpage>67</lpage><pub-id pub-id-type="pmcid">PMC3440871</pub-id><pub-id pub-id-type="pmid">1457698</pub-id></element-citation></ref><ref id="cit40"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bolteau</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Duroux</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Laversin</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vreulz</surname><given-names>B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Shiriaeva</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Stauch</surname><given-names>B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Han</surname><given-names>G. W.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Cherezov</surname><given-names>V.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Renault</surname><given-names>N.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Barczyk</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ravez</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Coevoet</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Melnyk</surname><given-names>P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Liberelle</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Yous</surname><given-names>S.</given-names></name>
+</person-group><source>Eur. J. Med. Chem.</source><year>2022</year><volume>241</volume><fpage>114620</fpage><pub-id pub-id-type="doi">10.1016/j.ejmech.2022.114620</pub-id><pub-id pub-id-type="pmid">35933788</pub-id></element-citation></ref><ref id="cit41"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Lynch III</surname><given-names>J. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Van Vleet</surname><given-names>T. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Mittelstadt</surname><given-names>S. W.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Blomme</surname><given-names>E. A. G.</given-names></name>
+</person-group><source>J. Pharmacol. Toxicol. Methods</source><year>2017</year><volume>87</volume><fpage>108</fpage><lpage>126</lpage><pub-id pub-id-type="doi">10.1016/j.vascn.2017.02.020</pub-id><pub-id pub-id-type="pmid">28216264</pub-id></element-citation></ref><ref id="cit42"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Chen</surname><given-names>J.-F.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Eltzschig</surname><given-names>H. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Fredholm</surname><given-names>B. B.</given-names></name>
+</person-group><source>Nat. Rev. Drug Discovery</source><year>2013</year><volume>12</volume><fpage>265</fpage><lpage>286</lpage><pub-id pub-id-type="doi">10.1038/nrd3955</pub-id><pub-id pub-id-type="pmid">23535933</pub-id><pub-id pub-id-type="pmcid">PMC3930074</pub-id></element-citation></ref><ref id="cit43"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Fredholm</surname><given-names>B. B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>IJzerman</surname><given-names>A. P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Jacobson</surname><given-names>K. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Klotz</surname><given-names>K.-N.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Linden</surname><given-names>J.</given-names></name>
+</person-group><source>Pharmacol. Rev.</source><year>2001</year><volume>53</volume><fpage>527</fpage><lpage>552</lpage><pub-id pub-id-type="doi">10.1016/S0031-6997(24)01511-4</pub-id><pub-id pub-id-type="pmid">11734617</pub-id><pub-id pub-id-type="pmcid">PMC9389454</pub-id></element-citation></ref><ref id="cit44"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Eltzschig</surname><given-names>H. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sitkovsky</surname><given-names>M. V.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Robson</surname><given-names>S. C.</given-names></name>
+</person-group><source>N. Engl. J. Med.</source><year>2012</year><volume>367</volume><fpage>2322</fpage><lpage>2333</lpage><pub-id pub-id-type="doi">10.1056/NEJMra1205750</pub-id><pub-id pub-id-type="pmid">23234515</pub-id><pub-id pub-id-type="pmcid">PMC3675791</pub-id></element-citation></ref><ref id="cit45"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Khayat</surname><given-names>M. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Nayeem</surname><given-names>M. A.</given-names></name>
+</person-group><source>BioMed Res. Int.</source><year>2017</year><volume>2017</volume><fpage>1720920</fpage><pub-id pub-id-type="pmid">28884118</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1155/2017/1720920</pub-id><pub-id pub-id-type="pmcid">PMC5572598</pub-id></element-citation></ref><ref id="cit46"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Shen</surname><given-names>H.-Y.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Chen</surname><given-names>J.-F.</given-names></name>
+</person-group><source>Curr. Neuropharmacol.</source><year>2009</year><volume>7</volume><fpage>195</fpage><lpage>206</lpage><pub-id pub-id-type="doi">10.2174/157015909789152191</pub-id><pub-id pub-id-type="pmid">20190961</pub-id><pub-id pub-id-type="pmcid">PMC2769003</pub-id></element-citation></ref><ref id="cit47"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Jacobson</surname><given-names>K. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Gao</surname><given-names>Z.-G.</given-names></name>
+</person-group><source>Nat. Rev. Drug Discovery</source><year>2006</year><volume>5</volume><fpage>247</fpage><lpage>264</lpage><pub-id pub-id-type="doi">10.1038/nrd1983</pub-id><pub-id pub-id-type="pmid">16518376</pub-id><pub-id pub-id-type="pmcid">PMC3463109</pub-id></element-citation></ref><ref id="cit48"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Xu</surname><given-names>K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bastia</surname><given-names>E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Schwarzschild</surname><given-names>M.</given-names></name>
+</person-group><source>Pharmacol. Ther.</source><year>2005</year><volume>105</volume><fpage>267</fpage><lpage>310</lpage><pub-id pub-id-type="doi">10.1016/j.pharmthera.2004.10.007</pub-id><pub-id pub-id-type="pmid">15737407</pub-id></element-citation></ref><ref id="cit49"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>El Yacoubi</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ledent</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Parmentier</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bertorelli</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ongini</surname><given-names>E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Costentin</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vaugeois</surname><given-names>J. M.</given-names></name>
+</person-group><source>Br. J. Pharmacol.</source><year>2001</year><volume>134</volume><fpage>68</fpage><lpage>77</lpage><pub-id pub-id-type="doi">10.1038/sj.bjp.0704240</pub-id><pub-id pub-id-type="pmid">11522598</pub-id><pub-id pub-id-type="pmcid">PMC1572930</pub-id></element-citation></ref><ref id="cit50"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Visser</surname><given-names>U.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Abeyruwan</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vempati</surname><given-names>U.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Smith</surname><given-names>R. P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Lemmon</surname><given-names>V.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Schürer</surname><given-names>S. C.</given-names></name>
+</person-group><source>BMC Bioinf.</source><year>2011</year><volume>12</volume><fpage>257</fpage><pub-id pub-id-type="doi">10.1186/1471-2105-12-257</pub-id><pub-id pub-id-type="pmid">21702939</pub-id><pub-id pub-id-type="pmcid">PMC3149580</pub-id></element-citation></ref><ref id="cit51"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Serajuddin</surname><given-names>A. T. M.</given-names></name>
+</person-group><source>Adv. Drug Delivery Rev.</source><year>2007</year><volume>59</volume><fpage>603</fpage><lpage>616</lpage><pub-id pub-id-type="doi">10.1016/j.addr.2007.05.010</pub-id><pub-id pub-id-type="pmid">17619064</pub-id></element-citation></ref><ref id="cit52"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Wu</surname><given-names>K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Kwon</surname><given-names>S. H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Zhou</surname><given-names>X.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Fuller</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>X.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vadgama</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Wu</surname><given-names>Y.</given-names></name>
+</person-group><source>Int. J. Mol. Sci.</source><year>2024</year><volume>25</volume><fpage>13121</fpage><pub-id pub-id-type="doi">10.3390/ijms252313121</pub-id><pub-id pub-id-type="pmid">39684832</pub-id><pub-id pub-id-type="pmcid">PMC11642056</pub-id></element-citation></ref><ref id="cit53"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kumar</surname><given-names>V.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bharate</surname><given-names>S. B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Vishwakarma</surname><given-names>R. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bharate</surname><given-names>S. S.</given-names></name>
+</person-group><source>ACS Omega</source><year>2018</year><volume>3</volume><fpage>8365</fpage><lpage>8377</lpage><pub-id pub-id-type="doi">10.1021/acsomega.8b00801</pub-id><pub-id pub-id-type="pmid">30087943</pub-id><pub-id pub-id-type="pmcid">PMC6072253</pub-id></element-citation></ref><ref id="cit54"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Burlingham</surname><given-names>B. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Widlanski</surname><given-names>T. S.</given-names></name>
+</person-group><source>J. Chem. Educ.</source><year>2003</year><volume>80</volume><fpage>214</fpage><lpage>218</lpage><pub-id pub-id-type="doi">10.1021/ed080p214</pub-id></element-citation></ref><ref id="cit55"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Landrum</surname><given-names>G. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Riniker</surname><given-names>S.</given-names></name>
+</person-group><source>J. Chem. Inf. Model.</source><year>2024</year><volume>64</volume><fpage>1560</fpage><lpage>1567</lpage><pub-id pub-id-type="doi">10.1021/acs.jcim.4c00049</pub-id><pub-id pub-id-type="pmid">38394344</pub-id><pub-id pub-id-type="pmcid">PMC10934815</pub-id></element-citation></ref><ref id="cit56"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Kramer</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Dahl</surname><given-names>G.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Tyrchan</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ulander</surname><given-names>J.</given-names></name>
+</person-group><source>Drug Discovery Today</source><year>2016</year><volume>21</volume><fpage>1213</fpage><lpage>1221</lpage><pub-id pub-id-type="doi">10.1016/j.drudis.2016.03.015</pub-id><pub-id pub-id-type="pmid">27063506</pub-id></element-citation></ref><ref id="cit57"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Bento</surname><given-names>A. P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Gaulton</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hersey</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bellis</surname><given-names>L. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Chambers</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Davies</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Krüger</surname><given-names>F. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Light</surname><given-names>Y.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Mak</surname><given-names>L.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>McGlinchey</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Nowotka</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Papadatos</surname><given-names>G.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Santos</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Overington</surname><given-names>J. P.</given-names></name>
+</person-group><source>Nucleic Acids Res.</source><year>2014</year><volume>42</volume><fpage>D1083</fpage><lpage>D1090</lpage><pub-id pub-id-type="doi">10.1093/nar/gkt1031</pub-id><pub-id pub-id-type="pmid">24214965</pub-id><pub-id pub-id-type="pmcid">PMC3965067</pub-id></element-citation></ref><ref id="cit58"><mixed-citation publication-type="software">
+<source>RDKit: Open-source cheminformatics</source>, <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://rdkit.org">https://rdkit.org</uri></mixed-citation></ref><ref id="cit59"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Leach</surname><given-names>A. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Bradshaw</surname><given-names>J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Green</surname><given-names>D. V. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hann</surname><given-names>M. M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Delany</surname><given-names>J. J.</given-names></name>
+</person-group><source>J. Chem. Inf. Comput. Sci.</source><year>1999</year><volume>39</volume><fpage>1161</fpage><lpage>1172</lpage><pub-id pub-id-type="doi">10.1021/ci9904259</pub-id><pub-id pub-id-type="pmid">10614028</pub-id></element-citation></ref><ref id="cit60"><mixed-citation publication-type="other">Cambridge MedChem Consulting, <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.cambridgemedchemconsulting.com/resources/bioisoteres/ring_bioisosteres.html">https://www.cambridgemedchemconsulting.com/resources/bioisoteres/ring_bioisosteres.html</uri></mixed-citation></ref><ref id="cit61"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Stepan</surname><given-names>A. F.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Karki</surname><given-names>K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>McDonald</surname><given-names>W. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Dorff</surname><given-names>P. H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Dutra</surname><given-names>J. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>DiRico</surname><given-names>K. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Won</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Subramanyam</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Efremov</surname><given-names>I. V.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>O'Donnell</surname><given-names>C. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Nolan</surname><given-names>C. E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Becker</surname><given-names>S. L.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Pustilnik</surname><given-names>L. R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sneed</surname><given-names>B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Lu</surname><given-names>Y.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Robshaw</surname><given-names>A. E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Riddell</surname><given-names>D.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>O'Sullivan</surname><given-names>T. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Sibley</surname><given-names>E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Capetta</surname><given-names>S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Atchison</surname><given-names>K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Hallgren</surname><given-names>A. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Miller</surname><given-names>E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Wood</surname><given-names>A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Obach</surname><given-names>R. S.</given-names></name>
+</person-group><source>J. Med. Chem.</source><year>2011</year><volume>54</volume><fpage>7772</fpage><lpage>7783</lpage><pub-id pub-id-type="doi">10.1021/jm200893p</pub-id><pub-id pub-id-type="pmid">21995460</pub-id></element-citation></ref><ref id="cit62"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Friesner</surname><given-names>R. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Banks</surname><given-names>J. L.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Murphy</surname><given-names>R. B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Halgren</surname><given-names>T. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Klicic</surname><given-names>J. J.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Mainz</surname><given-names>D. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Repasky</surname><given-names>M. P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Knoll</surname><given-names>E. H.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Shelley</surname><given-names>M.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Perry</surname><given-names>J. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Shaw</surname><given-names>D. E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Francis</surname><given-names>P.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Shenkin</surname><given-names>P. S.</given-names></name>
+</person-group><source>J. Med. Chem.</source><year>2004</year><volume>47</volume><fpage>1739</fpage><lpage>1749</lpage><pub-id pub-id-type="doi">10.1021/jm0306430</pub-id><pub-id pub-id-type="pmid">15027865</pub-id></element-citation></ref><ref id="cit63"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Halgren</surname><given-names>T. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Murphy</surname><given-names>R. B.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Friesner</surname><given-names>R. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Beard</surname><given-names>H. S.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Frye</surname><given-names>L. L.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Pollard</surname><given-names>W. T.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Banks</surname><given-names>J. L.</given-names></name>
+</person-group><source>J. Med. Chem.</source><year>2004</year><volume>47</volume><fpage>1750</fpage><lpage>1759</lpage><pub-id pub-id-type="doi">10.1021/jm030644s</pub-id><pub-id pub-id-type="pmid">15027866</pub-id></element-citation></ref><ref id="cit64"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Broccatelli</surname><given-names>F.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Brown</surname><given-names>N.</given-names></name>
+</person-group><source>J. Chem. Inf. Model.</source><year>2014</year><volume>54</volume><fpage>1634</fpage><lpage>1641</lpage><pub-id pub-id-type="doi">10.1021/ci5001604</pub-id><pub-id pub-id-type="pmid">24877883</pub-id><pub-id pub-id-type="pmcid">PMC4068864</pub-id></element-citation></ref><ref id="cit65"><element-citation publication-type="journal"><person-group person-group-type="author">
+<name name-style="western"><surname>Lu</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Wu</surname><given-names>C.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ghoreishi</surname><given-names>D.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Chen</surname><given-names>W.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Wang</surname><given-names>L.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Damm</surname><given-names>W.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Ross</surname><given-names>G. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Dahlgren</surname><given-names>M. K.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Russell</surname><given-names>E.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Von Bargen</surname><given-names>C. D.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Abel</surname><given-names>R.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Friesner</surname><given-names>R. A.</given-names></name>
+</person-group><person-group person-group-type="author">
+<name name-style="western"><surname>Harder</surname><given-names>E. D.</given-names></name>
+</person-group><source>J. Chem. Theory Comput.</source><year>2021</year><volume>17</volume><fpage>4291</fpage><lpage>4300</lpage><pub-id pub-id-type="doi">10.1021/acs.jctc.1c00302</pub-id><pub-id pub-id-type="pmid">34096718</pub-id></element-citation></ref></ref-list></back></article></pmc-articleset>

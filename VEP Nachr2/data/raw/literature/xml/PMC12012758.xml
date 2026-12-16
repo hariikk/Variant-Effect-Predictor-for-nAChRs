@@ -1,0 +1,1003 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" xmlns:ns2="http://www.w3.org/1998/Math/MathML" id="syb270012" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">IET Syst Biol</journal-id><journal-id journal-id-type="iso-abbrev">IET Syst Biol</journal-id><journal-id journal-id-type="pmc-domain-id">4125</journal-id><journal-id journal-id-type="pmc-domain">ietsysbiol</journal-id><journal-id journal-id-type="nlm-id">101301198</journal-id><journal-id journal-id-type="publisher-id">SYB2</journal-id><journal-title-group><journal-title>IET Systems Biology</journal-title></journal-title-group><issn pub-type="ppub">1751-8849</issn><issn pub-type="epub">1751-8857</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12012758</article-id><article-id pub-id-type="pmcid-ver">PMC12012758.1</article-id><article-id pub-id-type="pmcaid">12012758</article-id><article-id pub-id-type="pmcaiid">12012758</article-id><article-id pub-id-type="pmid">40260909</article-id><article-id pub-id-type="doi">10.1049/syb2.70012</article-id><article-id pub-id-type="publisher-id">SYB270012</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Research</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Research</subject></subj-group></article-categories><title-group><article-title>Identification of Eight Histone Methylation Modification Regulators Associated With Breast Cancer Prognosis</article-title></title-group><contrib-group><contrib id="syb270012-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Cao</surname><given-names initials="YN">Yan‐Ni</given-names></name><xref rid="syb270012-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>cyn@aust.edu.cn</email></address></contrib><contrib id="syb270012-cr-0002" contrib-type="author"><name name-style="western"><surname>Li</surname><given-names initials="XH">Xiao‐Hui</given-names></name><xref rid="syb270012-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="syb270012-cr-0003" contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="XJ">Xing‐Jie</given-names></name><xref rid="syb270012-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="syb270012-cr-0004" contrib-type="author"><name name-style="western"><surname>Xu</surname><given-names initials="KC">Kang‐Cheng</given-names></name><xref rid="syb270012-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="syb270012-cr-0005" contrib-type="author"><name name-style="western"><surname>Zhang</surname><given-names initials="JY">Jun‐Yuan</given-names></name><xref rid="syb270012-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="syb270012-cr-0006" contrib-type="author" corresp="yes"><name name-style="western"><surname>Lin</surname><given-names initials="H">Hao</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6265-2862</contrib-id><xref rid="syb270012-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>hlin@uestc.edu.cn</email></address></contrib><contrib id="syb270012-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Liu</surname><given-names initials="YX">Yu‐Xian</given-names></name><xref rid="syb270012-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>yxl@aust.edu.cn</email></address></contrib></contrib-group><aff id="syb270012-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">School of Artificial Intelligence</named-content>
+<institution>Anhui University of Science and Technology</institution>
+<city>Huainan</city>
+<country country="CN">China</country>
+</aff><aff id="syb270012-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">School of Life Sciences and Technology</named-content>
+<named-content content-type="organisation-division">Center for Informational Biology</named-content>
+<institution>University of Electronic Science and Technology of China</institution>
+<city>Chengdu</city>
+<country country="CN">China</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence:</bold> Yan‐Ni Cao<break />
+(<email>cyn@aust.edu.cn</email>) and<break />
+Hao Lin<break />
+(<email>hlin@uestc.edu.cn</email>) and<break />
+Yu‐Xian Liu<break />
+(<email>yxl@aust.edu.cn</email>)<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>22</day><month>4</month><year>2025</year></pub-date><pub-date pub-type="collection"><season>Jan-Dec</season><year>2025</year></pub-date><volume>19</volume><issue seq="20">1</issue><issue-id pub-id-type="pmc-issue-id">480629</issue-id><issue-id pub-id-type="doi">10.1049/syb2.v19.1</issue-id><elocation-id>e70012</elocation-id><history><date date-type="rev-recd"><day>10</day><month>2</month><year>2025</year></date><date date-type="received"><day>19</day><month>12</month><year>2024</year></date><date date-type="accepted"><day>23</day><month>2</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>22</day><month>04</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>22</day><month>04</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-04-24 08:25:28.380"><day>24</day><month>04</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">IET Systems Biology</italic> published by John Wiley &amp; Sons Ltd on behalf of The Institution of Engineering and Technology.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="SYB2-19-e70012.pdf" /><self-uri content-type="pdf" ns1:href="file:SYB2-19-e70012.pdf" /><abstract><title>ABSTRACT</title><p>Histone methylation is an important epigenetic modification process coordinated by histone methyltransferases, histone demethylases and histone methylation reader proteins and plays a key role in the occurrence and development of cancer. This study constructed a risk scoring model around histone methylation modification regulators and conducted a multidimensional comprehensive analysis to reveal its potential role in breast cancer prognosis and drug sensitivity. First, 144 histone methylation modification regulators (HMMRs) were subjected to differential analysis and univariate Cox regression analysis, and nine differentially expressed HMMRs associated with survival were screened out. Next, a risk scoring model consisting of eight HMMRs was constructed using the LASSO regression algorithm, exhibiting independent predictive values in training and validation cohorts. Then, immune analysis shows that patients in the high‐risk group divided by the risk scoring model has weakened the immune response. In addition, through functional analysis of differentially expressed genes (DEGs) between high‐risk and low‐risk groups, we confirmed that the DEGs mainly affected the nucleoplasm and tumour microenvironment. Finally, drug sensitivity analysis demonstrated that our model could be useful for drug screening and identify potential drugs for treating BRCA patients. In conclusion, these eight HMMRs may be key factors in the prognosis and drug sensitivity of BRCA patients.</p></abstract><abstract abstract-type="graphical"><p>This study developed a risk scoring model based on histone methylation modification regulators (HMMRs) to assess their role in breast cancer (BRCA) prognosis and drug sensitivity. The model, constructed using LASSO regression, identified eight key HMMRs associated with survival, which showed independent predictive values. Immune and functional analyses revealed altered immune responses and tumour microenvironment impacts in high‐risk patients, whereas drug sensitivity analysis highlighted potential therapeutic options for BRCA treatment.<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="SYB2-19-e70012-g002.jpg" /></boxed-text>
+</p></abstract><kwd-group><kwd id="syb270012-kwd-0001">cancer</kwd><kwd id="syb270012-kwd-0002">data analysis</kwd><kwd id="syb270012-kwd-0003">drugs</kwd><kwd id="syb270012-kwd-0004">statistical analysis</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Natural Science Research Project of Anhui Educational Committee</funding-source><award-id>2023AH051200</award-id><award-id>2023AH051201</award-id></award-group><award-group id="funding-0002"><funding-source>Scientific Research Foundation for High‐level Talents of Anhui University of Science and Technology</funding-source><award-id>2022yjrc41</award-id><award-id>2022yjrc65</award-id></award-group></funding-group><counts><fig-count count="7" /><table-count count="1" /><page-count count="13" /><word-count count="7622" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>January/December 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.5 mode:remove_FC converted:22.04.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group><fn id="syb270012-note-0001"><p>
+<bold>Handling Editor:</bold> Yuanyuan Zhang</p></fn><fn id="syb270012-note-0002"><p>
+<bold>Funding:</bold> This work was supported by the Natural Science Research Project of Anhui Educational Committee (Grant Nos. 2023AH051200, 2023AH051201) and the Scientific Research Foundation for High‐level Talents of Anhui University of Science and Technology (Grant Nos. 2022yjrc41, 2022yjrc65).</p></fn></fn-group></notes></front><body id="syb270012-body-0001"><def-list list-content="abbreviations" id="syb270012-dl-0001"><title>Abbreviations</title><def-item><term>BRCA</term><def><p>breast cancer</p></def></def-item><def-item><term>
+<italic toggle="yes">CI</italic>
+</term><def><p>confidence intervals</p></def></def-item><def-item><term>DEGs</term><def><p>differentially expressed genes</p></def></def-item><def-item><term>DEHs</term><def><p>differentially expressed HMMRs</p></def></def-item><def-item><term>GO</term><def><p>gene ontology</p></def></def-item><def-item><term>HDMs</term><def><p>histone demethylases</p></def></def-item><def-item><term>HMMRs</term><def><p>histone methylation modification regulators</p></def></def-item><def-item><term>HMRPs</term><def><p>histone methylation reader proteins</p></def></def-item><def-item><term>HMTs</term><def><p>histone methyltransferases</p></def></def-item><def-item><term>
+<italic toggle="yes">HR</italic>
+</term><def><p>hazard ratios</p></def></def-item><def-item><term>IC50</term><def><p>half maximal inhibitory concentration</p></def></def-item><def-item><term>KEGG</term><def><p>kyoto encyclopaedia of genes and genomes</p></def></def-item><def-item><term>ROC</term><def><p>receiver operating characteristic</p></def></def-item><def-item><term>RS</term><def><p>risk scoring</p></def></def-item><def-item><term>S_DEHs</term><def><p>differentially expressed HMMRs associated with survival</p></def></def-item><def-item><term>SRGs</term><def><p>survival‐related genes</p></def></def-item><def-item><term>TNBC</term><def><p>triple‐negative breast cancer</p></def></def-item></def-list><sec id="syb270012-sec-0010"><label>1</label><title>Introduction</title><p>Breast cancer (BRCA) is one of the major threats to women's health worldwide. Its incidence has continued to increase in recent decades and has become the leading cause of cancer death among women [<xref rid="syb270012-bib-0001" ref-type="bibr">1</xref>, <xref rid="syb270012-bib-0002" ref-type="bibr">2</xref>]. According to cancer statistics in 2024, there are approximately 313,000 new cases of BRCA, accounting for 32% of new cases, and 42,000 deaths, ranking second among the causes of cancer death [<xref rid="syb270012-bib-0003" ref-type="bibr">3</xref>]. Although advances in early screening and treatment technologies have improved the survival rate of BRCA patients, the prognosis for patients with advanced or recurrent disease remains bleak. In recent years, the development of precision medicine has provided a new perspective for the treatment of BRCA, and new targeted treatments have significantly improved the survival rate of BRCA patients [<xref rid="syb270012-bib-0004" ref-type="bibr">4</xref>]. At the same time, research on the molecular mechanisms of BRCA development and treatment response has also revealed new molecular targets and treatment methods for BRCA [<xref rid="syb270012-bib-0005" ref-type="bibr">5</xref>]. Therefore, it is extremely important to deeply explore the molecular mechanism of BRCA occurrence and development.</p><p>Epigenetic modifications can precisely regulate gene expression without changing the DNA sequence, thereby coordinating the progression and metastasis of tumours [<xref rid="syb270012-bib-0006" ref-type="bibr">6</xref>, <xref rid="syb270012-bib-0007" ref-type="bibr">7</xref>, <xref rid="syb270012-bib-0008" ref-type="bibr">8</xref>, <xref rid="syb270012-bib-0009" ref-type="bibr">9</xref>, <xref rid="syb270012-bib-0010" ref-type="bibr">10</xref>]. In recent years, epigenetic modifications have been widely used in the diagnosis, prognosis and treatment of tumours [<xref rid="syb270012-bib-0011" ref-type="bibr">11</xref>, <xref rid="syb270012-bib-0012" ref-type="bibr">12</xref>, <xref rid="syb270012-bib-0013" ref-type="bibr">13</xref>, <xref rid="syb270012-bib-0014" ref-type="bibr">14</xref>, <xref rid="syb270012-bib-0015" ref-type="bibr">15</xref>, <xref rid="syb270012-bib-0016" ref-type="bibr">16</xref>, <xref rid="syb270012-bib-0017" ref-type="bibr">17</xref>]. Histone methylation is an important epigenetic modification and is essentially a reversible enzymatic reaction that mainly occurs at the lysine and arginine residues on the N‐terminal tails of histones H3 and H4 [<xref rid="syb270012-bib-0018" ref-type="bibr">18</xref>, <xref rid="syb270012-bib-0019" ref-type="bibr">19</xref>]. Histone methylation modification regulators (HMMRs) include histone methyltransferases (HMTs), histone demethylases (HDMs) and histone methylation reader proteins (HMRPs) [<xref rid="syb270012-bib-0020" ref-type="bibr">20</xref>]. When HMTs are abnormal or their activity is impaired, they will lead to abnormal histone methylation of cancer‐related genes, thereby promoting the occurrence and development of tumours [<xref rid="syb270012-bib-0021" ref-type="bibr">21</xref>]. Recent studies have shown that the discovery of HMTs‐targeted inhibitors and degraders has made great progress in the field of cancer treatment [<xref rid="syb270012-bib-0022" ref-type="bibr">22</xref>, <xref rid="syb270012-bib-0023" ref-type="bibr">23</xref>]. Therefore, HMTs have good prospects as potential targets for cancer treatment. In addition, many studies have shown that HDMs play a key role in epigenetic regulation, especially in regulating gene expression in cancer, and there is a close relationship between HDMs dysregulation and tumour progression [<xref rid="syb270012-bib-0024" ref-type="bibr">24</xref>, <xref rid="syb270012-bib-0025" ref-type="bibr">25</xref>]. The diversity and complexity of histone methylation are mainly determined by the methylation status of different histone residues and the dynamic balance between HMTs and HDMs [<xref rid="syb270012-bib-0026" ref-type="bibr">26</xref>]. HMRPs have multiple functional domains that can specifically identify methylation status and play a key role in biological processes such as gene expression regulation and chromatin structure remodelling [<xref rid="syb270012-bib-0027" ref-type="bibr">27</xref>]. The abnormal activity of HMRPs is closely related to the occurrence of cancer [<xref rid="syb270012-bib-0028" ref-type="bibr">28</xref>]. As the role of histone methylation in the occurrence and development of cancer has been gradually revealed, inhibitors of HMTs and HDMs show good effects in anticancer treatment, and the interaction between HMTs and HDMs provides the possibility for the development of new cancer treatment strategies [<xref rid="syb270012-bib-0029" ref-type="bibr">29</xref>, <xref rid="syb270012-bib-0030" ref-type="bibr">30</xref>]. Previous studies have shown that DOT1L inhibitors can target triple‐negative breast cancer (TNBC) stem cells, which has important implications for the treatment of TNBC [<xref rid="syb270012-bib-0031" ref-type="bibr">31</xref>]. KDM4 inhibitors are effective candidate anticancer drugs for various malignant tumours and can control the occurrence and development of BRCA [<xref rid="syb270012-bib-0032" ref-type="bibr">32</xref>]. In addition, many HMTs and HDMs inhibitors have been developed as targeted drugs for the treatment of BRCA and have been tested in clinical trials [<xref rid="syb270012-bib-0033" ref-type="bibr">33</xref>]. The above studies show that most of the current research focuses on the important role of HMTs and HDMs in the occurrence and development of cancer, whereas the research on HMRPs is relatively limited. Therefore, a comprehensive exploration of the regulatory mechanism of HMMRs can provide new directions and therapeutic targets for the treatment of BRCA [<xref rid="syb270012-bib-0034" ref-type="bibr">34</xref>, <xref rid="syb270012-bib-0035" ref-type="bibr">35</xref>].</p><p>In this study we first revealed the expression pattern of HMMRs in BRCA and explored the impact of HMMRs on patient prognosis by constructing the risk scoring model. Subsequently, to explore the high‐risk and low‐risk groups divided by the risk scoring model, we conducted comprehensive immune analysis, functional analysis and drug sensitivity analysis on BRCA samples and found that the immune response ability of patients in the high‐risk group is weakened, and the differentially expressed genes (DEGs) between the high‐risk and low‐risk groups are related to the tumour microenvironment. In addition, patients in the high‐risk group are more sensitive to some commonly used chemotherapy drugs and have better treatment effects. Furthermore, we also screened out potential drugs that may treat BRCA, providing a theoretical basis for the development of more precise targeted treatment strategies.</p></sec><sec id="syb270012-sec-0020"><label>2</label><title>Materials &amp; Methods</title><sec id="syb270012-sec-0030"><label>2.1</label><title>Data Collection and Preprocessing</title><p>First, we obtained transcriptome sequencing data and clinical information data of 1231 breast samples from the TCGA database (<ext-link ns1:href="https://portal.gdc.cancer.gov/" ext-link-type="uri">https://portal.gdc.cancer.gov/</ext-link>). Subsequently, we retained the data of BRCA samples with the sample name suffix ‘01A’ and normal breast samples with the suffix ‘11A’. Both types of samples are frozen tissues and account for the largest proportion of all samples. Finally, transcriptome sequencing data of 99 normal tissues and 1081 cancer tissues were obtained, and the ‘quantile’ function was used to normalise the expression data of the gene. For the clinical information data of BRCA samples, we deleted samples with the overall survival time greater than 15 years and less than 0 years, as well as samples with stages of unknown and stage X, and finally obtained 1045 BRCA patient samples with complete clinical information for subsequent analysis.</p><p>Second, we downloaded the <ext-link ext-link-type="pmc:entrez-geo" ns1:href="GSE20685">GSE20685</ext-link> dataset from the GEO database (<ext-link ns1:href="https://www.ncbi.nlm.nih.gov/geo/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/geo/</ext-link>), which contains transcriptome sequencing data and clinical information data of 327 BRCA patients. For repeated genes in transcriptome sequencing data, we selected the gene with the highest expression as the expression data of the gene, and the “quantile” function was used to normalise it.</p><p>Finally, we obtained histone methylation modification regulators (HMMRs) from the WERAM 1.0 database (<ext-link ns1:href="http://weram.biocuckoo.org/" ext-link-type="uri">http://weram.biocuckoo.org/</ext-link>) and removed the repeated genes, retaining 144 genes for subsequent analysis.</p></sec><sec id="syb270012-sec-0040"><label>2.2</label><title>Identification of Differentially Expressed HMMRs Associated With Survival</title><p>First, we used the limma package (version 3.58.1) to identify differentially expressed HMMRs (DEHs) between normal and cancer tissues, with a threshold of <ns2:math id="jats-math-1" display="inline"><ns2:mrow><ns2:mrow><ns2:mrow><ns2:mo>|</ns2:mo><ns2:mrow><ns2:msub><ns2:mi>log</ns2:mi><ns2:mn>2</ns2:mn></ns2:msub><ns2:mspace width="0.25em" /><ns2:mi>F</ns2:mi><ns2:mi>C</ns2:mi></ns2:mrow><ns2:mo>|</ns2:mo></ns2:mrow><ns2:mo>&gt;</ns2:mo><ns2:mn>1</ns2:mn></ns2:mrow></ns2:mrow></ns2:math> and adjusted <italic toggle="yes">p</italic> value <ns2:math id="jats-math-2" display="inline"><ns2:mrow><ns2:mrow><ns2:mrow><ns2:mo>(</ns2:mo><ns2:mrow><ns2:mi>a</ns2:mi><ns2:mi>d</ns2:mi><ns2:mi>j</ns2:mi><ns2:mo>.</ns2:mo><ns2:mi>P</ns2:mi></ns2:mrow><ns2:mo>)</ns2:mo></ns2:mrow><ns2:mo>&lt;</ns2:mo><ns2:mn>0.01</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>. Then, the prognostic value of HMMRs was evaluated by combining the survival information data of BRCA patients in the TCGA database. Through univariate Cox regression analysis, we identified survival‐related genes (SRGs) with the threshold of <ns2:math id="jats-math-3" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.05</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>. Finally, we obtained the differentially expressed HMMRs associated with survival (S_DEHs) by taking the intersection of DEHs and SRGs and performed Spearman correlation analysis on these S_DEHs.</p></sec><sec id="syb270012-sec-0050"><label>2.3</label><title>Construction and Validation of Risk Scoring Model</title><p>To establish a risk scoring model related to HMMRs, we used transcriptome data and clinical samples of BRCA from the TCGA database as training cohorts and <ext-link ext-link-type="pmc:entrez-geo" ns1:href="GSE20685">GSE20685</ext-link> samples from the GEO database as external validation cohorts. The LASSO regression algorithm was used for feature screening according to the minimum criterion (glmnet package, version 4.1.8), and eight genes were obtained as key risk features for predicting patient prognosis. Finally, the risk scoring (<italic toggle="yes">RS</italic>) model constructed by these eight HMMRs was obtained, as shown in the following formula.
+<disp-formula id="syb270012-disp-0001">
+<label>(1)</label>
+<ns2:math id="jats-math-4" display="block"><ns2:mrow><ns2:mrow><ns2:mtext>RS</ns2:mtext><ns2:mo>=</ns2:mo><ns2:msub><ns2:mo>∑</ns2:mo><ns2:mi>i</ns2:mi></ns2:msub><ns2:mtext>Coe</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">f</ns2:mi><ns2:mi>i</ns2:mi></ns2:msub><ns2:mo>×</ns2:mo><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mi>i</ns2:mi></ns2:msub></ns2:mrow></ns2:mrow></ns2:math>
+</disp-formula>where <italic toggle="yes">i</italic> represents the <italic toggle="yes">ith</italic> gene, <ns2:math id="jats-math-5" display="inline"><ns2:mrow><ns2:mrow><ns2:mtext>Coe</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">f</ns2:mi><ns2:mi>i</ns2:mi></ns2:msub></ns2:mrow></ns2:mrow></ns2:math> is the LASSO regression coefficient of the <italic toggle="yes">ith</italic> gene and <ns2:math id="jats-math-6" display="inline"><ns2:mrow><ns2:mrow><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mi>i</ns2:mi></ns2:msub></ns2:mrow></ns2:mrow></ns2:math> is the expression level of the <italic toggle="yes">ith</italic> gene.</p><p>We used the above model to calculate the risk score of each sample and divided the patients into high‐risk and low‐risk groups according to the median risk score. Subsequently, the survival status of the two risk groups was compared by Kaplan–Meier survival analysis. In addition, we evaluated the prognostic performance of the risk scoring model using the receiver operating characteristic (ROC) curves over time [<xref rid="syb270012-bib-0036" ref-type="bibr">36</xref>, <xref rid="syb270012-bib-0037" ref-type="bibr">37</xref>]. Finally, we analysed clinical characteristics and risk scores using univariate Cox and multivariate Cox regressions to verify independent factors associated with prognosis.</p></sec><sec id="syb270012-sec-0060"><label>2.4</label><title>Comparison of Immune Status</title><p>To evaluate the differences in immune status between high‐risk and low‐risk groups of BRCA patients, we downloaded 28 immune cells from the TISIDB database (<ext-link ns1:href="http://cis.hku.hk/TISIDB/" ext-link-type="uri">http://cis.hku.hk/TISIDB/</ext-link>) and obtained 13 immune‐related signalling pathways from related studies [<xref rid="syb270012-bib-0038" ref-type="bibr">38</xref>]. Then, we used single‐sample gene set enrichment analysis (ssGSEA) (GSVA package, version 1.50.1) to calculate the enrichment scores of immune cells and then evaluate the activities of immune‐related signalling pathways between high‐risk and low‐risk groups [<xref rid="syb270012-bib-0039" ref-type="bibr">39</xref>].</p></sec><sec id="syb270012-sec-0070"><label>2.5</label><title>Functional Enrichment Analysis of DEGs</title><p>We used the limma package to identify DEGs between high‐risk and low‐risk groups, with a threshold of <ns2:math id="jats-math-7" display="inline"><ns2:mrow><ns2:mrow><ns2:msub><ns2:mi>log</ns2:mi><ns2:mn>2</ns2:mn></ns2:msub><ns2:mtext>FC</ns2:mtext><ns2:mo>&gt;</ns2:mo><ns2:mn>1</ns2:mn></ns2:mrow></ns2:mrow></ns2:math> and <ns2:math id="jats-math-8" display="inline"><ns2:mrow><ns2:mrow><ns2:mtext>adj</ns2:mtext><ns2:mo>.</ns2:mo><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.05</ns2:mn></ns2:mrow></ns2:mrow></ns2:math> as upregulated genes and <ns2:math id="jats-math-9" display="inline"><ns2:mrow><ns2:mrow><ns2:msub><ns2:mi>log</ns2:mi><ns2:mn>2</ns2:mn></ns2:msub><ns2:mtext>FC</ns2:mtext><ns2:mo>&lt;</ns2:mo><ns2:mo>−</ns2:mo><ns2:mn>1</ns2:mn></ns2:mrow></ns2:mrow></ns2:math> and <ns2:math id="jats-math-10" display="inline"><ns2:mrow><ns2:mrow><ns2:mtext>adj</ns2:mtext><ns2:mo>.</ns2:mo><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.05</ns2:mn></ns2:mrow></ns2:mrow></ns2:math> as downregulated genes. Subsequently, we performed GO and KEGG enrichment analysis (clusterProfiler package, version 4.10.0) on the upregulated and downregulated genes, respectively, to understand the biological functions of these DEGs [<xref rid="syb270012-bib-0040" ref-type="bibr">40</xref>].</p></sec><sec id="syb270012-sec-0080"><label>2.6</label><title>Drug Sensitivity Analysis and cMap Analysis</title><p>We used the pRRophetic package (version 0.5) for drug sensitivity analysis, which combines genomics of drug sensitivity in cancer (GDSC) data with known gene expression profiles to predict the half maximal inhibitory concentration (IC50) of drugs by constructing a linear regression model. Then, we used the cMap online connectivity tool to screen effective therapeutic drugs based on specific upregulated and downregulated genes in the high‐risk and low‐risk groups.</p></sec></sec><sec id="syb270012-sec-0090"><label>3</label><title>Results</title><sec id="syb270012-sec-0100"><label>3.1</label><title>Identification and Prognostic Analysis of Nine HMMRs</title><p>To explore the effects of HMMRs on the survival prognosis of BRCA patients, first, we identified a total of 68 differentially expressed HMMRs (DEHs) by differential expression analysis of 144 HMMRs genes between normal breast samples (<italic toggle="yes">n</italic> = 99) and BRCA samples (<italic toggle="yes">n</italic> = 1081) in the TCGA database. Among them, there are 25 genes with downregulated expression and 43 genes with upregulated expression (Figure <xref rid="syb270012-fig-0001" ref-type="fig">1A</xref>). The expression values of these 68 DEHs are significantly different between normal samples and cancer samples (Figure <xref rid="syb270012-fig-0001" ref-type="fig">1B</xref>). Second, we integrated the survival information data of BRCA samples and the gene expression level data of 144 HMMRs and used univariate Cox regression to analyse the effect of the expression of these 144 HMMRs on survival and finally obtained 22 survival‐related genes (SRGs) of BRCA. Among them, nine genes (<italic toggle="yes">CBX7</italic>, <italic toggle="yes">MECOM</italic>, <italic toggle="yes">CHD2</italic>, <italic toggle="yes">KDM4B</italic>, <italic toggle="yes">WDR5</italic>, <italic toggle="yes">CBX2</italic>, <italic toggle="yes">NCAPD3</italic>, <italic toggle="yes">PHF20L1</italic> and <italic toggle="yes">PHF20</italic>) were also identified as DEHs (<italic toggle="yes">CBX7</italic>, <italic toggle="yes">MECOM</italic> and <italic toggle="yes">CHD2</italic> are downregulated genes, and the remaining six genes are upregulated genes) (Figure <xref rid="syb270012-fig-0001" ref-type="fig">1C</xref>). In order to evaluate the effect of these genes on patient survival, we divided all samples into high and low expression groups according to gene expression values and performed survival analysis separately (Supporting Information Figure <xref rid="syb270012-sup-0001" ref-type="supplementary-material">S1</xref>). The results show that the survival rate of <italic toggle="yes">CBX7</italic>, <italic toggle="yes">CHD2</italic> and <italic toggle="yes">KDM4B</italic> in the low expression group is significantly (<ns2:math id="jats-math-11" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.01</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>) lower than that in the high expression group. Univariate Cox regression analysis was performed on these nine genes, and the hazard ratios (<italic toggle="yes">HR</italic>) and 95% confidence intervals (95% <italic toggle="yes">CI</italic>) of the nine characteristic genes were obtained. The results confirm that <italic toggle="yes">CBX7</italic> (<italic toggle="yes">HR</italic>: 0.915, 95% <italic toggle="yes">CI</italic>: 0.845–0.990), <italic toggle="yes">CHD2</italic> (<italic toggle="yes">HR</italic>: 0.885, 95% <italic toggle="yes">CI</italic>: 0.803–0.975) and <italic toggle="yes">KDM4B</italic> (<italic toggle="yes">HR</italic>: 0.974, 95% <italic toggle="yes">CI</italic>: 0.950–0.999) are protective factors, and the remaining genes are risk factors (Figure <xref rid="syb270012-fig-0001" ref-type="fig">1D</xref>). To further illustrate the correlation between these genes, we calculated the Spearman correlation coefficient between gene expression levels and constructed a co‐expression network of nine HMMRs. The results show that the three protective factors, <italic toggle="yes">CBX7</italic>, <italic toggle="yes">CHD2</italic> and <italic toggle="yes">KDM4B</italic>, are positively correlated with each other, and they are strongly negatively correlated with <italic toggle="yes">CBX2</italic> (risk factor) (−0.525, −0.278 and −0.489, respectively). In addition, most protective factors are negatively correlated with risk factors (Figure <xref rid="syb270012-fig-0001" ref-type="fig">1E</xref>). The above results suggest that these genes have potential values in affecting the survival prognosis of BRCA patients and provide possible molecular targets for the prognosis assessment and treatment of BRCA patients.</p><fig position="float" fig-type="FIGURE" id="syb270012-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Screening of HMMRs and their impact on survival prognosis. (A) Differential expression of HMMRs between normal and cancer tissues. (B) Expression levels of 68 HMMRs in normal and cancer tissues (the order of genes from top to bottom is from downregulated genes to upregulated genes). (C) Genes shared between DEHs and SRGs. (D) Forest plot of nine genes. (E) Spearman correlation analysis of nine genes (red is positive correlation and blue is negative correlation). DEHs: differentially expressed HMMRs, HMMRs: histone methylation modification regulators, SRGs: survival‐related genes.</p></caption><graphic position="anchor" id="jats-graphic-3" orientation="portrait" ns1:href="SYB2-19-e70012-g001.jpg" /></fig></sec><sec id="syb270012-sec-0110"><label>3.2</label><title>Construction and Validation of Risk Scoring Model</title><p>To further evaluate the prognostic significance of the nine HMMRs, we used LASSO regression to screen the features of the nine HMMRs and constructed a risk scoring model based on eight HMMRs according to the minimum <italic toggle="yes">λ</italic> value (Figure <xref rid="syb270012-fig-0002" ref-type="fig">2A</xref>, <ns2:math id="jats-math-12" display="inline"><ns2:mrow><ns2:mrow><ns2:msub><ns2:mi>λ</ns2:mi><ns2:mi>min</ns2:mi></ns2:msub><ns2:mo>=</ns2:mo><ns2:mn>0.0031</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>) and the coefficient of each gene (Figure <xref rid="syb270012-fig-0002" ref-type="fig">2B</xref>) as follows:
+<disp-formula id="syb270012-disp-0002">
+<ns2:math id="jats-math-13" display="block"><ns2:mrow><ns2:mrow><ns2:mtable columnalign="left"><ns2:mtr><ns2:mtd><ns2:mrow><ns2:mtext>RS</ns2:mtext><ns2:mo>=</ns2:mo><ns2:mn>0.208</ns2:mn><ns2:mo>×</ns2:mo><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mrow><ns2:mi>M</ns2:mi><ns2:mi>E</ns2:mi><ns2:mi>C</ns2:mi><ns2:mi>O</ns2:mi><ns2:mi>M</ns2:mi></ns2:mrow></ns2:msub><ns2:mo>−</ns2:mo><ns2:mn>0.487</ns2:mn><ns2:mo>×</ns2:mo><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mrow><ns2:mi>C</ns2:mi><ns2:mi>H</ns2:mi><ns2:mi>D</ns2:mi><ns2:mn>2</ns2:mn></ns2:mrow></ns2:msub><ns2:mo>−</ns2:mo><ns2:mn>0.234</ns2:mn><ns2:mo>×</ns2:mo><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mrow><ns2:mi>K</ns2:mi><ns2:mi>D</ns2:mi><ns2:mi>M</ns2:mi><ns2:mn>4</ns2:mn><ns2:mi>B</ns2:mi></ns2:mrow></ns2:msub><ns2:mo>+</ns2:mo><ns2:mn>0.292</ns2:mn><ns2:mo>×</ns2:mo><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mrow><ns2:mi>W</ns2:mi><ns2:mi>D</ns2:mi><ns2:mi>R</ns2:mi><ns2:mn>5</ns2:mn></ns2:mrow></ns2:msub></ns2:mrow></ns2:mtd></ns2:mtr><ns2:mtr><ns2:mtd><ns2:mrow><ns2:mo>+</ns2:mo><ns2:mn>0.008</ns2:mn><ns2:mo>×</ns2:mo><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mrow><ns2:mi>C</ns2:mi><ns2:mi>B</ns2:mi><ns2:mi>X</ns2:mi><ns2:mn>2</ns2:mn></ns2:mrow></ns2:msub><ns2:mo>+</ns2:mo><ns2:mn>0.447</ns2:mn><ns2:mo>×</ns2:mo><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mrow><ns2:mi>N</ns2:mi><ns2:mi>C</ns2:mi><ns2:mi>A</ns2:mi><ns2:mi>P</ns2:mi><ns2:mi>D</ns2:mi><ns2:mn>3</ns2:mn></ns2:mrow></ns2:msub><ns2:mo>+</ns2:mo><ns2:mn>0.206</ns2:mn><ns2:mo>×</ns2:mo><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mi>H</ns2:mi><ns2:mi>F</ns2:mi><ns2:mn>20</ns2:mn><ns2:mi>L</ns2:mi><ns2:mn>1</ns2:mn></ns2:mrow></ns2:msub><ns2:mo>+</ns2:mo><ns2:mn>0.557</ns2:mn><ns2:mo>×</ns2:mo><ns2:mtext>Ex</ns2:mtext><ns2:msub><ns2:mi mathvariant="normal">p</ns2:mi><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mi>H</ns2:mi><ns2:mi>F</ns2:mi><ns2:mn>20</ns2:mn></ns2:mrow></ns2:msub></ns2:mrow></ns2:mtd></ns2:mtr></ns2:mtable></ns2:mrow></ns2:mrow></ns2:math>
+</disp-formula>
+</p><fig position="float" fig-type="FIGURE" id="syb270012-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>A risk scoring model was constructed based on the TCGA dataset and validated using the <ext-link ext-link-type="pmc:entrez-geo" ns1:href="GSE20685">GSE20685</ext-link> dataset. (A) LASSO cross‐validation curve. (the left dashed line is <ns2:math id="jats-math-14" display="inline"><ns2:mrow><ns2:mrow><ns2:msub><ns2:mi>λ</ns2:mi><ns2:mi>min</ns2:mi></ns2:msub><ns2:mo>=</ns2:mo><ns2:mn>0.0031</ns2:mn></ns2:mrow></ns2:mrow></ns2:math> and the right dashed line is <ns2:math id="jats-math-15" display="inline"><ns2:mrow><ns2:mrow><ns2:msub><ns2:mi>λ</ns2:mi><ns2:mrow><ns2:mn>1</ns2:mn><ns2:mi>s</ns2:mi><ns2:mi>e</ns2:mi></ns2:mrow></ns2:msub><ns2:mo>=</ns2:mo><ns2:mn>0.0345</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>). (B) LASSO coefficients of nine HMMRs. (C) Distribution of risk scores for patients and the survival status of each patient. (D) PCA distribution based on high‐risk and low‐risk groups. (E) Kaplan–Meier survival curves of high‐risk and low‐risk groups. (F) ROC curves of TCGA training cohorts over time for 1‐, 3‐ and 5‐years. (G) ROC curves of GEO validation cohorts over time for 1‐, 3‐ and 5‐years. HMMRs: histone methylation modification regulators, ROC: receiver operating characteristic.</p></caption><graphic position="anchor" id="jats-graphic-5" orientation="portrait" ns1:href="SYB2-19-e70012-g004.jpg" /></fig><p>Based on this model, we calculated the risk score of each BRCA sample, which ranged from 0.587 to 3.550. Then, all BRCA samples were divided into high‐risk and low‐risk groups according to the median risk score (1.775). The results show that the survival time of patients in the high‐risk group is generally lower than that of patients in the low‐risk group (Figure <xref rid="syb270012-fig-0002" ref-type="fig">2C</xref>). In addition, we analysed the differences between the two risk groups by PCA. The results show that there is a clear distinction between the two risk groups, which indicates that the risk groups divided by our model are reasonable (Figure <xref rid="syb270012-fig-0002" ref-type="fig">2D</xref>). Further, we used Kaplan–Meier survival analysis to verify the predictive performance of the model. The results show that the survival rate and overall survival time of patients in the high‐risk group are lower than those in the low‐risk group (Figure <xref rid="syb270012-fig-0002" ref-type="fig">2E</xref>). Finally, we used the risk scoring model to predict the survival of patients. The results show that the AUC values of the model for 1‐year, 3‐years and 5‐years are 0.672, 0.662 and 0.683, respectively (Figure <xref rid="syb270012-fig-0002" ref-type="fig">2F</xref>). These results indicate that the risk scoring model we constructed has certain validity and reliability in predicting patient survival.</p><p>To further validate the performance of our risk scoring model in predicting prognosis, we used the <ext-link ext-link-type="pmc:entrez-geo" ns1:href="GSE20685">GSE20685</ext-link> samples as external validation cohorts. The above risk scoring model was used to predict patient survival. The results show that the AUC values for 1‐year, 3‐years and 5‐years are 0.811, 0.690 and 0.652, respectively (Figure <xref rid="syb270012-fig-0002" ref-type="fig">2G</xref>). It can be concluded that our risk scoring model also has good predictive performance on the validation cohorts.</p></sec><sec id="syb270012-sec-0120"><label>3.3</label><title>Independent Prognostic Value of Risk Scoring Model</title><p>To explore the independent predictive value of the risk scoring model for the prognosis of BRCA patients, we performed univariate Cox and multivariate Cox regression analysis in combination with the clinical characteristics of the patients. The results show that patient age, tumour stage and risk score are adverse factors associated with patient prognosis, and these factors are significantly independent in the prognostic evaluation of BRCA patients (<ns2:math id="jats-math-16" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.01</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>) (Figure <xref rid="syb270012-fig-0003" ref-type="fig">3A,B</xref>). The expression analysis of the eight HMMRs in the model shows that there are significantly different in the expression values of the eight HMMRs, tumour stage (including T, M, and N stage) and the survival status of the patients between the high‐risk and the low‐risk groups (<ns2:math id="jats-math-17" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.01</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>) (Figure <xref rid="syb270012-fig-0003" ref-type="fig">3C</xref>). In addition, we integrated the clinical information data, risk score and the results of multivariate Cox regression analysis of BRCA patients to construct a nomogram (Figure <xref rid="syb270012-fig-0003" ref-type="fig">3D</xref>). The results show that compared with age and the tumour stage, the risk score has a greater impact on the prediction results, and the higher risk score is associated with worse survival rates. Finally, to verify the accuracy of the model prediction, we further drew a calibration curve, and the results show that the 5‐year survival rate predicted by the risk scoring model is highly consistent with the ideal 5‐year survival rate (Figure <xref rid="syb270012-fig-0003" ref-type="fig">3E</xref>). These results not only verify the predictive accuracy of the model but also further confirm the application value of the model in clinical practice.</p><fig position="float" fig-type="FIGURE" id="syb270012-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Prognostic value of the risk scoring model. (A) Forest plot of univariate Cox regression analysis. (B) Forest plot of multivariate Cox regression analysis. (C) Heatmap of gene expression combined with clinical characteristics. (D) Nomogram combining clinical characteristics and risk scores. (E) The calibration curve of the 5‐year survival rate.</p></caption><graphic position="anchor" id="jats-graphic-7" orientation="portrait" ns1:href="SYB2-19-e70012-g005.jpg" /></fig></sec><sec id="syb270012-sec-0130"><label>3.4</label><title>Comparison of Immune Cells and Immune Activity Between High‐Risk and Low‐Risk Groups</title><p>In order to explore the differences in immune status between high‐risk and low‐risk groups, we used single‐sample gene set enrichment analysis (ssGSEA) to evaluate the immune status of 28 immune cells and 13 immune‐related signalling pathways in different risk groups. The results show that the infiltration levels of some immune cells in the high‐risk group are significantly reduced (Figure <xref rid="syb270012-fig-0004" ref-type="fig">4A</xref>), including activated B cell, natural killer cell, central memory CD4 T cell, effector memory CD8 T cell, macrophage, plasmacytoid dendritic cell etc. Among them, activated B cell, natural killer cell, T cells and other immune cells play a key role in antitumour immune responses, and the infiltration level of these immune cells in the high‐risk group is low, which means that the patient's immune response ability is weakened. The activity of the CCR (C‐C chemokine receptor) immune pathway, HLA (human leucocyte antigen) immune pathway, T_cell_co‐stimulation immune pathway and Type_II_IFN_reponse immune pathway are impaired in the high‐risk group of patients (Figure <xref rid="syb270012-fig-0004" ref-type="fig">4B</xref>), further illustrating that the overall immune response ability of the high‐risk group is reduced. The above results show that exploring the differences in immune status between high‐risk and low‐risk groups will help understand changes in the patient's immune response ability and provide a basis for further research and treatment.</p><fig position="float" fig-type="FIGURE" id="syb270012-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Comparison of immune status between high‐risk and low‐risk groups. (A) Comparison of enrichment scores of 28 immune cells. (B) Comparison of enrichment scores of 13 immune‐related signalling pathways. (The horizontal axis represents the name of the immune cell or immune‐related signalling pathway, and the vertical axis represents the enrichment score. * means <ns2:math id="jats-math-18" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.05</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>, ** means <ns2:math id="jats-math-19" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.01</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>, *** means <ns2:math id="jats-math-20" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.001</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>).</p></caption><graphic position="anchor" id="jats-graphic-9" orientation="portrait" ns1:href="SYB2-19-e70012-g006.jpg" /></fig></sec><sec id="syb270012-sec-0140"><label>3.5</label><title>GO and KEGG Analysis of Differentially Expressed Genes Between High‐Risk and Low‐Risk Groups</title><p>In order to understand the specific functional characteristics of differentially expressed genes (DEGs) between high‐risk and low‐risk groups in BRCA, we calculated the differences in gene expression between different risk groups and obtained 4854 DEGs, including 2734 downregulated genes and 2120 upregulated genes. Then, we performed functional enrichment analysis on the upregulated and downregulated genes, respectively. The results of GO analysis show that the downregulated genes are mainly involved in organelle organisation, cell cycle and other biological processes, which means that cell proliferation, structural and functional remodelling may be inhibited, and they are mainly distributed in the nuclear lumen and nucleoplasm of the cells (Figure <xref rid="syb270012-fig-0005" ref-type="fig">5A</xref>). The upregulated genes are mainly involved in the regulation of response to stimulus, the regulation of signalling and the regulation of cell communication, reflecting the adaptability of cells in responding to external stimuli and maintaining of physiological functions, and they are mainly distributed in the endomembrane system, nucleoplasm and vesicle (Figure <xref rid="syb270012-fig-0005" ref-type="fig">5B</xref>). In addition, KEGG pathway analysis results show that the downregulated genes are mainly involved in the cell cycle, protein processing in endoplasmic reticulum and nucleocytoplasmic transport (Figure <xref rid="syb270012-fig-0005" ref-type="fig">5C</xref>), whereas upregulated genes are mainly involved in the ribosome (Figure <xref rid="syb270012-fig-0005" ref-type="fig">5D</xref>). The above results clearly present the specific functional characteristics of DEGs. Therefore, we can determine that most of the DEGs between the high‐risk and low‐risk groups divided by the risk scoring model are closely related to the nucleoplasm as well as the tumour microenvironment.</p><fig position="float" fig-type="FIGURE" id="syb270012-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Functional analysis of DEGs between high‐risk and low‐risk groups. (A, B) GO functional enrichment analysis of upregulated and downregulated genes. (C, D) KEGG analysis of upregulated and downregulated genes. DEGs: differentially expressed genes, GO: gene ontology, KEGG: kyoto encyclopaedia of genes and genomes.</p></caption><graphic position="anchor" id="jats-graphic-11" orientation="portrait" ns1:href="SYB2-19-e70012-g007.jpg" /></fig></sec><sec id="syb270012-sec-0150"><label>3.6</label><title>Drug Sensitivity Analysis and Screening of Therapeutic Drugs</title><p>In order to explore the relationship between the high‐risk and low‐risk groups divided by the risk scoring model and the efficacy of commonly used BRCA drugs, we selected six chemotherapy drugs, namely paclitaxel, gemcitabine, 5‐fluorouracil, etoposide, temozolomide and cisplatin. Subsequently, we analysed the drug sensitivity of these drugs in the high‐risk and low‐risk groups (Figure <xref rid="syb270012-fig-0006" ref-type="fig">6A–F</xref>). The results show that the IC50 values of patients in the high‐risk group for the above chemotherapy drugs are significantly lower than those of patients in the low‐risk group (<ns2:math id="jats-math-21" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.05</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>), which means that the high‐risk group patients are more sensitive to these drugs. This suggests that our risk scoring model is helpful in selecting appropriate therapeutic drugs for BRCA patients.</p><fig position="float" fig-type="FIGURE" id="syb270012-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Comparison of drug sensitivity between high‐risk and low‐risk groups. (A–F) Comparison of the IC50 values of each drug in the high‐risk and low‐risk groups. (* means <ns2:math id="jats-math-22" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.05</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>, ** means <ns2:math id="jats-math-23" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.01</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>, *** means <ns2:math id="jats-math-24" display="inline"><ns2:mrow><ns2:mrow><ns2:mi>P</ns2:mi><ns2:mo>&lt;</ns2:mo><ns2:mn>0.001</ns2:mn></ns2:mrow></ns2:mrow></ns2:math>). IC50: half maximal inhibitory concentration.</p></caption><graphic position="anchor" id="jats-graphic-13" orientation="portrait" ns1:href="SYB2-19-e70012-g003.jpg" /></fig><p>In addition, we used the cMap online tool to screen candidate drugs for the treatment of BRCA. First, GO analysis found that the proportion of upregulated and downregulated genes distributed in the nucleoplasm was relatively high, and they play a vital role in maintaining normal cell functions. Therefore, we selected upregulated and downregulated genes distributed in the nucleoplasm to screen effective candidate drugs. Second, we identified the top 20 antagonist drugs based on the connectivity scores of cMap (ranging from −100 to 100) (Table <xref rid="syb270012-tbl-0001" ref-type="table">1</xref>). Some of these drugs have shown significant activity in the treatment of BRCA, such as ruxolitinib, valproic acid, PRIMA‐1<sup>MET</sup>, tyrphostin‐1 and genipin. Therefore, the candidate drugs screened according to our risk scoring model may provide new directions and drug options for the treatment of BRCA.</p><table-wrap position="float" id="syb270012-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Top 20 candidate drugs based on DEGs.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><col align="center" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Score</th><th align="center" valign="bottom" rowspan="1" colspan="1">Id</th><th align="center" valign="bottom" rowspan="1" colspan="1">Name</th><th align="center" valign="bottom" rowspan="1" colspan="1">MOA</th><th align="center" valign="bottom" rowspan="1" colspan="1">Target</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">−99.75</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K80527266</td><td align="center" valign="top" rowspan="1" colspan="1">Triacsin‐c</td><td align="center" valign="top" rowspan="1" colspan="1">Adrenergic receptor antagonist</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">ACSL1</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−99.68</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K43164539</td><td align="center" valign="top" rowspan="1" colspan="1">Cholic acid</td><td align="center" valign="top" rowspan="1" colspan="1">Bile acid</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CES1</italic>, <italic toggle="yes">FECH</italic>, <italic toggle="yes">PLA2G1B</italic>, <italic toggle="yes">ADH1C</italic>, <italic toggle="yes">COX4I1</italic>, <italic toggle="yes">COX5A</italic>, <italic toggle="yes">COX5B</italic>, <italic toggle="yes">COX6A2</italic>, <italic toggle="yes">COX6B1</italic>, <italic toggle="yes">COX6C</italic>, <italic toggle="yes">COX7A1</italic>, <italic toggle="yes">COX7B</italic>, <italic toggle="yes">COX7C</italic>, <italic toggle="yes">COX8A</italic>, <italic toggle="yes">ESRRG</italic>, <italic toggle="yes">FABP6</italic>, <italic toggle="yes">GPBAR1</italic>, <italic toggle="yes">MT‐CO1</italic>, <italic toggle="yes">MT‐CO2</italic> ands <italic toggle="yes">MT‐CO3</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−99.65</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K49456190</td><td align="center" valign="top" rowspan="1" colspan="1">PRIMA‐1<sup>MET</sup>
+</td><td align="center" valign="top" rowspan="1" colspan="1">Thioredoxin inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">TP53</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−99.54</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐A35338386</td><td align="center" valign="top" rowspan="1" colspan="1">NECA</td><td align="center" valign="top" rowspan="1" colspan="1">Adenosine receptor agonist</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">ADORA1</italic>, <italic toggle="yes">ADORA2A</italic>, <italic toggle="yes">ADORA2B</italic>, <italic toggle="yes">ADORA3</italic> and <italic toggle="yes">HSP90B1</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−99.26</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K41260949</td><td align="center" valign="top" rowspan="1" colspan="1">Valproic‐acid</td><td align="center" valign="top" rowspan="1" colspan="1">HDAC inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">ABAT</italic>, <italic toggle="yes">HDAC1</italic>, <italic toggle="yes">SCN1A</italic>, <italic toggle="yes">SCN3A</italic>, <italic toggle="yes">ACADSB</italic>, <italic toggle="yes">ALDH5A1</italic>, <italic toggle="yes">HDAC2</italic>, <italic toggle="yes">HDAC9</italic>, <italic toggle="yes">OGDH</italic>, <italic toggle="yes">SCN10A</italic>, <italic toggle="yes">SCN11A</italic>, <italic toggle="yes">SCN1B</italic>, <italic toggle="yes">SCN2A</italic>, <italic toggle="yes">SCN2B</italic>, <italic toggle="yes">SCN3B</italic>, <italic toggle="yes">SCN4A</italic>, <italic toggle="yes">SCN4B</italic>, <italic toggle="yes">SCN5A</italic>, <italic toggle="yes">SCN7A</italic>, <italic toggle="yes">SCN8A</italic> and <italic toggle="yes">SCN9A</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−99.22</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K41996876</td><td align="center" valign="top" rowspan="1" colspan="1">Tyrphostin‐1</td><td align="center" valign="top" rowspan="1" colspan="1">EGFR inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">EGFR</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−99.12</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K53972329</td><td align="center" valign="top" rowspan="1" colspan="1">Ruxolitinib</td><td align="center" valign="top" rowspan="1" colspan="1">JAK inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">JAK1</italic>, <italic toggle="yes">JAK2</italic>, <italic toggle="yes">TYK2</italic> and <italic toggle="yes">JAK3</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−98.98</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K01779529</td><td align="center" valign="top" rowspan="1" colspan="1">Fluoropyruvate</td><td align="center" valign="top" rowspan="1" colspan="1">Pyruvate dehydrogenase kinase inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">‐‐‐‐‐‐</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−98.87</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐A04308630</td><td align="center" valign="top" rowspan="1" colspan="1">Genipin</td><td align="center" valign="top" rowspan="1" colspan="1">Choleretic agent</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">‐‐‐‐‐‐</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−98.8</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K75532464</td><td align="center" valign="top" rowspan="1" colspan="1">FTI‐276</td><td align="center" valign="top" rowspan="1" colspan="1">Farnesyltransferase inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">FNTA</italic> and <italic toggle="yes">FNTB</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−98.78</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐A67373739</td><td align="center" valign="top" rowspan="1" colspan="1">AICA ribonucleotide</td><td align="center" valign="top" rowspan="1" colspan="1">AMPK activator</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">ATIC</italic> and <italic toggle="yes">PRKAA1</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−98.73</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K02407574</td><td align="center" valign="top" rowspan="1" colspan="1">Parbendazole</td><td align="center" valign="top" rowspan="1" colspan="1">Tubulin inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">TUBB</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−98.59</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K18135438</td><td align="center" valign="top" rowspan="1" colspan="1">Chenodeoxycholic acid</td><td align="center" valign="top" rowspan="1" colspan="1">11‐beta‐HSD1 inhibitor, FXR agonist</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">HSD11B1</italic> and <italic toggle="yes">NR1H4</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−98.59</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐A20131130</td><td align="center" valign="top" rowspan="1" colspan="1">2′,5′‐dideoxyadenosine</td><td align="center" valign="top" rowspan="1" colspan="1">Adenylyl cyclase inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">‐‐‐‐‐‐</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−98.34</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K09436313</td><td align="center" valign="top" rowspan="1" colspan="1">Prostaglandin</td><td align="center" valign="top" rowspan="1" colspan="1">Prostanoid receptor antagonist</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">AKR1C3</italic>, <italic toggle="yes">PTGDR</italic>, <italic toggle="yes">PTGDR2</italic>, <italic toggle="yes">PTGER1</italic>, <italic toggle="yes">PTGER2</italic>, <italic toggle="yes">PTGER4</italic> and <italic toggle="yes">PTGFR</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−97.67</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K95402279</td><td align="center" valign="top" rowspan="1" colspan="1">Geranylgeraniol</td><td align="center" valign="top" rowspan="1" colspan="1">Farnesyltransferase inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">‐‐‐‐‐‐</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−97.63</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K18855837</td><td align="center" valign="top" rowspan="1" colspan="1">Varenicline</td><td align="center" valign="top" rowspan="1" colspan="1">Acetylcholine receptor agonist</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">CHRNA4</italic>, <italic toggle="yes">CHRNA3</italic>, <italic toggle="yes">CHRNA6</italic>, <italic toggle="yes">CHRNA7</italic> and <italic toggle="yes">CHRNB2</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−97.63</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K76205745</td><td align="center" valign="top" rowspan="1" colspan="1">Losartan</td><td align="center" valign="top" rowspan="1" colspan="1">Angiotensin receptor antagonist</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">AGTR1</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−97.6</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K14696368</td><td align="center" valign="top" rowspan="1" colspan="1">9‐methyl‐5H‐6‐thia‐4,5‐diaza‐chrysene‐6,6‐dioxide</td><td align="center" valign="top" rowspan="1" colspan="1">NFkB pathway inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">RELA</italic>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">−97.42</td><td align="center" valign="top" rowspan="1" colspan="1">BRD‐K91696562</td><td align="center" valign="top" rowspan="1" colspan="1">Orantinib</td><td align="center" valign="top" rowspan="1" colspan="1">FGFR inhibitor, VEGFR inhibitor and PDGFR receptor inhibitor</td><td align="center" valign="top" rowspan="1" colspan="1">
+<italic toggle="yes">PDGFRB</italic>, <italic toggle="yes">AURKA</italic>, <italic toggle="yes">AURKB</italic>, <italic toggle="yes">KDR</italic>, <italic toggle="yes">EGFR</italic>, <italic toggle="yes">FGFR1</italic>, <italic toggle="yes">FGFR2</italic>, <italic toggle="yes">PDGFRA</italic> and <italic toggle="yes">TBK1</italic>
+</td></tr></tbody></table><table-wrap-foot id="syb270012-ntgp-0001"><fn id="syb270012-note-0003"><p>
+<italic toggle="yes">Note:</italic> Where Score means the connection score of cMap, Id is the identifier corresponding to each drug in the cMap, Name means the drug name, MOA represents the mechanism of the action of the drug, and Target represents the genetic target of the drug.</p></fn><fn id="syb270012-note-0004"><p>Abbreviation: DEGs: differentially expressed genes.</p></fn></table-wrap-foot></table-wrap></sec></sec><sec id="syb270012-sec-0160"><label>4</label><title>Discussion</title><p>In this study, we explored the impact of HMMRs on BRCA. Initially, nine differentially expressed HMMRs associated with survival (S_DEHs) were obtained by differential expression analysis and univariate Cox regression analysis of 144 HMMRs. Subsequently, utilising the LASSO regression algorithm, we developed a robust risk scoring model incorporating eight significant HMMRs, including two protective factors (<italic toggle="yes">CHD2</italic> and <italic toggle="yes">KDM4B</italic>) and six risk factors (<italic toggle="yes">MECOM</italic>, <italic toggle="yes">WDR5</italic>, <italic toggle="yes">CBX2</italic>, <italic toggle="yes">NCAPD3</italic>, <italic toggle="yes">PHF20L1</italic> and <italic toggle="yes">PHF20</italic>). This model demonstrated good prognostic performance across both training and validation cohorts. Then, we found that the overall immune response ability of patients in the high‐risk group divided by the risk scoring model is reduced, and the DEGs between the high‐risk and low‐risk groups are mainly distributed in the nucleoplasm, playing an important role in multiple processes such as the cell cycle. In addition, patients in the high‐risk group divided by our risk scoring model are more sensitive to chemotherapy drugs. Finally, we also found some potential drugs that may be used to treat BRCA among which ruxolitinib, valproic acid, PRIMA‐1<sup>MET</sup>, tyrphostin‐1 and genipin may have good therapeutic effects on BRCA.</p><p>Among the eight HMMRs that make up the risk scoring model, <italic toggle="yes">MECOM</italic> belongs to HMTs, <italic toggle="yes">KDM4B</italic> belongs to HDMs and <italic toggle="yes">CHD2</italic>, <italic toggle="yes">WDR5</italic>, <italic toggle="yes">CBX2</italic>, <italic toggle="yes">NCAPD3</italic>, <italic toggle="yes">PHF20L1</italic> and <italic toggle="yes">PHF20</italic> belong to HMRPs. Recent studies have found that <italic toggle="yes">WDR5</italic> is overexpressed in a variety of cancers and has been confirmed to be a key target for the development of anticancer therapies. The potential role of <italic toggle="yes">WDR5</italic> is as an inhibitor and degrader, opening up new possibilities for the innovation and discovery of anticancer drugs [<xref rid="syb270012-bib-0041" ref-type="bibr">41</xref>, <xref rid="syb270012-bib-0042" ref-type="bibr">42</xref>]. In addition, some studies have also clearly pointed out that <italic toggle="yes">WDR5</italic> is essential for the growth and metastasis of BRCA cells, and inhibiting or degrading the overexpression of <italic toggle="yes">WDR5</italic> may become an effective strategy for the treatment of triple‐negative breast cancer (TNBC) [<xref rid="syb270012-bib-0043" ref-type="bibr">43</xref>]. Our results also show that <italic toggle="yes">WDR5</italic> is a risk factor and its overexpression implies a poor prognosis. Other studies have found that the abnormal expression of <italic toggle="yes">CBX2</italic> in hepatocellular carcinoma can lead to the silencing of a large number of genes [<xref rid="syb270012-bib-0044" ref-type="bibr">44</xref>]. In colorectal cancer, <italic toggle="yes">CBX2</italic> plays an important role as a tumour suppressor. The loss of <italic toggle="yes">CBX2</italic> can inhibit the MAPK signalling pathway, thereby inhibiting the growth and metastasis of colorectal cancer [<xref rid="syb270012-bib-0045" ref-type="bibr">45</xref>, <xref rid="syb270012-bib-0046" ref-type="bibr">46</xref>]. Related studies have found that high expression of <italic toggle="yes">CBX2</italic> is significantly associated with poor prognosis of BRCA [<xref rid="syb270012-bib-0047" ref-type="bibr">47</xref>], and reducing the expression of <italic toggle="yes">CBX2</italic> can inhibit the growth and invasion of BRCA cells through the PI3K/AK signalling pathway [<xref rid="syb270012-bib-0048" ref-type="bibr">48</xref>]. In this study, <italic toggle="yes">CBX2</italic> is a risk factor, and its enrichment in tumours shows that it is associated with poor prognosis. <italic toggle="yes">NCAPD3</italic> plays an oncogenic role in many cancers. In pancreatic ductal adenocarcinoma, overexpression of <italic toggle="yes">NCAPD3</italic> is associated with shortened overall survival of patients. In colorectal cancer, <italic toggle="yes">NCAPD3</italic> promotes tumour progression [<xref rid="syb270012-bib-0049" ref-type="bibr">49</xref>]. Our study found that <italic toggle="yes">NCAPD3</italic> is a risk factor associated with poor prognosis of BRCA. Studies have shown that high expression of <italic toggle="yes">PHF20L1</italic> is associated with lower overall survival in ovarian cancer. In BRCA patients, high expression of <italic toggle="yes">PHF20L1</italic> is also associated with poor prognosis [<xref rid="syb270012-bib-0050" ref-type="bibr">50</xref>]. Our study shows that <italic toggle="yes">PHF20L1</italic> is a risk factor in BRCA, indicating that it may be an oncogene. Previous studies have shown that <italic toggle="yes">PHF20</italic> is highly expressed in glioblastoma and is closely associated with poor prognosis of glioblastoma patients [<xref rid="syb270012-bib-0051" ref-type="bibr">51</xref>]. Overexpression of <italic toggle="yes">PHF20</italic> is associated with poor prognosis and immune status of BRCA patients, whereas reducing the expression level of <italic toggle="yes">PHF20</italic> can effectively inhibit the activity and progression of BRCA cells [<xref rid="syb270012-bib-0052" ref-type="bibr">52</xref>]. In this study, <italic toggle="yes">PHF20</italic> is upregulated in tumours and is associated with poor prognosis of BRCA. In addition, studies have shown that the increased expression of <italic toggle="yes">MECOM</italic> indicates a good prognosis in ovarian cancer [<xref rid="syb270012-bib-0053" ref-type="bibr">53</xref>]. And the downregulation of <italic toggle="yes">MECOM</italic> expression is associated with poor overall survival in lung adenocarcinoma [<xref rid="syb270012-bib-0054" ref-type="bibr">54</xref>]. <italic toggle="yes">KDM4B</italic> can inhibit the proliferation and metastasis of BRCA cells by inhibiting the expression of <italic toggle="yes">PHGDH</italic> [<xref rid="syb270012-bib-0055" ref-type="bibr">55</xref>]. Research on <italic toggle="yes">CHD2</italic> has mainly focused on neurodevelopmental diseases such as encephalopathy and epilepsy, but there is relatively little research in the field of cancer [<xref rid="syb270012-bib-0056" ref-type="bibr">56</xref>]. These are similar to our results, but the research on <italic toggle="yes">MECOM</italic>, <italic toggle="yes">KDM4B</italic> and <italic toggle="yes">CHD2</italic> in BRCA is relatively limited. In our study, <italic toggle="yes">MECOM</italic> was confirmed to be a risk factor, which may play a role in promoting the occurrence and development of BRCA. <italic toggle="yes">KDM4B</italic> and <italic toggle="yes">CHD2</italic> are protective factors and have a good prognosis for BRCA.</p><p>Our study not only provides a reference value for the prognosis assessment of BRCA patients but also screens some potential candidate drugs, such as ruxolitinib, valproic acid, PRIMA‐1<sup>MET</sup>, tyrphostin‐1 and genipin. Previous studies have shown that ruxolitinib inhibits the proliferation of tumour cells by inhibiting the JAK‐STAT signalling pathway and exhibits antitumour activity in various cancers [<xref rid="syb270012-bib-0057" ref-type="bibr">57</xref>, <xref rid="syb270012-bib-0058" ref-type="bibr">58</xref>]. Valproic acid can regulate histone deacetylase activity, thereby affecting the growth and survival of tumour (including BRCA) cells [<xref rid="syb270012-bib-0059" ref-type="bibr">59</xref>, <xref rid="syb270012-bib-0060" ref-type="bibr">60</xref>]. PRIMA‐1<sup>MET</sup> is a compound that can restore the function of mutant p53 protein. It promotes the apoptosis of tumour cells by restoring the function of p53, thereby inhibiting tumour growth [<xref rid="syb270012-bib-0061" ref-type="bibr">61</xref>, <xref rid="syb270012-bib-0062" ref-type="bibr">62</xref>]. Tyrphostin‐1 is a tyrosine kinase inhibitor that affects the proliferation and survival of tumour cells by inhibiting cell signalling pathways [<xref rid="syb270012-bib-0063" ref-type="bibr">63</xref>]. Genipin also plays a role in cell signalling and may have an inhibitory effect on the growth of BRCA cells [<xref rid="syb270012-bib-0064" ref-type="bibr">64</xref>]. Our study shows that these drugs have good therapeutic effects on BRCA patients and therefore may have important reference values for exploring and developing treatment options for BRCA patients.</p></sec><sec id="syb270012-sec-0170"><label>5</label><title>Conclusion</title><p>This study reveals the key role of histone methylation modification regulators in predicting the prognosis of BRCA patients. On the one hand, we constructed a risk scoring model based on eight HMMRs, which opens up a perspective for the prognosis prediction of BRCA. On the other hand, we screened candidate drugs related to BRCA and provided theoretical support for the targeted therapy of BRCA.</p></sec><sec id="syb270012-sec-0180"><title>Author Contributions</title><p>
+<bold>Yan‐Ni Cao:</bold> conceptualisation, data curation, formal analysis, funding acquisition, investigation, methodology, resources, writing – original draft. <bold>Xiao‐Hui Li:</bold> data curation, formal analysis, resources. <bold>Xing‐Jie Chen:</bold> data curation, formal analysis. <bold>Kang‐Cheng Xu:</bold> formal analysis, investigation. <bold>Jun‐Yuan Zhang:</bold> resources, validation. <bold>Hao Lin:</bold> project administration, supervision, writing – review and editing. <bold>Yu‐Xian Liu:</bold> conceptualisation, formal analysis, funding acquisition, methodology, project administration, validation, writing – review and editing.</p></sec><sec sec-type="COI-statement" id="syb270012-sec-0190"><title>Conflicts of Interest</title><p>The authors declare no conflicts of interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="syb270012-sup-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supporting Information S1</p></caption><media ns1:href="SYB2-19-e70012-s001.docx" position="float" orientation="portrait" /></supplementary-material></sec></body><back><sec sec-type="data-availability" id="syb270012-sec-0210"><title>Data Availability Statement</title><p>We have shared the link to my data at the manuscript.</p></sec><ref-list content-type="cited-references" id="syb270012-bibl-0001"><title>References</title><ref id="syb270012-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="syb270012-cit-0001">
+<string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Giaquinto</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Sung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. D.</given-names>
+<surname>Miller</surname>
+</string-name>, et al., “<article-title>Breast Cancer Statistics, 2022</article-title>,” <source>CA: A Cancer Journal for Clinicians</source>
+<volume>72</volume>, no. <issue>6</issue> (<year>2022</year>): <fpage>524</fpage>–<lpage>541</lpage>, <pub-id pub-id-type="doi">10.3322/caac.21754</pub-id>.<pub-id pub-id-type="pmid">36190501</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="syb270012-cit-0002">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Han</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Qiao</surname>
+</string-name>, “<article-title>TumorDet: A Breast Tumor Detection Model Based on Transfer Learning and ShuffleNet</article-title>,” <source>Current Bioinformatics</source>
+<volume>19</volume>, no. <issue>2</issue> (<year>2024</year>): <fpage>119</fpage>–<lpage>128</lpage>, <pub-id pub-id-type="doi">10.2174/1574893618666230815121150</pub-id>.</mixed-citation></ref><ref id="syb270012-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="syb270012-cit-0003">
+<string-name name-style="western">
+<given-names>R. L.</given-names>
+<surname>Siegel</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. N.</given-names>
+<surname>Giaquinto</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Jemal</surname>
+</string-name>, “<article-title>Cancer Statistics, 2024</article-title>,” <source>CA: A Cancer Journal for Clinicians</source>
+<volume>74</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>12</fpage>–<lpage>49</lpage>, <pub-id pub-id-type="doi">10.3322/caac.21820</pub-id>.<pub-id pub-id-type="pmid">38230766</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="syb270012-cit-0004">
+<string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Sarhangi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hajjari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. F.</given-names>
+<surname>Heydari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Ganjizadeh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Rouhollah</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Hasanzad</surname>
+</string-name>, “<article-title>Breast Cancer in the Era of Precision Medicine</article-title>,” <source>Molecular Biology Reports</source>
+<volume>49</volume>, no. <issue>10</issue> (<year>2022</year>): <fpage>10023</fpage>–<lpage>10037</lpage>, <pub-id pub-id-type="doi">10.1007/s11033-022-07571-2</pub-id>.<pub-id pub-id-type="pmid">35733061</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="syb270012-cit-0005">
+<string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Kawiak</surname>
+</string-name>, “<article-title>Molecular Research and Treatment of Breast Cancer 2.0</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>25</volume>, no. <issue>7</issue> (<year>2024</year>): <elocation-id>3932</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijms25073932</pub-id>.<pub-id pub-id-type="pmid">38612742</pub-id>
+<pub-id pub-id-type="pmcid">PMC11011694</pub-id></mixed-citation></ref><ref id="syb270012-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="syb270012-cit-0006">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Huang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Luo</surname>
+</string-name>, et al., “<article-title>Cm‐siRPred: Predicting Chemically Modified siRNA Efficiency Based on Multi‐View Learning Strategy</article-title>,” <source>International Journal of Biological Macromolecules</source>
+<volume>264</volume> (<year>2024</year>): <elocation-id>130638</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ijbiomac.2024.130638</pub-id>.<pub-id pub-id-type="pmid">38460652</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="syb270012-cit-0007">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ding</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zou</surname>
+</string-name>, “<article-title>SBSM‐Pro: Support Bio‐Sequence Machine for Proteins</article-title>,” <source>Science China Information Sciences</source>
+<volume>67</volume>, no. <issue>11</issue> (<year>2024</year>): <fpage>144</fpage>–<lpage>159</lpage>, <pub-id pub-id-type="doi">10.1007/s11432-024-4171-9</pub-id>.</mixed-citation></ref><ref id="syb270012-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="syb270012-cit-0008">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Manayalan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Basith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T. H.</given-names>
+<surname>Shin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wei</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Lee</surname>
+</string-name>, “<article-title>mAHTPred: A Sequence‐Based Meta‐Predictor for Improving the Prediction of Anti‐Hypertensive Peptides Using Effective Feature Representation</article-title>,” <source>Bioinformatics</source>
+<volume>35</volume>, no. <issue>16</issue> (<year>2019</year>): <fpage>2757</fpage>–<lpage>2765</lpage>, <pub-id pub-id-type="doi">10.1093/bioinformatics/bty1047</pub-id>.<pub-id pub-id-type="pmid">30590410</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="syb270012-cit-0009">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Ye</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Sakurai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Zou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yu</surname>
+</string-name>, “<article-title>m5U‐SVM: Identification of RNA 5‐Methyluridine Modification Sites Based on Multi‐View Features of Physicochemical Features and Distributed Representation</article-title>,” <source>BMC Biology</source>
+<volume>21</volume>, no. <issue>1</issue> (<year>2023</year>): <fpage>93</fpage>, <pub-id pub-id-type="doi">10.1186/s12915-023-01596-0</pub-id>.<pub-id pub-id-type="pmid">37095510</pub-id>
+<pub-id pub-id-type="pmcid">PMC10127088</pub-id></mixed-citation></ref><ref id="syb270012-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="syb270012-cit-0010">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name> and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Liu</surname>
+</string-name>, “<article-title>BioSeq‐Diabolo: Biological Sequence Similarity Analysis Using Diabolo</article-title>,” <source>PLoS Computational Biology</source>
+<volume>19</volume>, no. <issue>6</issue> (<year>2023</year>): <elocation-id>e1011214</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pcbi.1011214</pub-id>.<pub-id pub-id-type="pmid">37339155</pub-id>
+<pub-id pub-id-type="pmcid">PMC10313010</pub-id></mixed-citation></ref><ref id="syb270012-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="syb270012-cit-0011">
+<string-name name-style="western">
+<given-names>V.</given-names>
+<surname>Davalos</surname>
+</string-name> and <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Esteller</surname>
+</string-name>, “<article-title>Cancer Epigenetics in Clinical Practice</article-title>,” <source>CA: A Cancer Journal for Clinicians</source>
+<volume>73</volume>, no. <issue>4</issue> (<year>2023</year>): <fpage>376</fpage>–<lpage>424</lpage>, <pub-id pub-id-type="doi">10.3322/caac.21765</pub-id>.<pub-id pub-id-type="pmid">36512337</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="syb270012-cit-0012">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ning</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yang</surname>
+</string-name>, et al., “<article-title>MetaboliteCOVID: A Manually Curated Database of Metabolite Markers for COVID‐19</article-title>,” <source>Computers in Biology and Medicine</source>
+<volume>167</volume> (<year>2023</year>): <elocation-id>107661</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.compbiomed.2023.107661</pub-id>.<pub-id pub-id-type="pmid">37925911</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="syb270012-cit-0013">
+<string-name name-style="western">
+<given-names>L. Q.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Liang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. X.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>La</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Q. Z.</given-names>
+<surname>Li</surname>
+</string-name>, “<article-title>Unlocking the Potential: A Novel Prognostic Index Signature for Acute Myeloid Leukemia</article-title>,” <source>Computers in Biology and Medicine</source>
+<volume>173</volume> (<year>2024</year>): <elocation-id>108396</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.compbiomed.2024.108396</pub-id>.<pub-id pub-id-type="pmid">38574529</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="syb270012-cit-0014">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wei</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Malik</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Su</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Cui</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Manavalan</surname>
+</string-name>, “<article-title>Computational Prediction and Interpretation of Cell‐Specific Replication Origin Sites From Multiple Eukaryotes by Exploiting Stacking Framework</article-title>,” <source>Briefings in Bioinformatics</source>
+<volume>22</volume>, no. <issue>4</issue> (<year>2020</year>): <elocation-id>bbaa275</elocation-id>, <pub-id pub-id-type="doi">10.1093/bib/bbaa275</pub-id>.<pub-id pub-id-type="pmid">33152766</pub-id></mixed-citation></ref><ref id="syb270012-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="syb270012-cit-0015">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Gao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Hao</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Yu</surname>
+</string-name>, “<article-title>Identification of a Novel Gene Signature for the Prognosis of Sepsis</article-title>,” <source>Computers in Biology and Medicine</source>
+<volume>159</volume> (<year>2023</year>): <elocation-id>106958</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.compbiomed.2023.106958</pub-id>.<pub-id pub-id-type="pmid">37087781</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="syb270012-cit-0016">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Dong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ding</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, “<article-title>MTMol‐GPT: De Novo Multi‐Target Molecular Generation With Transformer‐Based Generative Adversarial Imitation Learning</article-title>,” <source>PLoS Computational Biology</source>
+<volume>20</volume>, no. <issue>6</issue> (<year>2024</year>): <elocation-id>e1012229</elocation-id>, <pub-id pub-id-type="doi">10.1371/journal.pcbi.1012229</pub-id>.<pub-id pub-id-type="pmid">38924082</pub-id>
+<pub-id pub-id-type="pmcid">PMC11233020</pub-id></mixed-citation></ref><ref id="syb270012-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="syb270012-cit-0017">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Qiao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>CodLncScape Provides a Self‐Enriching Framework for the Systematic Collection and Exploration of Coding LncRNAs</article-title>,” <source>Advanced Science</source>
+<volume>11</volume>, no. <issue>22</issue> (<year>2024</year>): <elocation-id>2400009</elocation-id>, <pub-id pub-id-type="doi">10.1002/advs.202400009</pub-id>.<pub-id pub-id-type="pmid">38602457</pub-id>
+<pub-id pub-id-type="pmcid">PMC11165466</pub-id></mixed-citation></ref><ref id="syb270012-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="syb270012-cit-0018">
+<string-name name-style="western">
+<given-names>N. C.</given-names>
+<surname>Sutopo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. H.</given-names>
+<surname>Kim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. Y.</given-names>
+<surname>Cho</surname>
+</string-name>, “<article-title>Role of Histone Methylation in Skin Cancers: Histone Methylation‐Modifying Enzymes as a New Class of Targets for Skin Cancer Treatment</article-title>,” <source>Biochimica et Biophysica Acta (BBA) ‐ Reviews on Cancer</source>
+<volume>1878</volume>, no. <issue>3</issue> (<year>2023</year>): <elocation-id>188865</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.bbcan.2023.188865</pub-id>.<pub-id pub-id-type="pmid">36841366</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="syb270012-cit-0019">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Shi</surname>
+</string-name>, et al., “<article-title>P450Rdb: A Manually Curated Database of Reactions Catalyzed by Cytochrome P450 Enzymes</article-title>,” <source>Journal of Advanced Research</source>
+<volume>63</volume> (<year>2024</year>): <fpage>35</fpage>–<lpage>42</lpage>, <pub-id pub-id-type="doi">10.1016/j.jare.2023.10.012</pub-id>.<pub-id pub-id-type="pmid">37871773</pub-id>
+<pub-id pub-id-type="pmcid">PMC11380020</pub-id></mixed-citation></ref><ref id="syb270012-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="syb270012-cit-0020">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Teperino</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Schoonjans</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Auwerx</surname>
+</string-name>, “<article-title>Histone Methyl Transferases and Demethylases; Can They Link Metabolism and Transcription?</article-title>,” <source>Cell Metabolism</source>
+<volume>12</volume>, no. <issue>4</issue> (<year>2010</year>): <fpage>321</fpage>–<lpage>327</lpage>, <pub-id pub-id-type="doi">10.1016/j.cmet.2010.09.004</pub-id>.<pub-id pub-id-type="pmid">20889125</pub-id>
+<pub-id pub-id-type="pmcid">PMC3642811</pub-id></mixed-citation></ref><ref id="syb270012-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="syb270012-cit-0021">
+<string-name name-style="western">
+<given-names>M. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Liow</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M. I. T.</given-names>
+<surname>Guzman</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Qi</surname>
+</string-name>, “<article-title>Exploring Methods of Targeting Histone Methyltransferases and Their Applications in Cancer Therapeutics</article-title>,” <source>ACS Chemical Biology</source>
+<volume>17</volume>, no. <issue>4</issue> (<year>2022</year>): <fpage>744</fpage>–<lpage>755</lpage>, <pub-id pub-id-type="doi">10.1021/acschembio.2c00062</pub-id>.<pub-id pub-id-type="pmid">35363464</pub-id>
+<pub-id pub-id-type="pmcid">PMC9336197</pub-id></mixed-citation></ref><ref id="syb270012-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="syb270012-cit-0022">
+<string-name name-style="western">
+<given-names>D. P.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. P.</given-names>
+<surname>Peng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. H.</given-names>
+<surname>Hu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Pan</surname>
+</string-name>, “<article-title>Small Molecules Targeting Selected Histone Methyltransferases (HMTs) for Cancer Treatment: Current Progress and Novel Strategies</article-title>,” <source>European Journal of Medicinal Chemistry</source>
+<volume>264</volume> (<year>2024</year>): <elocation-id>115982</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ejmech.2023.115982</pub-id>.<pub-id pub-id-type="pmid">38056296</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="syb270012-cit-0023">
+<string-name name-style="western">
+<given-names>L. L.</given-names>
+<surname>Marzochi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. I.</given-names>
+<surname>Cuzziol</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Nascimento Filho</surname>
+</string-name>, et al., “<article-title>Use of Histone Methyltransferase Inhibitors in Cancer Treatment: A Systematic Review</article-title>,” <source>European Journal of Pharmacology</source>
+<volume>944</volume> (<year>2023</year>): <elocation-id>175590</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.ejphar.2023.175590</pub-id>.<pub-id pub-id-type="pmid">36775112</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="syb270012-cit-0024">
+<string-name name-style="western">
+<given-names>D. Z.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. Y.</given-names>
+<surname>Zhu</surname>
+</string-name>, et al., “<article-title>Targeting Histone Demethylases JMJD3 and UTX: Selenium as a Potential Therapeutic Agent for Cervical Cancer</article-title>,” <source>Clinical Epigenetics</source>
+<volume>16</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>51</fpage>, <pub-id pub-id-type="doi">10.1186/s13148-024-01665-3</pub-id>.<pub-id pub-id-type="pmid">38576048</pub-id>
+<pub-id pub-id-type="pmcid">PMC10993516</pub-id></mixed-citation></ref><ref id="syb270012-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="syb270012-cit-0025">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Srivastava</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Singh</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Jauhari</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Lodhi</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Srivastava</surname>
+</string-name>, “<article-title>Histone Demethylase Modulation: Epigenetic Strategy to Combat Cancer Progression</article-title>,” <source>Epigenomes</source>
+<volume>7</volume>, no. <issue>2</issue> (<year>2023</year>): <elocation-id>10</elocation-id>, <pub-id pub-id-type="doi">10.3390/epigenomes7020010</pub-id>.<pub-id pub-id-type="pmid">37218871</pub-id>
+<pub-id pub-id-type="pmcid">PMC10204559</pub-id></mixed-citation></ref><ref id="syb270012-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="syb270012-cit-0026">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Zhou</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Ji</surname>
+</string-name>, “<article-title>Controllers of Histone Methylation‐Modifying Enzymes in Gastrointestinal Cancers</article-title>,” <source>Biomedicine &amp; Pharmacotherapy</source>
+<volume>174</volume> (<year>2024</year>): <elocation-id>116488</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.biopha.2024.116488</pub-id>.<pub-id pub-id-type="pmid">38520871</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="syb270012-cit-0027">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Cheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. C.</given-names>
+<surname>Xu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Yang</surname>
+</string-name>, et al., “<article-title>Histone Tales: Lysine Methylation, a Protagonist in Arabidopsis Development</article-title>,” <source>Journal of Experimental Botany</source>
+<volume>71</volume> (<year>2020</year>): <fpage>793</fpage>–<lpage>807</lpage>, <pub-id pub-id-type="doi">10.1093/jxb/erz435</pub-id>.<pub-id pub-id-type="pmid">31560751</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="syb270012-cit-0028">
+<string-name name-style="western">
+<given-names>I. G.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Jeon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kim</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. M.</given-names>
+<surname>Lee</surname>
+</string-name>, “<article-title>Coordinated Methyl Readers: Functional Communications in Cancer</article-title>,” <source>Seminars in Cancer Biology</source>
+<volume>83</volume> (<year>2022</year>): <fpage>88</fpage>–<lpage>99</lpage>, <pub-id pub-id-type="doi">10.1016/j.semcancer.2021.03.015</pub-id>.<pub-id pub-id-type="pmid">33753223</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="syb270012-cit-0029">
+<string-name name-style="western">
+<given-names>J. J.</given-names>
+<surname>Mandumpala</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Baby</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. A.</given-names>
+<surname>Tom</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Godugu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Shankaraiah</surname>
+</string-name>, “<article-title>Role of Histone Demethylases and Histone Methyltransferases in Triple‐Negative Breast Cancer: Epigenetic Mnemonics</article-title>,” <source>Life Sciences</source>
+<volume>292</volume> (<year>2022</year>): <elocation-id>120321</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.lfs.2022.120321</pub-id>.<pub-id pub-id-type="pmid">35031259</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="syb270012-cit-0030">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Swaminathan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Maegawa</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Shaik</surname>
+</string-name>, et al., “<article-title>Cross‐Talk Between Histone Methyltransferases and Demethylases Regulate REST Transcription During Neurogenesis</article-title>,” <source>Frontiers in Oncology</source>
+<volume>12</volume> (<year>2022</year>): <elocation-id>855167</elocation-id>, <pub-id pub-id-type="doi">10.3389/fonc.2022.855167</pub-id>.<pub-id pub-id-type="pmid">35600406</pub-id>
+<pub-id pub-id-type="pmcid">PMC9120943</pub-id></mixed-citation></ref><ref id="syb270012-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="syb270012-cit-0031">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Kurani</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. F.</given-names>
+<surname>Razavipour</surname>
+</string-name>, <string-name name-style="western">
+<given-names>K. B.</given-names>
+<surname>Harikumar</surname>
+</string-name>, et al., “<article-title>DOT1L Is a Novel Cancer Stem Cell Target for Triple‐Negative Breast Cancer</article-title>,” <source>Clinical Cancer Research</source>
+<volume>28</volume>, no. <issue>9</issue> (<year>2022</year>): <fpage>1948</fpage>–<lpage>1965</lpage>, <pub-id pub-id-type="doi">10.1158/1078-0432.ccr-21-1299</pub-id>.<pub-id pub-id-type="pmid">35135840</pub-id>
+<pub-id pub-id-type="pmcid">PMC9365344</pub-id></mixed-citation></ref><ref id="syb270012-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="syb270012-cit-0032">
+<string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Varghese</surname>
+</string-name>, <string-name name-style="western">
+<given-names>N.</given-names>
+<surname>Del Gaudio</surname>
+</string-name>, <string-name name-style="western">
+<given-names>G.</given-names>
+<surname>Cobellis</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Altucci</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Nebbioso</surname>
+</string-name>, “<article-title>KDM4 Involvement in Breast Cancer and Possible Therapeutic Approaches</article-title>,” <source>Frontiers in Oncology</source>
+<volume>11</volume> (<year>2021</year>): <elocation-id>750315</elocation-id>, <pub-id pub-id-type="doi">10.3389/fonc.2021.750315</pub-id>.<pub-id pub-id-type="pmid">34778065</pub-id>
+<pub-id pub-id-type="pmcid">PMC8581295</pub-id></mixed-citation></ref><ref id="syb270012-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="syb270012-cit-0033">
+<string-name name-style="western">
+<given-names>W.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Wu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Sui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Xu</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Pang</surname>
+</string-name>, “<article-title>Targeting Histone Modifications in Breast Cancer: A Precise Weapon on the Way</article-title>,” <source>Frontiers in Cell and Developmental Biology</source>
+<volume>9</volume> (<year>2021</year>): <elocation-id>736935</elocation-id>, <pub-id pub-id-type="doi">10.3389/fcell.2021.736935</pub-id>.<pub-id pub-id-type="pmid">34595180</pub-id>
+<pub-id pub-id-type="pmcid">PMC8476812</pub-id></mixed-citation></ref><ref id="syb270012-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="syb270012-cit-0034">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Zeng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Luo</surname>
+</string-name>, et al., “<article-title>Deep Generative Molecular Design Reshapes Drug Discovery</article-title>,” <source>Cell Reports Medicine</source>
+<volume>4</volume>, no. <issue>12</issue> (<year>2022</year>): <elocation-id>100794</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.xcrm.2022.100794</pub-id>.<pub-id pub-id-type="pmcid">PMC9797947</pub-id><pub-id pub-id-type="pmid">36306797</pub-id></mixed-citation></ref><ref id="syb270012-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="syb270012-cit-0035">
+<string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Lin</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. Y.</given-names>
+<surname>Philip</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. J. I. T. o. K.</given-names>
+<surname>Zeng</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Engineering</surname>
+</string-name>, “<article-title>Kg‐mtl: Knowledge Graph Enhanced Multi‐Task Learning for Molecular Interaction</article-title>,” <source>IEEE Transactions on Knowledge and Data Engineering</source>
+<volume>35</volume> (<year>2023</year>): <fpage>7068</fpage>–<lpage>7081</lpage>, <pub-id pub-id-type="doi">10.1109/TKDE.2022.3188154</pub-id>.</mixed-citation></ref><ref id="syb270012-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="syb270012-cit-0036">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Chattopadhyay</surname>
+</string-name>, “<article-title>Decoding Medical Diagnosis With Machine Learning Classifiers</article-title>,” <source>Medinformatics</source> (<year>2024</year>), <pub-id pub-id-type="doi">10.47852/bonviewmedin42022583</pub-id>.</mixed-citation></ref><ref id="syb270012-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="syb270012-cit-0037">
+<string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Zulfiqar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. M.</given-names>
+<surname>Ahmad</surname>
+</string-name>, et al., “<article-title>Deep‐STP: A Deep Learning‐Based Approach to Predict Snake Toxin Proteins by Using Word Embeddings</article-title>,” <source>Frontiers of Medicine</source>
+<volume>10</volume> (<year>2024</year>): <elocation-id>1291352</elocation-id>, <pub-id pub-id-type="doi">10.3389/fmed.2023.1291352</pub-id>.<pub-id pub-id-type="pmcid">PMC10829051</pub-id><pub-id pub-id-type="pmid">38298505</pub-id></mixed-citation></ref><ref id="syb270012-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="syb270012-cit-0038">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>He</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. H.</given-names>
+<surname>Jiang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Chen</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Wang</surname>
+</string-name>, “<article-title>Classification of Triple‐Negative Breast Cancers Based on Immunogenomic Profiling</article-title>,” <source>Journal of Experimental &amp; Clinical Cancer Research</source>
+<volume>37</volume>, no. <issue>1</issue> (<year>2018</year>): <fpage>327</fpage>, <pub-id pub-id-type="doi">10.1186/s13046-018-1002-1</pub-id>.<pub-id pub-id-type="pmid">30594216</pub-id>
+<pub-id pub-id-type="pmcid">PMC6310928</pub-id></mixed-citation></ref><ref id="syb270012-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="syb270012-cit-0039">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Liu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zeng</surname>
+</string-name>, et al., “<article-title>Integrated Bulk and Single‐Cell Transcriptomes Reveal Pyroptotic Signature in Prognosis and Therapeutic Options of Hepatocellular Carcinoma by Combining Deep Learning</article-title>,” <source>Briefings in Bioinformatics</source>
+<volume>25</volume>, no. <issue>1</issue> (<year>2023</year>): <elocation-id>bbad487</elocation-id>, <pub-id pub-id-type="doi">10.1093/bib/bbad487</pub-id>.<pub-id pub-id-type="pmid">38197309</pub-id>
+<pub-id pub-id-type="pmcid">PMC10777172</pub-id></mixed-citation></ref><ref id="syb270012-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="syb270012-cit-0040">
+<string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>T.</given-names>
+<surname>Zeng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Tang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Cui</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Wan</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Tang</surname>
+</string-name>, “<article-title>Integrated Multi‐Omics Analyses Reveal Lipid Metabolic Signature in Osteoarthritis</article-title>,” <source>Journal of Molecular Biology</source>
+<volume>437</volume>, no. <issue>6</issue> (<year>2024</year>): <elocation-id>168888</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.jmb.2024.168888</pub-id>.<pub-id pub-id-type="pmid">39643156</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="syb270012-cit-0041">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Gurung</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Om</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Pun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Hyun</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Shin</surname>
+</string-name>, “<article-title>Recent Progress in Modulation of WD40‐Repeat Domain 5 Protein (WDR5): Inhibitors and Degraders</article-title>,” <source>Cancers</source>
+<volume>15</volume> (<year>2023</year>): <elocation-id>3910</elocation-id>, <pub-id pub-id-type="doi">10.3390/cancers15153910</pub-id>.<pub-id pub-id-type="pmid">37568727</pub-id>
+<pub-id pub-id-type="pmcid">PMC10417795</pub-id></mixed-citation></ref><ref id="syb270012-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="syb270012-cit-0042">
+<string-name name-style="western">
+<given-names>K.</given-names>
+<surname>Mitchell</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. A.</given-names>
+<surname>Sprowls</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Arora</surname>
+</string-name>, et al., “<article-title>WDR5 Represents a Therapeutically Exploitable Target for Cancer Stem Cells in Glioblastoma</article-title>,” <source>Genes &amp; Development</source>
+<volume>37</volume>, no. <issue>3–4</issue> (<year>2023</year>): <fpage>86</fpage>–<lpage>102</lpage>, <pub-id pub-id-type="doi">10.1101/gad.349803.122</pub-id>.<pub-id pub-id-type="pmid">36732025</pub-id>
+<pub-id pub-id-type="pmcid">PMC10069451</pub-id></mixed-citation></ref><ref id="syb270012-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="syb270012-cit-0043">
+<string-name name-style="western">
+<given-names>W. L.</given-names>
+<surname>Cai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. F.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. C.</given-names>
+<surname>Chen</surname>
+</string-name>, et al., “<article-title>Human WDR5 Promotes Breast Cancer Growth and Metastasis via KMT2‐Independent Translation Regulation</article-title>,” <source>Elife</source>
+<volume>11</volume> (<year>2022</year>): <elocation-id>e78163</elocation-id>, <pub-id pub-id-type="doi">10.7554/elife.78163</pub-id>.<pub-id pub-id-type="pmid">36043466</pub-id>
+<pub-id pub-id-type="pmcid">PMC9584608</pub-id></mixed-citation></ref><ref id="syb270012-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="syb270012-cit-0044">
+<string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Glancy</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>E.</given-names>
+<surname>Tuck</surname>
+</string-name>, et al., “<article-title>PRC2.1‐ and PRC2.2‐Specific Accessory Proteins Drive Recruitment of Different Forms of Canonical PRC1</article-title>,” <source>Molecular Cell</source>
+<volume>83</volume>, no. <issue>9</issue> (<year>2023</year>): <fpage>1393</fpage>–<lpage>1411.e7</lpage>, <pub-id pub-id-type="doi">10.1016/j.molcel.2023.03.018</pub-id>.<pub-id pub-id-type="pmid">37030288</pub-id>
+<pub-id pub-id-type="pmcid">PMC10168607</pub-id></mixed-citation></ref><ref id="syb270012-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="syb270012-cit-0045">
+<string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Sun</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. C.</given-names>
+<surname>Tu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. X.</given-names>
+<surname>Chan</surname>
+</string-name>, et al., “<article-title>CBX2 Deletion Suppresses Growth and Metastasis of Colorectal Cancer by Mettl3‐P38/ERK MAPK Signalling Pathway</article-title>,” <source>Journal of Cancer</source>
+<volume>15</volume>, no. <issue>8</issue> (<year>2024</year>): <fpage>2123</fpage>–<lpage>2136</lpage>, <pub-id pub-id-type="doi">10.7150/jca.92633</pub-id>.<pub-id pub-id-type="pmid">38495501</pub-id>
+<pub-id pub-id-type="pmcid">PMC10937286</pub-id></mixed-citation></ref><ref id="syb270012-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="syb270012-cit-0046">
+<string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Pan</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Yang</surname>
+</string-name>, et al., “<article-title>MCSdb, a Database of Proteins Residing in Membrane Contact Sites</article-title>,” <source>Scientific Data</source>
+<volume>11</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>281</fpage>, <pub-id pub-id-type="doi">10.1038/s41597-024-03104-7</pub-id>.<pub-id pub-id-type="pmid">38459036</pub-id>
+<pub-id pub-id-type="pmcid">PMC10923927</pub-id></mixed-citation></ref><ref id="syb270012-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="syb270012-cit-0047">
+<string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Park</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Choi</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. K.</given-names>
+<surname>Song</surname>
+</string-name>, <string-name name-style="western">
+<given-names>B.</given-names>
+<surname>Jang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>Y. H.</given-names>
+<surname>Maeng</surname>
+</string-name>, “<article-title>Subcellular Expression Pattern and Clinical Significance of CBX2 and CBX7 in Breast Cancer Subtypes</article-title>,” <source>Medical Molecular Morphology</source>
+<volume>57</volume>, no. <issue>1</issue> (<year>2024</year>): <fpage>11</fpage>–<lpage>22</lpage>, <pub-id pub-id-type="doi">10.1007/s00795-023-00368-7</pub-id>.<pub-id pub-id-type="pmid">37553450</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="syb270012-cit-0048">
+<string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhao</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. J.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>Comprehensive Analysis of the Expression and Prognosis of Chromobox Family Members in Breast Cancer</article-title>,” <source>Clinical Breast Cancer</source>
+<volume>23</volume>, no. <issue>4</issue> (<year>2023</year>): <fpage>e206</fpage>–<lpage>e218</lpage>, <pub-id pub-id-type="doi">10.1016/j.clbc.2023.02.007</pub-id>.<pub-id pub-id-type="pmid">36890004</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="syb270012-cit-0049">
+<string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. F.</given-names>
+<surname>Zheng</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Q.</given-names>
+<surname>Luo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Zhang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S.</given-names>
+<surname>Yang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>X.</given-names>
+<surname>Chen</surname>
+</string-name>, “<article-title>Knockdown of NCAPD3 Inhibits the Tumorigenesis of Non‐Small Cell Lung Cancer by Regulation of the PI3K/Akt Pathway</article-title>,” <source>BMC Cancer</source>
+<volume>24</volume>, no. <issue>1</issue> (<year>2024</year>): <elocation-id>408</elocation-id>, <pub-id pub-id-type="doi">10.1186/s12885-024-12131-x</pub-id>.<pub-id pub-id-type="pmid">38566039</pub-id>
+<pub-id pub-id-type="pmcid">PMC10986035</pub-id></mixed-citation></ref><ref id="syb270012-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="syb270012-cit-0050">
+<string-name name-style="western">
+<given-names>D. R.</given-names>
+<surname>Alberto‐Aguilar</surname>
+</string-name>, <string-name name-style="western">
+<given-names>V. I.</given-names>
+<surname>Hernández‐Ramírez</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J. C.</given-names>
+<surname>Osorio‐Trujillo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>D.</given-names>
+<surname>Gallardo‐Rincón</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Toledo‐Leyva</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>P.</given-names>
+<surname>Talamás‐Rohana</surname>
+</string-name>, “<article-title>PHD Finger Protein 20‐Like Protein 1 (PHF20L1) in Ovarian Cancer: From its Overexpression in Tissue to its Upregulation by the Ascites Microenvironment</article-title>,” <source>Cancer Cell International</source>
+<volume>22</volume> (<year>2022</year>): <elocation-id>6</elocation-id>, <pub-id pub-id-type="doi">10.1186/s12935-021-02425-6</pub-id>.<pub-id pub-id-type="pmid">34991589</pub-id>
+<pub-id pub-id-type="pmcid">PMC8740351</pub-id></mixed-citation></ref><ref id="syb270012-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="syb270012-cit-0051">
+<string-name name-style="western">
+<given-names>Q. Q.</given-names>
+<surname>Ma</surname>
+</string-name>, <string-name name-style="western">
+<given-names>W. Y.</given-names>
+<surname>Long</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Xing</surname>
+</string-name>, et al., “<article-title>PHF20 Promotes Glioblastoma Cell Malignancies Through a WISP1/BGN‐Dependent Pathway</article-title>,” <source>Frontiers in Oncology</source>
+<volume>10</volume> (<year>2020</year>): <elocation-id>573318</elocation-id>, <pub-id pub-id-type="doi">10.3389/fonc.2020.573318</pub-id>.<pub-id pub-id-type="pmid">33117706</pub-id>
+<pub-id pub-id-type="pmcid">PMC7574681</pub-id></mixed-citation></ref><ref id="syb270012-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="syb270012-cit-0052">
+<string-name name-style="western">
+<given-names>Z. Y.</given-names>
+<surname>Chen</surname>
+</string-name>, <string-name name-style="western">
+<given-names>S. L.</given-names>
+<surname>Zhong</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Z. D.</given-names>
+<surname>Zhang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tang</surname>
+</string-name>, “<article-title>PHF20 is a Novel Prognostic Biomarker and Correlated With Immune Status in Breast Cancer</article-title>,” <source>Biochemical Genetics</source>
+<volume>61</volume>, no. <issue>4</issue> (<year>2023</year>): <fpage>1369</fpage>–<lpage>1386</lpage>, <pub-id pub-id-type="doi">10.1007/s10528-022-10321-5</pub-id>.<pub-id pub-id-type="pmid">36598702</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="syb270012-cit-0053">
+<string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Ren</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. P.</given-names>
+<surname>Zhang</surname>
+</string-name>, et al., “<article-title>MECOM/PRDM3 and PRDM16 Serve as Prognostic‐Related Biomarkers and Are Correlated With Immune Cell Infiltration in Lung Adenocarcinoma</article-title>,” <source>Frontiers in Oncology</source>
+<volume>12</volume> (<year>2022</year>): <elocation-id>772686</elocation-id>, <pub-id pub-id-type="doi">10.3389/fonc.2022.772686</pub-id>.<pub-id pub-id-type="pmid">35174083</pub-id>
+<pub-id pub-id-type="pmcid">PMC8841357</pub-id></mixed-citation></ref><ref id="syb270012-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="syb270012-cit-0054">
+<string-name name-style="western">
+<given-names>A. Q.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Wang</surname>
+</string-name>, et al., “<article-title>MECOM: A Bioinformatics and Experimentally Identified Marker for the Diagnosis and Prognosis of Lung Adenocarcinoma</article-title>,” <source>Biomarkers in Medicine</source>
+<volume>18</volume>, no. <issue>2</issue> (<year>2024</year>): <fpage>79</fpage>–<lpage>91</lpage>, <pub-id pub-id-type="doi">10.2217/bmm-2023-0600</pub-id>.<pub-id pub-id-type="pmid">38440890</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="syb270012-cit-0055">
+<string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H. M.</given-names>
+<surname>Li</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R.</given-names>
+<surname>Xia</surname>
+</string-name>, et al., “<article-title>KDM4B Down‐Regulation Facilitated Breast Cancer Cell Stemness via PHGDH Upregulation in H3K36me3‐Dependent Manner</article-title>,” <source>Molecular and Cellular Biochemistry</source>
+<volume>479</volume>, no. <issue>4</issue> (<year>2024</year>): <fpage>915</fpage>–<lpage>928</lpage>, <pub-id pub-id-type="doi">10.1007/s11010-023-04777-1</pub-id>.<pub-id pub-id-type="pmid">37249813</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="syb270012-cit-0056">
+<string-name name-style="western">
+<given-names>A. G.</given-names>
+<surname>Willison</surname>
+</string-name> and <string-name name-style="western">
+<given-names>R. H.</given-names>
+<surname>Thomas</surname>
+</string-name>, “<article-title>The Neurodevelopmental Spectrum Seen With CHD2 Variants</article-title>,” <source>Pediatr Investig</source>
+<volume>6</volume>, no. <issue>2</issue> (<year>2022</year>): <fpage>147</fpage>–<lpage>148</lpage>, <pub-id pub-id-type="doi">10.1002/ped4.12323</pub-id>.<pub-id pub-id-type="pmcid">PMC9218968</pub-id><pub-id pub-id-type="pmid">35774518</pub-id></mixed-citation></ref><ref id="syb270012-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="syb270012-cit-0057">
+<string-name name-style="western">
+<given-names>Y. W.</given-names>
+<surname>Guo</surname>
+</string-name>, <string-name name-style="western">
+<given-names>L.</given-names>
+<surname>Zhu</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. T.</given-names>
+<surname>Duan</surname>
+</string-name>, et al., “<article-title>Ruxolitinib Induces Apoptosis and Pyroptosis of Anaplastic Thyroid Cancer Via the Transcriptional Inhibition of DRP1‐Mediated Mitochondrial Fission</article-title>,” <source>Cell Death &amp; Disease</source>
+<volume>15</volume>, no. <issue>2</issue> (<year>2024</year>): <fpage>125</fpage>, <pub-id pub-id-type="doi">10.1038/s41419-024-06511-1</pub-id>.<pub-id pub-id-type="pmid">38336839</pub-id>
+<pub-id pub-id-type="pmcid">PMC10858168</pub-id></mixed-citation></ref><ref id="syb270012-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="syb270012-cit-0058">
+<string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Schneider</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. W.</given-names>
+<surname>Jeon</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y. J.</given-names>
+<surname>Suh</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>S. T.</given-names>
+<surname>Lim</surname>
+</string-name>, “<article-title>Effects of Ruxolitinib and Calcitriol Combination Treatment on Various Molecular Subtypes of Breast Cancer</article-title>,” <source>International Journal of Molecular Sciences</source>
+<volume>23</volume>, no. <issue>5</issue> (<year>2022</year>): <elocation-id>2535</elocation-id>, <pub-id pub-id-type="doi">10.3390/ijms23052535</pub-id>.<pub-id pub-id-type="pmid">35269680</pub-id>
+<pub-id pub-id-type="pmcid">PMC8910493</pub-id></mixed-citation></ref><ref id="syb270012-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="syb270012-cit-0059">
+<string-name name-style="western">
+<given-names>S. G.</given-names>
+<surname>Du</surname>
+</string-name>, <string-name name-style="western">
+<given-names>X. Y.</given-names>
+<surname>Wang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Hu</surname>
+</string-name>, et al., “<article-title>Valproic Acid Regulates MIEF1 Through MST2‐HIPPO to Suppress Breast Cancer Growth</article-title>,” <source>Life Sciences</source>
+<volume>309</volume> (<year>2022</year>): <elocation-id>120976</elocation-id>, <pub-id pub-id-type="doi">10.1016/j.lfs.2022.120976</pub-id>.<pub-id pub-id-type="pmid">36126724</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="syb270012-cit-0060">
+<string-name name-style="western">
+<given-names>C.</given-names>
+<surname>Ai</surname>
+</string-name>, <string-name name-style="western">
+<given-names>H.</given-names>
+<surname>Yang</surname>
+</string-name>, <string-name name-style="western">
+<given-names>Y.</given-names>
+<surname>Ding</surname>
+</string-name>, <string-name name-style="western">
+<given-names>J.</given-names>
+<surname>Tang</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>F.</given-names>
+<surname>Guo</surname>
+</string-name>, “<article-title>A Multi‐Layer Multi‐Kernel Neural Network for Determining Associations Between Non‐Coding RNAs and Diseases</article-title>,” <source>Neurocomputing</source>
+<volume>493</volume> (<year>2022</year>): <fpage>91</fpage>–<lpage>105</lpage>, <pub-id pub-id-type="doi">10.1016/j.neucom.2022.04.068</pub-id>.</mixed-citation></ref><ref id="syb270012-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="syb270012-cit-0061">
+<string-name name-style="western">
+<given-names>S. N.</given-names>
+<surname>Kotob</surname>
+</string-name> and <string-name name-style="western">
+<given-names>J. L.</given-names>
+<surname>Kelts</surname>
+</string-name>, “<article-title>PRIMA‐1(MET) Does Not Restore Vitamin D Sensitivity to MDA‐MB‐231 and MDA‐MB‐468 Triple‐Negative Breast Cancer Cells</article-title>,” <source>ACS Omega</source>
+<volume>8</volume>, no. <issue>33</issue> (<year>2023</year>): <fpage>30500</fpage>–<lpage>30507</lpage>, <pub-id pub-id-type="doi">10.1021/acsomega.3c03719</pub-id>.<pub-id pub-id-type="pmid">37636961</pub-id>
+<pub-id pub-id-type="pmcid">PMC10448659</pub-id></mixed-citation></ref><ref id="syb270012-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="syb270012-cit-0062">
+<string-name name-style="western">
+<given-names>I.</given-names>
+<surname>Mohammed</surname>
+</string-name>, <string-name name-style="western">
+<given-names>A. H.</given-names>
+<surname>Alhammer</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>I. S.</given-names>
+<surname>Arif</surname>
+</string-name>, “<article-title>The P53 Reactivator PRIMA‐1(MET) Synergises With 5‐Fluorouracil to Induce Apoptosis in Pancreatic Cancer Cells</article-title>,” <source>Investigational New Drugs</source>
+<volume>41</volume>, no. <issue>4</issue> (<year>2023</year>): <fpage>587</fpage>–<lpage>595</lpage>, <pub-id pub-id-type="doi">10.1007/s10637-023-01380-5</pub-id>.<pub-id pub-id-type="pmid">37402008</pub-id>
+</mixed-citation></ref><ref id="syb270012-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="syb270012-cit-0063">
+<string-name name-style="western">
+<given-names>A. D.</given-names>
+<surname>Smith</surname>
+</string-name>, <string-name name-style="western">
+<given-names>R. F.</given-names>
+<surname>Collaco</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>J. P.</given-names>
+<surname>Trempe</surname>
+</string-name>, “<article-title>Enhancement of Recombinant Adeno‐Associated Virus Type 2‐Mediated Transgene Expression in a Lung Epithelial Cell Line by Inhibition of the Epidermal Growth Factor Receptor</article-title>,” <source>Journal of Virology</source>
+<volume>77</volume>, no. <issue>11</issue> (<year>2003</year>): <fpage>6394</fpage>–<lpage>6404</lpage>, <pub-id pub-id-type="doi">10.1128/jvi.77.11.6394-6404.2003</pub-id>.<pub-id pub-id-type="pmid">12743297</pub-id>
+<pub-id pub-id-type="pmcid">PMC155027</pub-id></mixed-citation></ref><ref id="syb270012-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="syb270012-cit-0064">
+<string-name name-style="western">
+<given-names>E. S.</given-names>
+<surname>Kim</surname>
+</string-name>, <string-name name-style="western">
+<given-names>C. S.</given-names>
+<surname>Jeong</surname>
+</string-name>, and <string-name name-style="western">
+<given-names>A.</given-names>
+<surname>Moon</surname>
+</string-name>, “<article-title>Genipin, a Constituent of Gardenia Jasminoides Ellis, Induces Apoptosis and Inhibits Invasion in MDA‐MB‐231 Breast Cancer Cells</article-title>,” <source>Oncology Reports</source>
+<volume>27</volume> (<year>2012</year>): <fpage>567</fpage>–<lpage>572</lpage>, <pub-id pub-id-type="doi">10.3892/or.2011.1508</pub-id>.<pub-id pub-id-type="pmid">22020372</pub-id>
+</mixed-citation></ref></ref-list></back></article>

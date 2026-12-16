@@ -1,0 +1,26 @@
+[
+ {
+  "row_id": 52,
+  "found": "exact",
+  "paper_name": "C222A (M1)",
+  "paper_effect": "NNE",
+  "numbers": "WT-nAChR EC50 4.75 ± 0.84 uM vs 7.61 ± 1.25 uM for unmutated control (about 1.6-fold lower, no significance flag); on C418W background 0.51 ± 0.13 vs 0.47 uM, potentiation 9.3-fold",
+  "verdict": "db_label_wrong",
+  "suggested_label": "NNE",
+  "confidence": "medium",
+  "quote": "The C222A and T229A mutations each led to only a slight change in the EC50 value in WT-nAChR.",
+  "reason": "EC50 is 1.6-fold lower but not flagged significant (unlike F233A at 2.9-fold, called a subtle gain), and text calls it only a slight change. Closer to NNE than GOF."
+ },
+ {
+  "row_id": 57,
+  "found": "exact",
+  "paper_name": "T229A (M1)",
+  "paper_effect": "NNE",
+  "numbers": "WT-nAChR EC50 7.72 ± 1.37 uM vs 7.61 ± 1.25 uM control (no change); on C418W background EC50 1.30 ± 0.33 uM (p<0.001) vs 0.47 uM, potentiation reduced to 5.9-fold",
+  "verdict": "db_label_wrong",
+  "suggested_label": "NNE",
+  "confidence": "medium",
+  "quote": "The C222A and T229A mutations each led to only a slight change in the EC50 value in WT-nAChR.",
+  "reason": "On the wild-type background T229A leaves EC50 unchanged (7.72 vs 7.61 uM). Loss appears only when combined with the C418W gain mutation, so a LOF label is not supported."
+ }
+]

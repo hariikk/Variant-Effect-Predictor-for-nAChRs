@@ -1,0 +1,28 @@
+[
+  {
+    "row_id": 493,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "compound_only",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "alphaK125E+epsT264P with 10 uM physostigmine: weighted mean open time 0.39 ms vs 1.0 ms (epsT264P alone); carbachol open times 60 ms vs 28.6 ms (Fig 6B caption)",
+    "quote": "For enhanced opening frequency as well as longer open time durations, the experiments were conducted on the background of the εT264P mutation.",
+    "reason": "K125E only tested on a gain-of-function epsT264P background and mainly with physostigmine (a drug); single-substitution effect on ACh/carbachol function not separable."
+  },
+  {
+    "row_id": 494,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "no",
+    "why_unusable": "compound_only",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "alphaK125Q+epsT264P with physostigmine: weighted mean open time 0.25 ms vs 1.0 ms; with carbachol OT2 30 ms vs 30 ms (no change)",
+    "quote": "Thus, the αK125Q mutation did not cause a reduction in the durations of openings elicited by carbachol",
+    "reason": "Only drug (physostigmine) open-time reduction, carbachol gating unchanged, and only on epsT264P background; LOF label not supported and single effect not separable."
+  }
+]

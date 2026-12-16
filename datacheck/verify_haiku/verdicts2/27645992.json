@@ -1,0 +1,38 @@
+[
+ {
+  "row_id": 110,
+  "found": "exact",
+  "paper_name": "α4 T126C",
+  "paper_effect": "NNE",
+  "numbers": "Max ACh response 1.78 ± 0.14 uA for (a4 T126C b2)2 a5 vs 1.62 ± 0.21 uA WT; 1.70 ± 0.37 uA for (a4 T126C b2)2 b3 vs 1.11 ± 0.29 uA WT; expression not significantly changed",
+  "verdict": "db_label_wrong",
+  "suggested_label": "NNE",
+  "confidence": "high",
+  "quote": "Maximum responses evoked by ACh were similar among WT and mutants: 1.62 ± 0.21 μA for (α4β2) 2 α5, 1.78 ± 0.14 μA for (α4 T126C β2) 2 α5",
+  "reason": "T126C is an engineered cysteine probe; untreated mutant gives ACh currents similar to WT. The 45-50% drop is from MTSET alkylation, not the mutation itself."
+ },
+ {
+  "row_id": 147,
+  "found": "exact",
+  "paper_name": "α5 T139C (on α5 C2S background)",
+  "paper_effect": "NNE",
+  "numbers": "Max ACh response 1.21 ± 0.56 uA for (a4b2)2 a5 T139C vs 1.62 ± 0.21 uA WT; MTSET response after alkylation similar to WT",
+  "verdict": "db_label_wrong",
+  "suggested_label": "NNE",
+  "confidence": "medium",
+  "quote": "The mutations did not significantly change the level of expression. Maximum responses evoked by ACh were similar among WT and mutants",
+  "reason": "T139C is a cysteine probe mutation; untreated currents and expression are similar to WT (1.21 vs 1.62 uA, large error). No loss of function reported."
+ },
+ {
+  "row_id": 368,
+  "found": "exact",
+  "paper_name": "β3 T123C",
+  "paper_effect": "NNE",
+  "numbers": "Max ACh response 1.58 ± 0.45 uA for (a4b2)2 b3 T123C vs 1.11 ± 0.29 uA WT; response after MTSET similar to WT",
+  "verdict": "db_label_wrong",
+  "suggested_label": "NNE",
+  "confidence": "medium",
+  "quote": "1.11 ± 0.29 μA for (α4β2) 2 β3, 1.70 ± 0.37 μA for (α4 T126C β2) 2 β3, and 1.58 ± 0.45 μA for (α4β2) 2 β2 T123C nAChRs",
+  "reason": "T123C is a cysteine probe; mutant current is similar to or above WT and expression unchanged. Authors report no functional loss from the substitution itself."
+ }
+]

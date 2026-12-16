@@ -22,6 +22,8 @@ IMBALANCE_STRATEGIES = {
     "svm_rbf": "cost_sensitive",
     "svm_linear": "cost_sensitive",
     "random_forest": "cost_sensitive",  # class_weight='balanced_subsample' — fast, not BRFC
+    "extra_trees": "cost_sensitive",
+    "adaboost": "cost_sensitive",  # base trees carry class_weight=balanced
     "lightgbm": "cost_sensitive",
     "knn": "ros",
     "mlp": "ros",
@@ -68,7 +70,7 @@ def apply_strategy(model, model_name: str, X_train=None, y_train=None) -> object
             model.set_params(class_weight="balanced")
         elif model_name == "catboost":
             model.set_params(auto_class_weights="Balanced")
-        elif model_name == "random_forest":
+        elif model_name in ("random_forest", "extra_trees"):
             model.set_params(class_weight="balanced_subsample")
         elif hasattr(model, "named_steps"):
             # Pipeline: set on the final estimator

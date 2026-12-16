@@ -1,0 +1,10 @@
+species,gene,variant (project numbering),recorded label,model predicts,PMID,what the source says,verdict,action
+human,CHRND,I64Q (paper numbering I43Q),GOF,LOF,30635369,Table gives mutant/wild-type 3.1x gating increase; the rule (>=3 is GOF) gives GOF,label consistent with source; borderline (3.1x),keep
+mouse,CHRNA1,R229K (paper R209K),GOF,LOF,18040058,Table III normalised Keq (mut/wt) = 6.9,label consistent with source,keep
+mouse,CHRNA1,R229H (paper R209H),No net effect,LOF,18040058,Table III normalised Keq (mut/wt) = 0.8; but the text says R209 mutants often fail to express,label consistent with source (gating unchanged when expressed),keep
+rat,CHRNA9,T59I (paper T56I),GOF,NNE,22774872,"Paper measures the IC50 of the antagonist alpha-conotoxin RgIA (raised to 2.5 uM for rat alpha9 T56I): a toxin-binding change, not a gain of receptor activity",label doubtful: toxin resistance is not gain of function,review by hand; probably NNE or exclude
+human,CHRNA7,Q79D (paper Q57D),GOF,LOF,22556416,Abstract: activation 'compromised' for hydrogen-bond mismatches such as furan-anabaseine with Q57D; the positive modulator PNU-120596 enhanced currents,agonist-dependent; direction unclear,review by hand
+rat,CHRNA4,S465A (paper S469A),GOF,LOF,25957813,Abstract: S469A shows hypersensitivity to nicotine (ACh response normal),label follows the paper (agonist-specific),keep
+mouse,CHRNB1,S150A (paper S127A),GOF,NNE,18040059,Table IV: normalised Keq 3.1 with n = 1; text says all seven mutations at this position 'yielded wt-like gating',label contradicts the authors' wording; value is borderline,review by hand; probably NNE
+mouse,CHRNA1,F155Y (paper F135Y),No net effect,LOF,18040057,Normalised Keq 1.08,label consistent with source,keep
+human,CHRNA1,T153S,GOF,LOF,40992289,"Single case report, no electrophysiology; 'slow-channel' is the authors' clinical inference (late onset, worse on pyridostigmine)",weak evidence for GOF,review by hand

@@ -1,0 +1,13 @@
+plus5_row_id,species,subunit,wt,mapped_pos,mut,pmid,old_label,new_label,confidence,evidence
+30,human,CHRNA1,T,168,L,15504901,LOF,No net effect,high,"Binding K1 32 vs WT 35 uM, gating Theta2 23 vs 27: T148L matches wild type (Haiku+Sonnet)"
+46,human,CHRNA1,T,222,V,15955875,LOF,No net effect,high,"Gating constant 18 vs 20.1, rate constants <2-fold; paper: T202 does not contribute substantially"
+177,human,CHRNA6,M,241,L,24085295,GOF,No net effect,high,"alpha6 M211L + beta4 gives no ACh response, same as WT alpha6beta4; does not rescue function"
+110,human,CHRNA4,T,152,C,27645992,LOF,No net effect,high,"Cysteine probe; untreated max ACh 1.78 vs 1.62 uA WT; drop was from MTSET alkylation not the mutation"
+147,human,CHRNA5,T,161,C,27645992,LOF,No net effect,medium,"Cysteine probe; untreated max ACh 1.21 vs 1.62 uA WT (large error); drop was from MTSET"
+368,human,CHRNB3,T,144,C,27645992,LOF,No net effect,medium,"Cysteine probe; max ACh 1.58 vs 1.11 uA WT; MTSET response similar to WT"
+57,human,CHRNA1,T,249,A,29497086,LOF,No net effect,medium,"WT background EC50 7.72 vs 7.61 uM (no change); loss only on C418W gain-mutation background"
+52,human,CHRNA1,C,242,A,29497086,GOF,No net effect,medium,"EC50 4.75 vs 7.61 uM = 1.6-fold, not flagged significant; text: slight change"
+827,mouse,CHRNB1,S,150,A,18040059,GOF,No net effect,medium,"Normalised Keq 3.1 (n=1) at most; authors: wt-like gating; raw Keq lower not higher"
+370,human,CHRNB3,V,273,L,11118490,LOF,No net effect,medium,"EC50 242.7 -> 163.1 uM (1.5-fold lower, no significance test): LOF wrong; <2-fold rule gives NNE (models said small GOF)"
+716,rat,CHRNB2,P,216,T,20837638,LOF,GOF,medium,"Desensitization significantly slowed vs wild type (Fig 3H/Table 1); no loss of current reported"
+360,human,CHRNB2,D,218,A,26025967,No net effect,LOF,low,"Peak ACh Imax reduced in HS isoform (1:5); LS isoform unaffected; low confidence, stoichiometry dependent"

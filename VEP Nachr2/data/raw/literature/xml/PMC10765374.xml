@@ -1,0 +1,612 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Biochemistry</journal-id><journal-id journal-id-type="iso-abbrev">Biochemistry</journal-id><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-id journal-id-type="nlm-id">0370623</journal-id><journal-id journal-id-type="publisher-id">bi</journal-id><journal-title-group><journal-title>Biochemistry</journal-title></journal-title-group><issn pub-type="ppub">0006-2960</issn><issn pub-type="epub">1520-4995</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>ACS AuthorChoice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10765374</article-id><article-id pub-id-type="pmcid-ver">PMC10765374.1</article-id><article-id pub-id-type="pmcaid">10765374</article-id><article-id pub-id-type="pmcaiid">10765374</article-id><article-id pub-id-type="pmid">38099740</article-id><article-id pub-id-type="doi">10.1021/acs.biochem.3c00567</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Article</subject></subj-group></article-categories><title-group><article-title>Estimating the Cholesterol Affinity of Integral Membrane
+Proteins from Experimental Data</article-title></title-group><contrib-group><contrib contrib-type="author" corresp="yes" id="ath1"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-8391-9244</contrib-id><name name-style="western"><surname>Steck</surname><given-names initials="TL">Theodore L.</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Ali Tabei</surname><given-names initials="SM">S. M.</given-names></name><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath3"><name name-style="western"><surname>Lange</surname><given-names initials="Y">Yvonne</given-names></name><xref rid="aff3" ref-type="aff">§</xref></contrib><aff id="aff1"><label>†</label>Department
+of Biochemistry and Molecular Biology, <institution>University
+of Chicago</institution>, 929 East 57th Street, Chicago, Illinois 60637, <country>United States</country></aff><aff id="aff2"><label>‡</label>Department
+of Physics, <institution>University of Northern Iowa</institution>, Cedar Falls, Iowa 50614, <country>United States</country></aff><aff id="aff3"><label>§</label>Department
+of Pathology, <institution>Rush University Medical Center</institution>, Chicago, Illinois 60612, <country>United States</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>tsteck@bsd.uchicago.edu</email>. Phone: <phone>773 667-8346</phone>.</corresp></author-notes><pub-date pub-type="epub"><day>15</day><month>12</month><year>2023</year></pub-date><pub-date pub-type="collection"><day>02</day><month>01</month><year>2024</year></pub-date><volume>63</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">452468</issue-id><fpage>19</fpage><lpage>26</lpage><history><date date-type="received"><day>16</day><month>10</month><year>2023</year></date><date date-type="accepted"><day>29</day><month>11</month><year>2023</year></date><date date-type="rev-recd"><day>29</day><month>11</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>04</day><month>01</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>05</day><month>01</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-01-29 22:25:10.213"><day>29</day><month>01</month><year>2024</year></date></event></pub-history><permissions><copyright-statement>© 2023 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2023</copyright-year><copyright-holder>The Authors</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="bi3c00567.pdf"/><abstract><p content-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ab-tgr1" position="float" orientation="portrait" xlink:href="bi3c00567_0009.jpg"/></p><p>The cholesterol affinities of many integral plasma membrane proteins
+have been estimated by molecular computation. However, these values
+lack experimental confirmation. We therefore developed a simple mathematical
+model to extract sterol affinity constants and stoichiometries from
+published isotherms for the dependence of the activity of such proteins
+on the membrane cholesterol concentration. The binding curves for
+these proteins are sigmoidal, with strongly lagged thresholds attributable
+to competition for the cholesterol by bilayer phospholipids. The model
+provided isotherms that matched the experimental data using published
+values for the sterol association constants and stoichiometries of
+the phospholipids. Three oligomeric transporters were found to bind
+cholesterol without cooperativity, with dimensionless association
+constants of 35 for Kir3.4* and 100 for both Kir2 and a GAT transporter.
+(The corresponding Δ<italic toggle="yes">G</italic>° values were −8.8,
+−11.4, and −11.4 kJ/mol, respectively). These association
+constants are significantly lower than those for the phospholipids,
+which range from ∼100 to 6000. The BK channel, the nicotinic
+acetylcholine receptor, and the M192I mutant of Kir3.4* appear to
+bind multiple cholesterol molecules cooperatively (<italic toggle="yes">n</italic> = 2 or 4), with subunit affinities of 563, 950, and 700, respectively.
+The model predicts that the three less avid transporters are approximately
+half-saturated in their native plasma membranes; hence, they are sensitive
+to variations in cholesterol in vivo. The more avid proteins would
+be nearly saturated in vivo. The method can be applied to any integral
+protein or other ligands in any bilayer for which there are reasonable
+estimates of the sterol affinities and stoichiometries of the phospholipids.</p></abstract><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>bi3c00567</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>bi3c00567</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value/></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>Cholesterol is bound to many plasma membrane proteins, affecting
+their disposition and activity in diverse ways. These associations
+have been characterized by various techniques, including X-ray, cryo-EM,
+NMR, molecular computation, and functional analysis.<sup><xref ref-type="bibr" rid="ref1">1</xref>−<xref ref-type="bibr" rid="ref10">10</xref></sup> Two cardinal features of the interaction of the proteins and sterols
+are the strength of their association and their binding stoichiometry.
+We have found only one experimental determination in the literature
+of the affinity of cholesterol for an integral membrane protein in
+situ.<sup><xref ref-type="bibr" rid="ref11">11</xref></sup> However, that study is not secure.<sup><xref ref-type="bibr" rid="ref12">12</xref></sup> In the absence of experimental values, sterol
+binding constants for numerous proteins have been obtained by molecular
+dynamics, docking, and other computational methods.<sup><xref ref-type="bibr" rid="ref4">4</xref>,<xref ref-type="bibr" rid="ref13">13</xref>−<xref ref-type="bibr" rid="ref21">21</xref></sup></p><p>Here, we describe an indirect method to characterize the binding
+of cholesterol to integral proteins and other membrane-embedded ligands.
+We developed a simple mathematical model that takes advantage of the
+formation of complexes between cholesterol and membrane phospholipids,
+which, perforce, compete with proteins for the sterol.<sup><xref ref-type="bibr" rid="ref22">22</xref>−<xref ref-type="bibr" rid="ref24">24</xref></sup> The sterol dependence of the activity of the proteins is consequently
+constrained by the sterol affinity and stoichiometry of the membrane
+phospholipids. Using literature values for the latter, one can obtain
+estimates of the sterol affinity and stoichiometry of these proteins
+by matching computer-simulated binding isotherms to experimental cholesterol
+dependence curves for protein activity. In other words, competition
+by phospholipids with known cholesterol affinity provides a quantitative
+gauge of the binding of the sterol to integral membrane proteins.</p><p>At one extreme, very avid proteins outcompete the phospholipids
+for the cholesterol and so bind it with nearly hyperbolic isotherms.
+At the other extreme, very weak proteins bind cholesterol poorly until
+the phospholipids become saturated with sterol at their stoichiometric
+equivalence point and the uncomplexed excess sterol becomes increasingly
+available to the protein.<sup><xref ref-type="bibr" rid="ref25">25</xref></sup> Between these
+extremes, proteins have sigmoidal sterol dependence curves with shapes
+and thresholds determined both by the ligands and the phospholipids
+(see the <xref rid="sec3" ref-type="other">Results</xref> section). We assume that
+two forms of cholesterol are available to the protein: (a) that extracted
+from membrane phospholipid complexes by strong competition and (b)
+an uncomplexed fraction readily available to the protein beyond the
+stoichiometric equivalence point of the phospholipid complexes.<sup><xref ref-type="bibr" rid="ref25">25</xref></sup></p></sec><sec id="sec2"><title>Methods</title><sec id="sec2.1"><title>Model</title><p>This model simulates the association of sterol
+molecules with ligands such as proteins within a phospholipid bilayer
+so as to estimate the affinity and stoichiometry of the binding reaction
+of the ligand. It resembles an earlier model that treats the binding
+of water–soluble ligands such as cytolysins to membrane sterols.<sup><xref ref-type="bibr" rid="ref25">25</xref></sup> In contrast, the present version places the
+ligand in the same membrane compartment as the sterol and the phospholipid.
+It utilizes the simplest formalism consistent with the experimental
+data: competitive binding of sterols to phospholipids constrains their
+binding to the proteins. Applying values for the former allows values
+for the latter to be obtained through computed simulations.</p><p>We assume that a ligand (<italic toggle="yes">L</italic>) associates with cholesterol
+(<italic toggle="yes">C</italic>) in competition with membrane phospholipids (<italic toggle="yes">P</italic>). The essential parameters are therefore the sterol association
+constants and stoichiometries of these reactants. The compartment
+size is α = (<italic toggle="yes">C</italic><sub>T</sub> + <italic toggle="yes">P</italic><sub>T</sub> + <italic toggle="yes">L</italic><sub>T</sub>), where the subscript <italic toggle="yes">T</italic> denotes total. The chemical activities of the reactants
+are ideal and are expressed as their concentrations in mole fractions.
+These are <italic toggle="yes">C</italic><sub>f</sub>/α, <italic toggle="yes">P</italic><sub>f</sub>/α, and <italic toggle="yes">L</italic><sub>f</sub>/α,
+where f denotes their free or unbound form. <italic toggle="yes">CP</italic><sub>r</sub> denotes lipid complexes with a stoichiometry of one cholesterol
+to <italic toggle="yes">r</italic> phospholipid molecules. <italic toggle="yes">C<sub>n</sub>L</italic> denotes cholesterol–ligand (e.g., protein) complexes,
+with a stoichiometry of <italic toggle="yes">n</italic> cholesterol molecules per
+ligand.</p><p>The association equilibrium for the sterol and phospholipid is<disp-formula id="eq1"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="bi3c00567_m001.jpg"/><label>1</label></disp-formula></p><p>The dimensionless association constant for complexes is then<disp-formula id="eq2"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="bi3c00567_m002.jpg"/><label>2</label></disp-formula></p><p>Many integral membrane proteins such as the transporters considered
+here are oligomeric.<sup><xref ref-type="bibr" rid="ref26">26</xref>,<xref ref-type="bibr" rid="ref27">27</xref></sup> For simplicity, we allow the
+ligand (<italic toggle="yes">L</italic>) to be an oligomer composed of identical
+subunits that bind <italic toggle="yes">n</italic> sterol molecules in a fully
+cooperative all-or-none fashion, a concerted rather than sequential
+reaction.<sup><xref ref-type="bibr" rid="ref28">28</xref></sup> Hence<disp-formula id="eq3"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="bi3c00567_m003.jpg"/><label>3</label></disp-formula></p><p>Designating the dimensionless association constant for the formation
+of an <italic toggle="yes">n</italic>-mer of <italic toggle="yes">L</italic> as <italic toggle="yes">K</italic><sub>Ln</sub>, we have<disp-formula id="eq4"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="bi3c00567_m004.jpg"/><label>4</label></disp-formula></p></sec><sec id="sec2.2"><title>Application of the Model</title><p><xref rid="eq1" ref-type="disp-formula">Equations <xref rid="eq1" ref-type="disp-formula">1</xref></xref>–<xref rid="eq4" ref-type="disp-formula">4</xref> were used
+to generate isotherms that simulate the binding of an integral membrane
+protein to cholesterol in competition with the phospholipids. Simulations
+are numerical solutions computed in MATLAB. The computer code is presented
+in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.biochem.3c00567/suppl_file/bi3c00567_si_001.pdf">S2 Section</ext-link> of the Supporting information.
+Reactant quantities are given in moles. The abundance of the phospholipid
+(<italic toggle="yes">P</italic><sub>T</sub>) was set to unity, and the mole fraction
+of the sterol (<italic toggle="yes">C</italic><sub>T</sub>/α) was varied
+across its physiologic range, from zero to 60 mol %. The abundance
+of the protein (<italic toggle="yes">L</italic><sub>T</sub>) was set at 1 ×
+10<sup>–3</sup> for biological membranes and 1 × 10<sup>–5</sup> for planar bilayers. (The concentration of the protein
+affected the results by far less than one percent, nor should competition
+by extraneous proteins matter because of the large molar excess of
+the sterol and phospholipids.) Cholesterol/protein binding ratios
+of <italic toggle="yes">n</italic> = 1–5 were examined.</p><p>Accurate values
+for the sterol affinity and stoichiometry of the phospholipid mixtures
+(i.e., <italic toggle="yes">K</italic><sub>P</sub> and <italic toggle="yes">CP</italic><sub>r</sub> in <xref rid="eq2" ref-type="disp-formula">eq <xref rid="eq2" ref-type="disp-formula">2</xref></xref>) were
+not available. We therefore used plausible estimates based on a published
+data set.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> We assumed that the stoichiometry
+of the binding of phospholipid to cholesterol, <italic toggle="yes">r</italic>,
+was one or two.<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref25">25</xref>,<xref ref-type="bibr" rid="ref29">29</xref></sup> The program allows membranes to contain two types of phospholipids
+with different cholesterol affinities and stoichiometries in different
+proportions. The membrane sterol concentration was expressed as mol
+% cholesterol; i.e., 100 × moles cholesterol/(moles cholesterol
++ moles phospholipid).</p><p>Assuming plausible values for the cholesterol affinity and stoichiometry
+of the phospholipids, we tested a range of values for each protein
+by matching computed isotherms to the experimental data by eye. The
+experimental data were kept in their published form and scaled on
+the left-hand ordinates of the figures. No data points were omitted.
+Simulated isotherms were scaled from zero to one on the right-hand
+ordinates. In addition to the cholesterol binding affinity and stoichiometry
+of a protein, <italic toggle="yes">K</italic><sub>Ln</sub> and <italic toggle="yes">n</italic>, the simulations yielded cholesterol dependence curves for the fractional
+saturation of the protein (<italic toggle="yes">C<sub>n</sub>L</italic>/<italic toggle="yes">L</italic><sub>T</sub>), the fraction of each phospholipid associated
+with the sterol (<italic toggle="yes">r</italic> × <italic toggle="yes">CP</italic><sub>r</sub>/<italic toggle="yes">P</italic><sub>T</sub>), and the fraction of uncomplexed
+sterol (<italic toggle="yes">C</italic><sub>f</sub>/<italic toggle="yes">C</italic><sub>T</sub>). Free energies of sterol binding were calculated as Δ<italic toggle="yes">G</italic>° = −<italic toggle="yes">RT</italic> ln <italic toggle="yes">K</italic><sub>L1</sub> at 298 K.</p><p>A satisfactory match of simulation to data was found in each case.
+However, estimates of <italic toggle="yes">K</italic><sub>Ln</sub> depended on <italic toggle="yes">K</italic><sub>P</sub>. Consequently, the experimental data could
+be matched by various pairs of values for <italic toggle="yes">K</italic><sub>P</sub> and <italic toggle="yes">K</italic><sub>L</sub>. Thus, the delivered association
+constants were not uniquely determined and were, therefore, not definitive.</p><p>It is shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.biochem.3c00567/suppl_file/bi3c00567_si_001.pdf">Section S3a</ext-link> of the Supporting
+information that at half-saturation of the protein<disp-formula id="eq5"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="bi3c00567_m005.jpg"/><label>5</label></disp-formula></p><p><xref rid="eq5" ref-type="disp-formula">Equation <xref rid="eq5" ref-type="disp-formula">5</xref></xref> implies
+that the half-saturation of a protein is independent of the assumed
+sterol binding stoichiometry, <italic toggle="yes">n</italic>, and furthermore
+that the cholesterol-dependent isotherms of a protein will all intersect
+at (<italic toggle="yes">C</italic><sub>f</sub>)<sub>1/2</sub> (not shown).</p><p>In addition, note that the calculated isotherms in several figures
+intersect close to the same total cholesterol concentration (<italic toggle="yes">C</italic><sub>T</sub>) for all values of <italic toggle="yes">n</italic>. As
+shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.biochem.3c00567/suppl_file/bi3c00567_si_001.pdf">Section S3b</ext-link> of the Supporting
+information, this intersection point is given by<disp-formula id="eq6"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="bi3c00567_m006.jpg"/><label>6</label></disp-formula></p><p>Thus, the membrane concentration of cholesterol at the half-saturation
+point of a protein with affinity <italic toggle="yes">K</italic><sub>Ln</sub> is
+essentially independent of <italic toggle="yes">n</italic>.</p></sec></sec><sec id="sec3"><title>Results</title><p>Many integral plasma membrane proteins associate with cholesterol
+(see the <xref rid="sec1" ref-type="other">Introduction</xref> section). However, sterol-dependent
+activity curves suitable for our analysis are few.<sup><xref ref-type="bibr" rid="ref30">30</xref></sup> Six such isotherms were tested here.</p><sec id="sec3.1"><title>GAT</title><p>These oligomeric transporters facilitate the recovery
+of secreted γ-aminobutyric acid (GABA) across presynaptic plasma
+membranes, symported by gradients of NaCl.<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> The data in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> show the cholesterol dependence of the transport activity of a purified
+rat brain GAT reconstituted in liposomes.<sup><xref ref-type="bibr" rid="ref32">32</xref></sup> The overall sterol affinity of the phospholipids employed was not
+known, so we tested some relevant <italic toggle="yes">K</italic><sub>P</sub> values.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> A very good match to the data was obtained by
+assuming an affinity of the phospholipid for the sterol of <italic toggle="yes">K</italic><sub>P</sub> = 200, a protein affinity of <italic toggle="yes">K</italic><sub>L1</sub> = 100, and a protein stoichiometry of <italic toggle="yes">n</italic> = 1 (curve 3 in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>). Because the protein competes moderately well with the phospholipids,
+the isotherm has a gentle sigmoidicity and ascends well before the
+appearance of free cholesterol at its presumed stoichiometric equivalence
+point with the phospholipids, 43 mol % (curve 6). This behavior shows
+that the protein extracts cholesterol from phospholipid complexes.</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Simulation of the binding of cholesterol to a GAT transporter.
+Experimental data (symbols; taken from Figure 4 in ref (<xref ref-type="bibr" rid="ref32">32</xref>)) depict the uptake of
+γ-aminobutyric acid (GABA) by liposomes containing the transporter,
+asolectin, brain phospholipids, and varied cholesterol.<sup><xref ref-type="bibr" rid="ref32">32</xref></sup> Curves 1–5 assigned <italic toggle="yes">K</italic><sub>L1</sub> = 100 and <italic toggle="yes">n</italic> = 1 to the protein. Lacking
+experimental values for the phospholipid mixture, we assumed that
+the bilayer contained equal proportions of two phospholipid species
+with stoichiometries of 1:1 and 1:2, with <italic toggle="yes">K</italic><sub>P</sub> association constants shown in <xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> The stoichiometric equivalence
+point of such bilayers is 43 mol % cholesterol. Curve 6 shows free
+cholesterol in moles per mole of phospholipid in the absence of protein.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr1" position="float" orientation="portrait" xlink:href="bi3c00567_0001.jpg"/></fig><table-wrap id="tbl1" position="float" orientation="portrait"><label>Table 1</label><caption><title>Values Used for GAT in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">curve</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">K</italic><sub>P</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">code</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">1 × 10<sup>–6</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1">blue line</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">100</td><td style="border:none;" align="left" colspan="1" rowspan="1">black line</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">200</td><td style="border:none;" align="left" colspan="1" rowspan="1">red line</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">400</td><td style="border:none;" align="left" colspan="1" rowspan="1">black dash</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">1000</td><td style="border:none;" align="left" colspan="1" rowspan="1">blue dash</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">6</td><td style="border:none;" align="left" colspan="1" rowspan="1">free cholesterol</td><td style="border:none;" align="left" colspan="1" rowspan="1">red dash</td></tr></tbody></table></table-wrap><p>The other curves in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> explore the model. Curve 1 shows that in the presence of
+phospholipids with low sterol affinity, avid proteins will bind cholesterol
+strongly with a nearly hyperbolic isotherm. Curves 2 and 4 show the
+effect of doubling and halving the sterol affinity of the best-matched
+phospholipids (curve 3). The spread among curves 2–4 gives
+an indication of the sensitivity to phospholipid affinity of the sterol–protein
+interaction. Curve 5 illustrates how the cholesterol binding curve
+of a protein is shifted to the right when the bilayer phospholipids
+are very avid.</p><p>We also matched the experimental data to simulations that assumed
+that the protein has two or four identical sterol binding sites; that
+is, <italic toggle="yes">n</italic> = 2 and 4. The affinity of the monomer was
+again taken to be <italic toggle="yes">K</italic><sub>L1</sub> = 100. The curves
+had lagged thresholds and very acute ascents and so did not match
+the experimental data well (not shown). We infer that the binding
+of cholesterol to GAT is not cooperative. Nevertheless, multiple cholesterol
+molecules might associate with the oligomer at noninteracting sites.</p></sec><sec id="sec3.2"><title>KIR3.4*</title><p>This recombinant homotetramer was derived from
+a subunit of the G protein-activated potassium channel, GIRK.<sup><xref ref-type="bibr" rid="ref8">8</xref></sup> In the study shown in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>, the protein was reconstituted into planar
+bilayers and single channel activities were recorded as a function
+of membrane cholesterol concentration.<sup><xref ref-type="bibr" rid="ref33">33</xref></sup> Curve 2 provides a good match to the data using <italic toggle="yes">K</italic><sub>L1</sub> = 35 and <italic toggle="yes">n</italic> = 1. Doubling and halving
+the sterol affinity of the simulated protein (curves 1 and 3, respectively)
+shifted the binding isotherm moderately. Curve 4 assumed <italic toggle="yes">n</italic> = 2; it paralleled the data at low cholesterol concentrations but
+rose acutely and overshot the plateau. Hence, we preferred the match
+for <italic toggle="yes">n</italic> = 1. For illustrative purposes,
+curve 5 shows a protein with a weak affinity that nevertheless extracts
+cholesterol from the phospholipids. Curve 6 shows the concentration
+of uncomplexed cholesterol in the absence of protein; it rises acutely
+as the total cholesterol exceeds the complexation capacity of the
+phospholipids at their stoichiometric equivalence point, 43 mol %.</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Simulation of the binding of cholesterol to Kir3.4*. Experimental
+data (symbols; taken from Figure 1H in ref (<xref ref-type="bibr" rid="ref33">33</xref>)) represent the open probability (NPo) of single
+channels in a planar bilayer composed of 1:1 mixtures of 1-palmitoyl-2-oleoyl-phosphatidylserine
+(POPS) and brain phosphatidylethanolamine (POPE).<sup><xref ref-type="bibr" rid="ref33">33</xref></sup> The former phospholipid was assigned a sterol stoichiometry
+of <italic toggle="yes">C</italic>:<italic toggle="yes">P</italic> = 1:2 and an affinity of <italic toggle="yes">K</italic><sub>P</sub> = 210; the latter species was assigned a <italic toggle="yes">C</italic>:<italic toggle="yes">P</italic> = 1:1 and a <italic toggle="yes">K</italic><sub>P</sub> = 130 (the value published for 1,2-dimyristoyl-phosphatidylethanolamine,
+DMPE).<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> The stoichiometric equivalence
+point of such bilayers is 43 mol % cholesterol. The values for the
+protein in <xref rid="tbl2" ref-type="other">Table <xref rid="tbl2" ref-type="other">2</xref></xref> were
+used in the simulation of the isotherms. Curve 6 shows the concentration
+of free cholesterol in moles per mole of phospholipid in the absence
+of protein. As predicted by the model, curves 2 and 4 intersect at
+half-saturation (see the <xref rid="sec2" ref-type="other">Methods</xref> section).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr2" position="float" orientation="portrait" xlink:href="bi3c00567_0002.jpg"/></fig><table-wrap id="tbl2" position="float" orientation="portrait"><label>Table 2</label><caption><title>Values Used for Kir3.4* in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">curve</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">n</italic></th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">K</italic><sub>Ln</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">code</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">70</td><td style="border:none;" align="left" colspan="1" rowspan="1">blue line</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">35</td><td style="border:none;" align="left" colspan="1" rowspan="1">red line</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">17.5</td><td style="border:none;" align="left" colspan="1" rowspan="1">black line</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">1225</td><td style="border:none;" align="left" colspan="1" rowspan="1">blue dash</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">black dash</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">6</td><td colspan="2" align="left" rowspan="1">free cholesterol</td><td style="border:none;" align="left" colspan="1" rowspan="1">red dash</td></tr></tbody></table></table-wrap></sec><sec id="sec3.3"><title>Kir2</title><p>As seen in <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>, the activity of this tetrameric inward rectifier
+potassium channel is inhibited by cholesterol.<sup><xref ref-type="bibr" rid="ref34">34</xref>,<xref ref-type="bibr" rid="ref35">35</xref></sup> The simulation of these data is considered to be slightly better
+for <italic toggle="yes">n</italic> = 1 (curve 1) than for <italic toggle="yes">n</italic> =
+4 (curve 2), both by eye and from the value of <italic toggle="yes">R</italic><sup>2</sup> (<xref rid="tbl3" ref-type="other">Table <xref rid="tbl3" ref-type="other">3</xref></xref>).
+Curves for <italic toggle="yes">n</italic> = 2 and 3 fell between these two extremes
+(not shown). It appears that the protein does not extract appreciable
+cholesterol from the avid phospholipid complexes but depends on the
+uncomplexed cholesterol emerging at the stoichiometric equivalence
+point of the plasma membrane. This undermines the estimation of the
+stoichiometry, <italic toggle="yes">n</italic>, which depends on the shape of the
+isotherm.</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>Simulation of the binding of cholesterol to Kir2 channels. Experimental
+data (symbols; taken from Figure 5 in ref (<xref ref-type="bibr" rid="ref34">34</xref>)) give the peak current density (normalized I/C)
+obtained by patch clamping cultured bovine aortic endothelial cells
+that had been treated with methyl-β-cyclodextrin plus varied
+cholesterol to adjust the plasma membrane sterol.<sup><xref ref-type="bibr" rid="ref34">34</xref></sup> The plasma membrane was represented by a mixture of equal
+proportions of two phospholipids with stoichiometries of <italic toggle="yes">C</italic>:<italic toggle="yes">P</italic> = 1:1 and 1:2 and affinities of 5000 and 2500,
+respectively.<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref25">25</xref></sup> The resting plasma membrane cholesterol
+concentration, here normalized to 1.0, was therefore 43 mol % (mole
+fraction = 0.43 or <italic toggle="yes">C</italic>:<italic toggle="yes">P</italic> = 0.75).<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> The simulations used the protein values listed
+in <xref rid="tbl3" ref-type="other">Table <xref rid="tbl3" ref-type="other">3</xref></xref>. As predicted
+by the model, the curves intersected at their half-saturation values
+(see the <xref rid="sec2" ref-type="other">Methods</xref> section). [Much of the excess
+sterol loaded into the cells presumably moved to intracellular organelles.<sup><xref ref-type="bibr" rid="ref36">36</xref></sup> However, this should not have affected the derived <italic toggle="yes">K</italic><sub>Ln</sub>].</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr3" position="float" orientation="portrait" xlink:href="bi3c00567_0003.jpg"/></fig><table-wrap id="tbl3" position="float" orientation="portrait"><label>Table 3</label><caption><title>Values Used in Kir2 in <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">curve</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">n</italic></th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">K</italic><sub>Ln</sub></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">R</italic><sup>2</sup></th><th style="border:none;" align="center" colspan="1" rowspan="1">code</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">100</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.968</td><td style="border:none;" align="left" colspan="1" rowspan="1">red line</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">1 × 10<sup>8</sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.952</td><td style="border:none;" align="left" colspan="1" rowspan="1">blue line</td></tr></tbody></table></table-wrap></sec><sec id="sec3.4"><title>BK</title><p>This voltage-gated potassium channel is activated
+by cytoplasmic calcium ions with high positive cooperativity.<sup><xref ref-type="bibr" rid="ref37">37</xref>,<xref ref-type="bibr" rid="ref38">38</xref></sup> However, as shown in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>, it is inhibited by cholesterol.<sup><xref ref-type="bibr" rid="ref38">38</xref>,<xref ref-type="bibr" rid="ref39">39</xref></sup> The simulation for <italic toggle="yes">n</italic> = 4 (curve 2; <italic toggle="yes">R</italic><sup>2</sup> = 0.73) was better matched to the data than that for <italic toggle="yes">n</italic> = 1 (curve 1; <italic toggle="yes">R</italic><sup>2</sup> = 0.58).
+Rejecting the stray point at ∼20 wt % further favored the match
+for <italic toggle="yes">n</italic> = 4 over that for <italic toggle="yes">n</italic> = 1 (<italic toggle="yes">R</italic><sup>2</sup> = 0.90 vs 0.66). The sterol affinity of a
+putative subunit was <italic toggle="yes">K</italic><sub>L1</sub> = 563. Thus,
+BK was much more avid for cholesterol than the three transporters
+analyzed above.</p><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>Simulation of the binding of cholesterol to BK channels. (These
+were presumably tetramers of the alpha subunit<sup><xref ref-type="bibr" rid="ref40">40</xref></sup>). Experimental data (symbols; taken from Figure 4 in ref (<xref ref-type="bibr" rid="ref39">39</xref>)) represent the open probability
+(<italic toggle="yes">P</italic><sub>o</sub>) of single channels in a planar bilayer
+composed of a 1:1 mixture of 1-palmitoyl-2-oleoyl-phosphatidylserine
+(POPS) plus 1-palmitoyl-2-oleoyl-phosphatidylethanolamine (POPE) in
+the presence of 0.1 mM CaCl<sub>2</sub>.<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> We assumed that the two phospholipids had stoichiometries of <italic toggle="yes">C</italic>:<italic toggle="yes">P</italic> = 1:2 and 1:1 and affinities of <italic toggle="yes">K</italic><sub>P</sub> = 210 and 130, respectively.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> The stoichiometric equivalence point of such bilayers is
+43 mol % cholesterol. To convert the experimental cholesterol concentrations
+from the reported percent of total lipid weight to mol %, we assumed
+molecular weights of 387 and 740 for <italic toggle="yes">C</italic> and <italic toggle="yes">P</italic>, respectively. The midpoint of the curve was 8.3 wt %,
+which corresponds to 12.7 mol % cholesterol. The protein values for
+BK listed in <xref rid="tbl4" ref-type="other">Table <xref rid="tbl4" ref-type="other">4</xref></xref> were used in the simulations. As predicted by the model, the curves
+intersect at their half-saturation values (see the <xref rid="sec2" ref-type="other">Methods</xref> section).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr4" position="float" orientation="portrait" xlink:href="bi3c00567_0004.jpg"/></fig><table-wrap id="tbl4" position="float" orientation="portrait"><label>Table 4</label><caption><title>Values Used for BK in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" char="." colspan="1" rowspan="1">curve</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">n</italic></th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">K</italic><sub>Ln</sub></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">R</italic><sup>2</sup></th><th style="border:none;" align="center" colspan="1" rowspan="1">code</th></tr></thead><tbody><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">563</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.66</td><td style="border:none;" align="left" colspan="1" rowspan="1">red line</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">1 × 10<sup>11</sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.90</td><td style="border:none;" align="left" colspan="1" rowspan="1">blue line</td></tr></tbody></table></table-wrap></sec><sec id="sec3.5"><title>M192I Variant of Kir3.4*</title><p>This mutant recombinant homotetrameric
+potassium channel was recently characterized.<sup><xref ref-type="bibr" rid="ref41">41</xref></sup> The cholesterol dependence of its conductance was altered by the
+mutation in three ways. First, while cholesterol activated the wild
+type (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>), it
+inhibited the variant (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). Second, whereas the open probability of the unmodified
+channel in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref> appeared to have first-order dependence on cholesterol concentration,
+the data for the mutant were better matched by assuming <italic toggle="yes">n</italic> = 4 rather than <italic toggle="yes">n</italic> = 1. Third, the mutant protein
+was far more avid for cholesterol than the wild type (i.e., <italic toggle="yes">K</italic><sub>L1</sub> = 700 vs 35, respectively). Consequently,
+its sterol threshold was shifted far to the left. <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> shows that the sterol affinity
+of the phospholipid strongly influences the binding isotherm of a
+protein. However, given that the Kir3.4* and the M192I variant were
+analyzed in the same bilayer environment, the striking difference
+in their isotherms can be ascribed to the alteration in the protein.</p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Simulation of the binding of cholesterol to Kir3.4* M182I channels.
+Experimental data (symbols; taken from Figure 4D in ref (<xref ref-type="bibr" rid="ref41">41</xref>)) represent the conductance
+of single channels in a planar bilayer composed of a 1:1 mixture of
+1-palmitoyl-2-oleoyl-phosphatidylserine (POPS) and 1-palmitoyl-2-oleoyl-phosphatidylethanolamine
+(POPE).<sup><xref ref-type="bibr" rid="ref41">41</xref></sup> We assumed that the two phospholipids
+had <italic toggle="yes">C</italic>:<italic toggle="yes">P</italic> stoichiometries of 1:2 and
+1:1 and affinities of <italic toggle="yes">K</italic><sub>p</sub> = 210 and 130,
+respectively.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> The stoichiometric equivalence
+point of such bilayers is 43 mol % cholesterol. The computed curves
+used the protein values listed in <xref rid="tbl5" ref-type="other">Table <xref rid="tbl5" ref-type="other">5</xref></xref>. As predicted by the model, the curves intersect
+at their half-saturation values (see the <xref rid="sec2" ref-type="other">Methods</xref> section).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr5" position="float" orientation="portrait" xlink:href="bi3c00567_0005.jpg"/></fig><table-wrap id="tbl5" position="float" orientation="portrait"><label>Table 5</label><caption><title>Values Used for Kir3.4* M182I in <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="×" span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" char="." colspan="1" rowspan="1">curve</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">n</italic></th><th style="border:none;" align="center" char="×" colspan="1" rowspan="1"><italic toggle="yes">K</italic><sub>Ln</sub></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">R</italic><sup>2</sup></th><th style="border:none;" align="center" colspan="1" rowspan="1">code</th></tr></thead><tbody><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="×" colspan="1" rowspan="1">7 × 10<sup>2</sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.77</td><td style="border:none;" align="left" colspan="1" rowspan="1">blue line</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="×" colspan="1" rowspan="1">2.4 × 10<sup>11</sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.93</td><td style="border:none;" align="left" colspan="1" rowspan="1">red line</td></tr></tbody></table></table-wrap></sec><sec id="sec3.6"><title>Nicotinic Acetylcholine Receptor (AChR)</title><p>This pentameric
+cation channel has complex allosteric behavior and specific binding
+sites for cholesterol.<sup><xref ref-type="bibr" rid="ref42">42</xref>,<xref ref-type="bibr" rid="ref43">43</xref></sup> The data in <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref> show the sterol dependence
+of a conformational switch in the receptor from a desensitized to
+a resting state.<sup><xref ref-type="bibr" rid="ref44">44</xref></sup> Simulation with <italic toggle="yes">n</italic> = 1 (curve 1) gives a poor match to the data, and the
+threshold for <italic toggle="yes">n</italic> = 5 (curve 3) is too sharp. On the
+other hand, assuming modest cooperativity (i.e., <italic toggle="yes">n</italic> = 2, curve 2) provides an excellent match. Calculations using <italic toggle="yes">n</italic> = 3 or <italic toggle="yes">n</italic> = 4 give intermediate simulations,
+while varying the affinity of the phospholipids moves these cooperative
+curves to lower and higher thresholds as in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> (not shown). The threshold of the curve
+was far to the left of that predicted for the phospholipids. Thus,
+both the cooperativity of the protein and competition with the phospholipids
+contributed to the position and contour of curve 2, the best-matched
+simulation.</p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>Simulation of the binding of cholesterol to nicotinic acetylcholine
+receptors. Experimental data (symbols; taken from Figure 1C in ref (<xref ref-type="bibr" rid="ref44">44</xref>)) represent the labeling
+of the protein by a conformationally sensitive radioactive diazirine
+probe in vesicles composed of 3:1 dioleoylphosphatidylcholine/dioleoylphosphatidic
+acid (DOPC/DOPA).<sup><xref ref-type="bibr" rid="ref44">44</xref></sup> We assumed sterol affinities
+of <italic toggle="yes">K</italic><sub>P</sub> = 930 and 200, respectively, for
+the two phospholipids and a <italic toggle="yes">C</italic>:<italic toggle="yes">P</italic> stoichiometry
+of 1:2 for both.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> The stoichiometric equivalence
+point of such bilayers is 33 mol % cholesterol. The simulations used
+the protein values listed in <xref rid="tbl6" ref-type="other">Table <xref rid="tbl6" ref-type="other">6</xref></xref>. As predicted by the model, the curves intersect at
+their half-saturation values (see the <xref rid="sec2" ref-type="other">Methods</xref> section).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr6" position="float" orientation="portrait" xlink:href="bi3c00567_0006.jpg"/></fig><table-wrap id="tbl6" position="float" orientation="portrait"><label>Table 6</label><caption><title>Values Used in <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="×" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" char="." colspan="1" rowspan="1">curve</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">n</italic></th><th style="border:none;" align="center" char="×" colspan="1" rowspan="1"><italic toggle="yes">K</italic><sub>Ln</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">code</th></tr></thead><tbody><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="×" colspan="1" rowspan="1">9.5 × 10<sup>2</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1">black</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="char" char="×" colspan="1" rowspan="1">9 × 10<sup>5</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1">red</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="×" colspan="1" rowspan="1">7.7 × 10<sup>14</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1">blue</td></tr></tbody></table></table-wrap><p>The sterol affinity of the protein subunit, <italic toggle="yes">K</italic><sub>L1</sub> = 950, is an order of magnitude greater than that of the
+proteins shown in <xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref>–<xref rid="fig3" ref-type="fig">3</xref>. The corresponding free-energy
+change is Δ<italic toggle="yes">G</italic>° = −17.2 kJ/mol. An
+earlier molecular dynamics simulation suggested an energy of interaction
+of cholesterol with subunits of the receptor of −25 to −50
+kJ/mol.<sup><xref ref-type="bibr" rid="ref45">45</xref></sup> However, those determinations
+were performed in vacuo rather than in a bilayer.</p></sec><sec id="sec3.7"><title>Simulated Isotherms for Five Transporters in Cell Membranes</title><p>The model posits that the value for <italic toggle="yes">K</italic><sub>Ln</sub> does not vary with the phospholipid environment of a protein. This
+allowed us to apply the <italic toggle="yes">K</italic><sub>Ln</sub> values obtained
+above to model five of those proteins in a plasma membrane bilayer
+(<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>). (We did
+not include the M192I mutant of Kir3.4* in <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref> because its biological relevance is uncertain).
+The midpoints of the simulations for the three low-affinity transporters
+(curves 3–5 in <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>) fell near the resting cholesterol concentration assumed
+for the plasma membrane, ∼43 mol %.<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> In contrast, the two high-affinity transport proteins with <italic toggle="yes">n</italic> = 4 (curve 2) and <italic toggle="yes">n</italic> = 2 (curve 1) had
+thresholds to the left of the physiological rest point; this predicts
+that they are saturated with the sterol in the resting plasma membrane.</p><fig id="fig7" position="float" orientation="portrait"><label>Figure 7</label><caption><p>Simulation of the association of cholesterol with five transporters
+in a hypothetical plasma membrane. Using the values obtained above
+for <italic toggle="yes">K</italic><sub>Ln</sub> and <italic toggle="yes">n</italic>, we simulated
+sterol binding curves for the proteins in their native environment,
+the plasma membrane. The bilayer was represented by a 1:1 mixture
+of two phospholipids with stoichiometries of <italic toggle="yes">C</italic>:<italic toggle="yes">P</italic> = 1:1 and 1:2 and sterol association constants of 5000
+and 2500, respectively.<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref25">25</xref></sup> The stoichiometric
+equivalence point of such bilayers is 43 mol % cholesterol. The values
+for the affinities of the proteins are given in <xref rid="tbl7" ref-type="other">Table <xref rid="tbl7" ref-type="other">7</xref></xref>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr7" position="float" orientation="portrait" xlink:href="bi3c00567_0007.jpg"/></fig><table-wrap id="tbl7" position="float" orientation="portrait"><label>Table 7</label><caption><title>Values Used in <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="char" char="." span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" char="." colspan="1" rowspan="1">curve</th><th style="border:none;" align="center" colspan="1" rowspan="1">protein</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">n</italic></th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">K</italic><sub>Ln</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">code</th></tr></thead><tbody><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">AChR</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">9 × 10<sup>5</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1">blue line</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">BK</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">1 × 10<sup>11</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1">red dash</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">GAT</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">100</td><td style="border:none;" align="left" colspan="1" rowspan="1">black line</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">Kir3.4*</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">35</td><td style="border:none;" align="left" colspan="1" rowspan="1">red line</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">Kir2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">100</td><td style="border:none;" align="left" colspan="1" rowspan="1">blue dash</td></tr></tbody></table></table-wrap><p>Endomembranes (i.e., the cytoplasmic organelles taken as a whole)
+appear to have a very low cholesterol content (namely, ≤10
+mol %) and a very low cholesterol affinity.<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref25">25</xref></sup> It was of interest to simulate the association of the integral membrane
+proteins with cholesterol in such an environment. <xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref> suggests that proteins with
+modest cholesterol affinity (namely, those characterized in <xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref>–<xref rid="fig3" ref-type="fig">3</xref>) would be partially filled with cholesterol in
+the weakly-avid intracellular compartment, while the oligomers with
+high affinity and cooperativity would be essentially saturated. Of
+course, the cholesterol content of various organelles such as the
+endoplasmic reticulum and distal Golgi membranes differs, and the
+maturation and modifications of these proteins presumably vary among
+them. Thus, this exercise is simply heuristic.</p><fig id="fig8" position="float" orientation="portrait"><label>Figure 8</label><caption><p>Simulation of the association of cholesterol with proteins in membranes
+with the phospholipid characteristics of hypothetical endomembranes.
+We used the values for <italic toggle="yes">K</italic><sub>Ln</sub> and <italic toggle="yes">n</italic> for five of the transporters studied above and endomembranes
+that contained a 30/70 mixture of two phospholipids with stoichiometries
+of <italic toggle="yes">C</italic>:<italic toggle="yes">P</italic> = 1:1 and 1:2 and sterol
+association constants <italic toggle="yes">K</italic><sub>P</sub> = 21 and 10,
+respectively.<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> The stoichiometric equivalence
+point of such bilayers is 39 mol % cholesterol. The characteristics
+of the proteins are given in <xref rid="tbl8" ref-type="other">Table <xref rid="tbl8" ref-type="other">8</xref></xref>.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr8" position="float" orientation="portrait" xlink:href="bi3c00567_0008.jpg"/></fig><table-wrap id="tbl8" position="float" orientation="portrait"><label>Table 8</label><caption><title>Values Used in <xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="char" char="." span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" char="." colspan="1" rowspan="1">curve</th><th style="border:none;" align="center" colspan="1" rowspan="1">protein</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">n</italic></th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">K</italic><sub>Ln</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">code</th></tr></thead><tbody><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">AChR</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">9 × 10<sup>5</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1">blue line</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="left" colspan="1" rowspan="1">BK</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">1 × 10<sup>11</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1">red dash</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="left" colspan="1" rowspan="1">GAT</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">100</td><td style="border:none;" align="left" colspan="1" rowspan="1">black line</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="left" colspan="1" rowspan="1">Kir3.4*</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">35</td><td style="border:none;" align="left" colspan="1" rowspan="1">red line</td></tr><tr><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">Kir2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="left" colspan="1" rowspan="1">100</td><td style="border:none;" align="left" colspan="1" rowspan="1">blue dash</td></tr></tbody></table></table-wrap></sec></sec><sec id="sec4"><title>Discussion and Conclusions</title><p>Cholesterol affects the structure and function of a variety of
+plasma membrane proteins (see the <xref rid="sec1" ref-type="other">Introduction</xref> section). As illustrated by the figures, the activity of these proteins
+can have a deeply sigmoidal dependence on membrane cholesterol concentration.
+These thresholds will reflect both the cooperative binding of the
+sterol by oligomeric proteins and competition by membrane phospholipids
+for cholesterol.<sup><xref ref-type="bibr" rid="ref46">46</xref></sup> Here, we have explored
+a computational model that estimates the cholesterol association constants
+and binding stoichiometries of integral membrane proteins based on
+their competition for the sterol with the membrane phospholipids.</p><p>The approach was tested by matching simulations to the cholesterol
+dependence curves for the activities of six integral membrane proteins.
+GAT, Kir2, and Kir3.4* did not appear to bind cholesterol cooperatively;
+that is, <italic toggle="yes">n</italic> = 1 gave the best matches in <xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref>–<xref rid="fig3" ref-type="fig">3</xref>. Even so, these proteins could have bound multiple
+cholesterol molecules noncooperatively. The deep sigmoidicity of the
+isotherms suggests that their sterol affinities are weak (namely, <italic toggle="yes">K</italic><sub>L1</sub> = 35–100) compared to those of typical
+phospholipids, the <italic toggle="yes">K</italic><sub>P</sub> values of which
+are in the range of 100–5000.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup><xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref> suggests that the
+cholesterol dependence of these proteins would have a threshold near
+stoichiometric equivalence with the plasma membrane phospholipids,
+∼43 mol %. This is the homeostatically regulated physiologic
+set point of plasma membrane cholesterol.<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> Thus, as previously proposed, such proteins might have evolved to
+respond acutely to small variations in the concentration of plasma
+membrane cholesterol at its resting level.<sup><xref ref-type="bibr" rid="ref30">30</xref></sup></p><p>The data for the other three oligomers were not well fit using <italic toggle="yes">n</italic> = 1 (<xref rid="fig4" ref-type="fig">Figures <xref rid="fig4" ref-type="fig">4</xref></xref>–<xref rid="fig6" ref-type="fig">6</xref>). Rather, they appeared to
+bind the sterol cooperatively. Furthermore, their subunit association
+constants were roughly an order of magnitude greater than those of
+the three noncooperative proteins (<xref rid="tbl9" ref-type="other">Table <xref rid="tbl9" ref-type="other">9</xref></xref>). <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref> suggests that this form of the BK channel and the
+acetylcholine receptor are saturated with cholesterol at the physiological
+set point of the plasma membrane; all else being equal, they might
+therefore be insensitive to small variations in its sterol concentration
+in vivo.</p><table-wrap id="tbl9" position="float" orientation="portrait"><label>Table 9</label><caption><title>Cholesterol Binding Characteristics
+Estimated for Six Transporters</title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">protein</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">figure</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">n</italic></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">subunit <italic toggle="yes">K</italic><sub>L1</sub></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">subunit Δ<italic toggle="yes">G</italic>°, kJ/mol</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">GAT</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">100</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">–11.4</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">Kir3.4*</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">35</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">–8.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">Kir2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">100</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">–11.4</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">BK</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">563</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">–15.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">Kir3.4* M182I</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">700</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">–16.2</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">AChR</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">6</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">950</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">–17.0</td></tr></tbody></table></table-wrap><p><xref rid="tbl9" ref-type="other">Table <xref rid="tbl9" ref-type="other">9</xref></xref> gives the
+free-energy changes inferred for the association of cholesterol with
+the six transporters. The values are in the middle of a range of estimates
+(from less than −5 to greater than −50 kJ/mol) computed
+by different methods for multiple binding sites on a variety of integral
+membrane proteins.<sup><xref ref-type="bibr" rid="ref14">14</xref>−<xref ref-type="bibr" rid="ref21">21</xref>,<xref ref-type="bibr" rid="ref45">45</xref></sup> Notably, the cluster of Δ<italic toggle="yes">G</italic>° values obtained here (namely, −8.8 to −17.0
+kJ/mol) falls in the range of those determined for G protein-coupled
+receptors by molecular dynamics and docking methods (namely, Δ<italic toggle="yes">G</italic>° = −12.9 to −20.0 kJ/mol); see the
+supplement to Lee.<sup><xref ref-type="bibr" rid="ref20">20</xref></sup></p><p>The present analysis has limitations. (a) The experimental data
+sets were sparse, undermining the precision of the estimates of the
+sterol association constants and, especially, the binding stoichiometries,
+which depend strongly on the contour of the isotherm. In this model,
+however, the curves computed for all binding stoichiometries of a
+protein intersect at the same membrane cholesterol concentration and
+therefore have the same <italic toggle="yes">K</italic><sub>L1</sub> value (see
+the <xref rid="sec2" ref-type="other">Methods</xref> section). Consequently, good estimates
+of the sterol affinity of the subunit of an oligomer can be secured
+even when its stoichiometry is uncertain. (b) The model may be too
+simple, given the complex behavior of many membrane proteins.<sup><xref ref-type="bibr" rid="ref47">47</xref></sup> For example, a protein might not be an ideal
+oligomer with <italic toggle="yes">n</italic> values that are integers, as assumed
+here. Also, the model stipulates that the only effect of the bilayer
+on the binding of the sterol to the protein is through competition
+by the phospholipids while, in reality, other kinds of interactions
+may obtain.<sup><xref ref-type="bibr" rid="ref4">4</xref></sup> On the other hand, the matches
+of simulation to data were satisfactory without the need for a more
+elaborate model. (c) In vitro may not replicate in vivo. For example,
+the nearly complete inhibition by cholesterol of the type of BK channel
+studied in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref> might not occur in vivo where factors such as cytoplasmic calcium,
+membrane voltage, and accessory proteins serve as physiologic regulators.<sup><xref ref-type="bibr" rid="ref38">38</xref>,<xref ref-type="bibr" rid="ref40">40</xref></sup> In this regard, the model could be useful in comparing values obtained
+for a plasma membrane protein in vitro and in vivo. (d) The analysis
+does not enumerate individual sterol binding sites on a protein or
+report on dynamics or other molecular features. Rather, it characterizes
+the equilibrium binding reaction that affects protein activity. (e)
+The <italic toggle="yes">K</italic><sub>Ln</sub> values obtained depend on characteristics
+assumed for the phospholipid mixtures. Only approximations are available
+for some of these.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> This might not be
+a big problem, however. For example, doubling or halving the <italic toggle="yes">K</italic><sub>P</sub> value assigned to curve 3 in <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref> (namely, changing the <italic toggle="yes">K</italic><sub>P</sub> from 200 to 100 or 400) yielded <italic toggle="yes">K</italic><sub>L1</sub> values of 55 and 190 rather than the best match, <italic toggle="yes">K</italic><sub>L1</sub> = 100. The flanking <italic toggle="yes">K</italic><sub>L1</sub> estimates correspond to Δ<italic toggle="yes">G</italic>°
+values of −9.9 and −13.0, not far from the best match:
+Δ<italic toggle="yes">G</italic>° = −11.4 kJ/mol. Thus, the <italic toggle="yes">K</italic><sub>Ln</sub> values we have obtained should be meaningful
+despite their uncertain accuracy. (f) Could the experimental sigmoidal
+isotherms simply reflect cooperative cholesterol binding by the protein
+without competition by the phospholipids? Some of our simulations
+were consistent with this supposition (not shown). However, the extensive
+evidence for sterol–phospholipid complexation makes the central
+premise of the model secure.<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref23">23</xref></sup></p><p>The model should be applicable to any integral membrane protein
+or other ligand that binds cholesterol; for example, Patched and Scap-Insig.<sup><xref ref-type="bibr" rid="ref20">20</xref>,<xref ref-type="bibr" rid="ref48">48</xref></sup> Future applications will surely deliver better estimates of <italic toggle="yes">K</italic><sub>Ln</sub> and <italic toggle="yes">n</italic> by analyzing more
+detailed sterol dependence isotherms. Liposomes, planar bilayers,
+intact cells, and other membrane preparations can be studied. It would
+be best to employ synthetic bilayers containing a single phospholipid
+species with a stoichiometry of <italic toggle="yes">C</italic>/<italic toggle="yes">P</italic> = 1:1 and a well-determined cholesterol affinity, for example, 1-palmitoyl-2-oleoyl-<italic toggle="yes">sn</italic>-glycero-3-phosphocholine (POPC).<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> For the study of plasma membrane proteins in situ, the characteristics
+of erythrocyte phospholipids can be used as the reference, as in <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>.<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref29">29</xref></sup> The model posits that <italic toggle="yes">K</italic><sub>Ln</sub> and <italic toggle="yes">n</italic> will not vary from one bilayer environment to another;
+this is a testable premise. For example, the influence of charged
+phospholipids can be examined. In this regard, the values obtained
+for proteins in their native plasma membranes might reflect the influence
+of physiological factors; therefore, how they differ from those obtained
+using synthetic bilayers should be informative. The method enables
+not only the study of individual proteins in different environments
+but also the comparison of a variety of proteins under identical conditions.
+Such information might shed light on why these proteins have evolved
+to associate with sterols in the first place.</p></sec></body><back><notes id="notes-1" notes-type="si"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/10.1021/acs.biochem.3c00567?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acs.biochem.3c00567</ext-link>.<list id="silist" list-type="simple"><list-item><p>Duplicate description of the model, the computational
+code, and the derivation of eqs (5) and (6) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.biochem.3c00567/suppl_file/bi3c00567_si_001.pdf">PDF</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="bi3c00567_si_001.pdf" position="float" orientation="portrait"><caption><p>bi3c00567_si_001.pdf</p></caption></media></supplementary-material></sec><notes notes-type="COI-statement" id="notes-2"><p>The authors
+declare no competing financial interest.</p></notes><ack><title>Acknowledgments</title><p>The authors thank Francisco Barrantes (Pontifical Catholic
+University of Argentina), Anna Bukiya (University of Tennessee Health
+Science Center), Irena Levitan (University of Illinois at Chicago),
+and Eduardo Perozo (University of Chicago).</p></ack><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Song</surname><given-names>Y. L.</given-names></name>; <name name-style="western"><surname>Kenworthy</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Sanders</surname><given-names>C. R.</given-names></name>
+<article-title>Cholesterol as a co-solvent and a
+ligand for membrane proteins</article-title>. <source>Protein Sci.</source>
+<year>2014</year>, <volume>23</volume>, <fpage>1</fpage>–<lpage>22</lpage>. <pub-id pub-id-type="doi">10.1002/pro.2385</pub-id>.<pub-id pub-id-type="pmcid">PMC3892294</pub-id><pub-id pub-id-type="pmid">24155031</pub-id></mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Gimpl</surname><given-names>G.</given-names></name>
+<article-title>Interaction
+of G protein coupled receptors and cholesterol</article-title>. <source>Chem. Phys. Lipids</source>
+<year>2016</year>, <volume>199</volume>, <fpage>61</fpage>–<lpage>73</lpage>. <pub-id pub-id-type="doi">10.1016/j.chemphyslip.2016.04.006</pub-id>.<pub-id pub-id-type="pmid">27108066</pub-id>
+</mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="book" id="cit3"><person-group person-group-type="allauthors"><name name-style="western"><surname>Fantini</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Epand</surname><given-names>R.
+M.</given-names></name>; <name name-style="western"><surname>Barrantes</surname><given-names>F. J.</given-names></name></person-group><article-title>Cholesterol-Recognition
+Motifs in Membrane Proteins</article-title>. In <source>Direct Mechanisms
+in Cholesterol Modulation of Protein Function</source>; <person-group person-group-type="editor"><name name-style="western"><surname>RosenhouseDantsker</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Bukiya</surname><given-names>A. N.</given-names></name></person-group>, Eds.; <series>Advances in Experimental Medicine and Biology</series><year>2019</year>; pp <fpage>3</fpage>–<lpage>25</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/978-3-030-14265-0_1</pub-id><pub-id pub-id-type="pmid">31098808</pub-id></mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Muller</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Jiang</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Lihan</surname><given-names>M. Y.</given-names></name>; <name name-style="western"><surname>Pant</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Mahinthichaichan</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Trifan</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Tajkhorshid</surname><given-names>E.</given-names></name>
+<article-title>Characterization
+of Lipid-Protein Interactions and Lipid-Mediated Modulation of Membrane
+Protein Function through Molecular Simulation</article-title>. <source>Chem. Rev.</source>
+<year>2019</year>, <volume>119</volume>, <fpage>6086</fpage>–<lpage>6161</lpage>. <pub-id pub-id-type="doi">10.1021/acs.chemrev.8b00608</pub-id>.<pub-id pub-id-type="pmid">30978005</pub-id>
+<pub-id pub-id-type="pmcid">PMC6506392</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Duncan</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Song</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>
+<article-title>Lipid-Dependent Regulation of Ion
+Channels and G Protein-Coupled Receptors: Insights from Structures
+and Simulations</article-title>. <source>Annu. Rev. Pharmacol. Toxicol.</source>
+<year>2020</year>, <volume>60</volume>, <fpage>31</fpage>–<lpage>50</lpage>. <pub-id pub-id-type="doi">10.1146/annurev-pharmtox-010919-023411</pub-id>.<pub-id pub-id-type="pmid">31506010</pub-id>
+</mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Duncan</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Corey</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>
+<article-title>Defining how multiple lipid species
+interact with inward rectifier potassium (Kir2) channels</article-title>. <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>2020</year>, <volume>117</volume>, <fpage>7803</fpage>–<lpage>7813</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1918387117</pub-id>.<pub-id pub-id-type="pmid">32213593</pub-id>
+<pub-id pub-id-type="pmcid">PMC7149479</pub-id></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Marlow</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Kuenze</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Sanders</surname><given-names>C. R.</given-names></name>; <name name-style="western"><surname>Meiler</surname><given-names>J.</given-names></name>
+<article-title>Structural
+determinants of cholesterol recognition in helical integral membrane
+proteins</article-title>. <source>Biophys. J.</source>
+<year>2021</year>, <volume>120</volume>, <fpage>1592</fpage>–<lpage>1604</lpage>. <pub-id pub-id-type="doi">10.1016/j.bpj.2021.02.028</pub-id>.<pub-id pub-id-type="pmid">33640379</pub-id>
+<pub-id pub-id-type="pmcid">PMC8204209</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="book" id="cit8"><person-group person-group-type="allauthors"><name name-style="western"><surname>Bukiya</surname><given-names>A. N.</given-names></name>; <name name-style="western"><surname>Rosenhouse-Dantsker</surname><given-names>A.</given-names></name></person-group><article-title>From
+Crosstalk to Synergism: The Combined Effect of Cholesterol and PI(4,5)P2
+on Inwardly Rectifying Potassium Channels</article-title>. In <source>Cholesterol and PI(4,5)P2 in Vital Biological Functions: From Coexistence
+to Crosstalk</source>; <person-group person-group-type="editor"><name name-style="western"><surname>Dantsker</surname><given-names>A. R.</given-names></name></person-group>, Ed.; <publisher-name>Springer International Publishing</publisher-name>: <publisher-loc>Cham</publisher-loc>, <year>2023</year>; pp <fpage>169</fpage>–<lpage>191</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/978-3-031-21547-6_6</pub-id><pub-id pub-id-type="pmid">36988881</pub-id></mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Isu</surname><given-names>U. H.</given-names></name>; <name name-style="western"><surname>Badiee</surname><given-names>S. A.</given-names></name>; <name name-style="western"><surname>Khodadadi</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Moradi</surname><given-names>M.</given-names></name>
+<article-title>Cholesterol in Class
+C GPCRs: Role, Relevance, and Localization</article-title>. <source>Membranes</source>
+<year>2023</year>, <volume>13</volume>, <fpage>301</fpage><pub-id pub-id-type="doi">10.3390/membranes13030301</pub-id>.<pub-id pub-id-type="pmid">36984688</pub-id>
+<pub-id pub-id-type="pmcid">PMC10056374</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Levental</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Lyman</surname><given-names>E.</given-names></name>
+<article-title>Regulation of membrane protein structure and function by their lipid
+nano-environment</article-title>. <source>Nat. Rev. Mol. Cell Biol.</source>
+<year>2023</year>, <volume>24</volume>, <fpage>107</fpage>–<lpage>122</lpage>. <pub-id pub-id-type="doi">10.1038/s41580-022-00524-4</pub-id>.<pub-id pub-id-type="pmid">36056103</pub-id>
+<pub-id pub-id-type="pmcid">PMC9892264</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Song</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Hustedt</surname><given-names>E. J.</given-names></name>; <name name-style="western"><surname>Brandon</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Sanders</surname><given-names>C. R.</given-names></name>
+<article-title>Competition between
+homodimerization and cholesterol binding to the C99 domain of the
+amyloid precursor protein</article-title>. <source>Biochemistry</source>
+<year>2013</year>, <volume>52</volume>, <fpage>5051</fpage>–<lpage>5064</lpage>. <pub-id pub-id-type="doi">10.1021/bi400735x</pub-id>.<pub-id pub-id-type="pmid">23865807</pub-id>
+<pub-id pub-id-type="pmcid">PMC3758481</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Papadopoulos</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Suelves</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Perrin</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Vadukul</surname><given-names>D. M.</given-names></name>; <name name-style="western"><surname>Vrancx</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Constantinescu</surname><given-names>S. N.</given-names></name>; <name name-style="western"><surname>Kienlen-Campard</surname><given-names>P.</given-names></name>
+<article-title>Structural Determinant of β-Amyloid
+Formation: From Transmembrane Protein Dimerization to β-Amyloid
+Aggregates</article-title>. <source>Biomedicines</source>
+<year>2022</year>, <volume>10</volume>, <fpage>2753</fpage><pub-id pub-id-type="doi">10.3390/biomedicines10112753</pub-id>.<pub-id pub-id-type="pmid">36359274</pub-id>
+<pub-id pub-id-type="pmcid">PMC9687742</pub-id></mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Lee</surname><given-names>J. Y.</given-names></name>; <name name-style="western"><surname>Lyman</surname><given-names>E.</given-names></name>
+<article-title>Predictions for cholesterol interaction sites on the A2A adenosine
+receptor</article-title>. <source>J. Am. Chem. Soc.</source>
+<year>2012</year>, <volume>134</volume>, <fpage>16512</fpage>–<lpage>16515</lpage>. <pub-id pub-id-type="doi">10.1021/ja307532d</pub-id>.<pub-id pub-id-type="pmid">23005256</pub-id>
+<pub-id pub-id-type="pmcid">PMC3652312</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Rosenhouse-Dantsker</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Noskov</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Durdagi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Logothetis</surname><given-names>D. E.</given-names></name>; <name name-style="western"><surname>Levitan</surname><given-names>I.</given-names></name>
+<article-title>Identification of novel cholesterol-binding regions
+in Kir2 channels</article-title>. <source>J. Biol. Chem.</source>
+<year>2013</year>, <volume>288</volume>, <fpage>31154</fpage>–<lpage>31164</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M113.496117</pub-id>.<pub-id pub-id-type="pmid">24019518</pub-id>
+<pub-id pub-id-type="pmcid">PMC3829427</pub-id></mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Domicevica</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Koldsø</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Biggin</surname><given-names>P. C.</given-names></name>
+<article-title>Multiscale molecular dynamics simulations
+of lipid interactions with P-glycoprotein in a complex membrane</article-title>. <source>J. Mol. Graphics Modell.</source>
+<year>2018</year>, <volume>80</volume>, <fpage>147</fpage>–<lpage>156</lpage>. <pub-id pub-id-type="doi">10.1016/j.jmgm.2017.12.022</pub-id>.<pub-id pub-id-type="pmid">29353693</pub-id></mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Corey</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Stansfeld</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>
+<article-title>The energetics of protein–lipid
+interactions as viewed by molecular simulations</article-title>. <source>Biochem. Soc. Trans.</source>
+<year>2020</year>, <volume>48</volume>, <fpage>25</fpage>–<lpage>37</lpage>. <pub-id pub-id-type="doi">10.1042/BST20190149</pub-id>.<pub-id pub-id-type="pmid">31872229</pub-id>
+<pub-id pub-id-type="pmcid">PMC7054751</pub-id></mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Hedger</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Koldso</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Chavent</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Siebold</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Rohatgi</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>
+<article-title>Cholesterol Interaction Sites on the Transmembrane
+Domain of the Hedgehog Signal Transducer and Class F G Protein-Coupled
+Receptor Smoothened</article-title>. <source>Structure</source>
+<year>2019</year>, <volume>27</volume>, <fpage>549</fpage>–<lpage>559 e542</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2018.11.003</pub-id>.<pub-id pub-id-type="pmid">30595453</pub-id>
+<pub-id pub-id-type="pmcid">PMC6408332</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Ansell</surname><given-names>T. B.</given-names></name>; <name name-style="western"><surname>Curran</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Horrell</surname><given-names>M. R.</given-names></name>; <name name-style="western"><surname>Pipatpolkai</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Letham</surname><given-names>S. C.</given-names></name>; <name name-style="western"><surname>Song</surname><given-names>W. L.</given-names></name>; <name name-style="western"><surname>Siebold</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Stansfeld</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>; <name name-style="western"><surname>Corey</surname><given-names>R. A.</given-names></name>
+<article-title>Relative Affinities of Protein-Cholesterol
+Interactions from Equilibrium Molecular Dynamics Simulations</article-title>. <source>J. Chem. Theory Comput.</source>
+<year>2021</year>, <volume>17</volume>, <fpage>6548</fpage>–<lpage>6558</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jctc.1c00547</pub-id>.<pub-id pub-id-type="pmid">34523933</pub-id>
+<pub-id pub-id-type="pmcid">PMC8515805</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Lee</surname><given-names>A. G.</given-names></name>
+<article-title>Interfacial
+binding sites for cholesterol on GABA(A) receptors and competition
+with neurosteroids</article-title>. <source>Biophys. J.</source>
+<year>2021</year>, <volume>120</volume>, <fpage>2710</fpage>–<lpage>2722</lpage>. <pub-id pub-id-type="doi">10.1016/j.bpj.2021.05.009</pub-id>.<pub-id pub-id-type="pmid">34022235</pub-id>
+<pub-id pub-id-type="pmcid">PMC8390853</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Lee</surname><given-names>A. G.</given-names></name>
+<article-title>The role
+of cholesterol binding in the control of cholesterol by the Scap–Insig
+system</article-title>. <source>Eur. Biophys. J.</source>
+<year>2022</year>, <volume>51</volume>, <fpage>385</fpage>–<lpage>399</lpage>. <pub-id pub-id-type="doi">10.1007/s00249-022-01606-z</pub-id>.<pub-id pub-id-type="pmid">35717507</pub-id>
+<pub-id pub-id-type="pmcid">PMC9233655</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Tzortzini</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Corey</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Kolocouris</surname><given-names>A.</given-names></name>
+<article-title>Comparative Study of Receptor-, Receptor
+State-, and Membrane- Dependent Cholesterol Binding Sites in A2A and
+A1 Adenosine Receptors Using Coarse-Grained Molecular Dynamics Simulations</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2023</year>, <volume>63</volume>, <fpage>928</fpage>–<lpage>949</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.2c01181</pub-id>.<pub-id pub-id-type="pmid">36637988</pub-id>
+</mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Lange</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Steck</surname><given-names>T. L.</given-names></name>
+<article-title>Cholesterol homeostasis and the escape tendency (activity)
+of plasma membrane cholesterol</article-title>. <source>Prog. Lipid
+Res.</source>
+<year>2008</year>, <volume>47</volume>, <fpage>319</fpage>–<lpage>332</lpage>. <pub-id pub-id-type="doi">10.1016/j.plipres.2008.03.001</pub-id>.<pub-id pub-id-type="pmid">18423408</pub-id>
+<pub-id pub-id-type="pmcid">PMC2659507</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Lange</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Steck</surname><given-names>T. L.</given-names></name>
+<article-title>Active cholesterol 20 years on</article-title>. <source>Traffic</source>
+<year>2020</year>, <volume>21</volume>, <fpage>662</fpage>–<lpage>674</lpage>. <pub-id pub-id-type="doi">10.1111/tra.12762</pub-id>.<pub-id pub-id-type="pmid">32930466</pub-id>
+</mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Steck</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Tabei</surname><given-names>S. M. A.</given-names></name>; <name name-style="western"><surname>Lange</surname><given-names>Y.</given-names></name>
+<article-title>A basic model for cell cholesterol
+homeostasis</article-title>. <source>Traffic</source>
+<year>2021</year>, <volume>22</volume>, <fpage>471</fpage>–<lpage>481</lpage>. <pub-id pub-id-type="doi">10.1111/tra.12816</pub-id>.<pub-id pub-id-type="pmid">34528339</pub-id>
+</mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Lange</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tabei</surname><given-names>S. M. A.</given-names></name>; <name name-style="western"><surname>Steck</surname><given-names>T. L.</given-names></name>
+<article-title>A basic model for the association
+of ligands with membrane cholesterol: application to cytolysin binding</article-title>. <source>J. Lipid Res.</source>
+<year>2023</year>, <volume>64</volume>, <elocation-id>100344</elocation-id><pub-id pub-id-type="doi">10.1016/j.jlr.2023.100344</pub-id>.<pub-id pub-id-type="pmid">36791915</pub-id>
+<pub-id pub-id-type="pmcid">PMC10119614</pub-id></mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>Yifrach</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Zandany</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Shem-Ad</surname><given-names>T.</given-names></name>
+<article-title>Chapter 8 - Examining Cooperative
+Gating Phenomena in Voltage-Dependent Potassium Channels: Taking the
+Energetic Approach</article-title>. <source>Methods Enzymol.</source>
+<year>2009</year>, <volume>466</volume>, <fpage>179</fpage>–<lpage>209</lpage>. <pub-id pub-id-type="doi">10.1016/S0076-6879(09)66008-0</pub-id>.<pub-id pub-id-type="pmid">21609862</pub-id>
+</mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="journal" id="cit27"><name name-style="western"><surname>Banerjee</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Das</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Gangopadhyay</surname><given-names>G.</given-names></name>
+<article-title>On the estimation of cooperativity in ion channel kinetics:
+Activation free energy and kinetic mechanism of Shaker K+ channel</article-title>. <source>J. Chem. Phys.</source>
+<year>2013</year>, <volume>138</volume>, <elocation-id>165102</elocation-id><pub-id pub-id-type="doi">10.1063/1.4801999</pub-id>.<pub-id pub-id-type="pmid">23635173</pub-id>
+</mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Morea</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Angelucci</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Tame</surname><given-names>J. R. H.</given-names></name>; <name name-style="western"><surname>Di Cera</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Bellelli</surname><given-names>A.</given-names></name>
+<article-title>Structural
+Basis of Sequential and Concerted Cooperativity</article-title>. <source>Biomolecules</source>
+<year>2022</year>, <volume>12</volume>, <fpage>1651</fpage><pub-id pub-id-type="doi">10.3390/biom12111651</pub-id>.<pub-id pub-id-type="pmid">36359000</pub-id>
+<pub-id pub-id-type="pmcid">PMC9687781</pub-id></mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>Lange</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tabei</surname><given-names>S. M. A.</given-names></name>; <name name-style="western"><surname>Ye</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Steck</surname><given-names>T. L.</given-names></name>
+<article-title>Stability and Stoichiometry
+of Bilayer Phospholipid–Cholesterol Complexes: Relationship
+to Cellular Sterol Distribution and Homeostasis</article-title>. <source>Biochemistry</source>
+<year>2013</year>, <volume>52</volume>, <fpage>6950</fpage>–<lpage>6959</lpage>. <pub-id pub-id-type="doi">10.1021/bi400862q</pub-id>.<pub-id pub-id-type="pmid">24000774</pub-id>
+<pub-id pub-id-type="pmcid">PMC3859718</pub-id></mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Lange</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Steck</surname><given-names>T. L.</given-names></name>
+<article-title>Active membrane cholesterol as a physiological effector</article-title>. <source>Chem. Phys. Lipids</source>
+<year>2016</year>, <volume>199</volume>, <fpage>74</fpage>–<lpage>93</lpage>. <pub-id pub-id-type="doi">10.1016/j.chemphyslip.2016.02.003</pub-id>.<pub-id pub-id-type="pmid">26874289</pub-id>
+</mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Scimemi</surname><given-names>A.</given-names></name>
+<article-title>Structure,
+function, and plasticity of GABA transporters</article-title>. <source>Front. Cell. Neurosci.</source>
+<year>2014</year>, <volume>8</volume>, <fpage>161</fpage><pub-id pub-id-type="doi">10.3389/fncel.2014.00161</pub-id>.<pub-id pub-id-type="pmid">24987330</pub-id>
+<pub-id pub-id-type="pmcid">PMC4060055</pub-id></mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Shouffani</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Kanner</surname><given-names>B. I.</given-names></name>
+<article-title>Cholesterol is required for the reconstruction of the
+sodium- and chloride-coupled, gamma-aminobutyric acid transporter
+from rat brain</article-title>. <source>J. Biol. Chem.</source>
+<year>1990</year>, <volume>265</volume>, <fpage>6002</fpage>–<lpage>6008</lpage>. <pub-id pub-id-type="doi">10.1016/S0021-9258(19)39282-8</pub-id>.<pub-id pub-id-type="pmid">2318845</pub-id>
+</mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Bukiya</surname><given-names>A. N.</given-names></name>; <name name-style="western"><surname>Osborn</surname><given-names>C. V.</given-names></name>; <name name-style="western"><surname>Kuntamallappanavar</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Toth</surname><given-names>P. T.</given-names></name>; <name name-style="western"><surname>Baki</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Kowalsky</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Oh</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Dopico</surname><given-names>A. M.</given-names></name>; <name name-style="western"><surname>Levitan</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Rosenhouse-Dantsker</surname><given-names>A.</given-names></name>
+<article-title>Cholesterol increases the open probability of cardiac
+KACh currents</article-title>. <source>Biochim. Biophys. Acta, Biomembr.</source>
+<year>2015</year>, <volume>1848</volume>, <fpage>2406</fpage>–<lpage>2413</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbamem.2015.07.007</pub-id>.<pub-id pub-id-type="pmid">26196595</pub-id></mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Romanenko</surname><given-names>V. G.</given-names></name>; <name name-style="western"><surname>Rothblat</surname><given-names>G. H.</given-names></name>; <name name-style="western"><surname>Levitan</surname><given-names>I.</given-names></name>
+<article-title>Modulation of endothelial inward-rectifier
+K+ current by optical isomers of cholesterol</article-title>. <source>Biophys. J.</source>
+<year>2002</year>, <volume>83</volume>, <fpage>3211</fpage>–<lpage>3222</lpage>. <pub-id pub-id-type="doi">10.1016/S0006-3495(02)75323-X</pub-id>.<pub-id pub-id-type="pmid">12496090</pub-id>
+<pub-id pub-id-type="pmcid">PMC1302398</pub-id></mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Fang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Emile</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Hsieh</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Osman</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Hashemi</surname><given-names>S. M.</given-names></name>; <name name-style="western"><surname>Davies</surname><given-names>P. F.</given-names></name>; <name name-style="western"><surname>Rothblat</surname><given-names>G. H.</given-names></name>; <name name-style="western"><surname>Wilensky</surname><given-names>R. L.</given-names></name>; <name name-style="western"><surname>Levitan</surname><given-names>I.</given-names></name>
+<article-title>Hypercholesterolemia
+suppresses inwardly rectifying K+ channels in aortic endothelium in
+vitro and in vivo</article-title>. <source>Circ. Res.</source>
+<year>2006</year>, <volume>98</volume>, <fpage>1064</fpage>–<lpage>1071</lpage>. <pub-id pub-id-type="doi">10.1161/01.RES.0000218776.87842.43</pub-id>.<pub-id pub-id-type="pmid">16556870</pub-id>
+</mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Lange</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Ye</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Steck</surname><given-names>T. L.</given-names></name>
+<article-title>Essentially all excess fibroblast cholesterol moves
+from plasma membranes to intracellular compartments</article-title>. <source>PLoS One</source>
+<year>2014</year>, <volume>9</volume>, <elocation-id>e98482</elocation-id><pub-id pub-id-type="doi">10.1371/journal.pone.0098482</pub-id>.<pub-id pub-id-type="pmid">25014655</pub-id>
+<pub-id pub-id-type="pmcid">PMC4094430</pub-id></mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>Hite</surname><given-names>R. K.</given-names></name>; <name name-style="western"><surname>Tao</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>MacKinnon</surname><given-names>R.</given-names></name>
+<article-title>Structural basis for gating the high-conductance Ca(2+)-activated
+K(+) channel</article-title>. <source>Nature</source>
+<year>2017</year>, <volume>541</volume>, <fpage>52</fpage>–<lpage>57</lpage>. <pub-id pub-id-type="doi">10.1038/nature20775</pub-id>.<pub-id pub-id-type="pmid">27974801</pub-id>
+<pub-id pub-id-type="pmcid">PMC5513477</pub-id></mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>North</surname><given-names>K. C.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Singh</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Zaytseva</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Slayden</surname><given-names>A. V.</given-names></name>; <name name-style="western"><surname>Bukiya</surname><given-names>A. N.</given-names></name>; <name name-style="western"><surname>Dopico</surname><given-names>A. M.</given-names></name>
+<article-title>Cholesterol Inhibition of Slo1 Channels
+Is Calcium-Dependent and Can Be Mediated by Either High-Affinity Calcium-Sensing
+Site in the Slo1 Cytosolic Tail</article-title>. <source>Mol. Pharmacol.</source>
+<year>2022</year>, <volume>101</volume>, <fpage>132</fpage>–<lpage>143</lpage>. <pub-id pub-id-type="doi">10.1124/molpharm.121.000392</pub-id>.<pub-id pub-id-type="pmid">34969832</pub-id>
+<pub-id pub-id-type="pmcid">PMC8969144</pub-id></mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Chang</surname><given-names>H. M.</given-names></name>; <name name-style="western"><surname>Reitstetter</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Mason</surname><given-names>R. P.</given-names></name>; <name name-style="western"><surname>Gruener</surname><given-names>R.</given-names></name>
+<article-title>Attenuation of channel
+kinetics and conductance by cholesterol: an interpretation using structural
+stress as a unifying concept</article-title>. <source>J. Membr. Biol.</source>
+<year>1995</year>, <volume>143</volume>, <fpage>51</fpage>–<lpage>63</lpage>. <pub-id pub-id-type="doi">10.1007/BF00232523</pub-id>.<pub-id pub-id-type="pmid">7714888</pub-id>
+</mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="journal" id="cit40"><name name-style="western"><surname>Bukiya</surname><given-names>A. N.</given-names></name>; <name name-style="western"><surname>Leo</surname><given-names>M. D.</given-names></name>; <name name-style="western"><surname>Jaggar</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Dopico</surname><given-names>A. M.</given-names></name>
+<article-title>Cholesterol activates
+BK channels by increasing KCNMB1 protein levels in the plasmalemma</article-title>. <source>J. Biol. Chem.</source>
+<year>2021</year>, <volume>296</volume>, <elocation-id>100381</elocation-id><pub-id pub-id-type="doi">10.1016/j.jbc.2021.100381</pub-id>.<pub-id pub-id-type="pmid">33556372</pub-id>
+<pub-id pub-id-type="pmcid">PMC7950327</pub-id></mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="journal" id="cit41"><name name-style="western"><surname>Corradi</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Bukiya</surname><given-names>A. N.</given-names></name>; <name name-style="western"><surname>Miranda</surname><given-names>W. E.</given-names></name>; <name name-style="western"><surname>Cui</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Plant</surname><given-names>L. D.</given-names></name>; <name name-style="western"><surname>Logothetis</surname><given-names>D. E.</given-names></name>; <name name-style="western"><surname>Tieleman</surname><given-names>D. P.</given-names></name>; <name name-style="western"><surname>Noskov</surname><given-names>S. Y.</given-names></name>; <name name-style="western"><surname>Rosenhouse-Dantsker</surname><given-names>A.</given-names></name>
+<article-title>A molecular
+switch controls the impact of cholesterol on a Kir channel</article-title>. <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>2022</year>, <volume>119</volume>, <elocation-id>e2109431119</elocation-id><pub-id pub-id-type="doi">10.1073/pnas.2109431119</pub-id>.<pub-id pub-id-type="pmid">35333652</pub-id>
+<pub-id pub-id-type="pmcid">PMC9060494</pub-id></mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="journal" id="cit42"><name name-style="western"><surname>Changeux</surname><given-names>J.-P.</given-names></name>
+<article-title>The nicotinic
+acetylcholine receptor: a typical “allosteric machine”</article-title>. <source>Philos. Trans. R. Soc., B</source>
+<year>2018</year>, <volume>373</volume>, <elocation-id>20170174</elocation-id><pub-id pub-id-type="doi">10.1098/rstb.2017.0174</pub-id>.<pub-id pub-id-type="pmcid">PMC5941169</pub-id><pub-id pub-id-type="pmid">29735728</pub-id></mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Barrantes</surname><given-names>F. J.</given-names></name>
+<article-title>Nanoscale
+interactions between the nicotinic acetylcholine receptor and cholesterol</article-title>. <source>Biocell</source>
+<year>2021</year>, <volume>45</volume> (<issue>6</issue>), <fpage>1479</fpage>–<lpage>1484</lpage>. <pub-id pub-id-type="doi">10.32604/biocell.2021.016502</pub-id>.</mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Hamouda</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Sanghvi</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Sauls</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Machu</surname><given-names>T. K.</given-names></name>; <name name-style="western"><surname>Blanton</surname><given-names>M. P.</given-names></name>
+<article-title>Assessing
+the lipid requirements of the Torpedo californica nicotinic acetylcholine
+receptor</article-title>. <source>Biochemistry</source>
+<year>2006</year>, <volume>45</volume>, <fpage>4327</fpage>–<lpage>4337</lpage>. <pub-id pub-id-type="doi">10.1021/bi052281z</pub-id>.<pub-id pub-id-type="pmid">16566607</pub-id>
+<pub-id pub-id-type="pmcid">PMC2527474</pub-id></mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Baier</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Fantini</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Barrantes</surname><given-names>F. J.</given-names></name>
+<article-title>Disclosure of cholesterol recognition
+motifs in transmembrane domains of the human nicotinic acetylcholine
+receptor</article-title>. <source>Sci. Rep.</source>
+<year>2011</year>, <volume>1</volume>, <fpage>69</fpage><pub-id pub-id-type="doi">10.1038/srep00069</pub-id>.<pub-id pub-id-type="pmid">22355588</pub-id>
+<pub-id pub-id-type="pmcid">PMC3216556</pub-id></mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Ferrell</surname><given-names>J. E.</given-names><suffix>Jr.</suffix></name>; <name name-style="western"><surname>Ha</surname><given-names>S. H.</given-names></name>
+<article-title>Ultrasensitivity part II: multisite
+phosphorylation, stoichiometric inhibitors, and positive feedback</article-title>. <source>Trends Biochem. Sci.</source>
+<year>2014</year>, <volume>39</volume>, <fpage>556</fpage>–<lpage>569</lpage>. <pub-id pub-id-type="doi">10.1016/j.tibs.2014.09.003</pub-id>.<pub-id pub-id-type="pmid">25440716</pub-id>
+<pub-id pub-id-type="pmcid">PMC4435807</pub-id></mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Zerbetto
+De Palma</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Recoulat Angelini</surname><given-names>A.
+A.</given-names></name>; <name name-style="western"><surname>Vitali</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>González Flecha</surname><given-names>F. L.</given-names></name>; <name name-style="western"><surname>Alleva</surname><given-names>K.</given-names></name>
+<article-title>Cooperativity in regulation
+of membrane protein function: phenomenological analysis of the effects
+of pH and phospholipids</article-title>. <source>Biophys. Rev.</source>
+<year>2023</year>, <volume>15</volume>, <fpage>721</fpage>–<lpage>731</lpage>. <pub-id pub-id-type="doi">10.1007/s12551-023-01095-0</pub-id>.<pub-id pub-id-type="pmid">37681089</pub-id>
+<pub-id pub-id-type="pmcid">PMC10480370</pub-id></mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Siebold</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Rohatgi</surname><given-names>R.</given-names></name>
+<article-title>The Inseparable Relationship Between Cholesterol and
+Hedgehog Signaling</article-title>. <source>Annu. Rev. Biochem.</source>
+<year>2023</year>, <volume>92</volume>, <fpage>273</fpage>–<lpage>298</lpage>. <pub-id pub-id-type="doi">10.1146/annurev-biochem-052521-040313</pub-id>.<pub-id pub-id-type="pmid">37001135</pub-id>
+<pub-id pub-id-type="pmcid">PMC10330520</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

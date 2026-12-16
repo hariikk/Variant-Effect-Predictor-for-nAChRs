@@ -1,0 +1,1009 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="feb413926" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">FEBS Open Bio</journal-id><journal-id journal-id-type="iso-abbrev">FEBS Open Bio</journal-id><journal-id journal-id-type="pmc-domain-id">2013</journal-id><journal-id journal-id-type="pmc-domain">febsopenbio</journal-id><journal-id journal-id-type="nlm-id">101580716</journal-id><journal-id journal-id-type="publisher-id">FEB4</journal-id><journal-title-group><journal-title>FEBS Open Bio</journal-title></journal-title-group><issn pub-type="epub">2211-5463</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11891765</article-id><article-id pub-id-type="pmcid-ver">PMC11891765.1</article-id><article-id pub-id-type="pmcaid">11891765</article-id><article-id pub-id-type="pmcaiid">11891765</article-id><article-id pub-id-type="pmid">39563477</article-id><article-id pub-id-type="doi">10.1002/2211-5463.13926</article-id><article-id pub-id-type="publisher-id">FEB413926</article-id><article-id pub-id-type="other">FEBSOPEN-24-0448.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="article-subject-classification"><subject>Gaba</subject></subj-group><subj-group subj-group-type="article-subject-classification"><subject>Toxicology</subject></subj-group><subj-group subj-group-type="article-subject-classification"><subject>Neurotransmitter Receptors</subject></subj-group><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Interrogating stonefish venom: small molecules present in envenomation caused by <italic toggle="no">Synanceia</italic> spp.</article-title><alt-title alt-title-type="right-running-head">Interrogating small molecules in stonefish venom</alt-title><alt-title alt-title-type="left-running-head">S. L. Saggiomo <italic toggle="no">et al.</italic>
+</alt-title></title-group><contrib-group><contrib id="feb413926-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Saggiomo</surname><given-names initials="SL">Silvia Luiza</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8228-9834</contrib-id><xref rid="feb413926-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="feb413926-curr-0001" ref-type="aff">
+<sup>3</sup>
+</xref><address><email>silvia.saggiomo@qimrberghofer.edu.au</email></address></contrib><contrib id="feb413926-cr-0002" contrib-type="author"><name name-style="western"><surname>Peigneur</surname><given-names initials="S">Steve</given-names></name><xref rid="feb413926-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="feb413926-cr-0003" contrib-type="author"><name name-style="western"><surname>Tytgat</surname><given-names initials="J">Jan</given-names></name><xref rid="feb413926-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="feb413926-cr-0004" contrib-type="author"><name name-style="western"><surname>Daly</surname><given-names initials="NL">Norelle L.</given-names></name><xref rid="feb413926-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="feb413926-cr-0005" contrib-type="author" corresp="yes"><name name-style="western"><surname>Wilson</surname><given-names initials="DT">David Thomas</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5047-0711</contrib-id><xref rid="feb413926-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>david.wilson4@jcu.edu.au</email></address></contrib></contrib-group><aff id="feb413926-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Australian Institute of Tropical Health and Medicine</named-content>
+<institution>James Cook University</institution>
+<city>Cairns</city>
+<country country="AU">Australia</country>
+</aff><aff id="feb413926-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Toxicology and Pharmacology</named-content>
+<institution>Katholieke Universiteit (KU) Leuven</institution>
+<country country="BE">Belgium</country>
+</aff><aff id="feb413926-curr-0001"><label>
+<sup>3</sup>
+</label>Present address:
+<named-content content-type="organisation-division">Hepatic Fibrosis Group</named-content>
+<institution>QIMR Berghofer Medical Research Institute</institution>
+<city>Brisbane</city>
+<country country="AU">Australia</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+S. L. Saggiomo, QIMR Berghofer, Hepatic Fibrosis Lab, Central, Level 7, 300 Herston Road, Herston, Brisbane, QLD 4006<break/>
+E‐mail: <email>silvia.saggiomo@qimrberghofer.edu.au</email>
+<break/>
+D. T. Wilson, James Cook University, Building E4, AITHM, 14‐88 McGregor Road Smithfield Cairns QLD 4878<break/>
+E‐mail: <email>david.wilson4@jcu.edu.au</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>20</day><month>11</month><year>2024</year></pub-date><pub-date pub-type="collection"><month>3</month><year>2025</year></pub-date><volume>15</volume><issue seq="50">3</issue><issue-id pub-id-type="pmc-issue-id">483812</issue-id><issue-id pub-id-type="doi">10.1002/feb4.v15.3</issue-id><fpage>399</fpage><lpage>414</lpage><history><date date-type="rev-recd"><day>08</day><month>10</month><year>2024</year></date><date date-type="received"><day>12</day><month>8</month><year>2024</year></date><date date-type="accepted"><day>04</day><month>11</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>20</day><month>11</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>11</day><month>03</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-09 04:56:39.713"><day>09</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2024 The Author(s). <italic toggle="yes">FEBS Open Bio</italic> published by John Wiley &amp; Sons Ltd on behalf of Federation of European Biochemical Societies.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="FEB4-15-399.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:FEB4-15-399.pdf"/><abstract><p>The stonefish <italic toggle="no">Synanceia verrucosa</italic> and <italic toggle="no">Synanceia horrida</italic> are arguably the most venomous fish species on earth and the culprits of severe stings in humans globally. Investigation into the venoms of these two species has mainly focused on protein composition, in an attempt to identify the most medically relevant proteins, such as the lethal verrucotoxin and stonustoxin components. This study, however, focused on medically relevant small molecules, and through nuclear magnetic resonance, mass spectroscopy, and fractionation techniques, we discovered and identified the presence of three molecules new to stonefish venom, namely γ‐aminobutyric acid (GABA), choline and <italic toggle="no">0</italic>‐acetylcholine, and provide the first report of GABA identified in a fish venom. Analysis of the crude venoms on human nicotinic acetylcholine receptors (nAChRs) and a GABA<sub>A</sub> receptor (GABA<sub>A</sub>R) showed <italic toggle="no">S. horrida</italic> venom could activate neuronal (α7) and adult muscle‐type (α1β1δε) nAChRs, while both crude <italic toggle="no">S. horrida</italic> and <italic toggle="no">S. verrucosa</italic> venoms activated the GABA<sub>A</sub>R (α1β2γ2). Cytotoxicity studies in immunologically relevant cells (human PBMCs) indicated the venoms possess cell‐specific cytotoxicity and analysis of the venom fractions on Na<sup>+</sup> channel subtypes involved in pain showed no activity. This work highlights the need to further investigate the small molecules found in venoms to help understand the mechanistic pathways of clinical symptoms for improved treatment of sting victims, in addition to the discovery of potential drug leads.</p></abstract><abstract abstract-type="graphical"><p>Molecular analysis of <italic toggle="no">Synanceia horrida</italic> (ShV) and <italic toggle="no">S. verrucosa</italic> (SvV) venoms identified three small molecules new to stonefish venom: Gamma‐aminobutyric acid (GABA), choline, and <italic toggle="no">0</italic>‐acetylcholine. Analysis on human nicotinic acetylcholine (nAChRs) and GABA<sub>A</sub> receptors showed activation of neuronal (α7) and adult muscle‐type (α1β1δε) nAChRs by ShV, while both ShV and SvV activated GABA<sub>A</sub>R (α1β2γ2).<boxed-text position="anchor" content-type="graphic" id="feb413926-blkfxd-0001" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="FEB4-15-399-g003.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="feb413926-kwd-0001">acetylcholine</kwd><kwd id="feb413926-kwd-0002">GABA</kwd><kwd id="feb413926-kwd-0003">stonefish</kwd><kwd id="feb413926-kwd-0004"><italic toggle="no">Synanceia</italic></kwd><kwd id="feb413926-kwd-0005">venom</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>Fonds Wetenschappelijk Onderzoek
+</institution><institution-id institution-id-type="doi">10.13039/501100003130</institution-id></institution-wrap></funding-source><award-id>G0E7120N</award-id><award-id>GOA4919N</award-id><award-id>GOC2319N</award-id></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>College of Public Health, Medical and Veterinary Sciences, James Cook University
+</institution><institution-id institution-id-type="doi">10.13039/501100024841</institution-id></institution-wrap></funding-source></award-group><award-group id="funding-0003"><funding-source><institution-wrap><institution>KU Leuven
+</institution><institution-id institution-id-type="doi">10.13039/501100004040</institution-id></institution-wrap></funding-source><award-id>PDM/19/164</award-id></award-group><award-group id="funding-0004"><funding-source>Australian Research Council Linkage Infrastructure Equipment and Facilities</funding-source><award-id>LE120100015</award-id><award-id>LE160100218</award-id></award-group></funding-group><counts><fig-count count="9"/><table-count count="0"/><page-count count="16"/><word-count count="10341"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.4 mode:remove_FC converted:10.03.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group id="feb413926-ntgp-0001"><fn id="feb413926-note-0001"><p>Edited by Alberto Alabe‐Girón.</p></fn></fn-group></notes></front><body id="feb413926-body-0001"><def-list list-content="abbreviations" id="feb413926-dl-0001"><title>Abbreviations</title><def-item><term id="feb413926-li-0001">1D</term><def id="feb413926-li-0002"><p>one‐dimensional</p></def></def-item><def-item><term id="feb413926-li-0003">2D</term><def id="feb413926-li-0004"><p>two‐dimensional</p></def></def-item><def-item><term id="feb413926-li-0005">ACh</term><def id="feb413926-li-0006"><p>acetylcholine</p></def></def-item><def-item><term id="feb413926-li-0007">COSY</term><def id="feb413926-li-0008"><p>correlated spectroscopy</p></def></def-item><def-item><term id="feb413926-li-0009">DA</term><def id="feb413926-li-0010"><p>dopamine</p></def></def-item><def-item><term id="feb413926-li-0011">DNA</term><def id="feb413926-li-0012"><p>deoxyribonucleic acid</p></def></def-item><def-item><term id="feb413926-li-0013">DPBS</term><def id="feb413926-li-0014"><p>Dulbecco's phosphate‐buffered saline</p></def></def-item><def-item><term id="feb413926-li-0015">FA</term><def id="feb413926-li-0016"><p>formic acid</p></def></def-item><def-item><term id="feb413926-li-0017">GABA</term><def id="feb413926-li-0018"><p>gamma‐aminobutyric acid</p></def></def-item><def-item><term id="feb413926-li-0019">GABA<sub>A</sub>R</term><def id="feb413926-li-0020"><p>gamma‐aminobutyric acid type A receptor</p></def></def-item><def-item><term id="feb413926-li-0021">His</term><def id="feb413926-li-0022"><p>histamine</p></def></def-item><def-item><term id="feb413926-li-0023">HMBC</term><def id="feb413926-li-0024"><p>heteronuclear multiple bond correlation</p></def></def-item><def-item><term id="feb413926-li-0025">hPBMCs</term><def id="feb413926-li-0026"><p>human peripheral blood mononuclear cells</p></def></def-item><def-item><term id="feb413926-li-0027">HSQC</term><def id="feb413926-li-0028"><p>heteronuclear single quantum coherence</p></def></def-item><def-item><term id="feb413926-li-0029">LC–MS</term><def id="feb413926-li-0030"><p>liquid chromatography‐mass spectrometry</p></def></def-item><def-item><term id="feb413926-li-0031">nAChRs</term><def id="feb413926-li-0032"><p>nicotinic acetylcholine receptors</p></def></def-item><def-item><term id="feb413926-li-0033">Na<sub>v</sub> Channel</term><def id="feb413926-li-0034"><p>voltage‐gated sodium channel</p></def></def-item><def-item><term id="feb413926-li-0035">NE</term><def id="feb413926-li-0036"><p>norepinephrine</p></def></def-item><def-item><term id="feb413926-li-0037">NMR</term><def id="feb413926-li-0038"><p>nuclear magnetic resonance</p></def></def-item><def-item><term id="feb413926-li-0039">NOESY</term><def id="feb413926-li-0040"><p>nuclear overhauser effect spectroscopy</p></def></def-item><def-item><term id="feb413926-li-0041">RP‐HPLC</term><def id="feb413926-li-0042"><p>reversed‐phase high performance liquid chromatography</p></def></def-item><def-item><term id="feb413926-li-0043">RPMI</term><def id="feb413926-li-0044"><p>Roswell Park Memorial Institute</p></def></def-item><def-item><term id="feb413926-li-0045">SDS/PAGE</term><def id="feb413926-li-0046"><p>sodium dodecyl sulfate/polyacrylamide</p></def></def-item><def-item><term id="feb413926-li-0047">SEC</term><def id="feb413926-li-0048"><p>size‐exclusion chromatography</p></def></def-item><def-item><term id="feb413926-li-0049">ShV</term><def id="feb413926-li-0050"><p>
+<italic toggle="yes">S. horrida</italic> venom</p></def></def-item><def-item><term id="feb413926-li-0051">SPE</term><def id="feb413926-li-0052"><p>solid‐phase extraction</p></def></def-item><def-item><term id="feb413926-li-0053">SvV</term><def id="feb413926-li-0054"><p>
+<italic toggle="yes">S. verrucosa</italic> venom</p></def></def-item><def-item><term id="feb413926-li-0055">TIC</term><def id="feb413926-li-0056"><p>total ion current</p></def></def-item><def-item><term id="feb413926-li-0057">TOCSY</term><def id="feb413926-li-0058"><p>total correlation spectroscopy</p></def></def-item><def-item><term id="feb413926-li-0059">Trp</term><def id="feb413926-li-0060"><p>tryptophan</p></def></def-item><def-item><term id="feb413926-li-0061">UV<sub>280 nm</sub>
+</term><def id="feb413926-li-0062"><p>ultraviolet light at 280 nanometers</p></def></def-item></def-list><p>Several venomous fish species produce painful and potentially lethal human envenomation. The Synanceiidae family, which incorporates the estuarine (<italic toggle="yes">Synanceia horrida</italic>) and reef stonefish (<italic toggle="yes">Synanceia verrucosa</italic>), is of particular note. These are regarded as the world's most venomous fish species [<xref rid="feb413926-bib-0001" ref-type="bibr">1</xref>] and are found throughout the warm waters of the Indo‐Pacific region and also in the Persian Gulf and the Red Sea [<xref rid="feb413926-bib-0002" ref-type="bibr">2</xref>]. As with many venomous fish, the venom apparatus present in the Synanceiidae family lacks musculature, so envenomation happens involuntarily as a defense mechanism [<xref rid="feb413926-bib-0003" ref-type="bibr">3</xref>]. Upon envenomation, severe pain can radiate from the affected limb to the regional lymphatics, where oedema and erythema may happen. Apart from these localized symptoms, systemic complications may develop, such as weakness, tachycardia, pulmonary oedema, convulsions, respiratory and/or cardiac failure [<xref rid="feb413926-bib-0002" ref-type="bibr">2</xref>], and death [<xref rid="feb413926-bib-0004" ref-type="bibr">4</xref>].</p><p>The mechanisms through which stonefish venoms give rise to the observed pathologies and symptoms still remain poorly understood. Venoms are generally composed of many different proteins, peptides, salts, and small molecules, which can act in synergy to produce toxic effects [<xref rid="feb413926-bib-0005" ref-type="bibr">5</xref>]. Characterization of these molecules can provide insight into the ecology of the animals, envenomation treatment, and also serve as inspiration for drug development, with several examples of venom‐derived compounds in preclinical or clinical development, or being used as marketed drugs [<xref rid="feb413926-bib-0006" ref-type="bibr">6</xref>, <xref rid="feb413926-bib-0007" ref-type="bibr">7</xref>, <xref rid="feb413926-bib-0008" ref-type="bibr">8</xref>]. Despite the medical importance of stonefish, there is still much to be characterized in terms of venom composition. Several compounds have been identified, which include large proteinaceous toxins such as verrucotoxin and stonustoxin, responsible for some of the lethal, haemolytic, neurotoxic, cytolytic, cardiotoxic, vasorelaxant, and inflammatory activities [<xref rid="feb413926-bib-0009" ref-type="bibr">9</xref>, <xref rid="feb413926-bib-0010" ref-type="bibr">10</xref>, <xref rid="feb413926-bib-0011" ref-type="bibr">11</xref>, <xref rid="feb413926-bib-0012" ref-type="bibr">12</xref>, <xref rid="feb413926-bib-0013" ref-type="bibr">13</xref>, <xref rid="feb413926-bib-0014" ref-type="bibr">14</xref>]. Cardioleputin, a 46 kDa protein that causes chronotropic and inotropic effects [<xref rid="feb413926-bib-0015" ref-type="bibr">15</xref>], a 45 kDa lectin that causes agglutination in rabbit erythrocytes [<xref rid="feb413926-bib-0016" ref-type="bibr">16</xref>], a cytolysin [<xref rid="feb413926-bib-0017" ref-type="bibr">17</xref>], and enzymes such as hyaluronidases, acetylcholinesterase, and phosphodiesterase have also been identified [<xref rid="feb413926-bib-0018" ref-type="bibr">18</xref>, <xref rid="feb413926-bib-0019" ref-type="bibr">19</xref>, <xref rid="feb413926-bib-0020" ref-type="bibr">20</xref>, <xref rid="feb413926-bib-0021" ref-type="bibr">21</xref>]. In terms of small molecules, dopamine, norepinephrine, tryptophan, and histamine have been reported [<xref rid="feb413926-bib-0022" ref-type="bibr">22</xref>, <xref rid="feb413926-bib-0023" ref-type="bibr">23</xref>]. However, a recent proteomic and transcriptomic analysis of components found in <italic toggle="yes">S. horrida</italic> venom also indicated the presence of numerous uncharacterised and unique toxins [<xref rid="feb413926-bib-0024" ref-type="bibr">24</xref>], which highlights the need for further investigation into stonefish venoms.</p><p>The present work explores components found in <italic toggle="yes">S. verrucosa</italic> and <italic toggle="yes">S. horrida</italic> venoms to further characterize their molecular composition. This was accomplished through the use of nuclear magnetic resonance spectroscopy, liquid chromatography‐mass spectrometry, and venom fractionation. Molecules not previously reported in fish venoms were discovered and identified, and the implications of these findings are discussed. We hope this manuscript inspires a search for molecules other than proteins and enzymes to better understand envenomation mechanisms.</p><sec sec-type="materials-and-methods" id="feb413926-sec-0002"><title>Materials and methods</title><sec id="feb413926-sec-0003"><title>Animal collection</title><p>Two different species of stonefish, <italic toggle="yes">S. verrucosa</italic> and <italic toggle="yes">S. horrida</italic>, were used in the experiments (ethics number A2572, James Cook University Animal Ethics Committee). Individuals were housed together and apart from other fish species at James Cook University Aquarium. Hereinafter, <italic toggle="yes">S. verrucosa</italic> venom will be referred to as SvV and <italic toggle="yes">S. horrida</italic> venom will be referred to as ShV.</p></sec><sec id="feb413926-sec-0004"><title>Venom collection</title><p>Venom was collected from either all of the dorsal spines or from a selected number. Milking was performed with at least a four‐week interval between milking events, based on venom regeneration times [<xref rid="feb413926-bib-0025" ref-type="bibr">25</xref>]. Venom collection was performed using a tube containing a membranous lid as previously reported [<xref rid="feb413926-bib-0026" ref-type="bibr">26</xref>]. Venom was immediately placed in an ice bath, centrifuged at 4 °C for 10 min at 20,627 gto remove particulates, and used for experiments as crude fresh venom or divided into aliquots, frozen, or lyophilized, and stored at −80 °C. Venom protein concentrations were assayed using a bicinchoninic acid (BCA) protein assay kit according to the manufacturer's instructions (Pierce Rapid Gold, ThermoFisher Scientific, Brisbane, Queensland, Australia; Cat <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="A53225">A53225</ext-link>). Frozen venom was allowed to thaw in an ice bath and lyophilized venom was rehydrated in Dulbecco's phosphate‐buffered saline (DPBS, ThermoFisher) prior to usage.</p></sec><sec id="feb413926-sec-0005"><title>Analytical assessment of crude venoms</title><sec id="feb413926-sec-0006"><title>
+<styled-content style="fixed-case" toggle="no">SDS</styled-content>‐<styled-content style="fixed-case" toggle="no">PAGE</styled-content> gel</title><p>Frozen SvV and lyophilized ShV were used for this experiment. SDS/PAGE gel was run on venoms mixed with Laemmli sample buffer (ThermoFisher) (1 : 1) to give a final volume of 20 μL, added into individual tubes, heated at 95 °C for 5 min before running electrophoresis at 150 V for approximately 60 min.</p></sec><sec id="feb413926-sec-0007"><title>Nuclear magnetic resonance (<styled-content style="fixed-case" toggle="no">NMR</styled-content>) spectroscopy</title><p>NMR spectroscopy was used to observe the presence of small molecules in crude SvV and ShV. Crude venoms were pooled from multiple spines of each individual fish for analysis. In addition, seven individual spines from SvV were also analyzed to investigate any differences in venom composition between spines.</p><p>NMR data were obtained as previously reported following standard procedures [<xref rid="feb413926-bib-0027" ref-type="bibr">27</xref>]. Spectra were recorded at 290 and 298 K on a Bruker Avance III 600 MHz spectrometer (Bruker, Billerica, MA, USA) equipped with a cryoprobe. Crude venom samples were prepared in 90% H<sub>2</sub>O/10% D<sub>2</sub>O (<italic toggle="yes">v</italic>/<italic toggle="yes">v</italic>) (99.9%, Cambridge Isotope Labs, Tewksbury, Massachusetts, United States of America), vortexed, and centrifuged prior to transfer to an NMR tube (Wilmad, 5 mm). One‐dimensional (1D) and two‐dimensional (2D) spectra were collected using standard Bruker pulse programs, and referenced to external 4,4‐dimethyl‐4‐silapentane‐1‐sulfonic acid (DSS; Cambridge Isotope Laboratories). The 1D data included a cpmgpr1d experiment to suppress the larger peptide and protein signals. The 2D spectra included TOCSY, NOESY, COSY, HMBC, <sup>13</sup>C‐HSQC, and <sup>15</sup>N‐HSQC experiments with TOCSY and NOESY mixing times of 80 and 500 ms, respectively. Spectra of crude SvV were also collected in 100% MeOD (Cambridge Isotope Labs, methanol‐d<sub>4</sub>) to observe peaks otherwise obscured by the water suppression. Spectra were analyzed with <sc>topspin</sc> v3.6.3 (Bruker).</p></sec><sec id="feb413926-sec-0008"><title>Liquid chromatography‐mass spectrometry (<styled-content style="fixed-case" toggle="no">LC</styled-content>–<styled-content style="fixed-case" toggle="no">MS</styled-content>)</title><p>LC–MS experiments were performed to further examine the molecular weights and venom compositions using standard procedures for LC–MS. Samples were mixed with LC–MS solvent A (H<sub>2</sub>O/0.1% formic acid (FA, Sigma‐Aldrich, Castle Hill, New South Wales, Australia) (1 : 2)), centrifuged, and the supernatant analyzed using a Shimadzu LCMS‐2020 mass spectrometer coupled to a Shimadzu Prominence HPLC system (Shimadzu, Kyoto, Japan). Solvent B contained 90% acetonitrile (ACN, Sigma‐Aldrich)/10% H<sub>2</sub>O/0.09% FA.</p><p>Crude venom samples were injected via an autosampler (Shimadzu SIL‐20ACHT) onto a RP‐HPLC column (Phenomenex Kinetex 5 μm C<sub>8</sub> 100 Å 50 x 2.1 mm; Phenomenex, Torrence, CA, USA) kept at 35 °C. Solvent was delivered by Shimadzu LC‐20 AD pumps at a flow rate of 0.250 mL·min<sup>−1</sup>, and the absorbance monitored at 214 nm and 280 nm (Shimadzu SPD‐20A detector). Mass spectra were collected in positive and negative ion modes (scan range <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> 200–2000), with a detector voltage of 1.15 kV, and nebulizing and drying gas flows set to 1.5 and 3.0 L·min<sup>−1</sup>, respectively. Crude venom samples were eluted with a 1% gradient (Solvent B: 0–80% in 80 min). Data were then analyzed with the Shimadzu LabSolutions v5.96 software (Shimadzu) and <sc>graphpad prism</sc> Ver 9.</p></sec></sec><sec id="feb413926-sec-0009"><title>Analytical assessment of fractions and partially purified small molecules</title><sec id="feb413926-sec-0010"><title>Size‐exclusion chromatography (<styled-content style="fixed-case" toggle="no">SEC</styled-content>)</title><p>SEC was performed with both SvV and ShV using standard procedures with the aim of fractionating the protein components of the venom. Crude venom samples were fractionated using an Agilent 1260 Infinity HPLC (Agilent Technologies, Hanover) and a Phenomenex Yarra 3 μm SEC‐2000, 300 × 7.8 mm column (Phenomenex). Venoms were diluted (1 : 1) with DPBS and centrifuged prior to loading. An isocratic elution of 100% DPBS at a flow rate of 0.8 mL·min<sup>−1</sup> for 60 min was used. Individual fractions were collected manually. SEC fractions were pooled from repeat experiments, freeze‐dried, and kept at −80 °C until they were required.</p></sec><sec id="feb413926-sec-0011"><title>Solid‐phase extraction (<styled-content style="fixed-case" toggle="no">SPE</styled-content>)</title><p>Solid‐phase extraction columns (Phenomenex Strata C18‐U 55 μm 70 Å) were used to partially purify the small molecules found in both SvV and ShV. The column was first equilibrated twice with 1 mL 100% methanol and washed twice with 1 mL 100% H<sub>2</sub>O prior to loading the venom samples. The column was then washed with 1 mL 5% methanol/H<sub>2</sub>O, and the partially purified small molecules were eluted with 100% methanol prior to dilution and freeze‐drying, and later rehydrated and analyzed using NMR spectroscopy.</p></sec><sec id="feb413926-sec-0012"><title>
+<styled-content style="fixed-case" toggle="no">NMR</styled-content> and <styled-content style="fixed-case" toggle="no">LC</styled-content>–<styled-content style="fixed-case" toggle="no">MS</styled-content> of venom fractions and partially purified small molecules</title><p>Individual SEC fractions from SvV and ShV were analyzed with NMR spectroscopy and LC–MS. NMR spectra were recorded using the methods applied to the crude venoms, and LC–MS samples were run as described above except using a reversed‐phase C<sub>18</sub> column (Phenomenex Aeris, 3.6 μm PEPTIDE, XB‐C18, 150 × 2.1 mm, 100 Å) and with the inclusion of a desalting step (0% B, 10 min) followed by a 1% gradient of solvent B (0–60% B, 60 min) over a scan range of 95–2000 <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> in positive and negative modes. Data were then analyzed with TopSpin NMR software (Bruker), Shimadzu LabSolutions v5.96 software (Shimadzu) and GraphPad Prism Ver 9.</p></sec></sec><sec id="feb413926-sec-0013"><title>Biological assessment of crude venoms, fractions and partially purified small molecules</title><sec id="feb413926-sec-0014"><title>Cytotoxicity assessment of stonefish venom in whole blood T cell lymphocytes</title><p>As fish venoms are known to possess immunomodulatory activity [<xref rid="feb413926-bib-0028" ref-type="bibr">28</xref>], these venoms were tested for the first time in whole blood T‐cell lymphocytes to ascertain cytotoxicity. Human blood was obtained from healthy donors and drawn by a trained phlebotomist (ethics number H6702, James Cook University Human Ethics Committee). All participants provided written informed consent. The study was carried out according to the rules of the Declaration of Helsinki of 1975. Human T‐cell lymphocytes (peripheral blood mononuclear cells [hPBMCs]) were purified from whole blood using standard procedures [<xref rid="feb413926-bib-0029" ref-type="bibr">29</xref>] and were either used immediately or cryopreserved. Cells that were cryopreserved were centrifuged at 400 <bold>
+<italic toggle="yes">g</italic>
+</bold> for 5 min to remove any medium and were resuspended in freezing buffer at the desired concentration. Cells were transferred into 1 mL cryovials (Cryo.s vials, Greiner Bio‐One) and frozen using a standard freezing device (Corning CoolCell FTS30 or LX) with a controlled freezing rate to −80 °C, and subsequently transferred to liquid nitrogen within 48 h for long‐term storage.</p><p>Cryopreserved cells were thawed and diluted in R10 medium (ThermoFisher RPMI‐1640 medium with 10% ThermoFisher FBS) in a 1 : 10 ratio, then centrifuged at 400 <bold>
+<italic toggle="yes">g</italic>
+</bold> for 5 min. The cell pellet was resuspended in R10 medium and treated with 20 μL of DNase‐I (Merck) at 37 °C for a minimum of 20 min to ensure DNA digestion and prevention of negative effects from dead cell debris. The cell pellet was washed twice to remove DNase at 500 <italic toggle="yes">g</italic> for 5 min and resuspended with R10 medium each time. After resuspension, an automated cell counter (OLS CASY 2.5, OMNI Life Sciences) analyzed and obtained viable cell numbers.</p><p>Lyophilised crude venom and fractions from SEC and SPE were reconstituted with DPBS at different concentrations (20–7.5 μg·mL<sup>−1</sup>). Briefly, hPBMCs were centrifuged and seeded at 100 000 per well in triplicate in a white flat‐bottom opaque 96‐well plate (BMG Labtech, Mornington, Victoria, Australia). Lysis buffer (positive control), DPBS (negative control), and venom treatments were then added. Fluorescence was measured at six different time points with a plate reader FLUOStar Omega (BMG Labtech) following the manufacturer's protocol (CellTox Green, Promega, Alexandria, New South Wales, Australia). Some fractions could not be tested due to insufficient sample amounts (fraction 2 from SvV and fraction 4 from ShV).</p></sec><sec id="feb413926-sec-0015"><title>Electrophysiology</title><p>Due to the intense pain sting victims report and the role of sodium channels (Na<sub>v</sub>) such as nicotinic acetylcholine receptors (nAChRs) and the γ‐aminobutyric acid type A receptor (GABA<sub>A</sub>R) in pain, the influence of crude ShV and SvV on these channels/receptors was investigated. The effects of crude lyophilized ShV and SvV were tested on human neuronal (α7) and adult muscle‐type (α1β1δε) nAChRs, and α1β2γ2 GABA<sub>A</sub>R. For experiments on sodium channels, SEC fractions from SvV were analyzed on rNa<sub>V</sub>1.3, mNa<sub>V</sub>1.6, hNa<sub>V</sub>1.7, hNa<sub>V</sub>1.8, and hNa<sub>V</sub>1.9_C4. ShV was not tested due to insufficient venom amounts. Expression of sodium channels, nAChRs and GABA<sub>A</sub>R in <italic toggle="yes">Xenopus laevis</italic> oocytes used T7 or SP6 mMESSAGE‐mMACHINE transcription kits (Ambion, Brisbane, Queensland, Australia ). Oocytes were injected with 50 nL of cRNA (1 ng·mL<sup>−1</sup>) and incubated in ND96 solution with 96 m<sc>m</sc> NaCl, 1.8 m<sc>m</sc> CaCl<sub>2</sub>, 2 m<sc>m</sc> KCl, 1 m<sc>m</sc> MgCl<sub>2</sub>, and 5 m<sc>m</sc> HEPES (pH = 7.4), supplemented with 50 mg·L<sup>−1</sup> gentamycin sulphate. Recordings were achieved using a Geneclamp 500 amplifier (Molecular Devices, Sunnyvale, CA, USA) and controlled by a pClamp data acquisition system (Axon Instruments, Foster City, CA, USA) with a ND96 bath solution. Voltage and current electrodes were then filled with 3 <sc>m</sc> KCl with resistance kept between 0.7 and 1.5 MΩ. Elicited currents were sampled at 20 kHz and filtered at 2 kHz with the use of a four‐pole low‐pass Bessel filter. Leak subtraction was performed using a ‐P/4 protocol. Data were obtained for three or more independent experiments.</p><p>For the α1β2γ2 GABA<sub>A</sub>R, cells were clamped at −70 mV. A protocol of two pulses of 10 m<sc>m</sc> γ‐aminobutyric acid (GABA, Sigma) agonist for 30 s and a 3‐min washout interval between each pulse was performed. For nAChRs, the oocytes were voltage‐clamped at a holding potential of −70 mV. Acetylcholine (ACh, Sigma) was applied via gravity‐fed tubes until peak current amplitude was obtained (1–3 s), with 1‐ to 2‐min washout periods between applications. The nAChRs were gated by a variable time‐duration pulse of ACh (10 μ<sc>m</sc> for αβδε and 20 μ<sc>m</sc> for α7) for the different nAChR subtypes at 2 mL·min<sup>−1</sup>. Data were sampled at 500 Hz and filtered at 200 Hz. Peak current amplitude was measured before and after peptide incubation. Venoms were lyophilized and reconstituted in 25 μL (ShV) and 10 μL (SvV) ND96 buffer, and 5 μL ShV and 3 μL SvV used per experiment. Samples were added directly to the bath via pipette.</p><p>For oocytes expressing Na<sub>V</sub> channels, currents were evoked by a 100 ms depolarization to the voltage corresponding to the maximal activation of the channels in control conditions from a holding potential of −90 mV. Lyophilized SvV fractions were reconstituted in 500 μL ND96 buffer and 20 μL applied directly to the bath via pipette.</p></sec></sec></sec><sec sec-type="results" id="feb413926-sec-0016"><title>Results</title><p>Venom samples from <italic toggle="yes">S. verrucosa</italic> and <italic toggle="yes">S. horrida</italic> were analyzed using SDS/PAGE, SEC, LC–MS, and NMR spectroscopy to provide insight into their molecular composition. SEC was used to fractionate the venom and the activity profile of the crude venom and fractions was assessed through cytotoxicity and electrophysiology studies.</p><sec id="feb413926-sec-0017"><title>Molecular analysis of crude stonefish venoms</title><p>Analysis of the stonefish venoms using SDS/PAGE indicated that the venom is dominated by components with a molecular weight of approximately 75 kDa (Fig. <xref rid="feb413926-fig-0001" ref-type="fig">1</xref>), most likely corresponding to the monomer subunits of the verrucotoxin [<xref rid="feb413926-bib-0014" ref-type="bibr">14</xref>], neoverrucotoxin [<xref rid="feb413926-bib-0030" ref-type="bibr">30</xref>], and stonustoxin [<xref rid="feb413926-bib-0031" ref-type="bibr">31</xref>] proteins previously characterized. There were also several proteins with molecular weights between 10 and 15 kDa. Interspecies differences were evident, with some components at around 250 kDa present in ShV, but not in SvV, whereas SvV had darker bands around 17 and 47 kDa (Fig. <xref rid="feb413926-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="Fig." id="feb413926-fig-0001" orientation="portrait"><label>Fig. 1</label><caption><p>SDS‐PAGE gel of stonefish venoms. Molecular weight standards in kDa are highlighted at both ends (lanes 1 and 10). ShV in lanes 2 and 6 are technical replicates and SvV in lanes 4 and 5 are technical replicates. ShV in lane 3 is a second biological replicate. Lanes 7–9 (marked as “other”) are unrelated samples.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="FEB4-15-399-g002.jpg"/></fig><p>LC–MS analyses were also carried out with reversed‐phase C<sub>8</sub> and C<sub>18</sub> columns to observe separation of proteins and the relatively small‐molecular‐weight components found in the venoms. Representative LC–MS total ion current (TIC) and UV<sub>280 nm</sub> chromatograms of the SvV and ShV samples are shown in Fig. <xref rid="feb413926-fig-0002" ref-type="fig">2</xref>. Crude venoms contained masses between 12 069 and 17 376 Da, consistent with the SDS/PAGE data, and also contained several small molecules ranging in molecular weight from 103 to 564 Da (Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>). The larger proteins (&gt; 47 kDa) were not evident in the LC–MS data.</p><fig position="float" fig-type="Fig." id="feb413926-fig-0002" orientation="portrait"><label>Fig. 2</label><caption><p>Liquid Chromatography‐Mass Spectrometry TIC and UV<sub>280 nm</sub> chromatograms of <italic toggle="yes">Synanceia verrucosa</italic> and <italic toggle="yes">Synanceia horrida</italic> venoms. (A) TIC and (B) UV absorbance (280 nm). LC–MS chromatograms run on a Phenomenex Kinetex (5 μm, C8, 100 Å, 50 × 2.1 mm) column.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="FEB4-15-399-g001.jpg"/></fig><p>NMR analysis of crude venoms highlighted the presence of several small molecules (MW 103 to 564 Da), consistent with the LC–MS data (Figs <xref rid="feb413926-fig-0003" ref-type="fig">3</xref> and <xref rid="feb413926-fig-0004" ref-type="fig">4</xref>). Identification of the predominant small molecules within the venoms was possible based on characteristic chemical shifts and sharp peaks in the 1D spectra and interactions observed in the 2D spectra, but some less abundant components remain unidentified in both venoms.</p><fig position="float" fig-type="Fig." id="feb413926-fig-0003" orientation="portrait"><label>Fig. 3</label><caption><p>One‐dimensional NMR spectra of stonefish venoms. (A) <italic toggle="yes">Synanceia verrucosa</italic> and (B) <italic toggle="yes">Synanceia horrida</italic> frozen crude venoms showing the presence and chemical structures of norepinephrine (confirmed in both venoms), gamma‐aminobutyric acid (novel in both venoms), and dopamine (confirmed only in ShV). Peak “d” for norepinephrine at around 4.6 ppm is not evident due to water suppression, but its presence was confirmed by running the SvV sample in methanol‐d4. The assignments were derived based on <sup>1</sup>H NMR spectra recorded at 600 MHz.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="FEB4-15-399-g009.jpg"/></fig><fig position="float" fig-type="Fig." id="feb413926-fig-0004" orientation="portrait"><label>Fig. 4</label><caption><p>Inset of the one‐dimensional NMR spectrum from <italic toggle="yes">Synanceia horrida</italic> (Fig. <xref rid="feb413926-fig-0003" ref-type="fig">3</xref>, panel B; 0–4.6 ppm) showing the presence of choline and O‐acetylcholine. These were only observed and identified in samples from ShV. The assignments were derived based on 1H NMR spectrum recorded at 600 MHz.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="FEB4-15-399-g006.jpg"/></fig><p>Crude ShV NMR analysis showed a more complex <sup>1</sup>H NMR spectrum than SvV (Fig. <xref rid="feb413926-fig-0003" ref-type="fig">3</xref>). Our analysis revealed for the first time the presence of gamma‐aminobutyric acid (GABA) in both ShV and SvV (Fig. <xref rid="feb413926-fig-0003" ref-type="fig">3</xref>), and the presence of choline and <italic toggle="yes">O</italic>‐acetylcholine in ShV (Fig. <xref rid="feb413926-fig-0004" ref-type="fig">4</xref>). Norepinephrine was confirmed in both venoms, whereas dopamine could only be confirmed in ShV (not found in SvV). The presence of these molecules was confirmed by their molecular weights in the LC–MS data (Fig. <xref rid="feb413926-fig-0005" ref-type="fig">5</xref> and Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>). Furthermore, NMR data indicated that norepinephrine and GABA are found in approximately the same quantities (~ 1 : 1) in SvV, and norepinephrine, GABA, and dopamine are present in similar quantities (~ 1 : 1 : 1) in ShV. NMR analysis of the individual spines from SvV did not show any differences in small molecule composition between each spine.</p><fig position="float" fig-type="Fig." id="feb413926-fig-0005" orientation="portrait"><label>Fig. 5</label><caption><p>TIC Liquid Chromatography‐Mass Spectrometry chromatograms of <italic toggle="yes">Synanceia verrucosa</italic> and <italic toggle="yes">Synanceia horrida</italic> venoms in positive ion mode. (A) <italic toggle="yes">Synanceia verrucosa</italic> venom: The molecular weights of gamma‐aminobutyric acid and norepinephrine have been emphasized at 2.3 min (103.187 and 169.120 Da, respectively), and (B) <italic toggle="yes">S. horrida</italic> venom: gamma‐aminobutyric acid and choline have been emphasized at 1.7 min (103.233 Da and <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic>* 104.24 for choline), <italic toggle="yes">O</italic>‐acetylcholine at 2.4 min (145.191 Da), dopamine at 3.2 min (153.186 Da), and norepinephrine at 2.3 min. Other molecules yet to be identified were also highlighted (Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>). LC–MS chromatograms run on a Phenomenex Kinetex (5 μ, C8, 100 Å, 50 × 2.1 mm) column.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="FEB4-15-399-g005.jpg"/></fig></sec><sec id="feb413926-sec-0018"><title>Molecular analysis of fractionated stonefish venom</title><p>Crude venoms were fractionated in DPBS using SEC. The profiles were similar for the two stonefish species, where SvV was separated into five different fractions (Fig. <xref rid="feb413926-fig-0006" ref-type="fig">6A</xref>), and ShV was separated into four fractions (Fig. <xref rid="feb413926-fig-0006" ref-type="fig">6B</xref>).</p><fig position="float" fig-type="Fig." id="feb413926-fig-0006" orientation="portrait"><label>Fig. 6</label><caption><p>Size‐exclusion chromatography of crude stonefish venoms. (A) <italic toggle="yes">Synanceia verrucosa</italic> and (B) <italic toggle="yes">Synanceia horrida</italic> venom SEC chromatograms at 280 nm (Phenomenex Yarra 3 μm SEC‐2000 300 × 7.8 mm column). Individual fractions are numbered. Shaded areas in red were not incorporated.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="FEB4-15-399-g007.jpg"/></fig><p>LC–MS and NMR analyses were used to investigate the composition of the individual SEC fractions of SvV and ShV. LC–MS data revealed that SEC fractions primarily contained small proteins around 11 892–17 375 Da (Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>). NMR and LC–MS analyses of the five SEC fractions from SvV showed that fraction 1 was mainly composed of a small protein of 13 960 Da (Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>). GABA was found in fraction 2 together with the 13 960 Da protein. Norepinephrine (NE) was found in fraction 3 along with a 17 375 Da small protein (Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>). NE was also present in fraction 4, which also contained three other major small proteins (13 232, 13 260, and 12 365 Da). Fraction 5 was mainly composed of the 12 365 Da protein (Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>).</p><p>Analysis of ShV SEC fractions revealed that fraction 1 was mainly composed of a 14 007 Da protein, which was also detectable in all fractions in lesser amounts (Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>). GABA was observed in fraction 2 with two other major proteins (11 892 and 11 920 Da). These two proteins were also the main constituents of fraction 3 along with NE, dopamine, choline, and <italic toggle="yes">O</italic>‐acetylcholine. Fraction 4 contained proteins with sizes of 12 068, 13 776, and 14 007 Da. Other small molecules or proteins remain to be identified in both venoms (Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>).</p><p>In addition, SPE was used to perform a low‐resolution separation of the crude venom to isolate the small molecules from the proteins and salts of the crude venom samples. NMR and LC–MS analyses of the SPE fractions showed a similar profile to the crude venoms, also indicating a less complex venom composition for SvV compared with ShV. Further analysis of the SPE fraction NMR spectrum indicated the presence of NE and GABA.</p><sec id="feb413926-sec-0019"><title>Bioactivity assessment of stonefish venoms</title><p>Analysis of the cytotoxicity of the crude venom, SEC and SPE fractions was performed using a fluorescence‐based kit. Neither the crude venoms nor the fractions displayed significant cytotoxicity toward hPBMCs at the concentrations tested for either stonefish species (Fig. <xref rid="feb413926-fig-0007" ref-type="fig">7</xref>). Due to sample limitations, the cytotoxicity assay only used one biological donor and allowed for technical replicates only. Assessment of fraction 2 from SvV, or fraction 4 from ShV, was also not carried out because of limited material. Based on the cytotoxicity results from crude venom and the other isolated fractions, it is unlikely that these untested fractions would be cytotoxic toward hPBMCs.</p><fig position="float" fig-type="Fig." id="feb413926-fig-0007" orientation="portrait"><label>Fig. 7</label><caption><p>Cellular toxicity of crude stonefish venoms and respective fractions on human PBMCs. Results are the cellular response of hPBMCs to either (A) crude <italic toggle="yes">Synanceia verrucosa</italic>, SEC and SPE fractions, or (B) crude <italic toggle="yes">Synanceia horrida</italic> venom and SEC fractions. Concentrations of each fraction tested are given, but not all fractions were tested due to insufficient sample availability. Data shown as mean fluorescence ± SD of three technical replicates (<italic toggle="yes">n</italic> = 1). Lines illustrate time course of cellular toxicity measured for 24 h according to fluorescence (RFU) levels. Untreated cells are negative controls (black circle); lysed cells are positive controls (red square); venom treatments are shown in different colors.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="FEB4-15-399-g008.jpg"/></fig><p>Due to the significant pain experienced in clinical symptoms of stonefish envenomation, SEC fractions from SvV were tested on voltage‐gated sodium channels associated with pain transmission [<xref rid="feb413926-bib-0032" ref-type="bibr">32</xref>]. Electrophysiology assays of the SvV SEC fractions on rNa<sub>V</sub>1.3, mNa<sub>V</sub>1.6, hNa<sub>V</sub>1.7, hNa<sub>V</sub>1.8, and hNa<sub>V</sub>1.9_C4 expressed in <italic toggle="yes">Xenopus laevis</italic> oocytes did not show any activity. Furthermore, due to the presence of ACh and GABA in the venoms, crude SvV and ShV were tested on nAChRs and the GABA<sub>A</sub>R. Supporting our findings, ShV activated human adult muscle‐type (α1β1δε) and neuronal (α7) nAChRs (Fig. <xref rid="feb413926-fig-0008" ref-type="fig">8</xref>). Both ShV and SvV showed activation of the human GABA<sub>A</sub> receptor α1β2γ2 (Fig. <xref rid="feb413926-fig-0008" ref-type="fig">8</xref>).</p><fig position="float" fig-type="Fig." id="feb413926-fig-0008" orientation="portrait"><label>Fig. 8</label><caption><p>Activity of crude stonefish venoms on human nAChRs and GABA<sub>A</sub>Rs expressed in <italic toggle="yes">Xenopus laevis</italic> oocytes. Shown are representative traces of currents through the corresponding receptors in control (black) and after application of venom. The black arrow indicates the application of 10 μ<sc>m</sc> ACh (αβδε), 20 μ<sc>m</sc> ACh (α7), or 10 m<sc>m</sc> GABA (α1β2γ2). The blue arrow indicates the application of crude <italic toggle="yes">Synanceia verrucosa</italic> venom, the red arrow indicates the application of crude <italic toggle="yes">Synanceia horrida</italic> venom.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="FEB4-15-399-g004.jpg"/></fig></sec></sec></sec><sec sec-type="discussion" id="feb413926-sec-0020"><title>Discussion</title><p>Small molecules are often overlooked in venom analyses. This study identified some of the small molecules present in stonefish venoms. We identified choline and <italic toggle="yes">O</italic>‐acetylcholine in <italic toggle="yes">S. horrida</italic> venom for the first time, and GABA in both <italic toggle="yes">S. verrucosa</italic> and <italic toggle="yes">S. horrida</italic> venoms, which constitutes the first documentation of this neurotransmitter in fish venoms.</p><sec id="feb413926-sec-0021"><title>Molecular analysis of stonefish venoms</title><p>Norepinephrine (NE), dopamine (DA), tryptophan (Trp), and histamine (His) have been previously reported in stonefish venoms [<xref rid="feb413926-bib-0022" ref-type="bibr">22</xref>, <xref rid="feb413926-bib-0023" ref-type="bibr">23</xref>]. Our study confirmed NE in both venoms but did not detect Trp and His, and DA was only evident in ShV. Previously in SvV, NE was reported as the most dominant small molecule, followed by Trp and DA, respectively [<xref rid="feb413926-bib-0023" ref-type="bibr">23</xref>], but our results indicated that NE and GABA are present in approximately equal quantities. In ShV, DA was previously reported as the most predominant small molecule, followed by NE and finally Trp [<xref rid="feb413926-bib-0023" ref-type="bibr">23</xref>], but our analysis indicated that NE, GABA, and DA are present in similar quantities. This discrepancy in venom components may stem from several factors, including differences in analytical techniques and technologies used between the studies [<xref rid="feb413926-bib-0023" ref-type="bibr">23</xref>], and geographical or individual variations in venom composition [<xref rid="feb413926-bib-0033" ref-type="bibr">33</xref>]. These small molecules have also been documented in the venoms of other animals. NE and DA have been reported in a number of arthropod venoms such as bees, wasps, spiders, and scorpions [<xref rid="feb413926-bib-0034" ref-type="bibr">34</xref>, <xref rid="feb413926-bib-0035" ref-type="bibr">35</xref>, <xref rid="feb413926-bib-0036" ref-type="bibr">36</xref>, <xref rid="feb413926-bib-0037" ref-type="bibr">37</xref>]. NE has also been identified in the weeverfish <italic toggle="yes">Trachinus draco</italic> [<xref rid="feb413926-bib-0038" ref-type="bibr">38</xref>], while <italic toggle="yes">0</italic>‐acetylcholine (ACh) has been reported in the venoms of the lionfish <italic toggle="yes">Pterois volitans</italic> [<xref rid="feb413926-bib-0039" ref-type="bibr">39</xref>] and the hornet <italic toggle="yes">Vespa crabro</italic> [<xref rid="feb413926-bib-0040" ref-type="bibr">40</xref>]. GABA, being documented here for the first time in fish venoms, has also been found in spider venoms and more recently in a wasp and a snake species [<xref rid="feb413926-bib-0041" ref-type="bibr">41</xref>, <xref rid="feb413926-bib-0042" ref-type="bibr">42</xref>, <xref rid="feb413926-bib-0043" ref-type="bibr">43</xref>, <xref rid="feb413926-bib-0044" ref-type="bibr">44</xref>, <xref rid="feb413926-bib-0045" ref-type="bibr">45</xref>]. Given these small molecules are present in a wide range of taxa that occupy a diverse range of habitats, we speculate they may play important roles in envenomation effects, and further investigation is warranted.</p><p>In relation to larger proteins, SDS/PAGE analysis of the stonefish venoms was consistent with previous studies, indicating that the molecular composition of the larger proteins in these two species is consistent across species, location, and time. For example, the protein bands at around 75 kDa are consistent with the size of the toxic and lethal α‐ and ß‐subunits found within both <italic toggle="yes">S. verrucosa</italic> [<xref rid="feb413926-bib-0011" ref-type="bibr">11</xref>, <xref rid="feb413926-bib-0030" ref-type="bibr">30</xref>] and <italic toggle="yes">S. horrida</italic> [<xref rid="feb413926-bib-0012" ref-type="bibr">12</xref>] venoms. Furthermore, bands around 46 kDa are consistent with cardioleputin and a 45 kDa lectin found in SvV [<xref rid="feb413926-bib-0015" ref-type="bibr">15</xref>, <xref rid="feb413926-bib-0016" ref-type="bibr">16</xref>], and bands around 9–17 kDa are also consistent with various lectin and protein sequences found in the proteome of ShV [<xref rid="feb413926-bib-0024" ref-type="bibr">24</xref>]. LC–MS analysis in the present study supported the results of the SDS/PAGE gel for both species, where various components ranged from 11 to 17 kDa (Table <xref rid="feb413926-supitem-0001" ref-type="supplementary-material">S1</xref>). The absence of the higher molecular weight proteins from the LC–MS results is likely a result of the harsh LC–MS buffer conditions (pH ~ 2 and organic solvent) and precipitation of these molecules.</p><p>The fractionation of stonefish venom using SEC and subsequent analysis by LC–MS showed unexpected elution results, with some higher molecular weight molecules eluting later than smaller molecules. Variation in hydrodynamic properties between the venom component molecules might explain some of the results observed. The presence of smaller molecules, such as GABA, in early eluting fractions with larger proteins might be the result of binding interactions between the small molecules and the proteins [<xref rid="feb413926-bib-0046" ref-type="bibr">46</xref>]. The SEC experiments were repeated and provided consistent and reproducible results.</p></sec><sec id="feb413926-sec-0022"><title>Cytotoxicity of stonefish venoms</title><p>Stonefish envenomation is well‐known for causing oedema, both locally (i.e., swelling of stung limb [<xref rid="feb413926-bib-0047" ref-type="bibr">47</xref>]) and/or systemically (i.e., pulmonary oedema [<xref rid="feb413926-bib-0004" ref-type="bibr">4</xref>]), in sting victims. For example, one case showed mild perivascular mononuclear infiltrate at the sting site that eventually led to the amputation of a toe [<xref rid="feb413926-bib-0048" ref-type="bibr">48</xref>]. Due to these immunological changes observed in stonefish sting victims, cytotoxicity of immunologically relevant cells was performed for the first time using stonefish venoms. The chosen cells, human peripheral blood mononuclear cells, include several classes of immune cells, such as T cells, B cells, monocytes, dendritic cells, and natural killer cells [<xref rid="feb413926-bib-0049" ref-type="bibr">49</xref>]. They are critical components of the adaptive and innate immune system, paramount to immunological host defense, playing roles in infection, cancer, and toxicological‐related pathologies, making them an important platform for research [<xref rid="feb413926-bib-0049" ref-type="bibr">49</xref>]. Since hPBMCs are paramount to the immunological response, we tested whether the venom was cytotoxic to these cells.</p><p>Stonefish venom cytotoxicity is caused by specific proteins, namely verrucotoxin and neoverrucotoxin from <italic toggle="yes">S. verrucosa</italic> venom, and stonustoxin from <italic toggle="yes">S. horrida</italic> venom, which form pores in cellular membranes [<xref rid="feb413926-bib-0011" ref-type="bibr">11</xref>, <xref rid="feb413926-bib-0026" ref-type="bibr">26</xref>, <xref rid="feb413926-bib-0050" ref-type="bibr">50</xref>]. Typically, pore‐forming toxins cause nonspecific cellular damage by binding to the plasma membrane of any cell type. The results of our cytotoxicity assay, however, suggest a cell‐specific cytotoxicity, evidenced by the fact that neither SvV nor ShV showed cytotoxicity toward hPBMCs at concentrations of up to 20 μg·mL<sup>−1</sup>. Although it would have been preferable to have multiple donors for this assay due to biological variation [<xref rid="feb413926-bib-0051" ref-type="bibr">51</xref>], our findings are consistent with previous reports showing that stonefish venom has weak toxicity toward human erythrocytes, and exhibits time‐, temperature‐, and dose‐dependent cytotoxicity effects toward HeLa cells and/or human cardiomyocytes [<xref rid="feb413926-bib-0011" ref-type="bibr">11</xref>, <xref rid="feb413926-bib-0013" ref-type="bibr">13</xref>, <xref rid="feb413926-bib-0017" ref-type="bibr">17</xref>, <xref rid="feb413926-bib-0052" ref-type="bibr">52</xref>].</p></sec><sec id="feb413926-sec-0023"><title>Cardio physiological and neuromuscular effects of stonefish venoms</title><p>The cardiovascular and neuromuscular effects of experimental stonefish envenomation have shown highly variable results, leading to controversy. It has been suggested that cardiovascular collapse and neuromuscular blockage occur due to venom effects on adrenoceptors or muscarinic receptors, but it is unclear whether this is a direct or indirect effect [<xref rid="feb413926-bib-0022" ref-type="bibr">22</xref>, <xref rid="feb413926-bib-0053" ref-type="bibr">53</xref>]. The presence of specific molecules such as NE, DA, GABA, ACh, and choline in stonefish venoms could potentially clarify some of the ambiguous reports found in the literature. Depending on their individual concentration and ability to penetrate surrounding tissues, these small molecules might play an important role in the cardiorespiratory and neuromuscular effects observed in both clinical and laboratory envenomation [<xref rid="feb413926-bib-0038" ref-type="bibr">38</xref>].</p><p>Previous studies of ShV and one of its toxic fractions (trachynilysin) tested on murine and frog neuromuscular junctions showed neuromuscular toxicity was caused by massive increase in quantal release of ACh from nerve terminals at low concentrations, and by neuromuscular damage at higher concentrations [<xref rid="feb413926-bib-0054" ref-type="bibr">54</xref>, <xref rid="feb413926-bib-0055" ref-type="bibr">55</xref>]. Another study using ShV on rat brain synaptosomes reported venom‐driven release of ACh endogenous stores [<xref rid="feb413926-bib-0052" ref-type="bibr">52</xref>]. In a pharmacological assessment of ShV using longitudinal smooth muscle of guinea pigs, Hopkins <italic toggle="yes">et al</italic>. [<xref rid="feb413926-bib-0022" ref-type="bibr">22</xref>] concluded that venom might cause the release of ACh, substance P, or cyclooxygenase, or that venom contains cholinomimetics that act on those receptors or α<sub>1</sub>‐adrenoceptors. The presence of the neurotransmitter ACh and its precursor, choline, in ShV is consistent with the findings of Hopkins <italic toggle="yes">et al</italic>. and might have confounded the observed results of the previous studies due to a direct response of ShV on neuronal and muscular nACh receptors. Similarly, the venom of <italic toggle="yes">P. volitans</italic>, which contains high levels of Ach, induced muscle fibrillation and blockage of neuromuscular signal transmission through substantial release and consequent depletion of ACh from nerve terminals on frog nerve‐muscle preparations [<xref rid="feb413926-bib-0039" ref-type="bibr">39</xref>]. The authors concluded the presence of ACh might account for some of the cardiac physio pathologies observed in <italic toggle="yes">P. volitans</italic> experimental envenomation and that ACh might act synergistically with the venom toxins to enhance local vasodilation and/or pain [<xref rid="feb413926-bib-0039" ref-type="bibr">39</xref>]. This activity and synergistic action might also occur in envenomations by <italic toggle="yes">S. horrida</italic>.</p><p>Fewer studies of SvV have been undertaken and less literature is available. An assessment of fresh SvV on postsynaptic binding activity on nAChRs mimotopes (sequenced for a variety of taxa) using biolayer interferometry showed toxins in the venom might bind to nAChR directly; however, this was not confirmed [<xref rid="feb413926-bib-0056" ref-type="bibr">56</xref>]. Our study showed choline and ACh were not present in SvV and the venom did not stimulate neuronal or muscle‐type nAChRs, so it is currently not possible to conclude if SvV has a direct effect on nAChRs. These differences in venom composition and receptor activation between <italic toggle="yes">S. horrida</italic> and <italic toggle="yes">S. verrucosa</italic> might find future clinical use in the development of treatments specific for each species.</p><p>The catecholamines NE and DA modulate cardiorespiratory effects and their presence in stonefish venom might play a major role in stonefish envenomation. NE has important roles in the sympathetic regulation of respiratory and cardiovascular systems [<xref rid="feb413926-bib-0057" ref-type="bibr">57</xref>], potentially causing bradycardia [<xref rid="feb413926-bib-0058" ref-type="bibr">58</xref>] and producing positive chronotropic and inotropic effects [<xref rid="feb413926-bib-0059" ref-type="bibr">59</xref>]. In SvV experimental envenomation on frog atrial fibers and myocytes, venom caused positive and dose‐dependent chronotropic and inotropic effects [<xref rid="feb413926-bib-0060" ref-type="bibr">60</xref>]. DA has also been correlated with increases in cardiac output and stroke volume in healthy volunteers; however, the cardiovascular effects produced by DA were not as significant as for NE [<xref rid="feb413926-bib-0058" ref-type="bibr">58</xref>]. GABA is a potent inhibitory neurotransmitter and is also capable of modulating cardiovascular function [<xref rid="feb413926-bib-0061" ref-type="bibr">61</xref>, <xref rid="feb413926-bib-0062" ref-type="bibr">62</xref>], with a range of effects including transient tachycardia, hypotension, and respiratory discomfort upon intravenous injections in mice and rats [<xref rid="feb413926-bib-0063" ref-type="bibr">63</xref>, <xref rid="feb413926-bib-0064" ref-type="bibr">64</xref>]. In our study, both SvV and ShV activated the human α1β2γ2 GABA<sub>A</sub>R. The difference in the activation profiles on the α1β2γ2 GABA<sub>A</sub>R between the stonefish venom samples and the control GABA are likely the result of adding the small sample volume by pipette directly to the sample bath compared to the gravity‐fed addition of control GABA.</p></sec><sec id="feb413926-sec-0024"><title>Nociception mechanisms in stonefish envenomation</title><p>It is unclear whether the severe effects associated with stonefish envenomation are a consequence of venom‐modulated cardio physiological toxicity, venom‐driven neuromuscular collapse, or the excruciating pain that causes stress‐induced pathologies on the cardiorespiratory system [<xref rid="feb413926-bib-0065" ref-type="bibr">65</xref>]. The involvement of molecules such as NE could potentially play a role in venom nociception, as noradrenergic mechanisms in the peripheral tissues increase nociceptor excitability upon tissue injury, ultimately leading to pain aggravation [<xref rid="feb413926-bib-0057" ref-type="bibr">57</xref>, <xref rid="feb413926-bib-0059" ref-type="bibr">59</xref>]. In addition, vasoconstriction due to noradrenergic effects may promote ischemic states in peripheral tissues, which may lead to ischemic pain [<xref rid="feb413926-bib-0057" ref-type="bibr">57</xref>]. In this study, SEC fractions from <italic toggle="yes">S. verrucosa</italic> were tested on various Na<sup>+</sup> channels, some of which, such as Na<sub>V</sub>1.3, Na<sub>V</sub>1.7, Na<sub>V</sub>1.8 and Na<sub>V</sub>1.9, play a major role in nociceptive signaling [<xref rid="feb413926-bib-0032" ref-type="bibr">32</xref>]. No activity was observed at these channels for the <italic toggle="yes">S. verrucosa</italic> SEC fractions, which indicates that venom‐driven pain modulation is unlikely to involve these Na<sup>+</sup> channels in <italic toggle="yes">S. verrucosa</italic> envenomation. An important avenue for future studies is to further investigate the molecular composition of stonefish venoms and their respective nociceptive cascade effects.</p></sec></sec><sec sec-type="conclusions" id="feb413926-sec-0025"><title>Conclusion</title><p>This study identified the presence of novel molecules in stonefish venom and attempted to elucidate their potential implications in envenomation. In addition to GABA, ACh, and choline, many other venom constituents revealed by NMR spectrometry and LC–MS data remain unidentified. Further testing and identification of these molecules is warranted to understand the roles they might play in the venoms. Additionally, to the best of our knowledge, no study has been published on the peripheral levels of NE, DA, GABA, ACh, and choline and their mechanistic action toward cardio and neuromuscular physiology. Further study investigating the abundance of these small molecules in stonefish venoms, the implications of peripheral administration of these molecules, and the possible mechanisms of action correlating to the clinical symptoms observed is required.</p><p>The presence of GABA in earlier eluting SEC fractions together with small proteins might be the result of GABA interacting with the coeluting protein, so further investigation to characterize the protein(s), establish whether an interaction is present, and the role of the interaction is warranted. Furthermore, venoms from different stonefish species differ in composition, so a comparison and contrast of the species, with focus on the pathologies and symptoms, might show that the different species cause different pathophysiological effects. This could translate to improved and more effective treatment of sting victims, or even provide opportunities for novel drug discovery. As technologies and methodologies continue to improve, so does the ability to tease apart the intricate composition of complex venom mixtures, so it is essential to continue investigating stonefish venoms to improve treatment modalities and to explore their potential as drug leads or as physiological tools.</p></sec><sec sec-type="COI-statement" id="feb413926-sec-0027"><title>Conflict of interest</title><p>The authors declare no conflict of interest.</p></sec><sec id="feb413926-sec-1002"><title>Author contributions</title><p>SLS wrote the paper; all authors planned and performed experiments; SLS analysed data. All authors have read, critically reviewed, and provided feedback on the manuscript. DTW and NLD: Conceptualization. DTW, NLD, SLS, SP and JT: Methodology, investigation, data curation, formal analysis. SLS: Writing—original draft. DTW and NLD: Supervision, resources. All authors have read, critically reviewed, and provided feedback on the manuscript.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="feb413926-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>Table S1.</bold> LC‐MS analysis of stonefish crude venom components and their respective SEC fractions with the molecular weights (MW, Da) listed. Yellow highlights GABA and NE (103 and 169 Da, respectively) found in crude SvV; green highlights GABA/choline, NE, ACh and DA (104, 169, 145 and 153 Da, respectively) found in crude ShV; grey highlights the major constituents of each SEC fraction per stonefish species. RT is the retention time (min); ✓ marks the presence of the molecule; * marks <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> values (not possible to distinguish GABA from choline because they have similar <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> values despite having distinct MWs); SEC fractions are given by “F” followed by their respective numbers.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="FEB4-15-399-s001.docx" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="feb413926-sec-0026"><title>Acknowledgements</title><p>We would like to thank Prof Jamie Seymour for providing the venoms and the staff at James Cook University Aquarium for the husbandry of the animals. We would also like to thank Dr Yide Wong for drawing blood that was necessary for the cytotoxicity assays, as well as the volunteers that donated not only their time, but their blood to our study. Special thanks to Dr Alexander Martyn for assistance with the NMR analysis. This study was supported by a Higher Degree of Research (HDR) COVID‐19 Student Support Scholarship, a JCU College of Public Health, Medical and Veterinary Sciences Scholarship, and a JCU HDR Enhancement Scheme Grant awarded to SLS, grants G0E7120N, GOC2319N, and GOA4919N from the F.W.O. Vlaanderen awarded to JT, and SP was supported by KU Leuven funding (PDM/19/164). The James Cook University NMR facility was supported by Australian Research Council LIEF Grants [LE120100015, LE160100218] to NLD. Funding sources were not involved in the study design; in the collection, analysis and interpretation of data; in the writing of the report; and in the decision to submit the article for publication.</p></ack><sec sec-type="data-availability" id="feb413926-sec-0030"><title>Data accessibility</title><p>The data that support the findings of this study are available from both corresponding authors (<email>silvia.saggiomo@qimrberghofer.edu.au</email> and <email>david.wilson4@jcu.edu.au</email>) upon reasonable request.</p></sec><ref-list id="feb413926-bibl-0001" content-type="cited-references"><title>References</title><ref id="feb413926-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="feb413926-cit-0001">
+<string-name name-style="western">
+<surname>Halstead</surname>
+<given-names>BW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chitwood</surname>
+<given-names>MJ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Modglin</surname>
+<given-names>FR</given-names>
+</string-name> (<year>1956</year>) <article-title>Stonefish stings, and the venom apparatus of <italic toggle="yes">Synanceja horrida</italic> (Linnaeus)</article-title>. <source>Trans Am Microsc Soc</source>
+<volume>LXXV</volume>, <fpage>381</fpage>–<lpage>397</lpage>.</mixed-citation></ref><ref id="feb413926-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="feb413926-cit-0002">
+<string-name name-style="western">
+<surname>Saggiomo</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Firth</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>DT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seymour</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miles</surname>
+<given-names>JJ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Wong</surname>
+<given-names>Y</given-names>
+</string-name> (<year>2021</year>) <article-title>The geographic distribution, venom components, pathology and treatments of stonefish (<italic toggle="yes">Synanceia</italic> spp.) venom</article-title>. <source>Mar Drugs</source>
+<volume>19</volume>, <fpage>302</fpage>.<pub-id pub-id-type="pmid">34073964</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/md19060302</pub-id><pub-id pub-id-type="pmcid">PMC8225006</pub-id></mixed-citation></ref><ref id="feb413926-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="feb413926-cit-0003">
+<string-name name-style="western">
+<surname>Endean</surname>
+<given-names>BR</given-names>
+</string-name> (<year>1961</year>) <article-title>A study of distribution, habitat, behaviour, venom apparatus, and venom of the stone‐fish</article-title>. <source>Aust J Mar Freshw Res</source>
+<volume>12</volume>, <fpage>177</fpage>–<lpage>190</lpage>.</mixed-citation></ref><ref id="feb413926-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="feb413926-cit-0004">
+<string-name name-style="western">
+<surname>Maillaud</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoang‐Oppermann</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoang‐Oppermann</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rigot</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Girardot</surname>
+<given-names>S</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Nour</surname>
+<given-names>M</given-names>
+</string-name> (<year>2020</year>) <article-title>Is stonefish <italic toggle="yes">Synanceia verrucosa</italic> envenomation potentially lethal?</article-title>
+<source>Toxicon</source>
+<volume>184</volume>, <fpage>78</fpage>–<lpage>82</lpage>.<pub-id pub-id-type="pmid">32473254</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.toxicon.2020.05.019</pub-id></mixed-citation></ref><ref id="feb413926-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="feb413926-cit-0005">
+<string-name name-style="western">
+<surname>Minutti‐Zanella</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gil‐Leyva</surname>
+<given-names>EJ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Vergara</surname>
+<given-names>I</given-names>
+</string-name> (<year>2021</year>) <article-title>Immunomodulatory properties of molecules from animal venoms</article-title>. <source>Toxicon</source>
+<volume>191</volume>, <fpage>54</fpage>–<lpage>68</lpage>.<pub-id pub-id-type="pmid">33417946</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.toxicon.2020.12.018</pub-id></mixed-citation></ref><ref id="feb413926-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="feb413926-cit-0006">
+<string-name name-style="western">
+<surname>King</surname>
+<given-names>GF</given-names>
+</string-name> (<year>2011</year>) <article-title>Venoms as a platform for human drugs: translating toxins into therapeutics</article-title>. <source>Expert Opin Biol Ther</source>
+<volume>11</volume>, <fpage>1469</fpage>–<lpage>1484</lpage>.<pub-id pub-id-type="pmid">21939428</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1517/14712598.2011.621940</pub-id></mixed-citation></ref><ref id="feb413926-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="feb413926-cit-0007">
+<string-name name-style="western">
+<surname>Herzig</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cristofori‐Armstrong</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Israel</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nixon</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vetter</surname>
+<given-names>I</given-names>
+</string-name> and <string-name name-style="western">
+<surname>King</surname>
+<given-names>GF</given-names>
+</string-name> (<year>2020</year>) <article-title>Animal toxins — nature's evolutionary‐refined toolkit for basic research and drug discovery</article-title>. <source>Biochem Pharmacol</source>
+<volume>181</volume>, <elocation-id>114096</elocation-id>.<pub-id pub-id-type="pmid">32535105</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bcp.2020.114096</pub-id><pub-id pub-id-type="pmcid">PMC7290223</pub-id></mixed-citation></ref><ref id="feb413926-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="feb413926-cit-0008">
+<string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>D</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Daly</surname>
+<given-names>NL</given-names>
+</string-name> (<year>2018</year>) <article-title>Venomics: a mini‐review</article-title>. <source>High Throughput</source>
+<volume>7</volume>, <elocation-id>19</elocation-id>.<pub-id pub-id-type="pmid">30041430</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ht7030019</pub-id><pub-id pub-id-type="pmcid">PMC6164461</pub-id></mixed-citation></ref><ref id="feb413926-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="feb413926-cit-0009">
+<string-name name-style="western">
+<surname>Sivan</surname>
+<given-names>G</given-names>
+</string-name> (<year>2009</year>) <article-title>Fish venom: pharmacological features and biological significance</article-title>. <source>Fish Fish</source>
+<volume>10</volume>, <fpage>159</fpage>–<lpage>172</lpage>.</mixed-citation></ref><ref id="feb413926-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="feb413926-cit-0010">
+<string-name name-style="western">
+<surname>Church</surname>
+<given-names>JE</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Hodgson</surname>
+<given-names>WC</given-names>
+</string-name> (<year>2002</year>) <article-title>The pharmacological activity of fish venoms</article-title>. <source>Toxicon</source>
+<volume>40</volume>, <fpage>1083</fpage>–<lpage>1093</lpage>.<pub-id pub-id-type="pmid">12165309</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0041-0101(02)00126-5</pub-id></mixed-citation></ref><ref id="feb413926-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="feb413926-cit-0011">
+<string-name name-style="western">
+<surname>Garnier</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sauviat</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goudey‐Perriere</surname>
+<given-names>F</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Perriere</surname>
+<given-names>C</given-names>
+</string-name> (<year>1997</year>) <article-title>Cardiotoxicity of verrucotoxin, a protein isolated from the venom of <italic toggle="yes">Synanceia verrucosa</italic>
+</article-title>. <source>Toxicon</source>
+<volume>35</volume>, <fpage>47</fpage>–<lpage>55</lpage>.<pub-id pub-id-type="pmid">9028008</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0041-0101(96)00075-x</pub-id></mixed-citation></ref><ref id="feb413926-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="feb413926-cit-0012">
+<string-name name-style="western">
+<surname>Ghadessy</surname>
+<given-names>FJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kini</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>
+<given-names>MCM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jeyaseelan</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khoo</surname>
+<given-names>HE</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Yuen</surname>
+<given-names>R</given-names>
+</string-name> (<year>1996</year>) <article-title>Stonustoxin is a novel lethal factor from stonefish (<italic toggle="yes">Synanceja horrida</italic>) venom. cDNA cloning and characterization</article-title>. <source>J Biol Chem</source>
+<volume>271</volume>, <fpage>25575</fpage>–<lpage>25581</lpage>.<pub-id pub-id-type="pmid">8810331</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.271.41.25575</pub-id></mixed-citation></ref><ref id="feb413926-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="feb413926-cit-0013">
+<string-name name-style="western">
+<surname>Barnett</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saggiomo</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smout</surname>
+<given-names>M</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Seymour</surname>
+<given-names>J</given-names>
+</string-name> (<year>2017</year>) <article-title>Heat deactivation of the stonefish <italic toggle="yes">Synanceia horrida</italic> venom – implications for first‐aid management</article-title>. <source>Diving Hyperb Med</source>
+<volume>47</volume>, <fpage>155</fpage>–<lpage>158</lpage>.<pub-id pub-id-type="pmid">28868595</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.28920/dhm47.3.155-158</pub-id><pub-id pub-id-type="pmcid">PMC6159625</pub-id></mixed-citation></ref><ref id="feb413926-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="feb413926-cit-0014">
+<string-name name-style="western">
+<surname>Garnier</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goudey‐Perrière</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breton</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dewulf</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petek</surname>
+<given-names>F</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Perrière</surname>
+<given-names>C</given-names>
+</string-name> (<year>1995</year>) <article-title>Enzymatic properties of the stonefish (<italic toggle="yes">Synanceia verrucosa</italic> Bloch and schneider, 1801) venom and purification of a lethal, hypotensive and cytolytic factor</article-title>. <source>Toxicon</source>
+<volume>33</volume>, <fpage>143</fpage>–<lpage>155</lpage>.<pub-id pub-id-type="pmid">7597718</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(94)00151-w</pub-id></mixed-citation></ref><ref id="feb413926-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="feb413926-cit-0015">
+<string-name name-style="western">
+<surname>Abe</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sumatora</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hashimoto</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoshihara</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shimamura</surname>
+<given-names>Y</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Fukami</surname>
+<given-names>J</given-names>
+</string-name> (<year>1996</year>) <article-title>Purification and properties of a cardioactive toxin, cardioleputin, from stonefish, <italic toggle="yes">Synanceja verrucosa</italic>
+</article-title>. <source>J Venom Anim Toxins</source>
+<volume>2</volume>, <fpage>135</fpage>–<lpage>149</lpage>.</mixed-citation></ref><ref id="feb413926-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="feb413926-cit-0016">
+<string-name name-style="western">
+<surname>Kato</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakagawa</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shinohara</surname>
+<given-names>M</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Ohura</surname>
+<given-names>K</given-names>
+</string-name> (<year>2016</year>) <article-title>Purification of a novel lectin from the dorsal spines of the stonefish, <italic toggle="yes">Synanceia verrucosa</italic>
+</article-title>. <source>J Osaka Dent Univ</source>
+<volume>50</volume>, <fpage>55</fpage>–<lpage>61</lpage>.</mixed-citation></ref><ref id="feb413926-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="feb413926-cit-0017">
+<string-name name-style="western">
+<surname>Kreger</surname>
+<given-names>AS</given-names>
+</string-name> (<year>1991</year>) <article-title>Detection of a cytolytic toxin in the venom of the stonefish (<italic toggle="yes">Synanceia trachynis</italic>)</article-title>. <source>Toxicon</source>
+<volume>29</volume>, <fpage>733</fpage>–<lpage>743</lpage>.<pub-id pub-id-type="pmid">1926174</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(91)90065-y</pub-id></mixed-citation></ref><ref id="feb413926-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="feb413926-cit-0018">
+<string-name name-style="western">
+<surname>Poh</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuen</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>
+<given-names>MCM</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Khoo</surname>
+<given-names>HE</given-names>
+</string-name> (<year>1992</year>) <article-title>Purification and partial characterization of hyaluronidase from stonefish (<italic toggle="yes">Synanceja horrida</italic>) venom</article-title>. <source>Comp Biochem Physiol B</source>
+<volume>101</volume>, <fpage>159</fpage>–<lpage>163</lpage>.<pub-id pub-id-type="pmid">1499262</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0305-0491(92)90172-n</pub-id></mixed-citation></ref><ref id="feb413926-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="feb413926-cit-0019">
+<string-name name-style="western">
+<surname>Madokoro</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ueda</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kiriake</surname>
+<given-names>A</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Shiomi</surname>
+<given-names>K</given-names>
+</string-name> (<year>2011</year>) <article-title>Properties and cDNA cloning of a hyaluronidase from the stonefish <italic toggle="yes">Synanceia verrucosa</italic> venom</article-title>. <source>Toxicon</source>
+<volume>58</volume>, <fpage>285</fpage>–<lpage>292</lpage>.<pub-id pub-id-type="pmid">21820461</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.toxicon.2011.07.014</pub-id></mixed-citation></ref><ref id="feb413926-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="feb413926-cit-0020">
+<string-name name-style="western">
+<surname>Hopkins</surname>
+<given-names>BJ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Hodgson</surname>
+<given-names>WC</given-names>
+</string-name> (<year>1998</year>) <article-title>Enzyme and biochemical studies of stonefish (<italic toggle="yes">Synanceja trachynis</italic>) and soldierfish (<italic toggle="yes">Gymnapistes marmoratus</italic>) venoms</article-title>. <source>Toxicon</source>
+<volume>36</volume>, <fpage>791</fpage>–<lpage>793</lpage>.<pub-id pub-id-type="pmid">9655639</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0041-0101(97)00167-0</pub-id></mixed-citation></ref><ref id="feb413926-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="feb413926-cit-0021">
+<string-name name-style="western">
+<surname>Austin</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gillis</surname>
+<given-names>RG</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Youatt</surname>
+<given-names>G</given-names>
+</string-name> (<year>1965</year>) <article-title>Stonefish venom: some biochemical and chemical observations</article-title>. <source>Aust J Exp Biol Med Sci</source>
+<volume>43</volume>, <fpage>79</fpage>–<lpage>90</lpage>.<pub-id pub-id-type="pmid">14269282</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/icb.1965.6</pub-id></mixed-citation></ref><ref id="feb413926-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="feb413926-cit-0022">
+<string-name name-style="western">
+<surname>Hopkins</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hodgson</surname>
+<given-names>WC</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Sutherland</surname>
+<given-names>SK</given-names>
+</string-name> (<year>1994</year>) <article-title>Pharmacological studies of stonefish (<italic toggle="yes">Synanceja trachynis</italic>) venom</article-title>. <source>Toxicon</source>
+<volume>32</volume>, <fpage>1197</fpage>–<lpage>1210</lpage>.<pub-id pub-id-type="pmid">7846690</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(94)90349-2</pub-id></mixed-citation></ref><ref id="feb413926-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="feb413926-cit-0023">
+<string-name name-style="western">
+<surname>Garnier</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grosclaude</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goudey‐Perrière</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gervat</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gayral</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacquot</surname>
+<given-names>C</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Perrière</surname>
+<given-names>C</given-names>
+</string-name> (<year>1996</year>) <article-title>Presence of norepinephrine and other biogenic amines in stonefish venom</article-title>. <source>J Chromatogr B Biomed Appl</source>
+<volume>685</volume>, <fpage>364</fpage>–<lpage>369</lpage>.<pub-id pub-id-type="pmid">8953181</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0378-4347(96)00203-4</pub-id></mixed-citation></ref><ref id="feb413926-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="feb413926-cit-0024">
+<string-name name-style="western">
+<surname>Ziegman</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Undheim</surname>
+<given-names>EAB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baillie</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>A</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Alewood</surname>
+<given-names>PF</given-names>
+</string-name> (<year>2019</year>) <article-title>Investigation of the estuarine stonefish (<italic toggle="yes">Synanceia horrida</italic>) venom composition</article-title>. <source>J Proteome</source>
+<volume>201</volume>, <fpage>12</fpage>–<lpage>26</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jprot.2019.04.002</pub-id><pub-id pub-id-type="pmid">30953730</pub-id></mixed-citation></ref><ref id="feb413926-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="feb413926-cit-0025">
+<string-name name-style="western">
+<surname>Saggiomo</surname>
+<given-names>SL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zelenka</surname>
+<given-names>C</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Seymour</surname>
+<given-names>J</given-names>
+</string-name> (<year>2017</year>) <article-title>Relationship between food and venom production in the estuarine stonefish <italic toggle="yes">Synanceia horrida</italic>
+</article-title>. <source>Toxicon</source>
+<volume>125</volume>, <fpage>19</fpage>–<lpage>23</lpage>.<pub-id pub-id-type="pmid">27867093</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.toxicon.2016.11.250</pub-id></mixed-citation></ref><ref id="feb413926-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="feb413926-cit-0026">
+<string-name name-style="western">
+<surname>Wahsha</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Al‐Tarawneh</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khalaf</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Al‐Najjar</surname>
+<given-names>T</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Al‐Zyoud</surname>
+<given-names>W</given-names>
+</string-name> (<year>2019</year>) <article-title>Histological and functional renal alterations caused by <italic toggle="yes">Synanceia verrucosa</italic> venom in mice</article-title>. <source>Fresenius Environ Bull</source>
+<volume>28</volume>, <fpage>5294</fpage>–<lpage>5300</lpage>.</mixed-citation></ref><ref id="feb413926-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="feb413926-cit-0027">
+<string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boyle</surname>
+<given-names>GM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIntyre</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nolan</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parsons</surname>
+<given-names>PG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tribolet</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loukas</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liddell</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rash</surname>
+<given-names>LD</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2017</year>) <article-title>The aromatic head group of spider toxin polyamines influences toxicity to cancer cells</article-title>. <source>Toxins (Basel)</source>
+<volume>9</volume>, <fpage>1</fpage>–<lpage>13</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/toxins9110346</pub-id><pub-id pub-id-type="pmcid">PMC5705961</pub-id><pub-id pub-id-type="pmid">29077051</pub-id></mixed-citation></ref><ref id="feb413926-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="feb413926-cit-0028">
+<string-name name-style="western">
+<surname>Lopes‐Ferreira</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grund</surname>
+<given-names>LZ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Lima</surname>
+<given-names>C</given-names>
+</string-name> (<year>2014</year>) <article-title>Thalassophryne nattererifish venom: from the envenoming to the understanding of the immune system</article-title>. <source>J Venom Anim Toxins Incl Trop Dis</source>
+<volume>20</volume>, <fpage>1</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="pmid">25140174</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1678-9199-20-35</pub-id><pub-id pub-id-type="pmcid">PMC4137268</pub-id></mixed-citation></ref><ref id="feb413926-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="feb413926-cit-0029">
+<string-name name-style="western">
+<surname>Betsou</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gaignaux</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ammerlaan</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Norris</surname>
+<given-names>PJ</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Stone</surname>
+<given-names>M</given-names>
+</string-name> (<year>2019</year>) <article-title>Biospecimen science of blood for peripheral blood mononuclear cell (PBMC) functional applications</article-title>. <source>Curr Pathobiol Rep</source>
+<volume>7</volume>, <fpage>17</fpage>–<lpage>27</lpage>.</mixed-citation></ref><ref id="feb413926-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="feb413926-cit-0030">
+<string-name name-style="western">
+<surname>Ueda</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suzuki</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Honma</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nagai</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nagashima</surname>
+<given-names>Y</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Shiomi</surname>
+<given-names>K</given-names>
+</string-name> (<year>2006</year>) <article-title>Purification, properties and cDNA cloning of neoverrucotoxin (neoVTX), a hemolytic lethal factor from the stonefish <italic toggle="yes">Synanceia verrucosa</italic> venom</article-title>. <source>Biochim Biophys Acta Gen Subj</source>
+<volume>1760</volume>, <fpage>1713</fpage>–<lpage>1722</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbagen.2006.08.017</pub-id><pub-id pub-id-type="pmid">17023116</pub-id></mixed-citation></ref><ref id="feb413926-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="feb413926-cit-0031">
+<string-name name-style="western">
+<surname>Poh</surname>
+<given-names>CH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuen</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khoo</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gwee</surname>
+<given-names>M</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Gopalakrishnakone</surname>
+<given-names>P</given-names>
+</string-name> (<year>1991</year>) <article-title>Purification and partial characterization of stonustoxin (lethal factor) from <italic toggle="yes">Synanceja horrida</italic> venom</article-title>. <source>Comp Biochem Physiol B</source>
+<volume>99</volume>, <fpage>793</fpage>–<lpage>798</lpage>.<pub-id pub-id-type="pmid">1790672</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0305-0491(91)90143-2</pub-id></mixed-citation></ref><ref id="feb413926-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="feb413926-cit-0032">
+<string-name name-style="western">
+<surname>De Lera</surname>
+<given-names>RM</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Kraus</surname>
+<given-names>RL</given-names>
+</string-name> (<year>2015</year>) <article-title>Voltage‐gated sodium channels: structure, function, pharmacology, and clinical indications</article-title>. <source>J Med Chem</source>
+<volume>58</volume>, <fpage>7093</fpage>–<lpage>7118</lpage>.<pub-id pub-id-type="pmid">25927480</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jm501981g</pub-id></mixed-citation></ref><ref id="feb413926-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="feb413926-cit-0033">
+<string-name name-style="western">
+<surname>Duran</surname>
+<given-names>LH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rymer</surname>
+<given-names>TL</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>DT</given-names>
+</string-name> (<year>2020</year>) <article-title>Variation in venom composition in the Australian funnel‐web spiders <italic toggle="yes">Hadronyche valida</italic>
+</article-title>. <source>Toxicon X</source>
+<volume>8</volume>, <elocation-id>100063</elocation-id>.<pub-id pub-id-type="pmid">33305257</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.toxcx.2020.100063</pub-id><pub-id pub-id-type="pmcid">PMC7711288</pub-id></mixed-citation></ref><ref id="feb413926-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="feb413926-cit-0034">
+<string-name name-style="western">
+<surname>Banks</surname>
+<given-names>BEC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hanson</surname>
+<given-names>JM</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Sinclair</surname>
+<given-names>NM</given-names>
+</string-name> (<year>1976</year>) <article-title>The isolation and identification of noradrenaline and dopamine from the venom of the honey bee, <italic toggle="yes">Apis mellifica</italic>
+</article-title>. <source>Toxicon</source>
+<volume>14</volume>, <fpage>117</fpage>–<lpage>125</lpage>.<pub-id pub-id-type="pmid">1273857</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(76)90101-x</pub-id></mixed-citation></ref><ref id="feb413926-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="feb413926-cit-0035">
+<string-name name-style="western">
+<surname>Owen</surname>
+<given-names>MD</given-names>
+</string-name> (<year>1971</year>) <article-title>Insect venoms: identification of dopamine and noradrenaline in wasp and bee stings</article-title>. <source>Experientia</source>
+<volume>27</volume>, <fpage>544</fpage>–<lpage>545</lpage>.<pub-id pub-id-type="pmid">5132592</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/BF02147590</pub-id></mixed-citation></ref><ref id="feb413926-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="feb413926-cit-0036">
+<string-name name-style="western">
+<surname>Frew</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hamilton</surname>
+<given-names>MG</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Lundy</surname>
+<given-names>PM</given-names>
+</string-name> (<year>1994</year>) <article-title>Identification of noradrenaline in venom from the funnel‐web spider <italic toggle="yes">Hololena curta</italic>
+</article-title>. <source>Toxicon</source>
+<volume>32</volume>, <fpage>511</fpage>–<lpage>515</lpage>.<pub-id pub-id-type="pmid">8053004</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(94)90303-4</pub-id></mixed-citation></ref><ref id="feb413926-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="feb413926-cit-0037">
+<string-name name-style="western">
+<surname>Gwee</surname>
+<given-names>MCE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>
+<given-names>PTH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gopalakrishnakone</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheah</surname>
+<given-names>LS</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Low</surname>
+<given-names>KSY</given-names>
+</string-name> (<year>1993</year>) <article-title>The black scorpion <italic toggle="yes">Heterometrus longimanus</italic>: pharmacological and biochemical investigation of the venom</article-title>. <source>Toxicon</source>
+<volume>31</volume>, <fpage>1305</fpage>–<lpage>1314</lpage>.<pub-id pub-id-type="pmid">8303724</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(93)90403-6</pub-id></mixed-citation></ref><ref id="feb413926-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="feb413926-cit-0038">
+<string-name name-style="western">
+<surname>Haavaldsen</surname>
+<given-names>R</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Fonnum</surname>
+<given-names>F</given-names>
+</string-name> (<year>1963</year>) <article-title>Weever fish</article-title>. <source>Nature</source>
+<volume>199</volume>, <fpage>286</fpage>–<lpage>287</lpage>.<pub-id pub-id-type="pmid">14076693</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/199286a0</pub-id></mixed-citation></ref><ref id="feb413926-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="feb413926-cit-0039">
+<string-name name-style="western">
+<surname>Cohen</surname>
+<given-names>AS</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Olek</surname>
+<given-names>AJ</given-names>
+</string-name> (<year>1989</year>) <article-title>An extract of lionfish (<italic toggle="yes">Pterois volitans</italic>) spine tissue contains acetylcholine and a toxin that affects neuromuscular transmission</article-title>. <source>Toxicon</source>
+<volume>27</volume>, <fpage>1367</fpage>–<lpage>1376</lpage>.<pub-id pub-id-type="pmid">2560846</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(89)90068-8</pub-id></mixed-citation></ref><ref id="feb413926-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="feb413926-cit-0040">
+<string-name name-style="western">
+<surname>Habermann</surname>
+<given-names>E</given-names>
+</string-name> (<year>1972</year>) <article-title>Bee and wasp venoms</article-title>. <source>Science</source>
+<volume>177</volume>, <fpage>314</fpage>–<lpage>322</lpage>.<pub-id pub-id-type="pmid">4113805</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.177.4046.314</pub-id></mixed-citation></ref><ref id="feb413926-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="feb413926-cit-0041">
+<string-name name-style="western">
+<surname>Schanbacher</surname>
+<given-names>FL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>
+<given-names>CK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>IB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Howell</surname>
+<given-names>DE</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Odell</surname>
+<given-names>GV</given-names>
+</string-name> (<year>1973</year>) <article-title>Composition and properties of tarantula <italic toggle="yes">Dugesiella hentzi</italic> (Girard) venom</article-title>. <source>Toxicon</source>
+<volume>11</volume>, <fpage>21</fpage>–<lpage>29</lpage>.<pub-id pub-id-type="pmid">4725558</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(73)90147-5</pub-id></mixed-citation></ref><ref id="feb413926-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="feb413926-cit-0042">
+<string-name name-style="western">
+<surname>Savel‐Niemann</surname>
+<given-names>A</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Roth</surname>
+<given-names>D</given-names>
+</string-name> (<year>1989</year>) <article-title>Biochemical analysis of tarantula venom (<italic toggle="yes">Eurypelma californicum</italic>)</article-title>. <source>Naturwissenschaften</source>
+<volume>76</volume>, <fpage>212</fpage>–<lpage>213</lpage>.<pub-id pub-id-type="pmid">2747799</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/BF00627688</pub-id></mixed-citation></ref><ref id="feb413926-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="feb413926-cit-0043">
+<string-name name-style="western">
+<surname>Lange</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paris</surname>
+<given-names>C</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Celerier</surname>
+<given-names>M‐L</given-names>
+</string-name> (<year>1992</year>) <article-title>The components of the venom of a spider Scodra griseipes. 1. Structural information on biogenic amines using tandem mass spectrometry</article-title>. <source>Rapid Commun Mass Spectrom</source>
+<volume>6</volume>, <fpage>517</fpage>–<lpage>519</lpage>.<pub-id pub-id-type="pmid">1525411</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/rcm.1290060806</pub-id></mixed-citation></ref><ref id="feb413926-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="feb413926-cit-0044">
+<string-name name-style="western">
+<surname>Villar‐Briones</surname>
+<given-names>A</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Aird</surname>
+<given-names>SD</given-names>
+</string-name> (<year>2018</year>) <article-title>Organic and peptidyl constituents of snake venoms: the picture is vastly more complex than we imagined</article-title>. <source>Toxins (Basel)</source>
+<volume>10</volume>, <elocation-id>392</elocation-id>.<pub-id pub-id-type="pmid">30261630</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/toxins10100392</pub-id><pub-id pub-id-type="pmcid">PMC6215107</pub-id></mixed-citation></ref><ref id="feb413926-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="feb413926-cit-0045">
+<string-name name-style="western">
+<surname>Hisada</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Satake</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masuda</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aoyama</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murata</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shinada</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iwashita</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohfune</surname>
+<given-names>Y</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Nakajima</surname>
+<given-names>T</given-names>
+</string-name> (<year>2005</year>) <article-title>Molecular components and toxicity of the venom of the solitary wasp, <italic toggle="yes">Anoplius samariensis</italic>
+</article-title>. <source>Biochem Biophys Res Commun</source>
+<volume>330</volume>, <fpage>1048</fpage>–<lpage>1054</lpage>.<pub-id pub-id-type="pmid">15823549</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbrc.2005.03.087</pub-id></mixed-citation></ref><ref id="feb413926-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="feb413926-cit-0046">
+<string-name name-style="western">
+<surname>Veyel</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kierszniowska</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kosmacz</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sokolowska</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Michaelis</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luzarowski</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szlachetko</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Willmitzer</surname>
+<given-names>L</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Skirycz</surname>
+<given-names>A</given-names>
+</string-name> (<year>2017</year>) <article-title>System‐wide detection of protein‐small molecule complexes suggests extensive metabolite regulation in plants</article-title>. <source>Sci Rep</source>
+<volume>7</volume>, <elocation-id>42387</elocation-id>.<pub-id pub-id-type="pmid">28205532</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep42387</pub-id><pub-id pub-id-type="pmcid">PMC5304321</pub-id></mixed-citation></ref><ref id="feb413926-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="feb413926-cit-0047">
+<string-name name-style="western">
+<surname>Dall</surname>
+<given-names>GF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barclay</surname>
+<given-names>KL</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Knight</surname>
+<given-names>D</given-names>
+</string-name> (<year>2006</year>) <article-title>Severe sequelae after stonefish envenomation</article-title>. <source>Surgeon</source>
+<volume>4</volume>, <fpage>384</fpage>–<lpage>385</lpage>.<pub-id pub-id-type="pmid">17152204</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s1479-666x(06)80115-0</pub-id></mixed-citation></ref><ref id="feb413926-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="feb413926-cit-0048">
+<string-name name-style="western">
+<surname>Rishpon</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen</surname>
+<given-names>Z</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Brenner</surname>
+<given-names>S</given-names>
+</string-name> (<year>2008</year>) <article-title>Neuroma formation and toe amputation resulting from stonefish envenomation</article-title>. <source>Arch Dermatol</source>
+<volume>144</volume>, <fpage>1076</fpage>–<lpage>1077</lpage>.<pub-id pub-id-type="pmid">18711098</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/archderm.144.8.1076</pub-id></mixed-citation></ref><ref id="feb413926-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="feb413926-cit-0049">
+<string-name name-style="western">
+<surname>Sen</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kemppainen</surname>
+<given-names>E</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Orešič</surname>
+<given-names>M</given-names>
+</string-name> (<year>2018</year>) <article-title>Perspectives on systems modeling of human peripheral blood mononuclear cells</article-title>. <source>Front Mol Biosci</source>
+<volume>4</volume>, <elocation-id>96</elocation-id>.<pub-id pub-id-type="pmid">29376056</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmolb.2017.00096</pub-id><pub-id pub-id-type="pmcid">PMC5767226</pub-id></mixed-citation></ref><ref id="feb413926-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="feb413926-cit-0050">
+<string-name name-style="western">
+<surname>Ellisdon</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reboul</surname>
+<given-names>CF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Panjikar</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huynh</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oellig</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Winter</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunstone</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hodgson</surname>
+<given-names>WC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seymour</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dearden</surname>
+<given-names>PK</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>. (<year>2015</year>) <article-title>Stonefish toxin defines an ancient branch of the perforin‐like superfamily</article-title>. <source>Proc Natl Acad Sci USA</source>
+<volume>112</volume>, <fpage>15360</fpage>–<lpage>15365</lpage>.<pub-id pub-id-type="pmid">26627714</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1507622112</pub-id><pub-id pub-id-type="pmcid">PMC4687532</pub-id></mixed-citation></ref><ref id="feb413926-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="feb413926-cit-0051">
+<string-name name-style="western">
+<surname>Wilson</surname>
+<given-names>BMG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Severn</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rapson</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chana</surname>
+<given-names>J</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Hopkins</surname>
+<given-names>P</given-names>
+</string-name> (<year>1991</year>) <article-title>A convenient human whole blood culture system for studying the regulation of tumour necrosis factor release by bacterial lipopolysaccharide</article-title>. <source>J Immunol Methods</source>
+<volume>139</volume>, <fpage>233</fpage>–<lpage>240</lpage>.<pub-id pub-id-type="pmid">1904465</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0022-1759(91)90193-j</pub-id></mixed-citation></ref><ref id="feb413926-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="feb413926-cit-0052">
+<string-name name-style="western">
+<surname>Khoo</surname>
+<given-names>HE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuen</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poh</surname>
+<given-names>CH</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Tan</surname>
+<given-names>CH</given-names>
+</string-name> (<year>1992</year>) <article-title>Biological activities of <italic toggle="yes">Synanceja horrida</italic> (stonefish) venom</article-title>. <source>Nat Toxins</source>
+<volume>1</volume>, <fpage>54</fpage>–<lpage>60</lpage>.<pub-id pub-id-type="pmid">1364268</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/nt.2620010111</pub-id></mixed-citation></ref><ref id="feb413926-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="feb413926-cit-0053">
+<string-name name-style="western">
+<surname>Church</surname>
+<given-names>JE</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Hodgson</surname>
+<given-names>WC</given-names>
+</string-name> (<year>2000</year>) <article-title>Dose‐dependent cardiovascular and neuromuscular effects of stonefish (<italic toggle="yes">Synanceja trachynis</italic>) venom</article-title>. <source>Toxicon</source>
+<volume>38</volume>, <fpage>391</fpage>–<lpage>407</lpage>.<pub-id pub-id-type="pmid">10669028</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0041-0101(99)00169-5</pub-id></mixed-citation></ref><ref id="feb413926-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="feb413926-cit-0054">
+<string-name name-style="western">
+<surname>Kreger</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Molgó</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Comella</surname>
+<given-names>JX</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansson</surname>
+<given-names>B</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Thesleff</surname>
+<given-names>S</given-names>
+</string-name> (<year>1993</year>) <article-title>Effects of stonefish (<italic toggle="yes">Synanceia trachynis</italic>) venom on murine and frog neuromuscular junctions</article-title>. <source>Toxicon</source>
+<volume>31</volume>, <fpage>307</fpage>–<lpage>317</lpage>.<pub-id pub-id-type="pmid">8470134</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(93)90148-c</pub-id></mixed-citation></ref><ref id="feb413926-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="feb413926-cit-0055">
+<string-name name-style="western">
+<surname>Colasante</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meunier</surname>
+<given-names>FA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kreger</surname>
+<given-names>AS</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Molgó</surname>
+<given-names>J</given-names>
+</string-name> (<year>1996</year>) <article-title>Selective depletion of clear synaptic vesicles and enhanced quantal transmitter release at frog motor nerve endings produced by trachynilysin, a protein toxin isolated from stonefish (<italic toggle="yes">Synanceia trachynis</italic>) venom</article-title>. <source>Eur J Neurosci</source>
+<volume>8</volume>, <fpage>2149</fpage>–<lpage>2156</lpage>.<pub-id pub-id-type="pmid">8921306</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1460-9568.1996.tb00736.x</pub-id></mixed-citation></ref><ref id="feb413926-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="feb413926-cit-0056">
+<string-name name-style="western">
+<surname>Harris</surname>
+<given-names>RJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Youngman</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chan</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bosmans</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheney</surname>
+<given-names>KL</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Fry</surname>
+<given-names>BG</given-names>
+</string-name> (<year>2021</year>) <article-title>Getting stoned: characterisation of the coagulotoxic and neurotoxic effects of reef stonefish (<italic toggle="yes">Synanceia verrucosa</italic>) venom</article-title>. <source>Toxicol Lett</source>
+<volume>346</volume>, <fpage>16</fpage>–<lpage>22</lpage>.<pub-id pub-id-type="pmid">33878385</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.toxlet.2021.04.007</pub-id></mixed-citation></ref><ref id="feb413926-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="feb413926-cit-0057">
+<string-name name-style="western">
+<surname>Pertovaara</surname>
+<given-names>A</given-names>
+</string-name> (<year>2006</year>) <article-title>Noradrenergic pain modulation</article-title>. <source>Prog Neurobiol</source>
+<volume>80</volume>, <fpage>53</fpage>–<lpage>83</lpage>.<pub-id pub-id-type="pmid">17030082</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.pneurobio.2006.08.001</pub-id></mixed-citation></ref><ref id="feb413926-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="feb413926-cit-0058">
+<string-name name-style="western">
+<surname>Horwitz</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fox</surname>
+<given-names>SM</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Goldberg</surname>
+<given-names>LI</given-names>
+</string-name> (<year>1962</year>) <article-title>Effects of dopamine in man</article-title>. <source>Circ Res</source>
+<volume>10</volume>, <fpage>237</fpage>–<lpage>243</lpage>.<pub-id pub-id-type="pmid">14449132</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/01.res.10.2.237</pub-id></mixed-citation></ref><ref id="feb413926-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="feb413926-cit-0059">
+<string-name name-style="western">
+<surname>Schroeder</surname>
+<given-names>C</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Jordan</surname>
+<given-names>J</given-names>
+</string-name> (<year>2012</year>) <article-title>Norepinephrine transporter function and human cardiovascular disease</article-title>. <source>Am J Physiol Heart Circ Physiol</source>
+<volume>303</volume>, <fpage>H1273</fpage>–<lpage>H1282</lpage>.<pub-id pub-id-type="pmid">23023867</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajpheart.00492.2012</pub-id></mixed-citation></ref><ref id="feb413926-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="feb413926-cit-0060">
+<string-name name-style="western">
+<surname>Sauviat</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garnier</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goudey‐Perriere</surname>
+<given-names>F</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Perriere</surname>
+<given-names>C</given-names>
+</string-name> (<year>1995</year>) <article-title>Does crude venom of the stonefish (<italic toggle="yes">Synanceia verrucosa</italic>) activate β‐adrenoceptors in the frog heart muscle?</article-title>
+<source>Toxicon</source>
+<volume>33</volume>, <fpage>1207</fpage>–<lpage>1213</lpage>.<pub-id pub-id-type="pmid">8585091</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0041-0101(95)00049-r</pub-id></mixed-citation></ref><ref id="feb413926-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="feb413926-cit-0061">
+<string-name name-style="western">
+<surname>Jin</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mendu</surname>
+<given-names>SK</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Birnir</surname>
+<given-names>B</given-names>
+</string-name> (<year>2013</year>) <article-title>GABA is an effective immunomodulatory molecule</article-title>. <source>Amino Acids</source>
+<volume>45</volume>, <fpage>87</fpage>–<lpage>94</lpage>.<pub-id pub-id-type="pmid">22160261</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00726-011-1193-7</pub-id><pub-id pub-id-type="pmcid">PMC3680704</pub-id></mixed-citation></ref><ref id="feb413926-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="feb413926-cit-0062">
+<string-name name-style="western">
+<surname>Worrall</surname>
+<given-names>DM</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>DC</given-names>
+</string-name> (<year>1994</year>) <article-title>Sodium ion‐dependent transporters for neurotransmitters: a review of recent developments</article-title>. <source>Biochem J</source>
+<volume>297</volume>, <fpage>425</fpage>–<lpage>436</lpage>.<pub-id pub-id-type="pmid">7906513</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1042/bj2970425</pub-id><pub-id pub-id-type="pmcid">PMC1137850</pub-id></mixed-citation></ref><ref id="feb413926-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="feb413926-cit-0063">
+<string-name name-style="western">
+<surname>Elliott</surname>
+<given-names>KAC</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Hobbiger</surname>
+<given-names>F</given-names>
+</string-name> (<year>1959</year>) <article-title>Gamma aminobutyric acid: circulatory and respiratory effects in different species; re‐investigation of the anti‐strychnine action in mice</article-title>. <source>J Physiol</source>
+<volume>146</volume>, <fpage>70</fpage>–<lpage>84</lpage>.<pub-id pub-id-type="pmid">13655216</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1959.sp006178</pub-id><pub-id pub-id-type="pmcid">PMC1356890</pub-id></mixed-citation></ref><ref id="feb413926-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="feb413926-cit-0064">
+<string-name name-style="western">
+<surname>Kimura</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hayakawa</surname>
+<given-names>K</given-names>
+</string-name> and <string-name name-style="western">
+<surname>Sansawa</surname>
+<given-names>H</given-names>
+</string-name> (<year>2002</year>) <article-title>Involvement of γ‐aminobutyric acid (GABA) B receptors in the hypotensive effect of systemically administered GABA in spontaneously hypertensive rats</article-title>. <source>Jpn J Pharmacol</source>
+<volume>89</volume>, <fpage>388</fpage>–<lpage>394</lpage>.<pub-id pub-id-type="pmid">12233817</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1254/jjp.89.388</pub-id></mixed-citation></ref><ref id="feb413926-bib-0065"><label>65</label><mixed-citation publication-type="book" id="feb413926-cit-0065">
+<string-name name-style="western">
+<surname>Ramachandran</surname>
+<given-names>M</given-names>
+</string-name> (<year>2015</year>) In <source>The Heart and Toxins</source> (<person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Ramachandran</surname>
+<given-names>M</given-names>
+</string-name>
+</person-group> and <person-group person-group-type="editor">
+<string-name name-style="western">
+<surname>Thirumalaikolundusubramanian</surname>
+<given-names>P</given-names>
+</string-name>
+</person-group>, eds), <publisher-name>Academic Press</publisher-name>, <publisher-loc>Cambridge, MA</publisher-loc>.</mixed-citation></ref></ref-list></back></article></pmc-articleset>

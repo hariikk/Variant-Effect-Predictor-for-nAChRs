@@ -1,0 +1,911 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Chem Neurosci</journal-id><journal-id journal-id-type="iso-abbrev">ACS Chem Neurosci</journal-id><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-id journal-id-type="nlm-id">101525337</journal-id><journal-id journal-id-type="publisher-id">cn</journal-id><journal-title-group><journal-title>ACS Chemical Neuroscience</journal-title></journal-title-group><issn pub-type="epub">1948-7193</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>ACS AuthorChoice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9923440</article-id><article-id pub-id-type="pmcid-ver">PMC9923440.2</article-id><article-id pub-id-type="pmcaid">9923440</article-id><article-id pub-id-type="pmcaiid">9936551</article-id><article-id pub-id-type="pmid">36745901</article-id><article-id pub-id-type="doi">10.1021/acschemneuro.2c00610</article-id><article-version article-version-type="pmc-version">2</article-version><article-categories><subj-group><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>SARS-CoV-2 Spike Protein Downregulates Cell
+Surface α7nAChR through a Helical Motif in the Spike Neck</article-title></title-group><contrib-group><contrib contrib-type="author" id="ath1"><name name-style="western"><surname>Tillman</surname><given-names initials="TS">Tommy
+S.</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Chen</surname><given-names initials="Q">Qiang</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath3"><name name-style="western"><surname>Bondarenko</surname><given-names initials="V">Vasyl</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath4"><name name-style="western"><surname>Coleman</surname><given-names initials="JA">Jonathan A.</given-names></name><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath5"><name name-style="western"><surname>Xu</surname><given-names initials="Y">Yan</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref><xref rid="aff3" ref-type="aff">§</xref><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath6"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-2869-2737</contrib-id><name name-style="western"><surname>Tang</surname><given-names initials="P">Pei</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff3" ref-type="aff">§</xref><xref rid="aff5" ref-type="aff">⊥</xref></contrib><aff id="aff1"><label>†</label>Department
+of Anesthesiology and Perioperative Medicine, <institution>University of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff2"><label>‡</label>Department
+of Structural Biology, <institution>University of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff3"><label>§</label>Department
+of Pharmacology and Chemical Biology, <institution>University
+of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff4"><label>∥</label>Department
+of Physics and Astronomy, <institution>University of
+Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff5"><label>⊥</label>Department
+of Computational and Systems Biology, <institution>University
+of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>ptang@pitt.edu</email>.</corresp></author-notes><pub-date pub-type="epub"><day>06</day><month>02</month><year>2023</year></pub-date><pub-date pub-type="collection"><day>15</day><month>02</month><year>2023</year></pub-date><volume>14</volume><issue>4</issue><issue-id pub-id-type="pmc-issue-id">429248</issue-id><fpage>689</fpage><lpage>698</lpage><history><date date-type="received"><day>06</day><month>10</month><year>2022</year></date><date date-type="accepted"><day>25</day><month>01</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>17</day><month>02</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>13</day><month>02</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2023-08-28 22:25:27.987"><day>28</day><month>08</month><year>2023</year></date></event></pub-history><permissions><copyright-statement>© 2023 American Chemical Society</copyright-statement><copyright-year>2023</copyright-year><copyright-holder>American Chemical Society</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="cn2c00610.pdf"/><abstract><p content-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ab-d33e192" position="float" orientation="portrait" xlink:href="cn2c00610_0008.jpg"/></p><p>A deficiency
+of the functional α7 nicotinic acetylcholine
+receptor (α7nAChR) impairs neuronal and immune systems. The
+SARS-CoV-2 spike protein (S12) facilitates virus cell entry during
+COVID-19 infection and can also independently disrupt cellular functions.
+Here, we found that S12 expression significantly downregulated surface
+expression of α7nAChR in mammalian cells. A helical segment
+of S12 (L1145-L1152) in the spike neck was identified to be responsible
+for the downregulation of α7nAChR, as the mutant S12<sub>AAA</sub> (L1145A-F1148A-L1152A) had minimal effects on surface α7nAChR
+expression. This S12 segment is homologous to the α7nAChR intracellular
+helical motif known for binding chaperone proteins RIC3 and Bcl-2
+to promote α7nAChR surface expression. Competition from S12
+for binding these proteins likely underlies suppression of surface
+α7nAChR. Considering the critical roles of α7nAChR in
+cellular functions, these findings provide a new perspective for improving
+mRNA vaccines and developing treatment options for certain symptoms
+related to long COVID.</p></abstract><kwd-group><kwd>α7 nicotinic acetylcholine
+receptor</kwd><kwd>α7nAChR</kwd><kwd>SARS-CoV-2</kwd><kwd>spike
+protein</kwd><kwd>mRNA vaccines</kwd><kwd>long COVID</kwd></kwd-group><funding-group><award-group><funding-source><institution-wrap><institution>National Institute on Drug Abuse</institution><institution-id institution-id-type="doi">10.13039/100000026</institution-id></institution-wrap></funding-source><award-id>R01DA046939</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>cn2c00610</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>cn2c00610</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value/></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>SARS-CoV-2 infects human cells through
+its spike protein that comprises
+two major domains, S1 and S2. S1 is responsible for recognition and
+binding to the angiotensin-converting enzyme 2 (ACE2) receptor on
+the surface of target cells, while S2 mediates fusion of viral and
+host cell membranes. The spike protein facilitates virus cell entry
+that leads to an acute infection known as COVID-19.<sup><xref ref-type="bibr" rid="ref1">1</xref>−<xref ref-type="bibr" rid="ref4">4</xref></sup> A subpopulation of patients experiences
+long-term sequelae from the infection, known as long COVID, which
+is characterized by a wide range of health issues,<sup><xref ref-type="bibr" rid="ref1">1</xref>,<xref ref-type="bibr" rid="ref5">5</xref>−<xref ref-type="bibr" rid="ref7">7</xref></sup> including brain fog and other neurological and psychiatric
+problems.<sup><xref ref-type="bibr" rid="ref1">1</xref>,<xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref6">6</xref>,<xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref9">9</xref></sup> The precise cause of
+long COVID is yet to be determined, but it is unlikely through a single
+mechanism. Direct action of the spike protein, S12, has been considered
+as a potential cause for some of the detrimental effects of SARS-CoV-2.<sup><xref ref-type="bibr" rid="ref10">10</xref></sup> Immunoreactive S12, suspected to contribute
+to cardiovascular disease independent of viral infection, was found
+circulating in the blood of COVID-19 patients.<sup><xref ref-type="bibr" rid="ref11">11</xref></sup> S12 can act alone or in conjunction with other mediators
+on target cells, stimulate different cell types, damage the integrity
+of the blood–brain barrier, and contribute to the pathogenesis
+of long COVID.<sup><xref ref-type="bibr" rid="ref10">10</xref>,<xref ref-type="bibr" rid="ref12">12</xref>−<xref ref-type="bibr" rid="ref15">15</xref></sup> These findings undoubtedly implicate
+S12 as an inducer of cellular dysfunction.</p><p>The α7 nicotinic
+acetylcholine receptor (α7nAChR) was
+linked to COVID-19 pathophysiology at the early stage of the pandemic.<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> α7nAChR forms homopentameric ligand gated
+ion channels that mediate synaptic transmission in the central and
+peripheral nervous systems.<sup><xref ref-type="bibr" rid="ref17">17</xref>,<xref ref-type="bibr" rid="ref18">18</xref></sup> It is involved in cognitive
+function, mental health, and neurodegenerative diseases.<sup><xref ref-type="bibr" rid="ref19">19</xref></sup> α7nAChR is also a major player in the
+cholinergic anti-inflammatory pathway,<sup><xref ref-type="bibr" rid="ref20">20</xref>,<xref ref-type="bibr" rid="ref21">21</xref></sup> which attenuates
+proinflammatory cytokine production and minimizes tissue and organ
+injury during inflammation. The α7nAChR agonists, such as nicotine,
+are essential for initiating the cholinergic anti-inflammatory pathway
+and effective in reducing macrophage cytokine production and inflammation.<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref23">23</xref></sup> Therapeutic implications of cholinergic signaling in acute and chronic
+pathology, including a therapeutic avenue for treating COVID-19, have
+been supported by human data and animal studies.<sup><xref ref-type="bibr" rid="ref24">24</xref>−<xref ref-type="bibr" rid="ref26">26</xref></sup> α7nAChR
+is widely expressed across the human body in both neuronal and non-neuronal
+cells.<sup><xref ref-type="bibr" rid="ref19">19</xref>,<xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref27">27</xref>−<xref ref-type="bibr" rid="ref30">30</xref></sup> In the brain, it is expressed on both pre- and postsynaptic membranes
+and particularly in regions implicated in cognitive function, such
+as the hippocampus and cortex.<sup><xref ref-type="bibr" rid="ref31">31</xref>,<xref ref-type="bibr" rid="ref32">32</xref></sup> α7nAChR is also
+expressed in immune cells, such as macrophages, that form the basis
+for some of the known α7nAChR-mediated anti-inflammatory effects.<sup><xref ref-type="bibr" rid="ref27">27</xref></sup> A deficiency of functional α7nAChR is
+implicated in neuropsychic diseases and disrupts the cholinergic anti-inflammatory
+pathway.<sup><xref ref-type="bibr" rid="ref30">30</xref>,<xref ref-type="bibr" rid="ref33">33</xref>−<xref ref-type="bibr" rid="ref38">38</xref></sup></p><p>In this study, we discovered that the SARS CoV-2 spike protein
+ectodomain (S12) can significantly suppress expression of α7nAChR
+in mammalian cells. The suppression has a much more profound impact
+on surface α7nAChR than that in the intracellular stores, implying
+that S12 mainly affects receptor trafficking. The suppression effect
+results from S12 coexpression with α7nAChR instead of the S12
+presence in extracellular milieu. Additionally, we have identified
+a segment in S2 that is homologous to the hydrophobic helical motif
+in the α7nAChR intracellular domain, which is responsible for
+binding the receptor chaperone proteins, such as resistance to inhibitor
+of cholinesterase-3 (RIC3)<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> and antiapoptotic
+Bcl-2 family proteins.<sup><xref ref-type="bibr" rid="ref40">40</xref></sup> Site-directed
+mutagenesis of the S2 segment abolishes the profound suppression of
+surface α7nAChR and S12 can pull RIC3 down, suggesting that
+S12 competition for binding to chaperone proteins is likely an underlying
+mechanism leading to suppression of surface α7nAChR when S12
+is coexpressed. These findings provide a new perspective for understanding
+certain symptoms of COVID 19 and long COVID,<sup><xref ref-type="bibr" rid="ref5">5</xref>−<xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref41">41</xref>,<xref ref-type="bibr" rid="ref42">42</xref></sup> and for aiding in the
+design of potential new treatments for post-COVID syndromes.</p></sec><sec id="sec2"><title>Results
+and Discussion</title><sec id="sec2.1"><title>Expression of S12 in PC12 Cells Suppresses
+Native Surface α7nAChR</title><p>PC12 cells contain native α7nAChR
+and are well-established
+and commonly used for studies of neuroinflammation.<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> We measured surface expression of α7nAChR in intact
+nonpermeabilized PC12 cells using immunocytochemistry with anti-α7nAChR
+primary antibody and an Alexa Fluor 594 conjugated secondary antibody
+(<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>a). Transfected
+cells were identified by the expression of a green fluorescent protein
+(mVenus), either without (control) or with S12 (+S12). The mean intensity
+of the α7nAChR staining for each transfected cell was quantified
+and normalized by the mean intensity for the control group. The PC12
+cells co-transfected with plasmids expressing mVenus+S12 showed ∼37%
+reduction in cell surface α7nAChR relative to those in the control
+group (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b).</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>S12 expression
+downregulates native surface α7nAChR in PC12
+cells. (a) Immunofluorescent staining of PC12 cells transfected with
+cDNA encoding mVenus (control) or co-transfected with cDNAs encoding
+mVenus and S12 (+S12). Surface expression of α7nAChR was detected
+using anti-α7nAChR antibody (1:200, Invitrogen PA5-115651) in
+nonpermeabilized cells. Boxed areas indicate representative transfected
+cells (green), for which the α7nAChR labeling intensity (red)
+was measured. (b) Normalized mean relative intensities of anti-α7nAChR
+staining showing ∼37% reduction of α7nAChR labeling in
+the +S12 group compared to the control. Data collection was performed
+∼36 h after transfections. Data for each group were collected
+from three independent experiments with a total <italic toggle="yes">n</italic> = 4689 (control) and <italic toggle="yes">n</italic> = 3293 (+S12) cells. Data
+are the mean ± SEM; <italic toggle="yes">p</italic> ≤ 0.0001 (****)
+from two-tailed unpaired <italic toggle="yes">t</italic> test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr1" position="float" orientation="portrait" xlink:href="cn2c00610_0001.jpg"/></fig></sec><sec id="sec2.2"><title>Coexpression of S12 with α7nAChR Suppresses Surface Expression
+of α7nAChR in HEK293 Cells</title><p>HEK293 cells show negligible
+α7nAChR expression unless in the presence of protein chaperones
+to promote α7nAChR trafficking and biogenesis.<sup><xref ref-type="bibr" rid="ref40">40</xref>,<xref ref-type="bibr" rid="ref44">44</xref>−<xref ref-type="bibr" rid="ref46">46</xref></sup> This feature enables investigations into S12 effects
+on recombinant α7nAChR expression. We transfected HEK293 cells
+with plasmid constructs expressing α7nAChR with or without coexpression
+of S12 in addition to cDNAs encoding the green fluorescent protein
+ZsGreen and the chaperones (RIC3 and NACHO) marked in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>. The transfected cells showed
+robust surface expression of α7nAChR as measured by labeling
+with anti-α7nAChR antibody (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a) or with an Alexa Fluor 594 conjugate of
+α-bungarotoxin (αBTX) (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>c), which is an α7nAChR-selective antagonist
+derived from snake venom and its binding indicates functional α7nAChR.<sup><xref ref-type="bibr" rid="ref17">17</xref></sup> Compared to the control group, coexpression
+of S12 in HEK293 cells reduced surface α7nAChRs by ∼35%
+(<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>b), which
+is similar to the observed ∼37% reduction in PC12 cells (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b). Functional α7nAChR
+capable of binding αBTX was reduced by ∼57% due to S12
+coexpression in HEK93 cells (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>d).</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Coexpression of S12 downregulates surface α7nAChR
+in HEK293T/17
+cells. (a) Immunofluorescent staining of nonpermeabilized HEK293T/17
+cells co-transfected with cDNAs encoding α7nAChR, ZsGreen, RIC3,
+NACHO without (control) or with S12 (+S12). Surface expression of
+α7nAChR (red) was detected using anti-α7nAChR antibody
+(1:200, Invitrogen PA5-115651). (b) Relative mean intensities of anti-α7nAChR
+staining show ∼35% reduction of surface α7nAChR in the
++S12 group compared to the control. Data for each group were from
+three independent experiments with a total <italic toggle="yes">n</italic> = 9010
+(control) and <italic toggle="yes">n</italic> = 7636 (+S12) cells. (c) Fluorescent
+staining of nonpermeabilized HEK293T/17 cells co-transfected with
+the same cDNAs as described in (a). Surface expression of functional
+α7nAChR (red) was detected using live cell labeling with 1 μg/mL
+α-bungarotoxin-Alexa Fluor 594 conjugate (α-BTX, red).
+(d) Relative mean intensities of α-BTX staining show ∼57%
+reduction of functional α7nAChR in the +S12 group compared to
+the control. Data collection was performed ∼36 h after transfections.
+Data for each group were collected from two independent experiments
+with a total <italic toggle="yes">n</italic> = 3384 (control) and <italic toggle="yes">n</italic> = 1587 (+S12) cells. All data are the mean ± SEM; <italic toggle="yes">p</italic> ≤ 0.0001 (****) from two-tailed unpaired <italic toggle="yes">t</italic> test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr2" position="float" orientation="portrait" xlink:href="cn2c00610_0002.jpg"/></fig></sec><sec id="sec2.3"><title>S12 Coexpression Did Not
+Affect Surface Expression of α4β2nAChR</title><p>Does S12
+expression also downregulate other subtypes of nAChRs?
+To answer this question, we examined surface expression of α4β2nAChR,
+a major subtype of nAChRs in the brain.<sup><xref ref-type="bibr" rid="ref32">32</xref></sup> In contrast to what we observed on α7nAChRs, S12 coexpression
+had no impact on cell surface expression of α4β2nAChR
+(<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>). The distinctly
+different responses from α7nAChR and α4β2nAChR suggest
+that S12 influence on surface receptor expression may depend on receptor
+subtypes. However, future studies with additional subtypes of nAChRs
+are required for a definite answer as to whether S12-caused suppression
+of surface receptor expression is limited only to α7nAChR.</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>Coexpression
+of S12 with α4β2nAChR did not affect surface
+α4β2 expression. (a) Immunofluorescent staining of nonpermeabilized
+HEK293 cells stably expressing α4β2nAChR that were transiently
+transfected with cDNA encoding YFP (control) or also with S12 (+S12).
+Surface β2nAChR was detected using anti-β2nAChR antibody
+(1:200, Invitrogen PA5-77508). Boxed areas highlight representative
+transfected cells (yellow) for which the β2nAChR labeling intensity
+(red) was measured. (b) Quantified relative mean intensities of anti-β2nAChR
+staining show no significant difference in surface β2nAChR labeling
+between the +S12 and control groups. Data collection was performed
+∼36 h after transfections. Data for each group were from two
+independent experiments with a total number of cells <italic toggle="yes">n</italic> = 1537 (control) and <italic toggle="yes">n</italic> = 1289 (+S12). Data are
+the mean ± SEM; <italic toggle="yes">p</italic> &gt; 0.05 (ns) from two-tailed
+unpaired <italic toggle="yes">t</italic> test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr3" position="float" orientation="portrait" xlink:href="cn2c00610_0003.jpg"/></fig></sec><sec id="sec2.4"><title>Suppression of Functional α7nAChR on Cell Surface Does
+Not Result from S12 in Extracellular Media</title><p>The spike protein
+ectodomain S12 is largely soluble. It can be secreted into cell culture
+media and even purified from culture supernatant.<sup><xref ref-type="bibr" rid="ref47">47</xref></sup> Could surface α7nAChR be suppressed through an extracellular
+action of S12? We found that expression of surface α7nAChR and
+its binding to αBTX were unaffected by external S12, either
+through adding ∼400 nM of the purified HexaPro trimer (a stabilized
+S12 variant) to the culture media (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figure S1</ext-link>) or through replacing the culture media of α7nAChR with the
+conditioned media from cells expressing S12 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figure S2</ext-link>). In the latter case, the secreted S12 from HEK293 cells
+transfected with cDNA encoding S12 in the conditioned media was confirmed
+by Western blot (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figure S2b</ext-link>). To further
+evaluate the possibility of an extracellular S12 action, we utilized
+the Transwell (Corning) that physically separates cells expressing
+α7nAChR from those expressing S12 but allows the secreted S12
+to pass the porous membrane (0.4 μm) of the Transwell to bathe
+cells expressing α7nAChR (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>a). Again, surface α7nAChR expression (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>b) and αBTX
+binding (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>c)
+were unaffected even after being cultured in Transwell for up to 5
+days. These results suggest that S12 in extracellular media does not
+play a role in downregulating surface α7nAChR and disrupting
+αBTX binding to α7nAChR.</p><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>S12 in the media does not suppress surface
+α7nAChR expression.
+(a) Schematic presentation of coculture differently transfected cells
+that share media but are physical separated by a porous (0.4 μm)
+membrane. Modified from Biorender.com. (b) Relative mean intensities
+of anti-α7nAChR labeling of nonpermeabilized HEK293T/17 cells
+transiently co-transfected with cDNAs encoding α7nAChR, ZsGreen,
+RIC3, and NACHO. Media was shared with cells in the well inserts transiently
+transfected with cDNA encoding mVenus (control) or co-transfected
+with mVenus +S12 (S12 media) for 5 days. The presence of secreted
+S12 in the S12 media was confirmed by Western blot (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figure S2b</ext-link>). No significant difference was observed between
+groups. Data for each group were from two independent experiments
+with a total number of cells <italic toggle="yes">n</italic> = 21 066 (control)
+and <italic toggle="yes">n</italic> = 20 677 (S12 media). (c) Relative mean
+intensities of α-bungarotoxin (α-BTX) labeling of functional
+α7nAChR from the same groups as in <bold>(</bold>b) with a total
+of <italic toggle="yes">n</italic> = 5592 (control) and <italic toggle="yes">n</italic> = 4871
+(S12 media) cells. All data are the mean ± SEM; <italic toggle="yes">p</italic> &gt; 0.05 (ns) from two-tailed unpaired <italic toggle="yes">t</italic> test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr4" position="float" orientation="portrait" xlink:href="cn2c00610_0004.jpg"/></fig></sec><sec id="sec2.5"><title>S12 Expression Has Almost No Effect on Intracellular
+α7nAChR
+Stores</title><p>Downregulation of surface α7nAChR could result
+from a change in receptor trafficking or a decrease of intracellular
+α7nAChR stores. To differentiate these possibilities, we used
+permeabilized cells to measure a total reduction of α7nAChR
+expression due to S12 coexpression in HEK293 cells. We performed immunocytochemistry
+with anti-α7nAChR antibody after cell permeabilization (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>a). In contrast to
+the ∼35% reduction of surface α7nAChRs measured in nonpermeabilized
+cells (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>b),
+only a ∼9% reduction of total α7nAChRs was observed in
+permeabilized cells (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>b). Given the known distributions of surface (34 ± 3%)
+and intracellular (66 ± 3%) receptors,<sup><xref ref-type="bibr" rid="ref48">48</xref></sup> our results suggest that coexpression of S12 has almost no impact
+on the intracellular α7nAChR pool.</p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Coexpression of S12 has
+a small but significant effect on total
+α7nAChR expression. (a) Immunofluorescent staining of permeabilized
+HEK293T/17 cells co-transfected with cDNAs encoding α7nAChR,
+ZsGreen, RIC3, NACHO without (control) or with S12 cDNA (+S12). Total
+expression of α7nAChR (red) was detected using anti-α7nAChR
+antibody (1:200, Invitrogen PA5-115651) after detergent permeabilization.
+(b) Relative mean intensities of anti-α7nAChR staining show
+∼9% reduction of α7nAChR labeling in the +S12 group compared
+to the control. Data collection was performed ∼36 h after transfections.
+Data for each group were from two independent experiments with a total <italic toggle="yes">n</italic> = 8867 (control) and <italic toggle="yes">n</italic> = 6655 (+S12)
+cells. All data are presented as the mean ± SEM; <italic toggle="yes">p</italic> ≤ 0.0001(****) from two-tailed unpaired <italic toggle="yes">t</italic> test.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr5" position="float" orientation="portrait" xlink:href="cn2c00610_0005.jpg"/></fig></sec><sec id="sec2.6"><title>A S2 Helical Segment in
+the Spike Neck Homologous to the Chaperone-Binding
+Motif of α7nAChR Is Required to Downregulate Surface α7nAChR</title><p>Chaperone proteins of α7nAChR, including neuronal-specific
+transmembrane protein 35a (NACHO),<sup><xref ref-type="bibr" rid="ref45">45</xref></sup> RIC3,<sup><xref ref-type="bibr" rid="ref49">49</xref></sup> and antiapoptotic B-cell lymphoma 2 (Bcl-2)
+proteins,<sup><xref ref-type="bibr" rid="ref40">40</xref></sup> play a critical role in assembly,
+trafficking, and ultimately surface expression of α7nAChR. NACHO
+exerts its action on α7nAChR expression without directly interacting
+with α7nAChR,<sup><xref ref-type="bibr" rid="ref50">50</xref></sup> but RIC3 and Bcl-2
+interact directly with an intracellular helical segment (L411-V418)
+of α7nAChR (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>a). The α7nAChR mutations, by replacing large-size hydrophobic
+residues with alanine in this segment (L411A-I414A-V418A), reduced
+surface expression of the receptor due to poor interactions of the
+mutant with antiapoptotic Bcl-2 proteins.<sup><xref ref-type="bibr" rid="ref40">40</xref></sup> The same helical segment was also found responsible for α7nAChR
+expression promoted by the chaperone protein RIC3, as mutations of
+L411A or V418A abolished or largely weakened RIC3-mediated expression
+of α7nAChR.<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> In contrast, mutations
+on hydrophilic residues, such as K413A, had little effect.<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> With this knowledge from previous studies, we
+questioned if S12 contains a similar helical motif that may compete
+for binding the chaperone proteins and thereby weaken their effects
+on α7nAChR surface expression. After searching sequence homologies
+(see the method section), we identified a homologous helical segment
+(L1145-L1152) (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>a) in the spike neck,<sup><xref ref-type="bibr" rid="ref51">51</xref></sup> a region in the
+S2 subunit between spike head and stalk. We mutated this S12 segment
+(named S12<sub>AAA</sub>) by replacing the large-size hydrophobic
+residues with alanine (L1145A-F1148A-L1152A) (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>a). As we predicted, S12<sub>AAA</sub> coexpression
+imposed only ∼5% reduction of surface α7nAChR, much smaller
+than that caused by S12 coexpression (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>b), even though S12<sub>AAA</sub> expression
+level is ∼9% higher than S12 expression in HEK cells (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figure S3</ext-link>). In PC12 cells, expression of S12<sub>AAA</sub> did not downregulate native α7nAChR expression on
+the cell surface (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>c). We further performed pulldown experiments on HEK293 cells
+coexpressing RIC3 and S12 or S12<sub>AAA</sub> to support the hypothesis
+that S12 competes for binding chaperone proteins and thereby weaken
+their effects on α7nAChR surface expression. RIC3 pulldown by
+S12 (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>d) supports
+the hypothesized S12 binding to RIC3. The pulldown experiment also
+confirms that the helical segment (L1145-L1152) of S12 is involved
+in the binding. Relative to S12, S12<sub>AAA</sub> shows much less
+RIC3 binding under the same experimental condition in the same assay
+(<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>d). A ∼67%
+decrease in RIC3 binding to S12<sub>AAA</sub> vs S12 is observed based
+on the integrated intensity using ImageJ.<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> Taken together, these results suggest that the L1145-L1152 segment
+in the spike neck downregulates surface α7nAChR expression.
+The sequence homology between this S12 segment and the chaperone-binding
+motif of α7nAChR enables S12 to compete with α7nAChR for
+binding chaperones and consequently leads to a decreased surface expression
+of α7nAChR.</p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>A helical segment of S12 (1145L-1152L) homologous to the
+intracellular
+chaperone-binding motif of α7nAChR (L411-V418) is primarily
+responsible for the S12-induced downregulation of surface α7nAChR.
+(a) Structures of α7nAChR transmembrane and intracellular domains
+(PDB code <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="PDB" xlink:href="7RPM">7RPM</ext-link>) and S12 (PDB code <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="PDB" xlink:href="7VXF">7VXF</ext-link>) showing the helical motif known for binding α7nAChR chaperones.
+Sequence alignments of the helical segments highlight three hydrophobic
+residues (blue) critical for binding α7nAChR chaperones and
+their mutations in S12<sub>AAA</sub>. (b) Relative mean intensities
+of anti-α7nAChR immunofluorescent staining of nonpermeabilized
+HEK293 cells showing that relative to the control group (α7nAChR/ZsGreen/RIC3/NACHO),
+coexpressing S12<sub>AAA</sub> (+S12<sub>AAA</sub>) caused only ∼5%
+reduction of surface α7nAChR in contrast to ∼35% reduction
+by S12 coexpression (+S12, adapted from <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>). Data for each group were from two independent
+experiments with a total number of cells <italic toggle="yes">n</italic> = 8594
+(control) and <italic toggle="yes">n</italic> = 4903 (+S12<sub>AAA</sub>). (c)
+Relative mean intensities of anti-α7nAChR immunofluorescent
+staining of nonpermeabilized PC12 cells transiently transfected with
+cDNA of mVenus alone (control) or +S12<sub>AAA</sub>. In contrast
+to ∼37% reduction by S12 coexpression (red, adapted from <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>), +S12<sub>AAA</sub> coexpression (blue) produced no significant difference in the staining
+intensity compared to the control. (d) RIC3 pulldown by S12 or S12<sub>AAA</sub> from lysates of HEK293 cells coexpressing RIC3 and S12
+or S12<sub>AAA</sub>. The His-tags on the S12 constructs were used
+for pulldowns using NiNTA resin. The bound proteins were probed by
+anti-RIC3 (1:100) and anti-SARS-CoV-2 spike protein (1:250). RIC3
+binding to S12<sub>AAA</sub> was much reduced compared to S12. RIC3
+was not detected in the absence of S12. Data collection was performed
+∼36 h after transfections. Data for each group in (b) and (c)
+were from three independent experiments with a total number of cells <italic toggle="yes">n</italic> = 7853 (control) and <italic toggle="yes">n</italic> = 5614 (+S12<sub>AAA</sub>). Data are the mean ± SEM; <italic toggle="yes">p</italic> values
+are from one-way ANOVA with Dunnett’s multiple comparisons; <italic toggle="yes">p</italic> &gt; 0.05 (ns), <italic toggle="yes">p</italic> ≤ 0.01 (**), <italic toggle="yes">p</italic> ≤ 0.0001 (****).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr6" position="float" orientation="portrait" xlink:href="cn2c00610_0006.jpg"/></fig></sec><sec id="sec2.7"><title>S12 and S12<sub>AAA</sub> Accelerate Apoptosis</title><p>In addition
+to evaluating suppression of surface α7nAChR, we also tested
+if S12 expression could accelerate cell apoptosis. Using differentiated
+PC12 cells, we measured caspase-3/7-dependent apoptosis<sup><xref ref-type="bibr" rid="ref53">53</xref></sup> in cells expressing S12 or S12<sub>AAA</sub> relative to the control. The rate of apoptosis was monitored over
+24 h by measuring caspase-3/7 activity after induction by serum deprivation<sup><xref ref-type="bibr" rid="ref54">54</xref></sup> and 1 μM staurosporine.<sup><xref ref-type="bibr" rid="ref55">55</xref></sup> S12 expression significantly increased the rate of apoptosis
+relative to the control (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>). Interestingly, S12<sub>AAA</sub> expression led
+to a similar result (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>). Thus, the primary mechanism of S12 acceleration of apoptosis
+in PC12 cells is not related to the L1145-L1152 segment and not dependent
+on S12 inhibition of α7nAChR surface expression.</p><fig id="fig7" position="float" orientation="portrait"><label>Figure 7</label><caption><p>Both S12 and S12<sub>AAA</sub> accelerate apoptosis. Time course
+of apoptosis in differentiated PC12 cells transfected with cDNAs encoding
+mCerulean (control, black triangles) or mCerulean plus either S12
+(red squares) or S12<sub>AAA</sub> (purple circles). Apoptosis was
+induced by serum deprivation and 1 μM staurosporine and measured
+as the percentage of transfected cells with activated caspase-3/7
+activity. The measurements were performed ∼4 days after transfections.
+Data for each group were from three independent experiments with a
+total number of cells <italic toggle="yes">n</italic> = 3076 (control), <italic toggle="yes">n</italic> = 2170 (+S12<sub>AAA</sub>), and <italic toggle="yes">n</italic> =
+3085 (+S12).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr7" position="float" orientation="portrait" xlink:href="cn2c00610_0007.jpg"/></fig><p>A major discovery from the current
+study is the downregulation
+of surface α7nAChR by the spike protein ectodomain S12. The
+extent of the downregulation is profound, with more than one-third
+of surface α7nAChR and more than half of the functional α7nAChR
+(<xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref> and <xref rid="fig2" ref-type="fig">2</xref>). The α7nAChR downregulation by S12 may be
+ubiquitous across different cell types because it has happened in
+both neuronal PC12 cells and HEK293 cells expressing native and recombinant
+α7nAChR (<xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref> and <xref rid="fig2" ref-type="fig">2</xref>), respectively. It is known that α7nAChR
+is expressed in various cells and has functions in both neuronal and
+immune systems.<sup><xref ref-type="bibr" rid="ref19">19</xref>,<xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref27">27</xref>−<xref ref-type="bibr" rid="ref30">30</xref></sup> A significant depletion of functional α7nAChR, such as that
+caused by coexpression of S12 (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>), would have a negative impact on neuronal circuitry
+and regulation of anti-inflammatory signaling.<sup><xref ref-type="bibr" rid="ref30">30</xref>,<xref ref-type="bibr" rid="ref33">33</xref>−<xref ref-type="bibr" rid="ref38">38</xref></sup> Deficiency of functional α7nAChR in the hippocampus and other
+brain regions is associated with neuropsychiatric disorders with numerous
+deleterious symptoms, including cognitive impairments and sensory
+processing deficits.<sup><xref ref-type="bibr" rid="ref36">36</xref>−<xref ref-type="bibr" rid="ref38">38</xref></sup> Enhancing α7nAChR function, on the other hand,
+can improve cognitive performance, attention, and memory.<sup><xref ref-type="bibr" rid="ref30">30</xref></sup> α7nAChR is a key player in the cholinergic
+anti-inflammatory pathway.<sup><xref ref-type="bibr" rid="ref27">27</xref></sup> Its presence
+in immune cells is critical for α7nAChR-mediated anti-inflammatory
+signaling and neuroprotection.<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> Thus,
+a significant reduction of α7nAChR can potentially impair not
+only cognitive performance and sensory processing<sup><xref ref-type="bibr" rid="ref36">36</xref>−<xref ref-type="bibr" rid="ref38">38</xref></sup> but also normal
+immune response to inflammation.<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> The
+discovered S12 effect on the downregulation of surface α7nAChR
+provides a new perspective for understanding certain symptoms of COVID-19,
+particularly cognitive and immunity-related symptoms of long COVID.<sup><xref ref-type="bibr" rid="ref5">5</xref>−<xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref41">41</xref>,<xref ref-type="bibr" rid="ref42">42</xref></sup></p><p>Another major discovery from the current study is the underlying
+mechanism of how S12 downregulates surface α7nAChR. It is intriguing
+to learn that a helical segment (L1145-L1152) in the spike neck is
+homologous with the α7nAChR helical segment (L411-V418) responsible
+for binding chaperones for receptor assembly and trafficking. Eliminating
+the possibility for S12 binding α7nAChR chaperones (RIC-3 and
+antiapoptotic Bcl-2 proteins) in S12<sub>AAA</sub> restored surface
+α7nAChR close to normal (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>b,c). The result supports a competition mechanism for
+downregulating surface α7nAChR by S12. This competition mechanism
+may also explain why S12 coexpression did not affect the surface population
+of α4β2nAChRs (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>). Both α4 and β2 miss a bulky hydrophobic
+residue critical for binding the chaperones found in α7nAChR
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figure S4</ext-link>).<sup><xref ref-type="bibr" rid="ref40">40</xref></sup> It is worth mentioning that the L1145-L1152 segment is conserved
+in all variants of SARS-CoV-2. The predominant SARS-CoV-2 mRNA vaccines
+encode the full-length spike protein,<sup><xref ref-type="bibr" rid="ref57">57</xref>,<xref ref-type="bibr" rid="ref58">58</xref></sup> including
+the L1145-L1152 segment. For new versions of SARS-CoV-2 mRNA-based
+vaccines, one should consider mutating the L1145-L1152 segment, as
+we did for S12<sub>AAA</sub>, to prevent potential adverse effects.</p><p>A potential contribution of α7nAChR to COVID-19 pathophysiology
+was proposed based on the sequence homology found in S12 and snake
+venom neurotoxins, including α-BTX,<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> which are potent competitive antagonists of α7nAChR. The predicted
+interactions were demonstrated by computational studies between α7nAChR
+and a S12 peptide (Y674-R685) homologous to α-BTX.<sup><xref ref-type="bibr" rid="ref59">59</xref></sup> A recent report showed experimental evidence
+supporting the S12 peptide interactions with α7nAChR and functional
+impact of the interactions on α7nAChR.<sup><xref ref-type="bibr" rid="ref60">60</xref></sup> Isolated S1 (at a concentration as low as 1 nM) was recently found
+to inhibit currents of <italic toggle="yes">Xenopus</italic> oocytes expressing
+α7nAChR.<sup><xref ref-type="bibr" rid="ref61">61</xref></sup> Thus far, however, no
+experimental result shows direct interactions between the intact S12
+trimer and α7nAChR. In the current study, we did not observe
+a significant change in the α-BTX staining of α7nAChR
+when S12 was present in cell culture media (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figure S1</ext-link>). Steric hindrance of its bulky trimer may have prevented
+S12 from access to a potential binding site of α7nAChR, or S12
+simply could not compete with high-affinity α-BTX binding. Nevertheless,
+a more comprehensive functional study is required to define a role
+of an intact S12 trimer in the channel function of α7nAChR.</p><p>A recent study showed that extracellular application of recombinant
+SARS-CoV-2 spike protein or infection with SARS-CoV-2 spike pseudovirions
+promoted cell apoptosis through upregulating the intracellular reactive
+oxygen species (ROS), though the mechanism of the spike protein upregulation
+of ROS remains unknown.<sup><xref ref-type="bibr" rid="ref62">62</xref></sup> Our apoptosis
+data show that S12 or S12<sub>AAA</sub> expression in PC12 cells accelerated
+apoptosis compared to the control group (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>). In these experiments the spike protein
+was both expressed intracellularly and secreted to the cell media
+so that the contributions of external and internal S12 to apoptosis
+could not be distinguished. Similar acceleration rates of apoptosis
+by S12 and S12<sub>AAA</sub> (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>) suggest that the L1145-L1152 segment and the resulting
+suppression of surface α7nAChR expression are not dominant factors
+in the apoptotic action of S12. Nevertheless, exact mechanisms of
+S12-induced acceleration of apoptosis and other adverse effects<sup><xref ref-type="bibr" rid="ref63">63</xref></sup> warrant further investigations in the future.</p><p>How long can S12 remain in the human body to potentially contribute
+to postinfection symptoms? Elevated levels of immunoreactive S12 were
+detected in the serum of COVID-19 patients aged 46 or older between
+5 and 10 days from the onset of COVID-19 symptoms.<sup><xref ref-type="bibr" rid="ref11">11</xref></sup> According to the United States Center for Disease Control
+and Prevention (<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.cdc.gov/coronavirus/2019-ncov/hcp/duration-isolation.html">https://www.cdc.gov/coronavirus/2019-ncov/hcp/duration-isolation.html</uri>), patients who have recovered from COVID-19 can have detectable
+SARS-CoV-2 RNA in upper respiratory specimens for up to three months
+after onset of illness. Detection of subgenomic SARS-CoV-2 RNA has
+been reported in moderately or severely immunocompromised patients
+up to &gt;140 days after a positive SARS-CoV-2 test result.<sup><xref ref-type="bibr" rid="ref64">64</xref>,<xref ref-type="bibr" rid="ref65">65</xref></sup> Recently, the presence of an active persistent SARS-CoV-2 viral
+reservoir was suggested based on detected SARS-CoV-2 spike antigen
+in postacute sequelae of COVID-19 patients up to 12 months postdiagnosis.<sup><xref ref-type="bibr" rid="ref66">66</xref></sup> If the viral reservoir and persistent spike
+replication are confirmed, S12-induced surface α7nAChR suppression
+found in the current study can likely impose prolonged negative impact
+to neuronal and immune processes requiring functional α7nAChRs.
+Any cells expressing spike protein are likely to have a depressed
+α7nAChR response. The effect may vary depending on cell types.
+It requires further investigation on more cell types before one can
+conclude how much a viral reservoir leads to α7nAChR suppression
+and consequently contribute to the various symptoms of long COVID.
+Nevertheless, the circumstances resulting in persistently detectable
+SARS-CoV-2 RNA, spike, or spike antigen and how they contribute to
+long-COVID have yet to be determined. Their persistent presence raises
+a significant concern for patients recovered from COVID-19 but chronically
+immunocompromised. The potential downregulation of functional α7nAChR
+due to S12 coexpression as found in this study, and impairment of
+neuronal and immune functions associated with α7nAChR deficiency,
+should be considered in the future for formulating treatment options
+for these patients.</p></sec></sec><sec id="sec3"><title>Materials and Methods</title><sec id="sec3.1"><title>Cell Models</title><p>PC12 cells (male, rat adrenal gland pheochromocytoma,
+RRID: CVCL_0481) were obtained from the ATCC (ATCC catalog no. CRL-1721)
+and maintained at 37 °C and 5% CO<sub>2</sub> in a humidified
+incubator. Growth medium was F12K (Thermo Fisher catalog no. 21127–030)
+supplemented with 10% horse serum (Thermo Fisher catalog no. 26050088),
+5% fetal bovine serum (Thermo Fisher catalog no. 16140071), and 1%
+penicillin/streptomycin (Cytiva catalog no. SV30010) on collagen-coated
+plates or glass coverslips. Cells were maintained at low passage number
+from the source but were not otherwise authenticated during these
+experiments. PC12 cells were transfected using the Transporter 5 transfection
+reagent (PolySciences catalog no. 26008-5) following the manufacturer’s
+instructions. Transfected cells comprised three experimental groups:
+control, transfected only with mVenus C1 (RRID: Addgene_27794); +S12,
+co-transfected at a 1:1 ratio with mVenus C1 and pαH-S-RRAR
+(RRID: Addgene_164569); and +S12<sub>AAA</sub>, co-transfected at
+a 1:1 ratio with mVenus C1 and pαH-S-AAA. For measuring apoptosis
+in differentiated PC12 cells, three groups include control, transfected
+only with mCerulean C1 (RRID: Addgene_27796); +S12, co-transfected
+at a 1:1 ratio with mCerulean C1 and pαH-S-RRAR; and +S12<sub>AAA</sub>, co-transfected at a 1:1 ratio with mCerulean C1 and pαH-S-AAA.
+Cells were differentiated in F12K media supplemented with 1% horse
+serum, 0.5% fetal bovine serum, and 100 ng/mL neural growth factor
+(Thermo Fisher catalog no. 13257-019) for 3 to 5 days. Cells were
+maintained at low passage number from the source but were not otherwise
+authenticated during these experiments.</p><p>HEK293T/17 cells (female,
+human fetal kidney, RRID: CVCL_1926) were obtained from the ATCC (ATCC
+catalog no. CRL-11268) and maintained at 37 °C and 5% CO<sub>2</sub> in a humidified incubator. Growth medium was DMEM, high glucose,
+pyruvate (Gibco catalog no. 11995-065) supplemented with 10% fetal
+bovine serum (Thermo Fisher catalog no. 16140071), and 1% penicillin/streptomycin
+(Cytiva catalog no. SV30010). Cells were maintained at low passage
+number from the source but were not otherwise authenticated during
+these experiments. For imaging studies, cells were grown on collagen-coated
+24 well plates or glass coverslips. HEK293T/17 cells were transfected
+using the DOTAP liposomal transfection reagent (Roche catalog no.
+11202375001) following the manufacturer’s instructions. Transfected
+cells comprised three experimental groups: control, co-transfected
+at a 3:2:1 ratio with pLenti6-α7nAChR-ZsG, pLX304-RIC3 (DNASU
+catalog no. HsCD00438164), and pCMV3-TMEM35 (NACHO, Sino Biological
+catalog no. HG27483-UT); +S12, co-transfected at a 3:2:1:3 ratio with
+pLenti6-α7nAChR-ZsG, pLX304-RIC3, pCMV3-TMEM35, and pαH-S-RRAR;
+and +S12<sub>AAA</sub>, co-transfected at a 3:2:1:3 ratio with pLenti6-α7nAChR-ZsG,
+pLX304-RIC3, pCMV3-TMEM35 (NACHO), and pαH-S-AAA (RRID: Addgene_164569).</p><p>KXα4β2 stably transfected HEK293 cells<sup><xref ref-type="bibr" rid="ref67">67</xref></sup> were maintained and transfected as described above for
+HEK293T/17, except 0.7 mg/mL G418 (Sigma catalog no. G8168) was added
+to maintain selection of α4β2nAChR. Cells were maintained
+at low passage number from the source but were not otherwise authenticated
+during these experiments. Transfected cells comprised two experimental
+groups: control, transfected with pcDNA3-YFP (RRID: Addgene_13033);
+and +S12, co-transfected at a 1:1 ratio with pcDNA3-YFP and pαH-S-RRAR.</p></sec><sec id="sec3.2"><title>Plasmids</title><p>Human α7nAChR was subcloned from pMXT-α7AChR,
+a gift from J. Lindstrom<sup><xref ref-type="bibr" rid="ref68">68</xref></sup> with primers
+a7_fwd (tctagaggatcgtcgccaccatgcgctgctcgccggga)
+and a7_rev (ctagactcgatgatcagttactacgcaaagtctttggacacggcc)
+to the mammalian dual expression vector pLenti6-CMV-RFPn-CMV-ZsG (a
+gift from Bing Wang, University of Pittsburgh) replacing RFPn using
+overlapping PCR<sup><xref ref-type="bibr" rid="ref69">69</xref></sup> with primers v_fwd (taactgatcatcgagtctagaggg)
+and v_rev (ggtggcgacgatcctctaga) to create pLenti6-α7nAChR-ZsG.
+pLX304-RIC3 was obtained from DNASU (clone HsCD00438164). pCMV3-TMEM35
+was purchased from Sino Biological (catalog no. HG27483-UT). SARS-CoV-2
+S HexaPro (stabilized S12, RRID: Addgene_154754<sup><xref ref-type="bibr" rid="ref70">70</xref></sup>), pαH-S-RRAR (wild-type S12, RRID: Addgene_164569<sup><xref ref-type="bibr" rid="ref47">47</xref></sup>), mVenus C1(RRID: Addgene_27794<sup><xref ref-type="bibr" rid="ref71">71</xref></sup>), and pcDNA3-YFP(RRID: Addgene_13033, Doug Golenbock) were
+obtained from Addgene. pαH-S-AAA was constructed from pαH-S-RRAR
+by PCR mutagenesis using the following primers S12AAA_begin_fwd (tgtgctgaacgatatcctgtctagactggacaaggtgg)
+S12AAA_begin_rev (ggcctcttccttggcagagtcggcctcaggttgcagagggtc)
+S12AAA_end_fwd (gccgactctgccaaggaagaggccgacaagtactttaaaaaccacaccagcc)
+S12AAA_end_rev (ctatgaccatgattacgccaagcttgggctgcaggtcg).</p></sec><sec id="sec3.3"><title>Immunocytochemistry and Fluorescent Labeling</title><p>Transfected
+cells were expressed for ∼36 h and washed with media or Dulbecco’s
+phosphate buffered saline (DPBS) before being labeled. For bungarotoxin
+live labeling, α-bungarotoxin Alexa Fluor 594 conjugate (Invitrogen
+catalog no. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="B13423">B13423</ext-link>) was added at 5 μg/mL media and incubated
+at 37 °C for 30 min, then washed three times with DPBS and fixed
+for imaging with 4% paraformaldehyde (PFA). For immunocytochemistry,
+the washed cells were fixed in 4% PFA and then treated with R&amp;D
+acidic antigen retrieval reagent (R&amp;D catalog no. CTS014) for
+5 min at 90 °C. The cells were incubated with blocking buffer
+(10 mg/mL bovine serum albumin and 5% goat serum (Sigma catalog no.
+G9023) in DPBS) for 1 h and incubated with primary antibody in blocking
+buffer at 4 °C overnight. After washing three times in DPBS,
+the cells were incubated with 1:850 Alexa Fluor-594 conjugated secondary
+anti-rabbit antibody (Thermo Fisher catalog no. A-11012; RRID: AB_2534079)
+in blocking buffer for 2 h at room temperature. After washing 3×
+in DPBS, the cells were fixed and ready for imaging. Primary antibodies
+were anti-α7nAChR polyclonal (RRID: AB_2900286), SARS-CoV-2
+spike protein (RBD) polyclonal (RRID: AB_2890581), or CHRNB2 polyclonal
+(RRID: AB_2735656) as indicated in the figure legends. Where indicated,
+cells were permeabilized by including 0.05% Tween 20 (Fisher catalog
+no. BP337-100) in the antigen retrieval reagent and 0.2% Triton X-100
+(Sigma catalog no. T8787-100ML) in the blocking buffer and antibody incubations. All fluorescence
+images were collected using uniform exposure settings with an Olympus
+IX-81 microscope system and SlideBook 6.0.22 digital microscopy software
+(3i) for data collection and digitization. ZsGreen, mVenus, or YFP
+fluorescence was used to identify transfected cells, and the intensity
+of Alexa Fluor-594 staining for each transfected cell was measured.
+After background subtraction, the intensity of each cell was normalized
+to the mean intensity of the control group. Each experiment was repeated
+the number of times indicated in the figure legends.</p></sec><sec id="sec3.4"><title>Caspase-Dependent
+Apoptosis Measurements</title><p>Apoptosis
+was initiated in differentiated PC12 cells by exchanging the differentiation
+media with CO<sub>2</sub> independent media (Thermo Fisher Scientific
+catalog no. 18045-088) without sera, supplemented with 1 μM
+staurosporine (Sigma-Aldrich catalog no. S6942) to enhance the rate
+of apoptosis and 2 μM CellEvent caspase-3/7 Green Detection
+Reagent (Thermo Fisher Scientific catalog no. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="C10723">C10723</ext-link>) to assess apoptosis.
+Images were taken at the indicated intervals using uniform exposure
+settings with an Olympus IX-81 microscope system and SlideBook 6.0.22
+digital microscopy software (3i) for data collection and digitization.
+mCerulean fluorescence was used to identify transfected cells and
+the intensity of Caspase-3/7 Green Detection Reagent staining for
+each transfected cell was measured. Transfected cells with green intensity
+above background were identified as apoptotic. For each experiment,
+the control, +S12 and +S12<sub>AAA</sub> groups were measured in parallel.
+Three independent experiments were performed for each group.</p></sec><sec id="sec3.5"><title>Western
+Blot</title><p>Conditioned media from cells co-transfected
+with pαH-S-RRAR and mVenus C1 or transfected with mVenus C1
+alone were collected after 5 days expression. 15 μL of conditioned
+media from each group was subjected to electrophoresis on a 10% Laemmli
+SDS–PAGE gel. Proteins were then transferred to a 0.2 μm
+PVDF membrane at 100 mA overnight in Tris-glycine, pH 9.2, 20% methanol
+at 4 °C. The membrane was then incubated in blocking buffer (5%
+bovine serum albumin in Tris buffered saline supplemented with 0.1%
+Tween-20 (TBST)) for 1 h at room temperature with gentle rocking.
+The membrane was then incubated with the primary antibody (SARS-CoV-2
+spike protein (RBD) polyclonal antibody (Thermo Fisher, catalog no.
+PA5-114451; RRID: AB_2890581) diluted 1:250 in blocking buffer) overnight
+at 4 °C with gentle rocking. After washing 4× in TBST for
+5 min each, the membrane was incubated with the secondary antibody
+(goat anti-rabbit IgG HRP linked (Cell Signaling Technology catalog
+no. 7074; RRID: AB_2099233), diluted 1:2000 in blocking buffer) overnight
+at 4 °C with gentle rocking. After washing 4× in TBST for
+5 min each, the membrane was developed with SuperSignal West Pico
+Plus chemiluminescent substrate (Thermo Fisher catalog no. 34577)
+according to the manufacturer’s instructions.</p></sec><sec id="sec3.6"><title>RIC3 Pulldowns
+by S12 or S12<sub>AAA</sub></title><p>The His-tags
+in the S12 and S12<sub>AAA</sub> constructs were used for RIC3 pulldowns
+from lysates of three cell groups: (1) control, co-transfected at
+a 1:1 ratio with pLX304-RIC3 and mVenus C1; (2) +S12, co-transfected
+at a 1:1 ratio with pLX304-RIC3 and pαH-S-RRAR; and (3) +S12<sub>AAA</sub>, co-transfected at a 1:1 ratio with pLX304-RIC3 and pαH-S-AAA.
+HEK293T/17 cells were transfected as described above in T25 flasks
+and harvested after 36 h expression. All subsequent procedures were
+carried out at 4 °C. The cells were washed with DPBS and then
+lysed with 200 μL of lysis buffer (20 mM Tris, pH 8, 137 mM
+NaCl, 10% glycerol, 1% TX100, 2.5 U/mL benzonase (Sigma catalog no.
+70746) and HALT protease inhibitor (Thermo Scientific catalog no.
+87785)). After 1 h of incubation, the lysate was collected and centrifuged
+(20K × <italic toggle="yes">g</italic>) for 10 min to collect solubilized
+proteins. 50 μL of a 50% slurry of NiNTA resin (ProteinArk catalog
+no. Super-NiNTA10) was added to each group and incubated 2 h with
+inversion. The resin was then collected and washed 4× with 40
+mM imidazole to remove nonspecific binding before being eluted with
+50 μL of 500 mM imidazole in 1× SDS–PAGE sample
+buffer. 10 μL from each group was subjected to electrophoresis
+on a 10% Laemmli SDS–PAGE gel and a Western blot performed
+as described above for detecting S12 protein. RIC3 pulled down by
+binding to S12 was detected on the same blot using RIC-3 1:100 (G-8)
+antibody (Santa Cruz catalog no. sc-377408) as a primary and m-IgG2b
+BP-HRP 1:1000 antibody (Santa Cruz catalog no. sc-542741) as a secondary
+antibody.</p></sec><sec id="sec3.7"><title>Spike HexaPro Protein Expression and Purification</title><p>Spike
+HexaPro protein was expressed in Expi293 GnTI- cells (female, human
+fetal kidney, RRID: CVCL_B0J7) grown in baffled flasks with Expi293
+expression medium (Gibco catalog no. A14351-01) at 37 °C, 120
+rpm, and 8% CO<sub>2</sub> in a humidified atmosphere. Expi293 cells
+were transfected as follows: cells were diluted to 2.5 × 10<sup>6</sup> cell/mL and grown 20–24 h. SARS-CoV-2 S HexaPro (RRID:
+Addgene_154754, 1.5 μg/mL final culture volume) was diluted
+in 1/20 final culture volume with media. Linear polyethylenimine MW
+2500 (Polysciences catalog no. 23966-1, 4.5 μg/mL final culture
+volume) was diluted in 1/20 final culture volume with media. The DNA
+and polyethylenimine solutions were combined and incubated at room
+temperature 30 min before being added to the overnight culture with
+a final cell density of 2.5 × 10<sup>6</sup> cell/mL. The culture
+was then grown overnight before stimulating protein production with
+the addition of 2.2 mM valproic acid (Thermo Fisher catalog no. A12962).
+Cells were grown for an additional 4 days. Then, the conditioned media
+containing Spike HexaPro protein were harvested and filtered before
+purification. The S12 HexaPro construct has an N-terminal 2xStrep
+tag. Thus, the protein solution was loaded onto a 5 mL StrepTrap XT
+column (Cytiva catalog no. 29401322) and then washed with 50 mM Tris,
+pH 8, and 150 mM NaCl. S12 was eluted with 50 mM biotin (Alfa Aesar
+catalog no. A14207.09), yielding ∼25 mg of high-purity S12
+per liter of culture media. Trimeric S12 was isolated using size exclusion
+chromatography with a Superose 6 Increase 10/300 GL column (Cytiva
+catalog no. 29-0915-96) equilibrated with 20 mM Tris, pH 8, and 150
+mM NaCl, resulting in ∼12 mg of trimeric S12 per liter of culture
+media. The quality of the protein was evaluated as shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figure S1b</ext-link>.</p></sec><sec id="sec3.8"><title>Cryo-EM</title><p>Cryo-EM
+was performed using a Titan Krios cryoelectron
+microscope equipped with a Falcon 3 direct electron detector in the
+cryo-EM facility at the University of Pittsburgh School of Medicine.
+Briefly, Quantifoil 1.2/1.3 Au 300 mesh grids were glow discharged
+for 30 s at 25 mA. 3 μL of S12 (0.5 mg/mL) was applied to the
+grids and blotted for 3–4 s followed by plunge freezing into
+liquid ethane using a Vitrobot Mark IV. Data were collected on the
+Titan Krios using EPU at 0.832 Ans/pixel. Approximately 100 micrographs
+were collected, drift corrected, and autopicked using the blob picker
+in CryoSPARC 6. Particles were sorted using two rounds of 2D classification
+followed by homogeneous refinement with C3 symmetry in CryoSPARC using
+a low-pass filtered volume of EMD-11334 as the initial reference.</p></sec><sec id="sec3.9"><title>Sequence Homology and Alignment</title><p>Sequence homology between
+α7nAChR (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="P36544">P36544</ext-link>) and S12 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="P0DTC2">P0DTC2</ext-link>) (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>) was searched using the National Center
+for Biotechnology Information Web server Global Align (Needleman-Wunsch)
+algorithm (<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://blast.ncbi.nlm.nih.gov/Blast.cgi">https://blast.ncbi.nlm.nih.gov/Blast.cgi</uri>) with default settings.<sup><xref ref-type="bibr" rid="ref72">72</xref></sup> Multiple sequence
+alignment of nAChR subtypes (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figure S4</ext-link>)
+was performed using the UniProt Web server Align (Clustal Omega) algorithm
+(<uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.uniprot.org/align">https://www.uniprot.org/align</uri>) with default settings.<sup><xref ref-type="bibr" rid="ref73">73</xref></sup></p></sec><sec id="sec3.10"><title>Quantification
+and Statistical Analysis</title><p>The total number
+of cells analyzed from each experimental group and the number of times
+each experiment was repeated are indicated in the figure legends.
+Significance was determined by two-tailed unpaired <italic toggle="yes">t</italic> test or one-way ANOVA with Dunnett’s multiple comparisons
+using Prism 9.4.0 software (GraphPad). A value of <italic toggle="yes">p</italic> &lt; 0.05 was considered significant.</p></sec></sec></body><back><notes notes-type="data-availability" id="notes-1"><title>Data Availability Statement</title><p>All data generated
+during this study are included in this published article or its <xref rid="notes-2" ref-type="notes">Supporting Information</xref>. The source data underlying <xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref>–<xref rid="fig7" ref-type="fig">7</xref> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figures S1–S3</ext-link> are provided as Supporting Information.</p></notes><notes id="notes-2" notes-type="si"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/10.1021/acschemneuro.2c00610?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acschemneuro.2c00610</ext-link>.<list id="silist" list-type="simple"><list-item><p>Results showing that recombinant
+S12 (HexaPro) added
+to extracellular media (Figure S1) and extracellular S12 secreted
+by cells expressing S12 (Figure S2) did not suppress α7nAChR
+surface expression; data showing higher expression of S12<sub>AAA</sub> than S12 in HEK293T/17 cells coexpressing α7nAChR (Figure
+S3) and the sequence alignment of the α7nAChR segment (residues
+411 and 418) with α4β2nAChR and other nAChR subtypes (Figure
+S4) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">PDF</ext-link>)</p></list-item><list-item><p>Source data underlying <xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref>–<xref rid="fig7" ref-type="fig">7</xref> and <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_001.pdf">Figures S1–S3</ext-link> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00610/suppl_file/cn2c00610_si_002.xlsx">XLSX</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="cn2c00610_si_001.pdf" position="float" orientation="portrait"><caption><p>cn2c00610_si_001.pdf</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile2" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="cn2c00610_si_002.xlsx" position="float" orientation="portrait"><caption><p>cn2c00610_si_002.xlsx</p></caption></media></supplementary-material></sec><notes notes-type="" id="notes-3"><title>Author Contributions</title><p>P.T. supervised
+the project. P.T., T.S.T., and Y.X. designed the experiments. T.S.T.
+performed cell experiments and the related data analysis. Q.C. performed
+electrophysiology measurements (data are not included in this manuscript)
+and structural analysis of spike protein. V.B. expressed and purified
+the recombinant spike protein. J.A.C. collected cryo-EM data and performed
+the data analysis. P.T., T.S.T., and Y.X. wrote the manuscript with
+input from all authors.</p></notes><notes notes-type="COI-statement" id="notes-4"><p>The authors
+declare the following competing financial interest(s): A patent application
+covering mutations to the S12 L1145-L1152 segment has been submitted
+by University of Pittsburgh with P.T., T.S.T., and Y.X. listed as
+inventors.</p></notes><ack><title>Acknowledgments</title><p>The authors thank Dr. C. Zhang’s
+lab and Dr. Troy Krzysiak
+for their help at the initial stage of expression and purification
+of the recombinant S12 (HexaPro) protein. The reported research was
+supported by the National Institute on Drug Abuse (NIDA) of the U.S.
+National Institutes of Health (NIH) under Grant R01DA046939 (to P.T.).
+The funder had no role in study design, data collection and interpretation,
+or the decision to submit the work for publication.</p></ack><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Taquet</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Sillett</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Mendel</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Camplisson</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Dercon</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Harrison</surname><given-names>P. J.</given-names></name>
+<article-title>Neurological
+and psychiatric risk
+trajectories after SARS-CoV-2 infection: an analysis of 2-year retrospective
+cohort studies including 1 284 437 patients</article-title>. <source>Lancet Psychiatry</source>
+<year>2022</year>, <volume>9</volume>, <fpage>815</fpage><pub-id pub-id-type="doi">10.1016/S2215-0366(22)00260-7</pub-id>.<pub-id pub-id-type="pmid">35987197</pub-id><pub-id pub-id-type="pmcid">PMC9385200</pub-id></mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Brodin</surname><given-names>P.</given-names></name>
+<article-title>Immune determinants
+of COVID-19 disease presentation and severity</article-title>. <source>Nat. Med.</source>
+<year>2021</year>, <volume>27</volume> (<issue>1</issue>), <fpage>28</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1038/s41591-020-01202-8</pub-id>.<pub-id pub-id-type="pmid">33442016</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Moore</surname><given-names>J. B.</given-names></name>; <name name-style="western"><surname>June</surname><given-names>C. H.</given-names></name>
+<article-title>Cytokine release syndrome in severe
+COVID-19</article-title>. <source>Science</source>
+<year>2020</year>, <volume>368</volume> (<issue>6490</issue>), <fpage>473</fpage>–<lpage>474</lpage>. <pub-id pub-id-type="doi">10.1126/science.abb8925</pub-id>.<pub-id pub-id-type="pmid">32303591</pub-id></mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Helms</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Kremer</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Merdji</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Clere-Jehl</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Schenck</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kummerlen</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Collange</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Boulay</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Fafi-Kremer</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Ohana</surname><given-names>M.</given-names></name>; et al. <article-title>Neurologic Features
+in Severe SARS-CoV-2 Infection</article-title>. <source>N Engl J. Med.</source>
+<year>2020</year>, <volume>382</volume> (<issue>23</issue>), <fpage>2268</fpage>–<lpage>2270</lpage>. <pub-id pub-id-type="doi">10.1056/NEJMc2008597</pub-id>.<pub-id pub-id-type="pmid">32294339</pub-id><pub-id pub-id-type="pmcid">PMC7179967</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Nalbandian</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Sehgal</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Gupta</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Madhavan</surname><given-names>M. V.</given-names></name>; <name name-style="western"><surname>McGroder</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Stevens</surname><given-names>J. S.</given-names></name>; <name name-style="western"><surname>Cook</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Nordvig</surname><given-names>A. S.</given-names></name>; <name name-style="western"><surname>Shalev</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Sehrawat</surname><given-names>T. S.</given-names></name>; et al. <article-title>Post-acute COVID-19 syndrome</article-title>. <source>Nat. Med.</source>
+<year>2021</year>, <volume>27</volume> (<issue>4</issue>), <fpage>601</fpage>–<lpage>615</lpage>. <pub-id pub-id-type="doi">10.1038/s41591-021-01283-z</pub-id>.<pub-id pub-id-type="pmid">33753937</pub-id><pub-id pub-id-type="pmcid">PMC8893149</pub-id></mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Huang</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Ren</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Kang</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Guo</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>X.</given-names></name>; et al. <article-title>6-month consequences of COVID-19 in patients discharged
+from hospital:
+a cohort study</article-title>. <source>Lancet</source>
+<year>2021</year>, <volume>397</volume> (<issue>10270</issue>), <fpage>220</fpage>–<lpage>232</lpage>. <pub-id pub-id-type="doi">10.1016/S0140-6736(20)32656-8</pub-id>.<pub-id pub-id-type="pmid">33428867</pub-id><pub-id pub-id-type="pmcid">PMC7833295</pub-id><related-article xmlns:xlink="http://www.w3.org/1999/xlink" related-article-type="expression-of-concern" ext-link-type="pmc" xlink:href="PMC9691145"/></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Phillips</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Williams</surname><given-names>M. A.</given-names></name>
+<article-title>Confronting Our
+Next National Health Disaster - Long-Haul
+Covid</article-title>. <source>N Engl J. Med.</source>
+<year>2021</year>, <volume>385</volume> (<issue>7</issue>), <fpage>577</fpage>–<lpage>579</lpage>. <pub-id pub-id-type="doi">10.1056/NEJMp2109285</pub-id>.<pub-id pub-id-type="pmid">34192429</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Graham</surname><given-names>E. L.</given-names></name>; <name name-style="western"><surname>Clark</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Orban</surname><given-names>Z. S.</given-names></name>; <name name-style="western"><surname>Lim</surname><given-names>P. H.</given-names></name>; <name name-style="western"><surname>Szymanski</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>DiBiase</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Jia</surname><given-names>D. T.</given-names></name>; <name name-style="western"><surname>Balabanov</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Ho</surname><given-names>S. U.</given-names></name>; et al. <article-title>Persistent
+neurologic symptoms and cognitive dysfunction
+in non-hospitalized Covid-19 “long haulers”</article-title>. <source>Ann. Clin Transl Neurol</source>
+<year>2021</year>, <volume>8</volume> (<issue>5</issue>), <fpage>1073</fpage>–<lpage>1085</lpage>. <pub-id pub-id-type="doi">10.1002/acn3.51350</pub-id>.<pub-id pub-id-type="pmid">33755344</pub-id><pub-id pub-id-type="pmcid">PMC8108421</pub-id></mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Taquet</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Luciano</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Geddes</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Harrison</surname><given-names>P. J.</given-names></name>
+<article-title>Bidirectional associations
+between COVID-19 and psychiatric disorder: retrospective cohort studies
+of 62 354 COVID-19 cases in the USA</article-title>. <source>Lancet
+Psychiatry</source>
+<year>2021</year>, <volume>8</volume> (<issue>2</issue>), <fpage>130</fpage>–<lpage>140</lpage>. <pub-id pub-id-type="doi">10.1016/S2215-0366(20)30462-4</pub-id>.<pub-id pub-id-type="pmid">33181098</pub-id><pub-id pub-id-type="pmcid">PMC7820108</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Theoharides</surname><given-names>T. C.</given-names></name>
+<article-title>Could SARS-CoV-2
+Spike Protein Be Responsible for Long-COVID Syndrome?</article-title>. <source>Mol. Neurobiol</source>
+<year>2022</year>, <volume>59</volume> (<issue>3</issue>), <fpage>1850</fpage>–<lpage>1861</lpage>. <pub-id pub-id-type="doi">10.1007/s12035-021-02696-0</pub-id>.<pub-id pub-id-type="pmid">35028901</pub-id><pub-id pub-id-type="pmcid">PMC8757925</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Avolio</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Carrabba</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Milligan</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Kavanagh Williamson</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Beltrami</surname><given-names>A. P.</given-names></name>; <name name-style="western"><surname>Gupta</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Elvers</surname><given-names>K. T.</given-names></name>; <name name-style="western"><surname>Gamez</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Foster</surname><given-names>R. R.</given-names></name>; <name name-style="western"><surname>Gillespie</surname><given-names>K.</given-names></name>; et al. <article-title>The SARS-CoV-2 Spike
+protein disrupts human cardiac pericytes function through CD147 receptor-mediated
+signalling: a potential non-infective mechanism of COVID-19 microvascular
+disease</article-title>. <source>Clin Sci. (Lond)</source>
+<year>2021</year>, <volume>135</volume> (<issue>24</issue>), <fpage>2667</fpage>–<lpage>2689</lpage>. <pub-id pub-id-type="doi">10.1042/CS20210735</pub-id>.<pub-id pub-id-type="pmid">34807265</pub-id><pub-id pub-id-type="pmcid">PMC8674568</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Kumar</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Zuo</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Yalavarthi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Hunker</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Knight</surname><given-names>J. S.</given-names></name>; <name name-style="western"><surname>Kanthi</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Obi</surname><given-names>A. T.</given-names></name>; <name name-style="western"><surname>Ganesh</surname><given-names>S. K.</given-names></name>
+<article-title>SARS-CoV-2 Spike Protein S1-Mediated
+Endothelial Injury and Pro-Inflammatory State Is Amplified by Dihydrotestosterone
+and Prevented by Mineralocorticoid Antagonism</article-title>. <source>Viruses</source>
+<year>2021</year>, <volume>13</volume> (<issue>11</issue>), <fpage>2209</fpage><pub-id pub-id-type="doi">10.3390/v13112209</pub-id>.<pub-id pub-id-type="pmid">34835015</pub-id><pub-id pub-id-type="pmcid">PMC8617813</pub-id></mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Singh</surname><given-names>R. D.</given-names></name>; <name name-style="western"><surname>Barry</surname><given-names>M. A.</given-names></name>; <name name-style="western"><surname>Croatt</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Ackerman</surname><given-names>A. W.</given-names></name>; <name name-style="western"><surname>Grande</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Diaz</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Vile</surname><given-names>R. G.</given-names></name>; <name name-style="western"><surname>Agarwal</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Nath</surname><given-names>K. A.</given-names></name>
+<article-title>The spike
+protein of SARS-CoV-2 induces heme oxygenase-1: Pathophysiologic implications</article-title>. <source>Biochim Biophys Acta Mol. Basis Dis</source>
+<year>2022</year>, <volume>1868</volume> (<issue>3</issue>), <fpage>166322</fpage><pub-id pub-id-type="doi">10.1016/j.bbadis.2021.166322</pub-id>.<pub-id pub-id-type="pmid">34920080</pub-id><pub-id pub-id-type="pmcid">PMC8669938</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Robles</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Zamora</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Adan-Castro</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Siqueiros-Marquez</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Martinez de la Escalera</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Clapp</surname><given-names>C.</given-names></name>
+<article-title>The spike
+protein of
+SARS-CoV-2 induces endothelial inflammation through integrin alpha5beta1
+and NF-kappaB signaling</article-title>. <source>J. Biol. Chem.</source>
+<year>2022</year>, <volume>298</volume> (<issue>3</issue>), <fpage>101695</fpage><pub-id pub-id-type="doi">10.1016/j.jbc.2022.101695</pub-id>.<pub-id pub-id-type="pmid">35143839</pub-id><pub-id pub-id-type="pmcid">PMC8820157</pub-id></mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Perico</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Morigi</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Galbusera</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Pezzotta</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Gastoldi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Imberti</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Perna</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Ruggenenti</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Donadelli</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Benigni</surname><given-names>A.</given-names></name>; et al. <article-title>SARS-CoV-2
+Spike Protein
+1 Activates Microvascular Endothelial Cells and Complement System
+Leading to Platelet Aggregation</article-title>. <source>Front Immunol</source>
+<year>2022</year>, <volume>13</volume>, <fpage>827146</fpage><pub-id pub-id-type="doi">10.3389/fimmu.2022.827146</pub-id>.<pub-id pub-id-type="pmid">35320941</pub-id><pub-id pub-id-type="pmcid">PMC8936079</pub-id></mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Changeux</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Amoura</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Rey</surname><given-names>F. A.</given-names></name>; <name name-style="western"><surname>Miyara</surname><given-names>M.</given-names></name>
+<article-title>A nicotinic hypothesis
+for Covid-19 with preventive and therapeutic implications</article-title>. <source>C R Biol.</source>
+<year>2020</year>, <volume>343</volume> (<issue>1</issue>), <fpage>33</fpage>–<lpage>39</lpage>. <pub-id pub-id-type="doi">10.5802/crbiol.8</pub-id>.<pub-id pub-id-type="pmid">32720486</pub-id></mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Couturier</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bertrand</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Matter</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Hernandez</surname><given-names>M. C.</given-names></name>; <name name-style="western"><surname>Bertrand</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Millar</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Valera</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Barkas</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Ballivet</surname><given-names>M.</given-names></name>
+<article-title>A neuronal nicotinic acetylcholine receptor subunit
+(alpha 7) is developmentally regulated and forms a homo-oligomeric
+channel blocked by alpha-BTX</article-title>. <source>Neuron</source>
+<year>1990</year>, <volume>5</volume> (<issue>6</issue>), <fpage>847</fpage>–<lpage>856</lpage>. <pub-id pub-id-type="doi">10.1016/0896-6273(90)90344-F</pub-id>.<pub-id pub-id-type="pmid">1702646</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Albuquerque</surname><given-names>E. X.</given-names></name>; <name name-style="western"><surname>Pereira</surname><given-names>E. F.</given-names></name>; <name name-style="western"><surname>Alkondon</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rogers</surname><given-names>S. W.</given-names></name>
+<article-title>Mammalian nicotinic
+acetylcholine receptors: from structure to function</article-title>. <source>Physiol Rev.</source>
+<year>2009</year>, <volume>89</volume> (<issue>1</issue>), <fpage>73</fpage>–<lpage>120</lpage>. <pub-id pub-id-type="doi">10.1152/physrev.00015.2008</pub-id>.<pub-id pub-id-type="pmid">19126755</pub-id><pub-id pub-id-type="pmcid">PMC2713585</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Letsinger</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Yakel</surname><given-names>J. L.</given-names></name>
+<article-title>alpha7 nicotinic
+acetylcholine receptors in the hippocampal
+circuit: taming complexity</article-title>. <source>Trends Neurosci</source>
+<year>2022</year>, <volume>45</volume> (<issue>2</issue>), <fpage>145</fpage>–<lpage>157</lpage>. <pub-id pub-id-type="doi">10.1016/j.tins.2021.11.006</pub-id>.<pub-id pub-id-type="pmid">34916082</pub-id><pub-id pub-id-type="pmcid">PMC8914277</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Pavlov</surname><given-names>V. A.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Czura</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Friedman</surname><given-names>S. G.</given-names></name>; <name name-style="western"><surname>Tracey</surname><given-names>K. J.</given-names></name>
+<article-title>The cholinergic
+anti-inflammatory pathway: a missing link in neuroimmunomodulation</article-title>. <source>Mol. Med.</source>
+<year>2003</year>, <volume>9</volume> (<issue>5–8</issue>), <fpage>125</fpage>–<lpage>134</lpage>. <comment>(PMID:
+14571320)</comment><pub-id pub-id-type="doi">10.1007/BF03402177</pub-id>.<pub-id pub-id-type="pmid">14571320</pub-id><pub-id pub-id-type="pmcid">PMC1430829</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Pavlov</surname><given-names>V.
+A.</given-names></name>; <name name-style="western"><surname>Tracey</surname><given-names>K. J.</given-names></name>
+<article-title>The cholinergic
+anti-inflammatory pathway</article-title>. <source>Brain Behav Immun</source>
+<year>2005</year>, <volume>19</volume> (<issue>6</issue>), <fpage>493</fpage>–<lpage>499</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbi.2005.03.015</pub-id>.<pub-id pub-id-type="pmid">15922555</pub-id></mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Ulloa</surname><given-names>L.</given-names></name>
+<article-title>The vagus
+nerve and the nicotinic anti-inflammatory pathway</article-title>. <source>Nat. Rev. Drug Discov</source>
+<year>2005</year>, <volume>4</volume> (<issue>8</issue>), <fpage>673</fpage>–<lpage>684</lpage>. <pub-id pub-id-type="doi">10.1038/nrd1797</pub-id>.<pub-id pub-id-type="pmid">16056392</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Song</surname><given-names>F. X.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>L. Q.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>R. N.</given-names></name>; <name name-style="western"><surname>Song</surname><given-names>Q. W.</given-names></name>; <name name-style="western"><surname>Deng</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Tian</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Qian</surname><given-names>Y.</given-names></name>
+<article-title>Protective effect of
+an alpha 7 nicotinic acetylcholine receptor agonist against enterovirus
+71 infection in neuronal cells</article-title>. <source>Antiviral Res.</source>
+<year>2018</year>, <volume>149</volume>, <fpage>106</fpage>–<lpage>112</lpage>. <pub-id pub-id-type="doi">10.1016/j.antiviral.2017.10.007</pub-id>.<pub-id pub-id-type="pmid">29024766</pub-id></mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Schloss</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Hulsmans</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rohde</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>I. H.</given-names></name>; <name name-style="western"><surname>Severe</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Foy</surname><given-names>B. H.</given-names></name>; <name name-style="western"><surname>Pulous</surname><given-names>F. E.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kokkaliaris</surname><given-names>K. D.</given-names></name>; <name name-style="western"><surname>Frodermann</surname><given-names>V.</given-names></name>; et al. <article-title>B lymphocyte-derived acetylcholine limits steady-state
+and emergency hematopoiesis</article-title>. <source>Nat. Immunol</source>
+<year>2022</year>, <volume>23</volume> (<issue>4</issue>), <fpage>605</fpage>–<lpage>618</lpage>. <pub-id pub-id-type="doi">10.1038/s41590-022-01165-7</pub-id>.<pub-id pub-id-type="pmid">35352063</pub-id><pub-id pub-id-type="pmcid">PMC8989652</pub-id></mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Yang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>George</surname><given-names>S. J.</given-names></name>; <name name-style="western"><surname>Thompson</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Silverman</surname><given-names>H. A.</given-names></name>; <name name-style="western"><surname>Tsaava</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Tynan</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Pavlov</surname><given-names>V. A.</given-names></name>; <name name-style="western"><surname>Chang</surname><given-names>E. H.</given-names></name>; <name name-style="western"><surname>Andersson</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Brines</surname><given-names>M.</given-names></name>; et al. <article-title>Famotidine activates
+the vagus nerve inflammatory reflex to attenuate cytokine storm</article-title>. <source>Mol. Med.</source>
+<year>2022</year>, <volume>28</volume> (<issue>1</issue>), <fpage>57</fpage><pub-id pub-id-type="doi">10.1186/s10020-022-00483-8</pub-id>.<pub-id pub-id-type="pmid">35578169</pub-id><pub-id pub-id-type="pmcid">PMC9109205</pub-id></mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>Fudim</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Qadri</surname><given-names>Y. J.</given-names></name>; <name name-style="western"><surname>Ghadimi</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>MacLeod</surname><given-names>D. B.</given-names></name>; <name name-style="western"><surname>Molinger</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Piccini</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Whittle</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wischmeyer</surname><given-names>P. E.</given-names></name>; <name name-style="western"><surname>Patel</surname><given-names>M. R.</given-names></name>; <name name-style="western"><surname>Ulloa</surname><given-names>L.</given-names></name>
+<article-title>Implications for Neuromodulation
+Therapy to Control Inflammation and Related Organ Dysfunction in COVID-19</article-title>. <source>J. Cardiovasc Transl Res.</source>
+<year>2020</year>, <volume>13</volume> (<issue>6</issue>), <fpage>894</fpage>–<lpage>899</lpage>. <pub-id pub-id-type="doi">10.1007/s12265-020-10031-6</pub-id>.<pub-id pub-id-type="pmid">32458400</pub-id><pub-id pub-id-type="pmcid">PMC7250255</pub-id></mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="journal" id="cit27"><name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ochani</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Amella</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Tanovic</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Susarla</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Ulloa</surname><given-names>L.</given-names></name>; et al. <article-title>Nicotinic
+acetylcholine receptor alpha7 subunit is an essential regulator
+of inflammation</article-title>. <source>Nature</source>
+<year>2003</year>, <volume>421</volume> (<issue>6921</issue>), <fpage>384</fpage>–<lpage>388</lpage>. <pub-id pub-id-type="doi">10.1038/nature01339</pub-id>.<pub-id pub-id-type="pmid">12508119</pub-id></mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Bencherif</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Lippiello</surname><given-names>P. M.</given-names></name>; <name name-style="western"><surname>Lucas</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Marrero</surname><given-names>M. B.</given-names></name>
+<article-title>Alpha7 nicotinic
+receptors as novel therapeutic targets for inflammation-based diseases</article-title>. <source>Cell. Mol. Life Sci.</source>
+<year>2011</year>, <volume>68</volume> (<issue>6</issue>), <fpage>931</fpage>–<lpage>949</lpage>. <pub-id pub-id-type="doi">10.1007/s00018-010-0525-1</pub-id>.<pub-id pub-id-type="pmid">20953658</pub-id><pub-id pub-id-type="pmcid">PMC3678737</pub-id></mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>Pavlov</surname><given-names>V. A.</given-names></name>; <name name-style="western"><surname>Tracey</surname><given-names>K. J.</given-names></name>
+<article-title>Neural regulation
+of immunity: molecular mechanisms
+and clinical translation</article-title>. <source>Nat. Neurosci</source>
+<year>2017</year>, <volume>20</volume> (<issue>2</issue>), <fpage>156</fpage>–<lpage>166</lpage>. <pub-id pub-id-type="doi">10.1038/nn.4477</pub-id>.<pub-id pub-id-type="pmid">28092663</pub-id></mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Corradi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Bouzat</surname><given-names>C.</given-names></name>
+<article-title>Understanding the Bases
+of Function and Modulation
+of alpha7 Nicotinic Receptors: Implications for Drug Discovery</article-title>. <source>Mol. Pharmacol.</source>
+<year>2016</year>, <volume>90</volume> (<issue>3</issue>), <fpage>288</fpage>–<lpage>299</lpage>. <pub-id pub-id-type="doi">10.1124/mol.116.104240</pub-id>.<pub-id pub-id-type="pmid">27190210</pub-id></mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Lendvai</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Kassai</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Szajli</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Nemethy</surname><given-names>Z.</given-names></name>
+<article-title>alpha7 nicotinic acetylcholine
+receptors and their role in cognition</article-title>. <source>Brain
+Res. Bull.</source>
+<year>2013</year>, <volume>93</volume>, <fpage>86</fpage>–<lpage>96</lpage>. <pub-id pub-id-type="doi">10.1016/j.brainresbull.2012.11.003</pub-id>.<pub-id pub-id-type="pmid">23178154</pub-id></mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Gotti</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Zoli</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Clementi</surname><given-names>F.</given-names></name>
+<article-title>Brain nicotinic acetylcholine receptors:
+native subtypes and their relevance</article-title>. <source>Trends
+Pharmacol. Sci.</source>
+<year>2006</year>, <volume>27</volume> (<issue>9</issue>), <fpage>482</fpage>–<lpage>491</lpage>. <pub-id pub-id-type="doi">10.1016/j.tips.2006.07.004</pub-id>.<pub-id pub-id-type="pmid">16876883</pub-id></mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Mizrachi</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Vaknin-Dembinsky</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Brenner</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Treinin</surname><given-names>M.</given-names></name>
+<article-title>Neuroinflammation
+Modulation
+via alpha7 Nicotinic Acetylcholine Receptor and Its Chaperone, RIC-3</article-title>. <source>Molecules</source>
+<year>2021</year>, <volume>26</volume> (<issue>20</issue>), <fpage>6139</fpage><pub-id pub-id-type="doi">10.3390/molecules26206139</pub-id>.<pub-id pub-id-type="pmid">34684720</pub-id><pub-id pub-id-type="pmcid">PMC8539643</pub-id></mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Cheng</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Yakel</surname><given-names>J. L.</given-names></name>
+<article-title>The effect of alpha7 nicotinic receptor
+activation
+on glutamatergic transmission in the hippocampus</article-title>. <source>Biochem. Pharmacol.</source>
+<year>2015</year>, <volume>97</volume> (<issue>4</issue>), <fpage>439</fpage>–<lpage>444</lpage>. <pub-id pub-id-type="doi">10.1016/j.bcp.2015.07.015</pub-id>.<pub-id pub-id-type="pmid">26212541</pub-id><pub-id pub-id-type="pmcid">PMC4600449</pub-id></mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Koukouli</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Maskos</surname><given-names>U.</given-names></name>
+<article-title>The multiple roles of the alpha7
+nicotinic acetylcholine
+receptor in modulating glutamatergic systems in the normal and diseased
+nervous system</article-title>. <source>Biochem. Pharmacol.</source>
+<year>2015</year>, <volume>97</volume> (<issue>4</issue>), <fpage>378</fpage>–<lpage>387</lpage>. <pub-id pub-id-type="doi">10.1016/j.bcp.2015.07.018</pub-id>.<pub-id pub-id-type="pmid">26206184</pub-id></mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Freedman</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Hall</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Adler</surname><given-names>L. E.</given-names></name>; <name name-style="western"><surname>Leonard</surname><given-names>S.</given-names></name>
+<article-title>Evidence in postmortem
+brain tissue for decreased numbers of hippocampal nicotinic receptors
+in schizophrenia</article-title>. <source>Biol. Psychiatry</source>
+<year>1995</year>, <volume>38</volume> (<issue>1</issue>), <fpage>22</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1016/0006-3223(94)00252-X</pub-id>.<pub-id pub-id-type="pmid">7548469</pub-id></mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>Lange</surname><given-names>K. W.</given-names></name>; <name name-style="western"><surname>Wells</surname><given-names>F. R.</given-names></name>; <name name-style="western"><surname>Jenner</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Marsden</surname><given-names>C. D.</given-names></name>
+<article-title>Altered muscarinic
+and nicotinic receptor densities in cortical and subcortical brain
+regions in Parkinson’s disease</article-title>. <source>J. Neurochem</source>
+<year>1993</year>, <volume>60</volume> (<issue>1</issue>), <fpage>197</fpage>–<lpage>203</lpage>. <pub-id pub-id-type="doi">10.1111/j.1471-4159.1993.tb05838.x</pub-id>.<pub-id pub-id-type="pmid">8417140</pub-id></mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>Gotti</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Moretti</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Bohr</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Ziabreva</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Vailati</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Longhi</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Riganti</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Gaimarri</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>McKeith</surname><given-names>I. G.</given-names></name>; <name name-style="western"><surname>Perry</surname><given-names>R. H.</given-names></name>; et al. <article-title>Selective nicotinic acetylcholine receptor
+subunit deficits identified in Alzheimer’s disease, Parkinson’s
+disease and dementia with Lewy bodies by immunoprecipitation</article-title>. <source>Neurobiol Dis</source>
+<year>2006</year>, <volume>23</volume> (<issue>2</issue>), <fpage>481</fpage>–<lpage>489</lpage>. <pub-id pub-id-type="doi">10.1016/j.nbd.2006.04.005</pub-id>.<pub-id pub-id-type="pmid">16759874</pub-id></mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Castillo</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Mulet</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Gutierrez</surname><given-names>L. M.</given-names></name>; <name name-style="western"><surname>Ortiz</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Castelan</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Gerber</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Sala</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Sala</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Criado</surname><given-names>M.</given-names></name>
+<article-title>Dual role
+of the RIC-3 protein in trafficking of serotonin and nicotinic acetylcholine
+receptors</article-title>. <source>J. Biol. Chem.</source>
+<year>2005</year>, <volume>280</volume> (<issue>29</issue>), <fpage>27062</fpage>–<lpage>27068</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M503746200</pub-id>.<pub-id pub-id-type="pmid">15927954</pub-id></mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="journal" id="cit40"><name name-style="western"><surname>Dawe</surname><given-names>G. B.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Blackler</surname><given-names>A. N.</given-names></name>; <name name-style="western"><surname>Matta</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Siuda</surname><given-names>E. R.</given-names></name>; <name name-style="western"><surname>Rex</surname><given-names>E. B.</given-names></name>; <name name-style="western"><surname>Bredt</surname><given-names>D. S.</given-names></name>
+<article-title>alpha7 nicotinic acetylcholine receptor
+upregulation by anti-apoptotic Bcl-2 proteins</article-title>. <source>Nat. Commun.</source>
+<year>2019</year>, <volume>10</volume> (<issue>1</issue>), <fpage>2746</fpage><pub-id pub-id-type="doi">10.1038/s41467-019-10723-x</pub-id>.<pub-id pub-id-type="pmid">31227712</pub-id><pub-id pub-id-type="pmcid">PMC6588605</pub-id></mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="journal" id="cit41"><name name-style="western"><surname>Premraj</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Kannapadi</surname><given-names>N. V.</given-names></name>; <name name-style="western"><surname>Briggs</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Seal</surname><given-names>S. M.</given-names></name>; <name name-style="western"><surname>Battaglini</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Fanning</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Suen</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Robba</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Fraser</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Cho</surname><given-names>S. M.</given-names></name>
+<article-title>Mid and long-term neurological and neuropsychiatric
+manifestations of post-COVID-19 syndrome: A meta-analysis</article-title>. <source>J. Neurol Sci.</source>
+<year>2022</year>, <volume>434</volume>, <fpage>120162</fpage><pub-id pub-id-type="doi">10.1016/j.jns.2022.120162</pub-id>.<pub-id pub-id-type="pmid">35121209</pub-id><pub-id pub-id-type="pmcid">PMC8798975</pub-id></mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="journal" id="cit42"><name name-style="western"><surname>Boix</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Merino</surname><given-names>E.</given-names></name>
+<article-title>Post-COVID syndrome. The never ending challenge</article-title>. <source>Med. Clin (Engl Ed)</source>
+<year>2022</year>, <volume>158</volume> (<issue>4</issue>), <fpage>178</fpage>–<lpage>180</lpage>. <pub-id pub-id-type="doi">10.1016/j.medcle.2021.10.005</pub-id>.<pub-id pub-id-type="pmid">35128063</pub-id><pub-id pub-id-type="pmcid">PMC8801902</pub-id></mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Sangaran</surname><given-names>P. G.</given-names></name>; <name name-style="western"><surname>Ibrahim</surname><given-names>Z. A.</given-names></name>; <name name-style="western"><surname>Chik</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Mohamed</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Ahmadiani</surname><given-names>A.</given-names></name>
+<article-title>Lipopolysaccharide
+Pre-conditioning Attenuates Pro-inflammatory Responses and Promotes
+Cytoprotective Effect in Differentiated PC12 Cell Lines via Pre-activation
+of Toll-Like Receptor-4 Signaling Pathway Leading to the Inhibition
+of Caspase-3/Nuclear Factor-kappaappa B Pathway</article-title>. <source>Front Cell Neurosci</source>
+<year>2021</year>, <volume>14</volume>, <fpage>598453</fpage><pub-id pub-id-type="doi">10.3389/fncel.2020.598453</pub-id>.<pub-id pub-id-type="pmid">33551748</pub-id><pub-id pub-id-type="pmcid">PMC7862565</pub-id></mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Matta</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Davini</surname><given-names>W. B.</given-names></name>; <name name-style="western"><surname>Bredt</surname><given-names>D. S.</given-names></name>
+<article-title>Nicotinic acetylcholine receptor
+redux: Discovery of accessories opens therapeutic vistas</article-title>. <source>Science</source>
+<year>2021</year>, <volume>373</volume> (<issue>6556</issue>), <fpage>eabg6539</fpage><pub-id pub-id-type="doi">10.1126/science.abg6539</pub-id>.<pub-id pub-id-type="pmid">34385370</pub-id></mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Gu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Matta</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Lord</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Harrington</surname><given-names>A. W.</given-names></name>; <name name-style="western"><surname>Sutton</surname><given-names>S. W.</given-names></name>; <name name-style="western"><surname>Davini</surname><given-names>W. B.</given-names></name>; <name name-style="western"><surname>Bredt</surname><given-names>D. S.</given-names></name>
+<article-title>Brain alpha7 Nicotinic
+Acetylcholine Receptor Assembly Requires NACHO</article-title>. <source>Neuron</source>
+<year>2016</year>, <volume>89</volume> (<issue>5</issue>), <fpage>948</fpage>–<lpage>955</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2016.01.018</pub-id>.<pub-id pub-id-type="pmid">26875622</pub-id></mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Halevi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Yassin</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Eshel</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Sala</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Sala</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Criado</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Treinin</surname><given-names>M.</given-names></name>
+<article-title>Conservation within
+the RIC-3 gene
+family. Effectors of mammalian nicotinic acetylcholine receptor expression</article-title>. <source>J. Biol. Chem.</source>
+<year>2003</year>, <volume>278</volume> (<issue>36</issue>), <fpage>34411</fpage>–<lpage>34417</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M300170200</pub-id>.<pub-id pub-id-type="pmid">12821669</pub-id></mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Gobeil</surname><given-names>S. M.</given-names></name>; <name name-style="western"><surname>Janowska</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>McDowell</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Mansouri</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Parks</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Manne</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Stalls</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Kopp</surname><given-names>M. F.</given-names></name>; <name name-style="western"><surname>Henderson</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Edwards</surname><given-names>R. J.</given-names></name>; et al. <article-title>D614G
+Mutation Alters SARS-CoV-2 Spike Conformation
+and Enhances Protease Cleavage at the S1/S2 Junction</article-title>. <source>Cell Rep</source>
+<year>2021</year>, <volume>34</volume> (<issue>2</issue>), <fpage>108630</fpage><pub-id pub-id-type="doi">10.1016/j.celrep.2020.108630</pub-id>.<pub-id pub-id-type="pmid">33417835</pub-id><pub-id pub-id-type="pmcid">PMC7762703</pub-id></mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Riganti</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Matteoni</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Di Angelantonio</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Nistri</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Gaimarri</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Sparatore</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Canu-Boido</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Clementi</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Gotti</surname><given-names>C.</given-names></name>
+<article-title>Long-term
+exposure to the new nicotinic antagonist 1,2-bisN-cytisinylethane
+upregulates nicotinic receptor subtypes of SH-SY5Y human neuroblastoma
+cells</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2005</year>, <volume>146</volume> (<issue>8</issue>), <fpage>1096</fpage>–<lpage>1109</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0706434</pub-id>.<pub-id pub-id-type="pmid">16273122</pub-id><pub-id pub-id-type="pmcid">PMC1751242</pub-id></mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="journal" id="cit49"><name name-style="western"><surname>Millar</surname><given-names>N. S.</given-names></name>
+<article-title>RIC-3:
+a nicotinic acetylcholine receptor chaperone</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2008</year>, <volume>153</volume> (<issue>Suppl. 1</issue>), <fpage>S177</fpage>–<lpage>183</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0707661</pub-id>.<pub-id pub-id-type="pmid">18246096</pub-id><pub-id pub-id-type="pmcid">PMC2268041</pub-id></mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="journal" id="cit50"><name name-style="western"><surname>Kweon</surname><given-names>H. J.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Witham</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Dhara</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Mandon</surname><given-names>E. D.</given-names></name>; <name name-style="western"><surname>Jawhari</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Bredt</surname><given-names>D. S.</given-names></name>
+<article-title>NACHO Engages N-Glycosylation ER
+Chaperone Pathways for alpha7 Nicotinic Receptor Assembly</article-title>. <source>Cell Rep</source>
+<year>2020</year>, <volume>32</volume> (<issue>6</issue>), <fpage>108025</fpage><pub-id pub-id-type="doi">10.1016/j.celrep.2020.108025</pub-id>.<pub-id pub-id-type="pmid">32783947</pub-id></mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="journal" id="cit51"><name name-style="western"><surname>Kapoor</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Tajkhorshid</surname><given-names>E.</given-names></name>
+<article-title>Posttranslational
+modifications optimize
+the ability of SARS-CoV-2 spike for effective interaction with host
+cell receptors</article-title>. <source>Proc. Natl. Acad. Sci. U. S.
+A.</source>
+<year>2022</year>, <volume>119</volume> (<issue>28</issue>), <fpage>e2119761119</fpage><pub-id pub-id-type="doi">10.1073/pnas.2119761119</pub-id>.<pub-id pub-id-type="pmid">35737823</pub-id><pub-id pub-id-type="pmcid">PMC9282386</pub-id></mixed-citation></ref><ref id="ref52"><mixed-citation publication-type="journal" id="cit52"><name name-style="western"><surname>Schneider</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Rasband</surname><given-names>W. S.</given-names></name>; <name name-style="western"><surname>Eliceiri</surname><given-names>K. W.</given-names></name>
+<article-title>NIH Image to ImageJ: 25 years of
+image analysis</article-title>. <source>Nat. Methods</source>
+<year>2012</year>, <volume>9</volume> (<issue>7</issue>), <fpage>671</fpage>–<lpage>675</lpage>. <pub-id pub-id-type="doi">10.1038/nmeth.2089</pub-id>.<pub-id pub-id-type="pmid">22930834</pub-id><pub-id pub-id-type="pmcid">PMC5554542</pub-id></mixed-citation></ref><ref id="ref53"><mixed-citation publication-type="journal" id="cit53"><name name-style="western"><surname>Julien</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Wells</surname><given-names>J. A.</given-names></name>
+<article-title>Caspases and their
+substrates</article-title>. <source>Cell Death Differ.</source>
+<year>2017</year>, <volume>24</volume> (<issue>8</issue>), <fpage>1380</fpage>–<lpage>1389</lpage>. <pub-id pub-id-type="doi">10.1038/cdd.2017.44</pub-id>.<pub-id pub-id-type="pmid">28498362</pub-id><pub-id pub-id-type="pmcid">PMC5520456</pub-id></mixed-citation></ref><ref id="ref54"><mixed-citation publication-type="journal" id="cit54"><name name-style="western"><surname>Lindenboim</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Diamond</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Rothenberg</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Stein</surname><given-names>R.</given-names></name>
+<article-title>Apoptosis induced by
+serum deprivation of PC12 cells is not preceded by growth arrest and
+can occur at each phase of the cell cycle</article-title>. <source>Cancer
+Res.</source>
+<year>1995</year>, <volume>55</volume> (<issue>6</issue>), <fpage>1242</fpage>–<lpage>1247</lpage>. <comment>(PMID: 7533660)</comment>.<pub-id pub-id-type="pmid">7533660</pub-id></mixed-citation></ref><ref id="ref55"><mixed-citation publication-type="journal" id="cit55"><name name-style="western"><surname>Kruman</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Guo</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Mattson</surname><given-names>M. P.</given-names></name>
+<article-title>Calcium
+and reactive oxygen species mediate staurosporine-induced
+mitochondrial dysfunction and apoptosis in PC12 cells</article-title>. <source>J. Neurosci Res.</source>
+<year>1998</year>, <volume>51</volume> (<issue>3</issue>), <fpage>293</fpage>–<lpage>308</lpage>. <pub-id pub-id-type="doi">10.1002/(SICI)1097-4547(19980201)51:3&lt;293::AID-JNR3&gt;3.0.CO;2-B</pub-id>.<pub-id pub-id-type="pmid">9486765</pub-id></mixed-citation></ref><ref id="ref56"><mixed-citation publication-type="journal" id="cit56"><name name-style="western"><surname>Egea</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Buendia</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Parada</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Navarro</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Leon</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Lopez</surname><given-names>M. G.</given-names></name>
+<article-title>Anti-inflammatory
+role of microglial alpha7 nAChRs
+and its role in neuroprotection</article-title>. <source>Biochem. Pharmacol.</source>
+<year>2015</year>, <volume>97</volume> (<issue>4</issue>), <fpage>463</fpage>–<lpage>472</lpage>. <pub-id pub-id-type="doi">10.1016/j.bcp.2015.07.032</pub-id>.<pub-id pub-id-type="pmid">26232730</pub-id></mixed-citation></ref><ref id="ref57"><mixed-citation publication-type="journal" id="cit57"><name name-style="western"><surname>Walsh</surname><given-names>E. E.</given-names></name>; <name name-style="western"><surname>Frenck</surname><given-names>R. W.</given-names><suffix>Jr.</suffix></name>; <name name-style="western"><surname>Falsey</surname><given-names>A. R.</given-names></name>; <name name-style="western"><surname>Kitchin</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Absalon</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Gurtman</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Lockhart</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Neuzil</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Mulligan</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Bailey</surname><given-names>R.</given-names></name>; et al. <article-title>Safety and Immunogenicity
+of Two RNA-Based Covid-19 Vaccine Candidates</article-title>. <source>N Engl J. Med.</source>
+<year>2020</year>, <volume>383</volume> (<issue>25</issue>), <fpage>2439</fpage>–<lpage>2450</lpage>. <pub-id pub-id-type="doi">10.1056/NEJMoa2027906</pub-id>.<pub-id pub-id-type="pmid">33053279</pub-id><pub-id pub-id-type="pmcid">PMC7583697</pub-id></mixed-citation></ref><ref id="ref58"><mixed-citation publication-type="journal" id="cit58"><name name-style="western"><surname>Corbett</surname><given-names>K. S.</given-names></name>; <name name-style="western"><surname>Edwards</surname><given-names>D. K.</given-names></name>; <name name-style="western"><surname>Leist</surname><given-names>S. R.</given-names></name>; <name name-style="western"><surname>Abiona</surname><given-names>O. M.</given-names></name>; <name name-style="western"><surname>Boyoglu-Barnum</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Gillespie</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Himansu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Schafer</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Ziwawo</surname><given-names>C. T.</given-names></name>; <name name-style="western"><surname>DiPiazza</surname><given-names>A. T.</given-names></name>; et al. <article-title>SARS-CoV-2 mRNA vaccine design enabled by prototype
+pathogen preparedness</article-title>. <source>Nature</source>
+<year>2020</year>, <volume>586</volume> (<issue>7830</issue>), <fpage>567</fpage>–<lpage>571</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-020-2622-0</pub-id>.<pub-id pub-id-type="pmid">32756549</pub-id><pub-id pub-id-type="pmcid">PMC7581537</pub-id></mixed-citation></ref><ref id="ref59"><mixed-citation publication-type="journal" id="cit59"><name name-style="western"><surname>Oliveira</surname><given-names>A. S. F.</given-names></name>; <name name-style="western"><surname>Ibarra</surname><given-names>A. A.</given-names></name>; <name name-style="western"><surname>Bermudez</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Casalino</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Gaieb</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Shoemark</surname><given-names>D. K.</given-names></name>; <name name-style="western"><surname>Gallagher</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Sessions</surname><given-names>R. B.</given-names></name>; <name name-style="western"><surname>Amaro</surname><given-names>R. E.</given-names></name>; <name name-style="western"><surname>Mulholland</surname><given-names>A. J.</given-names></name>
+<article-title>A potential interaction between the SARS-CoV-2 spike
+protein and nicotinic acetylcholine receptors</article-title>. <source>Biophys. J.</source>
+<year>2021</year>, <volume>120</volume> (<issue>6</issue>), <fpage>983</fpage>–<lpage>993</lpage>. <pub-id pub-id-type="doi">10.1016/j.bpj.2021.01.037</pub-id>.<pub-id pub-id-type="pmid">33609494</pub-id><pub-id pub-id-type="pmcid">PMC7889469</pub-id></mixed-citation></ref><ref id="ref60"><mixed-citation publication-type="journal" id="cit60"><name name-style="western"><surname>Chrestia</surname><given-names>J. F.</given-names></name>; <name name-style="western"><surname>Oliveira</surname><given-names>A. S.</given-names></name>; <name name-style="western"><surname>Mulholland</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Gallagher</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Bermudez</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Bouzat</surname><given-names>C.</given-names></name>
+<article-title>A Functional Interaction
+Between
+Y674-R685 Region of the SARS-CoV-2 Spike Protein and the Human alpha7
+Nicotinic Receptor</article-title>. <source>Mol. Neurobiol</source>
+<year>2022</year>, <volume>59</volume> (<issue>10</issue>), <fpage>6076</fpage>–<lpage>6090</lpage>. <pub-id pub-id-type="doi">10.1007/s12035-022-02947-8</pub-id>.<pub-id pub-id-type="pmid">35859025</pub-id><pub-id pub-id-type="pmcid">PMC9299415</pub-id></mixed-citation></ref><ref id="ref61"><mixed-citation publication-type="journal" id="cit61"><name name-style="western"><surname>Farley</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Anderson</surname><given-names>J. B.</given-names></name>
+<article-title>SARS-CoV-2 S1 spike protein peptides inhibit alpha
+7 nAChRs and are counteracted by a PAM at alpha 7</article-title>. <source>Biophys. J.</source>
+<year>2022</year>, <volume>121</volume> (<issue>3</issue>), <fpage>386a</fpage>–<lpage>387a</lpage>. <pub-id pub-id-type="doi">10.1016/j.bpj.2021.11.826</pub-id>.</mixed-citation></ref><ref id="ref62"><mixed-citation publication-type="journal" id="cit62"><name name-style="western"><surname>Li</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>P. H.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Ou</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>X.</given-names></name>; et al. <article-title>SARS-CoV-2
+spike promotes inflammation and apoptosis through autophagy by ROS-suppressed
+PI3K/AKT/mTOR signaling</article-title>. <source>Biochim Biophys Acta
+Mol. Basis Dis</source>
+<year>2021</year>, <volume>1867</volume> (<issue>12</issue>), <fpage>166260</fpage><pub-id pub-id-type="doi">10.1016/j.bbadis.2021.166260</pub-id>.<pub-id pub-id-type="pmid">34461258</pub-id><pub-id pub-id-type="pmcid">PMC8390448</pub-id></mixed-citation></ref><ref id="ref63"><mixed-citation publication-type="journal" id="cit63"><name name-style="western"><surname>Grant</surname><given-names>S. N.</given-names></name>; <name name-style="western"><surname>Lester</surname><given-names>H. A.</given-names></name>
+<article-title>Regulation of epithelial sodium channel
+activity by
+SARS-CoV-1 and SARS-CoV-2 proteins</article-title>. <source>Biophys.
+J.</source>
+<year>2021</year>, <volume>120</volume> (<issue>14</issue>), <fpage>2805</fpage>–<lpage>2813</lpage>. <pub-id pub-id-type="doi">10.1016/j.bpj.2021.06.005</pub-id>.<pub-id pub-id-type="pmid">34197807</pub-id><pub-id pub-id-type="pmcid">PMC8238646</pub-id></mixed-citation></ref><ref id="ref64"><mixed-citation publication-type="journal" id="cit64"><name name-style="western"><surname>Weigang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Fuchs</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zimmer</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Schnepf</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Kern</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Beer</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Luxenburger</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Ankerhold</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Falcone</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Kemming</surname><given-names>J.</given-names></name>; et al. <article-title>Within-host
+evolution
+of SARS-CoV-2 in an immunosuppressed COVID-19 patient as a source
+of immune escape variants</article-title>. <source>Nat. Commun.</source>
+<year>2021</year>, <volume>12</volume> (<issue>1</issue>), <fpage>6405</fpage><pub-id pub-id-type="doi">10.1038/s41467-021-26602-3</pub-id>.<pub-id pub-id-type="pmid">34737266</pub-id><pub-id pub-id-type="pmcid">PMC8568958</pub-id></mixed-citation></ref><ref id="ref65"><mixed-citation publication-type="journal" id="cit65"><name name-style="western"><surname>Choi</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Choudhary</surname><given-names>M. C.</given-names></name>; <name name-style="western"><surname>Regan</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Sparks</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Padera</surname><given-names>R. F.</given-names></name>; <name name-style="western"><surname>Qiu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Solomon</surname><given-names>I. H.</given-names></name>; <name name-style="western"><surname>Kuo</surname><given-names>H. H.</given-names></name>; <name name-style="western"><surname>Boucau</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Bowman</surname><given-names>K.</given-names></name>; et al. <article-title>Persistence and Evolution of SARS-CoV-2 in an Immunocompromised Host</article-title>. <source>N Engl J. Med.</source>
+<year>2020</year>, <volume>383</volume> (<issue>23</issue>), <fpage>2291</fpage>–<lpage>2293</lpage>. <pub-id pub-id-type="doi">10.1056/NEJMc2031364</pub-id>.<pub-id pub-id-type="pmid">33176080</pub-id><pub-id pub-id-type="pmcid">PMC7673303</pub-id></mixed-citation></ref><ref id="ref66"><mixed-citation publication-type="journal" id="cit66"><name name-style="western"><surname>Swank</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Senussi</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Manickas-Hill</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>X. G.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>J. Z.</given-names></name>; <name name-style="western"><surname>Alter</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Walt</surname><given-names>D. R.</given-names></name>
+<article-title>Persistent
+circulating SARS-CoV-2
+spike is associated with post-acute COVID-19 sequelae</article-title>. <source>Clin Infect Dis</source>
+<year>2022</year>, <pub-id pub-id-type="doi">10.1093/cid/ciac722</pub-id>.<pub-id pub-id-type="pmcid">PMC10169416</pub-id><pub-id pub-id-type="pmid">36052466</pub-id></mixed-citation></ref><ref id="ref67"><mixed-citation publication-type="journal" id="cit67"><name name-style="western"><surname>Xiao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Kellar</surname><given-names>K. J.</given-names></name>
+<article-title>The comparative pharmacology and up-regulation of rat
+neuronal nicotinic receptor subtype binding sites stably expressed
+in transfected mammalian cells</article-title>. <source>J. Pharmacol
+Exp Ther</source>
+<year>2004</year>, <volume>310</volume> (<issue>1</issue>), <fpage>98</fpage>–<lpage>107</lpage>. <pub-id pub-id-type="doi">10.1124/jpet.104.066787</pub-id>.<pub-id pub-id-type="pmid">15016836</pub-id></mixed-citation></ref><ref id="ref68"><mixed-citation publication-type="journal" id="cit68"><name name-style="western"><surname>Peng</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Katz</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Gerzanich</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Anand</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Lindstrom</surname><given-names>J.</given-names></name>
+<article-title>Human alpha
+7 acetylcholine receptor: cloning of the alpha 7 subunit from the
+SH-SY5Y cell line and determination of pharmacological properties
+of native receptors and functional alpha 7 homomers expressed in Xenopus
+oocytes</article-title>. <source>Mol. Pharmacol.</source>
+<year>1994</year>, <volume>45</volume> (<issue>3</issue>), <fpage>546</fpage>–<lpage>554</lpage>. <comment>(PMID: 8145738)</comment>.<pub-id pub-id-type="pmid">8145738</pub-id></mixed-citation></ref><ref id="ref69"><mixed-citation publication-type="journal" id="cit69"><name name-style="western"><surname>Bryksin</surname><given-names>A. V.</given-names></name>; <name name-style="western"><surname>Matsumura</surname><given-names>I.</given-names></name>
+<article-title>Overlap extension PCR cloning: a simple and reliable
+way to create recombinant plasmids</article-title>. <source>Biotechniques</source>
+<year>2010</year>, <volume>48</volume> (<issue>6</issue>), <fpage>463</fpage>–<lpage>465</lpage>. <pub-id pub-id-type="doi">10.2144/000113418</pub-id>.<pub-id pub-id-type="pmid">20569222</pub-id><pub-id pub-id-type="pmcid">PMC3121328</pub-id></mixed-citation></ref><ref id="ref70"><mixed-citation publication-type="journal" id="cit70"><name name-style="western"><surname>Hsieh</surname><given-names>C. L.</given-names></name>; <name name-style="western"><surname>Goldsmith</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Schaub</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>DiVenere</surname><given-names>A. M.</given-names></name>; <name name-style="western"><surname>Kuo</surname><given-names>H. C.</given-names></name>; <name name-style="western"><surname>Javanmardi</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Le</surname><given-names>K. C.</given-names></name>; <name name-style="western"><surname>Wrapp</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>A. G.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>Y.</given-names></name>; et al. <article-title>Structure-based design of prefusion-stabilized SARS-CoV-2
+spikes</article-title>. <source>Science</source>
+<year>2020</year>, <volume>369</volume> (<issue>6510</issue>), <fpage>1501</fpage>–<lpage>1505</lpage>. <pub-id pub-id-type="doi">10.1126/science.abd0826</pub-id>.<pub-id pub-id-type="pmid">32703906</pub-id><pub-id pub-id-type="pmcid">PMC7402631</pub-id></mixed-citation></ref><ref id="ref71"><mixed-citation publication-type="journal" id="cit71"><name name-style="western"><surname>Koushik</surname><given-names>S. V.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Thaler</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Puhl</surname><given-names>H. L.</given-names><suffix>3rd</suffix></name>; <name name-style="western"><surname>Vogel</surname><given-names>S. S.</given-names></name>
+<article-title>Cerulean, Venus,
+and VenusY67C FRET reference standards</article-title>. <source>Biophys.
+J.</source>
+<year>2006</year>, <volume>91</volume> (<issue>12</issue>), <fpage>L99</fpage>–<lpage>L101</lpage>. <pub-id pub-id-type="doi">10.1529/biophysj.106.096206</pub-id>.<pub-id pub-id-type="pmid">17040988</pub-id><pub-id pub-id-type="pmcid">PMC1779932</pub-id></mixed-citation></ref><ref id="ref72"><mixed-citation publication-type="journal" id="cit72"><name name-style="western"><surname>Altschul</surname><given-names>S. F.</given-names></name>; <name name-style="western"><surname>Madden</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Schaffer</surname><given-names>A. A.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Miller</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Lipman</surname><given-names>D. J.</given-names></name>
+<article-title>Gapped BLAST and
+PSI-BLAST: a new
+generation of protein database search programs</article-title>. <source>Nucleic Acids Res.</source>
+<year>1997</year>, <volume>25</volume> (<issue>17</issue>), <fpage>3389</fpage>–<lpage>3402</lpage>. <pub-id pub-id-type="doi">10.1093/nar/25.17.3389</pub-id>.<pub-id pub-id-type="pmid">9254694</pub-id><pub-id pub-id-type="pmcid">PMC146917</pub-id></mixed-citation></ref><ref id="ref73"><mixed-citation publication-type="journal" id="cit73"><name name-style="western"><surname>Sievers</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Higgins</surname><given-names>D. G.</given-names></name>
+<article-title>Clustal Omega for
+making accurate alignments of many
+protein sequences</article-title>. <source>Protein Sci.</source>
+<year>2018</year>, <volume>27</volume> (<issue>1</issue>), <fpage>135</fpage>–<lpage>145</lpage>. <pub-id pub-id-type="doi">10.1002/pro.3290</pub-id>.<pub-id pub-id-type="pmid">28884485</pub-id><pub-id pub-id-type="pmcid">PMC5734385</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

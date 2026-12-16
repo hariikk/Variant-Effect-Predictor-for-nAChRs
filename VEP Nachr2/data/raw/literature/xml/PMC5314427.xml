@@ -1,0 +1,822 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="EN" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Chem Neurosci</journal-id><journal-id journal-id-type="iso-abbrev">ACS Chem Neurosci</journal-id><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-id journal-id-type="nlm-id">101525337</journal-id><journal-id journal-id-type="publisher-id">cn</journal-id><journal-title-group><journal-title>ACS Chemical Neuroscience</journal-title></journal-title-group><issn pub-type="epub">1948-7193</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>ACS AuthorChoice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC5314427</article-id><article-id pub-id-type="pmcid-ver">PMC5314427.1</article-id><article-id pub-id-type="pmcaid">5314427</article-id><article-id pub-id-type="pmcaiid">5314427</article-id><article-id pub-id-type="pmid">28177213</article-id><article-id pub-id-type="doi">10.1021/acschemneuro.6b00300</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Characterization of Optically and Electrically Evoked
+Dopamine Release in Striatal Slices from Digenic Knock-in Mice with
+DAT-Driven Expression of Channelrhodopsin</article-title></title-group><contrib-group><contrib contrib-type="author" id="ath1"><name name-style="western"><surname>O’Neill</surname><given-names initials="B">Brian</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Patel</surname><given-names initials="JC">Jyoti C.</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath3"><name name-style="western"><surname>Rice</surname><given-names initials="ME">Margaret E.</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><aff id="aff1"><label>†</label>Department
+of Neurosurgery, <institution>New York University School
+of Medicine</institution>, New York, New York 10016, <country>United States</country></aff><aff id="aff2"><label>‡</label>Departments
+of Neuroscience and Physiology, <institution>New York
+University School of Medicine</institution>, 550 First Avenue, New York, New York 10016, <country>United
+States</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Telephone: <phone>(+1) 212-263-5438</phone>. Fax: <fax>(+1) 212-689-0334</fax>. E-mail: <email>margaret.rice@nyu.edu</email>.</corresp></author-notes><pub-date pub-type="epub"><day>08</day><month>02</month><year>2017</year></pub-date><pub-date pub-type="collection"><day>15</day><month>02</month><year>2017</year></pub-date><volume>8</volume><issue>2</issue><issue-id pub-id-type="pmc-issue-id">287925</issue-id><issue-title>Monitoring Molecules in Neuroscience 2016</issue-title><fpage>310</fpage><lpage>319</lpage><history><date date-type="received"><day>09</day><month>09</month><year>2016</year></date><date date-type="accepted"><day>31</day><month>01</month><year>2017</year></date></history><pub-history><event event-type="pmc-release"><date><day>17</day><month>02</month><year>2017</year></date></event><event event-type="pmc-live"><date><day>21</day><month>02</month><year>2017</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2019-12-27 02:56:31.970"><day>27</day><month>12</month><year>2019</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2017 American Chemical Society</copyright-statement><copyright-year>2017</copyright-year><copyright-holder>American Chemical Society</copyright-holder><license><license-p>This is an open access article published under an ACS AuthorChoice <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://pubs.acs.org/page/policy/authorchoice_termsofuse.html">License</ext-link>, which permits copying and redistribution of the article or any adaptations for non-commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="cn6b00300.pdf"/><abstract><p content-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ab-d30e169" position="float" orientation="portrait" xlink:href="cn-2016-003009_0009.jpg"/></p><p>Fast-scan
+cyclic voltammetry (FCV) is an established method to
+monitor increases in extracellular dopamine (DA) concentration ([DA]<sub>o</sub>) in the striatum, which is densely innervated by DA axons. <italic toggle="yes">Ex vivo</italic> brain slice preparations provide an opportunity
+to identify endogenous modulators of DA release. For these experiments,
+local electrical stimulation is often used to elicit release of DA,
+as well as other transmitters, in the striatal microcircuitry; changes
+in evoked increases in [DA]<sub>o</sub> after application of a pharmacological
+agent (<italic toggle="yes">e.g.</italic>, a receptor antagonist) indicate a regulatory
+role for the transmitter system interrogated. Optogenetic methods
+that allow specific stimulation of DA axons provide a complementary,
+bottom-up approach for elucidating factors that regulate DA release.
+To this end, we have characterized DA release evoked by local electrical
+and optical stimulation in striatal slices from mice that genetically
+express a variant of channelrhodopsin-2 (ChR2). Evoked increases in
+[DA]<sub>o</sub> in the dorsal and ventral striatum (dStr and vStr)
+were examined in a cross of a Cre-dependent ChR2 line (“Ai32”
+mice) with a DAT::Cre mouse line. In dStr, repeated optical pulse-train
+stimulation at the same recording site resulted in rundown of evoked
+[DA]<sub>o</sub> using heterozygous mice, which contrasted with the
+stability seen with electrical stimulation. Similar rundown was seen
+in the presence of a nicotinic acetylcholine receptor (nAChR) antagonist,
+implicating the absence of concurrent nAChR activation in DA release
+instability in slices. Rundown with optical stimulation in dStr could
+be circumvented by recording from a population of sites, each stimulated
+only once. Same-site rundown was less pronounced with single-pulse
+stimulation, and a stable baseline could be attained. In vStr, stable
+optically evoked increases in [DA]<sub>o</sub> at single sites could
+be achieved using heterozygous mice, although with relatively low
+peak [DA]<sub>o</sub>. Low release could be overcome by using mice
+with a second copy of the Ai32 allele, which doubled ChR2 expression.
+The characteristics reported here should help future practitioners
+decide which Ai32;DAT::Cre genotype and recording protocol is optimal
+for the striatal subregion to be examined.</p></abstract><kwd-group><kwd>Ai32</kwd><kwd>Cre-loxp</kwd><kwd>fast-scan cyclic
+voltammetry</kwd><kwd>local stimulation</kwd><kwd>neurotransmitter
+uptake</kwd><kwd>optogenetics</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>cn6b00300</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>cn-2016-003009</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value/></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>Fast-scan cyclic voltammetry
+(FCV) has been used to monitor spontaneous
+and evoked increases in extracellular concentrations of readily oxidizable
+substances, both <italic toggle="yes">in vivo</italic>(<xref ref-type="bibr" rid="ref1">1</xref>) and <italic toggle="yes">ex vivo</italic> in brain slices.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> Much of the work has focused on dopamine (DA) in the striatum,
+which has been facilitated by the robust and largely contaminant-free
+signal from dense innervation by DA axons.<sup><xref ref-type="bibr" rid="ref3">3</xref></sup> The most common method used to evoke DA release in brain slices
+has been local electrical stimulation (eStim). Notably, local eStim
+activates the release of not only DA, but also other transmitters
+and modulators from the striatal microcircuitry. This has been used
+advantageously to identify local factors that modulate evoked increases
+in extracellular dopamine concentration ([DA]<sub>o</sub>).<sup><xref ref-type="bibr" rid="ref4">4</xref></sup> In such studies, modulation by an endogenously
+released transmitter is inferred by comparing responses evoked by
+relatively long pulse-trains consistently delivered to the same recording
+site, first in the absence and then in the presence of a selective
+receptor antagonist. Depending on the conditions, the modulation revealed
+might be either direct or indirect via polysynaptic interactions within
+a local circuit.</p><p>More recently, specific activation of DA axons
+using light-sensitive
+ion channels and optical stimulation (oStim) has become available
+to help elucidate local factors that regulate striatal DA release
+and determine whether observed regulation is direct or indirect. This
+is achieved through a simple deductive comparison of results obtained
+by classical eStim to those obtained by oStim, keeping in mind that
+although glutamate<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref6">6</xref></sup> and GABA<sup><xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref8">8</xref></sup> can
+be co-released from DA axons with oStim, other potential modulatory
+substances, like acetylcholine (ACh), are not.<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> Optogenetic studies have primarily used vector-based methods<sup><xref ref-type="bibr" rid="ref10">10</xref></sup> for genetic access to the cell type of interest.
+For specific activation of DA release, there are many choices of optogenetic
+reagents for cell-specific targeting, but usually a Cre-dependent
+channelrhodopsin-2 (ChR2) encoding construct is delivered by injection
+of an adeno-associated virus (AAV) into midbrain DA cell body regions.<sup><xref ref-type="bibr" rid="ref11">11</xref></sup> The primary target sites for AAV injection are
+the substantia nigra pars compacta (SNc) projecting to the dorsal
+striatum (dStr) and the ventral tegmental area (VTA) projecting to
+the ventral striatum (vStr, including nucleus accumbens shell and
+core). Viral injection must be done in mice (or rats<sup><xref ref-type="bibr" rid="ref12">12</xref></sup>) expressing Cre-recombinase in specific cell types, in
+this case by using a promoter selective for DA neurons. In these systems,
+optimization and standardization of experimental procedures for oStim
+are time-consuming and lab-specific, but also very necessary because
+of the variability in virus titer and other parameters affecting ChR2
+expression level after injection. The virus-based approaches, however,
+do have the advantage of high expression levels and the ability to
+target anatomically distinct subsets of a given cell type.</p><p>If
+anatomical dissociation is not necessary, an alternative to
+viral injection is to cross two transgenic/knock-in mouse lines; one
+for Cre expression and one for Cre-dependent ChR2 expression. This
+approach eliminates the need for surgeries and avoids potential side-effects
+of AAVs.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> One Cre-dependent mouse line
+introduced for such crosses is called “Ai32” (developed
+at the Allen Institute<sup><xref ref-type="bibr" rid="ref14">14</xref></sup>); this line expresses
+the H134R variant of ChR2 from the otherwise ubiquitously and constitutively
+expressed ROSA26 locus after removal of an upstream loxP-flanked stop
+codon (LSL) in Cre-expressing cells. The crossing procedure theoretically
+should yield more homogeneous expression levels of ChR2 throughout
+the entire projection field than is possible with viral injection
+and thus greater reproducibility across laboratories using similar
+oStim protocols in various experimental contexts. Here, we characterize
+the suitability of using the progeny from a cross of Ai32 mice with
+a DA cell-specifying Cre-expressing line that is driven by the DA
+transporter (DAT) promoter (DAT::Cre mice)<sup><xref ref-type="bibr" rid="ref15">15</xref></sup> for oStim of striatal DA axons in FCV studies.</p></sec><sec id="sec2"><title>Results and Discussion</title><p>One aspect of the DAT::Cre-dependent mouse cross that demanded
+quantitation was their DAT function, as previous characterization
+of DAT::Cre mice showed a decrease in the expression level of DAT
+protein as an apparent side-effect of the genetic manipulation.<sup><xref ref-type="bibr" rid="ref15">15</xref></sup> The extent of functional consequences on DAT
+activity was not examined, however. We therefore first assessed DA
+uptake characteristics in <italic toggle="yes">ex vivo</italic> striatal slices
+from the DAT::Cre heterozygous mice used in the cross. By analyzing
+the falling phase of the [DA]<sub>o</sub> release profile evoked by
+single-pulse eStim recorded at multiple sites in a given slice (multiple-site
+recording), we found a significant decrease in the maximum DA uptake
+velocity (<italic toggle="yes">V</italic><sub>max</sub>) in DAT::Cre+/– <italic toggle="yes">versus</italic> littermate control (DAT::Cre–/−) mice
+in both dStr and vStr core (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>A,B). This was accompanied by a significant increase
+in peak eStim-evoked [DA]<sub>o</sub> reached in DAT::Cre+/–
+mice compared to control mice, within each region (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>A,C). Given that evoked increases
+in [DA]<sub>o</sub> reflect the balance between release and uptake
+at a given site, higher [DA]<sub>o</sub> would be consistent with
+the predicted effect of decreased DA uptake.</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Evaluation of <italic toggle="yes">V</italic><sub>max</sub> for DA uptake in
+control <italic toggle="yes">versus</italic> DAT::Cre+/– mice. (A) Single-pulse
+(1P) eStim-evoked [DA]<sub>o</sub> from multiple-site recording (<italic toggle="yes">n</italic> = 45–49 records in slices from 4 mice per group)
+in dStr and vStr (nucleus accumbens core) in control (DAT::Cre–/−)
+and DAT::Cre+/– mice. (B) Average <italic toggle="yes">V</italic><sub>max</sub> for DA uptake computed by a scripted MATLAB analysis of the first
+4 data points (separated by 100 ms) after the peak from panel A, fitted
+to a Michaelis–Menten model that assumes a <italic toggle="yes">K</italic><sub>m</sub> of 0.9 μM for DA at the DAT for each region and
+genotype (***<italic toggle="yes">p</italic> &lt; 0.001 vs control). (C) Summary
+of data in panel A, showing average peak [DA]<sub>o</sub> evoked in
+dStr and vStr from control and DAT::Cre+/– mice (*<italic toggle="yes">p</italic> &lt; 0.05 vs control). Data are means + SEM and comparisons were
+made using one-way ANOVA followed by Bonferroni’s post hoc
+tests.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr1" position="float" orientation="portrait" xlink:href="cn-2016-003009_0001.jpg"/></fig><p>We next set out to characterize
+ChR2 expression in the Ai32+/–;DAT::Cre+/–
+mouse cross (referred to hereafter as HET/HET) mice. These mice express
+a ChR2 fused to the yellow fluorescent protein (YFP). Visual inspection
+of coronal striatal slices using a fluorescent stereomicroscope showed
+clear YFP fluorescence with a decreasing dorsal to ventral gradient
+(<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>A). Quantitative
+Western blot analysis of ChR2 expression in tissue samples from dStr
+and vStr from HET/HET mice confirmed a regional difference in protein
+levels, indicated by a significant main effect of region in a two-way
+ANOVA (<italic toggle="yes">F</italic><sub>1,20</sub> = 14.09; <italic toggle="yes">p</italic> &lt; 0.01; <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>C). Moreover, these data revealed an age dependent increase in ChR2
+expression in the dStr of 10–17 week old mice <italic toggle="yes">versus</italic> 18–25 week old mice (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>B,C). Expression levels in samples from mice aged 3–5
+weeks were significantly lower than the 18–25 week group as
+well but did not differ from 10–17 week old mice. In contrast,
+ChR2 expression in the vStr showed no significant changes with age
+(one-way ANOVA: <italic toggle="yes">F</italic><sub>2,7</sub> = 0.96, <italic toggle="yes">p</italic> = 0.43; <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>B,C).</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>ChR2–YFP
+expression with age in HET/HET dStr and vStr. (A)
+Coronal striatal slices viewed through a fluorescent stereomicroscope
+with either brightfield illumination (left) or a green filter cube
+to reveal YFP-fused ChR2 expression (right). (B) Example capillary
+electropherograms from immunoassays (SimpleWestern) for YFP and GAPDH
+(a loading control protein) for dStr and vStr from 3–5 week
+old, 10–17 week old, and 18–25 week old HET/HET mice.
+(C) Summary of YFP expression (as percent of GAPDH) in dStr (left, <italic toggle="yes">n</italic> = 5–6 samples from 3–4 mice per age group)
+and vStr (right, <italic toggle="yes">n</italic> = 3–4 samples from 3–4
+mice per age group). Data are means ± SEM and comparisons were
+made using one-way ANOVA followed by Tukey’s post hoc tests
+(*<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr2" position="float" orientation="portrait" xlink:href="cn-2016-003009_0002.jpg"/></fig><p>We next compared the characteristics
+of DA release with pulse-train
+eStim and oStim in evoked [DA]<sub>o</sub> as well as the stability
+of this measure in striatal slices from HET/HET mice. Relatively long
+trains of eStim pulses (<italic toggle="yes">e.g.</italic>, 30 pulses at 10 Hz)
+have been used to reveal local circuit-mediated regulation of striatal
+DA release, because this allows sufficient time for initially released
+transmitters to act on DA release evoked by subsequent pulses in a
+train.<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref17">17</xref></sup> We were therefore interested in establishing
+a similar pulse-train procedure for oStim. In preliminary studies,
+we determined that the minimal duration and light intensity for oStim
+that generated a robust but modulatable increase in [DA]<sub>o</sub> was 250 μs and 400 μW, which was used in most subsequent
+experiments, including all those using pulse-train stimulation. Increases
+in [DA]<sub>o</sub> evoked using these parameters was action potential
+dependent, as indicated by complete loss of a release response in
+the presence of tetrodotoxin (TTX; 0.1 μM), a voltage-gated
+Na<sup>+</sup> channel blocker (normalized to peak control response:
+100% ± 21% for control vs −0.7% ± 1.2% in TTX; <italic toggle="yes">n</italic> = 4; <italic toggle="yes">t</italic>-test, <italic toggle="yes">p</italic> &lt;
+0.001). Indeed, increases in [DA]<sub>o</sub> evoked by oStim pulses
+of 5 ms (longest duration tested) are also blocked by TTX.<sup><xref ref-type="bibr" rid="ref6">6</xref></sup></p><p>We then examined the stability of evoked
+[DA]<sub>o</sub> in the
+dStr using repeated pulse-train stimulation in the same recording
+site (same-site recording) at 10 min intervals in slices from 8–17
+week old HET/HET mice (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A,B). Consistent with previous results in DAT::Cre mice after
+viral transfection,<sup><xref ref-type="bibr" rid="ref18">18</xref></sup> pulse-train eStim
+produced a fast-rising increase in [DA]<sub>o</sub> that was stable
+with repeated stimulation in the dStr (3 consecutive stimulations
+with no significant difference in peak; <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A,C). Notably, pulse-train oStim produced
+release profiles in the dStr that were similarly shaped to those produced
+by eStim (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A,B).
+This preservation of shape suggests that the factors governing the
+response are intrinsic to DA axons, including DAT-dependent uptake,<sup><xref ref-type="bibr" rid="ref19">19</xref>,<xref ref-type="bibr" rid="ref20">20</xref></sup> D2 DA receptor-dependent autoregulation, and axonal release probability.
+In contrast to the stability of eStim-evoked increases in [DA]<sub>o</sub> (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A,C),
+however, oStim-evoked [DA]<sub>o</sub> in this age group diminished
+progressively (oStim<sub>1</sub> vs oStim<sub>3</sub>, <italic toggle="yes">p</italic> &lt; 0.01; oStim<sub>1</sub> vs oStim<sub>4</sub>, <italic toggle="yes">p</italic> &lt; 0.001; repeated-measures ANOVA with Sidak’s multiple
+comparison test between stimulations) with repeated pulse-train stimulation
+at the same recording site (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>B,D). Given that much longer stimulus pulses (1–5
+ms) have been used for both eStim and oStim,<sup><xref ref-type="bibr" rid="ref6">6</xref>,<xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref21">21</xref></sup> it is not likely that the small difference
+in oStim and eStim pulse duration used here contributed to this rundown.
+Because Western blot analysis revealed an age dependent increase in
+ChR2 expression in the dStr of older (18–42 week) HET/HET mice,
+we examined whether this might increase stability of evoked [DA]<sub>o</sub> in this age group. As with younger HET/HET mice, eStim-evoked
+[DA]<sub>o</sub> reached stability after the second stimulation (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>C). With oStim, however,
+evoked [DA]<sub>o</sub> was still not stable by the fourth stimulation,
+although the rate of rundown was less than in slices from younger
+(8–17 week) mice (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>D, Sidak’s test between ages; oStim<sub>2</sub>, <italic toggle="yes">p</italic> &lt; 0.05; oStim<sub>3</sub>, <italic toggle="yes">p</italic> &lt; 0.01). Indeed there was no difference in evoked [DA]<sub>o</sub> between the groups by the fourth stimulation (8–17 week oStim<sub>4</sub> vs 18–42 week oStim<sub>4</sub>, <italic toggle="yes">p</italic> = 0.38), with both showing a significant decline from oStim<sub>1</sub> (oStim<sub>4</sub> vs oStim<sub>1</sub>, <italic toggle="yes">p</italic> &lt; 0.001).</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>Attenuation of evoked [DA]<sub>o</sub> in dStr with repeated
+pulse-train
+oStim but not eStim. (A) Representative eStim-evoked increases in
+[DA]<sub>o</sub> from the first four consecutive pulse-train stimulations
+(30 pulses, 10 Hz) at 10 min interstimulus intervals at a single recording
+site in the dStr of a HET/HET mouse, demonstrating relative stability.
+Records were normalized to peak evoked [DA]<sub>o</sub> for the first
+stimulation at each site (Stim 1) and are color coded by stimulation
+order. (B) Same as in panel A, except that increases in [DA]<sub>o</sub> were evoked by repeated same-site oStim (30 pulses, 10 Hz; 10 min
+interstimulus interval) and show marked rundown with successive same-site
+stimulations. (C) Summary of data in panel A, showing average peak
+[DA]<sub>o</sub> evoked by eStim in 8–17 week old mice (gray
+line, <italic toggle="yes">n</italic> = 9 sites) <italic toggle="yes">versus</italic> 18–42
+week old mice (black line, <italic toggle="yes">n</italic> = 7 sites) within single
+recording sites. (D) Summary of data in panel B, showing average peak
+[DA]<sub>o</sub> evoked by oStim in 8–17 week old mice (light
+blue line, <italic toggle="yes">n</italic> = 5 sites) <italic toggle="yes">versus</italic> 18–42
+week old mice (dark blue line, <italic toggle="yes">n</italic> = 9 sites) within
+single recording sites. Points denote peak responses from four successive
+stimulations, normalized to Stim 1 of a given stimulus type. Data
+are means ± SEM and comparisons were made using a two-way repeated-measures
+ANOVA followed by Sidak’s tests between (<sup>‡</sup><italic toggle="yes">p</italic> &lt; 0.05 8–17 week oStim<sub>2</sub> vs
+18–42 week oStim<sub>1</sub>; <sup>‡‡</sup><italic toggle="yes">p</italic> &lt; 0.01 for a similar between-age comparison at oStim<sub>3</sub>) and Dunnett’s tests within age groups (n.s., <italic toggle="yes">p</italic> &gt; 0.05 for all comparisons of eStim<sub>2/3/4</sub> with
+one another).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr3" position="float" orientation="portrait" xlink:href="cn-2016-003009_0003.jpg"/></fig><p>A possible contributing
+factor to this limited stability might
+be impaired maintenance of the readily releasable pool<sup><xref ref-type="bibr" rid="ref22">22</xref></sup> because of decreased DAT function (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>) and consequently
+decreased recycling of DA after release.<sup><xref ref-type="bibr" rid="ref23">23</xref></sup> The stability of peak evoked [DA]<sub>o</sub> with eStim in HET/HET
+dStr (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A,C)
+argues that this is not the primary cause. However, to determine whether
+rundown with oStim might reflect insufficient time to replenish releasable
+DA pools during a 10 min stimulus interval, we applied an additional
+fifth stimulation 20 min after oStim<sub>4</sub> in a subset of experiments.
+We found that there was only a modest 10% recovery in [DA]<sub>o</sub> evoked by oStim after this longer interstimulus period, which was
+not statistically different from oStim<sub>4</sub> (7 sites, <italic toggle="yes">t</italic>-test, <italic toggle="yes">p</italic> &gt; 0.05). Another possible
+cause
+of rundown with oStim could be tissue damage from the laser light
+used to activate ChR2. However, this is unlikely, given that oStim-evoked
+[DA]<sub>o</sub> is stable in the vStr (see below). Instead, these
+data suggest the alternative hypothesis that there may be a neurochemical
+depression of evoked DA release in dStr in the absence of other factors
+normally evoked by eStim, particularly ACh, as discussed further below.</p><p>The lack of stability of pulse-train oStim-evoked [DA]<sub>o</sub> within a reasonable time frame or age range precludes use of same-site
+controls for pharmacological studies of DA release regulation in the
+dStr. To avoid the confounding influence of rundown with repeated
+oStim in dStr, we tested the alternative strategy of examining evoked
+[DA]<sub>o</sub> from multiple recording sites within a discrete subregion
+of the striatum. This multiple-site recording minimizes any variance
+due to heterogeneity in release sites.<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref25">25</xref></sup> We used this
+strategy in our studies of DA uptake (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>) and in earlier studies that compared single-pulse
+eStim-evoked [DA]<sub>o</sub> between slices from control and mutant
+mice<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> or before and after drug application
+in rat striatal slices.<sup><xref ref-type="bibr" rid="ref25">25</xref></sup> We compared peak
+evoked [DA]<sub>o</sub> between same-site and multiple-site recording
+for eStim and oStim in HET/HET dStr (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). Average peak [DA]<sub>o</sub> evoked by
+same-site pulse-train eStim (3–4 stimulations at 7 sites; <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>A,D) did not differ
+significantly from the average multiple-site recordings (<italic toggle="yes">n</italic> = 14 sites; two-way ANOVA followed by Tukey’s multiple comparison
+test, <italic toggle="yes">p</italic> = 0.19), which reflects the relative stability
+of eStim-evoked peak [DA]<sub>o</sub> at a given site. In contrast,
+average peak [DA]<sub>o</sub> evoked by same-site pulse-train oStim
+(last 3 stimulations in 13 sites) was significantly lower than the
+average from multiple-site recording (<italic toggle="yes">n</italic> = 23 sites; <italic toggle="yes">p</italic> &lt; 0.001; <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>B,D) reflecting the marked rundown with same-site oStim. Thus,
+multiple-site recording provides a useful alternative to the same-site
+design when a reliable baseline value prior to pharmacological manipulation
+is necessary in the dStr of HET/HET mice. Notably, the peak evoked
+increases in [DA]<sub>o</sub> were significantly lower with oStim
+than with eStim (<italic toggle="yes">p</italic> &lt; 0.05; <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>D) with the multiple-site recording protocol
+and were in fact lower throughout oStim <italic toggle="yes">versus</italic> eStim
+trains (two-way repeated-measures ANOVA, stimulus type × time
+interaction: <italic toggle="yes">F</italic><sub>29,1044</sub> = 8.49, <italic toggle="yes">p</italic> &lt; 0.001; <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>C).</p><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>Peak [DA]<sub>o</sub> evoked by same-site and multiple-site sampling
+in dStr. (A) Average increases in [DA]<sub>o</sub> evoked by pulse-train
+eStim (30 pulses, 10 Hz) from 3–4 stable records per site with
+repetitive same-site stimulation at 10 min intervals (<italic toggle="yes">n</italic> = 7 stimulations in slices from 2 mice) or from multiple-site recording
+(<italic toggle="yes">n</italic> = 15 stimulations in slices from 4 mice). (B)
+Average increases in [DA]<sub>o</sub> evoked by pulse-train oStim
+(30 pulses, 10 Hz) from the last 3 reliably detectable responses with
+repetitive same-site stimulation (<italic toggle="yes">n</italic> = 13 stimulations
+in slices from 4 mice) or from multiple-site recording (<italic toggle="yes">n</italic> = 23 sites in slices from 4 mice). (C) Comparison of peak [DA]<sub>o</sub> evoked by multiple-site recording in HET/HET dStr with eStim
+(from panel A) and oStim (from panel B). (D) Summary of the data illustrated
+in panels A–C, showing comparisons of peak evoked [DA]<sub>o</sub> among various conditions. The multiple-site recording protocol
+allowed consistent and reliable control data to be obtained with oStim,
+whereas same-site recording did not. Significantly higher release
+was also seen with eStim than oStim (see text). Data are means ±
+SEM, and comparisons were made using a two-way ANOVA followed by Tukey’s
+post hoc tests (*<italic toggle="yes">p</italic> &lt; 0.05; ***<italic toggle="yes">p</italic> &lt; 0.001).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr4" position="float" orientation="portrait" xlink:href="cn-2016-003009_0004.jpg"/></fig><p>A common factor in the
+lower stability and decreased peak amplitude
+of pulse-train oStim- <italic toggle="yes">versus</italic> eStim-evoked [DA]<sub>o</sub> is the absence of concurrently released local transmitters
+with selective oStim of DA axons. The most obvious candidate is ACh,
+which is well-known to facilitate DA release.<sup><xref ref-type="bibr" rid="ref9">9</xref>,<xref ref-type="bibr" rid="ref26">26</xref></sup> Indeed,
+low-frequency eStim-evoked [DA]<sub>o</sub> is markedly decreased
+in the presence of nicotinic ACh receptor (nAChR) antagonists<sup><xref ref-type="bibr" rid="ref4">4</xref></sup> or after genetic deletion of ACh synthesis.<sup><xref ref-type="bibr" rid="ref27">27</xref></sup> We examined the influence of the absence of
+concurrently released ACh with oStim of DA axons using mecamylamine,
+a nAChR antagonist<sup><xref ref-type="bibr" rid="ref4">4</xref>,<xref ref-type="bibr" rid="ref27">27</xref></sup> (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). We first examined the influence of nAChR
+antagonism on peak [DA]<sub>o</sub> evoked by eStim or oStim in the
+dStr of HET/HET mice using multiple-site recording. Consistent with
+previous reports,<sup><xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref9">9</xref></sup> averaged peak eStim-evoked [DA]<sub>o</sub> showed a significant decrease (<italic toggle="yes">p</italic> &lt; 0.001)
+in mecamylamine (10 μM), whereas oStim-evoked release was unaltered
+(<italic toggle="yes">p</italic> = 0.88; <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>A,B). Moreover, the decrease in peak eStim-evoked [DA]<sub>o</sub> with nAChR antagonism was statistically indistinguishable
+(<italic toggle="yes">t</italic>-test on % decrease, <italic toggle="yes">p</italic> = 0.43)
+from the difference between peak [DA]<sub>o</sub> evoked by eStim
+and oStim in HET/HET dStr (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>C,D), presumably reflecting the lack of ACh facilitation
+of DA release via nAChRs<sup><xref ref-type="bibr" rid="ref9">9</xref>,<xref ref-type="bibr" rid="ref26">26</xref></sup> with oStim pulses.
+In contrast to these results, Melchior et al.<sup><xref ref-type="bibr" rid="ref7">7</xref></sup> reported higher oStim- <italic toggle="yes">versus</italic> eStim-evoked DA release
+in the vStr core after viral transfection. In addition to possible
+regional differences between that study and the present one, another
+contributing factor might be the 20 Hz train stimulation frequency
+used by Melchior and colleagues, given that DA release evoked by higher
+frequency pulse-trains is amplified in the absence of concurrent ACh
+release with oStim.<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> Their observation
+that single-pulse oStim evoked lower [DA]<sub>o</sub> than eStim in
+the core argues against, but does not exclude, the alternative explanation
+of higher ChR2 levels with viral transfection than in our mouse cross.</p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Acetylcholine
+facilitates evoked [DA]<sub>o</sub> increases with
+pulse-train eStim, but not oStim, in dStr. (A) Average increase in
+[DA]<sub>o</sub> evoked by multiple-site pulse-train (30 pulses, 10
+Hz) eStim (left) or oStim (right) in the dStr from HET/HET mice before
+(black trace) and after (purple trace) application of mecamylamine
+(Mec, 10 μM); error bars are omitted for clarity. (B) Summary
+of the average peak [DA]<sub>o</sub> in panel A evoked by pulse-train
+eStim (left; <italic toggle="yes">n</italic> = 20 sites in slices from 3 mice)
+and oStim pulse-trains (right; <italic toggle="yes">n</italic> = 20 sites in slices
+from 3 mice), before and after Mec application (two-way ANOVA followed
+by Sidak’s tests *<italic toggle="yes">p</italic> &lt; 0.05 vs control).
+(C) Effect of nAChR antagonism by Mec (10 μM) on same-site increases
+in [DA]<sub>o</sub> evoked by pulse-train eStim or oStim in the dStr
+of slices from HET/HET mice. Points denote average peak [DA]<sub>o</sub> evoked from four successive same-site stimulations after application
+of Mec (<italic toggle="yes">n</italic> = 5–6 sites per stimulus type),
+normalized as a percentage of [DA]<sub>o</sub> evoked by Stim 1. The
+rundown trace obtained for oStim (from <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>C) in the absence of Mec is also shown for
+comparison (with error bars omitted for clarity). Comparisons are
+made using a two-way repeated-measures ANOVA followed by Dunnett’s
+tests (***<italic toggle="yes">p</italic> &lt; 0.001 for the Stim<sub>1</sub> vs
+Stim<sub>2/3/4</sub> comparisons within any of the three conditions).
+Data are means ± SEM.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr5" position="float" orientation="portrait" xlink:href="cn-2016-003009_0005.jpg"/></fig><p>Antagonism of nAChRs by mecamylamine also impaired the stability
+of same-site eStim-evoked DA release in the dStr of 8–17 week
+HET/HET mice. After stable pulse-train eStim-evoked [DA]<sub>o</sub> was established, mecamylamine was applied. This caused a progressive
+decrease in peak eStim-evoked [DA]<sub>o</sub> (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>C) that closely mirrored the pattern of rundown
+in oStim-evoked [DA]<sub>o</sub> in the dStr of 8–17 week HET/HET
+mice (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>C). This
+suggests that rundown with oStim is due primarily to lack of ACh facilitation
+of DA release when DA axons are stimulated in isolation. The similarity
+of the rundown patterns for eStim in mecamylamine and oStim alone
+also argues against a role for <italic toggle="yes">tonic</italic> ACh release
+that might boost DA releasability. Indeed, the pattern of rundown
+seen in [DA]<sub>o</sub> evoked with eStim was also similar to that
+evoked with oStim when nAChRs were blocked (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>C).</p><p>Given that pulse-train stimulation
+could cause greater depletion
+of DA in the absence of concurrently released ACh, thereby enhancing
+rundown, we hypothesized that stable peak evoked [DA]<sub>o</sub> might
+be achieved with single-pulse instead of pulse-train oStim. A previous
+set of studies in a similar mouse cross assessed optimal single-pulse
+stimulation parameters for oStim in the vStr,<sup><xref ref-type="bibr" rid="ref28">28</xref></sup> but other factors like release stability and TTX sensitivity were
+not reported. In other recent studies, Foster and colleagues<sup><xref ref-type="bibr" rid="ref21">21</xref></sup> achieved stable single-pulse oStim-evoked release
+in Ai32+/–;DAT::Cre+/– mice when oStim was alternated
+with single pulse eStim. Here we examined single-pulse oStim and eStim
+in separate experiments in dStr from HET/HET mice. Initial (Stim 1)
+single-pulse evoked increases in [DA]<sub>o</sub> evoked by oStim
+were lower than those evoked by eStim (1.08 ± 0.11 μM for
+oStim, <italic toggle="yes">n</italic> = 16 sites from 8 mice, vs 1.72 ± 0.38
+μM for eStim, <italic toggle="yes">n</italic> = 6 sites from 6 mice), which
+was also noted in previous optogenetic studies in virally transfected
+mice.<sup><xref ref-type="bibr" rid="ref7">7</xref></sup> For oStim, 0.25 and 2 ms pulse durations
+were tested; the pattern of evoked [DA]<sub>o</sub> with consecutive
+stimulations was similar for both (66% ± 4% of Stim 1 by the
+fourth stimulation for 0.25 ms and 68% ± 3% of Stim 1 for 2 ms),
+so the data were pooled (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>). We found that although peak [DA]<sub>o</sub> in
+dStr evoked at 5 min intervals by single-pulse oStim showed greater
+rundown during the first four simulations than the minimal change
+seen with single-pulse eStim (Stim<sub>2</sub>, <italic toggle="yes">p</italic> &lt; 0.05 between stimulus types; Stim<sub>3</sub> and Stim<sub>4</sub>, <italic toggle="yes">p</italic> &lt; 0.001; <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>A,B,D), this was less profound than the rundown
+seen with pulse-train oStim (compare with <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>; unpaired <italic toggle="yes">t</italic>-test on 30P
+vs 1P oStim<sub>4</sub>, **<italic toggle="yes">p</italic> &lt; 0.01). Indeed,
+in five experiments in which the recording period was extended, four
+stable consecutive same-site single-pulse evoked [DA]<sub>o</sub> release
+events could be achieved (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>D,E), with oStim<sub>1′</sub> typically occurring
+within 30 min and oStim<sub>4′</sub> within 45 min of oStim<sub>1</sub> (<italic toggle="yes">i.e.</italic>, a maximum of 10 same-site stimulations).
+Testing ended once stability was reached with average peak [DA]<sub>o</sub> evoked for oStim<sub>4′</sub> that was 62% ±
+7% of initial oStim<sub>1</sub> (<italic toggle="yes">n</italic> = 5; <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>E).</p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>Stability of single-pulse
+evoked increases in [DA]<sub>o</sub> with
+eStim and oStim in dStr. (A) Representative single-pulse (1P) evoked
+increases in [DA]<sub>o</sub> from four consecutive stimulations (at
+5 min intervals) at a single recording site in HET/HET dStr with eStim.
+(B) Same as panel A, except that same-site single-pulse oStim was
+used. (C) Average peak [DA]<sub>o</sub> evoked by the first four consecutive
+single-pulse eStim (black line; <italic toggle="yes">n</italic> = 6 sites in slices
+from 6 mice) and oStim (blue line; <italic toggle="yes">n</italic> = 16 sites in
+slices from 8 mice) indicating a rundown of ∼30% with oStim.
+(D) In a subset of oStim experiments (<italic toggle="yes">n</italic> = 5 sites
+in slices from 5 mice), in which the recording time was increased,
+stable evoked increases in [DA]<sub>o</sub> could be achieved, after
+a total rundown of approximately 40% relative to Stim 1 (C). (E) Average
+evoked peak responses [DA]<sub>o</sub> for four consecutive 1P oStim
+after stability was reached, typically by the 6th stimulation, designated
+Stim 1′–4′ (one-way repeated-measures ANOVA followed
+by Dunnett’s test: <italic toggle="yes">p</italic> &gt; 0.05 for oStim<sub>1′</sub> vs oStim<sub>2/3/4′</sub>). Data are means
+± SEM and comparisons are made by a two-way repeated-measures
+ANOVA followed by Dunnett’s tests (***<italic toggle="yes">p</italic> &lt;
+0.001; oStim<sub>1</sub> vs oStim<sub>2/3/4</sub>).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr6" position="float" orientation="portrait" xlink:href="cn-2016-003009_0006.jpg"/></fig><p>Like eStim in dStr, pulse-train eStim in the nucleus
+accumbens
+shell in the vStr of HET/HET mice evoked stable increases in [DA]<sub>o</sub> that typically remained elevated throughout the pulse train
+(<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>A). The shape
+of pulse-train eStim-evoked [DA]<sub>o</sub> in vStr differed markedly
+from that in dStr, which shows an early peak in [DA]<sub>o</sub> then
+a return toward baseline (<italic toggle="yes">e.g.</italic>, <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A). The differences in release
+profile shapes from dStr and vStr are typical of those seen in wild-type
+rodents and have been suggested to reflect different patterns of modulation
+that regulate release throughout the pulse-train.<sup><xref ref-type="bibr" rid="ref29">29</xref>,<xref ref-type="bibr" rid="ref30">30</xref></sup> In contrast to eStim, pulse-train oStim failed to evoke DA release
+in almost all recording sites in the medial shell of the vStr in age-matched
+HET/HET mice. In the one recording site in which oStim-evoked [DA]<sub>o</sub> was detected, in common with pulse-train oStim in the dStr,
+peak [DA]<sub>o</sub> was also unstable in this vStr recording site.
+In contrast, reliable evoked increases in [DA]<sub>o</sub> could be
+evoked using pulse-train oStim in the ventral part of the shell, although
+the shape of the concentration–time responses appeared to differ
+somewhat from those evoked using pulse-train eStim (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>A,B). Moreover, unlike in the
+medial shell or dStr, oStim-evoked increases in [DA]<sub>o</sub> in
+the ventral shell were remarkably stable (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>B,D).</p><fig id="fig7" position="float" orientation="portrait"><label>Figure 7</label><caption><p>Pulse-train oStim-evoked increases in
+[DA]<sub>o</sub> are stable
+in the vStr of HOM/HET mice that express higher striatal ChR2 than
+seen in HET/HET mice. (A) Representative records from the first four
+consecutive pulse-train (30 pulses, 10 Hz) eStim-evoked increases
+in [DA]<sub>o</sub> in the vStr of a HET/HET mouse. (B) Same as in
+panel A, except that increases in [DA]<sub>o</sub> were evoked by
+same-site oStim. (C) Average pulse-train evoked responses in vStr
+of HOM/HET mice with repeated same-site eStim (black trace; <italic toggle="yes">n</italic> = 6 stimulations in slices from 2 mice) or oStim (dark
+blue trace; <italic toggle="yes">n</italic> = 15 stimulations in slices from 5
+mice). (D) Summary of peak evoked oStim responses during four consecutive
+pulse-train stimulations in HET/HET mice (light blue triangles; from
+panel B) and HOM/HET mice (dark blue squares) normalized to Stim 1.
+(E) Example capillary electropherograms from immunoassays (SimpleWestern)
+for YFP and GAPDH (a loading control protein) for HET/HET and HOM/HET
+dStr (left) and vStr (right). The YFP antibody labeled a band at ∼60
+kDa, which is the molecular weight (MW) of YFP plus ChR2 to which
+it is fused. (F) Summary of YFP expression (as percent of GAPDH) in
+dStr (left, <italic toggle="yes">n</italic> = 11 samples from 4 mice) and vStr
+(right, <italic toggle="yes">n</italic> = 7 samples from 4 mice) of HET/HET (light
+blue bars) and HOM/HET mice (dark blue bars; <italic toggle="yes">n</italic> =
+7 samples from 4 mice for dStr, and <italic toggle="yes">n</italic> = 5 samples
+from 4 mice for vStr. Data are means ± SEM and comparisons were
+made using a two-way ANOVA followed by Holm–Sidak tests (*<italic toggle="yes">p</italic> &lt; 0.05).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr7" position="float" orientation="portrait" xlink:href="cn-2016-003009_0007.jpg"/></fig><p>Given the difficulty in obtaining reliable oStim-evoked release
+in medial nucleus accumbens shell and relatively low release levels
+in ventral shell compared to those in dStr (0.49 ± 0.60 μM; <italic toggle="yes">n</italic> = 14), we tested a strategy to amplify oStim-evoked release
+levels by using HOM/HET mice (<italic toggle="yes">i.e.</italic>, mice carrying
+two copies of the ChR2 construct; see <xref rid="sec3" ref-type="other">Methods</xref>). Strikingly, the medial shell of the vStr in slices from age-matched
+HOM/HET mice exhibited robust oStim-evoked increases in [DA]<sub>o</sub> (1.72 ± 0.24 μM; <italic toggle="yes">n</italic> = 15) with a similar
+release profile to that with eStim (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>C). Even with the expected increase in ChR2
+in HOM/HET mice, however, average peak evoked [DA]<sub>o</sub> with
+oStim in HOM/HET vStr was significantly lower than for eStim (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>C) and, indeed, was
+lower throughout the stimulus train than with eStim (two-way repeated-measures
+ANOVA, main effect of stimulus type, <italic toggle="yes">F</italic><sub>1,19</sub> = 7.27, <italic toggle="yes">p</italic> &lt; 0.05; stimulus type × time
+interaction <italic toggle="yes">F</italic><sub>29,551</sub> = 4.59, <italic toggle="yes">p</italic> &lt; 0.001). As in dStr, this may predominantly reflect the absence
+of ACh facilitation of DA release during low frequency oStim. Stable
+increases in [DA]<sub>o</sub> with repeated pulse-train oStim at the
+same site were achieved in HOM/HET mice (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>D).</p><p>To determine the extent to which
+a theoretical doubling of gene
+dose in HOM/HET compared to HET/HET mice actually altered ChR2 expression,
+we compared ChR2 levels in tissue samples from dStr and vStr from
+HET/HET and HOM/HET mice using Western blots (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>E). As predicted, doubling the gene dose
+roughly doubled ChR2 expression in both regions, with significantly
+higher levels in HOM/HET <italic toggle="yes">versus</italic> HET/HET in dStr and
+in vStr (two-way ANOVA, main effect of genotype, <italic toggle="yes">F</italic><sub>1,26</sub> = 22.21, <italic toggle="yes">p</italic> &lt; 0.001; <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>F). ChR2 expression
+was significantly higher in dStr overall compared to vStr from the
+same mice (main effect of region, <italic toggle="yes">F</italic><sub>1,26</sub> = 28.72, <italic toggle="yes">p</italic> &lt; 0.001).</p><p>The use of HOM/HET
+mice for vStr experiments (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>) provides an additional strategy
+for achieving stable oStim same-site recordings with comparable evoked
+[DA]<sub>o</sub> release profiles to those evoked by eStim. The finding
+that ChR2 levels were higher in the dStr, as well as vStr, suggested
+that this genotype could be valuable for pulse-train oStim in dStr,
+as well. However, in HOM/HET dStr, oStim-evoked [DA]<sub>o</sub> showed
+an unusually protracted release profile that was initially very high
+(<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>A), then still
+ran down with subsequent pulse-trains, as seen in age-matched HET/HET
+mice (<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>A,B).
+Using the area under the curve during the 3 s stimulation period as
+an index of DA release throughout a stimulus train in dStr, we found
+that oStim-evoked release was significantly higher in HOM/HET compared
+to HET/HET (<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>C,D). Although we cannot rule out the possibility that oStim-evoked
+release in HOM/HET is actually normal and reflects restoration of
+releasability that is absent even with eStim, the similarity in the
+shapes of oStim and eStim responses in HET/HET dStr (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A,B) argues against this.</p><fig id="fig8" position="float" orientation="portrait"><label>Figure 8</label><caption><p>Pulse-train
+oStim-evoked increases in [DA]<sub>o</sub> are broadened
+in HOM/HET dStr. (A) Average pulse-train oStim-evoked increases in
+[DA]<sub>o</sub> from four consecutive stimulations in dStr of HOM/HET
+mice (<italic toggle="yes">n</italic> = 4 sites in slices from 4 mice) demonstrates
+a broadened response, especially in Stim 1; error bars are omitted
+for clarity. (B) Summary of panel A showing the average peak evoked
+[DA]<sub>o</sub> during oStim pulse-trains in HOM/HET mice as well
+as in HET/HET mice; in both genotypes there was a significant difference
+between Stims 3 and 4 vs Stim 1 at the peak of the response (*<italic toggle="yes">p</italic> &lt; 0.05, **<italic toggle="yes">p</italic> &lt; 0.01, **<italic toggle="yes">p</italic> &lt; 0.001; upper symbols pertain to comparisons within HET/HET
+data, lower symbols for HOM/HET data). (C) Average of Stims 1–4
+in same-site experiments in HOM/HET (dark blue trace; <italic toggle="yes">n</italic> = 16 stimulations in slices from 4 mice) and HET/HET mice (light
+blue trace; <italic toggle="yes">n</italic> = 11 stimulations in slices from 4
+mice), each normalized to their own peak. (D) Quantitation of the
+area under the curve (AUC) during the 3 s stimulus train for the records
+in panel C. The AUC was normalized to that in HET/HET mice to quantify
+the protracted increase in evoked [DA]<sub>o</sub> vs time in HOM/HET
+dStr compared to the response in HET/HET mice (***<italic toggle="yes">p</italic> &lt; 0.001, unpaired <italic toggle="yes">t</italic>-test with Welch’s
+correction). All data are means ± SEM and comparisons for panel
+B were made using a two-way repeated-measures ANOVA with Dunnett’s
+tests within genotypes (oStim<sub>1</sub> vs oStim<sub>2/3/4</sub>).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr8" position="float" orientation="portrait" xlink:href="cn-2016-003009_0008.jpg"/></fig><p>The strategy of doubling the gene
+dose for ChR2 by using HOM/HET
+mice therefore apparently leads to appropriate expression levels of
+ChR2 in the vStr but excessively high expression levels and an aberrant
+release profile in the dStr. This regional pattern of ChR2 expression
+and oStim responses is consistent with the idea that Cre expression
+levels, which are driven by the DAT promoter, are not in excess, and
+are limiting ChR2 expression in this particular digenic system, especially
+in the vStr. This hypothesis seems reasonable given that endogenous
+DAT expression is known to be approximately 2-fold lower in vStr compared
+to dStr,<sup><xref ref-type="bibr" rid="ref19">19</xref>,<xref ref-type="bibr" rid="ref20">20</xref></sup> which corresponds with weaker oStim-evoked
+release in vStr vs dStr in the HET/HET mice. qPCR experiments examining
+the proportion of completed Cre-mediated recombination events over
+time would need to be conducted to confirm this.</p><p>The data reported
+here are consistent with another previously reported
+advantage of Ai32 knock-in crosses, which is that the Cre allele and
+Ai32 allele can be kept heterozygous (HET) yet oStim will still be
+efficacious in many cell-types<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> (DA neurons
+were not among those tested). The prospect of using knock-in mice
+with only one copy of the transgene integrated into a specific location
+of the genome is attractive for its simplicity, as well as for decreasing
+the likelihood of genetic side-effects. This is in contrast to a typical
+characteristic of conventional transgenic lines, in which a high copy
+number must be achieved to ensure the line is widely useful. For vStr,
+however, we also needed a higher copy number with our knock-in line
+and achieved this by breeding HOM/HET mice that exhibited stable same-site
+oStim-evoked increases in [DA]<sub>o</sub>. The Allen Institute has
+recently deposited an improved generation of various optogenetic knock-in
+mice (<italic toggle="yes">e.g.</italic>., the Ai90D line) with The Jackson Laboratory,
+which express from the TIGRE locus instead of the ROSA26 locus and
+have a tetracycline responsive (TRE) promoter.<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> These improvements result in apparently higher opsin expression
+levels than are expressed in the Ai32 mice used here. There is additionally
+the option to titer expression lower by administering the mice doxycycline,
+which could be useful for oStim in the dStr, for example.</p><p>It
+should be noted that ongoing improvements in transgenic mouse
+lines could yield a net advantage in using them over using knock-in
+mouse lines in the near future. For example, using a creative method
+to achieve multiple copies, Ting and Feng recently designed an improved
+DAT-containing bacterial artificial chromosome (BAC) that can be used
+to make transgenic mice with modified DA systems.<sup><xref ref-type="bibr" rid="ref32">32</xref></sup> This improved DAT-BAC could achieve specific targeting
+without the need for a foreign viral IRES sequence insertion into
+an endogenous UTR. This is important because IRES insertions into
+the 3′-UTR, such as the one present in DAT::Cre knock-in mice,
+have been shown to decrease bicistronic mRNA transcript stability
+(<italic toggle="yes">e.g.</italic>, decreased stability of the single mRNA strand
+that encodes both DAT and ChR2) through increased nonsense-mediated
+decay. The result is knock-down of the endogenous gene used to drive
+Cre expression<sup><xref ref-type="bibr" rid="ref33">33</xref></sup> (the DAT in our case),
+which may underlie the decreased DAT protein levels reported previously
+and decreased DAT function reported here for DAT::Cre mice.</p><p>Overall, the data reported here demonstrate that the Ai32;DAT::Cre
+line can yield reproducible, DA-specific optical stimulation throughout
+the striatum. A number of other laboratories have used virally transfected
+ChR2 successfully for oStim-evoked DA release. In those reports, DA
+release evoked by single pulses or short pulse trains (≤5 pulses)
+appear to be stable.<sup><xref ref-type="bibr" rid="ref9">9</xref>,<xref ref-type="bibr" rid="ref18">18</xref>,<xref ref-type="bibr" rid="ref21">21</xref>,<xref ref-type="bibr" rid="ref26">26</xref></sup> However, as far as we are aware the stability
+of longer pulse-trains has not been tested. Given that the rundown
+seen in the dStr in slices from HET/HET mice reflects the absence
+of ACh contributions to DA release stability (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>C), similar rundown might be expected after
+viral transfection, as well.</p><p>The genetic approaches used here
+are arguably less labor intensive
+than a viral-based approach. Furthermore, the expression level of
+ChR2 is sufficiently high to facilitate robust light-activated axonal
+DA release with moderate oStim parameters as an index of functional
+sensitivity. This opens the possibility of using these mice for studies
+of local microcircuitry in striatum. We recommend using such a mouse
+cross for studies that do not require projection-specific targeting
+of the transgene (<italic toggle="yes">e.g.</italic>, nigrostriatal), recognizing
+that a viral-based approach would allow better anatomical dissociation
+and potentially higher ChR2 expression. Based on the results reported
+here, we recommend using the HET/HET genotype of Ai32;DAT::Cre mice
+with multiple-site pulse-train recording for studies in the dStr,
+and the HOM/HET genotype for studies in the vStr and other regions
+where endogenous DAT expression levels are low.<sup><xref ref-type="bibr" rid="ref19">19</xref>,<xref ref-type="bibr" rid="ref20">20</xref></sup> These strategies successfully overcame potential limiting factors
+in the use of these mice, including DA release rundown with same-site
+pulse-train stimulation in the dStr, and low oStim evoked DA release
+in the vStr. Together with a better understanding of the consequences
+of the absence of concurrent ACh release, these approaches should
+facilitate more effective use of these viral-free mice to study the
+regulation and roles of oStim-evoked DA release.</p></sec><sec id="sec3"><title>Methods</title><sec id="sec3.1"><title>Animals</title><p>Male and female mutant mice were tested; no
+obvious gender differences were noted in the parameters examined,
+so data from both were pooled. Mice used in the course of these studies
+were were tested at 3−5 weeks, 8−17 weeks, or 18−42
+weeks of age; however, most data reported here were obtained using
+mice between 8 and 17 weeks. Mutant mice expressing the H134R variant
+of ChR2 selectively in DA neurons were generated by the following
+strategy: B6.SJL-Slc6a3<sup>tm1.1(cre)Bkmn/J</sup> (DAT::Cre) heterozygous
+mice were bred with B6;129S-Gt(ROSA)26Sor<sup>tm32(CAG-COP4*H134R/EYFP)Hze</sup> (Ai32) homozygous mice. Both knock-in mouse lines were purchased
+from The Jackson Laboratory (Bar Harbor, ME). The F<sub>1</sub> progeny
+of the genotype Ai32+/–;DAT::Cre+/– were self-crossed
+to generate the production line of breeders used to generate mutant
+mice for voltammetry. Control mice examined in DA uptake studies were
+DAT::Cre–/– littermates of DAT::Cre+/– mice,
+which have a C57Bl6/J background.</p><p>All mutant mice used for voltammetric
+recordings were heterozygous for a bicistronic (IRES-containing) allele
+encoding Cre recombinase under control of the DAT promoter, and most
+were additionally either heterozygous or homozygous carriers of the
+Cre-dependent LSL-ChR2(H134R)–EYFP fusion cassette from the
+Ai32 line. This leads to constitutive but restricted expression of
+a blue light-sensitive ion channel from the otherwise ubiquitously
+expressed ROSA26 locus. The terms for the mutant genotypes used are
+Ai32+/–;DAT::Cre+/– (HET/HET) and Ai32+/+;DAT::Cre+/–
+(HOM/HET) mice. The mice were genotyped by standard PCR procedures
+using a Veriti thermal cycler (model 9902 from Applied Biosystems;
+Waltham, MA) according to the protocols published by Jackson.</p></sec><sec id="sec3.2"><title>Fast-Scan
+Cyclic Voltammetry (FCV)</title><p>Evoked increases
+in [DA]<sub>o</sub> in striatal slices were monitored using FCV, as
+described previously.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> Briefly, mice were
+anesthetized with Euthasol (diluted with water to administer 120 mg/kg
+pentobarbital, ip) before decapitation and brain removal. Coronal
+slices (300 μm thick) were prepared on a Leica VT1200S vibroslicer
+in an ice-cold sucrose-based cutting solution containing the following
+(in mM): sucrose (225), NaHCO<sub>3</sub> (28), <sc>d</sc>-glucose
+(7), MgCl<sub>2</sub> (7), sodium pyruvate (3), KCl (2.5), NaH<sub>2</sub>PO<sub>4</sub> (1.25), ascorbic acid (1), CaCl<sub>2</sub> (0.5). The slices were then transferred to a chamber containing
+a HEPES-based solution for storage at room temperature until the experiment
+was started. The HEPES-based solution contained (in mM): NaCl (120),
+NaHCO<sub>3</sub> (20), <sc>d</sc>-glucose (10), HEPES acid (6.6),
+KCl (5), HEPES sodium (3.3), CaCl<sub>2</sub> (2), MgSO<sub>4</sub> (2). After at least 1 h, a slice was transferred to a recording
+chamber where it was superfused with artificial cerebrospinal fluid
+(aCSF) at 1.5 mL/min at 32 °C. aCSF contained the following (in
+mM): NaCl (124.2), NaHCO<sub>3</sub> (26), <sc>d</sc>-glucose (10),
+KCl (3.76), CaCl<sub>2</sub> (2.4), MgSO<sub>4</sub> (1.33), KH<sub>2</sub>PO<sub>4</sub> (1.23). All physiological solutions were equilibrated
+with 95% O<sub>2</sub>/5% CO<sub>2</sub>. Stimulation of DA release
+was initiated typically 30 min after transfer to the chamber. Recordings
+were made in slices for up to 8 h after cutting (maximum of 3 slices/day).
+All experiments using mice conformed to the Guide for Care and Use
+of Laboratory Animals, and the procedures were approved by the NYUMC
+Institutional Care and Use Committee.</p><p>Recordings were made using
+carbon-fiber microelectrodes (7 μm fiber diameter) with a triangular
+potential waveform of −0.7 V|+1.3 V|−0.7 V (v.s. Ag/AgCl)
+applied at 100 ms intervals.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> Release was
+evoked either by light applied via a 200 μm diameter optical
+fiber or by a bipolar stimulating electrode placed within 200 μm
+of the recording electrode. The light source was a 473 nm blue laser
+(Laserglow Technologies; Toronto, Ontario), and a power meter equipped
+with a photodiode sensor was used to determine the light intensity
+delivered (PM100USB from Thorlabs; Newton, NJ). Light pulse duration
+and timing were controlled by a Master-8 (A.M.P.I., Jerusalem, Israel).
+Optical (oStim) or electrical (eStim) pulse-train stimulation at 10
+Hz (30 pulses, 3 s train duration) was used for most experiments,
+although single-pulse oStim or eStim was used in some. For eStim,
+stimulus pulses were 300 μA in amplitude and 0.1 ms in duration,
+and for oStim, parameters were 400 μW in intensity with 0.25
+ms duration for pulse trains and 0.25 or 2 ms duration for single
+pulses.</p><p>Two basic experimental designs were tested. For same-site
+recording,
+the oStim probe or bipolar eStim electrode was positioned near the
+recording electrode, and [DA]<sub>o</sub> was evoked for four consecutive
+stimulations. For multiple-site recording, oStim- or eStim-evoked
+DA release was assessed at a population of unique sites in one striatal
+subregion per slice. For all experiments, evoked increases in [DA]<sub>o</sub> were quantified by postexperimental calibration of the carbon
+fiber microelectrode in the recording chamber in aCSF.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup></p></sec><sec id="sec3.3"><title>Evaluation of <italic toggle="yes">V</italic><sub>max</sub> in Control <italic toggle="yes">versus</italic> DAT::Cre+/– Mice for Evoked
+[DA]<sub>o</sub> in Striatal Slices</title><p>To minimize recording
+or experimenter
+bias, DA uptake experiments were conducted blinded to genotype. Single-pulse
+multiple-site eStim was used to evoke increases in [DA]<sub>o</sub> in slices from one male DAT::Cre+/– mouse and a control (DAT::Cre–/−)
+littermate on a given day. The order of testing was alternated between
+days to balance any time-of-day influence. Single-pulse evoked [DA]<sub>o</sub> was recorded in 5–7 sites in the dorsolateral dStr
+and 5–6 sites in the nucleus accumbens core of the vStr per
+slice; 2 slices per mouse were used with 4 mice per group. The use
+of single pulses for <italic toggle="yes">V</italic><sub>max</sub> analysis is
+essential to avoid contributions from autoreceptor regulation of evoked
+DA release.</p><p>To determine whether DAT-mediated DA uptake was
+compromised in DAT::Cre+/– mice, the initial portion of the
+falling phase (typically 4 sample points) of single-pulse evoked [DA]<sub>o</sub> curves were fitted to the Michaelis–Menten equation
+with a custom-coded MATLAB script, to extract <italic toggle="yes">V</italic><sub>max</sub> (maximal uptake rate constant) as described previously.<sup><xref ref-type="bibr" rid="ref22">22</xref></sup><italic toggle="yes">K</italic><sub>m</sub> (which is inversely
+related to the affinity of the DAT for DA) was fixed at 0.9 μM<sup><xref ref-type="bibr" rid="ref34">34</xref></sup> and assumed not to be altered in the DAT::Cre+/–
+knock-in line. Moreover, <italic toggle="yes">K</italic><sub>m</sub> is known to
+be similar across striatal subregions.<sup><xref ref-type="bibr" rid="ref35">35</xref></sup> The goodness of fit (<italic toggle="yes">R</italic><sup>2</sup>) for each release
+event was also determined; <italic toggle="yes">V</italic><sub>max</sub> values
+that were associated with a <italic toggle="yes">R</italic><sup>2</sup> &lt; 0.9
+were excluded from the data set.</p></sec><sec id="sec3.4"><title>Determination of ChR2–YFP
+Expression in HET/HET and HOM/HET
+Mice</title><p>Expression of YFP was visualized qualitatively in brain
+slices using an Olympus SZX16 stereomicroscope; YFP was excited with
+460−495 nm light and emission was collected with a GFP filter
+transmitting between 510 and 550 nm. Images were acquired at 3.5X
+magnification with a Canon Rebel T6i fitted to the microscope phototube.
+Expression levels of ChR2–YFP were determined by Nanobiotec
+(Whippany, NJ) using an automated capillary-based nanoproteomic immunoassay,<sup><xref ref-type="bibr" rid="ref36">36</xref></sup> Simple Western System (ProteinSimple). Four
+HET/HET mice from each age group and four HOM/HET mice were examined.
+After anesthetization and decapitation, as described above, the brain
+was removed, and tissue samples from dStr and vStr were dissected
+from each mouse on a glass plate over ice, then frozen immediately
+on dry ice in 1.5 mL microcentrifuge tubes. Samples were stored at
+−80 °C until processing. For analysis, tissue samples
+were sonicated in appropriate buffers with fluorescent molecular weight
+(MW) standards. After the samples were heated to 95 °C for 5
+min, 4 μL aliquots were loaded into individual capillaries.
+Samples were passed through stacking and separation matrices for 30
+min at 250 V. Proteins were immobilized on capillary walls using photoactivated
+capture chemistry, capillaries were incubated with a blocking reagent
+for 23 min, and target proteins were probed with primary antibodies
+(anti-YFP and anti-GAPDH antibodies, from Cell Signaling Technology,
+Inc., Beverly, MA), 1:200–400 diluted in blocking buffer and
+incubated for 200 min, and subsequently with horseradish peroxidase-conjugated
+anti-mouse secondary antibodies. A mixture of luminol and peroxide
+was added following manufacturer’s protocol. The resulting
+chemiluminescent signal was captured by a CCD camera, and the signal
+intensities were analyzed using Compass Software (ProteinSimple).</p></sec><sec id="sec3.5"><title>Chemicals</title><p>Mecamylamine hydrochloride and all chemicals
+for slice preparation, superfusion, and DA for microelectrode calibration
+were from Sigma (St. Louis, MO).</p></sec><sec id="sec3.6"><title>Data Analysis and Statistics</title><p>All statistical analyses
+were performed using GraphPad Prism 6.0, and most numerical analysis
+was performed using MS Excel. Unpaired Student’s <italic toggle="yes">t</italic> tests were used for two-group comparisons. Two-way repeated-measures
+ANOVA were performed for all line graphs (except <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>E, which was a one-way ANOVA)
+as well as for <xref rid="fig4" ref-type="fig">Figures <xref rid="fig4" ref-type="fig">4</xref></xref>C and <xref rid="fig7" ref-type="fig">7</xref>C. Two-way ANOVA was performed for <xref rid="fig4" ref-type="fig">Figures <xref rid="fig4" ref-type="fig">4</xref></xref>D, <xref rid="fig5" ref-type="fig">5</xref>B, and <xref rid="fig7" ref-type="fig">7</xref>F. One-way ANOVA was performed
+for <xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref>, <xref rid="fig2" ref-type="fig">2</xref>C, and <xref rid="fig8" ref-type="fig">8</xref>D. All ANOVA was
+followed by Tukey’s, Dunnett’s, Bonferroni’s,
+or Sidak’s post hoc tests as indicated.</p></sec></sec></body><back><notes notes-type="" id="notes-2"><title>Author Contributions</title><p>B.O. conducted
+optical and electrical pulse-train stimulation experiments, analyzed
+and graphed data, and drafted the manuscript. J.C.P. conducted the <italic toggle="yes">K</italic><sub>m</sub>/<italic toggle="yes">V</italic><sub>max</sub> experiments
+and other experiments involving single-pulse stimulation and contributed
+to optical and electrical pulse-train stimulation experiments, analyzed
+and graphed data, and contributed to writing the manuscript. M.E.R.
+contributed to project design, supervised data collection and interpretation
+of results, and contributed to manuscript preparation.</p></notes><notes notes-type="funding-statement" id="notes-1"><p>This work
+was
+supported by NIH/NIDA Grants R01 DA038616 (M.E.R.) and T32 <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="DA007254">DA007254</ext-link>
+(B.O.).</p></notes><notes notes-type="COI-statement" id="notes-3"><p>The authors
+declare no competing financial interest.</p></notes><ack><title>Acknowledgments</title><p>We thank
+Dr. Mitchell Chesler and his group for the use of
+equipment for mouse genotyping. We also thank Dr. Jennifer Arnold
+for her assistance with dissections for the SimpleWestern analysis.
+The MATLAB script for <italic toggle="yes">V</italic><sub>max</sub> analysis was
+designed and provided by Dr. Charles Nicholson.</p></ack><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Robinson</surname><given-names>D. L.</given-names></name>; <name name-style="western"><surname>Venton</surname><given-names>B. J.</given-names></name>; <name name-style="western"><surname>Heien</surname><given-names>M. L.</given-names></name>; <name name-style="western"><surname>Wightman</surname><given-names>R. M.</given-names></name> (<year>2003</year>) <article-title>Detecting subsecond
+dopamine release with fast-scan cyclic voltammetry in vivo</article-title>. <source>Clin. Chem.</source>
+<volume>49</volume>, <fpage>1763</fpage>–<lpage>1773</lpage>. <pub-id pub-id-type="doi">10.1373/49.10.1763</pub-id>.<pub-id pub-id-type="pmid">14500617</pub-id></mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Patel</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Rice</surname><given-names>M. E.</given-names></name> (<year>2013</year>) <article-title>Monitoring axonal and somatodendritic dopamine release
+using fast-scan cyclic voltammetry in brain slices</article-title>. <source>Methods Mol. Biol.</source>
+<volume>964</volume>, <fpage>243</fpage>–<lpage>273</lpage>. <pub-id pub-id-type="doi">10.1007/978-1-62703-251-3_15</pub-id>.<pub-id pub-id-type="pmid">23296788</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Matsuda</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Furuta</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Nakamura</surname><given-names>K. C.</given-names></name>; <name name-style="western"><surname>Hioki</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Fujiyama</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Arai</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Kaneko</surname><given-names>T.</given-names></name> (<year>2009</year>) <article-title>Single nigrostriatal
+dopaminergic
+neurons form widely spread and highly dense axonal arborizations in
+the neostriatum</article-title>. <source>J. Neurosci.</source>
+<volume>29</volume>, <fpage>444</fpage>–<lpage>453</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.4029-08.2009</pub-id>.<pub-id pub-id-type="pmid">19144844</pub-id><pub-id pub-id-type="pmcid">PMC6664950</pub-id></mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Rice</surname><given-names>M. E.</given-names></name>; <name name-style="western"><surname>Patel</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Cragg</surname><given-names>S. J.</given-names></name> (<year>2011</year>) <article-title>Dopamine
+release in the basal ganglia</article-title>. <source>Neuroscience</source>
+<volume>198</volume>, <fpage>112</fpage>–<lpage>137</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuroscience.2011.08.066</pub-id>.<pub-id pub-id-type="pmid">21939738</pub-id><pub-id pub-id-type="pmcid">PMC3357127</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Stuber</surname><given-names>G. D.</given-names></name>; <name name-style="western"><surname>Hnasko</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Britt</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Edwards</surname><given-names>R. H.</given-names></name>; <name name-style="western"><surname>Bonci</surname><given-names>A.</given-names></name> (<year>2010</year>) <article-title>Dopaminergic
+terminals in the nucleus accumbens but not the dorsal striatum corelease
+glutamate</article-title>. <source>J. Neurosci.</source>
+<volume>30</volume>, <fpage>8229</fpage>–<lpage>8233</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.1754-10.2010</pub-id>.<pub-id pub-id-type="pmid">20554874</pub-id><pub-id pub-id-type="pmcid">PMC2918390</pub-id></mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Tecuapetla</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Patel</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Xenias</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>English</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Tadros</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Shah</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Berlin</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Deisseroth</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Rice</surname><given-names>M. E.</given-names></name>; <name name-style="western"><surname>Tepper</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Koos</surname><given-names>T.</given-names></name> (<year>2010</year>) <article-title>Glutamatergic
+signaling
+by mesolimbic dopamine neurons in the nucleus accumbens</article-title>. <source>J. Neurosci.</source>
+<volume>30</volume>, <fpage>7105</fpage>–<lpage>7110</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.0265-10.2010</pub-id>.<pub-id pub-id-type="pmid">20484653</pub-id><pub-id pub-id-type="pmcid">PMC3842465</pub-id></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Melchior</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Ferris</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Stuber</surname><given-names>G. D.</given-names></name>; <name name-style="western"><surname>Riddle</surname><given-names>D. R.</given-names></name>; <name name-style="western"><surname>Jones</surname><given-names>S. R.</given-names></name> (<year>2015</year>) <article-title>Optogenetic
+versus electrical stimulation of dopamine terminals in the nucleus
+accumbens reveals local modulation of presynaptic release</article-title>. <source>J. Neurochem.</source>
+<volume>134</volume>, <fpage>833</fpage>–<lpage>844</lpage>. <pub-id pub-id-type="doi">10.1111/jnc.13177</pub-id>.<pub-id pub-id-type="pmid">26011081</pub-id><pub-id pub-id-type="pmcid">PMC4537642</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Tritsch</surname><given-names>N. X.</given-names></name>; <name name-style="western"><surname>Ding</surname><given-names>J. B.</given-names></name>; <name name-style="western"><surname>Sabatini</surname><given-names>B. L.</given-names></name> (<year>2012</year>) <article-title>Dopaminergic neurons inhibit striatal
+output through non-canonical release of GABA</article-title>. <source>Nature</source>
+<volume>490</volume>, <fpage>262</fpage>–<lpage>266</lpage>. <pub-id pub-id-type="doi">10.1038/nature11466</pub-id>.<pub-id pub-id-type="pmid">23034651</pub-id><pub-id pub-id-type="pmcid">PMC3944587</pub-id></mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Threlfell</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Lalic</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Platt</surname><given-names>N. J.</given-names></name>; <name name-style="western"><surname>Jennings</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Deisseroth</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Cragg</surname><given-names>S. J.</given-names></name> (<year>2012</year>) <article-title>Striatal dopamine
+release is triggered by synchronized
+activity in cholinergic interneurons</article-title>. <source>Neuron</source>
+<volume>75</volume>, <fpage>58</fpage>–<lpage>64</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2012.04.038</pub-id>.<pub-id pub-id-type="pmid">22794260</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Gompf</surname><given-names>H. S.</given-names></name>; <name name-style="western"><surname>Budygin</surname><given-names>E. A.</given-names></name>; <name name-style="western"><surname>Fuller</surname><given-names>P. M.</given-names></name>; <name name-style="western"><surname>Bass</surname><given-names>C. E.</given-names></name> (<year>2015</year>) <article-title>Targeted genetic
+manipulations of neuronal subtypes using promoter-specific combinatorial
+AAVs in wild-type animals</article-title>. <source>Front. Behav. Neurosci.</source>
+<volume>9</volume>, <fpage>152</fpage><pub-id pub-id-type="doi">10.3389/fnbeh.2015.00152</pub-id>.<pub-id pub-id-type="pmid">26190981</pub-id><pub-id pub-id-type="pmcid">PMC4488755</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Lammel</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Steinberg</surname><given-names>E. E.</given-names></name>; <name name-style="western"><surname>Foldy</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Wall</surname><given-names>N. R.</given-names></name>; <name name-style="western"><surname>Beier</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Luo</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Malenka</surname><given-names>R. C.</given-names></name> (<year>2015</year>) <article-title>Diversity of transgenic mouse models for selective
+targeting of midbrain dopamine neurons</article-title>. <source>Neuron</source>
+<volume>85</volume>, <fpage>429</fpage>–<lpage>438</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2014.12.036</pub-id>.<pub-id pub-id-type="pmid">25611513</pub-id><pub-id pub-id-type="pmcid">PMC5037114</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Witten</surname><given-names>I. B.</given-names></name>; <name name-style="western"><surname>Steinberg</surname><given-names>E. E.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>S. Y.</given-names></name>; <name name-style="western"><surname>Davidson</surname><given-names>T. J.</given-names></name>; <name name-style="western"><surname>Zalocusky</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Brodsky</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Yizhar</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Cho</surname><given-names>S. L.</given-names></name>; <name name-style="western"><surname>Gong</surname><given-names>S. C.</given-names></name>; <name name-style="western"><surname>Ramakrishnan</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Stuber</surname><given-names>G. D.</given-names></name>; <name name-style="western"><surname>Tye</surname><given-names>K. M.</given-names></name>; <name name-style="western"><surname>Janak</surname><given-names>P. H.</given-names></name>; <name name-style="western"><surname>Deisseroth</surname><given-names>K.</given-names></name> (<year>2011</year>) <article-title>Recombinase-driver rat lines: tools, techniques, and
+optogenetic application to dopamine-mediated reinforcement</article-title>. <source>Neuron</source>
+<volume>72</volume>, <fpage>721</fpage>–<lpage>733</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2011.10.028</pub-id>.<pub-id pub-id-type="pmid">22153370</pub-id><pub-id pub-id-type="pmcid">PMC3282061</pub-id></mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Jackman</surname><given-names>S. L.</given-names></name>; <name name-style="western"><surname>Beneduce</surname><given-names>B. M.</given-names></name>; <name name-style="western"><surname>Drew</surname><given-names>I. R.</given-names></name>; <name name-style="western"><surname>Regehr</surname><given-names>W. G.</given-names></name> (<year>2014</year>) <article-title>Achieving
+high-frequency
+optical control of synaptic transmission</article-title>. <source>J.
+Neurosci.</source>
+<volume>34</volume>, <fpage>7704</fpage>–<lpage>7714</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.4694-13.2014</pub-id>.<pub-id pub-id-type="pmid">24872574</pub-id><pub-id pub-id-type="pmcid">PMC4035530</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Madisen</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Mao</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Koch</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Zhuo</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Berenyi</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Fujisawa</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Hsu</surname><given-names>Y. W.</given-names></name>; <name name-style="western"><surname>Garcia</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Zanella</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kidney</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Mao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Hooks</surname><given-names>B. M.</given-names></name>; <name name-style="western"><surname>Boyden</surname><given-names>E. S.</given-names></name>; <name name-style="western"><surname>Buzsáki</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Ramirez</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Jones</surname><given-names>A. R.</given-names></name>; <name name-style="western"><surname>Svoboda</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Han</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Turner</surname><given-names>E. E.</given-names></name>; <name name-style="western"><surname>Zeng</surname><given-names>H.</given-names></name> (<year>2012</year>) <article-title>A toolbox
+of Cre-dependent optogenetic transgenic mice for light-induced activation
+and silencing</article-title>. <source>Nat. Neurosci.</source>
+<volume>15</volume>, <fpage>793</fpage>–<lpage>802</lpage>. <pub-id pub-id-type="doi">10.1038/nn.3078</pub-id>.<pub-id pub-id-type="pmid">22446880</pub-id><pub-id pub-id-type="pmcid">PMC3337962</pub-id></mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Bäckman</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Malik</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Shan</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Grinberg</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Hoffer</surname><given-names>B. J.</given-names></name>; <name name-style="western"><surname>Westphal</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Tomac</surname><given-names>A. C.</given-names></name> (<year>2006</year>) <article-title>Characterization
+of a mouse strain expressing Cre recombinase from the 3′ untranslated
+region of the dopamine transporter locus</article-title>. <source>Genesis</source>
+<volume>44</volume>, <fpage>383</fpage>–<lpage>390</lpage>. <pub-id pub-id-type="doi">10.1002/dvg.20228</pub-id>.<pub-id pub-id-type="pmid">16865686</pub-id></mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Avshalumov</surname><given-names>M. V.</given-names></name>; <name name-style="western"><surname>Rice</surname><given-names>M. E.</given-names></name> (<year>2003</year>) <article-title>Activation of ATP-sensitive
+K<sup>+</sup> (K<sub>ATP</sub>) channels by H<sub>2</sub>O<sub>2</sub> underlies glutamate-dependent
+inhibition of striatal dopamine release</article-title>. <source>Proc.
+Natl. Acad. Sci. U. S. A.</source>
+<volume>100</volume>, <fpage>11729</fpage>–<lpage>11734</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1834314100</pub-id>.<pub-id pub-id-type="pmid">13679582</pub-id><pub-id pub-id-type="pmcid">PMC208826</pub-id></mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Patel</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Witkovsky</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Coetzee</surname><given-names>W. A.</given-names></name>; <name name-style="western"><surname>Rice</surname><given-names>M. E.</given-names></name> (<year>2011</year>) <article-title>Subsecond regulation
+of striatal dopamine release by pre-synaptic K-ATP channels</article-title>. <source>J. Neurochem.</source>
+<volume>118</volume>, <fpage>721</fpage>–<lpage>736</lpage>. <pub-id pub-id-type="doi">10.1111/j.1471-4159.2011.07358.x</pub-id>.<pub-id pub-id-type="pmid">21689107</pub-id><pub-id pub-id-type="pmcid">PMC3369699</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Adrover</surname><given-names>M. F.</given-names></name>; <name name-style="western"><surname>Shin</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Alvarez</surname><given-names>V. A.</given-names></name> (<year>2014</year>) <article-title>Glutamate
+and dopamine transmission
+from midbrain dopamine neurons share similar release properties but
+are differentially affected by cocaine</article-title>. <source>J. Neurosci.</source>
+<volume>34</volume>, <fpage>3183</fpage>–<lpage>3192</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.4958-13.2014</pub-id>.<pub-id pub-id-type="pmid">24573277</pub-id><pub-id pub-id-type="pmcid">PMC3935083</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Gonzalez-Hernandez</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Barroso-Chinea</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>De La Cruz Muros</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Del Mar Perez-Delgado</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rodriguez</surname><given-names>M.</given-names></name> (<year>2004</year>) <article-title>Expression
+of dopamine and vesicular monoamine transporters
+and differential vulnerability of mesostriatal dopaminergic neurons</article-title>. <source>J. Comp. Neurol.</source>
+<volume>479</volume>, <fpage>198</fpage>–<lpage>215</lpage>. <pub-id pub-id-type="doi">10.1002/cne.20323</pub-id>.<pub-id pub-id-type="pmid">15452855</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Ciliax</surname><given-names>B. J.</given-names></name>; <name name-style="western"><surname>Heilman</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Demchyshyn</surname><given-names>L. L.</given-names></name>; <name name-style="western"><surname>Pristupa</surname><given-names>Z. B.</given-names></name>; <name name-style="western"><surname>Ince</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Hersch</surname><given-names>S. M.</given-names></name>; <name name-style="western"><surname>Niznik</surname><given-names>H. B.</given-names></name>; <name name-style="western"><surname>Levey</surname><given-names>A. I.</given-names></name> (<year>1995</year>) <article-title>The dopamine transporter:
+immunochemical characterization and localization in brain</article-title>. <source>J. Neurosci.</source>
+<volume>15</volume>, <fpage>1714</fpage>–<lpage>1723</lpage>.<pub-id pub-id-type="pmid">7534339</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.15-03-01714.1995</pub-id><pub-id pub-id-type="pmcid">PMC6578165</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Foster</surname><given-names>D. J.</given-names></name>; <name name-style="western"><surname>Wilson</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Remke</surname><given-names>D. H.</given-names></name>; <name name-style="western"><surname>Mahmood</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>Uddin</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Wess</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Patel</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Marnett</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>Niswender</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Jones</surname><given-names>C. K.</given-names></name>; <name name-style="western"><surname>Xiang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Lindsley</surname><given-names>C. W.</given-names></name>; <name name-style="western"><surname>Rook</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Conn</surname><given-names>P. J.</given-names></name> (<year>2016</year>) <article-title>Antipsychotic-like effects of M4 positive allosteric
+modulators are mediated by CB2 receptor-dependent inhibition of dopamine
+release</article-title>. <source>Neuron</source>
+<volume>91</volume>, <fpage>1244</fpage>–<lpage>1252</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2016.08.017</pub-id>.<pub-id pub-id-type="pmid">27618677</pub-id><pub-id pub-id-type="pmcid">PMC5033724</pub-id></mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Venton</surname><given-names>B. J.</given-names></name>; <name name-style="western"><surname>Seipel</surname><given-names>A. T.</given-names></name>; <name name-style="western"><surname>Phillips</surname><given-names>P. E.</given-names></name>; <name name-style="western"><surname>Wetsel</surname><given-names>W. C.</given-names></name>; <name name-style="western"><surname>Gitler</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Greengard</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Augustine</surname><given-names>G. J.</given-names></name>; <name name-style="western"><surname>Wightman</surname><given-names>R. M.</given-names></name> (<year>2006</year>) <article-title>Cocaine increases
+dopamine release by mobilization of a synapsin-dependent reserve pool</article-title>. <source>J. Neurosci.</source>
+<volume>26</volume>, <fpage>3206</fpage>–<lpage>3209</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.4901-04.2006</pub-id>.<pub-id pub-id-type="pmid">16554471</pub-id><pub-id pub-id-type="pmcid">PMC6674099</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Wallace</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>Hughes</surname><given-names>R. M.</given-names></name> (<year>2008</year>) <article-title>Computational analysis
+of stimulated dopaminergic synapses
+suggests release largely occurs from a single pool of vesicles</article-title>. <source>Synapse</source>
+<volume>62</volume>, <fpage>909</fpage>–<lpage>919</lpage>. <pub-id pub-id-type="doi">10.1002/syn.20572</pub-id>.<pub-id pub-id-type="pmid">18792991</pub-id></mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Li</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Patel</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Avshalumov</surname><given-names>M. V.</given-names></name>; <name name-style="western"><surname>Nicholson</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Buxbaum</surname><given-names>J. D.</given-names></name>; <name name-style="western"><surname>Elder</surname><given-names>G. A.</given-names></name>; <name name-style="western"><surname>Rice</surname><given-names>M. E.</given-names></name>; <name name-style="western"><surname>Yue</surname><given-names>Z.</given-names></name> (<year>2010</year>) <article-title>Enhanced striatal dopamine transmission and motor performance with
+LRRK2 overexpression in mice is eliminated by familial Parkinson’s
+disease mutation G2019S</article-title>. <source>J. Neurosci.</source>
+<volume>30</volume>, <fpage>1788</fpage>–<lpage>1797</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.5604-09.2010</pub-id>.<pub-id pub-id-type="pmid">20130188</pub-id><pub-id pub-id-type="pmcid">PMC2858426</pub-id></mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Stouffer</surname><given-names>M. A.</given-names></name>; <name name-style="western"><surname>Woods</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Patel</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>C. R.</given-names></name>; <name name-style="western"><surname>Witkovsky</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Bao</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Machold</surname><given-names>R. P.</given-names></name>; <name name-style="western"><surname>Jones</surname><given-names>K. T.</given-names></name>; <name name-style="western"><surname>de Vaca</surname><given-names>S. C.</given-names></name>; <name name-style="western"><surname>Reith</surname><given-names>M. E.</given-names></name>; <name name-style="western"><surname>Carr</surname><given-names>K. D.</given-names></name>; <name name-style="western"><surname>Rice</surname><given-names>M. E.</given-names></name> (<year>2015</year>) <article-title>Insulin enhances striatal dopamine
+release by activating cholinergic interneurons and thereby signals
+reward</article-title>. <source>Nat. Commun.</source>
+<volume>6</volume>, <fpage>8543</fpage><pub-id pub-id-type="doi">10.1038/ncomms9543</pub-id>.<pub-id pub-id-type="pmid">26503322</pub-id><pub-id pub-id-type="pmcid">PMC4624275</pub-id></mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>Cachope</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Mateo</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Mathur</surname><given-names>B. N.</given-names></name>; <name name-style="western"><surname>Irving</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>H. L.</given-names></name>; <name name-style="western"><surname>Morales</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Lovinger</surname><given-names>D. M.</given-names></name>; <name name-style="western"><surname>Cheer</surname><given-names>J. F.</given-names></name> (<year>2012</year>) <article-title>Selective activation
+of cholinergic interneurons enhances accumbal phasic dopamine release:
+setting the tone for reward processing</article-title>. <source>Cell
+Rep.</source>
+<volume>2</volume>, <fpage>33</fpage>–<lpage>41</lpage>. <pub-id pub-id-type="doi">10.1016/j.celrep.2012.05.011</pub-id>.<pub-id pub-id-type="pmid">22840394</pub-id><pub-id pub-id-type="pmcid">PMC3408582</pub-id></mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="journal" id="cit27"><name name-style="western"><surname>Patel</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Rossignol</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Rice</surname><given-names>M. E.</given-names></name>; <name name-style="western"><surname>Machold</surname><given-names>R. P.</given-names></name> (<year>2012</year>) <article-title>Opposing regulation
+of dopaminergic activity and exploratory motor behavior by forebrain
+and brainstem cholinergic circuits</article-title>. <source>Nat. Commun.</source>
+<volume>3</volume>, <fpage>1172</fpage><pub-id pub-id-type="doi">10.1038/ncomms2144</pub-id>.<pub-id pub-id-type="pmid">23132022</pub-id><pub-id pub-id-type="pmcid">PMC5336695</pub-id></mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Lu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Driscoll</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Ozden</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Nurmikko</surname><given-names>A. V.</given-names></name> (<year>2015</year>) <article-title>Modulating
+dopamine release by optogenetics in transgenic mice reveals terminal
+dopaminergic dynamics</article-title>. <source>Neurophotonics</source>
+<volume>2</volume>, <fpage>031207</fpage><pub-id pub-id-type="doi">10.1117/1.NPh.2.3.031207</pub-id>.<pub-id pub-id-type="pmid">26171413</pub-id><pub-id pub-id-type="pmcid">PMC4498003</pub-id></mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>Patel</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Trout</surname><given-names>S. J.</given-names></name>; <name name-style="western"><surname>Kruk</surname><given-names>Z. L.</given-names></name> (<year>1992</year>) <article-title>Regional
+differences in evoked dopamine
+efflux in brain slices of rat anterior and posterior caudate putamen</article-title>. <source>Naunyn-Schmiedeberg's Arch. Pharmacol.</source>
+<volume>346</volume>, <fpage>267</fpage>–<lpage>276</lpage>. <pub-id pub-id-type="doi">10.1007/BF00173539</pub-id>.<pub-id pub-id-type="pmid">1407013</pub-id></mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Brimblecombe</surname><given-names>K. R.</given-names></name>; <name name-style="western"><surname>Gracie</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Platt</surname><given-names>N. J.</given-names></name>; <name name-style="western"><surname>Cragg</surname><given-names>S. J.</given-names></name> (<year>2015</year>) <article-title>Gating of dopamine
+transmission by calcium and axonal N-, Q-, T- and L-type voltage-gated
+calcium channels differs between striatal domains</article-title>. <source>J. Physiol.</source>
+<volume>593</volume>, <fpage>929</fpage>–<lpage>946</lpage>. <pub-id pub-id-type="doi">10.1113/jphysiol.2014.285890</pub-id>.<pub-id pub-id-type="pmid">25533038</pub-id><pub-id pub-id-type="pmcid">PMC4398530</pub-id></mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Madisen</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Garner</surname><given-names>A. R.</given-names></name>; <name name-style="western"><surname>Shimaoka</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Chuong</surname><given-names>A. S.</given-names></name>; <name name-style="western"><surname>Klapoetke</surname><given-names>N. C.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>van der Bourg</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Niino</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Egolf</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Monetti</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Mills</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Tasic</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Nguyen</surname><given-names>T. N.</given-names></name>; <name name-style="western"><surname>Sunkin</surname><given-names>S. M.</given-names></name>; <name name-style="western"><surname>Benucci</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Nagy</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Miyawaki</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Helmchen</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Empson</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Knopfel</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Boyden</surname><given-names>E. S.</given-names></name>; <name name-style="western"><surname>Reid</surname><given-names>R. C.</given-names></name>; <name name-style="western"><surname>Carandini</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Zeng</surname><given-names>H.</given-names></name> (<year>2015</year>) <article-title>Transgenic mice for
+intersectional targeting of neural sensors and
+effectors with high specificity and performance</article-title>. <source>Neuron</source>
+<volume>85</volume>, <fpage>942</fpage>–<lpage>958</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2015.02.022</pub-id>.<pub-id pub-id-type="pmid">25741722</pub-id><pub-id pub-id-type="pmcid">PMC4365051</pub-id></mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Ting</surname><given-names>J. T.</given-names></name>; <name name-style="western"><surname>Feng</surname><given-names>G.</given-names></name> (<year>2014</year>) <article-title>Recombineering strategies for developing next generation BAC transgenic
+tools for optogenetics and beyond</article-title>. <source>Front. Behav.
+Neurosci.</source>
+<volume>8</volume>, <fpage>111</fpage><pub-id pub-id-type="doi">10.3389/fnbeh.2014.00111</pub-id>.<pub-id pub-id-type="pmid">24772073</pub-id><pub-id pub-id-type="pmcid">PMC3982106</pub-id></mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Shikama</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Ohno</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Matsuoka</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Shichishima</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Kimura</surname><given-names>J.</given-names></name> (<year>2010</year>) <article-title>Transcripts expressed
+using a bicistronic vector pIREShyg2
+are sensitized to nonsense-mediated mRNA decay</article-title>. <source>BMC Mol. Biol.</source>
+<volume>11</volume>, <fpage>42</fpage><pub-id pub-id-type="doi">10.1186/1471-2199-11-42</pub-id>.<pub-id pub-id-type="pmid">20513249</pub-id><pub-id pub-id-type="pmcid">PMC2896932</pub-id></mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Schmitz</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Schmauss</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gonon</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Sulzer</surname><given-names>D.</given-names></name> (<year>2001</year>) <article-title>Amphetamine
+distorts stimulation-dependent dopamine overflow: effects on D2 autoreceptors,
+transporters, and synaptic vesicle stores</article-title>. <source>J.
+Neurosci.</source>
+<volume>21</volume>, <fpage>5916</fpage>–<lpage>5924</lpage>.<pub-id pub-id-type="pmid">11487614</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.21-16-05916.2001</pub-id><pub-id pub-id-type="pmcid">PMC6763160</pub-id></mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Wu</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Reith</surname><given-names>M. E.</given-names></name>; <name name-style="western"><surname>Wightman</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Kawagoe</surname><given-names>K. T.</given-names></name>; <name name-style="western"><surname>Garris</surname><given-names>P. A.</given-names></name> (<year>2001</year>) <article-title>Determination
+of release and uptake parameters from electrically evoked dopamine
+dynamics measured by real-time voltammetry</article-title>. <source>J. Neurosci. Methods</source>
+<volume>112</volume>, <fpage>119</fpage>–<lpage>133</lpage>. <pub-id pub-id-type="doi">10.1016/S0165-0270(01)00459-9</pub-id>.<pub-id pub-id-type="pmid">11716947</pub-id></mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Chen</surname><given-names>J. Q.</given-names></name>; <name name-style="western"><surname>Wakefield</surname><given-names>L. M.</given-names></name>; <name name-style="western"><surname>Goldstein</surname><given-names>D. J.</given-names></name> (<year>2015</year>) <article-title>Capillary
+nano-immunoassays: advancing
+quantitative proteomics analysis, biomarker assessment, and molecular
+diagnostics</article-title>. <source>J. Transl. Med.</source>
+<volume>13</volume>, <fpage>182</fpage><pub-id pub-id-type="doi">10.1186/s12967-015-0537-6</pub-id>.<pub-id pub-id-type="pmid">26048678</pub-id><pub-id pub-id-type="pmcid">PMC4467619</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

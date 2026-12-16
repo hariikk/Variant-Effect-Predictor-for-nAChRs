@@ -1,0 +1,28 @@
+[
+ {
+  "row_id": 340,
+  "usable": "no",
+  "paper_effect": "unclear",
+  "db_supported": "unclear",
+  "why_unusable": "other",
+  "recommend": "drop",
+  "suggested_label": "",
+  "confidence": "low",
+  "numbers": "(a4)3(b2E47A)2 mean cluster 0.57 ms (no divalent) / 2.7 ms (with) vs WT 1.2 / 4.8 ms; fold potentiation 4.73 vs WT 4; n=2-3 patches",
+  "quote": "substituting Ala for beta2-Glu47 reveals detectable potentiation in recordings of single channel currents and quantitative analyses thereof",
+  "reason": "Paper tests calcium potentiation, and E47A keeps it. Baseline cluster length is about half of WT but only 2-3 patches and no baseline claim. No defensible direction."
+ },
+ {
+  "row_id": 341,
+  "usable": "yes",
+  "paper_effect": "NNE",
+  "db_supported": "no",
+  "why_unusable": "",
+  "recommend": "relabel",
+  "suggested_label": "NNE",
+  "confidence": "medium",
+  "numbers": "(a4)3(b2E49A)2 mean cluster 1.19 ms (no divalent) vs WT 1.2 ms; 5.0 ms (with divalent) vs WT 4.8 ms; fold 4.2 vs 4; reopening 1.0 vs 0.99",
+  "quote": "we substituted Ala for beta2-Glu49 common to both sites and recorded single channel currents elicited by ACh, without or with divalent cations, but observed clear potentiation",
+  "reason": "E49A cluster durations match WT with and without divalent cations and potentiation is intact; paper calls it not essential. Nothing supports LOF."
+ }
+]

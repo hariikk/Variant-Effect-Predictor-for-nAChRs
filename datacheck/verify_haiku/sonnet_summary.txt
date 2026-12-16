@@ -1,0 +1,20 @@
+rows: 68 | sonnet quotes verified: 100.0%
+class
+ERROR_both                          25
+cannot_determine                    22
+false_alarm (Sonnet supports db)    21
+
+by haiku status x sonnet class:
+class           ERROR_both  cannot_determine  false_alarm (Sonnet supports db)
+h_status                                                                      
+confirmed                0                 0                                13
+contradicted            25                 1                                 1
+unclear                  0                 0                                 2
+variant_absent           0                21                                 5
+
+sonnet confidence among ERROR rows:
+s_confidence
+medium    20
+high       4
+low        1
+-> C:\Users\harik\Downloads\Computational Chemistry\Variant-Effect-Predictor-for-nAChRs\datacheck\verify_haiku\sonnet_review.xlsx

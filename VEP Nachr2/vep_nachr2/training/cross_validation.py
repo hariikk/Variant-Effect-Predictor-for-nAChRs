@@ -44,6 +44,9 @@ def _inner_objective(
     groups: Optional[np.ndarray] = None,
     use_scaling: bool = True,
     n_classes: int = 3,
+    aug_inner: Optional[np.ndarray] = None,
+    fold_feat=None,
+    train_gidx: Optional[np.ndarray] = None,
 ) -> float:
     """
     Optuna objective: macro F1 on inner CV.
@@ -71,11 +74,27 @@ def _inner_objective(
     """
     scores = []
 
-    for fold_idx, (train_idx, val_idx) in enumerate(inner_cv.split(X_train, y_train, groups)):
+    if aug_inner is None:
+        _inner_splits = list(inner_cv.split(X_train, y_train, groups))
+    else:
+        # training-only augmentation rows: split the evaluation rows only,
+        # then add every augmentation row to each inner training fold.
+        _ev = np.where(~aug_inner)[0]
+        _ax = np.where(aug_inner)[0]
+        _g = groups[_ev] if groups is not None else None
+        _inner_splits = [(np.concatenate([_ev[a], _ax]), _ev[b])
+                         for a, b in inner_cv.split(X_train[_ev], y_train[_ev], _g)]
+
+    for fold_idx, (train_idx, val_idx) in enumerate(_inner_splits):
         X_tr = X_train[train_idx]
         X_val = X_train[val_idx]
         y_tr = y_train[train_idx]
         y_val = y_train[val_idx]
+        if fold_feat is not None:
+            # in-fold label-derived features: computed from this inner-train split only
+            _tg, _vg = train_gidx[train_idx], train_gidx[val_idx]
+            X_tr = np.hstack([X_tr, fold_feat(_tg, _tg, True)])
+            X_val = np.hstack([X_val, fold_feat(_tg, _vg, False)])
 
         # Build model with suggested hyperparameters
         model = suggest_and_build(trial, model_name, X_tr, y_tr, n_classes=n_classes)
@@ -123,6 +142,40 @@ def _inner_objective(
 # OUTER CV — NESTED CROSS-VALIDATION
 # =============================================================================
 
+
+_W_GRID = [0.6, 0.8, 1.0, 1.25, 1.5, 2.0, 2.5, 3.0]
+
+
+def _oof_proba(model_name, best_params, X_train, y_train, inner_cv, inner_groups, n_classes):
+    """Out-of-fold class probabilities on the training rows (inner split, tuned hyper-parameters)."""
+    P = np.zeros((len(y_train), n_classes))
+    for tr, va in inner_cv.split(X_train, y_train, inner_groups):
+        Xt, Xv = X_train[tr], X_train[va]
+        if get_model_config(model_name)["needs_scaling"]:
+            sc = RobustScaler(); Xt = sc.fit_transform(Xt); Xv = sc.transform(Xv)
+        m = build_model(model_name, best_params, n_classes=n_classes)
+        m = apply_strategy(m, model_name, Xt, y_train[tr])
+        if get_strategy(model_name) == "xgb_inverse":
+            m.fit(Xt, y_train[tr], sample_weight=compute_sample_weights(y_train[tr]))
+        else:
+            m.fit(Xt, y_train[tr])
+        P[va] = m.predict_proba(Xv)
+    return P
+
+
+def _best_class_weights(P, y, n_classes):
+    """Per-class multipliers (class 0 fixed to 1) maximising macro-F1 of argmax(P * w) on (P, y)."""
+    from itertools import product
+    from sklearn.metrics import f1_score
+    best, bw = -1.0, np.ones(n_classes)
+    for ws in product(_W_GRID, repeat=n_classes - 1):
+        w = np.array((1.0,) + ws)
+        f = f1_score(y, (P * w).argmax(1), average="macro")
+        if f > best:
+            best, bw = f, w
+    return bw
+
+
 def nested_cross_validation(
     X: np.ndarray,
     y: np.ndarray,
@@ -136,9 +189,28 @@ def nested_cross_validation(
     verbose: bool = True,
     n_classes: int = 3,
     label_names: Optional[dict] = None,
+    aug_mask: Optional[np.ndarray] = None,
+    fold_feat=None,
+    tune_weights: bool = False,
 ) -> dict:
     """
     Run nested cross-validation with Optuna HP tuning.
+
+    tune_weights : bool
+        If True, per-class decision multipliers (maximising macro-F1) are chosen on out-of-fold
+        probabilities of the TRAINING rows only (inner split, tuned hyper-parameters) and applied
+        to the test fold. Reported metrics are the weighted ones; the unweighted ones are kept in
+        result["final_raw"] / fold_result["metrics_raw"]. Default False = unchanged.
+
+    fold_feat : callable(train_gidx, query_gidx, query_is_train) -> ndarray, optional
+        In-fold label-derived features (e.g. neighbourhood target encoding). Called with the
+        training rows of the current (inner or outer) split only, so labels of validation/test
+        rows never enter the features. Default None = unchanged.
+
+    aug_mask : bool array, optional
+        True marks training-only augmentation rows (e.g. cys-loop homologs).
+        They are never in a test fold or an inner validation fold, but are
+        added to every outer and inner training set. Default None = unchanged.
 
     Parameters
     ----------
@@ -183,10 +255,20 @@ def nested_cross_validation(
         print(f"{'='*60}\n")
 
     all_results = []
+    all_results_raw = []
 
     for seed_idx, seed in enumerate(seeds):
         if verbose:
             print(f"--- Seed {seed} ({seed_idx + 1}/{len(seeds)}) ---")
+
+        # Evaluation subset (all rows unless training-only augmentation rows exist)
+        if aug_mask is not None:
+            eval_idx = np.where(~aug_mask)[0]
+            aug_idx = np.where(aug_mask)[0]
+            X_s, y_s, df_s = X[eval_idx], y[eval_idx], df.iloc[eval_idx]
+        else:
+            eval_idx = aug_idx = None
+            X_s, y_s, df_s = X, y, df
 
         # Build outer CV splitter
         if cv_mode == "holdout":
@@ -198,32 +280,40 @@ def nested_cross_validation(
             from sklearn.model_selection import train_test_split
             groups = None
             train_idx, test_idx = train_test_split(
-                np.arange(len(y)), test_size=0.2, stratify=y, random_state=seed
+                np.arange(len(y_s)), test_size=0.2, stratify=y_s, random_state=seed
             )
             split_pairs = [(train_idx, test_idx)]
         elif cv_mode == "subunit":
             from vep_nachr2.data.loader import make_subunit_group_key
-            groups = make_subunit_group_key(df)
+            groups = make_subunit_group_key(df_s)
             outer_cv = StratifiedGroupKFold(
                 n_splits=n_outer_folds, shuffle=True, random_state=seed
             )
-            split_pairs = list(outer_cv.split(X, y, groups))
+            split_pairs = list(outer_cv.split(X_s, y_s, groups))
         elif cv_mode == "paper":
             # Paper-grouped: rows sharing a PMID or an identical variant key
             # never straddle train/test (and the inner HP-tuning split is
             # grouped the same way). Gene identity stays a legal feature.
             from vep_nachr2.data.loader import make_paper_group_key
-            groups = make_paper_group_key(df)
+            groups = make_paper_group_key(df_s)
             outer_cv = StratifiedGroupKFold(
                 n_splits=n_outer_folds, shuffle=True, random_state=seed
             )
-            split_pairs = list(outer_cv.split(X, y, groups))
+            split_pairs = list(outer_cv.split(X_s, y_s, groups))
         else:
             groups = None
             outer_cv = StratifiedKFold(
                 n_splits=n_outer_folds, shuffle=True, random_state=seed
             )
-            split_pairs = list(outer_cv.split(X, y, groups))
+            split_pairs = list(outer_cv.split(X_s, y_s, groups))
+
+        groups_full = None
+        if aug_mask is not None:
+            if groups is not None:
+                groups_full = np.full(len(y), -1, dtype=np.int64)
+                groups_full[eval_idx] = np.unique(groups, return_inverse=True)[1]
+            split_pairs = [(np.concatenate([eval_idx[a], aug_idx]), eval_idx[b])
+                           for a, b in split_pairs]
 
         fold_results = []
 
@@ -242,7 +332,7 @@ def nested_cross_validation(
                 inner_cv = StratifiedGroupKFold(
                     n_splits=n_inner_folds, shuffle=True, random_state=seed + fold_idx
                 )
-                inner_groups = groups[train_idx]
+                inner_groups = (groups_full if groups_full is not None else groups)[train_idx]
             else:
                 inner_cv = StratifiedKFold(
                     n_splits=n_inner_folds, shuffle=True, random_state=seed + fold_idx
@@ -264,6 +354,8 @@ def nested_cross_validation(
                     groups=inner_groups,
                     use_scaling=get_model_config(model_name)["needs_scaling"],
                     n_classes=n_classes,
+                    aug_inner=(np.isin(train_idx, aug_idx) if aug_mask is not None else None),
+                    fold_feat=fold_feat, train_gidx=train_idx,
                 ),
                 n_trials=n_trials,
                 show_progress_bar=False,
@@ -271,6 +363,9 @@ def nested_cross_validation(
 
             best_params = study.best_params
             best_inner_f1 = study.best_value
+            if fold_feat is not None:
+                X_train = np.hstack([X_train, fold_feat(train_idx, train_idx, True)])
+                X_test = np.hstack([X_test, fold_feat(train_idx, test_idx, False)])
 
             if verbose:
                 print(f"    Best inner F1: {best_inner_f1:.4f}")
@@ -316,6 +411,17 @@ def nested_cross_validation(
                 y_test, y_pred, y_proba,
                 labels=list(range(n_classes)), label_names=label_names,
             )
+            metrics_raw = None
+            if tune_weights and y_proba is not None:
+                metrics_raw = metrics
+                P_oof = _oof_proba(model_name, best_params, X_train, y_train, inner_cv, inner_groups, n_classes)
+                w_cls = _best_class_weights(P_oof, y_train, n_classes)
+                y_pred = (y_proba * w_cls).argmax(1)
+                metrics = compute_metrics(
+                    y_test, y_pred, y_proba,
+                    labels=list(range(n_classes)), label_names=label_names,
+                )
+                metrics["class_weights"] = [float(v) for v in w_cls]
 
             fold_result = {
                 "seed": seed,
@@ -327,6 +433,8 @@ def nested_cross_validation(
                 "test_genes": sorted(df_test["subunit"].unique().tolist()),
                 "metrics": metrics,
             }
+            if metrics_raw is not None:
+                fold_result["metrics_raw"] = metrics_raw
             fold_results.append(fold_result)
 
             if verbose:
@@ -341,9 +449,14 @@ def nested_cross_validation(
             "folds": fold_results,
             "aggregate": seed_aggregate,
         })
+        if tune_weights:
+            raw_folds = [dict(f, metrics=f.get("metrics_raw", f["metrics"])) for f in fold_results]
+            ra = aggregate_metrics(raw_folds); ra["seed"] = seed
+            all_results_raw.append({"seed": seed, "folds": raw_folds, "aggregate": ra})
 
     # Final aggregate across seeds
     final = _aggregate_across_seeds(all_results)
+    final_raw = _aggregate_across_seeds(all_results_raw) if tune_weights else None
 
     if verbose:
         print(f"\n{'='*60}")
@@ -360,6 +473,8 @@ def nested_cross_validation(
         "seeds": seeds,
         "per_seed": all_results,
         "final": final,
+        "per_seed_raw": all_results_raw if tune_weights else None,
+        "final_raw": final_raw,
     }
 
 

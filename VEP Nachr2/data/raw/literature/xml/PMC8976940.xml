@@ -1,0 +1,542 @@
+<article xmlns:ns0="http://www.w3.org/1999/xlink" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Proceedings (IEEE Int Conf Bioinformatics Biomed)</journal-id><journal-id journal-id-type="iso-abbrev">Proceedings (IEEE Int Conf Bioinformatics Biomed)</journal-id><journal-id journal-id-type="pmc-domain-id">319</journal-id><journal-id journal-id-type="pmc-domain">nihpa</journal-id><journal-id journal-id-type="nlm-id">101525347</journal-id><journal-title-group><journal-title>Proceedings. IEEE International Conference on Bioinformatics and Biomedicine</journal-title></journal-title-group><issn pub-type="ppub">2156-1125</issn><issn pub-type="epub">2156-1133</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>NIHPA Author Manuscripts</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8976940</article-id><article-id pub-id-type="pmcid-ver">PMC8976940.1</article-id><article-id pub-id-type="pmcaid">8976940</article-id><article-id pub-id-type="pmcaiid">8976940</article-id><article-id pub-id-type="manuscript-id">NIHMS1784405</article-id><article-id pub-id-type="pmid">35378834</article-id><article-id pub-id-type="doi">10.1109/bibm52615.2021.9669850</article-id><article-id pub-id-type="manuscript-id-alternative">NIHMS1784405</article-id><article-id pub-id-type="manuscript-id-alternative">NIHPA1784405</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>DiffBond: A Method for Predicting Intermolecular Bond
+Formation</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Tam</surname><given-names initials="J">Justin</given-names></name><xref rid="A1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Palumbo</surname><given-names initials="T">Talulla</given-names></name><xref rid="A2" ref-type="aff">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Miwa</surname><given-names initials="JM">Julie M.</given-names></name><xref rid="A2" ref-type="aff">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Chen</surname><given-names initials="BY">Brian Y.</given-names></name><xref rid="A1" ref-type="aff">1</xref><xref rid="CR1" ref-type="corresp">†</xref></contrib></contrib-group><aff id="A1"><label>1</label>Dept. Computer Science and Engineering, Lehigh University,
+Bethlehem, PA 18015, USA</aff><aff id="A2"><label>2</label>Dept. Biological Sciences, Lehigh University, Bethlehem, PA
+18015, USA</aff><author-notes><corresp id="CR1"><label>†</label>Correspondence:
+<email>chen@cse.lehigh.edu</email></corresp></author-notes><pub-date pub-type="ppub"><month>12</month><year>2021</year></pub-date><volume>2021</volume><issue-id pub-id-type="pmc-issue-id">404527</issue-id><fpage>2574</fpage><lpage>2586</lpage><pub-history><event event-type="nihms-submitted"><date><day>03</day><month>03</month><year>2022</year></date></event><event event-type="pmc-release"><date><day>03</day><month>04</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>03</day><month>04</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-06-13 05:25:22.640"><day>13</day><month>06</month><year>2024</year></date></event></pub-history><permissions><license><license-p>This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns0:href="nihms-1784405.pdf" /><abstract id="ABS1"><p id="P1">Many tools that explore models of protein complexes are also able to
+analyze interactions between specific residues and atoms. A comprehensive
+exploration of these interactions can often uncover aspects of protein-protein
+recognition that are not obvious using other protein analysis techniques. This
+paper describes DiffBond, a novel method for searching for intermolecular
+interactions between protein complexes while differentiating between three
+different types of interaction: hydrogen bonds, ionic bonds, and salt bridges.
+DiffBond incorporates textbook definitions of these three interactions while
+contending with uncertainties that are inherent in computational models of
+interacting proteins. We used it to examine the barnase-barstar, Rap1a-raf, and
+Smad2-Smad4 complexes, as well as a subset of protein complexes formed between
+three-finger toxins and nAChRs. Based on electrostatic interactions established
+by previous experimental studies, DiffBond was able to identify ionic and
+hydrogen bonds with high precision and recall, and identify salt bridges with
+high precision. In combination with other electrostatic analysis methods,
+DiffBond can be a useful tool in helping predict influential amino acids in
+protein-protein interactions and characterizing the type of interaction.</p></abstract><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-manuscript</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="S1"><label>I.</label><title>Introduction</title><p id="P2">Deducing the role of chemical bonds is a crucial part of understanding how
+protein-protein complexes achieve selective binding. In structural biology, this
+effort occurs frequently after the structure of a protein-protein complex is
+determined. First, bonds are identified with the application of the appropriate
+chemical and geometric constraints. Next, hypotheses are developed about what role
+certain bonds play in stabilizing particular parts of the complex. Finally,
+mutational experiments that remove or alter specific bonds can begin to test these
+hypotheses by establishing the resulting change in binding affinity. Once the effect
+of those mutations are evaluated, new mutational experiments can be devised, until
+the role of bonding in the apparatus of recognition is explained.</p><p id="P3">Unfortunately, a high resolution structure of most protein complexes is
+unavailable, so the closest alternative is to develop hypotheses from computational
+models of the interacting proteins. This approach must contend with additional
+uncertainties: First, the presence of intermolecular bonds will be constrained by
+the limits of bond geometry, which have been carefully measured in the chemical
+literature [<xref rid="R1" ref-type="bibr">1</xref>]-[<xref rid="R3" ref-type="bibr">3</xref>]. Second, the parts of a bond that form in vivo might be separated
+distantly enough in the model that their potential for assembly might not be
+discovered. Finally, intermolecular bonds may exhibit trends in length and angle
+that are atypical of the general bonds surveyed in the literature. There are few
+tools that perform an in-depth search of intermolecular bonds while attributing a
+biochemical reason to the interaction. To perform such a search while contending
+with existing constraints, this paper aims to assess the predictability of
+intermolecular bonds based on standard descriptions in the chemical literature.</p><p id="P4">Our approach is to treat the textbook chemical measurements of salt bridges,
+ionic interactions, and hydrogen bonds as a predictor for the presence of
+intermolecular bonds, and verify these predictors against experimentally established
+findings. In the case of hydrogen bonds, standard bond angles and bond lengths are
+extremely well defined [<xref rid="R1" ref-type="bibr">1</xref>], but in the case of
+ionic bonds, it is far less so. Coulomb’s law defines attraction or repulsion
+between charged atoms at any distance, but the degree of attraction or repulsion is
+modulated by the presence and geometry of the dielectric between them. High
+dielectric aqueous environments attenuate the electric field, whereas low dielectric
+environments within a protein enhance it [<xref rid="R4" ref-type="bibr">4</xref>].
+Thus, the concept of ionic bond lengths must always be an approximation based on
+assumptions of a biological environment, as several groups have done [<xref rid="R2" ref-type="bibr">2</xref>], [<xref rid="R5" ref-type="bibr">5</xref>]. Salt
+bridges, being the co-occurrence of both a hydrogen bond and an ionic bond, must
+also exist in the presence of these assumptions [<xref rid="R5" ref-type="bibr">5</xref>], [<xref rid="R6" ref-type="bibr">6</xref>]. Following these
+conventional definitions of bond geometry, we created DiffBond, a basic classifier
+for predicting the presence of salt bridges, ionic bonds, and hydrogen bonds.</p><p id="P5">Many methods deduce influential amino acids from computational models and
+predict the effects of mutation. Some provide information about the stability of a
+mutation by analyzing heuristic energy changes, rigidity-based mutation analysis, or
+molecular dynamic simulations [<xref rid="R7" ref-type="bibr">7</xref>]-[<xref rid="R9" ref-type="bibr">9</xref>]. Other methods compute and predict
+interactions from the computational model and infer mutation stability based on
+these interactions, such as hydrogen bond location prediction [<xref rid="R1" ref-type="bibr">1</xref>]. Like hydrogen bond location prediction, this method
+predicts existence and location of interactions between complexes. However, DiffBond
+is the first to predict the formation and location of intermolecular salt bridges
+and ionic bonds, and analyze these results in conjunction with hydrogen bond
+predictions. This bottom-up approach not only provides enough specificity to
+classify each interaction, but also is flexible enough to merge with other methods
+to improve prediction of influential amino acids.</p><p id="P6">We evaluated the classifier on a small dataset of protein complexes with well
+documented chemical bonds, measuring how frequently the classifier agreed with the
+authors’ findings on each complex. While such a dataset cannot be
+representative of all intermolecular bonds within the space of protein complexes, it
+can determine whether intermolecular bonds infringe conventional norms.</p></sec><sec id="S2"><label>II.</label><title>Methods</title><p id="P7">DiffBond identifies a list of all bonds that have the geometric and
+electrostatic capacity to make intermolecular bonds and affect binding affinity
+between two proteins that form a protein complex. First, we identify pairs of
+residues that are able to form three types of intermolecular interactions: salt
+bridge, ionic bond, and hydrogen bond. Identified residue pairs must satisfy
+geometric and electrostatic criteria for forming any of these three interactions
+based on textbook and literature measurements. We then form lists of bond
+predictions for each type of interaction as output. Finally, the resulting lists can
+be interpreted to help identify significant residues or aid in experimental design
+of mutations. This paper explores our software which encompasses two methods for
+identifying protein mutations that affect binding affinity, and discusses prospects
+for applying them in conjunction to mutation testing.</p><sec id="S3"><label>A.</label><title>Scanning for Bond Formation</title><p id="P8">We outline a method to scan for intermolecular bonds between two proteins
+that form a protein complex, especially at the interface. We first generate a
+fully connected graph between all atoms from one protein to all atoms from the
+other protein; to identify specific and significant connections within the
+graph, we filter the connected graph using biochemical criteria like distance,
+residue charge, and contacting atoms.</p><p id="P9">A list of possible hydrogen bonds were compiled using HBPlus [<xref rid="R1" ref-type="bibr">1</xref>], which takes two hydrogen coordinates and
+looks at several criteria to decide if a hydrogen bond is possible and likely;
+criteria include minimum bond angles between atoms at 90°, maximum
+distance depending on the type of bond with 3.9Å for donor-acceptor pairs
+and 2.5Å for hydrogen-acceptor pairs, and minimum covalent separation of
+3 covalent bonds. In addition, we also searched for amino-aromatic hydrogen
+bonds. These criteria values have been used in previous hydrogen bond
+interaction studies [<xref rid="R1" ref-type="bibr">1</xref>], [<xref rid="R10" ref-type="bibr">10</xref>], [<xref rid="R11" ref-type="bibr">11</xref>].</p><p id="P10">A list of ionic bonds were compiled by searching within a distance
+constraint for oppositely charged amino acids, namely interactions between
+arginine, histidine, and lysine with aspartate or glutamate [<xref rid="R12" ref-type="bibr">12</xref>]. In this study, we define an ionic bond as
+residues whose charged atoms, namely a positive N (nitrogen) in basic residues
+or negative O (oxygen) in acidic residues, are less than a cutoff distance
+[<xref rid="R3" ref-type="bibr">3</xref>]. Our software allows variable
+distance as an input parameter, but for the purposes of this paper, we use 5
+angstroms. The 5Å cutoff is strict enough to yield only amino acids that
+are biochemically likely to form a bond, while the N-O atom pairs make sure the
+residue side chains are oriented towards each other. Ionic bonds, rarely, can
+form over long distances between 5-10Å in length [<xref rid="R3" ref-type="bibr">3</xref>] and so we also provide ionic bond predictions at
+7.5Å and 10Å in Supplemental Text S1.</p><p id="P11">We also compile a list of salt bridges in the same way that we compute
+ionic bonds. Barlow and Thornton define salt bridges as a pair of oppositely
+charged residues whose side chain N-O atoms are within a cutoff distance of
+4Å [<xref rid="R2" ref-type="bibr">2</xref>]. <xref rid="F1" ref-type="fig">Fig 1</xref> shows an example of oppositely charged side
+chains, glutamate and arginine of a Barnase-Barstar protein complex, within
+4Å distance of each other. A cutoff at 4Å is a well defined
+distance that only considers "good" salt bridge geometries [<xref rid="R13" ref-type="bibr">13</xref>]. This 4Å measurement of salt
+bridge length aligns well with the textbook definition where salt bridges are a
+co-occurrence of both a hydrogen bond and an ionic bond [<xref rid="R5" ref-type="bibr">5</xref>], [<xref rid="R6" ref-type="bibr">6</xref>]. At
+less than 4Å, oppositely charged atoms are likely to interact; this also
+creates an environmental condition where water molecules cannot fit between the
+interacting residues. This implies the formation of a hydrogen bond which agrees
+with textbook measurements [<xref rid="R5" ref-type="bibr">5</xref>], [<xref rid="R14" ref-type="bibr">14</xref>].</p><p id="P12">Our bond scanning method consists of searching for neighboring amino
+acids that satisfy specific electrostatic and distance criteria; this design
+allows us to not only search within dimers, but also scan among higher oligomers
+consisting of many subunits.</p></sec><sec id="S4"><label>B.</label><title>Computing Electrostatic Isopotential Surfaces</title><p id="P13">An electrostatic isopotential surrounding a protein, at some potential
+<italic toggle="yes">p</italic>, is a subset of the electrostatic isopotential field that
+has potential equal to <italic toggle="yes">p</italic>. The electrostatic isopotential is a
+surface that outlines an area within an electrostatic potential at some
+threshold electrostatic potential k (kT/e). This isopotential threshold creates
+a surface where one side of the surface has isopotentials less than k and the
+other side has isopotentials greater than k. When the surface does not have
+infinite dimensions, it can be said to describe a geometric solid with
+measurable volume.</p><p id="P14">To generate an electrostatic isopotential surface, we first solve the
+overall potential field of a protein using DelPhi, an application that takes a
+3-D coordinate molecule as input, computes solutions to the Poisson-Boltzmann
+equation for the input molecule, and outputs the potential field of the whole
+system [<xref rid="R15" ref-type="bibr">15</xref>], [<xref rid="R16" ref-type="bibr">16</xref>]. An algorithm called Marching Cubes then takes
+the potential field and some isopotential threshold k and generates an
+approximation of the isopotential surface representing the protein at k [<xref rid="R17" ref-type="bibr">17</xref>].</p><p id="P15">VASP-E is a tool that implements Marching Cubes and is able to
+manipulate, and calculate the volume of electrostatic isopotentials [<xref rid="R18" ref-type="bibr">18</xref>]. As implemented in VASP-E, marching
+cubes takes the potential field from DelPhi’s output and first aligns it
+to a lattice grid. We then approximate the isopotential by determining which
+grids the isopotential intersects within the lattice. We use the intersections
+to further improve the isopotential approximation [<xref rid="R17" ref-type="bibr">17</xref>]. This technique produces a high-resolution
+approximation of the electrostatic potential surface of a protein [<xref rid="R18" ref-type="bibr">18</xref>].</p><sec id="S5"><label>1)</label><title>Interface Field Comparison:</title><p id="P16">VASP-E extends the method for manipulating electrostatic surfaces to
+perform a comparison of interface fields; VASP-E allows us to manipulate
+isopotential surfaces using constructive solid geometry (CSG) [<xref rid="R19" ref-type="bibr">19</xref>]. Based on VASP-E implementation,
+CSG can calculate the union, intersection, and difference of volumetric
+objects [<xref rid="R18" ref-type="bibr">18</xref>]. In this method, we use
+a series of CSG operations to perform a comparison of the region of
+electrostatic interaction between two proteins, called the interface field.
+We first generate isopotential surfaces for two proteins that form a protein
+complex. For one protein, the isopotential surface is generated at +k kT/e.
+On the other protein, a surface is generated at −k. The intersection
+between the +k and −k surfaces is the interface region where the
+positively charged region of one protein overlaps with the negatively
+charged region of the other protein as seen in <xref rid="F2" ref-type="fig">Fig. 2</xref>. In other words, the intersection of +k and −k
+represent the degree to which the field of one protein complements the field
+of the other; the greater the volume of this intersection region, the more
+electrostatically complementary the proteins are.</p></sec><sec id="S6"><label>2)</label><title>Nullification:</title><p id="P17">DelPhi is able to solve the potential field of a molecule while
+ignoring the charge contribution by an amino acid in a process called
+nullification [<xref rid="R20" ref-type="bibr">20</xref>]. Nullification of
+amino acids will affect the overall electrostatic surface of a protein. For
+example, if a large positive charge is normally observed in a potential
+surface, a lack of this positive charge by nullification will result in
+volume decrease of the potential. Important to note, the nullification of an
+amino acid outside of the protein-protein interface region will usually
+result in no surface volume change since volume is only measured around the
+interface region.</p><p id="P18">In interface field comparison, nullification allows us to generate
+volume differences for each amino acid. We use the interface field
+comparison method to generate differences in volume between an un-nullified
+interface field and a nullified interface field. An example of the effect of
+nullification on volume of an electrostatic surface can be seen in <xref rid="F3" ref-type="fig">Fig. 3</xref>. Nullification at residue 59
+removed a large electrostatic region at the interface between barnase and
+barstar.</p></sec></sec><sec id="S7"><label>C.</label><title>Interpreting Data</title><p id="P19">We introduced DiffBond, a method that outputs lists of bonds for three
+interactions: salt bridges, ionic bonds, and hydrogen bonds. We also discuss a
+method for identifying residue mutations that are likely to change the
+electrostatic complementarity between proteins. Nullifying a residue and
+comparing the interface field outputs an intersection region representing the
+complementarity of two proteins. We discuss how we can interpret these outputs
+to identify residues that are significant to electrostatic interactions and can
+be strong candidates for mutation testing.</p><sec id="S8"><label>1)</label><title>Nullification Graphs:</title><p id="P20">Using a similar method design to VASP-E, we apply nullification to
+each amino acid in a complex and perform wildtype-mutant comparison on each
+to generate a volume difference for each amino acid nullification [<xref rid="R18" ref-type="bibr">18</xref>]. We define two conservative
+prediction thresholds to identify electrostatically influential amino acid
+interactions. We first find the two amino acids, i and j, that maximize or
+minimize volume difference. For maximum volume difference Ω at i, we
+assign an upper prediction threshold of <italic toggle="yes">P</italic> = Ω/2;
+likewise, for minimum volume difference <italic toggle="yes">ω</italic> at j, we
+assign a lower prediction threshold of <italic toggle="yes">p</italic> =
+<italic toggle="yes">ω</italic>/2. If the nullification of an amino acid x
+increases the volume difference above P, then x is predicted to reduce
+complimentarity of the complex and reduce affinity; a decrease in volume
+difference by amino acid y below p aligns with a prediction that y improves
+complementarity and therefore increases affinity. If more than 10% of amino
+acids exceed the prediction threshold P, it is likely the case that no amino
+acids contributed a significant decrease to electrostatic complementarity,
+or that the data contains a large amount of noise. In either case, we ignore
+the prediction threshold and predict that there are no amino acids that
+reduce complementarity. Similarly, if 10% of amino acids are less than p,
+then we predict that no amino acids increase electrostatic
+complementarity.</p></sec><sec id="S9"><label>2)</label><title>Nullification and DiffBond Mutation Prediction:</title><p id="P21">Electrostatic complementarity predictions in nullification graphs
+can be analyzed in conjunction with bond formation data by cross-referencing
+influential amino acids with bonds formed. Based on nullification, we can
+predict whether mutating an amino acid will increase or decrease
+electrostatic complementarity. Similarly, knowing what intermolecular bonds
+can be formed by an amino acid can help predict changes in complementarity
+when mutated. For example, mutating one end of an ionic bond to an uncharged
+or like-charged residue would cause the pair to lose the attraction.
+Although predictions from nullification and intermolecular bond prediction
+have not yet been shown to be related, both methods predict behaviors in
+electrostatic complementarity. Predictions from two separate sources can
+help point to significant mutation candidates.</p></sec></sec><sec id="S10"><label>D.</label><title>Data Set Construction</title><p id="P22">DiffBond was designed to identify electrostatic influences and bonds
+and, with VASP-E, form predictions of mutations that would either increase or
+decrease affinity for protein-protein interaction. Because of this design, we
+validate DiffBond using several families of protein for which specific bond
+formations that are highly involved in protein electrostatics are well
+documented. The three-finger toxin family (pdb: 1yi5, 4hqp, 2qc1, 1kc4),
+barnase-barstar complex (pdb: 1brs), rap1A-RAF complex (pdb: 1c1y), and
+smad2-smad4 complex (pdb: 1u7v) were selected for validating DiffBond because
+they have all been extensively studied for specific electrostatically
+influential amino acids and bonds that affect binding affinity to their
+corresponding binding partners.</p><sec id="S11"><label>1)</label><title>Barnase-Barstar:</title><p id="P23">Barnase is an extracellular RNase of Bacillus amyloliquefaciens that
+is often co-expressed with its inhibitor barstar; without the concurrent
+expression of barnase in complex with barstar, barnase can be lethal to the
+cell [<xref rid="R21" ref-type="bibr">21</xref>]. Barstar inhibits barnase
+by forming a tight complex with many intermolecular steric and electrostatic
+interactions at binding site residues [<xref rid="R22" ref-type="bibr">22</xref>]-[<xref rid="R24" ref-type="bibr">24</xref>]. As a result,
+mutating residues involved in these intermolecular interactions often
+results in enhanced or diminished electrostatic complementarity between
+barnase and barstar.</p></sec><sec id="S12"><label>2)</label><title>Rap1a-Raf:</title><p id="P24">Ras is a family of GTPase that transmits signals via protein-protein
+interaction to regulate many biological systems, like cell cycle
+progression, cell division, apoptosis, lipid metabolism, DNA synthesis, and
+cytoskeletal organization [<xref rid="R25" ref-type="bibr">25</xref>]. While
+little is known about ras structure in complex with its effector ligands,
+rap1a has a similar structure to ras; it has an almost identical binding
+interface, and binds competitively to ras effectors like raf, an oncogene
+involved in ERK 1/2 signaling [<xref rid="R26" ref-type="bibr">26</xref>],
+[<xref rid="R27" ref-type="bibr">27</xref>]. Like ras, the binding
+interface of rap1a-raf consists of a few crucial intermolecular bond
+interactions whose mutations alter binding affinity [<xref rid="R26" ref-type="bibr">26</xref>], [<xref rid="R28" ref-type="bibr">28</xref>],
+[<xref rid="R29" ref-type="bibr">29</xref>].</p></sec><sec id="S13"><label>3)</label><title>Smad2-Smad4:</title><p id="P25">Smads is a family of structurally similar proteins that act as main
+signal transducers for TGF-B receptors, a super family of proteins that help
+regulate cell development and growth [<xref rid="R30" ref-type="bibr">30</xref>], [<xref rid="R31" ref-type="bibr">31</xref>]. R-Smad
+proteins, like Smad2, direct the TGF-B signaling while Smad4 help mediate
+the formation of the heterometic complex between R-Smads and Smad4 [<xref rid="R30" ref-type="bibr">30</xref>]. This dataset uses the trimer
+consisting of one Smad4 and two Smad2 subunits whose binding interface are
+well studied for electrostatic interactions and mutation effect [<xref rid="R32" ref-type="bibr">32</xref>].</p></sec><sec id="S14"><label>4)</label><title>Three-finger Toxin Family:</title><p id="P26">Three-finger toxins are a protein superfamily consisting of many
+small and structurally similar toxin proteins from elapid snake venom [<xref rid="R33" ref-type="bibr">33</xref>], [<xref rid="R34" ref-type="bibr">34</xref>]. Their distinct structure consist of three beta strand loops
+emanating from a cysteine rich core, which facilitates interaction with many
+receptor or channel proteins; neurotoxin members of the family, such as
+<italic toggle="yes">α</italic>-bungarotoxin [<xref rid="R35" ref-type="bibr">35</xref>]-[<xref rid="R37" ref-type="bibr">37</xref>] and
+<italic toggle="yes">α</italic>-cobratoxin [<xref rid="R38" ref-type="bibr">38</xref>] interact with neuronal and muscle nicotinic acetylcholine
+receptors (nAChRs) while other members can interact with muscarinic
+acetylcholine receptors (mAChRs) or different neuronal nAChR subtypes [<xref rid="R34" ref-type="bibr">34</xref>]. The interaction between many
+members of this toxin family and nAChRs are well studied with known
+interactions across the interface.</p><p id="P27">The protein complexes formed by barnase-barstar, rap1a-raf, and
+smad2-smad4 are commonly used protein complexes for studying electrostatic
+interaction. They are comprehensively tested and reviewed in literature on
+both sides of the interface, and provide clear descriptions of bond
+formation between residues and altered binding affinity due to mutation.
+Although some three-finger toxin members are not as well studied as the
+three protein complexes mentioned prior,
+<italic toggle="yes">α</italic>-bungarotoxin and
+<italic toggle="yes">α</italic>-cobratoxin are both studied extensively in
+mutation testing.</p></sec></sec></sec><sec id="S15"><label>III.</label><title>Results</title><p id="P28">DiffBond is the first method for identifying ionic bonds and salt bridges,
+and it uses HBPlus, one of the only methods for identifying hydrogen bonds.
+Consequently, DiffBond cannot be compared to HBPlus and there are no other existing
+methods it can be compared against for identifying salt bridges and ionic bonds.
+Instead, we compare predictions from DiffBond to experimental data.</p><sec id="S16"><label>A.</label><title>Bond Prediction Validation</title><p id="P29">We validate the DiffBond bond prediction method by comparing bond
+predictions with known interactions published in experimental findings.
+Intermolecular bond formations were gathered from published journal papers
+rather than from a database because we not only want to confirm the existence of
+a bond formed between a pair of amino acids, but we also want to attribute a
+reason for bond formation that came from experts in biology through mutation
+testing or in-depth crystallographic analysis. By collecting the predictions as
+a set of ionic bonds, hydrogen bonds, and salt bridges, we can measure the
+prediction performance of predicted bonds on each type of bond separately.</p><p id="P30">We start by counting true positives (TPs), false positives (FPs), true
+negatives (TNs), and false negatives (FNs). A bond prediction is defined as a TP
+if our findings predict that a bond forms between an amino acid pair and the
+literature agrees for the same specific amino acid pair. Similarly, hydrogen
+bonds are TPs only if experimental findings conclude a hydrogen bond exists
+between the pair. Finally, salt bridges are TPs only if studies either state the
+bond contains both a hydrogen bond and electrostatic interaction or explicitly
+states a salt bridge exists. FPs are bond predictions that were found but are
+not considered to form the predicted bond by experimental findings. TNs are bond
+predictions that we predicted would not occur and that experimental findings
+agree would not occur. FNs are bonds that DiffBond did not predict would occur,
+but experimental findings found those bonds to form.</p><p id="P31">We cannot fully count TNs because no studies specifically discuss and
+analyze the electrostatic influence of every amino acid in a protein. However,
+we can evaluate the prediction accuracy of DiffBond without TNs; we compute
+precision and recall to verify accuracy. Precision is the fraction of correctly
+predicted bonds among all bonds verified in experimental findings, and recall
+(sensitivity) is the fraction of correctly predicted bonds among all true
+interactions.</p><p id="P32">When searching literature for intermolecular interactions, if a bond was
+generated by our bond list but was not mentioned in literature, we considered
+this prediction to be a FP. This strict criteria verifies that the precision we
+report is a lower limit, with the possibility that any unmentioned bond
+predictions may be validated in the future.</p><p id="P33">The precision and recall for individual protein complexes and the
+cumulative accuracy statistics are reported in <xref rid="T1" ref-type="table">Table I</xref>. Although the total number of ionic predictions were low at
+16, ionic bond prediction exhibited high precision and recall at 87.5% and 82.4%
+respectively. Hydrogen bond predictions showed both strong precision and recall
+at 87.5% and 74.5% over a large set of predictions at n=40 . Salt bridge
+prediction had a high precision but a low recall at 85.7% and 50% respectively,
+over a small sample size of n=7.</p><p id="P34">Of the 3 false negatives from ionic bond prediction, all 3 pairs were
+correctly predicted by expanding distance threshold to 7.5Å instead of
+5Å. Similarly, of the 6 false negatives for salt bridge prediction, 3 of
+the 6 were correctly predicted by a distance threshold of 5Å instead of
+our chosen threshold of 4Å. Although hydrogen bond prediction had 12
+false negatives, HBPlus uses many more constraints, including an additional
+minimum distance cutoff that may create false negatives. However, we did not
+measure a larger threshold range for hydrogen bonds to determine whether
+distance played a large role in lowering recall.</p></sec><sec id="S17"><label>B.</label><title>Nullification Graph Predictions</title><p id="P35">Using VASP-E, we performed a nullification over each amino acid of
+protein complexes and calculated the volume difference between wildtype and
+nullified surfaces. The volume difference for each nullification in the
+barnase-barstar complex can be seen in <xref rid="F4" ref-type="fig">Fig.
+4</xref>, represented by the colored lines. We present all predictions from
+nullification in <xref rid="SD1" ref-type="supplementary-material">Supplemental
+Table S2</xref> alongside predictions from the bond list.</p></sec></sec><sec id="S18"><label>IV.</label><title>Discussion</title><p id="P36">We have presented DiffBond, a method for identifying significant bonds in
+protein-protein interactions and predicting influential amino acids for mutation
+testing. There are few tools that perform an in-depth search of intermolecular bonds
+while attributing a biochemical reason to the interaction. To our knowledge, none
+have paired this search with a volumetric electrostatic analysis to further inform
+possible mutation testing. In experimental settings, the design of mutational
+studies can be difficult because there are many amino acids to consider, and picking
+a misguided mutation candidate can be time consuming, expensive and unproductive.
+DiffBond was designed to guide mutation testing by gathering additional structural
+and electrostatic information that may not be apparent to support experimental
+designs.</p><p id="P37">Scanning for salt bridges, ionic bonds, and hydrogen bonds is a novel
+approach introduced in this paper and has demonstrated promising capability in
+identifying intermolecular bonds in protein complexes with high precision and
+recall. Bond prediction was able to predict 14 ionic bonds and their paired partners
+out of 17 bonds known in literature. Similarly, salt bridge prediction maintained a
+high precision. Recall for salt bridge prediction was slightly lower which was
+expected due to the very strict distance cutoff when defining a salt bridge.
+Hydrogen bond prediction also demonstrated high precision and recall. When using
+textbook defined measurements for each type of interaction, we found that these
+definitions are strong predictors for each bond type.</p><p id="P38">One criteria in collecting data that reduced precision was that any bond
+predictions that had no mention in literature were considered false positives. This
+supports that our precision statistic is a lower limit and that future studies may
+verify bonds that we considered false predictions. To our knowledge, no experimental
+results have established that predictions we considered false positive do not occur,
+and so we present it as an open prediction.</p><p id="P39">Furthermore, we expect DiffBond parameters like distance threshold or bond
+list interpretation to vary on a case-by-case basis. The assumption for a 4Å
+distance threshold for salt bridges, or a 5Å distance threshold for ionic
+bonds may not always hold true; low resolution structures can introduce a margin of
+error for amino acid spatial placement. Even with high resolution structures, we
+cannot always account for side chain flexibility especially when residues are not
+sequestered. Some studies may be interested in gathering more data at the cost of
+precision. For example, a study may be interested in finding more salt bridges, but
+the conventional salt bridge definition yields few residues due to its strict
+distance criteria for a good salt bridge geometry. Expanding the distance threshold
+means fewer true salt bridges are missed, but more false positives are identified.
+Incorporation of dynamic information might also be helpful in improving predictions
+of bond locations generally, and will be considered in future work.</p><p id="P40">Similar to scanning for intermolecular bonds, VASP-E and the use of
+nullification presents another method for identifying mutation candidates and
+mutation prediction. In conjunction, nullification and intermolecular bonds offer
+two perspectives on electrostatic interactions that can compliment each other
+without necessarily being related. If both methods point to a residue for mutation
+prediction, we can consider two hypotheses: First, mutating this residue may affect
+binding affinity when mutated, either increasing electrostatic complementarity if
+the peak points upward or decreasing electrostatic complementarity if the peak
+points downward. Second, mutating this residue to one that no longer forms the
+predicted bond may break the bond. For example, mutating from a charged acidic
+residue like lysine to an uncharged residue like glycine likely means any predicted
+ionic interactions before are no longer possible.</p><p id="P41">Outside of selecting for high quality mutation candidates, the additional
+information provided by these methods offers high value to researchers in
+experimental design. Pointing out possible interactions and predicting electrostatic
+complementarity can inform how researchers design a mutation; for example, they can
+test each of the hypotheses above with mutations to different residues.</p><p id="P42">DiffBond has the potential to be extended to different applications.
+Although we have not assumed any correlation between mutation predictions from
+nullification and from intermolecular bond list, we can assimilate other predictor
+techniques to begin an artificial reasoning process. Nullification as a first step
+implies change in electrostatic complementarity by mutation, but does not provide a
+biochemical reason. The intermolecular bond fist interprets three possible
+interactions when explaining nullification peaks. Adding more prediction techniques
+for different interactions can form a decision tree of reasoning for mutation
+prediction.</p></sec><sec sec-type="supplementary-material" id="SM1"><title>Supplementary Material</title><supplementary-material id="SD1" position="float" content-type="local-data" orientation="portrait"><label>Supplemental Materials</label><media ns0:href="NIHMS1784405-supplement-Supplemental_Materials.pdf" id="d64e450" position="anchor" orientation="portrait" /></supplementary-material></sec></body><back><ack id="S19"><title>Acknowledgements</title><p id="P43">This work was funded in part by NIH Grant R01GM123131 to Brian Y. Chen,
+Julie M. Miwa, and Talulla Palumbo. This work was also funded in part by NIH Grant
+DA043567 to Julie M. Miwa.</p></ack><ref-list><title>References</title><ref id="R1"><label>[1]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>McDonald</surname><given-names>IK</given-names></name> and <name name-style="western"><surname>Thornton</surname><given-names>JM</given-names></name>, “<article-title>Satisfying hydrogen bonding potential in
+proteins</article-title>,” <source>Journal of molecular biology</source>, vol. <volume>238</volume>, no. <issue>5</issue>, pp.
+<fpage>777</fpage>–<lpage>793</lpage>,
+<year>1994</year>.<pub-id pub-id-type="pmid">8182748</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/jmbi.1994.1334</pub-id></mixed-citation></ref><ref id="R2"><label>[2]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Barlow</surname><given-names>DJ</given-names></name> and <name name-style="western"><surname>Thornton</surname><given-names>J</given-names></name>, “<article-title>Ion-pairs in proteins</article-title>,”
+<source>Journal of molecular biology</source>, vol. <volume>168</volume>,
+no. <issue>4</issue>, pp. <fpage>867</fpage>–<lpage>885</lpage>,
+<year>1983</year>.<pub-id pub-id-type="pmid">6887253</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0022-2836(83)80079-5</pub-id></mixed-citation></ref><ref id="R3"><label>[3]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Zhou</surname><given-names>H-X</given-names></name> and <name name-style="western"><surname>Pang</surname><given-names>X</given-names></name>, “<article-title>Electrostatic interactions in protein structure,
+folding, binding, and condensation</article-title>,” <source>Chemical reviews</source>, vol. <volume>118</volume>, no. <issue>4</issue>, pp.
+<fpage>1691</fpage>–<lpage>1741</lpage>,
+<year>2018</year>.<pub-id pub-id-type="pmid">29319301</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.chemrev.7b00305</pub-id><pub-id pub-id-type="pmcid">PMC5831536</pub-id></mixed-citation></ref><ref id="R4"><label>[4]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Klapper</surname><given-names>I</given-names></name>, <name name-style="western"><surname>Hagstrom</surname><given-names>R</given-names></name>, <name name-style="western"><surname>Fine</surname><given-names>R</given-names></name>, <name name-style="western"><surname>Sharp</surname><given-names>K</given-names></name>, and <name name-style="western"><surname>Honig</surname><given-names>B</given-names></name>, “<article-title>Focusing of electric fields in the active site
+of cu-zn superoxide dismutase: Effects of ionic strength and amino-acid
+modification</article-title>,” <source>Proteins: Structure, Function, and Bioinformatics</source>, vol. <volume>1</volume>, no. <issue>1</issue>,
+pp. <fpage>47</fpage>–<lpage>59</lpage>,
+<year>1986</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/prot.340010109</pub-id><pub-id pub-id-type="pmid">3449851</pub-id></mixed-citation></ref><ref id="R5"><label>[5]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Donald</surname><given-names>JE</given-names></name>, <name name-style="western"><surname>Kulp</surname><given-names>DW</given-names></name>, and <name name-style="western"><surname>DeGrado</surname><given-names>WF</given-names></name>, “<article-title>Salt bridges: geometrically specific, designable
+interactions</article-title>,” <source>Proteins: Structure, Function, and Bioinformatics</source>, vol. <volume>79</volume>, no. <issue>3</issue>,
+pp. <fpage>898</fpage>–<lpage>915</lpage>,
+<year>2011</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/prot.22927</pub-id><pub-id pub-id-type="pmcid">PMC3069487</pub-id><pub-id pub-id-type="pmid">21287621</pub-id></mixed-citation></ref><ref id="R6"><label>[6]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Pylaeva</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Brehm</surname><given-names>M</given-names></name>, and <name name-style="western"><surname>Sebastiani</surname><given-names>D</given-names></name>, “<article-title>Salt bridge in aqueous solution: Strong
+structural motifs but weak enthalpic effect</article-title>,”
+<source>Scientific reports</source>, vol. <volume>8</volume>, no.
+<issue>1</issue>, pp. <fpage>1</fpage>–<lpage>7</lpage>,
+<year>2018</year>.<pub-id pub-id-type="pmid">30206276</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-018-31935-z</pub-id><pub-id pub-id-type="pmcid">PMC6133928</pub-id></mixed-citation></ref><ref id="R7"><label>[7]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Dehghanpoor</surname><given-names>R</given-names></name>, <name name-style="western"><surname>Ricks</surname><given-names>E</given-names></name>, <name name-style="western"><surname>Hursh</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Gunderson</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Farhoodi</surname><given-names>R</given-names></name>, <name name-style="western"><surname>Haspel</surname><given-names>N</given-names></name>, <name name-style="western"><surname>Hutchinson</surname><given-names>B</given-names></name>, and <name name-style="western"><surname>Jagodzinski</surname><given-names>F</given-names></name>, “<article-title>Predicting the effect of single and multiple
+mutations on protein structural stability</article-title>,”
+<source>Molecules</source>, vol. <volume>23</volume>, no. <issue>2</issue>,
+p. <fpage>251</fpage>, <year>2018</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/molecules23020251</pub-id><pub-id pub-id-type="pmcid">PMC6017198</pub-id><pub-id pub-id-type="pmid">29382060</pub-id></mixed-citation></ref><ref id="R8"><label>[8]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Lee</surname><given-names>C</given-names></name> and <name name-style="western"><surname>Levitt</surname><given-names>M</given-names></name>, “<article-title>Accurate prediction of the stability and
+activity effects of site-directed mutagenesis on a protein
+core</article-title>,” <source>Nature</source>, vol.
+<volume>352</volume>, no. <issue>6334</issue>, pp.
+<fpage>448</fpage>–<lpage>451</lpage>,
+<year>1991</year>.<pub-id pub-id-type="pmid">1861725</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/352448a0</pub-id></mixed-citation></ref><ref id="R9"><label>[9]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Prevost</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Wodak</surname><given-names>SJ</given-names></name>, <name name-style="western"><surname>Tidor</surname><given-names>B</given-names></name>, and <name name-style="western"><surname>Karplus</surname><given-names>M</given-names></name>, “<article-title>Contribution of the hydrophobic effect to
+protein stability: analysis based on simulations of the ile-96—ala
+mutation in barnase</article-title>,” <source>Proceedings of the National Academy of Sciences</source>, vol. <volume>88</volume>, no.
+<issue>23</issue>, pp. <fpage>10880</fpage>–<lpage>10884</lpage>,
+<year>1991</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.88.23.10880</pub-id><pub-id pub-id-type="pmcid">PMC53035</pub-id><pub-id pub-id-type="pmid">1961758</pub-id></mixed-citation></ref><ref id="R10"><label>[10]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Thornton</surname><given-names>JM</given-names></name>, <name name-style="western"><surname>MacArthur</surname><given-names>MW</given-names></name>, <name name-style="western"><surname>McDonald</surname><given-names>IK</given-names></name>, <name name-style="western"><surname>Jones</surname><given-names>DT</given-names></name>, <name name-style="western"><surname>Mitchell</surname><given-names>JB</given-names></name>, <name name-style="western"><surname>Nandi</surname><given-names>CL</given-names></name>, <name name-style="western"><surname>Price</surname><given-names>SL</given-names></name>, and <name name-style="western"><surname>Zvelebil</surname><given-names>MJ</given-names></name>, “<article-title>Protein structures and complexes: what they
+reveal about the interactions that stabilize them</article-title>,”
+<source>Philosophical Transactions of the Royal Society of London. Series A: Physical and Engineering Sciences</source>, vol. <volume>345</volume>, no.
+<issue>1674</issue>, pp. <fpage>113</fpage>–<lpage>129</lpage>,
+<year>1993</year>.</mixed-citation></ref><ref id="R11"><label>[11]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Baker</surname><given-names>EN</given-names></name> and <name name-style="western"><surname>Hubbard</surname><given-names>RE</given-names></name>, “<article-title>Hydrogen bonding in globular
+proteins</article-title>,” <source>Progress in biophysics and molecular biology</source>, vol. <volume>44</volume>, no. <issue>2</issue>,
+pp. <fpage>97</fpage>–<lpage>179</lpage>,
+<year>1984</year>.<pub-id pub-id-type="pmid">6385134</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0079-6107(84)90007-5</pub-id></mixed-citation></ref><ref id="R12"><label>[12]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Lee</surname><given-names>KK</given-names></name>, <name name-style="western"><surname>Fitch</surname><given-names>CA</given-names></name>, and <name name-style="western"><surname>García-Moreno E</surname><given-names>B</given-names></name>, “<article-title>Distance dependence and salt sensitivity of
+pairwise, coulombic interactions in a protein</article-title>,”
+<source>Protein science</source>, vol. <volume>11</volume>, no.
+<issue>5</issue>, pp. <fpage>1004</fpage>–<lpage>1016</lpage>,
+<year>2002</year>.<pub-id pub-id-type="pmid">11967358</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1110/ps.4700102</pub-id><pub-id pub-id-type="pmcid">PMC2373567</pub-id></mixed-citation></ref><ref id="R13"><label>[13]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Kumar</surname><given-names>S</given-names></name> and <name name-style="western"><surname>Nussinov</surname><given-names>R</given-names></name>, “<article-title>Salt bridge stability in monomeric
+proteins</article-title>,” <source>Journal of molecular biology</source>, vol. <volume>293</volume>, no. <issue>5</issue>, pp.
+<fpage>1241</fpage>–<lpage>1255</lpage>,
+<year>1999</year>.<pub-id pub-id-type="pmid">10547298</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/jmbi.1999.3218</pub-id></mixed-citation></ref><ref id="R14"><label>[14]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Sheu</surname><given-names>S-Y</given-names></name>, <name name-style="western"><surname>Yang</surname><given-names>D-Y</given-names></name>, <name name-style="western"><surname>Selzle</surname><given-names>H</given-names></name>, and <name name-style="western"><surname>Schlag</surname><given-names>E</given-names></name>, “<article-title>Energetics of hydrogen bonds in
+peptides</article-title>,” <source>Proceedings of the National Academy of Sciences</source>, vol. <volume>100</volume>, no.
+<issue>22</issue>, pp. <fpage>12683</fpage>–<lpage>12687</lpage>,
+<year>2003</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.2133366100</pub-id><pub-id pub-id-type="pmcid">PMC240678</pub-id><pub-id pub-id-type="pmid">14559970</pub-id></mixed-citation></ref><ref id="R15"><label>[15]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Li</surname><given-names>L</given-names></name>, <name name-style="western"><surname>Li</surname><given-names>C</given-names></name>, <name name-style="western"><surname>Sarkar</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Zhang</surname><given-names>J</given-names></name>, <name name-style="western"><surname>Witham</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Zhang</surname><given-names>Z</given-names></name>, <name name-style="western"><surname>Wang</surname><given-names>L</given-names></name>, <name name-style="western"><surname>Smith</surname><given-names>N</given-names></name>, <name name-style="western"><surname>Petukh</surname><given-names>M</given-names></name>, and <name name-style="western"><surname>Alexov</surname><given-names>E</given-names></name>, “<article-title>Delphi: a comprehensive suite for delphi
+software and associated resources</article-title>,” <source>BMC biophysics</source>, vol. <volume>5</volume>, no. <issue>1</issue>, pp.
+<fpage>1</fpage>–<lpage>11</lpage>,
+<year>2012</year>.<pub-id pub-id-type="pmid">22583952</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/2046-1682-5-9</pub-id><pub-id pub-id-type="pmcid">PMC3463482</pub-id></mixed-citation></ref><ref id="R16"><label>[16]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Li</surname><given-names>C</given-names></name>, <name name-style="western"><surname>Jia</surname><given-names>Z</given-names></name>, <name name-style="western"><surname>Chakravorty</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Pahari</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Peng</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Basu</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Koirala</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Panday</surname><given-names>SK</given-names></name>, <name name-style="western"><surname>Petukh</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Li</surname><given-names>L</given-names></name>, <etal />, “<article-title>Delphi suite: new developments and
+review of functionalities</article-title>,” <source>Journal of computational chemistry</source>, vol. <volume>40</volume>, no.
+<issue>28</issue>, pp. <fpage>2502</fpage>–<lpage>2508</lpage>,
+<year>2019</year>.<pub-id pub-id-type="pmid">31237360</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jcc.26006</pub-id><pub-id pub-id-type="pmcid">PMC6771749</pub-id></mixed-citation></ref><ref id="R17"><label>[17]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Lorensen</surname><given-names>WE</given-names></name> and <name name-style="western"><surname>Cline</surname><given-names>HE</given-names></name>, “<article-title>Marching cubes: A high resolution 3d surface
+construction algorithm</article-title>,” <source>ACM siggraph computer graphics</source>, vol. <volume>21</volume>, no. <issue>4</issue>,
+pp. <fpage>163</fpage>–<lpage>169</lpage>,
+<year>1987</year>.</mixed-citation></ref><ref id="R18"><label>[18]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Chen</surname><given-names>BY</given-names></name>, “<article-title>Vasp-e: Specificity annotation with a volumetric
+analysis of electrostatic isopotentials</article-title>,”
+<source>PLoS computational biology</source>, vol. <volume>10</volume>, no.
+<issue>8</issue>, p. <fpage>e1003792</fpage>,
+<year>2014</year>.<pub-id pub-id-type="pmid">25166865</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pcbi.1003792</pub-id><pub-id pub-id-type="pmcid">PMC4148194</pub-id></mixed-citation></ref><ref id="R19"><label>[19]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Voelcker</surname><given-names>HB</given-names></name> and <name name-style="western"><surname>Requicha</surname><given-names>AA</given-names></name>, “<article-title>Geometric modeling of mechanical parts and
+processes</article-title>,” <source>Computer</source>, vol.
+<volume>10</volume>, no. <issue>12</issue>, pp.
+<fpage>48</fpage>–<lpage>57</lpage>,
+<year>1977</year>.</mixed-citation></ref><ref id="R20"><label>[20]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Rocchia</surname><given-names>W</given-names></name>, <name name-style="western"><surname>Alexov</surname><given-names>E</given-names></name>, and <name name-style="western"><surname>Honig</surname><given-names>B</given-names></name>, “<article-title>Extending the applicability of the nonlinear
+poisson- boltzmann equation: multiple dielectric constants and multivalent
+ions</article-title>,” <source>The Journal of Physical Chemistry B</source>, vol. <volume>105</volume>, no. <issue>28</issue>, pp.
+<fpage>6507</fpage>–<lpage>6514</lpage>,
+<year>2001</year>.</mixed-citation></ref><ref id="R21"><label>[21]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Jucovic</surname><given-names>M</given-names></name> and <name name-style="western"><surname>Hartley</surname><given-names>RW</given-names></name>, “<article-title>Protein-protein interaction: a genetic selection
+for compensating mutations at the barnase-barstar
+interface</article-title>,” <source>Proceedings of the National Academy of Sciences</source>, vol. <volume>93</volume>, no. <issue>6</issue>, pp.
+<fpage>2343</fpage>–<lpage>2347</lpage>,
+<year>1996</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.93.6.2343</pub-id><pub-id pub-id-type="pmcid">PMC39798</pub-id><pub-id pub-id-type="pmid">8637875</pub-id></mixed-citation></ref><ref id="R22"><label>[22]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Hartley</surname><given-names>RW</given-names></name>, “<article-title>Directed mutagenesis and barnase-barstar
+recognition</article-title>,” <source>Biochemistry</source>, vol.
+<volume>32</volume>, no. <issue>23</issue>, pp.
+<fpage>5978</fpage>–<lpage>5984</lpage>,
+<year>1993</year>.<pub-id pub-id-type="pmid">8507637</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/bi00074a008</pub-id></mixed-citation></ref><ref id="R23"><label>[23]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Buckle</surname><given-names>AM</given-names></name>, <name name-style="western"><surname>Schreiber</surname><given-names>G</given-names></name>, and <name name-style="western"><surname>Fersht</surname><given-names>AR</given-names></name>, “<article-title>Protein-protein recognition: Crystal structural
+analysis of a barnase-barstar complex at 2.0-. ang.
+resolution</article-title>,” <source>Biochemistry</source>, vol.
+<volume>33</volume>, no. <issue>30</issue>, pp.
+<fpage>8878</fpage>–<lpage>8889</lpage>,
+<year>1994</year>.<pub-id pub-id-type="pmid">8043575</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/bi00196a004</pub-id></mixed-citation></ref><ref id="R24"><label>[24]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Schreiber</surname><given-names>G</given-names></name> and <name name-style="western"><surname>Fersht</surname><given-names>AR</given-names></name>, “<article-title>Interaction of barnase with its polypeptide
+inhibitor barstar studied by protein engineering</article-title>,”
+<source>Biochemistry</source>, vol. <volume>32</volume>, no.
+<issue>19</issue>, pp. <fpage>5145</fpage>–<lpage>5150</lpage>,
+<year>1993</year>.<pub-id pub-id-type="pmid">8494892</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/bi00070a025</pub-id></mixed-citation></ref><ref id="R25"><label>[25]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Cox</surname><given-names>AD</given-names></name> and <name name-style="western"><surname>Der</surname><given-names>CJ</given-names></name>, “<article-title>The dark side of ras: regulation of
+apoptosis</article-title>,” <source>Oncogene</source>, vol.
+<volume>22</volume>, no. <issue>56</issue>, pp.
+<fpage>8999</fpage>–<lpage>9006</lpage>,
+<year>2003</year>.<pub-id pub-id-type="pmid">14663478</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/sj.onc.1207111</pub-id></mixed-citation></ref><ref id="R26"><label>[26]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Devanand</surname><given-names>T</given-names></name>, <name name-style="western"><surname>Venkatraman</surname><given-names>P</given-names></name>, and <name name-style="western"><surname>Vemparala</surname><given-names>S</given-names></name>, “<article-title>Phosphorylation promotes binding affinity of
+rap-raf complex by allosteric modulation of switch loop
+dynamics</article-title>,” <source>Scientific reports</source>, vol.
+<volume>8</volume>, no. <issue>1</issue>, pp.
+<fpage>1</fpage>–<lpage>15</lpage>,
+<year>2018</year>.<pub-id pub-id-type="pmid">30154518</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-018-31234-7</pub-id><pub-id pub-id-type="pmcid">PMC6113251</pub-id></mixed-citation></ref><ref id="R27"><label>[27]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Kyriakis</surname><given-names>JM</given-names></name>, <name name-style="western"><surname>App</surname><given-names>H</given-names></name>, <name name-style="western"><surname>Zhang</surname><given-names>X.-f.</given-names></name>, <name name-style="western"><surname>Banerjee</surname><given-names>P</given-names></name>, <name name-style="western"><surname>Brautigan</surname><given-names>DL</given-names></name>, <name name-style="western"><surname>Rapp</surname><given-names>UR</given-names></name>, and <name name-style="western"><surname>Avruch</surname><given-names>J</given-names></name>, “<article-title>Raf-1 activates map
+kinase-kinase</article-title>,” <source>Nature</source>, vol.
+<volume>358</volume>, no. <issue>6385</issue>, pp.
+<fpage>417</fpage>–<lpage>421</lpage>,
+<year>1992</year>.<pub-id pub-id-type="pmid">1322500</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/358417a0</pub-id></mixed-citation></ref><ref id="R28"><label>[28]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Nassar</surname><given-names>N</given-names></name>, <name name-style="western"><surname>Horn</surname><given-names>G</given-names></name>, <name name-style="western"><surname>Herrmann</surname><given-names>CA</given-names></name>, <name name-style="western"><surname>Scherer</surname><given-names>A</given-names></name>, <name name-style="western"><surname>McCormick</surname><given-names>F</given-names></name>, and <name name-style="western"><surname>Wittinghofer</surname><given-names>A</given-names></name>, “<article-title>The 2.2 å crystal structure of the
+ras-binding domain of the serine/threonine kinase c-raf1 in complex with
+rap1a and a gtp analogue</article-title>,” <source>Nature</source>,
+vol. <volume>375</volume>, no. <issue>6532</issue>, pp.
+<fpage>554</fpage>–<lpage>560</lpage>,
+<year>1995</year>.<pub-id pub-id-type="pmid">7791872</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/375554a0</pub-id></mixed-citation></ref><ref id="R29"><label>[29]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Muegge</surname><given-names>I</given-names></name>, <name name-style="western"><surname>Schweins</surname><given-names>T</given-names></name>, and <name name-style="western"><surname>Warshel</surname><given-names>A</given-names></name>, “<article-title>Electrostatic contributions to
+protein–protein binding affinities: application to rap/raf
+interaction</article-title>,” <source>Proteins: Structure, Function, and Bioinformatics</source>, vol. <volume>30</volume>, no. <issue>4</issue>,
+pp. <fpage>407</fpage>–<lpage>423</lpage>,
+<year>1998</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/(sici)1097-0134(19980301)30:4&lt;407::aid-prot8&gt;3.0.co;2-f</pub-id><pub-id pub-id-type="pmid">9533625</pub-id></mixed-citation></ref><ref id="R30"><label>[30]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Xu</surname><given-names>J</given-names></name> and <name name-style="western"><surname>Attisano</surname><given-names>L</given-names></name>, “<article-title>Mutations in the tumor suppressors smad2 and
+smad4 inactivate transforming growth factor <italic toggle="yes">β</italic>
+signaling by targeting smads to the ubiquitin–proteasome
+pathway</article-title>,” <source>Proceedings of the National Academy of Sciences</source>, vol. <volume>97</volume>, no. <issue>9</issue>, pp.
+<fpage>4820</fpage>–<lpage>4825</lpage>,
+<year>2000</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.97.9.4820</pub-id><pub-id pub-id-type="pmcid">PMC18316</pub-id><pub-id pub-id-type="pmid">10781087</pub-id></mixed-citation></ref><ref id="R31"><label>[31]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Miyazono</surname><given-names>K.-i.</given-names></name>, <name name-style="western"><surname>Ohno</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Wada</surname><given-names>H</given-names></name>, <name name-style="western"><surname>Ito</surname><given-names>T</given-names></name>, <name name-style="western"><surname>Fukatsu</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Kurisaki</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Asashima</surname><given-names>M</given-names></name>, and <name name-style="western"><surname>Tanokura</surname><given-names>M</given-names></name>, “<article-title>Structural basis for receptor-regulated smad
+recognition by man1</article-title>,” <source>Nucleic acids research</source>, vol. <volume>46</volume>, no. <issue>22</issue>, pp.
+<fpage>12139</fpage>–<lpage>12153</lpage>,
+<year>2018</year>.<pub-id pub-id-type="pmid">30321401</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gky925</pub-id><pub-id pub-id-type="pmcid">PMC6294489</pub-id></mixed-citation></ref><ref id="R32"><label>[32]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Chacko</surname><given-names>BM</given-names></name>, <name name-style="western"><surname>Qin</surname><given-names>BY</given-names></name>, <name name-style="western"><surname>Tiwari</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Shi</surname><given-names>G</given-names></name>, <name name-style="western"><surname>Lam</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Hayward</surname><given-names>LJ</given-names></name>, <name name-style="western"><surname>De Caestecker</surname><given-names>M</given-names></name>, and <name name-style="western"><surname>Lin</surname><given-names>K</given-names></name>, “<article-title>Structural basis of heteromeric smad protein
+assembly in tgf-<italic toggle="yes">β</italic> signaling</article-title>,”
+<source>Molecular cell</source>, vol. <volume>15</volume>, no.
+<issue>5</issue>, pp. <fpage>813</fpage>–<lpage>823</lpage>,
+<year>2004</year>.<pub-id pub-id-type="pmid">15350224</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.molcel.2004.07.016</pub-id></mixed-citation></ref><ref id="R33"><label>[33]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Miwa</surname><given-names>JM</given-names></name>, <name name-style="western"><surname>Anderson</surname><given-names>KR</given-names></name>, and <name name-style="western"><surname>Hoffman</surname><given-names>KM</given-names></name>, “<article-title>Lynx prototoxins: Roles of endogenous mammalian
+neurotoxin-like proteins in modulating nicotinic acetylcholine receptor
+function to influence complex biological processes</article-title>,”
+<source>Frontiers in pharmacology</source>, vol. <volume>10</volume>, p.
+<fpage>343</fpage>, <year>2019</year>.<pub-id pub-id-type="pmid">31114495</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphar.2019.00343</pub-id><pub-id pub-id-type="pmcid">PMC6502960</pub-id></mixed-citation></ref><ref id="R34"><label>[34]</label><mixed-citation publication-type="book"><name name-style="western"><surname>Faure</surname><given-names>G</given-names></name>, <name name-style="western"><surname>Shelukhina</surname><given-names>I</given-names></name>, <name name-style="western"><surname>Porowinska</surname><given-names>D</given-names></name>, <name name-style="western"><surname>Shulepko</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Lyukmanova</surname><given-names>E</given-names></name>, <name name-style="western"><surname>Dolgikh</surname><given-names>D</given-names></name>, <name name-style="western"><surname>Spirova</surname><given-names>E</given-names></name>, <name name-style="western"><surname>Kasheverov</surname><given-names>I</given-names></name>, <name name-style="western"><surname>Utkin</surname><given-names>YN</given-names></name>, <name name-style="western"><surname>Corringer</surname><given-names>J-P</given-names></name>, <etal />, “<part-title>Interaction of three-finger proteins
+from snake venoms and from mammalian brain with the cys-loop receptors and
+their models</part-title>,” in <source>Doklady Biochemistry and Biophysics</source>, vol. <volume>468</volume>, pp.
+<fpage>193</fpage>–<lpage>196</lpage>,
+<publisher-name>Springer</publisher-name>,
+<year>2016</year>.<pub-id pub-id-type="pmid">27417718</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1134/S1607672916030091</pub-id></mixed-citation></ref><ref id="R35"><label>[35]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Li</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Cheng</surname><given-names>K</given-names></name>, <name name-style="western"><surname>Gomoto</surname><given-names>R</given-names></name>, <name name-style="western"><surname>Bren</surname><given-names>N</given-names></name>, <name name-style="western"><surname>Huang</surname><given-names>S</given-names></name>, <name name-style="western"><surname>Sine</surname><given-names>S</given-names></name>, and <name name-style="western"><surname>Chen</surname><given-names>L</given-names></name>, “<article-title>Structural principles for alpha-neurotoxin
+binding to and selectivity among nicotinic
+receptors</article-title>,” <source>BE Publ</source>.</mixed-citation></ref><ref id="R36"><label>[36]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Moise</surname><given-names>L</given-names></name>, <name name-style="western"><surname>Piserchio</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Basus</surname><given-names>VJ</given-names></name>, and <name name-style="western"><surname>Hawrot</surname><given-names>E</given-names></name>, “<article-title>Nmr structural analysis of
+<italic toggle="yes">α</italic>-bungarotoxin and its complex with the
+principal <italic toggle="yes">α</italic>-neurotoxin-binding sequence on the
+<italic toggle="yes">α</italic>1 subunit of a neuronal nicotinic acetylcholine
+receptor</article-title>,” <source>Journal of Biological Chemistry</source>, vol. <volume>277</volume>, no. <issue>14</issue>, pp.
+<fpage>12406</fpage>–<lpage>12417</lpage>,
+<year>2002</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M110320200</pub-id><pub-id pub-id-type="pmid">11790782</pub-id></mixed-citation></ref><ref id="R37"><label>[37]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Zouridakis</surname><given-names>M</given-names></name>, <name name-style="western"><surname>Papakyriakou</surname><given-names>A</given-names></name>, <name name-style="western"><surname>Ivanov</surname><given-names>IA</given-names></name>, <name name-style="western"><surname>Kasheverov</surname><given-names>IE</given-names></name>, <name name-style="western"><surname>Tsetlin</surname><given-names>V</given-names></name>, <name name-style="western"><surname>Tzartos</surname><given-names>S</given-names></name>, and <name name-style="western"><surname>Giastas</surname><given-names>P</given-names></name>, “<article-title>Crystal structure of the monomeric extracellular
+domain of <italic toggle="yes">α</italic>9 nicotinic receptor subunit in complex
+with <italic toggle="yes">α</italic>-conotoxin rgia: Molecular dynamics insights
+into rgia binding to <italic toggle="yes">α</italic>9<italic toggle="yes">α</italic>10
+nicotinic receptors</article-title>,” <source>Frontiers in pharmacology</source>, vol. <volume>10</volume>, p. <fpage>474</fpage>,
+<year>2019</year>.<pub-id pub-id-type="pmid">31118896</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphar.2019.00474</pub-id><pub-id pub-id-type="pmcid">PMC6504684</pub-id></mixed-citation></ref><ref id="R38"><label>[38]</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Bourne</surname><given-names>Y</given-names></name>, <name name-style="western"><surname>Talley</surname><given-names>TT</given-names></name>, <name name-style="western"><surname>Hansen</surname><given-names>SB</given-names></name>, <name name-style="western"><surname>Taylor</surname><given-names>P</given-names></name>, and <name name-style="western"><surname>Marchot</surname><given-names>P</given-names></name>, “<article-title>Crystal structure of a cbtx–achbp complex
+reveals essential interactions between snake
+<italic toggle="yes">α</italic>-neurotoxins and nicotinic
+receptors</article-title>,” <source>The EMBO journal</source>, vol.
+<volume>24</volume>, no. <issue>8</issue>, pp.
+<fpage>1512</fpage>–<lpage>1522</lpage>,
+<year>2005</year>.<pub-id pub-id-type="pmid">15791209</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/sj.emboj.7600620</pub-id><pub-id pub-id-type="pmcid">PMC1142565</pub-id></mixed-citation></ref></ref-list></back><floats-group><fig position="float" id="F1" orientation="portrait"><label>Fig. 1.</label><caption><p id="P44">Sidechain visualization of Arg59 on Barnase (green) and Glu76 on Barstar
+(teal). Arg59 and Glu76 are within 4Å and are oppositely charged amino
+acids, so they are predicted to form a salt bridge by DiffBond.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-1784405-f0001.jpg" /></fig><fig position="float" id="F2" orientation="portrait"><label>Fig. 2.</label><caption><title>Intersection using CSG</title><p id="P45">a) Two proteins with oppositely charged electrostatic fields. b) When
+the proteins are in complex, the oppositely charged fields overlap forming an
+intersection region shown in orange. c) The intersection region represents the
+degree to which the field of one protein complements the field of the other.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-1784405-f0002.jpg" /></fig><fig position="float" id="F3" orientation="portrait"><label>Fig. 3.</label><caption><title>Effect of Nullification on Barnase-barstar</title><p id="P46">a) Wildtype barnase electrostatic surface at isopotential of +1 kT/e. b)
+Barnase nullified at residue 59, electrostatic surface at isopotential of +1
+kT/e. c) Overlap of wildtype (transparent yellow) and nullified barnase (green)
+surfaces. a,b,c) The red square encompasses the main difference in isopotential
+surface due to nullification. d) Wildtype barnase (blue) in complex with barstar
+(transparent yellow).</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-1784405-f0003.jpg" /></fig><fig position="float" id="F4" orientation="portrait"><label>Fig. 4.</label><caption><p id="P47">Volume difference between wildtype and mutant barnase-barstar complex
+when nullifying barnase amino acids at k= +/−1, +/−3, +/−5,
+and +/−7. Significant residue nullifications are those that surpass
+either the upper or lower threshold.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-1784405-f0004.jpg" /></fig><table-wrap position="float" id="T1" orientation="portrait"><label>TABLE I</label><caption><p id="P48">Precision and Recall of the bond list for predicting the formation of
+bonds.</p></caption><table frame="box" rules="cols"><colgroup span="1"><col align="left" valign="middle" span="1" /><col align="left" valign="middle" span="1" /><col align="left" valign="middle" span="1" /><col align="left" valign="middle" span="1" /></colgroup><thead><tr><th align="left" valign="top" style="border-bottom: solid 1px" rowspan="1" colspan="1">Total</th><th align="left" valign="top" style="border-bottom: solid 1px" rowspan="1" colspan="1">Ionic
+Bond</th><th align="left" valign="top" style="border-bottom: solid 1px" rowspan="1" colspan="1">Hydrogen
+Bond</th><th align="left" valign="top" style="border-bottom: solid 1px" rowspan="1" colspan="1">Salt
+Bridge</th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="1" colspan="1">True Positive</td><td align="left" valign="top" rowspan="1" colspan="1">14</td><td align="left" valign="top" rowspan="1" colspan="1">35</td><td align="left" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">False Positive</td><td align="left" valign="top" rowspan="1" colspan="1">2</td><td align="left" valign="top" rowspan="1" colspan="1">5</td><td align="left" valign="top" rowspan="1" colspan="1">1</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">False Negative</td><td align="left" valign="top" rowspan="1" colspan="1">3</td><td align="left" valign="top" rowspan="1" colspan="1">12</td><td align="left" valign="top" rowspan="1" colspan="1">6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">True Negative</td><td align="left" valign="top" rowspan="1" colspan="1">Unknown</td><td align="left" valign="top" rowspan="1" colspan="1">Unknown</td><td align="left" valign="top" rowspan="1" colspan="1">Unknown</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Precision</td><td align="left" valign="top" rowspan="1" colspan="1">87.5%</td><td align="left" valign="top" rowspan="1" colspan="1">87.5%</td><td align="left" valign="top" rowspan="1" colspan="1">85.7%</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Recall</td><td align="left" valign="top" rowspan="1" colspan="1">82.4%</td><td align="left" valign="top" rowspan="1" colspan="1">74.5%</td><td align="left" valign="top" rowspan="1" colspan="1">50.0%</td></tr></tbody></table></table-wrap></floats-group></article>

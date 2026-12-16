@@ -1,0 +1,861 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Chem Neurosci</journal-id><journal-id journal-id-type="iso-abbrev">ACS Chem Neurosci</journal-id><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-id journal-id-type="nlm-id">101525337</journal-id><journal-id journal-id-type="publisher-id">cn</journal-id><journal-title-group><journal-title>ACS Chemical Neuroscience</journal-title></journal-title-group><issn pub-type="epub">1948-7193</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>ACS AuthorChoice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11099923</article-id><article-id pub-id-type="pmcid-ver">PMC11099923.1</article-id><article-id pub-id-type="pmcaid">11099923</article-id><article-id pub-id-type="pmcaiid">11099923</article-id><article-id pub-id-type="pmid">38691676</article-id><article-id pub-id-type="doi">10.1021/acschemneuro.4c00138</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Unconventional
+PDZ Recognition Revealed in α7
+nAChR-PICK1 Complexes</article-title></title-group><contrib-group><contrib contrib-type="author" id="ath1"><name name-style="western"><surname>Bondarenko</surname><given-names initials="V">Vasyl</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Chen</surname><given-names initials="Q">Qiang</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath3"><name name-style="western"><surname>Tillman</surname><given-names initials="TS">Tommy S.</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath4"><name name-style="western"><surname>Xu</surname><given-names initials="Y">Yan</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref><xref rid="aff3" ref-type="aff">§</xref><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath5"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-2869-2737</contrib-id><name name-style="western"><surname>Tang</surname><given-names initials="P">Pei</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff3" ref-type="aff">§</xref><xref rid="aff5" ref-type="aff">⊥</xref></contrib><aff id="aff1"><label>†</label>Depatment
+of Anesthesiology and Perioperative Medicine, <institution>University of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff2"><label>‡</label>Department
+of Structural Biology, <institution>University of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff3"><label>§</label>Department
+of Pharmacology and Chemical Biology, <institution>University
+of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff4"><label>∥</label>Department
+of Physics and Astronomy, <institution>University of
+Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff5"><label>⊥</label>Department
+of Computational and Systems Biology, <institution>University
+of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>ptang@pitt.edu</email>.</corresp></author-notes><pub-date pub-type="epub"><day>01</day><month>05</month><year>2024</year></pub-date><pub-date pub-type="collection"><day>15</day><month>05</month><year>2024</year></pub-date><volume>15</volume><issue>10</issue><issue-id pub-id-type="pmc-issue-id">462546</issue-id><fpage>2070</fpage><lpage>2079</lpage><history><date date-type="received"><day>05</day><month>03</month><year>2024</year></date><date date-type="accepted"><day>19</day><month>04</month><year>2024</year></date><date date-type="rev-recd"><day>16</day><month>04</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>17</day><month>05</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>18</day><month>05</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-04-22 09:00:00.000"><day>22</day><month>04</month><year>2026</year></date></event><event event-type="pmc-version" specific-use="live"><article-id pub-id-type="pmcaiid">11099923</article-id><article-id pub-id-type="doi">10.1021/acschemneuro.4c00138</article-id><article-version>1</article-version><pub-date><day>01</day><month>05</month><year>2024</year></pub-date></event><event event-type="pmc-version" specific-use="live"><article-id pub-id-type="pmcaiid">11117196</article-id><article-id pub-id-type="doi">10.1021/acschemneuro.4c00138</article-id><article-id pub-id-type="manuscript-id">NIHMS1994787</article-id><article-version>319</article-version><pub-date><day>01</day><month>05</month><year>2024</year></pub-date></event></pub-history><permissions><copyright-statement>© 2024 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2024</copyright-year><copyright-holder>The Authors</copyright-holder><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="cn4c00138.pdf" /><abstract><p content-type="toc-graphic"><graphic id="ab-tgr1" position="float" orientation="portrait" ns1:href="cn4c00138_0007.jpg" /></p><p>PDZ domains are modular domains that conventionally bind
+to C terminal
+or internal motifs of target proteins to control cellular functions
+through the regulation of protein complex assemblies. Almost all reported
+structures of PDZ-target protein complexes rely on fragments or peptides
+as target proteins. No intact target protein complexed with PDZ was
+structurally characterized. In this study, we used NMR spectroscopy
+and other biochemistry and biophysics tools to uncover insights into
+structural coupling between the PDZ domain of protein interacting
+with C-kinase 1 (PICK1) and α7 nicotinic acetylcholine receptors
+(α7 nAChR). Notably, the intracellular domains of both α7
+nAChR and PICK1 PDZ exhibit a high degree of plasticity in their coupling.
+Specifically, the MA helix of α7 nAChR interacts with residues
+lining the canonical binding site of the PICK1 PDZ, while flexible
+loops also engage in protein–protein interactions. Both hydrophobic
+and electrostatic interactions mediate the coupling. Overall, the
+resulting structure of the α7 nAChR-PICK1 complex reveals an
+unconventional PDZ binding mode, significantly expanding the repertoire
+of functionally important PDZ interactions.</p></abstract><kwd-group><kwd>PDZ</kwd><kwd>PICK1</kwd><kwd>α7 nicotinic acetylcholine
+receptor</kwd><kwd>α7 nAChR</kwd><kwd>NMR</kwd></kwd-group><funding-group><award-group><funding-source><institution-wrap><institution>National Institute on Drug Abuse</institution><institution-id institution-id-type="doi">10.13039/100000026</institution-id></institution-wrap></funding-source><award-id>R01DA046939</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>cn4c00138</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>cn4c00138</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value /></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>The post-synaptic density-95, disks-large,
+and zonula occludens-1
+(PDZ) domain is a structurally well-conserved domain found in many
+proteins that are otherwise unrelated. It serves as one of the most
+common mediators for establishing protein complexes,<sup><xref ref-type="bibr" rid="ref1">1</xref>,<xref ref-type="bibr" rid="ref2">2</xref></sup> which regulate a broad range of functions, including cell signaling,
+synaptic efficacy and plasticity, cell–cell junctions, and
+cellular trafficking and surface retention of ion channels.<sup><xref ref-type="bibr" rid="ref3">3</xref>,<xref ref-type="bibr" rid="ref4">4</xref></sup> Dysregulation of PDZ domain function has been linked to the onset
+of various pathologies.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> As a result, PDZ
+domains have been the subject of intensive research and are considered
+a promising target for pharmaceutical interventions.<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref6">6</xref></sup></p><p>Protein interacting with C kinase-1 (PICK1) is a PDZ-containing
+protein, which is abundant in the brain.<sup><xref ref-type="bibr" rid="ref7">7</xref></sup> Functionally, PICK1 regulates the trafficking and clustering of
+various membrane proteins, such as AMPA receptors,<sup><xref ref-type="bibr" rid="ref8">8</xref>−<xref ref-type="bibr" rid="ref11">11</xref></sup> dopamine transporters,<sup><xref ref-type="bibr" rid="ref12">12</xref>,<xref ref-type="bibr" rid="ref13">13</xref></sup> and α7 nicotinic acetylcholine receptors (α7 nAChR).<sup><xref ref-type="bibr" rid="ref14">14</xref>−<xref ref-type="bibr" rid="ref16">16</xref></sup> PICK1 is implicated in chronic pain,<sup><xref ref-type="bibr" rid="ref17">17</xref>−<xref ref-type="bibr" rid="ref19">19</xref></sup> addiction,<sup><xref ref-type="bibr" rid="ref20">20</xref></sup> Alzheimer’s disease,<sup><xref ref-type="bibr" rid="ref21">21</xref></sup> and other diseases and disorders.<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref23">23</xref></sup> Structurally, PICK1 contains an amino-terminal PDZ domain that mediates
+PICK1 interactions with protein partners, particularly through the
+PDZ canonical binding groove (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>a) that typically recognizes the extreme C-termini
+of target proteins.<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref25">25</xref></sup> The recognized PDZ-binding sequence
+motifs include class I (X(S/T)Xφ) and class II (XφXφ),<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref12">12</xref>,<xref ref-type="bibr" rid="ref13">13</xref></sup> where X is any residue and φ
+is a hydrophobic residue. These conventional PDZ-binding motifs are
+mostly an extended β strand or coiled form.<sup><xref ref-type="bibr" rid="ref2">2</xref>,<xref ref-type="bibr" rid="ref26">26</xref>,<xref ref-type="bibr" rid="ref27">27</xref></sup> However, mutagenesis studies suggest that
+PICK1 binding to α7 nAChR may not follow class I and II consensus
+motifs but is likely involved with the canonical binding site of PICK1.<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> PICK1 negatively regulates α7 nAChR surface
+clustering on hippocampal interneurons through its PDZ coupling with
+the MA helix in the intracellular domain (ICD) of α7 nAChR (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b).<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> The structural basis underlying the α7 nAChR-PICK1
+interactions remains a mystery.</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Structures of the PICK1 PDZ domain and
+the α7 nAChR transmembrane
+and intracellular domains (TMD + ICD). (a) Representative PDZ domain
+of PICK1 (PDB code: <ext-link ext-link-type="PDB" ns1:href="2PKU">2PKU</ext-link>). A bound peptide (violet) highlights the canonical binding groove
+consisting of the βB-βC loop, βB strand, and αB
+helix. (b) Side (left) and top (right) views of a representative pentameric
+structure of the α7 nAChR TMD + ICD (PDB code: <ext-link ext-link-type="PDB" ns1:href="7RPM">7RPM</ext-link>). The MA and MX
+helices in the ICD are marked.</p></caption><graphic id="gr1" position="float" orientation="portrait" ns1:href="cn4c00138_0001.jpg" /></fig><p>α7 nAChR forms homopentameric ligand-gated
+ion channels (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b) and is expressed
+widely across the human body in both neuronal and non-neuronal cells.<sup><xref ref-type="bibr" rid="ref28">28</xref>−<xref ref-type="bibr" rid="ref31">31</xref></sup> α7 nAChR mediates synaptic transmission in the central and
+peripheral nervous systems and is involved in cognitive function,
+mental health, and neurodegenerative diseases.<sup><xref ref-type="bibr" rid="ref28">28</xref></sup> α7 nAChR is also an important player in the cholinergic
+anti-inflammatory pathway.<sup><xref ref-type="bibr" rid="ref29">29</xref>,<xref ref-type="bibr" rid="ref32">32</xref>,<xref ref-type="bibr" rid="ref33">33</xref></sup> Deficiency of functional α7 nAChR in the hippocampus and other
+brain regions has been found to be associated with cognitive impairments
+and sensory processing deficits.<sup><xref ref-type="bibr" rid="ref34">34</xref>,<xref ref-type="bibr" rid="ref35">35</xref></sup> The reduction
+of functional α7 nAChR can result from changes in α7 nAChR
+interactions with intracellular proteins, particularly those directly
+affecting α7 nAChR assembly and trafficking to and from the
+cell surface.<sup><xref ref-type="bibr" rid="ref14">14</xref>,<xref ref-type="bibr" rid="ref36">36</xref>,<xref ref-type="bibr" rid="ref37">37</xref></sup> However, there is little structural information about how α7
+nAChR interacts with intracellular proteins, including α7 nAChR
+interactions with the PICK1 PDZ domain leading to suppression of surface
+α7 nAChR clustering.<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> In fact, for
+other PICK1 interacting receptors, all complex structures of the PDZ
+domain determined previously show only bound peptides of the receptor
+tail without the structural context of intact receptors.<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref25">25</xref>,<xref ref-type="bibr" rid="ref38">38</xref>,<xref ref-type="bibr" rid="ref39">39</xref></sup></p><p>Here, we have revealed structural insights into α7 nAChR
+binding to the PICK1 PDZ domain by carrying out NMR, mutagenesis,
+and other experiments. Guided by experimental restraints and available
+structures of α7 nAChR<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref40">40</xref>−<xref ref-type="bibr" rid="ref42">42</xref></sup> and PICK1,<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref25">25</xref>,<xref ref-type="bibr" rid="ref38">38</xref>,<xref ref-type="bibr" rid="ref39">39</xref></sup> the generated α7 nAChR-PICK1 complex
+structures offer a new perspective in PDZ recognition of unconventional
+binding motifs, in particular helices in intact receptors. The finding
+opens a new path toward an understanding of protein–protein
+interactions and PDZ-regulated functions.</p></sec><sec id="sec2"><title>Results</title><sec id="sec2.1"><title>Regions of α7 nAChR Critical for Binding PICK1</title><p>The MA helix of α7 nAChR was suggested to be necessary and
+sufficient for binding the PICK1 PDZ domain, but the regions of the
+MA helix critical for the binding remain unknown.<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> To determine the MA regions responsible for binding PICK1,
+we deleted different segments of the MA helix, obtained purified proteins
+of these α7 nAChR mutants, and tested their pulldown of the
+PICK1 PDZ domain (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>). Deletion of a helical turn in the middle of the MA helix
+(α7Δ419–423) weakened the PICK1 pulldown by ∼50%
+compared to wild-type (WT) α7 nAChR; deletion of an upper helical
+turn (α7Δ428–432) had an even more profound effect
+and resulted in ∼85% reduction of the pulldown (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref> and Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S1</ext-link>). Interestingly, mutant α7Δ408–432
+showed almost the same reduction of PICK1 pulldown as α7Δ428–432
+(<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref> and Supporting
+Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S1</ext-link>), suggesting a more
+important role of the upper than lower MA helix in binding PICK1.</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Critical
+role of the α7 nAChR MA helix in binding PICK1.
+Left: three α7 nAChR mutants with varied segment deletion of
+the MA helix as shown in a monomer of the α7 nAChR TMD + ICD
+structure; right: SDS-PAGE gel (15%) showing PICK1 (the PDZ domain)
+pulldown by the WT or mutants of his-tag α7 nAChR as baits.
+The purified PICK1 and α7 nAChR (WT or mutants) were mixed in
+a molar ratio of 5:1 and bound to NiNTA resin, which was incubated
+at 4 °C overnight and washed two times with 50 mM imidazole before
+elution with 0.5 M imidazole. The same procedure for sample incubation,
+washing, and elution was applied to the control sample (PICK1 only,
+without α7 nAChR) that resulted in no nonspecific PICK1 binding
+to the resin. The impact of MA helix deletions was also evaluated
+based on band intensity ratios (PICK1/α7 nAChR), as shown in
+Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S1</ext-link>.</p></caption><graphic id="gr2" position="float" orientation="portrait" ns1:href="cn4c00138_0002.jpg" /></fig></sec><sec id="sec2.2"><title>α7 nAChR Residues Involved in Binding PICK1</title><p>To
+identify residues of α7 nAChR involved in binding PICK1, we
+used the α7 nAChR construct comprising the TMD + ICD<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref40">40</xref></sup> for three lines of NMR experiments, including chemical shift perturbation
+(CSP) (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>), paramagnetic
+relaxation enhancement (PRE) resulting from PICK1 labeled with MTSL
+(<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>), and two-dimensional
+saturation transfer difference (STD) NMR (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>).<sup><xref ref-type="bibr" rid="ref43">43</xref>,<xref ref-type="bibr" rid="ref44">44</xref></sup> In CSP experiments, <sup>1</sup>H–<sup>15</sup>N heteronuclear single quantum coherence
+(HSQC) NMR spectra of α7 nAChR TMD + ICD were collected in the
+absence and presence of the unlabeled PICK1 PDZ protein. Residues
+showing CSP are potentially involved in binding PICK1 (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref> and Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S2</ext-link>). Notably, in addition to the MA helical
+residues, some α7 nAChR residues in the MX helix and flexible
+loop also display CSP. These residues are facing away from the α7
+nAChR channel and are accessible by PICK1. To further observe interaction
+details between two proteins, we performed intermolecular STD experiments.<sup><xref ref-type="bibr" rid="ref43">43</xref>,<xref ref-type="bibr" rid="ref44">44</xref></sup> Residue I33 (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>a) in the carboxylate-binding loop region of the PICK1 PDZ domain
+has a unique <sup>1</sup>HN chemical shift at ∼11.6 ppm, where
+there are no other resonance signals. Cross-saturation from PICK1
+(I33, <sup>1</sup>HN) to α7 nAChR resulted in a profound decrease
+in the peak intensity of residues at the top of the α7 nAChR
+MA helix (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>b),
+indicating the closeness of PICK1 I33 with those α7 nAChR residues,
+such as V434 and E437. A full spectrum of 2D STD is shown in Supporting
+Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S3</ext-link>. We also utilized
+two native cysteine residues (C44, C46; <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>a) of PICK1 for labeling the paramagnetic
+probe MTSL. Intermolecular PRE NMR experiments<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref40">40</xref>,<xref ref-type="bibr" rid="ref45">45</xref></sup> demonstrated reduced peak intensity for
+certain α7 nAChR residues, specifically residues 413–416
+and 419–425 at the lower half of the MA helix (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>c and Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S4</ext-link>). The PRE data indicate that residues
+C44 and C46 of PICK1 are closer to the lower half (residue number
+&lt;426) than the upper half (residue number ≥426) of the α7
+nAChR MA helix. Notably, these residues also exhibit CSP upon binding
+of PICK1 (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>).
+Collectively, these findings elucidate the α7 nAChR residues
+involved in PICK1 binding and define their relative spatial arrangement.</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>α7
+nAChR CSPs induced by binding of the PICK1 PDZ domain.
+(a) Overlay of representative <sup>1</sup>H–<sup>15</sup>N
+TROSY-HSQC NMR spectra of α7 nAChR TMD + ICD in the absence
+(blue) and presence (orange) of PICK1. Inset shows chemical shift
+changes of the W438 indole amide due to the addition of PICK1. NMR
+spectra with different concentrations of PICK1 are provided in Supporting
+Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S2</ext-link>. (b) α7 chemical
+shift changes (Δδ<sub>HN</sub> = [Δδ<sub>H</sub><sup>2</sup> + Δδ<sub>N</sub><sup>2</sup>/25]<sup>1/2</sup>) induced by PICK1 (210 μΜ). The spectra in (a) were
+collected on an 18.8 T NMR spectrometer at 45 °C. Missing bars
+in (b) are due to proline residues, overlapping residues, or weak
+NMR signals. Source data are provided as a Source Data file.</p></caption><graphic id="gr3" position="float" orientation="portrait" ns1:href="cn4c00138_0003.jpg" /></fig><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>Additional NMR experiments for defining the structural
+relationship
+between α7 nAChR and PICK1. (a) Structure of the PICK1 PDZ domain
+showing residues that were used in NMR experiments for defining the
+structural interrelationship between α7 nAChR and PICK1. (b)
+Representative zoomed-in regions of the 2D saturation transfer (STD)
+NMR spectra of the α7 nAChR TMD + ICD without (purple) and with
+(green) saturation of the PICK1 I33 amide proton (∼11.6 ppm.
+See Figure a). Residues displaying profound intensity changes, such
+as V434 and E437, are &lt;6 Å from I33. (c) Quantified changes
+of normalized PRE (<italic toggle="yes">I</italic>/<italic toggle="yes">I</italic><sub>0</sub>) of the α7 nAChR ICD that were caused by the paramagnetic
+MTSL labeled to C44 and C46 of PICK1 as shown in (a). Missing bars
+in (c) are due to proline residues, overlapping residues, or weak
+NMR signals. Source data are provided as a Source Data file. The full
+NMR spectra for (b) and (c) are shown in Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figures S3 and S4</ext-link>.</p></caption><graphic id="gr4" position="float" orientation="portrait" ns1:href="cn4c00138_0004.jpg" /></fig></sec><sec id="sec2.3"><title>Binding Mode of the PICK1 PDZ Domain</title><p>A groove between
+the PDZ βB-strand and αB-helix (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>a) is the canonical binding site for ligands
+or proteins.<sup><xref ref-type="bibr" rid="ref46">46</xref></sup> Does this canonical site
+also serve for binding α7 nAChR? The intermolecular STD experiment
+supports such a possibility, showing interactions between residue
+I33 at the PDZ canonical binding site and residues on the MA helix
+of α7 nAChR (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>b). To obtain a more comprehensive picture, we collected <sup>1</sup>H–<sup>15</sup>N HSQC NMR spectra of PICK1 in the absence
+and presence of unlabeled α7 nAChR (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>a). Residues preceding or within the βB
+strand, including L32, I33, G34, I35, S36, and I37, show substantial
+CSP (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>b). Residues
+near or on the αB helix (K81, V84, A87, Q91) as well as residues
+in loops connecting βB-βC (Q42, Y43) and βC-αA
+(Q51, F53) also show sizable CSP. These NMR data suggest that, in
+addition to the canonical binding site, some loop regions of the PICK1
+PDZ domain are also involved in binding α7 nAChR. Furthermore,
+we performed pulldown experiments with FSC231, a specific PICK1 inhibitor
+that binds to the canonical groove of the PICK1 PDZ domain.<sup><xref ref-type="bibr" rid="ref47">47</xref>,<xref ref-type="bibr" rid="ref48">48</xref></sup> FSC231 inhibits α7 nAChR-PICK1 pulldown in a concentration-dependent
+manner (Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S5</ext-link>). These results, along with the intermolecular PRE data (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>c), were used to
+define the binding mode of the PICK PDZ domain and establish structural
+restraints for the α7 nAChR-PICK1 complexes.</p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>PICK1 CSPs induced by
+α7 nAChR. (a) Overlay of representative <sup>1</sup>H–<sup>15</sup>N TROSY-HSQC NMR spectra of PICK1 in
+the absence (black) and presence (red) of α7 nAChR TMD + ICD.
+(b) PICK1 chemical shift changes induced by the α7 TMD + ICD
+(10 μΜ). Residues with yellow bars have two peaks, indicating
+a slow exchange of two conformations. The spectra in (a) were collected
+on an 18.8 T NMR spectrometer at 45 °C. Missing bars in (b) are
+due to proline residues, overlapping residues, or weak NMR signals.
+Source data are provided as a Source Data file.</p></caption><graphic id="gr5" position="float" orientation="portrait" ns1:href="cn4c00138_0005.jpg" /></fig></sec><sec id="sec2.4"><title>Structural Features of α7 nAChR-PICK1 Complexes</title><p>Guided by experimental restraints (<xref rid="fig2" ref-type="fig">Figures <xref rid="fig2" ref-type="fig">2</xref></xref>–<xref rid="fig5" ref-type="fig">5</xref>), we generated
+α7 nAChR-PICK1 structural models using HADDOCK<sup><xref ref-type="bibr" rid="ref49">49</xref>,<xref ref-type="bibr" rid="ref50">50</xref></sup> (Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Table S1</ext-link>). The
+quality of the final complex model was examined (Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Table S2</ext-link>). Several structural features are notable
+(<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>). The PICK1
+PDZ domain occupies the intersubunit space between two adjacent ICDs
+of α7 nAChR, where the MA helix on the principal side binds
+the PDZ canonical site and the α7 subunit on the complementary
+side mostly interacts with nearby PDZ loop residues. α7 nAChR
+residues facing away from the channel at the upper and middle MA helix
+(E437, V434, S431, E430, C427, N423) are in close contact with PICK1
+residues near or on the βB strand (Q30, L32, G34, S36) (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref> and Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S6</ext-link>). In contrast to α7 nAChR, the
+α4 and β2 nAChR subunits do not bind to the PICK1 PDZ
+domain<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> despite sharing sequence similarities
+in their MA helices (as shown in Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S7</ext-link>). To validate the α7 nAChR-PICK1
+structural model and assess the importance of the α7 MA helix
+in PICK1 binding, we introduced specific mutations into the α7
+MA helix (S431D, E430D, and N423D) to mimic equivalent residues found
+in α4 or β2 nAChR (as depicted in Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S7</ext-link>). Remarkably, the mutant exhibited
+a significant reduction in PICK1 binding compared to the WT α7
+nAChR in pull-down experiments (Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S7</ext-link>). The residual binding of PICK1 by
+the α7 mutant agrees with our structural model, which suggests
+that, in addition to the MA helix, the MX helix (K307 and R310) and
+the flexible loop (such as Q339, R340, Y364, and D371) also interact
+with the PICK1 PDZ domain (Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S6</ext-link>). The formation of a salt bridge between R310 of
+α7 nAChR and D28 of the PDZ domain (Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S6b</ext-link>) agrees with the previous mutagenesis
+finding<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> in which D28A (along with K27A)
+abolished the PICK1 PDZ modulation to α7 nAChR clustering at
+the surface of GABAergic interneurons.<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> Residues near (K81) or on (Q91) the PDZ helix αB contact the
+α7 nAChR ICD loop residues and even form a salt bridge (K81-D371)
+(Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S6d</ext-link>). These
+interactions at multiple sites jointly contribute to the binding of
+the two proteins.</p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>Structure models of α7 nAChR and PICK1 complexes,
+generated
+by HADDOCK based on NMR experimental restraints. (a) Side and (b)
+bottom views of a representative structure (PDBDEV_00000230) of α7
+nAChR in complex with the PICK1 PDZ domain. A zoomed-in picture in
+(a) highlights interacting residues of α7 nAChR (presented in
+VDW) and PICK1 (presented in licorice) that are accountable for binding
+of the two proteins. Individual NMR structures of the α7 nAChR
+TMD + ICD (PDB code: <ext-link ext-link-type="PDB" ns1:href="7rpm">7rpm</ext-link>) and the PICK1 PDZ domain (PDB code: <ext-link ext-link-type="PDB" ns1:href="2lui">2lui</ext-link>) were used for initiating the complex
+structure calculations. The quality of structural models is reported
+in Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Table S2</ext-link>.</p></caption><graphic id="gr6" position="float" orientation="portrait" ns1:href="cn4c00138_0006.jpg" /></fig></sec></sec><sec id="sec3"><title>Discussion</title><p>PDZ-mediated protein interactions play a
+crucial role in the regulation
+of a wide array of biological processes. Understanding the structural
+aspects of PDZ binding is essential for both mechanistic insights
+and therapeutic advancements. Notably, most published PDZ complex
+structures involve peptides derived solely from the extreme C-termini
+of target proteins.<sup><xref ref-type="bibr" rid="ref51">51</xref></sup> Those peptide-PDZ
+complex structures suffice for certain proteins, such as AMPA receptors<sup><xref ref-type="bibr" rid="ref8">8</xref>−<xref ref-type="bibr" rid="ref11">11</xref></sup> and dopamine transporters,<sup><xref ref-type="bibr" rid="ref12">12</xref>,<xref ref-type="bibr" rid="ref13">13</xref></sup> where the unstructured
+C-terminal ends do not closely interact with other regions of the
+proteins. However, the α7 nAChR-PICK1 PDZ interaction represents
+a significantly more intricate partnership. In the study presented
+here, the structural model of the α7 nAChR-PICK1 PDZ complex
+provides, for the first time, a comprehensive view of how a PDZ domain
+interacts with an intact domain of a channel protein.</p><p>Several
+structural features are noteworthy. First, the MA helix
+of α7 nAChR interacts with the PDZ canonical binding groove
+of PICK1. The molecular interaction pattern of the PDZ for the MA
+helix does not match patterns for extended peptide motifs,<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> demonstrating the flexibility of the PDZ canonical
+binding groove in accommodating different binding partners. Second,
+in addition to the canonical groove, other regions of the PDZ domain
+can also contribute to binding target proteins. This is well demonstrated
+in the α7 nAChR-PICK1 complex structure (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>), where the MX helix and flexible loop of
+the α7 nAChR ICD interact with residues outside the canonical
+groove of the PICK1 PDZ domain. Third, PDZ-targeted proteins, such
+as the α7 nAChR ICD, must also possess sufficient plasticity
+to accommodate PDZ binding. The PICK1 PDZ domain would not fit well
+into a gap between two adjacent subunits of the α7 nAChR ICD
+if the ICD were not flexible.<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> The α7
+nAChR-PICK1 structure (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref> and Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Figure S6</ext-link>) demonstrates that flexible loops are as important as structured
+elements in the formation of a protein complex. Secondary structure
+analysis of the interface regions of protein complexes in the Protein
+Data Bank (PDB)<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> shows an approximately
+equal proportion of helical, strand, and coil residues at the complex
+interfaces. Thus, it is conceivable that more PDZ complexes involving
+helical regions of target partners, like α7 nAChR-PICK1 or other
+unconventional binding motifs,<sup><xref ref-type="bibr" rid="ref53">53</xref></sup> will be
+identified in future studies.</p><p>Our structural study focuses on
+the PDZ domain of PICK1, excluding
+its BAR domain. Unlike the well-studied PDZ domain, the BAR domain
+remains structurally less explored. Currently, no experimental PICK1
+structure exists encompassing both the PDZ and BAR domains, or even
+the BAR domain alone. Given our complex structure, can we infer that
+α7 nAChR binds to PICK1 in the presence of both domains? Computational
+PDZ-BAR models propose that a flexible linker of ∼40 amino
+acids between these two domains may provide the necessary plasticity
+to adapt to the structural requirements of different target receptors.<sup><xref ref-type="bibr" rid="ref54">54</xref>,<xref ref-type="bibr" rid="ref55">55</xref></sup> Furthermore, binding of the ligand to the PDZ domain induces an
+intramolecular rearrangement, disrupting interactions between the
+PDZ-BAR domains. This rearrangement exposes the BAR domain, allowing
+it to bind to the membrane and facilitating PICK1’s association
+with target proteins.<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> As shown in our
+α7 nAChR-PICK1 structure (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>), the C-terminus of the PICK1 PDZ extends outside
+the α7 nAChR ICD, creating ample space and conformational freedom
+for the BAR domain to interact with the membrane.<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> Intriguingly, previous X-ray scattering studies have suggested
+a banana-shaped antiparallel dimer of PICK1, with PDZ domains at the
+ends of the dimer.<sup><xref ref-type="bibr" rid="ref57">57</xref>,<xref ref-type="bibr" rid="ref58">58</xref></sup> We hypothesize that a dimerized
+PICK1 is more likely to bind two individual receptors rather than
+a single α7 nAChR. This is due to the large radius of gyration
+(∼60 Å) of a PICK1 dimer,<sup><xref ref-type="bibr" rid="ref57">57</xref></sup> which significantly exceeds the gap between two adjacent subunits
+of the ICD.<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref40">40</xref></sup> A future structural study involving
+α7 nAChR with full-length PICK1, encompassing both the PDZ and
+BAR domains, may provide additional insights into the interplay between
+these two proteins.</p><p>Clustering of neurotransmitter receptors
+within specific membrane
+regions is crucial for the normal function of receptors. While PICK1
+typically promotes the clustering of target receptors,<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref10">10</xref>−<xref ref-type="bibr" rid="ref12">12</xref></sup> it does so differently with α7 nAChR as it
+reduces α7 nAChR clustering on the surface of GABAergic hippocampal
+interneurons.<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> The reasons behind this
+reduced clustering could include PICK1-induced dispersion of α7
+nAChR clusters, PICK1-promoted receptor internalization, or dynamic
+interactions between PICK1 and α7 nAChR in a “kiss and
+run” manner, preventing PICK1 from serving as a static anchor
+protein for α7 nAChR.<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> However,
+none of these possibilities have been definitively proven through
+experimental evidence. Our structural model of the α7 nAChR-PICK1
+complex (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>)
+reveals intricate interweaving of these two proteins. Intuitively,
+based on this model, one would expect stronger PDZ domain binding
+in α7 nAChR-PICK1 complexes compared to those involving only
+a few C-terminal residues. Indeed, α7 nAChR binds to the PDZ
+domain of PICK1 with an affinity of ∼3 μM,<sup><xref ref-type="bibr" rid="ref15">15</xref>,<xref ref-type="bibr" rid="ref16">16</xref></sup> which significantly surpasses the affinities observed for PDZ1 (∼100
+μM) and PDZ1–2 (12 μM), and is comparable to the
+affinity of PDZ-95 (1.2 μM) for binding iGluRs.<sup><xref ref-type="bibr" rid="ref59">59</xref></sup> PDZ-95, a key scaffolding protein, plays a crucial role
+in anchoring iGluRs and other receptors to the cell surface membranes.<sup><xref ref-type="bibr" rid="ref60">60</xref>−<xref ref-type="bibr" rid="ref65">65</xref></sup> Interestingly, despite similar binding affinities, PICK1 fails to
+stabilize α7 nAChR clusters in the same manner that PSD-95 does
+for iGluRs.<sup><xref ref-type="bibr" rid="ref66">66</xref>−<xref ref-type="bibr" rid="ref70">70</xref></sup> The underlying reasons
+for this discrepancy remain an open question for future research.<sup><xref ref-type="bibr" rid="ref71">71</xref>−<xref ref-type="bibr" rid="ref74">74</xref></sup></p></sec><sec id="sec4"><title>Materials and Methods</title><sec id="sec4.1"><title>Protein Expression and Purification and Sample Preparations</title><p>Full-length WT and mutated human α7 nAChR,<sup><xref ref-type="bibr" rid="ref15">15</xref>,<xref ref-type="bibr" rid="ref75">75</xref></sup> the α7 nAChR TMD + ICD,<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref40">40</xref></sup> and the PDZ domain
+of human PICK1 containing a polyhistidine-tag and/or a strep tag were
+expressed in <italic toggle="yes">Escherichia coli</italic> Rosetta
+2(DE3) pLysS (Novagen) using LB broth supplemented with 0.5 M sorbitol
+and 10 mM MgCl<sub>2</sub> or M9 minimal media at 15 °C for ∼16
+h (full length α7 nAChR and PICK1) or ∼72 h (TMD + ICD).
+The α7 nAChR deletion mutants Δ408–432, Δ419–423,
+and Δ428–432 were generated from the full-length WT human
+α7 nAChR expression plasmid using overlapping polymerase chain
+reaction (PCR) with primers flanking the deleted region (Supporting
+Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Table S3</ext-link>) and Q5 high-fidelity
+master mix (New England Biolabs). The purified PCR products were treated
+with DpnI (New England Biolabs) to remove the WT plasmid and directly
+transformed to <italic toggle="yes">E. coli</italic> for amplification.
+All of the constructs were confirmed by sequence analysis before expression.
+The α7 purification followed previously reported protocols.<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref75">75</xref></sup> Briefly, the proteins were purified with the appropriate resin,
+either NiNTA (HisTrap HP, Cytiva, UK or SuperNiNTA, Protein Ark, UK)
+or StrepTrap XT (Cytiva, UK). The pentamer fraction of α7 nAChR
+was isolated by size exclusion chromatography (SEC). PICK1 was purified
+using the published protocol<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> with some
+modifications. Briefly, harvested cells were resuspended and lysed
+in 25 mM Tris, pH 7.4, 125 mM NaCl, 1 mM DTT, and HALT protease using
+a Microfluidics M-110Y microfluidizer. The lysate was mixed with 1%
+(w/v) lauryldimethylamine <italic toggle="yes">N</italic>-oxide (LDAO, MilliporeSigma),
+incubated by inversion at 4 °C for 1 h, and centrifuged at 30,000
+g for 1 h in an SS-34 rotor. The supernatant was purified using a
+5 mL StrepTrap XT column in the lysis buffer (without HALT) with 0.15%
+LDAO, and the protein was eluted with 50 mM biotin. For NMR experiments,
+PICK1 was cleaved with TEV protease, and the cleaved monomeric fraction
+was obtained using a Superdex 200 10/300 SEC column (Cytiva, UK) equilibrated
+with 25 mM Tris, pH 7.4, 0.02% LDAO, and 125 mM NaCl. Protein purity
+was confirmed by SDS-PAGE. MTSL labeling of cysteine residues in the
+PICK1 PDZ domain was achieved by the protocol published previously.<sup><xref ref-type="bibr" rid="ref45">45</xref>,<xref ref-type="bibr" rid="ref76">76</xref></sup> About 15- to 25-fold molar excess of the nitroxide spin label MTSL
+(Toronto Research Chemicals) was added to the protein samples for
+∼2 h at room temperature followed by overnight incubation at
+4 °C. Free MTSL was removed through dialysis and subsequent SEC.
+The α7 nAChR TMD + ICD or/and the PICK1 PDZ domain in LDAO micelles
+were used for NMR. For detecting α7 NMR signals, a typical sample
+contained 150–200 μM <sup>15</sup>N-labeled α7
+TMD + ICD in the absence or presence of unlabeled PICK1, 0.5–1%
+LDAO, 25 mM NaCl, and 5 mM sodium acetate at pH 5. For detecting PICK1
+NMR signals, the samples contained 50–100 μM <sup>15</sup>N-labeled PICK1, without or with the unlabeled α7 nAChR TMD
++ ICD, in 25 mM Tris, pH 7.4, 0.02–0.03% LDAO, and 125 mM NaCl.
+5% D<sub>2</sub>O and 20 μM DSS were added to the samples for
+deuterium lock and chemical shift calibration, respectively.</p></sec><sec id="sec4.2"><title>Pulldown Using Purified Proteins</title><p>His-tag-containing
+WT α7 nAChR and mutants α7Δ419–423, α7Δ428–432,
+and α7Δ408–432 as well as the strep-tag-containing
+PICK1 PDZ constructs were expressed and purified for pulldown experiments.
+The final purified proteins were collected individually from SEC using
+a Superose 6 Increase 15/300 GL column with 10 mM phosphate buffer
+at pH 7.8, 150 mM NaCl, and 0.05% LDAO. Each α7 sample (0.15
+mg/mL, ∼3 μM) was mixed with the PICK1 PDZ (0.15 mg/mL,
+∼10 μM) in a molar ratio of 1:5 in an Eppendorf tube
+and incubated/shaken for 1 h at 4 °C. Then, super Ni-NTA affinity
+resin (30 μL) was added to each mixed sample, followed by overnight
+incubation. Next morning, the samples were centrifuged at 1000 g for
+2 min at 4 °C. The supernatant was removed, and the resin was
+washed two times using 360 μL of SEC buffer containing 50 mM
+imidazole. The proteins were eluted with 30 μL of 500 mM imidazole.
+The control group for pulldown experiments used only PICK1 and Ni-NTA
+resin without the α7 protein to confirm that there was no nonspecific
+PICK1 binding to the resin under the same pulldown protocol. The final
+pulldown samples, including the control, along with the original input
+proteins, were loaded to 15% SDS-PAGE gel to demonstrate pulldown
+results. The band intensities (areas) of α7 and PICK1 PDZ samples
+were measured by using Adobe Photoshop 2024.</p></sec><sec id="sec4.3"><title>NMR Spectroscopy</title><p>NMR spectra were acquired on a Bruker
+AVANCE 800 MHz spectrometer equipped with a triple-resonance inverse-detection
+TCI cryoprobe (Bruker Instruments) at different temperatures (288,
+308, and 318 K). TopSpin 3.2 (Bruker), NMRPipe 3.19,<sup><xref ref-type="bibr" rid="ref77">77</xref></sup> and NMRFAM-SPARKY 1.470<sup><xref ref-type="bibr" rid="ref78">78</xref></sup> powered
+by Sparky 3.190<sup><xref ref-type="bibr" rid="ref79">79</xref></sup> were used for NMR data
+acquisition, processing, and spectral analysis, respectively. The
+most relevant data acquisition parameters along with a list of NMR
+experiments are summarized in Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Table S4</ext-link>. The <sup>1</sup>H chemical shifts were
+referenced to the DSS resonance at 0 ppm, and the <sup>15</sup>N chemical
+shifts were referenced indirectly. The previously reported backbone
+chemical shift assignments of the α7 nAChR TMD + ICD<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref40">40</xref></sup> and the PDZ domain of PICK1<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> were used
+for the current NMR studies. 2D <sup>1</sup>H–<sup>15</sup>N transverse relaxation optimized spectroscopy (TROSY)–HSQC
+CSP, PRE, and STD NMR experiments<sup><xref ref-type="bibr" rid="ref43">43</xref>,<xref ref-type="bibr" rid="ref44">44</xref></sup> were used
+to determine the binding interface between the α7 nAChR TMD
++ ICD and the PDZ domain of PICK1. STD spectra were collected in an
+interleaved fashion with off- and on-resonance saturation of <sup>1</sup>HN peak (∼11.6 ppm) of I33 for 0.5 s saturation and
+a recycle time of 1.5 s. The off-resonance frequency was set at 20
+ppm, which is far from the <sup>1</sup>H frequencies of both the <sup>15</sup>N-labeled α7 nAChR TMD + ICD and the unlabeled PICK1
+PDZ domain. Selective saturation was achieved using an IBURP2 pulse
+train (50 ms Gaus1.1000-shaped with an interpulse delay of 4 μs).
+1D <sup>1</sup>H STD spectra were recorded with a spectral window
+of 16 ppm and 16,384 data points. 2D <sup>1</sup>H–<sup>15</sup>N TROSY–HSQC saturation transfer spectra had windows of 13
+× 23 ppm and 2048 × 160 data points in the <sup>1</sup>H
+and <sup>15</sup>N dimension, respectively. Decreases in the α7
+nAChR TMD + ICD cross-peak intensity upon saturation of PICK1 I33 <sup>1</sup>HN were analyzed and used to determine direct interactions
+between residues of the two proteins. The <sup>1</sup>H–<sup>15</sup>N TROSY–HSQC CSP NMR experiments were performed with
+the <sup>15</sup>N-labeled α7 nAChR TMD + ICD in the presence
+of the unlabeled PICK1 PDZ domain (0, 65, and 210 μM) or the <sup>15</sup>N-labeled PICK1 PDZ domain in the absence or presence of
+the unlabeled α7 nAChR TMD + ICD. Spectral windows in the <sup>1</sup>H and <sup>15</sup>N dimension were 13 × 23 ppm and 2048
+× 160 data points, respectively, for the <sup>15</sup>N-labeled
+α7 TMD + ICD and 16 × 30 ppm and 2048 × 128 data points,
+respectively, for the <sup>15</sup>N-labeled PICK1. 2D PRE NMR experiments
+were performed with the isotope-labeled α7 nAChR TMD + ICD in
+the presence of the PICK1 PDZ domain without isotope labeling but
+with the paramagnetic probe MTSL at residues C44 and C46. <sup>1</sup>H–<sup>15</sup>N TROSY-HSQC spectra in the paramagnetic (<italic toggle="yes">I</italic>) and diamagnetic (<italic toggle="yes">I</italic><sub>0</sub>) conditions
+were acquired with spectral windows of 13 × 23 ppm and 2048 ×
+176 data points in the <sup>1</sup>H<sub>N</sub> and <sup>15</sup>N dimensions, respectively. The diamagnetic condition was introduced
+by ascorbic acid (2.5 mM). Distance restraints were derived based
+on the Solomon and Bloembergen equation<sup><xref ref-type="bibr" rid="ref80">80</xref></sup> and used along with other structural restraints for structure calculations.<sup><xref ref-type="bibr" rid="ref16">16</xref></sup></p></sec><sec id="sec4.4"><title>Modeling of the α7 nAChR-PICK1 Complex</title><p>HADDOCK2.4<sup><xref ref-type="bibr" rid="ref49">49</xref>,<xref ref-type="bibr" rid="ref50">50</xref></sup> was used to generate protein complex models based on structure restraints
+derived from NMR experiments. The previously published NMR structures
+of α7 nAChR TMD + ICD (PDBID: <ext-link ext-link-type="PDB" ns1:href="7RPM">7RPM</ext-link>)<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> and the
+PICK1 PDZ domain (PDBID: <ext-link ext-link-type="PDB" ns1:href="2LUI">2LUI</ext-link>)<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> were used for initiating
+complex modeling. Note that the DTA C-terminal residues in the original
+structure of the PICK1 PDZ domain (PDBID: <ext-link ext-link-type="PDB" ns1:href="2LUI">2LUI</ext-link>) were removed in the complex modeling.
+The standard HADDOCK protocols were followed with modifications, including
+increasing the number of trials for rigid body minimization from 5
+to 10 and adding experimental restraints between α7 nAChR and
+PICK1. Chiron<sup><xref ref-type="bibr" rid="ref81">81</xref></sup> was used to minimize steric
+clashes. The final selection of the complex structure (PDBDEV_00000230)
+was based on the best HADDOCK score, Z-score, and low restraints violation
+energy. The quality of the final structures was evaluated using MolProbity<sup><xref ref-type="bibr" rid="ref82">82</xref></sup> and Phenix<sup><xref ref-type="bibr" rid="ref83">83</xref></sup> 1.19
+(Supporting Information, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">Table S2</ext-link>). Visual
+molecular dynamics<sup><xref ref-type="bibr" rid="ref84">84</xref></sup> was used for visualization
+and analysis.</p></sec></sec></body><back><notes notes-type="data-availability" id="notes4"><title>Data Availability Statement</title><p>The atomic coordinates
+and structure restraints for the representative structure of the α7
+nAChR TMD + ICD in complex with the PICK1 PDZ domain have been deposited
+in the PDB-Dev (<uri ns1:href="https://pdb-dev.wwpdb.org/">https://pdb-dev.wwpdb.org/</uri>) with the accession code PDBDEV_00000230. The source data underlying <xref rid="fig3" ref-type="fig">Figures <xref rid="fig3" ref-type="fig">3</xref></xref>b, <xref rid="fig4" ref-type="fig">4</xref>c, and <xref rid="fig5" ref-type="fig">5</xref>b are provided as a Source
+Data file. The chemical shift values have been deposited in the Biological
+Magnetic Resonance Data Bank (BMRB) with accession numbers 52246,
+52247, 52248, and 52249. Other data that support the findings of this
+study are available upon reasonable request to the corresponding author.</p></notes><notes id="notes1" notes-type="si"><title>Supporting Information Available</title><p>The Supporting Information is
+available free of charge at <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/10.1021/acschemneuro.4c00138?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acschemneuro.4c00138</ext-link>.<list id="silist" list-type="simple"><list-item><p>Impact of the α7nAChR MA helix deletion to binding
+PICK1; overlay of 2D <sup>1</sup>H-<sup>15</sup>N TROSY-HSQC NMR spectra
+of α7nAChR TMD+ICD in the presence of different concentrations
+of PICK1 PDZ domain; overlay of 2D (STD) NMR spectra of α7nAChR
+TMD+ICD; inter-protein paramagnetic relaxation enhancement; FSC231
+inhibition of PICK1 pulldown by α7nAChR; representative interactions
+between α7nAChR ICD; impact of mutations in the MA helix of
+α7nAChR to binding the PICK1 PDZ domain; HADDOCK output parameters;
+quality evaluation of the α7nAChR + PICK1 complex mode; oligos
+for α7nAChR mutagenesis; and NMR samples, experiments, and most
+relevant acquisition parameters (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.4c00138/suppl_file/cn4c00138_si_001.pdf">PDF</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media ns1:href="cn4c00138_si_001.pdf" position="float" orientation="portrait"><caption><p>cn4c00138_si_001.pdf</p></caption></media></supplementary-material></sec><notes notes-type="" id="notes3"><title>Author Contributions</title><p>V.B. performed
+NMR and pulldown experiments as well as protein preparation. V.B.,
+Q.C., and P.T. analyzed NMR results and performed HADDOCK and data
+analysis. T.S.T. made protein construct and prepared proteins. Y.X.
+contributed to data interpretation. P.T. designed the project and
+wrote the manuscript with input from other authors. All authors reviewed
+the results and approved the final version of the manuscript.</p></notes><notes notes-type="COI-statement" id="notes2"><p>The authors
+declare no competing financial interest.</p></notes><ack><title>Acknowledgments</title><p>The reported research was supported by the
+National
+Institute on Drug Abuse (NIDA) of the US National Institutes of Health
+(NIH) under grant award number R01DA046939 (to P.T.). The content
+is solely the responsibility of the authors and does not necessarily
+represent the official views of the National Institute on Drug Abuse
+or the National Institutes of Health.</p></ack><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Doyle</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Lewis</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Kim</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Sheng</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>MacKinnon</surname><given-names>R.</given-names></name>
+<article-title>Crystal structures
+of a complexed and peptide-free membrane protein-binding domain: molecular
+basis of peptide recognition by PDZ</article-title>. <source>Cell</source>
+<year>1996</year>, <volume>85</volume>, <fpage>1067</fpage>–<lpage>1076</lpage>. <pub-id pub-id-type="doi">10.1016/S0092-8674(00)81307-0</pub-id>.<pub-id pub-id-type="pmid">8674113</pub-id>
+</mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Penkert</surname><given-names>R. R.</given-names></name>; <name name-style="western"><surname>DiVittorio</surname><given-names>H. M.</given-names></name>; <name name-style="western"><surname>Prehoda</surname><given-names>K. E.</given-names></name>
+<article-title>Internal recognition through PDZ
+domain plasticity in the Par-6-Pals1 complex</article-title>. <source>Nat. Struct. Mol. Biol.</source>
+<year>2004</year>, <volume>11</volume>, <fpage>1122</fpage>–<lpage>1127</lpage>. <pub-id pub-id-type="doi">10.1038/nsmb839</pub-id>.<pub-id pub-id-type="pmid">15475968</pub-id>
+<pub-id pub-id-type="pmcid">PMC2140275</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Liu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Fuentes</surname><given-names>E. J.</given-names></name>
+<article-title>Chapter Five—Emerging
+themes in PDZ domain signaling:
+structure, function, and inhibition</article-title>. <source>Int. Rev.
+Cell Mol. Biol.</source>
+<year>2019</year>, <volume>343</volume>, <fpage>129</fpage>–<lpage>218</lpage>. <pub-id pub-id-type="doi">10.1016/bs.ircmb.2018.05.013</pub-id>.<pub-id pub-id-type="pmid">30712672</pub-id>
+<pub-id pub-id-type="pmcid">PMC7185565</pub-id></mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Lee</surname><given-names>H. J.</given-names></name>; <name name-style="western"><surname>Zheng</surname><given-names>J. J.</given-names></name>
+<article-title>PDZ. domains and
+their binding partners: structure,
+specificity, and modification</article-title>. <source>Cell Commun.
+Signal.</source>
+<year>2010</year>, <volume>8</volume>, <fpage>8</fpage><pub-id pub-id-type="doi">10.1186/1478-811x-8-8</pub-id>.<pub-id pub-id-type="pmid">20509869</pub-id>
+<pub-id pub-id-type="pmcid">PMC2891790</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Nardella</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Visconti</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Malagrino</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Pagano</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Bufano</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Nalli</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Coluccia</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>La Regina</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Silvestri</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Gianni</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Toto</surname><given-names>A.</given-names></name>
+<article-title>Targeting PDZ domains
+as potential treatment for viral infections, neurodegeneration and
+cancer</article-title>. <source>Biol. Direct</source>
+<year>2021</year>, <volume>16</volume>, <fpage>15</fpage><pub-id pub-id-type="doi">10.1186/s13062-021-00303-9</pub-id>.<pub-id pub-id-type="pmid">34641953</pub-id>
+<pub-id pub-id-type="pmcid">PMC8506081</pub-id></mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Gutierrez-Gonzalez</surname><given-names>L.
+H.</given-names></name>; <name name-style="western"><surname>Rivas-Fuentes</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Guzman-Beltran</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Flores-Flores</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Rosas-Garcia</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Santos-Mendoza</surname><given-names>T.</given-names></name>
+<article-title>Peptide targeting of PDZ-dependent
+interactions as pharmacological intervention in immune-related diseases</article-title>. <source>Molecules</source>
+<year>2021</year>, <volume>26</volume>, <fpage>6367</fpage><pub-id pub-id-type="doi">10.3390/molecules26216367</pub-id>.<pub-id pub-id-type="pmid">34770776</pub-id>
+<pub-id pub-id-type="pmcid">PMC8588348</pub-id></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Staudinger</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Burgess</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Elledge</surname><given-names>S. J.</given-names></name>; <name name-style="western"><surname>Olson</surname><given-names>E. N.</given-names></name>
+<article-title>PICK1:
+a perinuclear binding protein and substrate for protein kinase C isolated
+by the yeast two-hybrid system</article-title>. <source>J. Cell Biol.</source>
+<year>1995</year>, <volume>128</volume>, <fpage>263</fpage>–<lpage>271</lpage>. <pub-id pub-id-type="doi">10.1083/jcb.128.3.263</pub-id>.<pub-id pub-id-type="pmid">7844141</pub-id>
+<pub-id pub-id-type="pmcid">PMC2120344</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Xia</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Staudinger</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Huganir</surname><given-names>R. L.</given-names></name>
+<article-title>Clustering of AMPA
+receptors by the synaptic PDZ domain-containing protein PICK1</article-title>. <source>Neuron</source>
+<year>1999</year>, <volume>22</volume>, <fpage>179</fpage>–<lpage>187</lpage>. <pub-id pub-id-type="doi">10.1016/S0896-6273(00)80689-3</pub-id>.<pub-id pub-id-type="pmid">10027300</pub-id>
+</mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Citri</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Bhattacharyya</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Ma</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Morishita</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Fang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Rizo</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Malenka</surname><given-names>R. C.</given-names></name>
+<article-title>Calcium
+binding
+to PICK1 is essential for the intracellular retention of AMPA receptors
+underlying long-term depression</article-title>. <source>J. Neurosci.</source>
+<year>2010</year>, <volume>30</volume>, <fpage>16437</fpage>–<lpage>16452</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.4478-10.2010</pub-id>.<pub-id pub-id-type="pmid">21147983</pub-id>
+<pub-id pub-id-type="pmcid">PMC3004477</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Fiuza</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rostosky</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Parkinson</surname><given-names>G. T.</given-names></name>; <name name-style="western"><surname>Bygrave</surname><given-names>A. M.</given-names></name>; <name name-style="western"><surname>Halemani</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Baptista</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Milosevic</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Hanley</surname><given-names>J. G.</given-names></name>
+<article-title>PICK1 regulates
+AMPA receptor endocytosis via direct interactions with AP2 α-appendage
+and dynamin</article-title>. <source>J. Cell Biol.</source>
+<year>2017</year>, <volume>216</volume>, <fpage>3323</fpage>–<lpage>3338</lpage>. <pub-id pub-id-type="doi">10.1083/jcb.201701034</pub-id>.<pub-id pub-id-type="pmid">28855251</pub-id>
+<pub-id pub-id-type="pmcid">PMC5626541</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Hanley</surname><given-names>J. G.</given-names></name>
+<article-title>PICK1:
+a multi-talented modulator of AMPA receptor trafficking</article-title>. <source>Pharmacol. Ther.</source>
+<year>2008</year>, <volume>118</volume>, <fpage>152</fpage>–<lpage>160</lpage>. <pub-id pub-id-type="doi">10.1016/j.pharmthera.2008.02.002</pub-id>.<pub-id pub-id-type="pmid">18353440</pub-id>
+</mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Torres</surname><given-names>G. E.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>W. D.</given-names></name>; <name name-style="western"><surname>Mohn</surname><given-names>A. R.</given-names></name>; <name name-style="western"><surname>Quan</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Kim</surname><given-names>K. M.</given-names></name>; <name name-style="western"><surname>Levey</surname><given-names>A. I.</given-names></name>; <name name-style="western"><surname>Staudinger</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Caron</surname><given-names>M. G.</given-names></name>
+<article-title>Functional interaction
+between monoamine plasma membrane transporters and the synaptic PDZ
+domain-containing protein PICK1</article-title>. <source>Neuron</source>
+<year>2001</year>, <volume>30</volume>, <fpage>121</fpage>–<lpage>134</lpage>. <pub-id pub-id-type="doi">10.1016/S0896-6273(01)00267-7</pub-id>.<pub-id pub-id-type="pmid">11343649</pub-id>
+</mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Zheng</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Min</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Choi</surname><given-names>B. G.</given-names></name>; <name name-style="western"><surname>Oh</surname><given-names>I. J.</given-names></name>; <name name-style="western"><surname>Kim</surname><given-names>K. M.</given-names></name>
+<article-title>Functional regulation
+of dopamine D(3) receptor through
+interaction with PICK1</article-title>. <source>Biomol. Ther.</source>
+<year>2016</year>, <volume>24</volume>, <fpage>475</fpage>–<lpage>481</lpage>. <pub-id pub-id-type="doi">10.4062/biomolther.2016.015</pub-id>.<pub-id pub-id-type="pmcid">PMC5012871</pub-id><pub-id pub-id-type="pmid">27169823</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Baer</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Burli</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Huh</surname><given-names>K. H.</given-names></name>; <name name-style="western"><surname>Wiesner</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Erb-Vogtli</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Gockeritz-Dujmovic</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Moransard</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Nishimune</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Rees</surname><given-names>M. I.</given-names></name>; <name name-style="western"><surname>Henley</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Fritschy</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Fuhrer</surname><given-names>C.</given-names></name>
+<article-title>PICK1 interacts
+with α7 neuronal nicotinic acetylcholine receptors and controls
+their clustering</article-title>. <source>Mol. Cell. Neurosci.</source>
+<year>2007</year>, <volume>35</volume>, <fpage>339</fpage>–<lpage>355</lpage>. <pub-id pub-id-type="doi">10.1016/j.mcn.2007.03.009</pub-id>.<pub-id pub-id-type="pmid">17467288</pub-id>
+<pub-id pub-id-type="pmcid">PMC3310904</pub-id></mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Choi</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Functional tolerance
+to cysteine mutations in human α7 nicotinic acetylcholine receptors</article-title>. <source>ACS Chem. Neurosci.</source>
+<year>2020</year>, <volume>11</volume>, <fpage>242</fpage>–<lpage>247</lpage>. <pub-id pub-id-type="doi">10.1021/acschemneuro.9b00647</pub-id>.<pub-id pub-id-type="pmid">31951367</pub-id>
+<pub-id pub-id-type="pmcid">PMC7057392</pub-id></mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Bondarenko</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Wells</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Singewald</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Lawless</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Caporoso</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Brandon</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Coleman</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Saxena</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Lindahl</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Structures
+of highly flexible intracellular domain of human α7 nicotinic
+acetylcholine receptor</article-title>. <source>Nat. Commun.</source>
+<year>2022</year>, <volume>13</volume>, <fpage>793</fpage><pub-id pub-id-type="doi">10.1038/s41467-022-28400-x</pub-id>.<pub-id pub-id-type="pmid">35145092</pub-id>
+<pub-id pub-id-type="pmcid">PMC8831596</pub-id></mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Han</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Mo</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Mao</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Ji</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Zhuang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Qian</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>J.</given-names></name>
+<article-title>Islet-cell autoantigen 69 mediates the antihyperalgesic effects of
+electroacupuncture on inflammatory pain by regulating spinal glutamate
+receptor subunit 2 phosphorylation through protein interacting with
+C-kinase 1 in mice</article-title>. <source>Pain</source>
+<year>2019</year>, <volume>160</volume>, <fpage>712</fpage>–<lpage>723</lpage>. <pub-id pub-id-type="doi">10.1097/j.pain.0000000000001450</pub-id>.<pub-id pub-id-type="pmid">30699097</pub-id>
+<pub-id pub-id-type="pmcid">PMC6407810</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Christensen</surname><given-names>N. R.</given-names></name>; <name name-style="western"><surname>De Luca</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Lever</surname><given-names>M. B.</given-names></name>; <name name-style="western"><surname>Richner</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Hansen</surname><given-names>A. B.</given-names></name>; <name name-style="western"><surname>Noes-Holt</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Jensen</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Rathje</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Jensen</surname><given-names>D. B.</given-names></name>; <name name-style="western"><surname>Erlendsson</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bartling</surname><given-names>C. R.</given-names></name>; <name name-style="western"><surname>Ammendrup-Johnsen</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Pedersen</surname><given-names>S. E.</given-names></name>; <name name-style="western"><surname>Schonauer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Nissen</surname><given-names>K. B.</given-names></name>; <name name-style="western"><surname>Midtgaard</surname><given-names>S. R.</given-names></name>; <name name-style="western"><surname>Teilum</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Arleth</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Sorensen</surname><given-names>A. T.</given-names></name>; <name name-style="western"><surname>Bach</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Stromgaard</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Meehan</surname><given-names>C. F.</given-names></name>; <name name-style="western"><surname>Vaegter</surname><given-names>C. B.</given-names></name>; <name name-style="western"><surname>Gether</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Madsen</surname><given-names>K. L.</given-names></name>
+<article-title>A high-affinity,
+bivalent PDZ domain inhibitor complexes
+PICK1 to alleviate neuropathic pain</article-title>. <source>EMBO Mol.
+Med.</source>
+<year>2020</year>, <volume>12</volume>, <elocation-id>e11248</elocation-id><pub-id pub-id-type="doi">10.15252/emmm.201911248</pub-id>.<pub-id pub-id-type="pmid">32352640</pub-id>
+<pub-id pub-id-type="pmcid">PMC7278562</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Sorensen</surname><given-names>A. T.</given-names></name>; <name name-style="western"><surname>Rombach</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Gether</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Madsen</surname><given-names>K. L.</given-names></name>
+<article-title>The Scaffold
+protein
+PICK1 as a target in chronic pain</article-title>. <source>Cells</source>
+<year>2022</year>, <volume>11</volume>, <fpage>1255</fpage><pub-id pub-id-type="doi">10.3390/cells11081255</pub-id>.<pub-id pub-id-type="pmid">35455935</pub-id>
+<pub-id pub-id-type="pmcid">PMC9031029</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Turner</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>De Luca</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Wolfheimer</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Hernandez</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Madsen</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Schmidt</surname><given-names>H. D.</given-names></name>
+<article-title>Administration of a novel high affinity
+PICK1 PDZ domain inhibitor attenuates cocaine seeking in rats</article-title>. <source>Neuropharmacology</source>
+<year>2020</year>, <volume>164</volume>, <fpage>107901</fpage><pub-id pub-id-type="doi">10.1016/j.neuropharm.2019.107901</pub-id>.<pub-id pub-id-type="pmid">31805281</pub-id>
+<pub-id pub-id-type="pmcid">PMC6954965</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Xu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Shen</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Lin</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>B.</given-names></name>
+<article-title>Genetic analysis
+of PICK1 gene in Alzheimer’s disease: a study for finding a
+new gene target</article-title>. <source>Front. Neurol.</source>
+<year>2019</year>, <volume>9</volume>, <fpage>1169</fpage><pub-id pub-id-type="doi">10.3389/fneur.2018.01169</pub-id>.<pub-id pub-id-type="pmid">30687223</pub-id>
+<pub-id pub-id-type="pmcid">PMC6333664</pub-id></mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Dev</surname><given-names>K. K.</given-names></name>; <name name-style="western"><surname>Henley</surname><given-names>J. M.</given-names></name>
+<article-title>The schizophrenic faces of PICK1</article-title>. <source>Trends Pharmacol. Sci.</source>
+<year>2006</year>, <volume>27</volume>, <fpage>574</fpage>–<lpage>579</lpage>. <pub-id pub-id-type="doi">10.1016/j.tips.2006.09.007</pub-id>.<pub-id pub-id-type="pmid">17011050</pub-id>
+<pub-id pub-id-type="pmcid">PMC3314511</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Focant</surname><given-names>M. C.</given-names></name>; <name name-style="western"><surname>Hermans</surname><given-names>E.</given-names></name>
+<article-title>Protein interacting
+with C kinase and neurological
+disorders</article-title>. <source>Synapse</source>
+<year>2013</year>, <volume>67</volume>, <fpage>532</fpage>–<lpage>540</lpage>. <pub-id pub-id-type="doi">10.1002/syn.21657</pub-id>.<pub-id pub-id-type="pmid">23436724</pub-id>
+</mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Erlendsson</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Rathje</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Heidarsson</surname><given-names>P. O.</given-names></name>; <name name-style="western"><surname>Poulsen</surname><given-names>F. M.</given-names></name>; <name name-style="western"><surname>Madsen</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Teilum</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Gether</surname><given-names>U.</given-names></name>
+<article-title>Protein interacting with C-kinase
+1 (PICK1) binding promiscuity relies on unconventional PSD-95/discs-large/ZO-1
+homology (PDZ) binding modes for nonclass II PDZ ligands</article-title>. <source>J. Biol. Chem.</source>
+<year>2014</year>, <volume>289</volume>, <fpage>25327</fpage>–<lpage>25340</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M114.548743</pub-id>.<pub-id pub-id-type="pmid">25023278</pub-id>
+<pub-id pub-id-type="pmcid">PMC4155694</pub-id></mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Pan</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Shen</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Shi</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Jin</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Xia</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>M.</given-names></name>
+<article-title>Clustering and synaptic targeting of PICK1 requires direct interaction
+between the PDZ domain and lipid membranes</article-title>. <source>EMBO J.</source>
+<year>2007</year>, <volume>26</volume>, <fpage>4576</fpage>–<lpage>4587</lpage>. <pub-id pub-id-type="doi">10.1038/sj.emboj.7601860</pub-id>.<pub-id pub-id-type="pmid">17914463</pub-id>
+<pub-id pub-id-type="pmcid">PMC2063473</pub-id></mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>Hillier</surname><given-names>B. J.</given-names></name>; <name name-style="western"><surname>Christopherson</surname><given-names>K. S.</given-names></name>; <name name-style="western"><surname>Prehoda</surname><given-names>K. E.</given-names></name>; <name name-style="western"><surname>Bredt</surname><given-names>D. S.</given-names></name>; <name name-style="western"><surname>Lim</surname><given-names>W. A.</given-names></name>
+<article-title>Unexpected
+modes of PDZ domain scaffolding revealed by structure of nNOS-syntrophin
+complex</article-title>. <source>Science</source>
+<year>1999</year>, <volume>284</volume>, <fpage>812</fpage>–<lpage>815</lpage>. <pub-id pub-id-type="doi">10.1126/science.284.5415.812</pub-id>.<pub-id pub-id-type="pmid">10221915</pub-id>
+</mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="journal" id="cit27"><name name-style="western"><surname>Ali</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>McAuley</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Luchow</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Knapp</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Joerger</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Ivarsson</surname><given-names>Y.</given-names></name>
+<article-title>Integrated analysis of Shank1 PDZ interactions with
+C-terminal and internal binding motifs</article-title>. <source>Curr.
+Res. Struct. Biol.</source>
+<year>2021</year>, <volume>3</volume>, <fpage>41</fpage>–<lpage>50</lpage>. <pub-id pub-id-type="doi">10.1016/j.crstbi.2021.01.001</pub-id>.<pub-id pub-id-type="pmid">34235485</pub-id>
+<pub-id pub-id-type="pmcid">PMC8244488</pub-id></mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Letsinger</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Yakel</surname><given-names>J. L.</given-names></name>
+<article-title>α7
+nicotinic acetylcholine receptors in the hippocampal
+circuit: taming complexity</article-title>. <source>Trends Neurosci.</source>
+<year>2022</year>, <volume>45</volume>, <fpage>145</fpage>–<lpage>157</lpage>. <pub-id pub-id-type="doi">10.1016/j.tins.2021.11.006</pub-id>.<pub-id pub-id-type="pmid">34916082</pub-id>
+<pub-id pub-id-type="pmcid">PMC8914277</pub-id></mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ochani</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Amella</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Tanovic</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Susarla</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Ulloa</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Al-Abed</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Czura</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Tracey</surname><given-names>K. J.</given-names></name>
+<article-title>Nicotinic acetylcholine
+receptor α7 subunit is an essential regulator of inflammation</article-title>. <source>Nature</source>
+<year>2003</year>, <volume>421</volume>, <fpage>384</fpage>–<lpage>388</lpage>. <pub-id pub-id-type="doi">10.1038/nature01339</pub-id>.<pub-id pub-id-type="pmid">12508119</pub-id>
+</mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Corradi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Bouzat</surname><given-names>C.</given-names></name>
+<article-title>Understanding the bases
+of function and modulation
+of α7 nicotinic receptors: implications for drug discovery</article-title>. <source>Mol. Pharmacol.</source>
+<year>2016</year>, <volume>90</volume>, <fpage>288</fpage>–<lpage>299</lpage>. <pub-id pub-id-type="doi">10.1124/mol.116.104240</pub-id>.<pub-id pub-id-type="pmid">27190210</pub-id>
+</mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Couturier</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bertrand</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Matter</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Hernandez</surname><given-names>M. C.</given-names></name>; <name name-style="western"><surname>Bertrand</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Millar</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Valera</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Barkas</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Ballivet</surname><given-names>M.</given-names></name>
+<article-title>A neuronal nicotinic acetylcholine
+receptor subunit
+(α7) is developmentally regulated and forms a homo-oligomeric
+channel blocked by α-BTX</article-title>. <source>Neuron</source>
+<year>1990</year>, <volume>5</volume>, <fpage>847</fpage>–<lpage>856</lpage>. <pub-id pub-id-type="doi">10.1016/0896-6273(90)90344-F</pub-id>.<pub-id pub-id-type="pmid">1702646</pub-id>
+</mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Pavlov</surname><given-names>V. A.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Czura</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Friedman</surname><given-names>S. G.</given-names></name>; <name name-style="western"><surname>Tracey</surname><given-names>K. J.</given-names></name>
+<article-title>The cholinergic
+anti-inflammatory pathway: a missing link in neuroimmunomodulation</article-title>. <source>Mol. Med.</source>
+<year>2003</year>, <volume>9</volume>, <fpage>125</fpage>–<lpage>134</lpage>. <pub-id pub-id-type="doi">10.1007/BF03402177</pub-id>.<pub-id pub-id-type="pmid">14571320</pub-id>
+<pub-id pub-id-type="pmcid">PMC1430829</pub-id></mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Pavlov</surname><given-names>V. A.</given-names></name>; <name name-style="western"><surname>Tracey</surname><given-names>K. J.</given-names></name>
+<article-title>The cholinergic
+anti-inflammatory pathway</article-title>. <source>Brain Behav. Immun.</source>
+<year>2005</year>, <volume>19</volume>, <fpage>493</fpage>–<lpage>499</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbi.2005.03.015</pub-id>.<pub-id pub-id-type="pmid">15922555</pub-id>
+</mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Freedman</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Hall</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Adler</surname><given-names>L. E.</given-names></name>; <name name-style="western"><surname>Leonard</surname><given-names>S.</given-names></name>
+<article-title>Evidence in postmortem
+brain tissue for decreased numbers of hippocampal nicotinic receptors
+in schizophrenia</article-title>. <source>Biol. Psychiatr.</source>
+<year>1995</year>, <volume>38</volume>, <fpage>22</fpage>–<lpage>33</lpage>. <pub-id pub-id-type="doi">10.1016/0006-3223(94)00252-X</pub-id>.<pub-id pub-id-type="pmid">7548469</pub-id></mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Gotti</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Moretti</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Bohr</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Ziabreva</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Vailati</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Longhi</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Riganti</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Gaimarri</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>McKeith</surname><given-names>I. G.</given-names></name>; <name name-style="western"><surname>Perry</surname><given-names>R. H.</given-names></name>; <name name-style="western"><surname>Aarsland</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Larsen</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Sher</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Beattie</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Clementi</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Court</surname><given-names>J. A.</given-names></name>
+<article-title>Selective
+nicotinic
+acetylcholine receptor subunit deficits identified in Alzheimer’s
+disease, Parkinson’s disease and dementia with Lewy bodies
+by immunoprecipitation</article-title>. <source>Neurobiol. Dis.</source>
+<year>2006</year>, <volume>23</volume>, <fpage>481</fpage>–<lpage>489</lpage>. <pub-id pub-id-type="doi">10.1016/j.nbd.2006.04.005</pub-id>.<pub-id pub-id-type="pmid">16759874</pub-id>
+</mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Bondarenko</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Coleman</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>SARS-CoV-2 spike protein
+downregulates cell surface α7nAChR
+through a helical Motif in the spike neck</article-title>. <source>ACS
+Chem. Neurosci.</source>
+<year>2023</year>, <volume>14</volume>, <fpage>689</fpage>–<lpage>698</lpage>. <pub-id pub-id-type="doi">10.1021/acschemneuro.2c00610</pub-id>.<pub-id pub-id-type="pmid">36745901</pub-id>
+<pub-id pub-id-type="pmcid">PMC9923440</pub-id></mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>Jones</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Buckingham</surname><given-names>S. D.</given-names></name>; <name name-style="western"><surname>Sattelle</surname><given-names>D. B.</given-names></name>
+<article-title>Proteins interacting with nicotinic
+acetylcholine receptors: expanding functional and therapeutic horizons</article-title>. <source>Trends Pharmacol. Sci.</source>
+<year>2010</year>, <volume>31</volume>, <fpage>455</fpage>–<lpage>462</lpage>. <pub-id pub-id-type="doi">10.1016/j.tips.2010.07.001</pub-id>.<pub-id pub-id-type="pmid">20674046</pub-id>
+</mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>Elkins</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Papagrigoriou</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Berridge</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Phillips</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gileadi</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Savitsky</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Doyle</surname><given-names>D. A.</given-names></name>
+<article-title>Structure of PICK1
+and other PDZ domains obtained with the help of self-binding C-terminal
+extensions</article-title>. <source>Protein Sci.</source>
+<year>2007</year>, <volume>16</volume>, <fpage>683</fpage>–<lpage>694</lpage>. <pub-id pub-id-type="doi">10.1110/ps.062657507</pub-id>.<pub-id pub-id-type="pmid">17384233</pub-id>
+<pub-id pub-id-type="pmcid">PMC2203335</pub-id></mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Lin</surname><given-names>E. Y. S.</given-names></name>; <name name-style="western"><surname>Silvian</surname><given-names>L. F.</given-names></name>; <name name-style="western"><surname>Marcotte</surname><given-names>D. J.</given-names></name>; <name name-style="western"><surname>Banos</surname><given-names>C. C.</given-names></name>; <name name-style="western"><surname>Jow</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Chan</surname><given-names>T. R.</given-names></name>; <name name-style="western"><surname>Arduini</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Qian</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Baker</surname><given-names>D. P.</given-names></name>; <name name-style="western"><surname>Bergeron</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Hession</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Huganir</surname><given-names>R. L.</given-names></name>; <name name-style="western"><surname>Borenstein</surname><given-names>C. F.</given-names></name>; <name name-style="western"><surname>Enyedy</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Zou</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Rohde</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Wittmann</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kumaravel</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Rhodes</surname><given-names>K. J.</given-names></name>; <name name-style="western"><surname>Scannevin</surname><given-names>R. H.</given-names></name>; <name name-style="western"><surname>Dunah</surname><given-names>A. W.</given-names></name>; <name name-style="western"><surname>Guckian</surname><given-names>K. M.</given-names></name>
+<article-title>Potent PDZ-domain PICK1 inhibitors
+that modulate amyloid beta-mediated synaptic dysfunction</article-title>. <source>Sci. Rep.</source>
+<year>2018</year>, <volume>8</volume>, <fpage>13438</fpage><pub-id pub-id-type="doi">10.1038/s41598-018-31680-3</pub-id>.<pub-id pub-id-type="pmid">30194389</pub-id>
+<pub-id pub-id-type="pmcid">PMC6128908</pub-id></mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="journal" id="cit40"><name name-style="western"><surname>Bondarenko</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Singewald</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Haloi</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Howard</surname><given-names>R. J.</given-names></name>; <name name-style="western"><surname>Lindahl</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Structural
+Elucidation of Ivermectin binding to α7nAChR and the induced
+channel desensitization</article-title>. <source>ACS Chem. Neurosci.</source>
+<year>2023</year>, <volume>14</volume>, <fpage>1156</fpage>–<lpage>1165</lpage>. <pub-id pub-id-type="doi">10.1021/acschemneuro.2c00783</pub-id>.<pub-id pub-id-type="pmid">36821490</pub-id>
+<pub-id pub-id-type="pmcid">PMC10020961</pub-id></mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="journal" id="cit41"><name name-style="western"><surname>Noviello</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Gharpure</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Mukhtasimova</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Cabuco</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Baxter</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Borek</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Sine</surname><given-names>S. M.</given-names></name>; <name name-style="western"><surname>Hibbs</surname><given-names>R. E.</given-names></name>
+<article-title>Structure and gating
+mechanism of the α7 nicotinic acetylcholine receptor</article-title>. <source>Cell</source>
+<year>2021</year>, <volume>184</volume>, <fpage>2121</fpage>–<lpage>2134 e13</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2021.02.049</pub-id>.<pub-id pub-id-type="pmid">33735609</pub-id>
+<pub-id pub-id-type="pmcid">PMC8135066</pub-id></mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="journal" id="cit42"><name name-style="western"><surname>Zhao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Eric Xu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Tian</surname><given-names>C.</given-names></name>
+<article-title>Structural basis of human α7
+nicotinic acetylcholine receptor activation</article-title>. <source>Cell Res.</source>
+<year>2021</year>, <volume>31</volume>, <fpage>713</fpage>–<lpage>716</lpage>. <pub-id pub-id-type="doi">10.1038/s41422-021-00509-6</pub-id>.<pub-id pub-id-type="pmid">33958730</pub-id>
+<pub-id pub-id-type="pmcid">PMC8169775</pub-id></mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Mayer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Meyer</surname><given-names>B.</given-names></name>
+<article-title>Characterization of
+ligand binding by saturation transfer difference
+NMR spectroscopy</article-title>. <source>Angew. Chem., Int. Ed.</source>
+<year>1999</year>, <volume>38</volume>, <fpage>1784</fpage>–<lpage>1788</lpage>. <pub-id pub-id-type="doi">10.1002/(SICI)1521-3773(19990614)38:12&lt;1784::AID-ANIE1784&gt;3.0.CO;2-Q</pub-id>.<pub-id pub-id-type="pmid">29711196</pub-id></mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Bondarenko</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Mowrey</surname><given-names>D. D.</given-names></name>; <name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Seyoum</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>NMR structures of the
+human α7 nAChR transmembrane domain and
+associated anesthetic binding sites</article-title>. <source>Biochim.
+Biophys. Acta</source>
+<year>2014</year>, <volume>1838</volume>, <fpage>1389</fpage>–<lpage>1395</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbamem.2013.12.018</pub-id>.<pub-id pub-id-type="pmid">24384062</pub-id>
+<pub-id pub-id-type="pmcid">PMC4003566</pub-id></mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Bondarenko</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Wells</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Singewald</surname><given-names>K. C.</given-names></name>; <name name-style="western"><surname>Saxena</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>(19)F paramagnetic
+relaxation-based NMR for quaternary structural restraints of ion channels</article-title>. <source>ACS Chem. Biol.</source>
+<year>2019</year>, <volume>14</volume>, <fpage>2160</fpage>–<lpage>2165</lpage>. <pub-id pub-id-type="doi">10.1021/acschembio.9b00692</pub-id>.<pub-id pub-id-type="pmid">31525026</pub-id>
+<pub-id pub-id-type="pmcid">PMC7092367</pub-id></mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Fanning</surname><given-names>A. S.</given-names></name>; <name name-style="western"><surname>Anderson</surname><given-names>J. M.</given-names></name>
+<article-title>Protein-protein interactions: PDZ domain networks</article-title>. <source>Curr. Biol.</source>
+<year>1996</year>, <volume>6</volume>, <fpage>1385</fpage>–<lpage>1388</lpage>. <pub-id pub-id-type="doi">10.1016/S0960-9822(96)00737-3</pub-id>.<pub-id pub-id-type="pmid">8939589</pub-id>
+</mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Thorsen</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Madsen</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Dyhring</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Bach</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Peters</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Stromgaard</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Gether</surname><given-names>U.</given-names></name>
+<article-title>A fluorescence polarization based
+screening assay for identification of small molecule inhibitors of
+the PICK1 PDZ domain</article-title>. <source>Comb. Chem. High Throughput
+Screen.</source>
+<year>2011</year>, <volume>14</volume>, <fpage>590</fpage>–<lpage>600</lpage>. <pub-id pub-id-type="doi">10.2174/138620711796367201</pub-id>.<pub-id pub-id-type="pmid">21534917</pub-id>
+</mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Thorsen</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Madsen</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Rebola</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Rathje</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Anggono</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Bach</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Moreira</surname><given-names>I. S.</given-names></name>; <name name-style="western"><surname>Stuhr-Hansen</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Dyhring</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Peters</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Beuming</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Huganir</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Weinstein</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Mulle</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Stromgaard</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Ronn</surname><given-names>L. C.</given-names></name>; <name name-style="western"><surname>Gether</surname><given-names>U.</given-names></name>
+<article-title>Identification of a small-molecule
+inhibitor of the PICK1 PDZ domain that inhibits hippocampal LTP and
+LTD</article-title>. <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>2010</year>, <volume>107</volume>, <fpage>413</fpage>–<lpage>418</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.0902225107</pub-id>.<pub-id pub-id-type="pmid">20018661</pub-id>
+<pub-id pub-id-type="pmcid">PMC2806717</pub-id></mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="journal" id="cit49"><name name-style="western"><surname>van
+Zundert</surname><given-names>G. C. P.</given-names></name>; <name name-style="western"><surname>Rodrigues</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Trellet</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Schmitz</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Kastritis</surname><given-names>P. L.</given-names></name>; <name name-style="western"><surname>Karaca</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Melquiond</surname><given-names>A. S. J.</given-names></name>; <name name-style="western"><surname>van Dijk</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>de Vries</surname><given-names>S. J.</given-names></name>; <name name-style="western"><surname>Bonvin</surname><given-names>A.</given-names></name>
+<article-title>The HADDOCK2.2 web
+server: user-friendly integrative modeling of biomolecular complexes</article-title>. <source>J. Mol. Biol.</source>
+<year>2016</year>, <volume>428</volume>, <fpage>720</fpage>–<lpage>725</lpage>. <pub-id pub-id-type="doi">10.1016/j.jmb.2015.09.014</pub-id>.<pub-id pub-id-type="pmid">26410586</pub-id>
+</mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="journal" id="cit50"><name name-style="western"><surname>Honorato</surname><given-names>R. V.</given-names></name>; <name name-style="western"><surname>Koukos</surname><given-names>P. I.</given-names></name>; <name name-style="western"><surname>Jimenez-Garcia</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Tsaregorodtsev</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Verlato</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Giachetti</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Rosato</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Bonvin</surname><given-names>A.</given-names></name>
+<article-title>Structural
+biology in the clouds: the WeNMR-EOSC ecosystem</article-title>. <source>Front. Mol. Biosci.</source>
+<year>2021</year>, <volume>8</volume>, <fpage>729513</fpage><pub-id pub-id-type="doi">10.3389/fmolb.2021.729513</pub-id>.<pub-id pub-id-type="pmid">34395534</pub-id>
+<pub-id pub-id-type="pmcid">PMC8356364</pub-id></mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="journal" id="cit51"><name name-style="western"><surname>Nourry</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Grant</surname><given-names>S. G.</given-names></name>; <name name-style="western"><surname>Borg</surname><given-names>J. P.</given-names></name>
+<article-title>PDZ domain
+proteins: plug and play!</article-title>. <source>Sci. STKE</source>
+<year>2003</year>, <volume>2003</volume>, <fpage>RE7</fpage><pub-id pub-id-type="doi">10.1126/scisignal.1792003re7</pub-id>.<pub-id pub-id-type="pmid">12709532</pub-id>
+</mixed-citation></ref><ref id="ref52"><mixed-citation publication-type="journal" id="cit52"><name name-style="western"><surname>Jones</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Thornton</surname><given-names>J. M.</given-names></name>
+<article-title>Principles of protein-protein interactions</article-title>. <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>1996</year>, <volume>93</volume>, <fpage>13</fpage>–<lpage>20</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.93.1.13</pub-id>.<pub-id pub-id-type="pmid">8552589</pub-id>
+<pub-id pub-id-type="pmcid">PMC40170</pub-id></mixed-citation></ref><ref id="ref53"><mixed-citation publication-type="journal" id="cit53"><name name-style="western"><surname>Wong</surname><given-names>H. C.</given-names></name>; <name name-style="western"><surname>Bourdelas</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Krauss</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>H. J.</given-names></name>; <name name-style="western"><surname>Shao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Mlodzik</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Shi</surname><given-names>D. L.</given-names></name>; <name name-style="western"><surname>Zheng</surname><given-names>J.</given-names></name>
+<article-title>Direct binding of the
+PDZ domain of dishevelled to a conserved internal sequence in the
+C-terminal region of frizzled</article-title>. <source>Mol. Cell</source>
+<year>2003</year>, <volume>12</volume>, <fpage>1251</fpage>–<lpage>1260</lpage>. <pub-id pub-id-type="doi">10.1016/S1097-2765(03)00427-1</pub-id>.<pub-id pub-id-type="pmid">14636582</pub-id>
+<pub-id pub-id-type="pmcid">PMC4381837</pub-id></mixed-citation></ref><ref id="ref54"><mixed-citation publication-type="journal" id="cit54"><name name-style="western"><surname>He</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Liwo</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Weinstein</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Scheraga</surname><given-names>H. A.</given-names></name>
+<article-title>PDZ binding to the
+BAR domain of PICK1 is elucidated by coarse-grained molecular dynamics</article-title>. <source>J. Mol. Biol.</source>
+<year>2011</year>, <volume>405</volume>, <fpage>298</fpage>–<lpage>314</lpage>. <pub-id pub-id-type="doi">10.1016/j.jmb.2010.10.051</pub-id>.<pub-id pub-id-type="pmid">21050858</pub-id>
+<pub-id pub-id-type="pmcid">PMC3008210</pub-id></mixed-citation></ref><ref id="ref55"><mixed-citation publication-type="journal" id="cit55"><name name-style="western"><surname>Stevens</surname><given-names>A. O.</given-names></name>; <name name-style="western"><surname>He</surname><given-names>Y.</given-names></name>
+<article-title>Residue-level contact
+reveals modular domain interactions of PICK1
+are driven by both electrostatic and hydrophobic forces</article-title>. <source>Front. Mol. Biosci.</source>
+<year>2021</year>, <volume>7</volume>, <fpage>616135</fpage><pub-id pub-id-type="doi">10.3389/fmolb.2020.616135</pub-id>.<pub-id pub-id-type="pmid">33585564</pub-id>
+<pub-id pub-id-type="pmcid">PMC7873044</pub-id></mixed-citation></ref><ref id="ref56"><mixed-citation publication-type="journal" id="cit56"><name name-style="western"><surname>Lu</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Ziff</surname><given-names>E. B.</given-names></name>
+<article-title>PICK1 interacts
+with ABP/GRIP to regulate AMPA receptor
+trafficking</article-title>. <source>Neuron</source>
+<year>2005</year>, <volume>47</volume>, <fpage>407</fpage>–<lpage>421</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2005.07.006</pub-id>.<pub-id pub-id-type="pmid">16055064</pub-id>
+</mixed-citation></ref><ref id="ref57"><mixed-citation publication-type="journal" id="cit57"><name name-style="western"><surname>Madasu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Boczkowska</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Bethoney</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Zwolak</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Rebowski</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Svitkina</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Dominguez</surname><given-names>R.</given-names></name>
+<article-title>PICK1 is implicated
+in organelle motility in an Arp2/3 complex-independent manner</article-title>. <source>Mol. Biol. Cell</source>
+<year>2015</year>, <volume>26</volume>, <fpage>1308</fpage>–<lpage>1322</lpage>. <pub-id pub-id-type="doi">10.1091/mbc.E14-10-1448</pub-id>.<pub-id pub-id-type="pmid">25657323</pub-id>
+<pub-id pub-id-type="pmcid">PMC4454178</pub-id></mixed-citation></ref><ref id="ref58"><mixed-citation publication-type="journal" id="cit58"><name name-style="western"><surname>Karlsen</surname><given-names>M. L.</given-names></name>; <name name-style="western"><surname>Thorsen</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Johner</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Ammendrup-Johnsen</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Erlendsson</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Tian</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Simonsen</surname><given-names>J. B.</given-names></name>; <name name-style="western"><surname>Hoiberg-Nielsen</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Christensen</surname><given-names>N. M.</given-names></name>; <name name-style="western"><surname>Khelashvili</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Streicher</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Teilum</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Vestergaard</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Weinstein</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Gether</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Arleth</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Madsen</surname><given-names>K. L.</given-names></name>
+<article-title>Structure of dimeric
+and tetrameric complexes of the BAR domain protein PICK1 determined
+by small-angle X-ray scattering</article-title>. <source>Structure</source>
+<year>2015</year>, <volume>23</volume>, <fpage>1258</fpage>–<lpage>1270</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2015.04.020</pub-id>.<pub-id pub-id-type="pmid">26073603</pub-id>
+<pub-id pub-id-type="pmcid">PMC4502314</pub-id></mixed-citation></ref><ref id="ref59"><mixed-citation publication-type="journal" id="cit59"><name name-style="western"><surname>Vistrup-Parry</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Johansen</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Bach</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Buch-Larsen</surname><given-names>S. C.</given-names></name>; <name name-style="western"><surname>Bartling</surname><given-names>C. R. O.</given-names></name>; <name name-style="western"><surname>Ma</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Clemmensen</surname><given-names>L. S.</given-names></name>; <name name-style="western"><surname>Nielsen</surname><given-names>M. L.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Stromgaard</surname><given-names>K.</given-names></name>
+<article-title>Site-specific
+phosphorylation of PSD-95 dynamically regulates the postsynaptic density
+as observed by phase separation</article-title>. <source>iScience</source>
+<year>2021</year>, <volume>24</volume>, <fpage>103268</fpage><pub-id pub-id-type="doi">10.1016/j.isci.2021.103268</pub-id>.<pub-id pub-id-type="pmid">34761188</pub-id>
+<pub-id pub-id-type="pmcid">PMC8567388</pub-id></mixed-citation></ref><ref id="ref60"><mixed-citation publication-type="journal" id="cit60"><name name-style="western"><surname>Gomez-Varela</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Schmidt</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Schoellerman</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Peters</surname><given-names>E. C.</given-names></name>; <name name-style="western"><surname>Berg</surname><given-names>D. K.</given-names></name>
+<article-title>PMCA2 via
+PSD-95 controls calcium signaling by α7-containing nicotinic
+acetylcholine receptors on Aspiny interneurons</article-title>. <source>J. Neurosci.</source>
+<year>2012</year>, <volume>32</volume>, <fpage>6894</fpage>–<lpage>6905</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.5972-11.2012</pub-id>.<pub-id pub-id-type="pmid">22593058</pub-id>
+<pub-id pub-id-type="pmcid">PMC3369694</pub-id></mixed-citation></ref><ref id="ref61"><mixed-citation publication-type="journal" id="cit61"><name name-style="western"><surname>McEachern</surname><given-names>E. P.</given-names></name>; <name name-style="western"><surname>Coley</surname><given-names>A. A.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>S. S.</given-names></name>; <name name-style="western"><surname>Gao</surname><given-names>W. J.</given-names></name>
+<article-title>PSD-95 deficiency
+alters GABAergic inhibition in the prefrontal cortex</article-title>. <source>Neuropharmacology</source>
+<year>2020</year>, <volume>179</volume>, <fpage>108277</fpage><pub-id pub-id-type="doi">10.1016/j.neuropharm.2020.108277</pub-id>.<pub-id pub-id-type="pmid">32818520</pub-id>
+<pub-id pub-id-type="pmcid">PMC7572776</pub-id></mixed-citation></ref><ref id="ref62"><mixed-citation publication-type="journal" id="cit62"><name name-style="western"><surname>Danielson</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Perez de Arce</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Cimini</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Wamhoff</surname><given-names>E. C.</given-names></name>; <name name-style="western"><surname>Singh</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Cottrell</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Carpenter</surname><given-names>A. E.</given-names></name>; <name name-style="western"><surname>Bathe</surname><given-names>M.</given-names></name>
+<article-title>Molecular diversity
+of glutamatergic and GABAergic synapses from multiplexed fluorescence
+imaging</article-title>. <source>eNeuro</source>
+<year>2021</year>, <volume>8</volume>, <elocation-id>ENEURO.0286-20.2020</elocation-id><pub-id pub-id-type="doi">10.1523/eneuro.0286-20.2020</pub-id>.<pub-id pub-id-type="pmcid">PMC7877457</pub-id><pub-id pub-id-type="pmid">33355295</pub-id></mixed-citation></ref><ref id="ref63"><mixed-citation publication-type="journal" id="cit63"><name name-style="western"><surname>Phillips</surname><given-names>W. D.</given-names></name>; <name name-style="western"><surname>Kopta</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Blount</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Gardner</surname><given-names>P. D.</given-names></name>; <name name-style="western"><surname>Steinbach</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Merlie</surname><given-names>J. P.</given-names></name>
+<article-title>ACh receptor-rich membrane domains
+organized in fibroblasts
+by recombinant 43-kilodalton protein</article-title>. <source>Science</source>
+<year>1991</year>, <volume>251</volume>, <fpage>568</fpage>–<lpage>570</lpage>. <pub-id pub-id-type="doi">10.1126/science.1703661</pub-id>.<pub-id pub-id-type="pmid">1703661</pub-id>
+</mixed-citation></ref><ref id="ref64"><mixed-citation publication-type="journal" id="cit64"><name name-style="western"><surname>Froehner</surname><given-names>S. C.</given-names></name>; <name name-style="western"><surname>Luetje</surname><given-names>C. W.</given-names></name>; <name name-style="western"><surname>Scotland</surname><given-names>P. B.</given-names></name>; <name name-style="western"><surname>Patrick</surname><given-names>J.</given-names></name>
+<article-title>The postsynaptic
+43K
+protein clusters muscle nicotinic acetylcholine receptors in Xenopus
+oocytes</article-title>. <source>Neuron</source>
+<year>1990</year>, <volume>5</volume>, <fpage>403</fpage>–<lpage>410</lpage>. <pub-id pub-id-type="doi">10.1016/0896-6273(90)90079-U</pub-id>.<pub-id pub-id-type="pmid">1698395</pub-id>
+</mixed-citation></ref><ref id="ref65"><mixed-citation publication-type="journal" id="cit65"><name name-style="western"><surname>Gautam</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Noakes</surname><given-names>P. G.</given-names></name>; <name name-style="western"><surname>Mudd</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Nichol</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Chu</surname><given-names>G. C.</given-names></name>; <name name-style="western"><surname>Sanes</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Merlie</surname><given-names>J. P.</given-names></name>
+<article-title>Failure of postsynaptic
+specialization
+to develop at neuromuscular junctions of rapsyn-deficient mice</article-title>. <source>Nature</source>
+<year>1995</year>, <volume>377</volume>, <fpage>232</fpage>–<lpage>236</lpage>. <pub-id pub-id-type="doi">10.1038/377232a0</pub-id>.<pub-id pub-id-type="pmid">7675108</pub-id>
+</mixed-citation></ref><ref id="ref66"><mixed-citation publication-type="journal" id="cit66"><name name-style="western"><surname>Yang</surname><given-names>S. H.</given-names></name>; <name name-style="western"><surname>Armson</surname><given-names>P. F.</given-names></name>; <name name-style="western"><surname>Cha</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Phillips</surname><given-names>W. D.</given-names></name>
+<article-title>Clustering of GABAA
+receptors by rapsyn/43kD protein in vitro</article-title>. <source>Mol.
+Cell. Neurosci.</source>
+<year>1997</year>, <volume>8</volume>, <fpage>430</fpage>–<lpage>438</lpage>. <pub-id pub-id-type="doi">10.1006/mcne.1997.0597</pub-id>.<pub-id pub-id-type="pmid">9143560</pub-id>
+</mixed-citation></ref><ref id="ref67"><mixed-citation publication-type="journal" id="cit67"><name name-style="western"><surname>Kassner</surname><given-names>P. D.</given-names></name>; <name name-style="western"><surname>Conroy</surname><given-names>W. G.</given-names></name>; <name name-style="western"><surname>Berg</surname><given-names>D. K.</given-names></name>
+<article-title>Organizing
+effects of rapsyn on neuronal
+nicotinic acetylcholine receptors</article-title>. <source>Mol. Cell.
+Neurosci.</source>
+<year>1998</year>, <volume>10</volume>, <fpage>258</fpage>–<lpage>270</lpage>. <pub-id pub-id-type="doi">10.1006/mcne.1998.0664</pub-id>.<pub-id pub-id-type="pmid">9618217</pub-id></mixed-citation></ref><ref id="ref68"><mixed-citation publication-type="journal" id="cit68"><name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Bedford</surname><given-names>F. K.</given-names></name>; <name name-style="western"><surname>Brandon</surname><given-names>N. J.</given-names></name>; <name name-style="western"><surname>Moss</surname><given-names>S. J.</given-names></name>; <name name-style="western"><surname>Olsen</surname><given-names>R. W.</given-names></name>
+<article-title>GABA(A)-receptor-associated
+protein links GABA(A) receptors and the cytoskeleton</article-title>. <source>Nature</source>
+<year>1999</year>, <volume>397</volume>, <fpage>69</fpage>–<lpage>72</lpage>. <pub-id pub-id-type="doi">10.1038/16264</pub-id>.<pub-id pub-id-type="pmid">9892355</pub-id>
+</mixed-citation></ref><ref id="ref69"><mixed-citation publication-type="journal" id="cit69"><name name-style="western"><surname>Liu</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Berg</surname><given-names>D. K.</given-names></name>
+<article-title>Actin filaments
+and the opposing actions of CaM kinase
+II and calcineurin in regulating α7-containing nicotinic receptors
+on chick ciliary ganglion neurons</article-title>. <source>J. Neurosci.</source>
+<year>1999</year>, <volume>19</volume>, <fpage>10280</fpage>–<lpage>10288</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.19-23-10280.1999</pub-id>.<pub-id pub-id-type="pmid">10575025</pub-id>
+<pub-id pub-id-type="pmcid">PMC6782428</pub-id></mixed-citation></ref><ref id="ref70"><mixed-citation publication-type="journal" id="cit70"><name name-style="western"><surname>Shoop</surname><given-names>R. D.</given-names></name>; <name name-style="western"><surname>Yamada</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Berg</surname><given-names>D. K.</given-names></name>
+<article-title>Cytoskeletal
+links of neuronal acetylcholine
+receptors containing α7 subunits</article-title>. <source>J. Neurosci.</source>
+<year>2000</year>, <volume>20</volume>, <fpage>4021</fpage>–<lpage>4029</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.20-11-04021.2000</pub-id>.<pub-id pub-id-type="pmid">10818137</pub-id>
+<pub-id pub-id-type="pmcid">PMC6772650</pub-id></mixed-citation></ref><ref id="ref71"><mixed-citation publication-type="journal" id="cit71"><name name-style="western"><surname>Roth</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Berg</surname><given-names>D. K.</given-names></name>
+<article-title>Large clusters of
+α7-containing nicotinic acetylcholine
+receptors on chick spinal cord neurons</article-title>. <source>J. Comp.
+Neurol.</source>
+<year>2003</year>, <volume>465</volume>, <fpage>195</fpage>–<lpage>204</lpage>. <pub-id pub-id-type="doi">10.1002/cne.10856</pub-id>.<pub-id pub-id-type="pmid">12949781</pub-id>
+</mixed-citation></ref><ref id="ref72"><mixed-citation publication-type="journal" id="cit72"><name name-style="western"><surname>Conroy</surname><given-names>W. G.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Nai</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Coggan</surname><given-names>J. S.</given-names></name>; <name name-style="western"><surname>Berg</surname><given-names>D. K.</given-names></name>
+<article-title>PDZ-containing proteins
+provide a functional postsynaptic scaffold for nicotinic receptors
+in neurons</article-title>. <source>Neuron</source>
+<year>2003</year>, <volume>38</volume>, <fpage>759</fpage>–<lpage>771</lpage>. <pub-id pub-id-type="doi">10.1016/S0896-6273(03)00324-6</pub-id>.<pub-id pub-id-type="pmid">12797960</pub-id>
+</mixed-citation></ref><ref id="ref73"><mixed-citation publication-type="journal" id="cit73"><name name-style="western"><surname>Li</surname><given-names>Z. L.</given-names></name>; <name name-style="western"><surname>Gou</surname><given-names>C. Y.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>W. H.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Cui</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Duan</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Y.</given-names></name>
+<article-title>A novel effect of PDLIM5 in α7
+nicotinic acetylcholine receptor upregulation and surface expression</article-title>. <source>Cell. Mol. Life Sci.</source>
+<year>2022</year>, <volume>79</volume>, <fpage>64</fpage><pub-id pub-id-type="doi">10.1007/s00018-021-04115-y</pub-id>.<pub-id pub-id-type="pmid">35013841</pub-id>
+<pub-id pub-id-type="pmcid">PMC11072317</pub-id></mixed-citation></ref><ref id="ref74"><mixed-citation publication-type="journal" id="cit74"><name name-style="western"><surname>Allison</surname><given-names>D. W.</given-names></name>; <name name-style="western"><surname>Gelfand</surname><given-names>V. I.</given-names></name>; <name name-style="western"><surname>Spector</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Craig</surname><given-names>A. M.</given-names></name>
+<article-title>Role of actin in
+anchoring postsynaptic receptors in cultured hippocampal neurons:
+differential attachment of NMDA versus AMPA receptors</article-title>. <source>J. Neurosci.</source>
+<year>1998</year>, <volume>18</volume>, <fpage>2423</fpage>–<lpage>2436</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.18-07-02423.1998</pub-id>.<pub-id pub-id-type="pmid">9502803</pub-id>
+<pub-id pub-id-type="pmcid">PMC6793094</pub-id></mixed-citation></ref><ref id="ref75"><mixed-citation publication-type="journal" id="cit75"><name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Alvarez</surname><given-names>F. J.</given-names></name>; <name name-style="western"><surname>Reinert</surname><given-names>N. J.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Xiao</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Functional human α7
+nicotinic acetylcholine receptor (nAChR) generated from Escherichia
+coli</article-title>. <source>J. Biol. Chem.</source>
+<year>2016</year>, <volume>291</volume>, <fpage>18276</fpage>–<lpage>18282</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M116.729970</pub-id>.<pub-id pub-id-type="pmid">27385587</pub-id>
+<pub-id pub-id-type="pmcid">PMC5000075</pub-id></mixed-citation></ref><ref id="ref76"><mixed-citation publication-type="journal" id="cit76"><name name-style="western"><surname>Kinde</surname><given-names>M. N.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Lawless</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Mowrey</surname><given-names>D. D.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Saxena</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Conformational changes
+underlying desensitization of the pentameric ligand-gated ion channel
+ELIC</article-title>. <source>Structure</source>
+<year>2015</year>, <volume>23</volume>, <fpage>995</fpage>–<lpage>1004</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2015.03.017</pub-id>.<pub-id pub-id-type="pmid">25960405</pub-id>
+<pub-id pub-id-type="pmcid">PMC4456284</pub-id></mixed-citation></ref><ref id="ref77"><mixed-citation publication-type="journal" id="cit77"><name name-style="western"><surname>Delaglio</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Grzesiek</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Vuister</surname><given-names>G. W.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Pfeifer</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Bax</surname><given-names>A.</given-names></name>
+<article-title>NMRPipe: a multidimensional spectral
+processing system based on UNIX
+pipes</article-title>. <source>J. Biomol. NMR</source>
+<year>1995</year>, <volume>6</volume>, <fpage>277</fpage>–<lpage>293</lpage>. <pub-id pub-id-type="doi">10.1007/bf00197809</pub-id>.<pub-id pub-id-type="pmid">8520220</pub-id>
+</mixed-citation></ref><ref id="ref78"><mixed-citation publication-type="journal" id="cit78"><name name-style="western"><surname>Lee</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Tonelli</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Markley</surname><given-names>J. L.</given-names></name>
+<article-title>NMRFAM-SPARKY: enhanced software
+for biomolecular NMR spectroscopy</article-title>. <source>Bioinformatics</source>
+<year>2015</year>, <volume>31</volume>, <fpage>1325</fpage>–<lpage>1327</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btu830</pub-id>.<pub-id pub-id-type="pmid">25505092</pub-id>
+<pub-id pub-id-type="pmcid">PMC4393527</pub-id></mixed-citation></ref><ref id="ref79"><mixed-citation publication-type="computer-program" id="cit79"><person-group person-group-type="allauthors"><name name-style="western"><surname>Goddard</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Kneller</surname><given-names>D.</given-names></name></person-group><source>Sparky 3
+NMR Software</source>; <publisher-name>University of California</publisher-name>: <publisher-loc>San Francisco</publisher-loc>, <year>2001</year>.</mixed-citation></ref><ref id="ref80"><mixed-citation publication-type="journal" id="cit80"><name name-style="western"><surname>Solomon</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Bloembergen</surname><given-names>N.</given-names></name>
+<article-title>Nuclear magnetic
+interactions in the Hf molecule</article-title>. <source>J. Chem. Phys.</source>
+<year>1956</year>, <volume>25</volume>, <fpage>261</fpage>–<lpage>266</lpage>. <pub-id pub-id-type="doi">10.1063/1.1742867</pub-id>.</mixed-citation></ref><ref id="ref81"><mixed-citation publication-type="journal" id="cit81"><name name-style="western"><surname>Ramachandran</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kota</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Ding</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Dokholyan</surname><given-names>N. V.</given-names></name>
+<article-title>Automated
+minimization of steric clashes in protein structures</article-title>. <source>Proteins</source>
+<year>2011</year>, <volume>79</volume>, <fpage>261</fpage>–<lpage>270</lpage>. <pub-id pub-id-type="doi">10.1002/prot.22879</pub-id>.<pub-id pub-id-type="pmid">21058396</pub-id>
+<pub-id pub-id-type="pmcid">PMC3058769</pub-id></mixed-citation></ref><ref id="ref82"><mixed-citation publication-type="journal" id="cit82"><name name-style="western"><surname>Chen</surname><given-names>V. B.</given-names></name>; <name name-style="western"><surname>Arendall</surname><given-names>W. B.</given-names><suffix>3rd</suffix></name>; <name name-style="western"><surname>Headd</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Keedy</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Immormino</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Kapral</surname><given-names>G. J.</given-names></name>; <name name-style="western"><surname>Murray</surname><given-names>L. W.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>J. S.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>D. C.</given-names></name>
+<article-title>MolProbity: all-atom structure validation for macromolecular
+crystallography</article-title>. <source>Acta Crystallogr., Sect. D:
+Biol. Crystallogr.</source>
+<year>2010</year>, <volume>66</volume>, <fpage>12</fpage>–<lpage>21</lpage>. <pub-id pub-id-type="doi">10.1107/S0907444909042073</pub-id>.<pub-id pub-id-type="pmid">20057044</pub-id>
+<pub-id pub-id-type="pmcid">PMC2803126</pub-id></mixed-citation></ref><ref id="ref83"><mixed-citation publication-type="journal" id="cit83"><name name-style="western"><surname>Adams</surname><given-names>P. D.</given-names></name>; <name name-style="western"><surname>Afonine</surname><given-names>P. V.</given-names></name>; <name name-style="western"><surname>Bunkoczi</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>V. B.</given-names></name>; <name name-style="western"><surname>Davis</surname><given-names>I. W.</given-names></name>; <name name-style="western"><surname>Echols</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Headd</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Hung</surname><given-names>L. W.</given-names></name>; <name name-style="western"><surname>Kapral</surname><given-names>G. J.</given-names></name>; <name name-style="western"><surname>Grosse-Kunstleve</surname><given-names>R. W.</given-names></name>; <name name-style="western"><surname>McCoy</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Moriarty</surname><given-names>N. W.</given-names></name>; <name name-style="western"><surname>Oeffner</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Read</surname><given-names>R. J.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>D. C.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>J. S.</given-names></name>; <name name-style="western"><surname>Terwilliger</surname><given-names>T. C.</given-names></name>; <name name-style="western"><surname>Zwart</surname><given-names>P. H.</given-names></name>
+<article-title>PHENIX: a comprehensive Python-based
+system for macromolecular structure solution</article-title>. <source>Acta Crystallogr., Sect. D: Biol. Crystallogr.</source>
+<year>2010</year>, <volume>66</volume>, <fpage>213</fpage>–<lpage>221</lpage>. <pub-id pub-id-type="doi">10.1107/S0907444909052925</pub-id>.<pub-id pub-id-type="pmid">20124702</pub-id>
+<pub-id pub-id-type="pmcid">PMC2815670</pub-id></mixed-citation></ref><ref id="ref84"><mixed-citation publication-type="journal" id="cit84"><name name-style="western"><surname>Humphrey</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Dalke</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Schulten</surname><given-names>K.</given-names></name>
+<article-title>VMD: visual molecular
+dynamics</article-title>. <source>J. Mol. Graph.</source>
+<year>1996</year>, <volume>14</volume> (<issue>1</issue>), <fpage>33</fpage>–<lpage>38</lpage>. <pub-id pub-id-type="doi">10.1016/0263-7855(96)00018-5</pub-id>.<pub-id pub-id-type="pmid">8744570</pub-id>
+</mixed-citation></ref></ref-list></back></article>

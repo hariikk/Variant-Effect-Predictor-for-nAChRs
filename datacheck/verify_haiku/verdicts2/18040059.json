@@ -1,0 +1,62 @@
+[
+ {
+  "row_id": 827,
+  "found": "exact",
+  "paper_name": "βS127A",
+  "paper_effect": "NNE",
+  "numbers": "Choline Keq 0.015 vs WT 0.046; table lists normalized Keq (mut/wt) 3.1 (n=1); footnote: no homologous non-alpha mutant changes Keq more than threefold",
+  "verdict": "db_label_wrong",
+  "suggested_label": "NNE",
+  "confidence": "medium",
+  "quote": "Seven mutations of these three positions all yielded AChRs having wt-like gating behaviors (Table IV).",
+  "reason": "About 3-fold change at most, n=1, called wt-like by authors. Raw Keq (0.015 vs 0.046) is lower, not higher, so GOF is unsupported."
+ },
+ {
+  "row_id": 830,
+  "found": "renumbered",
+  "paper_name": "αK145C",
+  "paper_effect": "LOF",
+  "numbers": "ACh Keq 1.38 vs WT 28.2 (normalized 0.05, about 20-fold lower); ko 2030 s-1 vs 48000 s-1 WT",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "high",
+  "quote": "All the mutants tested at position K145 produced loss of function constructs.",
+  "reason": "Same K to C/A/R/D series at alpha K145 (mature numbering; DB 165 is likely precursor). Gating equilibrium constant drops, opening rate falls."
+ },
+ {
+  "row_id": 831,
+  "found": "renumbered",
+  "paper_name": "αK145A",
+  "paper_effect": "LOF",
+  "numbers": "ACh Keq 0.65 vs WT 28.2 (normalized 0.02, about 50-fold lower); ko 1111 s-1 vs 48000 s-1 WT",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "high",
+  "quote": "All the mutants tested at position K145 produced loss of function constructs.",
+  "reason": "Same K to C/A/R/D series at alpha K145 (mature numbering; DB 165 is likely precursor). Gating equilibrium constant drops about 50-fold."
+ },
+ {
+  "row_id": 832,
+  "found": "renumbered",
+  "paper_name": "αK145R",
+  "paper_effect": "LOF",
+  "numbers": "ACh Keq 0.47 vs WT 28.2 (normalized 0.016, about 60-fold lower); ko 1061 s-1 vs 48000 s-1 WT",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "high",
+  "quote": "All the mutants tested at position K145 produced loss of function constructs.",
+  "reason": "Same K to C/A/R/D series at alpha K145 (mature numbering; DB 165 is likely precursor). Gating equilibrium constant drops about 60-fold."
+ },
+ {
+  "row_id": 833,
+  "found": "renumbered",
+  "paper_name": "αK145D",
+  "paper_effect": "LOF",
+  "numbers": "ACh Keq 0.10 vs WT 28.2 (normalized 0.004, about 282-fold lower); ko 210 s-1 vs 48000 s-1 WT",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "high",
+  "quote": "All the mutants tested at position K145 produced loss of function constructs.",
+  "reason": "Same K to C/A/R/D series at alpha K145 (mature numbering; DB 165 is likely precursor). Strongest loss: Keq down about 282-fold."
+ }
+]

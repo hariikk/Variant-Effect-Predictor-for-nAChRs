@@ -1,0 +1,796 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Chem Inf Model</journal-id><journal-id journal-id-type="iso-abbrev">J Chem Inf Model</journal-id><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-id journal-id-type="nlm-id">101230060</journal-id><journal-id journal-id-type="publisher-id">ci</journal-id><journal-title-group><journal-title>Journal of Chemical Information and Modeling</journal-title></journal-title-group><issn pub-type="ppub">1549-9596</issn><issn pub-type="epub">1549-960X</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>ACS AuthorChoice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9832483</article-id><article-id pub-id-type="pmcid-ver">PMC9832483.1</article-id><article-id pub-id-type="pmcaid">9832483</article-id><article-id pub-id-type="pmcaiid">9832483</article-id><article-id pub-id-type="pmid">36526584</article-id><article-id pub-id-type="doi">10.1021/acs.jcim.2c00814</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Article</subject></subj-group></article-categories><title-group><article-title><italic toggle="yes">Apo2ph4</italic>: A Versatile Workflow for
+the Generation of Receptor-based Pharmacophore Models for Virtual
+Screening</article-title></title-group><contrib-group><contrib contrib-type="author" id="ath1"><name name-style="western"><surname>Heider</surname><given-names initials="J">Jörg</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Kilian</surname><given-names initials="J">Jonas</given-names></name><xref rid="aff2" ref-type="aff">‡</xref><xref rid="aff3" ref-type="aff">§</xref></contrib><contrib contrib-type="author" id="ath3"><name name-style="western"><surname>Garifulina</surname><given-names initials="A">Aleksandra</given-names></name><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" id="ath4"><name name-style="western"><surname>Hering</surname><given-names initials="S">Steffen</given-names></name><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" id="ath5"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-5242-1240</contrib-id><name name-style="western"><surname>Langer</surname><given-names initials="T">Thierry</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath6"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-9815-6577</contrib-id><name name-style="western"><surname>Seidel</surname><given-names initials="T">Thomas</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref></contrib><aff id="aff1"><label>†</label>Department
+of Pharmaceutical Sciences, <institution>University of
+Vienna</institution>, Josef-Holaubek-Platz
+2, 1090Vienna, <country>Austria</country></aff><aff id="aff2"><label>‡</label>Vienna
+Doctoral School of Pharmaceutical, Nutritional and Sport Sciences, <institution>University of Vienna</institution>, Josef-Holaubek-Platz 2, 1090Vienna, <country>Austria</country></aff><aff id="aff3"><label>§</label>Department
+of Biomedical Imaging and Image-Guided Therapy, Division of Nuclear
+Medicine, <institution>Medical University of Vienna</institution>, Währinger Gürtel 18-20, 1090Vienna, <country>Austria</country></aff><aff id="aff4"><label>∥</label>Division
+of Pharmacology and Toxicology, Department of Pharmaceutical Sciences, <institution>University of Vienna</institution>, Josef-Holaubek-Platz 2, 1090Vienna, <country>Austria</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>thomas.seidel@univie.ac.at</email>.</corresp></author-notes><pub-date pub-type="epub"><day>16</day><month>12</month><year>2022</year></pub-date><pub-date pub-type="ppub"><day>09</day><month>01</month><year>2023</year></pub-date><volume>63</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">426043</issue-id><fpage>101</fpage><lpage>110</lpage><history><date date-type="received"><day>29</day><month>06</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>11</day><month>01</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>12</day><month>01</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-09-09 21:25:42.197"><day>09</day><month>09</month><year>2024</year></date></event></pub-history><permissions><copyright-statement>© 2022 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2022</copyright-year><copyright-holder>The Authors</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ci2c00814.pdf"/><abstract><p content-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ab-tgr1" position="float" orientation="portrait" xlink:href="ci2c00814_0007.jpg"/></p><p>Pharmacophore models
+are widely used as efficient virtual screening
+(VS) filters for the target-directed enrichment of large compound
+libraries. However, the generation of pharmacophore models that have
+the power to discriminate between active and inactive molecules traditionally
+requires structural information about ligand–target complexes
+or at the very least knowledge of one active ligand. The fact that
+the discovery of the first known active ligand of a newly investigated
+target represents a major hurdle at the beginning of every drug discovery
+project underscores the need for methods that are able to derive high-quality
+pharmacophore models even without the prior knowledge of any active
+ligand structures. In this work, we introduce a novel workflow, called <italic toggle="yes">apo2ph4</italic>, that enables the rapid derivation of pharmacophore
+models solely from the three-dimensional structure of the target receptor.
+The utility of this workflow is demonstrated retrospectively for the
+generation of a pharmacophore model for the M2 muscarinic acetylcholine
+receptor. Furthermore, in order to show the general applicability
+of <italic toggle="yes">apo2ph4</italic>, the workflow was employed for all 15
+targets of the recently published LIT-PCBA dataset. Pharmacophore-based
+VS runs using the <italic toggle="yes">apo2ph4</italic>-derived models achieved
+a significant enrichment of actives for 13 targets. In the last presented
+example, a pharmacophore model derived from the etomidate site of
+the α1β2γ2 GABA<sub>A</sub> receptor was used in
+VS campaigns. Subsequent in vitro testing of selected hits revealed
+that 19 out of 20 (95%) tested compounds were able to significantly
+enhance GABA currents, which impressively demonstrates the applicability
+of <italic toggle="yes">apo2ph4</italic> for real-world drug design projects.</p></abstract><funding-group><award-group><funding-source><institution-wrap><institution>Horizon 2020 Framework Programme</institution><institution-id institution-id-type="doi">10.13039/100010661</institution-id></institution-wrap></funding-source><award-id>NA</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>Austrian Science Fund</institution><institution-id institution-id-type="doi">10.13039/501100002428</institution-id></institution-wrap></funding-source><award-id>W1232</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>H2020 Health</institution><institution-id institution-id-type="doi">10.13039/100010677</institution-id></institution-wrap></funding-source><award-id>821528</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>ci2c00814</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>ci2c00814</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value/></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>According to the official IUPAC definition,
+“a pharmacophore
+is the ensemble of steric and electronic features that is necessary
+to ensure the optimal supramolecular interactions with a specific
+biological target structure and to trigger (or to block) its biological
+response.”<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> With an appropriate
+pharmacophore model in hand, compound libraries containing millions
+of compounds may be subjected to virtual screening (VS) in order to
+identify compounds showing the same feature pattern as the query pharmacophore.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> If the query pharmacophore models the interactions
+of compounds showing activity toward a particular target, the obtained
+hit lists can be expected to contain a share of likewise active molecules
+that is significantly higher than the one in randomly selected subsets.
+Hit lists enriched with active compounds represent a considerable
+economic advantage because testing hundreds of promising VS hits rather
+than testing thousands of compounds is clearly more resource saving.<sup><xref ref-type="bibr" rid="ref3">3</xref></sup> Due to its simplicity, pharmacophore-based VS
+is also computationally quite efficient and millions of compounds
+can be screened in relatively short amounts of time—something
+that is out of reach for traditional docking-based approaches.<sup><xref ref-type="bibr" rid="ref4">4</xref>−<xref ref-type="bibr" rid="ref6">6</xref></sup> The generation of pharmacophore models utilizing co-crystal structures
+in a so-called structure-based (SB) manner is relatively straightforward
+and done by identifying present non-covalent interactions between
+a bound ligand and residues at the binding pocket surface.<sup><xref ref-type="bibr" rid="ref7">7</xref></sup> Several advanced tools, for example, LigandScout,<sup><xref ref-type="bibr" rid="ref8">8</xref></sup> Phase,<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> or Catalyst,<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> are available for this purpose. In cases where
+structural information about a ligand–target complex is not
+available, it is still possible to generate reliable pharmacophore
+models, provided that at least one or more molecules that bind to
+the target receptor of interest are known. Within this so-called ligand-based
+approach, conformers of the active ligands are superimposed to identify
+common, spatially similarly arranged structural features whose sum
+then constitutes the corresponding 3D pharmacophore model. However,
+for many biological targets, apo-protein structures or homology models
+are available; this is evident as over 41,000 of 150,000 (27%) X-ray
+structures in the Protein Data Bank (PDB)<sup><xref ref-type="bibr" rid="ref10">10</xref></sup> do not contain a small-molecule ligand (excluding inorganic ions
+and water).<sup><xref ref-type="bibr" rid="ref11">11</xref></sup> Moreover, for many allosteric
+pockets, potent binders have not yet been discovered which then also
+do not permit the application of ligand-based modeling approaches.
+The most commonly used approach to enrich compound libraries for apo-sites
+is molecular docking.<sup><xref ref-type="bibr" rid="ref12">12</xref></sup> However, docking
+a large library of molecules is computationally quite intense and
+often requires simplifications to be feasible, for example, docking
+only pre-generated rigid molecule conformations.<sup><xref ref-type="bibr" rid="ref6">6</xref>,<xref ref-type="bibr" rid="ref13">13</xref>,<xref ref-type="bibr" rid="ref14">14</xref></sup> While it is possible to generate pharmacophore
+features solely from an apo-crystal structure or from a homology model,
+the derivation of high-quality apo-site pharmacophores is generally
+a challenging task because there may be a large number of potential
+interactions with the binding site residues—a criterion where
+no single molecule is likely to fulfil.<sup><xref ref-type="bibr" rid="ref15">15</xref></sup> Recently, our group has developed a grid-based method for molecular
+interaction analysis that enables the identification and visualization
+of potential binding site interaction hot spots.<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> In addition, several other methods exist to predict pharmacophoric
+interactions; most of these similar grid-based approaches work by
+calculating interaction energies of distinct probes for certain feature
+types located at the points of a three-dimensional (3D) lattice superimposed
+with a biomolecule.<sup><xref ref-type="bibr" rid="ref14">14</xref>−<xref ref-type="bibr" rid="ref17">17</xref></sup> Yet, due to the near infinite number of combinations of possible
+pharmacophore features, it is difficult to create a proper query pharmacophore
+for VS runs.<sup><xref ref-type="bibr" rid="ref15">15</xref></sup> Pharmacophoric features
+may be filtered by buriedness or predicted interaction energies but
+are still very reliant on subjective decisions to obtain a pharmacophore
+model that is reasonable for VS, especially when no other information
+apart from the 3D structure of the apo-site is available.<sup><xref ref-type="bibr" rid="ref15">15</xref></sup></p><p>In the last two decades, several methods
+for receptor-focused pharmacophore
+generation have been developed in an attempt to fill this gap in the
+list of pharmacophore modeling approaches.<sup><xref ref-type="bibr" rid="ref15">15</xref>,<xref ref-type="bibr" rid="ref17">17</xref>−<xref ref-type="bibr" rid="ref23">23</xref></sup> However, none of these methods were established as a gold standard
+(see a recent publication by Volkamer et al. for an excellent overview).<sup><xref ref-type="bibr" rid="ref17">17</xref></sup> This is mostly due to the qualitative or conceptional
+nature of those methods, or the lack of reliant scoring to limit the
+number of pharmacophore features. In need of a method to reliably
+generate apo-site pharmacophores for several projects, we sought to
+develop a streamlined workflow, called <italic toggle="yes">apo2ph4</italic>, for
+rapid and straightforward receptor-based pharmacophore generation.
+The approach presented herein utilizes fragment docking to generate
+an array of SB pharmacophore models, which are then clustered and
+scored based on feature density to output pharmacophore models suitable
+for VS. Despite being prototypical in nature, <italic toggle="yes">apo2ph4</italic> has shown tremendous prospective value for in-house projects (unpublished
+work); hence, we have decided to make it publicly available. A short
+qualitative evaluation as well as a prospective use case for discovering
+novel GABA<sub>A</sub>R ligands demonstrating the workflow’s
+prospective value will be presented herein. In order to probe whether <italic toggle="yes">apo2ph4</italic> can be successfully applied to a wider variety of
+systems, the workflow was employed to all 15 targets of the recently
+published LIT-PCBA dataset.<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> Also here, <italic toggle="yes">apo2ph4</italic> has shown excellent performance, and the obtained
+results will be presented and discussed in this work.</p></sec><sec id="sec2"><title>Methods</title><p>The <italic toggle="yes">apo2ph4</italic> workflow comprises four steps: (A)
+selection of a (potential) binding site of a resolved protein structure
+or a homology model, (B) docking of a fragment library into that binding
+site, (C) generation of SB pharmacophore models for each selected
+docking pose, and (D) scoring, clustering, and filtering of features
+to output a single pharmacophore model ready for VS (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>). The necessary scripts for
+the <italic toggle="yes">apo2ph4</italic> workflow are available on GitHub.<sup><xref ref-type="bibr" rid="ref25">25</xref></sup></p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Overview of the separate steps performed by the <italic toggle="yes">apo2ph4</italic> workflow: (A) selection of a suitable binding site.
+(B) Docking
+of a diverse set of medium-sized fragments into this binding site.
+(C) Generation of a SB pharmacophore model for each binding pose of
+each docked fragment. (D) Scoring, clustering, and filtering of features
+to output a single pharmacophore model ready for VS.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr1" position="float" orientation="portrait" xlink:href="ci2c00814_0002.jpg"/></fig><p>If a ligand occupying the protein structure is used as a
+center
+point for docking, its center of mass is calculated. If other molecules
+are present in the protein structure, they must be removed beforehand.
+For apo-proteins, or in an effort to generate a pharmacophore for
+a potential allosteric binding pocket, center coordinates may either
+be defined manually or by previously placing dummy atoms in the desired
+binding site which can be conveniently done by using PyMol.<sup><xref ref-type="bibr" rid="ref26">26</xref></sup> If structurally important water molecules or
+non-metal containing co-factors are contained within the protein structure
+file, a PDB file must be prepared manually for docking and subsequent
+steps.</p><sec id="sec2.1"><title>Fragment Library</title><p>We have chosen a subset of Prestwick
+Chemical’s fragment set for use as a fragment library.<sup><xref ref-type="bibr" rid="ref27">27</xref></sup> This library contains a diverse set of 1456
+lead-like fragments which have been derived from FDA approved drugs
+and was originally intended for fragment-based in vitro testing. To
+limit the time required for docking, a subset of 200 molecules was
+picked using the RDKit<sup><xref ref-type="bibr" rid="ref28">28</xref></sup> diversity KNIME<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> node using a random seed. The molecular weight
+of the fragments ranges from 81 to 301 Da following a roughly Gaussian
+contribution. This is also the case for other critical descriptors
+such as <italic toggle="yes">c</italic> Log <italic toggle="yes">P</italic> and hydrogen donor
+and acceptor counts. As required for later steps, the number of potential
+ligand-based pharmacophore features is also calculated at this point
+using CDPKit.<sup><xref ref-type="bibr" rid="ref30">30</xref></sup></p></sec><sec id="sec2.2"><title>Docking</title><p>The protein
+and the fragments are then converted
+into the PDBQT format, which is required for docking with AutoDock
+Vina<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> via a shell script employing MGLTools
+1.5.6 (included in AutoDockTools4<sup><xref ref-type="bibr" rid="ref32">32</xref></sup>). This
+conversion may alternatively be performed by using OpenBabel.<sup><xref ref-type="bibr" rid="ref33">33</xref></sup> The PDBQT files are then submitted to docking
+using AutoDock Vina. A 20 × 20 × 20 Å grid box was
+chosen, and exhaustiveness was set to 20—it should be noted
+that using the default value of 8 is also acceptable, which may result
+in a slightly attenuated pharmacophore model quality, to significantly
+reduce the time required for docking if needed. Only the best two
+poses per fragment are kept if they are within an energy threshold
+of 2 kcal/mol. Additionally, AutoDock4<sup><xref ref-type="bibr" rid="ref32">32</xref></sup> grid energies, using a 30 × 30 × 30 Å box with 0.3
+Å spacing, of the protein complex were calculated using AutoGrid
+as they are needed for later steps.</p></sec><sec id="sec2.3"><title>Generation of SB Pharmacophore
+Models for Each Fragment</title><p>Using a python script employing
+the PyMOL API, mock co-crystal complexes
+of docking poses of each docked fragment with the protein structure
+were generated and saved as PDB files. Utilizing the batch version
+of KNIME, these files were then submitted to LigandScout’s
+SB pharmacophore-creator KNIME node and the generated pharmacophores
+were saved in a single LigandScout PML file.</p></sec><sec id="sec2.4"><title>SB Pharmacophore Generation
+for Fragments</title><p>By means
+of a python script, pharmacophore features were then extracted from
+the PML file using a functionality provided by CDPKit<sup><xref ref-type="bibr" rid="ref30">30</xref></sup> and got binned according to the feature type [hydrophobic
+(H), aromatic (AR), positively ionizable (PI), negatively ionizable
+(NI), hydrogen bond donor (HBD), hydrogen bond acceptor (HBA), and
+exclusion volume]. In the next step, distances between all features
+of the same type are calculated and each feature is assigned a score
+that depends on the density (number and distance) of neighboring features
+(<xref rid="eq1" ref-type="disp-formula">eq <xref rid="eq1" ref-type="disp-formula">1</xref></xref>). For every neighboring
+feature, a value is added to the total score, strongly rewarding features
+within close proximity. For this, a relatively steep logistic scoring
+function is applied: features that share the same coordinates get
+assigned a value of nearly 1, while, for example, features with a
+distance (<xref rid="eq1" ref-type="disp-formula">eq <xref rid="eq1" ref-type="disp-formula">1</xref></xref>: dist)
+of 1 Å contribute a value of 0.5 and features with a distance
+of 2 Å contribute a near-zero value (0.02). The list of features
+is then sorted by the assigned score and pruned by discarding all
+features that are within 3 Å of a higher-scored feature of the
+same type. 3 Å was chosen as a threshold, as this is the default
+minimum distance two LigandScout pharmacophore features can be apart
+from each other without overlapping. To ensure a fairer comparison
+of scores between feature types, each score is normalized dividing
+by the number of maximum possible ligand-based pharmacophore features
+(<xref rid="eq1" ref-type="disp-formula">eq <xref rid="eq1" ref-type="disp-formula">1</xref></xref>: <italic toggle="yes">n</italic><sub>feat.</sub>) calculated earlier to yield a final score (<inline-formula id="d33e408"><inline-graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ci2c00814_m001.gif"/></inline-formula>. While this approach
+worked well for hydrophobic
+features, additional considerations had to be made for other feature
+types. During preliminary optimization, we discovered that PI and
+NI group features were often poorly placed, resulting in the same
+or less enrichment compared to random selection. This may be explained
+as very polar moieties are simply placed in a position that results
+in the least penalty by the docking algorithm’s scoring function.
+This issue could rapidly be resolved by considering the electrostatic
+potential map calculated via AutoGrid: PI features displaying a value
+over −0.7 kcal/mol and NI features displaying a value under
+0.9 kcal/mol were removed after the scoring but before the pruning
+step.<disp-formula id="eq1"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="ci2c00814_m002.jpg"/><label>1</label></disp-formula></p><p>Unlike hydrophobic and ionizable features,
+aromatic features are modeled as planes because their interaction
+with side-chain aromatic groups must be within a certain angle to
+be of favorable energy. Hence, aromatic features with vastly different
+plane orientations should not be considered to be a similar feature
+for purposes of scoring. Employing DBSCAN implemented in scikit-learn,<sup><xref ref-type="bibr" rid="ref34">34</xref></sup> aromatic features were clustered by their plane
+angles and scored individually.</p><p>HBD and acceptor features may
+be presented as spherical features;
+however, as the correct angular geometry and distance between a donor
+and acceptor pair are critical for interactions to be energetically
+favorable,<sup><xref ref-type="bibr" rid="ref35">35</xref></sup> we opted to represent donor/acceptor
+features as vector features for VS.<sup><xref ref-type="bibr" rid="ref8">8</xref></sup> Hence,
+acceptor features were clustered by their initial point and donor
+features by their terminal point before scoring. In the default implementation,
+it is not possible for two vector features of the same type to be
+present at the same location as it is very difficult to satisfy two
+hydrogen bonds with the same functional group adequately. By default,
+if two or more vector features overlap, they are instead outputted
+as a spherical feature.</p><p>Exclusion volumes were treated differently
+as they are solely dependent
+on protein geometry; hence, all generated exclusion volumes were kept,
+with only duplicates being removed for screening efficiency. After
+overlapping features were removed and all scores are assigned, the
+defined number of features is selected based on the previously obtained
+score and written in LigandScout’s PML format. For most systems,
+it has proven to be beneficial to limit the number of features of
+a certain type; thus, hydrophobic features are limited to a maximum
+of four, PI and NI features to a maximum of one (each) and HBDs to
+a maximum of two, using default settings.</p></sec><sec id="sec2.5"><title>Validation of <italic toggle="yes">apo2ph4</italic> by Pharmacophore Generation
+and Virtual Screening for Targets of the LIT-PCBA Dataset</title><p>All active and decoy datasets were used in the form provided by the
+LIT-PCBA website.<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref36">36</xref></sup> By means of PyMol, the provided
+.mol2 files of ligands and targets were merged into a corresponding
+PDB file to apply <italic toggle="yes">apo2ph4</italic>. Conformations of active
+and inactive compounds were generated using CDPKit’s CONFORT
+conformer generator (confgen) using default settings, allowing up
+to 25 conformations per molecule to be generated.<sup><xref ref-type="bibr" rid="ref30">30</xref>,<xref ref-type="bibr" rid="ref37">37</xref></sup> For VS, the generated multi-conformer SD files were then converted
+to LigandScout’s .ldb format via KNIME nodes provided by the
+LigandScout KNIME extension.<sup><xref ref-type="bibr" rid="ref38">38</xref></sup> To generate
+pharmacophore models for VS, <italic toggle="yes">apo2ph4</italic> was run using
+all-default settings. The number of features to be matched was determined
+by screening the active dataset: the highest number of features was
+chosen that was able to retrieve at least one active compound. For
+enrichment calculations using the corresponding active and decoy datasets,
+VS runs were carried out on a HPC cluster using LigandScout Remote.<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> All query pharmacophore models employed in the
+VS runs are provided as <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.2c00814/suppl_file/ci2c00814_si_002.pdf">Supporting Information</ext-link>.</p></sec><sec id="sec2.6"><title>Pharmacophore Generation and Virtual Screening for the GABA<sub>A</sub> Receptor</title><p>Using a cryo-EM Structure of the GABA<sub>A</sub> receptor in complex with etomidate, we have employed the
+workflow presented herein, using etomidate enclosed by the C and D
+chains (PDB chain ID) as the center point for docking. We have generated
+a pharmacophore model containing seven features as a query for subsequent
+VS. We opted to use MolPort’s compound library (downloaded
+March 2020) as a VS database, which at the time of VS contained roughly
+7 million commercially available compounds.<sup><xref ref-type="bibr" rid="ref40">40</xref></sup> Using Quacpac,<sup><xref ref-type="bibr" rid="ref41">41</xref></sup> compounds were set to
+their most favorable ionization state at the physiological pH of 7.4
+and 25 conformations per compound were generated with Omega.<sup><xref ref-type="bibr" rid="ref42">42</xref></sup> Using LigandScout, Remote<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> VS was performed, while allowing one feature to be omitted,
+yielding about 19,573 hits. As a first filtering step, only the hits
+with a pharmacophore fit score within the 70th percentile were kept
+(5872 hits remaining). Using LigandScout, the MMFF94<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> energy of the molecules was then minimized in the protein
+structure. Standard properties and interacting feature counts were
+then calculated using LigandScout for the remaining molecules to allow
+a filtering according to Lipinski’s Ro5.<sup><xref ref-type="bibr" rid="ref44">44</xref>,<xref ref-type="bibr" rid="ref45">45</xref></sup> Additionally, molecules having more than 10 rotatable bonds or a
+polar surface area greater than 140 Å<sup>2</sup> were filtered
+out (Veber’s Rule).<sup><xref ref-type="bibr" rid="ref46">46</xref></sup> In order to
+comply with the known high lipophilicity of the pocket, only hits
+displaying a <italic toggle="yes">c</italic> Log <italic toggle="yes">P</italic> of greater
+than 2 were kept (4273 hits remaining). To filter out molecules with
+severely shifted poses due to minimization, their RMSD from the original
+poses was calculated and only molecules within an RMSD below 2 Å
+were kept (2925 hits remaining). Molecules which were strongly deformed
+as a result of minimalization (e.g., out of plane aromatic rings)
+were filtered out by only keeping molecules displaying a negative
+MMFF94 binding enthalpy, which was calculated within LigandScout (608
+hits remaining). The remaining molecules were then redocked into the
+binding pocket using AutoDock Vina (default settings), and only molecules
+were kept if at least one docking pose resembled the pose minimized
+earlier within an rmsd of 1.5 Å. Following this rather harsh
+filtering procedure, 420 hits remained, which were sorted by their
+pharmacophore fit score. After visual inspection, comparing their
+pharmacophore fit with the query pharmacophore, consideration of actual
+commercial availability and diversity, a subset of 20 hits was chosen
+for subsequent in vitro assays.</p></sec><sec id="sec2.7"><title>Animals and Animal Welfare</title><p>All experiments involving
+animals were approved by the Austrian Animal Experimentation Ethics
+Board in compliance with the European convention for the protection
+of vertebrate animals used for experimental and other scientific purposes
+ETS no.: 123, which is in line with the EU Directive 2010/63/EU (GZ
+66.011/0123-II/3b/2015 and 66.006/0029-WF/V/3b/2014). Female <italic toggle="yes">Xenopus laevis</italic> (<italic toggle="yes">X. laevis</italic>) frogs were purchased from NASCO (Fort Atkinson, USA) and kept in
+groups in temperature-controlled, continuous-flow water tanks (20
+± 1 °C), %; a 12 h light–dark cycle was in operation
+(lights on from 07.00 to 19.00).</p></sec><sec id="sec2.8"><title>Ion Channel Expression
+in <italic toggle="yes">X. laevis</italic> Oocytes and Two-Microelectrode
+Voltage Clamp Assay</title><p>Preparation
+of stage V–VI oocytes from <italic toggle="yes">X. laevis</italic> and expression of recombinant GABA<sub>A</sub> receptors (α1β2γ2s)
+in <italic toggle="yes">X. laevis</italic> oocytes by cRNA injection
+were performed as previously described.<sup><xref ref-type="bibr" rid="ref47">47</xref></sup> Female <italic toggle="yes">X. laevis</italic> frogs were anesthetized
+by 15 min incubation in a 0.2% MS-222 (methanesulfonate salt of 3-aminobenzoic
+acid ethyl ester; Sigma-Aldrich, Vienna, Austria) solution before
+removal of parts of the ovaries. Follicle membranes from isolated
+oocytes were enzymatically digested with 1 mg/mL collagenase (Type
+1A; Sigma-Aldrich, Vienna, Austria). Selected oocytes were injected
+with 10–50 nL of DEPC-treated water (diethyl pyrocarbonate;
+Sigma, Vienna, Austria) containing different cRNAs at a concentration
+ranging between 200 and 3000 pg/nL/subunit. To ensure expression of
+the γ2S subunit, cRNAs were mixed in a ratio of 1:1:10.<sup><xref ref-type="bibr" rid="ref48">48</xref></sup> Oocytes were stored at +18 °C in ND96 solution
+(all from Sigma-Aldrich, Vienna, Austria). Two-microelectrode voltage
+clamp measurements were performed between days 1 and 5 after injection
+of cRNA of the respective subunits, using a TURBO TEC 03X amplifier
+(npi Electronic) at a holding potential of −70 mV and pCLAMP
+10 data acquisition software (Molecular Devices). The bath solution
+contained 90 mM NaCl, 1 mM KCl, 1 mM MgCl<sub>2</sub>, 1 mM CaCl<sub>2</sub>, and 5 mM HEPES (pH 7.4). Electrode filling solution contained
+3 M KCl. Test solutions (150 μL) were applied to the oocytes
+at a speed of 300 μL/s using the ScreeningTool (npi electronic)
+automated fast perfusion system. GABA EC<sub>3–5</sub> was
+determined through a concentration–response experiment with
+GABA. Stock solution of compounds (30 mM) in DMSO was diluted with
+a bath solution containing GABA EC<sub>3–5</sub> to obtain
+appropriate working solutions according to a validated protocol. Enhancement
+of the <italic toggle="yes">I</italic><sub>GABA</sub> was defined as (<italic toggle="yes">I</italic><sub>(GABA+Comp)</sub>/<italic toggle="yes">I</italic><sub>GABA</sub>) –
+1, where <italic toggle="yes">I</italic><sub>(GABA+Comp)</sub> is the current response
+in the presence of a given compound and <italic toggle="yes">I</italic><sub>GABA</sub> is the control of the GABA-induced chloride current. The data were
+analyzed using Origin Software (OriginLab Corporation, USA) and are
+given as mean ± SEM of 3 oocytes from ≥2 batches.</p></sec></sec><sec id="sec3"><title>Results
+and Discussion</title><sec id="sec3.1"><title>Parameter Selection</title><p>In order to
+cover a big part of
+the drug-like feature space within a very small number of fragments,
+we selected the Prestwick fragment library since it is directly derived
+from FDA approved drugs. To cut down computational cost, we selected
+a diverse subset of 200 molecules. It should be noted that a larger
+number of fragments appears to only very slightly improve results.
+Hence, when computational cost is negligible or only a small number
+of pharmacophore models are to be generated, a larger fragment library
+may be used. While a 20 × 20 × 20 Å space for docking
+usually far exceeds the area of a binding pocket, we opted for a rather
+lose box to allow ligands to dock outside the desired area instead
+of forcing fragments to “bind” within the desired binding
+pocket. In some cases, when two binding pockets are very close to
+each other, this area may be adjusted accordingly. For the same reason,
+to discard suboptimal binding poses, only the top 2 poses were kept
+and only if they were within calculated 2 kcal/mol of each other.</p><p>We have set a default cutoff value of −0.4 kcal/mol to eliminate
+unfavorable hydrophobic features. However, for very lipophilic pockets,
+it may be beneficial to lower the default cutoff to −0.5 to
+−0.6 kcal/mol for improved placement of hydrophobic features.
+The employed empirically determined energy cutoffs for positively
+and negatively ionized features seemed to be generally very applicable
+for most systems. However, for many systems, these very polar features
+still might not result in energetically favorable interactions. Thus,
+it is generally advisable to also perform VS runs with PI/NI features
+marked as optional unless there is very strong indication that such
+features are beneficial [e.g., for muscarinic acetylcholine receptors
+(mAChRs)].<sup><xref ref-type="bibr" rid="ref49">49</xref></sup> Introducing energy cutoffs
+for HBDs and acceptors, as well as aromatic features, generally did
+not show any benefits. While HBDs are very often accurately placed,
+they may sometimes be generated too frequently compared to SB pharmacophore
+models of reference systems and during VS against known actives. Unfortunately,
+we were not able to find a suitable method to discard “unnecessary”
+HBDs. However, as many HBDs (e.g., phenols and peptides) are associated
+with metabolic instability and with decreased oral bioavailability,<sup><xref ref-type="bibr" rid="ref50">50</xref>−<xref ref-type="bibr" rid="ref52">52</xref></sup> data may be skewed in reference datasets of known actives. We have
+also attempted to consider buriedness via implementing a crude 7-axis
+PSP score;<sup><xref ref-type="bibr" rid="ref53">53</xref></sup> however, this did not seem
+to improve the results, likely because buriedness is already indirectly
+taken into account by the docking algorithm. In case there is no information
+about known ligands available, we recommend VS with a higher number
+of features but with one omitted feature—which also ensures
+a broader diversity of the VS hits.</p></sec><sec id="sec3.2"><title>Comparison to SB Pharmacophores</title><p>Due to our experience
+in the development of orthosteric antagonists targeting mAChRs,<sup><xref ref-type="bibr" rid="ref54">54</xref>−<xref ref-type="bibr" rid="ref56">56</xref></sup> we decided to qualitatively evaluate the predictive value of the <italic toggle="yes">apo2ph4</italic> workflow using a crystal structure of M2 muscarinic
+acetylcholine receptor subtype (PDB-entry 3UON<sup><xref ref-type="bibr" rid="ref57">57</xref></sup>). It should be noted that neither 3UON nor any other muscarinic
+acetylcholine receptor was used during internal optimization. After
+following the general procedure, an 8-feature pharmacophore model
+was obtained using default settings, comprising 4 hydrophobic, 2 HBA,
+1 HBD, and 1 PI feature (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>).</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Pharmacophore models derived from PDB-entry 3UON: (A)
+SB pharmacophore
+model obtained using LigandScout. (B) Pharmacophore model obtained
+by <italic toggle="yes">apo2ph4</italic>. (C) Superposition of the SB (light/translucent)
+and the <italic toggle="yes">apo2ph4</italic> (dark) pharmacophore model. Legend:
+yellow sphere = hydrophobic feature; red vector = directed HBA feature;
+green vector = directed HBD feature; green sphere = undirected HBD
+feature; blue star = positive ionizable feature.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr2" position="float" orientation="portrait" xlink:href="ci2c00814_0003.jpg"/></fig><p>Using LigandScout, a SB pharmacophore model was created from 3UON
+to yield a 5-feature pharmacophore model consisting of 2 hydrophobic,
+1 HBA, 1 HBD, and 1 PI feature (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>). Both of the hydrophobic features from the SB model
+were closely matched by the ones generated without ligand information
+(within 0.62 and 0.66 Å). The same is true for the HBA interacting
+with Asn404<sup>6.52</sup> and the PI feature interacting with Asp103<sup>3.32</sup> (superscript numerals refer to the Ballesteros–Weinstein
+numbering scheme<sup><xref ref-type="bibr" rid="ref58">58</xref></sup> for GPCRs), which were
+found within 0.76 and 0.41 Å, respectively. The HBD feature of
+the SB pharmacophore interacting with Asn404<sup>6.52</sup> was not
+present in the <italic toggle="yes">apo2ph4</italic> pharmacophore. However, as
+evident by other published crystal structures or by recently developed
+ligands,<sup><xref ref-type="bibr" rid="ref55">55</xref>,<xref ref-type="bibr" rid="ref56">56</xref></sup> this is not an essential feature (e.g.,
+PDB-entry 4MQS<sup><xref ref-type="bibr" rid="ref59">59</xref></sup>). Comparing the <italic toggle="yes">apo2ph4</italic> pharmacophore with PDB-entry 5ZKB,<sup><xref ref-type="bibr" rid="ref60">60</xref></sup> a different crystal structure of the muscarinic receptor,
+the second HBA feature generated by the tool closely matches the respective
+HBA feature interacting with Tyr104<sup>3.33</sup> from the SB model
+within 3.46 Å (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.2c00814/suppl_file/ci2c00814_si_002.pdf">Figure S1</ext-link>). The generated
+HBD feature interacting with Ser107<sup>3.36</sup> from PDB-entry
+5ZKB may also be matched with the HBD generated by the <italic toggle="yes">apo2ph4</italic> workflow within a distance of 2.85 Å. While these observed
+distances appear to be high, superposition of 6UON and 5ZKB reveals
+that the oxygen atoms of side chains of Tyr104<sup>3.33</sup> and
+Ser107<sup>3.36</sup> are shifted by distances of 2.58 and 2.91 Å,
+respectively, in the same direction as the respective features. While
+there are no crystal structures of the M2 muscarinic acetylcholine
+receptor directly matching the two remaining hydrophobic features
+generated by <italic toggle="yes">apo2ph4</italic>, several known mAChRs ligands
+may possibly provide this feature. For example, the SB pharmacophore
+of the top scored docking pose generated for antagonist Tropicamide<sup><xref ref-type="bibr" rid="ref61">61</xref></sup> closely matches the hydrophobic feature near
+Asp103<sup>3.32</sup> within 0.93 Å while also matching 4 other
+generated features within 2 Å (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.2c00814/suppl_file/ci2c00814_si_002.pdf">Figure S2</ext-link>). A SB pharmacophore of the top scored docking pose of muscarinic
+agonist Cevimeline<sup><xref ref-type="bibr" rid="ref62">62</xref></sup> reveals one hydrophobic
+feature placed within 1.69 Å of the last not yet assigned generated
+feature(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.2c00814/suppl_file/ci2c00814_si_002.pdf">Figure S2</ext-link>). The fact that six of
+the eight generated features could directly be confirmed by examining
+crystal structures and the remaining two features have a strong possibility
+to match interactions by known mAChRs ligands strongly emphasizes
+the quality of the obtained pharmacophoric features and their usefulness
+for VS.</p></sec><sec id="sec3.3"><title>Systematic Evaluation of <italic toggle="yes">apo2ph4</italic>’s Performance</title><p>To probe whether <italic toggle="yes">apo2ph4</italic> can be successfully applied
+to a variety of systems, we decided to employ the recently published
+LIT-PCBA dataset.<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> Older and more established
+datasets such as DUD-E<sup><xref ref-type="bibr" rid="ref63">63</xref></sup> are commonly employed
+for benchmarking VS techniques; however, they are known to contain
+significant biases and tend to overestimate the performance of VS
+techniques as elaborately discussed by Rognan and co-workers.<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> While DUD-E only provides computer-generated
+decoys, LIT-PCBA’s decoy datasets contain true inactive compounds
+that were obtained from high-confidence high-throughput screening
+data. In addition, several measures were taken to de-bias the datasets.
+Hence, <italic toggle="yes">apo2ph4</italic> was applied to PDB structures of all
+15 targets of the dataset, using only default settings without any
+target-specific optimizations (<xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>). If only one active was retrieved during VS, possibly
+inflating enrichment, a second system is shown. Strikingly, VS runs
+using the <italic toggle="yes">apo2ph4</italic>-generated pharmacophore models
+led to significant enrichment for 13 out of 15 targets ranging from
+1.7 to 24.2. Listed enrichment factors were calculated for the database
+subset retrieved as VS hits, that is, if a hit rate of 0.25% was achieved,
+the enrichment factor has been calculated for 0.25% of the total database
+(EF<sub>0.25%</sub>). This had to be done as most of the VS runs resulted
+in a hit rate of less than 1%, rendering it impossible to calculate
+standard metrics like EF<sub>1%</sub>. These results unequivocally
+show that <italic toggle="yes">apo2ph4</italic> is applicable to a wide range of
+systems and VS runs using queries generated by <italic toggle="yes">apo2ph4</italic> can be expected to lead to often significant enrichments of actives.</p><table-wrap id="tbl1" position="float" orientation="portrait"><label>Table 1</label><caption><title>Quantitative and Systematic Evaluation
+of <italic toggle="yes">apo2ph4</italic> using the LIT-PCBA Dataset</title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">entry</th><th style="border:none;" align="center" colspan="1" rowspan="1">target</th><th style="border:none;" align="center" colspan="1" rowspan="1">PDB template</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">actives</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">inactives</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">hits (actives)</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">hits (inactives)</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">no. of features<xref rid="t1fn3" ref-type="table-fn">c</xref></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">hit rate
+(%)</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">EF<sub>hits</sub></th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">ADRB2</td><td style="border:none;" align="left" colspan="1" rowspan="1">4LDE</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">17</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">312,483</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">8243</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2.64</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">6.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">ALDH1</td><td style="border:none;" align="left" colspan="1" rowspan="1">5AC2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">7168</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">137,695</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">16</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">6</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.01</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2.2</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>3a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">ESR_ago</td><td style="border:none;" align="left" colspan="1" rowspan="1">2QR9</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">13</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5583</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">64</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.18</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">13.0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>4a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">ESR_ant</td><td style="border:none;" align="left" colspan="1" rowspan="1">6B0F</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">102</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4948</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.06</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">16.5</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>4b</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1">2POG</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">60</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.29</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>5a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">FEN1</td><td style="border:none;" align="left" colspan="1" rowspan="1">5FV7<xref rid="t1fn1" ref-type="table-fn">a</xref></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">369</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">355,402</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">881</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.25</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3.3</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>6a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">GBA</td><td style="border:none;" align="left" colspan="1" rowspan="1">3RIK</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">166</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">296,052</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">384</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.13</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">13.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">IDH1</td><td style="border:none;" align="left" colspan="1" rowspan="1">4I3L</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">39</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">362,049</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">382</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.11</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">24.2</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>7b</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1">5TQH</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">8597</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2.38</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5.4</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>8a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">KAT2A</td><td style="border:none;" align="left" colspan="1" rowspan="1">5MLJ</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">194</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">348,548</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">205</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.06</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">8.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>8b</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1">5MLJ</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2741</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.79</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3.3</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>9a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">MAPK1</td><td style="border:none;" align="left" colspan="1" rowspan="1">3W55</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">308</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">62,629</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">156</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.25</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5.1</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>10a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">MTORC1</td><td style="border:none;" align="left" colspan="1" rowspan="1">4FAP</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">97</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">32,972</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">32</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">8933</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">27.11</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.2</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>10b</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1">4FAP<sub>EF1%</sub><xref rid="t1fn2" ref-type="table-fn">b</xref></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">333</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.00</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4.0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>11a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">OPRK1</td><td style="border:none;" align="left" colspan="1" rowspan="1">6B73</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">24</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">269,816</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">12</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.00</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.0</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>12a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">PKM2</td><td style="border:none;" align="left" colspan="1" rowspan="1">3ME3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">546</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">245,523</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">585</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">6</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.24</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3.1</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>13a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">PPARG</td><td style="border:none;" align="left" colspan="1" rowspan="1">5Z5S</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">27</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5211</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">10</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.19</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">17.6</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>13b</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1">5Y2T</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1"> </td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">340</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">6.55</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>14a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">TP53</td><td style="border:none;" align="left" colspan="1" rowspan="1">4AGQ</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">79</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4168</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">210</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5.02</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>15a</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">VDR</td><td style="border:none;" align="left" colspan="1" rowspan="1">2A2I</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">884</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">355,388</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">13</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">2917</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.82</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.8</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>A PI feature
+was removed from the
+pharmacophore model manually because a magnesium atom is known to
+occupy the location the feature was placed in. Currently, <italic toggle="yes">apo2ph4</italic> cannot account for coordinating metal ions automatically.</p></fn><fn id="t1fn2"><label>b</label><p>Due to exceptionally high hit
+rate,
+only ranked hits representing top 1% of the entire dataset were used
+to calculate EF.</p></fn><fn id="t1fn3"><label>c</label><p>Number
+of features present in the
+pharmacophore model used for VS.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec3.4"><title>Prospective Value</title><p>We originally have developed the <italic toggle="yes">apo2ph4</italic> workflow for internal purposes to find ligands acting
+as allosteric kinase activators, and it has led us to discover new
+binders for previously unknown binding pockets, which served as the
+start of a drug discovery campaign which is currently under development
+and not yet published. Similarly, we have applied the workflow to
+the GABA<sub>A</sub> receptor, which also served as a spark in the
+development of novel alpha-6 selective GABA<sub>A</sub>R positive
+allosteric modulators. This publication features our third VS campaign
+applying the <italic toggle="yes">apo2ph4</italic> workflow. Recently, a new cryo-EM
+structure (PDB-entry 6 × 3 V<sup><xref ref-type="bibr" rid="ref64">64</xref></sup>) of
+the human GABA<sub>A</sub> receptor in complex with etomidate was
+released. As this is the suspected binding site of β2/3 subunit-selective
+GABA<sub>A</sub>R modulators described earlier by our group as well
+as valerenic acid (VA) and loreclezole, we are interested in the development
+of novel ligands with improved pharmacodynamics.<sup><xref ref-type="bibr" rid="ref65">65</xref></sup></p><p>While in this case, a protein–ligand complex
+is available, upon generating a SB pharmacophore model with LigandScout,
+it quickly became apparent that this pharmacophore may not be suitable
+for VS: with three hydrophobic and one aromatic features, the number
+of features is not only very low but also, without any polar features,
+extremely generic and leads to an extremely high hit rate when used
+as a query pharmacophore (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>). The generated seven-feature pharmacophore, in contrast,
+consists of 4 H, 1 AR, one HBA, and one HBD feature (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>). In order to generate a more
+diverse set of hits, VS was performed with one omitted feature. After
+several filtering steps, 20 hits were purchased for in vitro testing
+(see Methods section for details). In vitro screening results on α1β2γ2S
+channels (GABA EC<sub>3–5</sub>) at a concentration of 30 μM
+revealed that 19 of 20 purchased compounds were able to significantly
+potentiate GABA activation. Thirteen compounds have shown a low potentiation
+of 30 to 100%, 5 of them were able to potentiate GABA current by 100–350%,
+and one ligand <bold>19</bold> was able to potentiate GABA current
+by almost 3000% (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). Ligand structures, with the exception of ligand <bold>19</bold>, are disclosed in Supporting Information (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.2c00814/suppl_file/ci2c00814_si_002.pdf">Table S1</ext-link>). This extremely high hit rate again underscores the potential
+prospective value of the <italic toggle="yes">apo2ph4</italic> workflow.</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>Pharmacophore
+models derived from PDB-entry 6 × 3 V: (A) SB
+pharmacophore model obtained by LigandScout. (B) Pharmacophore model
+obtained by <italic toggle="yes">apo2ph4</italic>. Legend: yellow sphere = hydrophobic
+feature; red vector = directed HBA feature; green sphere = undirected
+HBD feature; blue disk = aromatic feature.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr3" position="float" orientation="portrait" xlink:href="ci2c00814_0004.jpg"/></fig><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>Screening
+results (30 μM) showing <italic toggle="yes">I</italic><sub>GABA</sub> enhancement
+through α1β2γ2S GABA<sub>A</sub> receptors of the
+generated compound library of hits compared
+to VA; error bars for compound 19 are not shown, for this see supplementary <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.2c00814/suppl_file/ci2c00814_si_002.pdf">Figure S3</ext-link>. The data are presented as mean values
+± SEM, <italic toggle="yes">n</italic> = 3.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr4" position="float" orientation="portrait" xlink:href="ci2c00814_0005.jpg"/></fig><p>As demonstrated by the previous examples, the <italic toggle="yes">apo2ph4</italic> workflow often not only allows the derivation of features that may
+be matched by a known ligand but is also able to generate features
+found in other structures or find previously unknown features. While
+the workflow was primarily intended to be used on apo-protein structures,
+its potential usefulness to generate alternative pharmacophore models
+from existing co-crystal structures becomes apparent.</p></sec><sec id="sec3.5"><title>Usage of <italic toggle="yes">apo2ph4</italic> for In Silico Neurotoxicity
+Prediction</title><p>Clozapine is an atypical antipsychotic primarily
+acting antagonistic on 5HT<sub>2A</sub> and dopamine receptors<sup><xref ref-type="bibr" rid="ref66">66</xref>,<xref ref-type="bibr" rid="ref67">67</xref></sup> and is prone to induce seizures.<sup><xref ref-type="bibr" rid="ref68">68</xref></sup> This
+is attributed to Clozapine also binding to the GABA<sub>A</sub>R in
+an antagonistic fashion.<sup><xref ref-type="bibr" rid="ref69">69</xref>,<xref ref-type="bibr" rid="ref70">70</xref></sup> Neurotoxicity, which
+is often caused by off-target effects, has become a huge concern for
+the development of new drugs.<sup><xref ref-type="bibr" rid="ref71">71</xref></sup> Hence,
+there is a big desire in being able to predict toxicity caused by
+off-target effects in silico. Thus, on behalf of the IM2 Project NeuroDerisk,
+we were developing methods to predict seizure causing off-target effects.<sup><xref ref-type="bibr" rid="ref72">72</xref></sup> Since the GABA<sub>A</sub>R is composed of five
+subunits of many different subtypes, a large variety of GABA<sub>A</sub>Rs are found in the human body, often associated with distinct physiological
+functions.<sup><xref ref-type="bibr" rid="ref73">73</xref></sup> In consequence, this means
+that there is a vast amount of known and possible binding sites, for
+many of which no ligand has been discovered yet or at least no cryo-EM
+structure of a ligand bound to a proposed binding site has been resolved.
+In addition to that, as demonstrated by the example above, SB models
+derived from structures of GABA<sub>A</sub>R in complex with a ligand
+often yield less than ideal pharmacophore models. Hence, we are currently
+applying <italic toggle="yes">apo2ph4</italic> to derive pharmacophores which may
+be used to discover potential off-target interactions for newly developed
+compounds. While we plan to publish these pharmacophores in a separate
+work, one pharmacophore generated for the inhibitory pregnanolone
+sulfate binding site<sup><xref ref-type="bibr" rid="ref74">74</xref></sup> of the α1β2γ2
+GABA<sub>A</sub>R, which was derived from derived from PDB-entry 6X3Z<sup><xref ref-type="bibr" rid="ref64">64</xref></sup> as apo-structure, is shown here (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). To discover GABA<sub>A</sub>R binders with a low false negative rate, we opted to generate pharmacophore
+models with a larger number of features but several optional features
+for subsequent VS runs.</p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Pharmacophore model of the pregnanolone sulfate
+binding site of
+PDB-entry 6X3Z<sup><xref ref-type="bibr" rid="ref64">64</xref></sup> obtained by <italic toggle="yes">apo2ph4</italic>. Legend: yellow sphere = hydrophobic feature; red vector = directed
+HBA feature; green vector = directed HBD feature; blue disk = aromatic
+feature.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr5" position="float" orientation="portrait" xlink:href="ci2c00814_0006.jpg"/></fig></sec></sec><sec id="sec4"><title>Conclusions</title><p>In
+the absence of reliable pharmacophore modeling methods for apo-pharmacophore
+models, <italic toggle="yes">apo2ph4</italic> combines existing and commonly used
+tools in the field of computer-aided molecular design into a versatile
+workflow for generating receptor-based pharmacophore models. The combination
+of fragment docking and SB pharmacophore modeling seems to be a viable
+alternative to solely energy- or grid-based methods. This is likely
+as, in contrast to grid-based methods, steric and electrostatic properties
+of drug-like molecules are more strongly taken into account via docking
+rather than the use of simplified, often atomic, probes. Comparing
+generated pharmacophores with SB models derived from known systems, <italic toggle="yes">apo2ph4</italic> appears to be largely successful on deriving important
+features devoid of any ligand information. By applying <italic toggle="yes">apo2ph4</italic> to several targets of the LIT-PCBA dataset, we were able to show
+that <italic toggle="yes">apo2ph4</italic> is applicable to a large number of diverse
+systems and that the obtained pharmacophore models, on average, lead
+to a significant enrichment of actives in VS experiments. In addition
+to the examples outlined in this publication, we verified the prospective
+value of <italic toggle="yes">apo2ph4</italic> for two additional systems that
+resulted in hits currently undergoing further development. Lastly, <italic toggle="yes">apo2ph4</italic> is currently being evaluated to generate toxicophores,
+which will be used to detect potential off-target effects of drug
+candidates in silico.</p></sec><sec sec-type="data-availability" id="sec5"><title>Data and Software Availability</title><p>The
+workflow published herein is available on GitHub.<sup><xref ref-type="bibr" rid="ref25">25</xref></sup> The fragment database is proprietary but may
+be requested from Prestwick Pharmaceuticals Inc.<sup><xref ref-type="bibr" rid="ref27">27</xref></sup> The MolPort compound library is proprietary and may be
+requested from MolPort.<sup><xref ref-type="bibr" rid="ref40">40</xref></sup> The 2D structures
+as well as the SMILES notations of the tested compounds are described
+in Supporting Information.</p></sec></body><back><notes id="notes1" notes-type="si"><title>Supporting Information Available</title><p>The Supporting Information is
+available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/10.1021/acs.jcim.2c00814?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acs.jcim.2c00814</ext-link>.<list id="silist" list-type="simple"><list-item><p>The described compounds
+in SMILES notation (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.2c00814/suppl_file/ci2c00814_si_001.txt">TXT</ext-link>)</p></list-item><list-item><p>Structure and MolPort IDs of the tested compounds (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.2c00814/suppl_file/ci2c00814_si_002.pdf">PDF</ext-link>)</p></list-item><list-item><p>Pharmacophore
+models generated by <italic toggle="yes">apo2ph4</italic> for all 15 targets of
+the LIT-PCBA dataset (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.2c00814/suppl_file/ci2c00814_si_003.zip">ZIP</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ci2c00814_si_001.txt" position="float" orientation="portrait"><caption><p>ci2c00814_si_001.txt</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile2" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ci2c00814_si_002.pdf" position="float" orientation="portrait"><caption><p>ci2c00814_si_002.pdf</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile3" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ci2c00814_si_003.zip" position="float" orientation="portrait"><caption><p>ci2c00814_si_003.zip</p></caption></media></supplementary-material></sec><notes notes-type="" id="notes3"><title>Author Contributions</title><p>Conceptualization:
+J.H.; computational method development: J.H.; in silico validation:
+J.H. and J.K.; VS campaign and hit selection: J.H. and J.K.; in vitro
+experiments: A.G.; interpretation of in vitro results: A.G., S.H.,
+J.H., and J.K.; visualization: J.H. and A.G.; supervision: T.S., T.L.,
+and S.H.; original draft preparation: J.H., J.K., A.G., and T.S.;
+review and editing, all authors; resources: T.L., S.H., and T.S.;
+funding acquisition: T.L. All authors have read and agreed to the
+published version of the manuscript.</p></notes><notes notes-type="funding-statement" id="notes2"><p>The authors J.H.,
+T.L., and T.S. gratefully acknowledge the financial support by the
+NeuroDeRisk project, which has received funding from the Innovative
+Medicines Initiative 2 Joint Undertaking under grant agreement no
+821528. This Joint Undertaking receives support from the European
+Union’s Horizon 2020 research and innovation program and EFPIA.
+The author A.G. has received funding from the Austrian Science Fund
+in the MolTag doctoral program FWF W1232. Open Access is funded by
+the Austrian Science Fund (FWF).</p></notes><notes notes-type="COI-statement" id="NOTES-d14e1584-autogenerated"><p>The authors declare no
+competing financial interest.</p></notes><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Wermuth</surname><given-names>C. G.</given-names></name>; <name name-style="western"><surname>Ganellin</surname><given-names>C. R.</given-names></name>; <name name-style="western"><surname>Lindberg</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Mitscher</surname><given-names>L. A.</given-names></name>
+<article-title>Glossary of terms
+used in medicinal chemistry (IUPAC Recommendations 1998)</article-title>. <source>Pure Appl. Chem.</source>
+<year>1998</year>, <volume>70</volume>, <fpage>1129</fpage>–<lpage>1143</lpage>. <pub-id pub-id-type="doi">10.1351/pac199870051129</pub-id>.</mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Seidel</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Ibis</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Bendix</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Wolber</surname><given-names>G.</given-names></name>
+<article-title>Strategies for 3D pharmacophore-based
+virtual screening</article-title>. <source>Drug Discovery Today: Technol.</source>
+<year>2010</year>, <volume>7</volume>, <fpage>e221</fpage>–<lpage>e228</lpage>. <pub-id pub-id-type="doi">10.1016/j.ddtec.2010.11.004</pub-id>.<pub-id pub-id-type="pmid">24103798</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="book" id="cit3"><person-group person-group-type="allauthors"><name name-style="western"><surname>Good</surname><given-names>A.</given-names></name></person-group><article-title>Virtual Screening</article-title>. In <source>Comprehensive Medicinal
+Chemistry II</source>; <person-group person-group-type="editor"><name name-style="western"><surname>Taylor</surname><given-names>J. B.</given-names></name>, <name name-style="western"><surname>Triggle</surname><given-names>D. J.</given-names></name></person-group>, Eds.; <publisher-name>Elsevier</publisher-name>: <publisher-loc>Oxford</publisher-loc>, <year>2007</year>; pp <fpage>459</fpage>–<lpage>494</lpage>.</mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Chen</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>H.-l.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Q.-j.</given-names></name>; <name name-style="western"><surname>Bao</surname><given-names>X.-g.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>K.-q.</given-names></name>; <name name-style="western"><surname>Luo</surname><given-names>X.-m.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>W.-l.</given-names></name>; <name name-style="western"><surname>Jiang</surname><given-names>H.-l.</given-names></name>
+<article-title>Pharmacophore-based
+virtual screening versus docking-based virtual screening: a benchmark
+comparison against eight targets</article-title>. <source>Acta Pharmacol.
+Sin.</source>
+<year>2009</year>, <volume>30</volume>, <fpage>1694</fpage>–<lpage>1708</lpage>. <pub-id pub-id-type="doi">10.1038/aps.2009.159</pub-id>.<pub-id pub-id-type="pmid">19935678</pub-id><pub-id pub-id-type="pmcid">PMC4007494</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Vyas</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Jain</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Jain</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Gupta</surname><given-names>A.</given-names></name>
+<article-title>Virtual Screening:
+A Fast Tool for Drug Design</article-title>. <source>Sci. Pharm.</source>
+<year>2008</year>, <volume>76</volume>, <fpage>333</fpage><pub-id pub-id-type="doi">10.3797/scipharm.0803-03</pub-id>.</mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Gaurav</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Gautam</surname><given-names>V.</given-names></name>
+<article-title>Structure-based three-dimensional
+pharmacophores as
+an alternative to traditional methodologies</article-title>. <source>J. Recept., Ligand Channel Res.</source>
+<year>2014</year>, <volume>7</volume>, <fpage>27</fpage>–<lpage>38</lpage>. <pub-id pub-id-type="doi">10.2147/jrlcr.s46845</pub-id>.</mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Greenidge</surname><given-names>P. A.</given-names></name>; <name name-style="western"><surname>Carlsson</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Bladh</surname><given-names>L.-G.</given-names></name>; <name name-style="western"><surname>Gillner</surname><given-names>M.</given-names></name>
+<article-title>Pharmacophores Incorporating
+Numerous Excluded Volumes Defined by X-ray Crystallographic Structure
+in Three-Dimensional Database Searching: Application to the Thyroid
+Hormone Receptor</article-title>. <source>J. Med. Chem.</source>
+<year>1998</year>, <volume>41</volume>, <fpage>2503</fpage>–<lpage>2512</lpage>. <pub-id pub-id-type="doi">10.1021/jm9708691</pub-id>.<pub-id pub-id-type="pmid">9651155</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Wolber</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Langer</surname><given-names>T.</given-names></name>
+<article-title>LigandScout: 3-D Pharmacophores Derived from Protein-Bound
+Ligands and Their Use as Virtual Screening Filters</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2005</year>, <volume>45</volume>, <fpage>160</fpage>–<lpage>169</lpage>. <pub-id pub-id-type="doi">10.1021/ci049885e</pub-id>.<pub-id pub-id-type="pmid">15667141</pub-id></mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Evans</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Doman</surname><given-names>T. N.</given-names></name>; <name name-style="western"><surname>Thorner</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Bodkin</surname><given-names>M. J.</given-names></name>
+<article-title>3D QSAR Methods:
+Phase and Catalyst Compared</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2007</year>, <volume>47</volume>, <fpage>1248</fpage>–<lpage>1257</lpage>. <pub-id pub-id-type="doi">10.1021/ci7000082</pub-id>.<pub-id pub-id-type="pmid">17477520</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Berman</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Henrick</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Nakamura</surname><given-names>H.</given-names></name>
+<article-title>Announcing the worldwide Protein
+Data Bank</article-title>. <source>Nat. Struct. Mol. Biol.</source>
+<year>2003</year>, <volume>10</volume>, <fpage>980</fpage><pub-id pub-id-type="doi">10.1038/nsb1203-980</pub-id>.<pub-id pub-id-type="pmid">14634627</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Shao</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Westbrook</surname><given-names>J. D.</given-names></name>; <name name-style="western"><surname>Lu</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Bhikadiya</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Peisach</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Young</surname><given-names>J. Y.</given-names></name>; <name name-style="western"><surname>Duarte</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Lowe</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Rose</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Feng</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Burley</surname><given-names>S. K.</given-names></name>
+<article-title>Simplified
+quality assessment for small-molecule ligands in the Protein Data
+Bank</article-title>. <source>Structure</source>
+<year>2022</year>, <volume>30</volume>, <fpage>252</fpage>–<lpage>262</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2021.10.003</pub-id>.<pub-id pub-id-type="pmid">35026162</pub-id><pub-id pub-id-type="pmcid">PMC8849442</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Cerqueira</surname><given-names>N. M. F. S. A.</given-names></name>; <name name-style="western"><surname>Gesto</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Oliveira</surname><given-names>E. F.</given-names></name>; <name name-style="western"><surname>Santos-Martins</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Brás</surname><given-names>N. F.</given-names></name>; <name name-style="western"><surname>Sousa</surname><given-names>S. F.</given-names></name>; <name name-style="western"><surname>Fernandes</surname><given-names>P. A.</given-names></name>; <name name-style="western"><surname>Ramos</surname><given-names>M. J.</given-names></name>
+<article-title>Receptor-based virtual screening protocol for drug
+discovery</article-title>. <source>Arch. Biochem. Biophys.</source>
+<year>2015</year>, <volume>582</volume>, <fpage>56</fpage>–<lpage>67</lpage>. <pub-id pub-id-type="doi">10.1016/j.abb.2015.05.011</pub-id>.<pub-id pub-id-type="pmid">26045247</pub-id></mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Palacio-Rodríguez</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Lans</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Cavasotto</surname><given-names>C. N.</given-names></name>; <name name-style="western"><surname>Cossio</surname><given-names>P.</given-names></name>
+<article-title>Exponential consensus
+ranking improves the outcome in docking and receptor ensemble docking</article-title>. <source>Sci. Rep.</source>
+<year>2019</year>, <volume>9</volume>, <fpage>5142</fpage><pub-id pub-id-type="doi">10.1038/s41598-019-41594-3</pub-id>.<pub-id pub-id-type="pmid">30914702</pub-id><pub-id pub-id-type="pmcid">PMC6435795</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Perola</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Walters</surname><given-names>W. P.</given-names></name>; <name name-style="western"><surname>Charifson</surname><given-names>P. S.</given-names></name>
+<article-title>A detailed
+comparison of current
+docking and scoring methods on systems of pharmaceutical relevance</article-title>. <source>Proteins</source>
+<year>2004</year>, <volume>56</volume>, <fpage>235</fpage>–<lpage>249</lpage>. <pub-id pub-id-type="doi">10.1002/prot.20088</pub-id>.<pub-id pub-id-type="pmid">15211508</pub-id></mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Tran-Nguyen</surname><given-names>V.-K.</given-names></name>; <name name-style="western"><surname>Da Silva</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Bret</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Rognan</surname><given-names>D.</given-names></name>
+<article-title>All in One: Cavity
+Detection, Druggability Estimate, Cavity-Based Pharmacophore Perception,
+and Virtual Screening</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2019</year>, <volume>59</volume>, <fpage>573</fpage>–<lpage>585</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.8b00684</pub-id>.<pub-id pub-id-type="pmid">30563339</pub-id></mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Schuetz</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Seidel</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Garon</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Martini</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Körbel</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ecker</surname><given-names>G. F.</given-names></name>; <name name-style="western"><surname>Langer</surname><given-names>T.</given-names></name>
+<article-title>GRAIL: GRids of phArmacophore
+Interaction
+fieLds</article-title>. <source>J. Chem. Theory Comput.</source>
+<year>2018</year>, <volume>14</volume>, <fpage>4958</fpage>–<lpage>4970</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jctc.8b00495</pub-id>.<pub-id pub-id-type="pmid">30075621</pub-id></mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Mortier</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Dhakal</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Volkamer</surname><given-names>A.</given-names></name>
+<article-title>Truly Target-Focused
+Pharmacophore
+Modeling: A Novel Tool for Mapping Intermolecular Surfaces</article-title>. <source>Molecules</source>
+<year>2018</year>, <volume>23</volume>, <fpage>1959</fpage><pub-id pub-id-type="doi">10.3390/molecules23081959</pub-id>.<pub-id pub-id-type="pmid">30082611</pub-id><pub-id pub-id-type="pmcid">PMC6222449</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>He</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Gong</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Song</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Lu</surname><given-names>X.</given-names></name>
+<article-title>An Improved Receptor-Based
+Pharmacophore Generation Algorithm Guided
+by Atomic Chemical Characteristics and Hybridization Types</article-title>. <source>Front. Pharmacol.</source>
+<year>2018</year>, <volume>9</volume>, <fpage>1463</fpage><pub-id pub-id-type="doi">10.3389/fphar.2018.01463</pub-id>.<pub-id pub-id-type="pmid">30618755</pub-id><pub-id pub-id-type="pmcid">PMC6305075</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Hu</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Lill</surname><given-names>M. A.</given-names></name>
+<article-title>Exploring the Potential
+of Protein-Based Pharmacophore
+Models in Ligand Pose Prediction and Ranking</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2013</year>, <volume>53</volume>, <fpage>1179</fpage>–<lpage>1190</lpage>. <pub-id pub-id-type="doi">10.1021/ci400143r</pub-id>.<pub-id pub-id-type="pmid">23621564</pub-id><pub-id pub-id-type="pmcid">PMC3725268</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Hu</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Lill</surname><given-names>M. A.</given-names></name>
+<article-title>Protein Pharmacophore
+Selection Using Hydration-Site
+Analysis</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2012</year>, <volume>52</volume>, <fpage>1046</fpage>–<lpage>1060</lpage>. <pub-id pub-id-type="doi">10.1021/ci200620h</pub-id>.<pub-id pub-id-type="pmid">22397751</pub-id><pub-id pub-id-type="pmcid">PMC3422394</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Tintori</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Corradi</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Magnani</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Manetti</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Botta</surname><given-names>M.</given-names></name>
+<article-title>Targets Looking
+for Drugs: A Multistep Computational Protocol for the Development
+of Structure-Based Pharmacophores and Their Applications for Hit Discovery</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2008</year>, <volume>48</volume>, <fpage>2166</fpage>–<lpage>2179</lpage>. <pub-id pub-id-type="doi">10.1021/ci800105p</pub-id>.<pub-id pub-id-type="pmid">18942779</pub-id></mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Chen</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Lai</surname><given-names>L.</given-names></name>
+<article-title>Pocket v.2: Further
+Developments on Receptor-Based Pharmacophore
+Modeling</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2006</year>, <volume>46</volume>, <fpage>2684</fpage>–<lpage>2691</lpage>. <pub-id pub-id-type="doi">10.1021/ci600246s</pub-id>.<pub-id pub-id-type="pmid">17125208</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Goto</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Kataoka</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Hirayama</surname><given-names>N.</given-names></name>
+<article-title>Ph4Dock: Pharmacophore-Based Protein–Ligand
+Docking</article-title>. <source>J. Med. Chem.</source>
+<year>2004</year>, <volume>47</volume>, <fpage>6804</fpage>–<lpage>6811</lpage>. <pub-id pub-id-type="doi">10.1021/jm0493818</pub-id>.<pub-id pub-id-type="pmid">15615529</pub-id></mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Tran-Nguyen</surname><given-names>V.-K.</given-names></name>; <name name-style="western"><surname>Jacquemard</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Rognan</surname><given-names>D.</given-names></name>
+<article-title>LIT-PCBA: An Unbiased Data Set for
+Machine Learning and Virtual Screening</article-title>. <source>J. Chem.
+Inf. Model.</source>
+<year>2020</year>, <volume>60</volume>, <fpage>4263</fpage>–<lpage>4273</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.0c00155</pub-id>.<pub-id pub-id-type="pmid">32282202</pub-id></mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="computer-program" id="cit25"><person-group person-group-type="allauthors"><name name-style="western"><surname>Heider</surname><given-names>J.</given-names></name></person-group><source>apo2ph4 github
+repository</source>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/aglanger/apo2ph4/">https://github.com/aglanger/apo2ph4/</uri>.</mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="computer-program" id="cit26"><source>Schrödinger LLC The PyMOL Molecular Graphics System</source>, version 2.0.</mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="weblink" id="cit27"><person-group person-group-type="allauthors"><collab>Prestwick Drug-Fragment Library</collab></person-group>. <article-title>Fragments arising from smart fragmentation
+of approved drugs</article-title>, <year>1456</year>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://prestwickchemical.com/screening-libraries/prestwick-drug-fragment-library/">http://prestwickchemical.com/screening-libraries/prestwick-drug-fragment-library/</uri>.(accessed May 15 2022).</mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="weblink" id="cit28"><person-group person-group-type="allauthors"><collab>RDKit</collab></person-group>. <article-title>Open-source cheminformatics</article-title>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.rdkit.org">http://www.rdkit.org</uri> (accessed May
+15 2022).</mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="book" id="cit29"><person-group person-group-type="allauthors"><name name-style="western"><surname>Berthold</surname><given-names>M. R.</given-names></name>; <name name-style="western"><surname>Cebron</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Dill</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Gabriel</surname><given-names>T. R.</given-names></name>; <name name-style="western"><surname>Kötter</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Meinl</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Ohl</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Sieb</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Thiel</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Wiswedel</surname><given-names>B.</given-names></name></person-group><article-title>KNIME:
+The Konstanz Information Miner</article-title>. In <source>Data Analysis,
+Machine Learning and Applications</source>; <person-group person-group-type="editor"><name name-style="western"><surname>Preisach</surname><given-names>C.</given-names></name>, <name name-style="western"><surname>Burkhardt</surname><given-names>H.</given-names></name>, <name name-style="western"><surname>Schmidt-Thieme</surname><given-names>L.</given-names></name>, <name name-style="western"><surname>Decker</surname><given-names>R.</given-names></name></person-group>, Eds.; <publisher-name>Springer
+Berlin Heidelberg</publisher-name>: <publisher-loc>Berlin, Heidelberg</publisher-loc>, <year>2008</year>; pp <fpage>319</fpage>–<lpage>326</lpage>.</mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="weblink" id="cit30"><person-group person-group-type="allauthors"><name name-style="western"><surname>Seidel</surname><given-names>T.</given-names></name></person-group><article-title>The Chemical Data
+Processing Toolkit</article-title>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/aglanger/CDPKit">https://github.com/aglanger/CDPKit</uri> (accessed May 15 2022).</mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Trott</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Olson</surname><given-names>A. J.</given-names></name>
+<article-title>AutoDock Vina: improving
+the speed and accuracy of
+docking with a new scoring function, efficient optimization, and multithreading</article-title>. <source>J. Comput. Chem.</source>
+<year>2010</year>, <volume>31</volume>, <fpage>455</fpage>–<lpage>461</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.21334</pub-id>.<pub-id pub-id-type="pmid">19499576</pub-id><pub-id pub-id-type="pmcid">PMC3041641</pub-id></mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Morris</surname><given-names>G. M.</given-names></name>; <name name-style="western"><surname>Huey</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Lindstrom</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Sanner</surname><given-names>M. F.</given-names></name>; <name name-style="western"><surname>Belew</surname><given-names>R. K.</given-names></name>; <name name-style="western"><surname>Goodsell</surname><given-names>D. S.</given-names></name>; <name name-style="western"><surname>Olson</surname><given-names>A. J.</given-names></name>
+<article-title>AutoDock4
+and AutoDockTools4: Automated
+docking with selective receptor flexibility</article-title>. <source>J. Comput. Chem.</source>
+<year>2009</year>, <volume>30</volume>, <fpage>2785</fpage>–<lpage>2791</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.21256</pub-id>.<pub-id pub-id-type="pmid">19399780</pub-id><pub-id pub-id-type="pmcid">PMC2760638</pub-id></mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>O’Boyle</surname><given-names>N. M.</given-names></name>; <name name-style="western"><surname>Banck</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>James</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Morley</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Vandermeersch</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Hutchison</surname><given-names>G. R.</given-names></name>
+<article-title>Open Babel:
+An open chemical toolbox</article-title>. <source>J. Cheminf.</source>
+<year>2011</year>, <volume>3</volume>, <fpage>33</fpage><pub-id pub-id-type="doi">10.1186/1758-2946-3-33</pub-id>.<pub-id pub-id-type="pmcid">PMC3198950</pub-id><pub-id pub-id-type="pmid">21982300</pub-id></mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Pedregosa</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Varoquaux</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Gramfort</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Michel</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Thirion</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Grisel</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Blondel</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Prettenhofer</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Weiss</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Dubourg</surname><given-names>V.</given-names></name>
+<article-title>Scikit-learn: Machine learning in
+Python</article-title>. <source>J. Mach. Learn. Res.</source>
+<year>2011</year>, <volume>12</volume>, <fpage>2825</fpage>–<lpage>2830</lpage>.</mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Bissantz</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Kuhn</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Stahl</surname><given-names>M.</given-names></name>
+<article-title>A Medicinal Chemist’s
+Guide
+to Molecular Interactions</article-title>. <source>J. Med. Chem.</source>
+<year>2010</year>, <volume>53</volume>, <fpage>5061</fpage>–<lpage>5084</lpage>. <pub-id pub-id-type="doi">10.1021/jm100112j</pub-id>.<pub-id pub-id-type="pmid">20345171</pub-id><pub-id pub-id-type="pmcid">PMC2905122</pub-id></mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="weblink" id="cit36"><article-title>LIT-PCBA A dataset for virtual screening and machine learning</article-title>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://drugdesign.unistra.fr/LIT-PCBA/">https://drugdesign.unistra.fr/LIT-PCBA/</uri> (accessed Dec 05 2022).</mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="computer-program" id="cit37"><person-group person-group-type="allauthors"><name name-style="western"><surname>Seidel</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Permann</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Wieder</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Kohlbacher</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Langer</surname><given-names>T.</given-names></name></person-group><source>High-Quality
+Conformer Generation with CDPKit/CONFORT: Algorithm and Performance
+Assessment.</source>, Preprint; <publisher-name>Research Square</publisher-name>, <year>2022</year>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://europepmc.org/article/ppr/ppr491854">https://europepmc.org/article/ppr/ppr491854</uri>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.jcim.3c00563</pub-id><pub-id pub-id-type="pmcid">PMC10498443</pub-id><pub-id pub-id-type="pmid">37624145</pub-id></mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="weblink" id="cit38"><article-title>LigandScout Expert Knime Extensions</article-title>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.inteligand.com/download/LigandScout_Knime_Nodes.pdf">http://www.inteligand.com/download/LigandScout_Knime_Nodes.pdf</uri> (accessed Dec 05 2022).</mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Kainrad</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Hunold</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Seidel</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Langer</surname><given-names>T.</given-names></name>
+<article-title>LigandScout Remote:
+A New User-Friendly Interface for HPC and Cloud Resources</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2019</year>, <volume>59</volume>, <fpage>31</fpage>–<lpage>37</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.8b00716</pub-id>.<pub-id pub-id-type="pmid">30540457</pub-id></mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="weblink" id="cit40"><article-title>The MolPort database</article-title>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.molport.com/shop/database-download">https://www.molport.com/shop/database-download</uri> (accessed May 15 2022).</mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="weblink" id="cit41"><article-title>QUACPAC 2.1.3.0</article-title>; <publisher-name>OpenEye Scientific
+Software</publisher-name>: <publisher-loc>Santa Fe, NM</publisher-loc>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.eyesopen.com">http://www.eyesopen.com</uri> (accessed May 15 2022).</mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="weblink" id="cit42"><article-title>OMEGA 4.1.2.0</article-title>; <publisher-name>OpenEye Scientific
+Software</publisher-name>: <publisher-loc>Santa Fe, NM</publisher-loc>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.eyesopen.com">http://www.eyesopen.com</uri> (accessed May 15 2022).</mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Halgren</surname><given-names>T.
+A.</given-names></name>
+<article-title>Merck molecular
+force field. I. Basis, form, scope, parameterization, and performance
+of MMFF94</article-title>. <source>J. Comput. Chem.</source>
+<year>1996</year>, <volume>17</volume>, <fpage>490</fpage>–<lpage>519</lpage>. <pub-id pub-id-type="doi">10.1002/(sici)1096-987x(199604)17:5/6&lt;490::aid-jcc1&gt;3.0.co;2-p</pub-id>.</mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Lipinski</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Lombardo</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Dominy</surname><given-names>B. W.</given-names></name>; <name name-style="western"><surname>Feeney</surname><given-names>P. J.</given-names></name>
+<article-title>Experimental and
+computational approaches to estimate solubility and permeability in
+drug discovery and development settings1PII of original article: S0169-409X(96)00423-1.
+The article was originally published in Advanced Drug Delivery Reviews
+23 (1997) 3–25.1</article-title>. <source>Adv. Drug Deliv. Rev.</source>
+<year>2001</year>, <volume>46</volume>, <fpage>3</fpage>–<lpage>26</lpage>. <pub-id pub-id-type="doi">10.1016/s0169-409x(00)00129-0</pub-id>.<pub-id pub-id-type="pmid">11259830</pub-id></mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Lipinski</surname><given-names>C. A.</given-names></name>
+<article-title>Lead- and
+drug-like compounds: the rule-of-five revolution</article-title>. <source>Drug Discovery Today: Technol.</source>
+<year>2004</year>, <volume>1</volume>, <fpage>337</fpage>–<lpage>341</lpage>. <pub-id pub-id-type="doi">10.1016/j.ddtec.2004.11.007</pub-id>.<pub-id pub-id-type="pmid">24981612</pub-id></mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Veber</surname><given-names>D. F.</given-names></name>; <name name-style="western"><surname>Johnson</surname><given-names>S. R.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>H.-Y.</given-names></name>; <name name-style="western"><surname>Smith</surname><given-names>B. R.</given-names></name>; <name name-style="western"><surname>Ward</surname><given-names>K. W.</given-names></name>; <name name-style="western"><surname>Kopple</surname><given-names>K. D.</given-names></name>
+<article-title>Molecular Properties
+That Influence the Oral Bioavailability
+of Drug Candidates</article-title>. <source>J. Med. Chem.</source>
+<year>2002</year>, <volume>45</volume>, <fpage>2615</fpage>–<lpage>2623</lpage>. <pub-id pub-id-type="doi">10.1021/jm020017n</pub-id>.<pub-id pub-id-type="pmid">12036371</pub-id></mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Khom</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Baburin</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Timin</surname><given-names>E. N.</given-names></name>; <name name-style="western"><surname>Hohaus</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Sieghart</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Hering</surname><given-names>S.</given-names></name>
+<article-title>Pharmacological Properties of GABA<sub>A</sub> Receptors
+Containing γ1 Subunits</article-title>. <source>Mol. Pharmacol.</source>
+<year>2006</year>, <volume>69</volume>, <fpage>640</fpage>–<lpage>649</lpage>. <pub-id pub-id-type="doi">10.1124/mol.105.017236</pub-id>.<pub-id pub-id-type="pmid">16272224</pub-id></mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Boileau</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Baur</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Sharkey</surname><given-names>L. M.</given-names></name>; <name name-style="western"><surname>Sigel</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Czajkowski</surname><given-names>C.</given-names></name>
+<article-title>The relative
+amount of cRNA coding for γ2 subunits affects stimulation by
+benzodiazepines in GABAA receptors expressed in Xenopus oocytes</article-title>. <source>Neuropharmacology</source>
+<year>2002</year>, <volume>43</volume>, <fpage>695</fpage>–<lpage>700</lpage>. <pub-id pub-id-type="doi">10.1016/s0028-3908(02)00036-9</pub-id>.<pub-id pub-id-type="pmid">12367615</pub-id></mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="journal" id="cit49"><name name-style="western"><surname>Kruse</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Kobilka</surname><given-names>B. K.</given-names></name>; <name name-style="western"><surname>Wess</surname><given-names>J.</given-names></name>
+<article-title>Muscarinic acetylcholine receptor
+X-ray structures: potential implications for drug development</article-title>. <source>Curr. Opin. Pharmacol.</source>
+<year>2014</year>, <volume>16</volume>, <fpage>24</fpage>–<lpage>30</lpage>. <pub-id pub-id-type="doi">10.1016/j.coph.2014.02.006</pub-id>.<pub-id pub-id-type="pmid">24662799</pub-id><pub-id pub-id-type="pmcid">PMC4065632</pub-id></mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="journal" id="cit50"><name name-style="western"><surname>Ashrap</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Zheng</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Wan</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>J.</given-names></name>
+<article-title>Discovery of a widespread
+metabolic pathway within and among phenolic xenobiotics</article-title>. <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>2017</year>, <volume>114</volume>, <fpage>6062</fpage>–<lpage>6067</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1700558114</pub-id>.<pub-id pub-id-type="pmid">28536195</pub-id><pub-id pub-id-type="pmcid">PMC5468616</pub-id></mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="journal" id="cit51"><name name-style="western"><surname>Yao</surname><given-names>J.-F.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>Y.-Z.</given-names></name>; <name name-style="western"><surname>Xue</surname><given-names>M.</given-names></name>
+<article-title>Metabolism of Peptide
+Drugs and Strategies to Improve their Metabolic Stability</article-title>. <source>Curr. Drug Metab.</source>
+<year>2018</year>, <volume>19</volume>, <fpage>892</fpage>–<lpage>901</lpage>. <pub-id pub-id-type="doi">10.2174/1389200219666180628171531</pub-id>.<pub-id pub-id-type="pmid">29956618</pub-id></mixed-citation></ref><ref id="ref52"><mixed-citation publication-type="journal" id="cit52"><name name-style="western"><surname>Han</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Gao</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Kang</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Jin</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Bae</surname><given-names>Y. H.</given-names></name>
+<article-title>Multifunctional oral delivery systems
+for enhanced bioavailability of therapeutic peptides/proteins</article-title>. <source>Acta Pharm. Sin. B</source>
+<year>2019</year>, <volume>9</volume>, <fpage>902</fpage>–<lpage>922</lpage>. <pub-id pub-id-type="doi">10.1016/j.apsb.2019.01.004</pub-id>.<pub-id pub-id-type="pmid">31649842</pub-id><pub-id pub-id-type="pmcid">PMC6804447</pub-id></mixed-citation></ref><ref id="ref53"><mixed-citation publication-type="journal" id="cit53"><name name-style="western"><surname>Hendlich</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rippmann</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Barnickel</surname><given-names>G.</given-names></name>
+<article-title>LIGSITE: automatic
+and efficient
+detection of potential small molecule-binding sites in proteins</article-title>. <source>J. Mol. Graphics</source>
+<year>1997</year>, <volume>15</volume>, <fpage>359</fpage>–<lpage>363</lpage>. <pub-id pub-id-type="doi">10.1016/s1093-3263(98)00002-3</pub-id>.<pub-id pub-id-type="pmid">9704298</pub-id></mixed-citation></ref><ref id="ref54"><mixed-citation publication-type="journal" id="cit54"><name name-style="western"><surname>Kilian</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Millard</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ozenil</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Krause</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Ghaderi</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Holzer</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Urban</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Spreitzer</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Wadsak</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Hacker</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Langer</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Pichler</surname><given-names>V.</given-names></name>
+<article-title>Synthesis,
+Biological Evaluation, and Docking Studies of Antagonistic Hydroxylated
+Arecaidine Esters Targeting mAChRs</article-title>. <source>Molecules</source>
+<year>2022</year>, <volume>27</volume>, <fpage>3173</fpage><pub-id pub-id-type="doi">10.3390/molecules27103173</pub-id>.<pub-id pub-id-type="pmid">35630651</pub-id><pub-id pub-id-type="pmcid">PMC9145622</pub-id></mixed-citation></ref><ref id="ref55"><mixed-citation publication-type="journal" id="cit55"><name name-style="western"><surname>Kilian</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Ozenil</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Millard</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Fürtös</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Maisetschläger</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Holzer</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Wadsak</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Hacker</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Langer</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Pichler</surname><given-names>V.</given-names></name>
+<article-title>Design, Synthesis,
+and Biological Evaluation of 4,4’-Difluorobenzhydrol Carbamates
+as Selective M1 Antagonists</article-title>. <source>Pharmaceuticals</source>
+<year>2022</year>, <volume>15</volume>, <fpage>248</fpage><pub-id pub-id-type="doi">10.3390/ph15020248</pub-id>.<pub-id pub-id-type="pmid">35215360</pub-id><pub-id pub-id-type="pmcid">PMC8879200</pub-id></mixed-citation></ref><ref id="ref56"><mixed-citation publication-type="journal" id="cit56"><name name-style="western"><surname>Ozenil</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Aronow</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Piljak</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Vraka</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Holzer</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Spreitzer</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Wadsak</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Hacker</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Pichler</surname><given-names>V.</given-names></name>
+<article-title>Synthesis,
+Biological, and Computational Evaluation of Antagonistic, Chiral Hydrobenzoin
+Esters of Arecaidine Targeting mAChR M1</article-title>. <source>Pharmaceuticals</source>
+<year>2020</year>, <volume>13</volume>, <fpage>437</fpage><pub-id pub-id-type="doi">10.3390/ph13120437</pub-id>.<pub-id pub-id-type="pmid">33266067</pub-id><pub-id pub-id-type="pmcid">PMC7760838</pub-id></mixed-citation></ref><ref id="ref57"><mixed-citation publication-type="journal" id="cit57"><name name-style="western"><surname>Haga</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Kruse</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Asada</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yurugi-Kobayashi</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Shiroishi</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Weis</surname><given-names>W. I.</given-names></name>; <name name-style="western"><surname>Okada</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Kobilka</surname><given-names>B. K.</given-names></name>; <name name-style="western"><surname>Haga</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Kobayashi</surname><given-names>T.</given-names></name>
+<article-title>Structure
+of the human M2 muscarinic acetylcholine receptor bound to an antagonist</article-title>. <source>Nature</source>
+<year>2012</year>, <volume>482</volume>, <fpage>547</fpage>–<lpage>551</lpage>. <pub-id pub-id-type="doi">10.1038/nature10753</pub-id>.<pub-id pub-id-type="pmid">22278061</pub-id><pub-id pub-id-type="pmcid">PMC3345277</pub-id></mixed-citation></ref><ref id="ref58"><mixed-citation publication-type="book" id="cit58"><person-group person-group-type="allauthors"><name name-style="western"><surname>Ballesteros</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Weinstein</surname><given-names>H.</given-names></name></person-group><article-title>[19]
+Integrated methods for the construction of three-dimensional models
+and computational probing of structure-function relations in G protein-coupled
+receptors</article-title>. In <source>Methods in Neurosciences</source>; <person-group person-group-type="editor"><name name-style="western"><surname>Sealfon</surname><given-names>S. C.</given-names></name></person-group>, Ed.; <publisher-name>Academic Press</publisher-name>, <year>1995</year>; Vol. <volume>25</volume>; pp <fpage>366</fpage>–<lpage>428</lpage>.</mixed-citation></ref><ref id="ref59"><mixed-citation publication-type="journal" id="cit59"><name name-style="western"><surname>Kruse</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Ring</surname><given-names>A. M.</given-names></name>; <name name-style="western"><surname>Manglik</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Hu</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Eitel</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Hübner</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Pardon</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Valant</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Sexton</surname><given-names>P. M.</given-names></name>; <name name-style="western"><surname>Christopoulos</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Felder</surname><given-names>C. C.</given-names></name>; <name name-style="western"><surname>Gmeiner</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Steyaert</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Weis</surname><given-names>W. I.</given-names></name>; <name name-style="western"><surname>Garcia</surname><given-names>K. C.</given-names></name>; <name name-style="western"><surname>Wess</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Kobilka</surname><given-names>B. K.</given-names></name>
+<article-title>Activation and allosteric modulation of a muscarinic
+acetylcholine receptor</article-title>. <source>Nature</source>
+<year>2013</year>, <volume>504</volume>, <fpage>101</fpage>–<lpage>106</lpage>. <pub-id pub-id-type="doi">10.1038/nature12735</pub-id>.<pub-id pub-id-type="pmid">24256733</pub-id><pub-id pub-id-type="pmcid">PMC4020789</pub-id></mixed-citation></ref><ref id="ref60"><mixed-citation publication-type="journal" id="cit60"><name name-style="western"><surname>Suno</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Maeda</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Yasuda</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Yamashita</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Hirata</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Horita</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Tawaramoto</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>Tsujimoto</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Murata</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Kinoshita</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Yamamoto</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kobilka</surname><given-names>B. K.</given-names></name>; <name name-style="western"><surname>Vaidehi</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Iwata</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kobayashi</surname><given-names>T.</given-names></name>
+<article-title>Structural insights into the subtype-selective antagonist
+binding to the M2 muscarinic receptor</article-title>. <source>Nat.
+Chem. Biol.</source>
+<year>2018</year>, <volume>14</volume>, <fpage>1150</fpage>–<lpage>1158</lpage>. <pub-id pub-id-type="doi">10.1038/s41589-018-0152-y</pub-id>.<pub-id pub-id-type="pmid">30420692</pub-id><pub-id pub-id-type="pmcid">PMC6462224</pub-id></mixed-citation></ref><ref id="ref61"><mixed-citation publication-type="journal" id="cit61"><name name-style="western"><surname>Dei</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bellucci</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Ghelardini</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Romanelli</surname><given-names>M. N.</given-names></name>; <name name-style="western"><surname>Spampinato</surname><given-names>S.</given-names></name>
+<article-title>Synthesis, characterization and pharmacological
+profile
+of tropicamide enantiomers</article-title>. <source>Life Sci.</source>
+<year>1996</year>, <volume>58</volume>, <fpage>2147</fpage>–<lpage>2153</lpage>. <pub-id pub-id-type="doi">10.1016/0024-3205(96)00208-1</pub-id>.<pub-id pub-id-type="pmid">8649199</pub-id></mixed-citation></ref><ref id="ref62"><mixed-citation publication-type="journal" id="cit62"><name name-style="western"><surname>Ono</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Takamura</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Shinozaki</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Tsumura</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Hamano</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Yagi</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tsubota</surname><given-names>K.</given-names></name>
+<article-title>Therapeutic
+effect of cevimeline
+on dry eye in patients with Sjögren’s syndrome: a randomized,
+double-blind clinical study</article-title>. <source>Am. J. Ophthalmol.</source>
+<year>2004</year>, <volume>138</volume>, <fpage>6</fpage>–<lpage>17</lpage>. <pub-id pub-id-type="doi">10.1016/j.ajo.2004.02.010</pub-id>.<pub-id pub-id-type="pmid">15234277</pub-id></mixed-citation></ref><ref id="ref63"><mixed-citation publication-type="journal" id="cit63"><name name-style="western"><surname>Mysinger</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Carchia</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Irwin</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Shoichet</surname><given-names>B. K.</given-names></name>
+<article-title>Directory of Useful
+Decoys, Enhanced (DUD-E): Better Ligands and Decoys for Better Benchmarking</article-title>. <source>J. Med. Chem.</source>
+<year>2012</year>, <volume>55</volume>, <fpage>6582</fpage>–<lpage>6594</lpage>. <pub-id pub-id-type="doi">10.1021/jm300687e</pub-id>.<pub-id pub-id-type="pmid">22716043</pub-id><pub-id pub-id-type="pmcid">PMC3405771</pub-id></mixed-citation></ref><ref id="ref64"><mixed-citation publication-type="journal" id="cit64"><name name-style="western"><surname>Kim</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Gharpure</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Teng</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhuang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Howard</surname><given-names>R. J.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Noviello</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Walsh</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Lindahl</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Hibbs</surname><given-names>R. E.</given-names></name>
+<article-title>Shared
+structural mechanisms of general anaesthetics and benzodiazepines</article-title>. <source>Nature</source>
+<year>2020</year>, <volume>585</volume>, <fpage>303</fpage>–<lpage>308</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-020-2654-5</pub-id>.<pub-id pub-id-type="pmid">32879488</pub-id><pub-id pub-id-type="pmcid">PMC7486282</pub-id></mixed-citation></ref><ref id="ref65"><mixed-citation publication-type="journal" id="cit65"><name name-style="western"><surname>Stadler</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Monticelli</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Seidel</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Luger</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Salzer</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Boehm</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Holzer</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Schwarzer</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Urban</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Khom</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Langer</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Pace</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Hering</surname><given-names>S.</given-names></name>
+<article-title>Design, Synthesis,
+and Pharmacological Evaluation of
+Novel β2/3 Subunit-Selective γ-Aminobutyric Acid Type
+A (GABAA) Receptor Modulators</article-title>. <source>J. Med. Chem.</source>
+<year>2019</year>, <volume>62</volume>, <fpage>317</fpage>–<lpage>341</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jmedchem.8b00859</pub-id>.<pub-id pub-id-type="pmid">30289721</pub-id></mixed-citation></ref><ref id="ref66"><mixed-citation publication-type="journal" id="cit66"><name name-style="western"><surname>Meltzer</surname><given-names>H. Y.</given-names></name>
+<article-title>The Role
+of Serotonin in Antipsychotic Drug Action</article-title>. <source>Neuropsychopharmacology</source>
+<year>1999</year>, <volume>21</volume>, <fpage>106S</fpage>–<lpage>115S</lpage>. <pub-id pub-id-type="doi">10.1016/s0893-133x(99)00046-9</pub-id>.<pub-id pub-id-type="pmid">10432496</pub-id></mixed-citation></ref><ref id="ref67"><mixed-citation publication-type="journal" id="cit67"><name name-style="western"><surname>Naheed</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Green</surname><given-names>B.</given-names></name>
+<article-title>Focus on Clozapine</article-title>. <source>Curr. Med. Res. Opin.</source>
+<year>2001</year>, <volume>17</volume>, <fpage>223</fpage>–<lpage>229</lpage>. <pub-id pub-id-type="doi">10.1185/03007990152673864</pub-id>.<pub-id pub-id-type="pmid">11900316</pub-id></mixed-citation></ref><ref id="ref68"><mixed-citation publication-type="journal" id="cit68"><name name-style="western"><surname>Khoury</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Ghossoub</surname><given-names>E.</given-names></name>
+<article-title>Antipsychotics and
+seizures: What are the risks?</article-title>. <source>Curr. Psychiatry</source>
+<year>2019</year>, <volume>18</volume>, <fpage>26</fpage>–<lpage>33</lpage>.</mixed-citation></ref><ref id="ref69"><mixed-citation publication-type="journal" id="cit69"><name name-style="western"><surname>Yokota</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Tatebayashi</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Matsuo</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Shoge</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Motomura</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Matsuno</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Fukuda</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Tashiro</surname><given-names>N.</given-names></name>
+<article-title>The effects of neuroleptics
+on the GABA-induced Cl- current in rat dorsal root ganglion neurons:
+differences between some neuroleptics</article-title>. <source>Br. J.
+Pharmacol.</source>
+<year>2002</year>, <volume>135</volume>, <fpage>1547</fpage>–<lpage>1555</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0704608</pub-id>.<pub-id pub-id-type="pmid">11906969</pub-id><pub-id pub-id-type="pmcid">PMC1573270</pub-id></mixed-citation></ref><ref id="ref70"><mixed-citation publication-type="journal" id="cit70"><name name-style="western"><surname>Bampali</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Koniuszewski</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Silva</surname><given-names>L. L.</given-names></name>; <name name-style="western"><surname>Rehman</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Vogel</surname><given-names>F. D.</given-names></name>; <name name-style="western"><surname>Seidel</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Scholze</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Zirpel</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Garon</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Langer</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Willeit</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ernst</surname><given-names>M.</given-names></name>
+<article-title>Tricyclic antipsychotics
+and antidepressants can inhibit α5-containing GABAA receptors
+by two distinct mechanisms</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2022</year>, <volume>179</volume>, <fpage>3675</fpage><pub-id pub-id-type="doi">10.1111/bph.15807</pub-id>.<pub-id pub-id-type="pmid">35088415</pub-id><pub-id pub-id-type="pmcid">PMC9314015</pub-id></mixed-citation></ref><ref id="ref71"><mixed-citation publication-type="journal" id="cit71"><name name-style="western"><surname>Walker</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Imam</surname><given-names>S. Z.</given-names></name>; <name name-style="western"><surname>Roberts</surname><given-names>R. A.</given-names></name>
+<article-title>Drug discovery and development: Biomarkers
+of neurotoxicity and neurodegeneration</article-title>. <source>Exp.
+Biol. Med.</source>
+<year>2018</year>, <volume>243</volume>, <fpage>1037</fpage>–<lpage>1045</lpage>. <pub-id pub-id-type="doi">10.1177/1535370218801309</pub-id>.<pub-id pub-id-type="pmcid">PMC6434454</pub-id><pub-id pub-id-type="pmid">30253665</pub-id></mixed-citation></ref><ref id="ref72"><mixed-citation publication-type="weblink" id="cit72"><article-title>Neurotoxicity De-Risking in Preclinical
+Drug Discovery</article-title>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://cordis.europa.eu/project/id/821528">https://cordis.europa.eu/project/id/821528</uri> (accessed May 15 2022).</mixed-citation></ref><ref id="ref73"><mixed-citation publication-type="journal" id="cit73"><name name-style="western"><surname>Rudolph</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Knoflach</surname><given-names>F.</given-names></name>
+<article-title>Beyond classical benzodiazepines:
+novel therapeutic
+potential of GABAA receptor subtypes</article-title>. <source>Nat. Rev.
+Drug Discovery</source>
+<year>2011</year>, <volume>10</volume>, <fpage>685</fpage>–<lpage>697</lpage>. <pub-id pub-id-type="doi">10.1038/nrd3502</pub-id>.<pub-id pub-id-type="pmid">21799515</pub-id><pub-id pub-id-type="pmcid">PMC3375401</pub-id></mixed-citation></ref><ref id="ref74"><mixed-citation publication-type="journal" id="cit74"><name name-style="western"><surname>Laverty</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Thomas</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Field</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Andersen</surname><given-names>O. J.</given-names></name>; <name name-style="western"><surname>Gold</surname><given-names>M. G.</given-names></name>; <name name-style="western"><surname>Biggin</surname><given-names>P. C.</given-names></name>; <name name-style="western"><surname>Gielen</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Smart</surname><given-names>T. G.</given-names></name>
+<article-title>Crystal structures
+of a GABAA-receptor chimera reveal new endogenous neurosteroid-binding
+sites</article-title>. <source>Nat. Struct. Mol. Biol.</source>
+<year>2017</year>, <volume>24</volume>, <fpage>977</fpage>–<lpage>985</lpage>. <pub-id pub-id-type="doi">10.1038/nsmb.3477</pub-id>.<pub-id pub-id-type="pmid">28967882</pub-id><pub-id pub-id-type="pmcid">PMC6853794</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

@@ -1,0 +1,1871 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="epi412640" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Epilepsia Open</journal-id><journal-id journal-id-type="iso-abbrev">Epilepsia Open</journal-id><journal-id journal-id-type="pmc-domain-id">3367</journal-id><journal-id journal-id-type="pmc-domain">epilopen</journal-id><journal-id journal-id-type="nlm-id">101692036</journal-id><journal-id journal-id-type="publisher-id">EPI4</journal-id><journal-title-group><journal-title>Epilepsia Open</journal-title></journal-title-group><issn pub-type="epub">2470-9239</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12375979</article-id><article-id pub-id-type="pmcid-ver">PMC12375979.1</article-id><article-id pub-id-type="pmcaid">12375979</article-id><article-id pub-id-type="pmcaiid">12375979</article-id><article-id pub-id-type="pmid">35950645</article-id><article-id pub-id-type="doi">10.1002/epi4.12640</article-id><article-id pub-id-type="publisher-id">EPI412640</article-id><article-id pub-id-type="other">EPI4-0143-2021.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Special Report</subject></subj-group><subj-group subj-group-type="heading"><subject>Special Report</subject></subj-group></article-categories><title-group><article-title>A companion to the preclinical common data elements for genomics, transcriptomics, and epigenomics data in rodent epilepsy models. A report of the <styled-content style="fixed-case" toggle="no">TASK3‐WG4</styled-content> omics working group of the <styled-content style="fixed-case" toggle="no">ILAE</styled-content>/<styled-content style="fixed-case" toggle="no">AES</styled-content> joint translational TASK force</article-title><alt-title alt-title-type="left-running-head">
+<styled-content style="fixed-case" toggle="no">van</styled-content> VLIET et al.</alt-title></title-group><contrib-group><contrib id="epi412640-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>van Vliet</surname><given-names initials="EA">Erwin A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5747-3202</contrib-id><xref rid="epi412640-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="epi412640-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>e.a.vanvliet@uva.nl</email></address></contrib><contrib id="epi412640-cr-0002" contrib-type="author"><name name-style="western"><surname>Hildebrand</surname><given-names initials="MS">Michael S.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-2739-0515</contrib-id><xref rid="epi412640-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="epi412640-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="epi412640-cr-0003" contrib-type="author"><name name-style="western"><surname>Mills</surname><given-names initials="JD">James D.</given-names></name><xref rid="epi412640-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="epi412640-cr-0004" contrib-type="author"><name name-style="western"><surname>Brennan</surname><given-names initials="GP">Gary P.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-4262-0481</contrib-id><xref rid="epi412640-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref><xref rid="epi412640-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="epi412640-cr-0005" contrib-type="author"><name name-style="western"><surname>Eid</surname><given-names initials="T">Tore</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9217-6393</contrib-id><xref rid="epi412640-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib><contrib id="epi412640-cr-0006" contrib-type="author"><name name-style="western"><surname>Masino</surname><given-names initials="SA">Susan A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-4237-4900</contrib-id><xref rid="epi412640-aff-0008" ref-type="aff">
+<sup>8</sup>
+</xref></contrib><contrib id="epi412640-cr-0007" contrib-type="author"><name name-style="western"><surname>Whittemore</surname><given-names initials="V">Vicky</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-3980-9451</contrib-id><xref rid="epi412640-aff-0009" ref-type="aff">
+<sup>9</sup>
+</xref></contrib><contrib id="epi412640-cr-0008" contrib-type="author"><name name-style="western"><surname>Bindila</surname><given-names initials="L">Laura</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5538-2008</contrib-id><xref rid="epi412640-aff-0010" ref-type="aff">
+<sup>10</sup>
+</xref></contrib><contrib id="epi412640-cr-0009" contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="KK">Kevin K.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9343-6473</contrib-id><xref rid="epi412640-aff-0011" ref-type="aff">
+<sup>11</sup>
+</xref><xref rid="epi412640-aff-0012" ref-type="aff">
+<sup>12</sup>
+</xref></contrib><contrib id="epi412640-cr-0010" contrib-type="author"><name name-style="western"><surname>Patel</surname><given-names initials="M">Manisha</given-names></name><xref rid="epi412640-aff-0013" ref-type="aff">
+<sup>13</sup>
+</xref></contrib><contrib id="epi412640-cr-0011" contrib-type="author"><name name-style="western"><surname>Perucca</surname><given-names initials="P">Piero</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7855-7066</contrib-id><xref rid="epi412640-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="epi412640-aff-0014" ref-type="aff">
+<sup>14</sup>
+</xref><xref rid="epi412640-aff-0015" ref-type="aff">
+<sup>15</sup>
+</xref><xref rid="epi412640-aff-0016" ref-type="aff">
+<sup>16</sup>
+</xref><xref rid="epi412640-aff-0017" ref-type="aff">
+<sup>17</sup>
+</xref></contrib><contrib id="epi412640-cr-0012" contrib-type="author" corresp="yes"><name name-style="western"><surname>Reid</surname><given-names initials="CA">Christopher A.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1457-8028</contrib-id><xref rid="epi412640-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref><xref rid="epi412640-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="epi412640-aff-0018" ref-type="aff">
+<sup>18</sup>
+</xref><address><email>christopher.reid@unimelb.edu.au</email></address></contrib></contrib-group><aff id="epi412640-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Center for Neuroscience</named-content>
+<institution>Swammerdam Institute for Life Sciences</institution>
+<institution>University of Amsterdam</institution>
+<city>Amsterdam</city>
+<country country="NL">The Netherlands</country>
+</aff><aff id="epi412640-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Amsterdam UMC location University of Amsterdam, Department of (Neuro)Pathology, Amsterdam Neuroscience</institution>
+<city>Amsterdam</city>
+<country country="NL">The Netherlands</country>
+</aff><aff id="epi412640-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Epilepsy Research Centre</named-content>
+<named-content content-type="organisation-division">Department of Medicine (Austin Health)</named-content>
+<institution>The University of Melbourne</institution>
+<city>Heidelberg</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="epi412640-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Murdoch Children's Research Institute</named-content>
+<institution>The Royal Children's Hospital</institution>
+<city>Parkville</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="epi412640-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">UCD School of Biomolecular and Biomedical Science</named-content>
+<institution>Conway Institute, University College Dublin</institution>
+<city>Dublin</city>
+<country country="IE">Ireland</country>
+</aff><aff id="epi412640-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<named-content content-type="organisation-division">FutureNeuro Research Centre</named-content>
+<institution>Royal College of Surgeons in Ireland</institution>
+<city>Dublin</city>
+<country country="IE">Ireland</country>
+</aff><aff id="epi412640-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<named-content content-type="organisation-division">Department of Laboratory Medicine</named-content>
+<institution>Yale School of Medicine</institution>
+<city>New Haven</city>
+<named-content content-type="country-part">Connecticut</named-content>
+<country country="US">USA</country>
+</aff><aff id="epi412640-aff-0008">
+<label>
+<sup>8</sup>
+</label>
+<named-content content-type="organisation-division">Neuroscience Program and Psychology Department</named-content>
+<institution>Life Sciences Center, Trinity College</institution>
+<city>Hartford</city>
+<named-content content-type="country-part">Connecticut</named-content>
+<country country="US">USA</country>
+</aff><aff id="epi412640-aff-0009">
+<label>
+<sup>9</sup>
+</label>
+<named-content content-type="organisation-division">Division of Neuroscience</named-content>
+<institution>National Institute of Neurological Disorders and Stroke, National Institutes of Health</institution>
+<city>Bethesda</city>
+<named-content content-type="country-part">Maryland</named-content>
+<country country="US">USA</country>
+</aff><aff id="epi412640-aff-0010">
+<label>
+<sup>10</sup>
+</label>
+<named-content content-type="organisation-division">Clinical Lipidomics Unit</named-content>
+<institution>Institute of Physiological Chemistry</institution>
+<institution>University Medical Center of the Johannes Gutenberg University of Mainz</institution>
+<city>Mainz</city>
+<country country="DE">Germany</country>
+</aff><aff id="epi412640-aff-0011">
+<label>
+<sup>11</sup>
+</label>
+<named-content content-type="organisation-division">Department of Emergency Medicine</named-content>
+<institution>Psychiatry and Neuroscience</institution>
+<institution>University of Florida</institution>
+<city>Gainesville</city>
+<named-content content-type="country-part">Florida</named-content>
+<country country="US">USA</country>
+</aff><aff id="epi412640-aff-0012">
+<label>
+<sup>12</sup>
+</label>
+<named-content content-type="organisation-division">Brain Rehabilitation Research Center</named-content>
+<named-content content-type="organisation-division">Malcom Randall VA Medical Center</named-content>
+<institution>North Florida/South Georgia Veterans Health System</institution>
+<city>Gainesville</city>
+<named-content content-type="country-part">Florida</named-content>
+<country country="US">USA</country>
+</aff><aff id="epi412640-aff-0013">
+<label>
+<sup>13</sup>
+</label>
+<named-content content-type="organisation-division">Department of Pharmaceutical Sciences</named-content>
+<institution>University of Colorado</institution>
+<city>Aurora</city>
+<named-content content-type="country-part">Colorado</named-content>
+<country country="US">USA</country>
+</aff><aff id="epi412640-aff-0014">
+<label>
+<sup>14</sup>
+</label>
+<named-content content-type="organisation-division">Bladin‐Berkovic Comprehensive Epilepsy Program</named-content>
+<institution>Austin Health</institution>
+<city>Heidelberg</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="epi412640-aff-0015">
+<label>
+<sup>15</sup>
+</label>
+<named-content content-type="organisation-division">Department of Neuroscience</named-content>
+<named-content content-type="organisation-division">Central Clinical School</named-content>
+<institution>Monash University</institution>
+<city>Melbourne</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="epi412640-aff-0016">
+<label>
+<sup>16</sup>
+</label>
+<named-content content-type="organisation-division">Department of Neurology</named-content>
+<institution>The Royal Melbourne Hospital</institution>
+<city>Melbourne</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="epi412640-aff-0017">
+<label>
+<sup>17</sup>
+</label>
+<named-content content-type="organisation-division">Department of Neurology</named-content>
+<institution>Alfred Health</institution>
+<city>Melbourne</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="epi412640-aff-0018">
+<label>
+<sup>18</sup>
+</label>
+<named-content content-type="organisation-division">Florey Institute of Neuroscience and Mental Health</named-content>
+<institution>University of Melbourne</institution>
+<city>Parkville</city>
+<named-content content-type="country-part">Victoria</named-content>
+<country country="AU">Australia</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break />
+Erwin A. van Vliet, Center for Neuroscience, Swammerdam Institute for Life Sciences, University of Amsterdam, PO box 94246, 1090 GE, Amsterdam, The Netherlands.<break />
+Email: <email>e.a.vanvliet@uva.nl</email>
+<break />
+Christopher A. Reid, Florey Institute of Neuroscience and Mental Health, 30 Royal Parade. Parkville, 3052 Vic., Australia.<break />
+Email: <email>christopher.reid@unimelb.edu.au</email>
+<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>09</day><month>9</month><year>2022</year></pub-date><pub-date pub-type="collection"><month>8</month><year>2025</year></pub-date><volume>10</volume><issue>Suppl 1</issue><issue-id pub-id-type="pmc-issue-id">495490</issue-id><issue-id pub-id-type="doi">10.1002/epi4.v10.s1</issue-id><issue-title>Special Issue: Preclinical epilepsy common data elements (CDEs), part II.
+TASK3, ILAE/AES Joint Translational Task Force</issue-title><fpage>S183</fpage><lpage>S205</lpage><history><date date-type="received"><day>12</day><month>12</month><year>2021</year></date><date date-type="accepted"><day>22</day><month>2</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>09</day><month>09</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>26</day><month>08</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-08-26 00:25:17.650"><day>26</day><month>08</month><year>2025</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Epilepsia Open</italic> published by Wiley Periodicals LLC on behalf of International League Against Epilepsy.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">http://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link> License, which permits use and distribution in any medium, provided the original work is properly cited, the use is non‐commercial and no modifications or adaptations are made.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="EPI4-10-S183.pdf" /><self-uri content-type="pdf" ns1:href="file:EPI4-10-S183.pdf" /><abstract><title>Abstract</title><p>The International League Against Epilepsy/American Epilepsy Society (ILAE/AES) Joint Translational Task Force established the TASK3 working groups to create common data elements (CDEs) for various preclinical epilepsy research disciplines. The aim of the CDEs is to improve the standardization of experimental designs across a range of epilepsy research‐related methods. Here, we have generated CDE tables with key parameters and case report forms (CRFs) containing the essential contents of the study protocols for genomics, transcriptomics, and epigenomics in rodent models of epilepsy, with a specific focus on adult rats and mice. We discuss the important elements that need to be considered for genomics, transcriptomics, and epigenomics methodologies, providing a rationale for the parameters that should be collected. This is the first in a two‐part series of omics papers with the second installment to cover proteomics, lipidomics, and metabolomics in adult rodents.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="epi412640-kwd-0001">common data elements</kwd><kwd id="epi412640-kwd-0002">mouse</kwd><kwd id="epi412640-kwd-0003">omic data processing</kwd><kwd id="epi412640-kwd-0004">preclinical</kwd><kwd id="epi412640-kwd-0005">rat</kwd></kwd-group><counts><fig-count count="3" /><table-count count="1" /><page-count count="23" /><word-count count="9247" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>August 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.6.0 mode:remove_FC converted:25.08.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="EPI412640-cit-2001">
+<string-name name-style="western">
+<surname>van Vliet</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hildebrand</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mills</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brennan</surname>
+<given-names>GP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eid</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masino</surname>
+<given-names>SA</given-names>
+</string-name>, et al. <article-title>A companion to the preclinical common data elements for genomics, transcriptomics, and epigenomics data in rodent epilepsy models. A report of the <styled-content style="fixed-case" toggle="no">TASK3‐WG4</styled-content> omics working group of the <styled-content style="fixed-case" toggle="no">ILAE</styled-content>/<styled-content style="fixed-case" toggle="no">AES</styled-content> joint translational TASK force</article-title>. <source>Epilepsia Open</source>. <year>2025</year>;<volume>10(Suppl. 1)</volume>:<fpage>S183</fpage>–<lpage>S205</lpage>. <pub-id pub-id-type="doi">10.1002/epi4.12640</pub-id>
+<pub-id pub-id-type="pmcid">PMC12375979</pub-id><pub-id pub-id-type="pmid">35950645</pub-id></mixed-citation>
+</p><fn-group id="epi412640-ntgp-0001"><fn id="epi412640-note-0001"><p>Erwin A. van Vliet and Michael S. Hildebrand Shared first authors.</p></fn><fn id="epi412640-note-0002"><p>Piero Perucca and Christopher A. Reid Shared last authors.</p></fn><fn id="epi412640-note-0003"><p>[Correction added on 22 November 2022, after first online publication: The affiliation “Epilepsy Genetics Program, Department of Neurology, Harvard Medical School, Boston Children’s Hospital, Boston, Massachusetts, USA” has been removed for Vicky Whittemore.]</p></fn></fn-group></notes></front><body id="epi412640-body-0001"><p>
+<boxed-text position="anchor" content-type="box" id="epi412640-blkfxd-0001" orientation="portrait"><caption><title>Key Points</title></caption><p>
+<list list-type="bullet" id="epi412640-list-0001"><list-item id="epi412640-li-0001"><p>This joint ILAE/AES initiative introduces common data elements (CDEs) related to measurement of genomics, transcriptomics, and epigenomics parameters in biological samples from adult rodents.</p></list-item><list-item id="epi412640-li-0002"><p>Case report forms (CRFs) and a companion paper discussing their use are provided for genomics, transcriptomics, and epigenomics methodologies.</p></list-item><list-item id="epi412640-li-0003"><p>Future use of these forms is aimed at standardizing animal experiments to improve and facilitate future meta‐analysis studies.</p></list-item></list>
+</p></boxed-text>
+</p><sec id="epi412640-sec-0003"><label>1</label><title>INTRODUCTION</title><p>The omics field has been largely driven by continuous and rapid technological advances which have enabled in‐depth, cost‐effective, and high‐throughput analysis of biological molecules and systems. Omics‐based approaches allow unbiased detection of biological parameters that include DNA (genomics; single and copy number variants, repeat expansions, etc), RNA (transcriptomics: mRNA, microRNAs, etc.), epigenetic profiles (epigenomics), proteins (proteomics), lipids (lipidomics), metabolites (metabolomics), and microbes (microbiomics). These approaches are particularly well‐suited to improve the understanding of complex neurological diseases, including epilepsy, in which widespread molecular dysregulation is observed in numerous cell types. Applying these approaches to preclinical and human epilepsy studies allows us to build a more comprehensive understanding of pathomechanisms underlying epilepsy. Omics approaches can be hypothesis‐free (untargeted) or targeted at specific biological phenomena to reveal molecular mechanisms explaining disease etiology and potentially providing novel pharmacological targets. Moreover, omics‐based technologies can drive diagnostic and prognostic biomarker discovery as well as allowing us to monitor drug efficacy and/or potential side effects from specific treatments.</p><p>Although these holistic, unbiased approaches have revolutionized biological research, omics‐based studies are methodologically complex and require their own unique considerations, which must be accounted for as early as possible during the planning stages of the study (Figure <xref rid="epi412640-fig-0001" ref-type="fig">1</xref>).</p><fig position="float" fig-type="FIGURE" id="epi412640-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Flowchart of omics‐based studies</p></caption><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="EPI4-10-S183-g002.jpg" /></fig><p>The considerations include the following: (a) the need for suitable animal models; (b) optimization of animal environment, housing, and management; (c) preferred analytical procedures for sample collection and storage; (d) consideration of methodologies to be used (including quality control, sample preparation, and analytical workflows), often unique for a specific omics approach; (e) bioinformatics, which includes a sufficiently large sample size to achieve the desired statistical power when hundreds or thousands of different variables are compared as well as expertise in handling and analyzing large data sets, data annotation, and cross‐omic integration; and (f) specialized storage and computing capabilities.</p><p>Due to the complexity of omics‐based studies, harmonization of all stages of the analytical process and adoption of common practices will not only increase the scientific rigor and reproducibility, but also ensure that data can be readily reused according to FAIR principles,<xref rid="epi412640-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> shared, and compared between laboratories as well as integrated with other omics‐based data sets to provide a systems level understanding of epilepsy. To this end, the TASK3 Omics Working Group sought to develop common data elements (CDEs), generate case report forms (CRFs), and draft companion papers to assist with the CDE/CRF implementation.</p><p>In this first paper, we focus on genomics, transcriptomics, and epigenomics. This will be followed by a second paper on proteomics, lipidomics, and metabolomics. We hope that the use of these CDEs and CRFs will help investigators design and execute omics studies in way that facilitates harmonization and data sharing among laboratories, thereby improving the cost‐effectiveness, scientific rigor, and reproducibility of the studies performed.</p></sec><sec sec-type="methods" id="epi412640-sec-0004"><label>2</label><title>METHODS</title><p>
+<italic toggle="yes">The Omics Working Group</italic> consists of 12 (pre)clinical epilepsy researchers, selected on their relevant expertise who developed CDEs and CRFs for various omics modules. In this manuscript, we focus on two modules: (a) sample collection for genomics, transcriptomics, and epigenomics (Figure <xref rid="epi412640-fig-0002" ref-type="fig">2</xref>) and (b) methodologies for genomics, transcriptomics, and epigenomics (Figure <xref rid="epi412640-fig-0003" ref-type="fig">3</xref>). These modules are designed to be used together, with an investigator able to select appropriate options in both. They are also designed to be used in conjunction with published CRFs including the “core animal characteristics CRF” described in Harte‐Hargrove et al<xref rid="epi412640-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> that covers general animal husbandry and “individual experimental” CRFs such as those covering EEG, physiologic data, pharmacological studies, and behavioral analysis CRFs, as appropriate.<xref rid="epi412640-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="epi412640-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="epi412640-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="epi412640-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="epi412640-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="epi412640-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Sample collection and storage case report form (CRF; see main text for details)</p></caption><graphic position="anchor" id="jats-graphic-3" orientation="portrait" ns1:href="EPI4-10-S183-g001.jpg" /></fig><fig position="float" fig-type="FIGURE" id="epi412640-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Genomics, transcriptomics, and epigenomics case report form (CRF; see main text for details)</p></caption><graphic position="anchor" id="jats-graphic-5" orientation="portrait" ns1:href="EPI4-10-S183-g003.jpg" /></fig><p>The forms are analogous to previous preclinical CDEs by the TASK3 group of the ILAE/AES Joint Translational Task Force<xref rid="epi412640-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref>, <xref rid="epi412640-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="epi412640-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="epi412640-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="epi412640-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="epi412640-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref> and by the National Institute of Neurological Disorders and Stroke (NINDS) for traumatic brain injury research.<xref rid="epi412640-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> The CDEs generated by the TASK3 Physiology Working Group (Physiologic Data in Rodent Epilepsy Models),<xref rid="epi412640-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> as well as by the EPITARGET consortium (Targets and Biomarkers for Antiepileptogenesis),<xref rid="epi412640-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> have served as useful templates for the TASK3 Omics Working Group. The proposed recommendations originate mostly from previously published methods in rodent epilepsy model research. Within the Omics Working Group, the modules were divided among the members according to their expertise. Each subgroup prepared a draft for the CDE/CRF forms as well as the accompanying part of the manuscript, presented this to the whole group during one of the 10 Working Group meetings, and the draft was assessed and adjusted until a consensus was reached. The final version includes feedback from members of the TASK3 group and the Task Force.</p><p>The CDEs presented here apply to adult rodents, rats or mice, and are not readily applicable to immature animals, which will need specific CDEs taking into account their size, developmental stage, and ongoing acquisition of specific functions.<xref rid="epi412640-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>
+</p></sec><sec sec-type="results" id="epi412640-sec-0005"><label>3</label><title>RESULTS</title><p>In the first CDE, we describe the sample collection and storage options specific for genomics, transcriptomics, and epigenomics followed by the second CDE outlining methodologies used to generate genomics, transcriptomics, and epigenomics data. For a summary of the methods used, as well as their advantages and disadvantages, see Table <xref rid="epi412640-tbl-0001" ref-type="table">1</xref>. We provide a rationale and an overview of the elements that are included in the CDEs and the corresponding CRFs. The CDE and CRF modules linked to this paper are also available as electronic files.</p><table-wrap position="float" id="epi412640-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Overview of methods used for omic studies</p></caption><table frame="hsides" rules="groups"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Method</th><th align="left" valign="bottom" rowspan="1" colspan="1">Advantages</th><th align="left" valign="bottom" rowspan="1" colspan="1">Disadvantages</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Blood collection</td><td align="left" valign="top" rowspan="1" colspan="1">Fast, simple, repeated sampling possible</td><td align="left" valign="top" rowspan="1" colspan="1">Small volume, low number of cells, not sure if obtained information is brain specific</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cerebrospinal fluid collection</td><td align="left" valign="top" rowspan="1" colspan="1">CNS‐specific information can be obtained</td><td align="left" valign="top" rowspan="1" colspan="1">Very small volume, difficult to perform, sample can easily be contaminated with blood</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Brain tissue collection</td><td align="left" valign="top" rowspan="1" colspan="1">Subregion/cell‐specific information can be obtained</td><td align="left" valign="top" rowspan="1" colspan="1">Lethal experiment</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Genomics</td><td align="left" valign="top" rowspan="1" colspan="1">Relatively easy to perform, genetic information can be obtained including introns, exons, promotor, high‐throughput screening, high accuracy</td><td align="left" valign="top" rowspan="1" colspan="1">Difficult to determine the final biological effects due to posttranscriptional and posttranslational changes and epigenetics</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Transcriptomics</td><td align="left" valign="top" rowspan="1" colspan="1">Information of the transcriptome can be obtained including splice variants, noncoding RNAs, high sensitivity</td><td align="left" valign="top" rowspan="1" colspan="1">Posttranslational modifications can influence protein expression, expensive, information processing is cumbersome</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Epigenomics</td><td align="left" valign="top" rowspan="1" colspan="1">Information of gene regulation can be obtained</td><td align="left" valign="top" rowspan="1" colspan="1">Challenge to link to gene expression as multiple processes can influence the transcription</td></tr></tbody></table></table-wrap><sec id="epi412640-sec-1005"><label>3.1</label><title>Sample collection for genomics, transcriptomics, and epigenomics</title><p>CRF File name: 1. CRF Module ‐ Sample collection and storage for genomics, transcriptomics and epigenomics.docx.</p><p>CDE File name: 1. CDE_chart ‐ Sample collection for genomics, transcriptomics and epigenomics.xlsx (<xref rid="epi412640-supitem-0001" ref-type="supplementary-material">Supporting information</xref>).</p><sec id="epi412640-sec-0006"><label>3.1.1</label><title>Rationale</title><p>For genomics and transcriptomics, samples can be collected from different sources, including blood, cerebrospinal fluid (CSF), and brain tissue. Care is required in choosing the appropriate sampling method for a given experimental goal as well as proper positive and negative controls. Adequate training in sampling techniques cannot be underestimated as this is a significant cause of variability. Whenever possible, quality control (QC) samples should be included in each run to determine sample‐to‐sample variability (imprecision). For a detailed explanation on the use of QC samples in biomedical laboratories, the reader is referred to several excellent resources by Westgard (see <ext-link ns1:href="https://www.westgard.com/" ext-link-type="uri">https://www.westgard.com/</ext-link>).</p></sec><sec id="epi412640-sec-0007"><label>3.1.2</label><title>Measurements</title><p>Blood sampling can be performed repeatedly from the same animal to collect longitudinal information for omics studies. The researcher should pay attention to the maximum volume that can be collected as per institutional regulatory guidelines and also see <ext-link ns1:href="https://www.nc3rs.org.uk/our-resources/blood-sampling" ext-link-type="uri">https://www.nc3rs.org.uk/our‐resources/blood‐sampling</ext-link>. CSF collection is often performed during a terminal experiment, but it can also be performed multiple times from the same animal. Longitudinal collection requires surgical implantation of a cannula in the cisterna magna.<xref rid="epi412640-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref> Brain samples are typically collected after decapitation of the animal.</p></sec><sec id="epi412640-sec-0008"><label>3.1.3</label><title>Equipment</title><p>For the collection of blood and CSF samples, needles or cannulas are needed, as well as specific collection tubes. To separate plasma, a centrifuge is needed. For the collection of brain tissue, dissection tools are needed.</p></sec><sec id="epi412640-sec-0009"><label>3.1.4</label><title>Procedures</title><sec id="epi412640-sec-0010"><title>Blood collection</title><p>For the procedures of blood collection, we used the information that is available from the TASK3 Physiology Working Group.<xref rid="epi412640-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref> If the animal will be sacrificed immediately before or after the blood collection, trunk blood can be collected directly after decapitation (up to 2–6 ml of whole blood for an adult rat, up to 1 ml for an adult mouse), without touching the animal with the collection tube. This approach allows collecting large amounts of whole blood, but blood may be mixed with tissue fluids. Alternatively, a cardiac puncture can be performed to collect blood directly from the heart (up to 2–6 ml of whole blood for a rat, up to 1 ml for a mouse). If the animal will not be sacrificed after the blood collection, several methods can be used:</p><p>
+<italic toggle="yes">Lateral saphenous vein withdrawal (anesthesia optional as per institutional ethical guidelines)</italic>: For a rat, up to 200 μl may be taken for a single sample, and for a mouse, up to 150 μl ml, which can usually be repeated at 2‐week intervals without disturbances to the hematological status. Alternatively, multiple smaller samples (e.g., rat 20 μl daily and mouse 10 μl daily) may be drawn, taking into account the limits on total sample volume. There should not be more than three attempts to collect blood. Continuous sampling should be avoided and collecting more than four samples in a day (24‐h period) is not advised. Shave the back of the hind limb with an electric trimmer until the saphenous vein is visible. Hair removal cream can also be used. Restrain the animal manually or use a suitable animal restrainer. Immobilize the hind leg and apply slight pressure above the knee joint. Puncture the vein using a 20G needle and collect blood with a capillary tube or a needle attached to a syringe. Compress the punctured site to stop the bleeding. A local anesthetic cream may be applied at the collection site.</p><p>
+<italic toggle="yes">Tail‐vein withdrawal (anesthesia optional as per institutional ethical guidelines)</italic>: For a rat, 0.1–2 ml of whole blood, and for a mouse, 50–200 μl of whole blood can be collected repeatedly with long intervals (hours‐days‐weeks). No more than eight blood samples should be taken per session and in any 24‐h period. One or two blood samples can be taken per session and in any 24‐h period, depending on sample volume. Restrain the animal in a cylinder or anesthetize the animal. Warm up the tail with a heating lamp or in warm water to dilate the blood vessels. Visualize a sampling site on the lateral tail vein in the distal third of the tail. While extending the tail, insert a 25G needle with syringe and collect the blood.</p><p>
+<italic toggle="yes">Vessel cannulation</italic>: For a rat, usually 100–200 μl can be taken per sample without anesthesia, and depending on the sample volume and scientific justification, up to six samples over a 2‐h period or up to 20 samples over a 24‐h period may be taken. For a mouse, 10–20 μl of blood can be taken and, depending on the sample volume and scientific justification up to six samples may be taken in a 24‐h period. For additional details, see Gorter et al.<xref rid="epi412640-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+</p><p>
+<italic toggle="yes">Retro‐orbital blood collection</italic>: Usually before sampling, a local anesthetic is dropped into the eye (e.g., 2% tetracain). For a rat, up to 4 ml blood can be collected with recovery; 4–10 ml nonrecovery. It is recommended that only one sample be taken. For a mouse, up to 200 μl blood can be collected with recovery; up to 500 μl nonrecovery. It is recommended that only one sample be taken. For additional details, see Gorter et al.<xref rid="epi412640-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+</p><p>
+<italic toggle="yes">Lateral canthus</italic>: Pick up the animal and restrain it in one hand. Insert a small diameter glass capillary tube or Pasteur pipette into the lateral canthus. The tube should be at about a 30 degrees angle to the side of the head.</p><p>
+<italic toggle="yes">Medial canthus</italic>: Place the animal on a table or cage lid on its side. The body of the animal is restrained against the table with the palm of the hand. The thumb and forefingers of the same hand restrain the animal and gently open the eyelids to expose the eye. Insert the tube into the medial canthus and hold it at a 30 degrees angle to the nose.</p><p>
+<italic toggle="yes">Retro‐mandibular venous plexus</italic>: This procedure allows collecting up to 300 μl of whole blood in mice, and care needs to be taken to limit as much as possible the volume to the allowed amounts described above. Please note that it can be difficult to restrict the blood flow especially if the mouse is conscious and if more than 500 μl of blood is withdrawn in a mouse, euthanasia must be considered. For additional details, see Gorter et al.<xref rid="epi412640-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>
+</p><p>For RNA or DNA analysis, whole blood can be separated into its plasma or serum components. Centrifuge the blood sample to separate plasma from whole blood within 1 h of whole blood collection using the following recommended parameters: 1300–1500 <italic toggle="yes">g</italic> for 10 min at 4°C without using the break. Plasma has to be removed with caution to avoid disruption of the buffy coat. For serum collection, let blood clot at room temperature for 1 h and centrifuge at 1300–1500 <italic toggle="yes">g</italic> for 10 min at 4°C without using the brake. Transfer the upper‐phase into a new tube. To prevent platelet contamination, a second centrifuge step is needed (3000 <italic toggle="yes">g</italic>, 10 min, 4°C) before freezing. Freeze samples on dry ice and store aliquots at −70 or −80°C. The essential difference between plasma and serum is the presence or absence of fibrinogen and clotting factors, respectively. For small noncoding RNAs (including microRNAs), plasma is preferred over serum to (a) avoid procedural variation in clotting and coagulation process and (b) release of small RNAs from blood cells (platelets, white and red blood cells) into serum during coagulation process.<xref rid="epi412640-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> The type of anticoagulant used in plasma collection tubes is also important to consider. Whereas K<sub>2</sub> ethylenediaminetetraacetic acid (EDTA) is an acceptable anticoagulant for downstream analysis using quantitative PCR, the use of heparin or trisodium citrate as an anticoagulant potently inhibits subsequent PCR.<xref rid="epi412640-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>
+</p></sec><sec id="epi412640-sec-0011"><title>
+<styled-content style="fixed-case" toggle="no">Cerobrospinal fluid</styled-content> collection</title><p>CSF is mainly CNS derived and contains none, or only a very small number of red and white blood cells, a low concentration of plasma proteins, and various levels of electolytes and other small molecules (e.g., glucose and amino acids). Because the CSF is thought to equilibrate with the extracellular (intersititial) compartment of the brain, analysis of CSF is thought to provide more direct information about the brain microenvironment than analysis of blood. The collection of CSF from rodents is not commonly done, probably due to the difficulty of obtaining high‐quality samples with significant quantity given the CSF volume is low in rodents and can be easily contaminated with blood. The cisterna magna (the opening between the cerebellum and dorsal surface of the medulla oblongata) has the largest volume of CSF in the adult rat, and is therefore often used for withdrawal. After anesthesia, the rat is placed in a stereotaxic frame and a puncture is made into the cisterna magna using a 23G needle that is connected to tubing and a collection syringe.<xref rid="epi412640-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref> About 100–120 μl of CSF can be obtained at each collection. For mice, a class capillary connected to tubing can be used to puncture the cisterna magna and about 10–15 μl of CSF can be collected.<xref rid="epi412640-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>
+</p><p>For repeated CSF collection, a cannula (a 20G gauge hypodermic needle with a fitting stainless‐steel wire as stylet) is inserted into the cisterna magna. The correct placement of the cannula can be checked by carefully removing the stylet from the cannula. Thereafter, the cannula is fixed to the skull by applying dental cement around the cannula itself and over anchoring screws in the skull. After recovery, CSF can be collected repeatedly without anesthesia using a collection needle that is connected to tubing.<xref rid="epi412640-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="epi412640-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref>
+</p></sec><sec id="epi412640-sec-0012"><title>Tissue collection</title><p>We recommend that fresh brain tissue samples are preserved with snap‐freezing in liquid nitrogen within 10 min after decapitation.<xref rid="epi412640-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref> The delay between decapitation and tissue preservation should be monitored and reported.</p></sec></sec><sec id="epi412640-sec-0013"><label>3.1.5</label><title>Sample storage</title><p>Samples, as well as extracted DNA and RNA, if packaged properly, can be stored at −70°C to −80°C or in liquid nitrogen for more than a year.<xref rid="epi412640-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="epi412640-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="epi412640-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref> Although they are quite stable, it is obvious that the optimal approach is to process the sample as quickly as possible and to match case and control specimens with respect to duration of storage as much as possible. Avoid multiple freeze–thaw cycles by freezing collected samples immediately in smaller aliquots using dry ice.<xref rid="epi412640-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref> The use of preserving liquids such as RNAlater can be used when immediate freezing or processing of tissue samples is not an option.</p></sec><sec id="epi412640-sec-0014"><label>3.1.6</label><title>Analysis and interpretation</title><p>Select the appropriate method to handle the sample according to the method that will be used. Typically, the DNA or RNA yield is measured and quality controls are performed. See following paragraphs.</p></sec></sec><sec id="epi412640-sec-1014"><label>3.2</label><title>Genomics, transcriptomics, and epigenomics</title><p>CRF File name: 2 CRF Module ‐ Genomics, transcriptomics and epigenomics.docx</p><p>CDE File name: 2. CDE_chart ‐ Genomics, transcriptomics and epigenomics.xlsx (<xref rid="epi412640-supitem-0001" ref-type="supplementary-material">Supporting information</xref>)</p><sec id="epi412640-sec-0015"><label>3.2.1</label><title>Rationale</title><p>Genomics, transcriptomics, and epigenomics are performed to assess an animal's genotype or epigenotype during an experiment, including exogenously introduced genetic or epigenetic variants and the endogenous genetic or epigenetic background. The evaluation of genes, gene expression, or epigenetic changes is an essential part of an omics‐based molecular analysis. It provides readily available information about the structure or expression of genes or epigenetic modifications in animal models. It helps to understand the molecular consequences of introduced genetic or epigenetic variants on the animal's basal genotypic parameters. Genomics and transcriptomics analyses can be performed in a targeted fashion which has inherent bias. Alternatively, genome‐ or transcriptome‐wide analysis can be conducted through sequencing or array‐based methods to interrogate gene variants, gene expression, epigenetic modifications, or noncoding RNAs. The genotype or epigenotype of an animal model can be a reliable indicator of general health and well‐being, or a disease state.<xref rid="epi412640-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>, <xref rid="epi412640-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref> Phenotyping (i.e., behavioral testing) of the animal model can then be correlated with known genotypes or epigenotypes. Because some behaviors are based on subjective criteria, and can reflect unconscious bias, behavioral testing should be performed by highly trained personnel and blinded whenever possible (<xref rid="epi412640-supitem-0001" ref-type="supplementary-material">Supporting information</xref>).</p></sec><sec id="epi412640-sec-0016"><label>3.2.2</label><title>Measurements</title><p>Quality control steps on collected samples should be completed prior to sample preparation to avoid or reduce bias in the downstream sequencing or array‐based analyses. The high level of hemoglobin messenger RNA (mRNA) in blood can confound downstream RNA sequencing analyses, meaning depletion is recommended and hemoglobin measurements need to be performed. An appropriate method for this is to measure the absorbance of the sample at 414 nm and use a cut‐off absorbance value of 0.20–0.25 to indicate low hemoglobin. The integrity of the RNA is also a critical consideration as RNA degradation will influence transcript quantitation.<xref rid="epi412640-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref> Protein contamination, routinely measured by spectrophotometry (e.g., 260/230 ratio), can also reduce the quality of downstream applications, meaning purification of nucleic acids should be considered.<xref rid="epi412640-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> While, a NanoDrop spectrophotometer or Qubit Fluorometer with nucleotide‐binding dyes can be used for DNA or RNA measurements, the gold‐standard approach is to use a highly sensitive, chip‐based assay such as a Bioanalyzer, (Agilent Technologies) or a Fragment Analyzer™ (formerly Advanced Analytical Technologies, now Agilent Technologies).</p></sec><sec id="epi412640-sec-0017"><label>3.2.3</label><title>Equipment</title><p>For each procedure, specific equipment is needed, see the following paragraphs. Typically, a sequencer or array platform, and a PCR apparatus are needed.</p></sec><sec id="epi412640-sec-0018"><label>3.2.4</label><title>Approaches</title><p>Genotyping and epigenotyping techniques for the detection of genomic, transcript, and epigenetic variants in animal models of epilepsy or seizures can be classified as unbiased screens or targeted assays. Unbiased screens are more comprehensive, as they permit hypothesis‐free genome‐wide analysis and identification of novel genotypes or epigenotypes associated with a given seizure or epilepsy type, but they are prone to the identification of false‐positive findings and variants of uncertain significance. Targeted assays are more specific, involving interrogation of a single or relatively small number of genes or gene variants, transcripts or epigenetic sites, permitting higher‐depth and sensitivity, but screening only a limited number of targets.</p><sec id="epi412640-sec-0019"><title>Unbiased screening tools</title><p>Next‐generation sequencing (NGS) technologies including whole‐genome sequencing (WGS), whole‐exome sequencing (WES), RNA sequencing (RNAseq), and whole‐genome bisulfite sequencing (WGBS) have substantially accelerated genetic and epigenetic discovery. Conventional NGS approaches typically target a population of cells from a bulk tissue. Newer single‐cell sequencing enables genome‐wide screening of single cells at high resolution.<xref rid="epi412640-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>, <xref rid="epi412640-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref> Single‐nuclei sequencing has been rapidly developed and applied to reveal germline and somatic mutations, and it has great potential to revolutionize future studies of brain‐specific mutations in rodent epilepsy models. WGBS was developed more recently and has been successfully applied to determine genome‐wide methylation patterns in mouse brain,<xref rid="epi412640-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref> although it has not yet been applied to epilepsy models. Chromosomal, expression, and methylation arrays also have utility in epilepsy and seizure animal models for detecting genome‐scale copy number variants,<xref rid="epi412640-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> differentially expressed genes,<xref rid="epi412640-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> or DNA methylation,<xref rid="epi412640-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref>, <xref rid="epi412640-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref> respectively.</p></sec><sec id="epi412640-sec-0020"><title>Targeted screening tools</title><p>Targeted NGS investigates particular genomic, transcript, or epigenetic regions of interest, and is cost‐effective for screening large numbers of animals.<xref rid="epi412640-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> There are different PCR‐based methods for target‐enrichment including hybridization of DNA, RNA, or protein baits such as molecular inversion probes (MIPs). MIPs have been successfully applied in targeted sequencing panels for germline and somatic mutations in human epileptic encephalopathies, epileptic spasms, and focal epilepsies,<xref rid="epi412640-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>, <xref rid="epi412640-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="epi412640-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref>, <xref rid="epi412640-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref>, <xref rid="epi412640-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref>, <xref rid="epi412640-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> and can be used to study rodent models of these disorders. Other targeted methods can detect individual genetic variants with high sensitivity such as droplet digital PCR (ddPCR). This technique provides absolute quantification of DNA molecules at the single copy or allele level and a detection limit typically below 1% allele frequency,<xref rid="epi412640-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="epi412640-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> permitting detection of even very low level somatic mutations in rodent models.<xref rid="epi412640-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> Quantitative real‐time PCR with fluorescent probes or DNA‐binding dyes is a targeted method to confirm differential expression of specific genes in tissues of rodent models of epilepsy.<xref rid="epi412640-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref> Bisulfite sequencing can be used to confirm preferential sites for DNA methylation such as CpG islands in promoter regions that have been associated with epileptogenesis in mouse models.<xref rid="epi412640-bib-0042" ref-type="bibr">
+<sup>42</sup>
+</xref>
+</p></sec></sec><sec id="epi412640-sec-0021"><label>3.2.5</label><title>Procedures</title><sec id="epi412640-sec-0022"><title>Sample preparation</title><p>Sample preparation can include extraction of nucleic acids, isolation of exosomes for RNA analyses, or single‐cell separation. Standard kits are generally used for extraction of nucleic acids.<xref rid="epi412640-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref> In recent years, analysis of cell‐free DNA and RNA from exosomes has become popular for identifying biomarkers of epileptic seizures.<xref rid="epi412640-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref> Global expression profiling<xref rid="epi412640-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> and single‐cell sequencing<xref rid="epi412640-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> rely on RNA, exosomes or single‐cell separation, and are used for animal models of epilepsy and human tissues.</p></sec><sec id="epi412640-sec-0023"><title>Amplification of genetic material</title><p>Amplification using PCR or PCR‐free approaches is sometimes necessary because the amount of tissue available from an animal model provides insufficient genetic material for genome‐ or epigenome‐wide approaches.<xref rid="epi412640-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>
+</p></sec><sec id="epi412640-sec-0024"><title>Library preparation for <styled-content style="fixed-case" toggle="no">DNA</styled-content>
+</title><p>Library preparation depends on the downstream application, and options are summarized in a recent review by Dunn et al,<xref rid="epi412640-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref> specifically focused on epilepsy. A variety of capture approaches are commercially available for gene panels and whole exomes which vary depending on the number of genes targeted and whether 5′ or 3′ untranslated regions, microRNAs or other noncoding RNAs are also included in the capture. As a consequence, the size of the genomic regions captured can differ considerably between kits.</p></sec><sec id="epi412640-sec-0025"><title>Library preparation for <styled-content style="fixed-case" toggle="no">RNA</styled-content>
+</title><p>Library preparation for RNA targets the whole transcriptome and has been used in animal models to study molecular signatures of epileptogenesis<xref rid="epi412640-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref> and RNA editing.<xref rid="epi412640-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> Whole transcriptome RNA may be enriched by ribosomal depletion or polyA‐selection prior to expression array or sequencing.<xref rid="epi412640-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref> Selection of RNA fragments of a specific size can be performed prior to library preparation to enrich for a small RNAs (e.g., miRNAs).<xref rid="epi412640-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+</p></sec><sec id="epi412640-sec-0026"><title>Library preparation for epigenetics</title><p>This involves bisulfite treatment of single‐stranded DNA prior to library enrichment for downstream methylation arrays or next‐generation sequencing analysis.<xref rid="epi412640-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref> Techniques to analyze genome‐wide histone modifications or transcription factor binding tend to follow standard library preparation techniques optimized for low‐input DNA following the immunoprecipitation step.</p></sec><sec id="epi412640-sec-0027"><title>Library preparation for single cells</title><p>This comprises physical separation or disaggregation of cells from tissue into single‐cell suspension including optional enrichment for or exclusion of specific cell types.<xref rid="epi412640-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> Single cells are then captured in wells or droplets prior to lysis to release RNA.<xref rid="epi412640-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>
+</p></sec><sec id="epi412640-sec-0028"><title>
+<styled-content style="fixed-case" toggle="no">DNA</styled-content> screening</title><p>For most experiments, this involves short‐read sequencing of bulk tissue DNAs; however, single‐cell<xref rid="epi412640-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref> and long‐read<xref rid="epi412640-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> sequencing are increasingly being used on epileptic cell and tissue DNAs. Chromosomal microarrays and ChIP‐seq are still frequently used to identify and characterize chromosomal abnormalities, best exemplified by studies of animal models and patients with epilepsy due to variants in the chromodomain helicase DNA‐binding (CHD) family of proteins, including <italic toggle="yes">CHD2</italic>, that modulate gene expression.<xref rid="epi412640-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref>
+</p></sec><sec id="epi412640-sec-0029"><title>
+<styled-content style="fixed-case" toggle="no">RNA</styled-content> screening</title><p>RNA screening is frequently conducted on animal models using RNA sequencing of bulk tissue RNAs although single‐cell RNA (scRNA) sequencing is increasingly being adopted.<xref rid="epi412640-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref> Expression arrays still have utility for epilepsy animal models where fresh‐frozen tissue is available. In humans, there are methodological challenges as the available specimen for analysis is often formalin‐fixed and paraffin‐embedded.<xref rid="epi412640-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref>
+</p></sec><sec id="epi412640-sec-0030"><title>Epigenetic screening</title><p>Epigenetic screening to identify methylated and demethylated regions, particularly around promoters and CpG islands, can reveal modifications associated with epilepsy in animal models and humans.<xref rid="epi412640-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref> Noncoding RNAs, including miRNAs, are a specific area of interest for experimental and human epilepsies. miRNAs are also emerging as biomarkers and potential treatment targets for status epilepticus.</p></sec></sec><sec id="epi412640-sec-0031"><label>3.2.6</label><title>Analysis and interpretation</title><sec id="epi412640-sec-0032"><title>Data processing and data analysis</title><p>Over the past decade, the production of raw DNA and RNA omics data has become rather standardized, predominately due to the large market share held by specific companies (e.g., Illumina); however, no optimal or standard data processing or analysis pipeline exists. This issue is further confounded by a large body of literature outlining a variety of pipelines and analytic techniques, each purporting to offer a more accurate representation of the genome or transcriptome.<xref rid="epi412640-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref>, <xref rid="epi412640-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref>, <xref rid="epi412640-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref>, <xref rid="epi412640-bib-0060" ref-type="bibr">
+<sup>60</sup>
+</xref> Ultimately, the processing pipeline chosen is dependent on the biological question being asked, the profiling technique being used and the personal preference of the bioinformatician analyzing the data. As strategies vary greatly between laboratories, each utilizing a different combination of commercial and in‐house algorithms and pipelines specific analysis details will not be listed here.</p><p>As with data processing, the possibilities for data analysis are wide and varied and again depend in the specific research question being asked. For WGS or WES, a straightforward approach such as variant analysis may be carried out utilizing the standards and guidelines established by the American College of Medical Genetics for interpretation of clinical sequence variants in known genes.<xref rid="epi412640-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref> As for gene expression, data produced from RNA‐sequencing, differential expressed genes, or miRNAs can be identified, altenatively more advanced techniques such as weighted‐gene coexpression network analysis or various machine learning techniques can be applied.</p><p>Regardless of the processing or analysis pipeline chosen, it is important that each step (e.g., quality control, removal of low‐quality reads, mapping to the genome, and analaysis) is well documented and includes the algorithm used, the settings chosen, along with any assumptions made when analyzing the data. Keeping appropriate records not only facilitates the interpretation of the data and allows for reproducible workflows, but also enables efficient data sharing across the scientific community, allowing for different data sets produced at different times to be combined in large‐scale meta‐analyses, or to be reanalyzed using different pipelines. Furthermore, for the reuse data, it is important that metadata and data are well‐described according to FAIR principles<xref rid="epi412640-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> so that they can be replicated and/or combined in different settings.</p></sec></sec></sec></sec><sec sec-type="discussion" id="epi412640-sec-0033"><label>4</label><title>DISCUSSION</title><sec id="epi412640-sec-0034"><label>4.1</label><title>Target confirmation and validation</title><p>The unbiased nature of the omics approach is a strength, potentially highlighting novel pathogenic molecular targets. However, it is still important that identified targets are confirmed and validated. To confirm these targets, an independent methodology is commonly applied, with the same samples used in the omics approach. However, target confirmation also includes the use of an independent cohort and, ideally, also other epilepsy models. Ultimately, after target confirmation, target validation has to be performed in which the role of a specific target in (the development of) epilepsy is investigated.</p><p>Human genomics approaches have been very successful in identifying new epilepsy genes, and are being employed to unravel the genetic architecture of different epilepsies.<xref rid="epi412640-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref> A number of model systems have been successfully developed to characterize and in some cases provide additional validation of the pathogenic nature of a given variant.<xref rid="epi412640-bib-0063" ref-type="bibr">
+<sup>63</sup>
+</xref> This includes in vitro expression systems that allow the impact of a variant to be studied in isolation, the introduction of variants into neurons rederived from pluripotent stem cells and the engineering of knock‐in rodent models based on the genetic lesion.<xref rid="epi412640-bib-0063" ref-type="bibr">
+<sup>63</sup>
+</xref> As an aside, the human stem cell and rodent knock‐in models provide disease relevant starting points on which to apply omics aimed at identifying emerging biomarkers of disease pathology.</p><p>For variants identified using genomic approaches in rodent models, in vitro functional analysis and potentially stem cell models can be used to validate any finding and provide insight into pathogenic mechanisms.<xref rid="epi412640-bib-0064" ref-type="bibr">
+<sup>64</sup>
+</xref> Congenic strains can also be developed to probe the pathogenicity of a given variant. These paradigms work well in the context of monogenic causes of pathology.<xref rid="epi412640-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> However, modeling polygenic causes of disease remains difficult and as a consequence validating such variants remains problematic, both in rodents and in humans. A similar issue arises when probing epigenetic changes. By their nature, epigenetic alterations can have wide ranging impact on transcription across all developmental periods.<xref rid="epi412640-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>, <xref rid="epi412640-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref> Modeling this is difficult and validation relies on consistency in changes across different rodent models of the same disease or correlation with epigenetic changes observed in humans. Transcriptomic, and more recently proteomic, analysis of rodent models has been used to identify a number of novel disease targets in epilepsy.<xref rid="epi412640-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> Here, the impact of a given protein can be probed using knockout, knockdown, and overexpression approaches.<xref rid="epi412640-bib-0065" ref-type="bibr">
+<sup>65</sup>
+</xref> Targeted knockdown or overexpression approaches can model brain‐region‐specific impacts. However, rarely, if ever, do transcripts or proteins change in isolation. Therefore, pathogenicity is likely due to a “concert” effect where multiple proteins contribute which is clearly difficult to model.</p><p>For transcriptomics and epigenomics, target confirmation is commonly performed using ddPCR or RT‐PCR, and bisulfite sequencing, respectively. For target validation, in silico analysis can be used to select pharmacological tools to modulate the RNA or methylation targets themselves, or identify regulatory noncoding RNAs (e.g., miRNAs and siRNAs) or methylation enzymes (e.g., histone or DNA methyltransferases or demethylases) to manipulate. Following these approaches, a variety of in vitro or in vivo experiments could be performed in animal models or human brain tissue or bodily fluids.</p><p>Consistency across rodent models and humans is key for validation of pathogenicity or relevance as a biomarker of disease. Across the omics, more advanced bioinformatics approaches that include biological clusters may help in reducing the noise and allowing easier cross‐model and human comparisons.</p><p>There is increasing recognition for the need of standardization across laboratories involved in “omics” research. In this respect, recent large multicenter collaborations such as EpiCare, EpiPGX, Epixchange, DESIRE, EpimiRNA EPISTOP, EPITARGET, Epibios4Rx, Epi25 Collaborative, Epi4K, EuroEPINOMICS, and EpiGen that use standardized approaches are very important, as well as knowledge sharing during specialized conferences such as epiXchange, organized by seven large European Union‐funded projects in Brussels in 2018 (see <ext-link ns1:href="http://www.epixchange2018.eu" ext-link-type="uri">www.epixchange2018.eu</ext-link>). A recent paper<xref rid="epi412640-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref> demonstrates the power of large‐scale multiomics platforms to yield cutting edge findings that may facilitate development of novel therapeutic strategies, and stresses the importance of collaboration, standardization, and data‐sharing. While these large‐scale effors are beginning to yield fruit, the harmonization procedures are in their infancy and continue to evolve. Although preclinical omics studies are providing insights into disease mechanisms, these ultimately need to be related back to the human condition Therefore, care should be taken when translating findings in animal models to patients. Standardization facilitates comparisons between omics studies in animal models and patients with epilepsy, and also helps to determine how well animals studies reproduce the human disease.</p></sec><sec id="epi412640-sec-0035"><label>4.2</label><title>Novel developments</title><p>An emerging Omics technology is third‐generation sequencing (TGS), which refers to long‐read sequencing at the single DNA<xref rid="epi412640-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>, <xref rid="epi412640-bib-0066" ref-type="bibr">
+<sup>66</sup>
+</xref> or RNA<xref rid="epi412640-bib-0067" ref-type="bibr">
+<sup>67</sup>
+</xref> molecule level. The average read‐length of long‐read sequencing is more than 1000 bp.<xref rid="epi412640-bib-0068" ref-type="bibr">
+<sup>68</sup>
+</xref>, <xref rid="epi412640-bib-0069" ref-type="bibr">
+<sup>69</sup>
+</xref> The longer read‐length makes this approach superior for interrogating complex DNA structural variants and repeat elements, and their effect on gene expression at the bulk tissue or single‐cell level.<xref rid="epi412640-bib-0070" ref-type="bibr">
+<sup>70</sup>
+</xref>, <xref rid="epi412640-bib-0071" ref-type="bibr">
+<sup>71</sup>
+</xref>, <xref rid="epi412640-bib-0072" ref-type="bibr">
+<sup>72</sup>
+</xref> TGS has not yet been used to study these type of gene variants in epilepsy models, but has demonstrated utility in human epilepsies.<xref rid="epi412640-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>, <xref rid="epi412640-bib-0066" ref-type="bibr">
+<sup>66</sup>
+</xref>
+</p><p>Increasingly, single‐cell sequencing methods (DNA or RNA) are allowing dissection of the complex genetic architecture of individual neurons in the context of natural or disease processes,<xref rid="epi412640-bib-0073" ref-type="bibr">
+<sup>73</sup>
+</xref> including epilepsy.<xref rid="epi412640-bib-0074" ref-type="bibr">
+<sup>74</sup>
+</xref>, <xref rid="epi412640-bib-0075" ref-type="bibr">
+<sup>75</sup>
+</xref> Very recently, the power of running these deep sequencing approaches in parallel on different human neuronal cell types to distinguish cell‐type‐specific linage patterns during human brain development has been demonstrated.<xref rid="epi412640-bib-0076" ref-type="bibr">
+<sup>76</sup>
+</xref> The obvious extension to this approach is to combine DNA and RNA sequencing with proteomic analysis (the subject of the upcoming second part companion paper in this series, and a recent review<xref rid="epi412640-bib-0067" ref-type="bibr">
+<sup>67</sup>
+</xref>) to capture the complex cellular architecture of neural progenitors or neurons involved in normal brain development or epileptogenic processes. In addition to single‐cell transcriptomics, spatial transcriptomics is another emerging technology to characterize expression profiles while retaining information of the spatial tissue context.<xref rid="epi412640-bib-0077" ref-type="bibr">
+<sup>77</sup>
+</xref>, <xref rid="epi412640-bib-0078" ref-type="bibr">
+<sup>78</sup>
+</xref> Another recent development is single‐molecule transcriptomics. Unlike conventional sequencing approaches, single‐molecule long‐read sequencing can render a full‐length transcript sequence without depending on the error‐prone, computational step of assembly. Therefore, it has much better precision in detecting alternative or novel variants.<xref rid="epi412640-bib-0079" ref-type="bibr">
+<sup>79</sup>
+</xref> Further refinements in epigenomic analyses are consistently emerging. Cut and Run sequencing can be used to map global protein‐DNA binding sites, and requires less sequencing depth due to less signal to noise ratio. Single‐cell epigenomic techniques such as single‐cell ATAC‐Seq are also offering the possibility to interrogate chromatin conformation and gene expression at the single‐cell level, although this approach has not yet been applied to epilepsy.</p><p>Finally, as recently outlined,<xref rid="epi412640-bib-0065" ref-type="bibr">
+<sup>65</sup>
+</xref> targeted genetic manipulation using CRISPR‐Cas9 technology (both to insert a genetic variant of interest and subsequently to revert this genotype back to wild‐type) has the potential to improve our understanding of what happens when the proliferation or differentiation of neuronal progenitors, or function of mature neurons, is perturbed in animal models of epilepsy.</p></sec></sec><sec sec-type="conclusions" id="epi412640-sec-0036"><label>5</label><title>CONCLUSION</title><p>Genomic, transcriptomic, and epigenomic approaches are powerful strategies to understand disease underpinnings and have already contributed to elucidate pathophysiological mechanisms of epilepsy. The first epilepsy gene (<italic toggle="yes">CHRNA4</italic>) was identified in 1995<xref rid="epi412640-bib-0080" ref-type="bibr">
+<sup>80</sup>
+</xref>; since then, many gene discoveries have been made, particularly following the advent of NGS in the mid 2000s.<xref rid="epi412640-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref> These discoveries have “solved” many rare monogenic forms of epilepsy, benefitting patients worldwide in terms of diagnosis (in many cases, ending a diagnostic odyssey) and clinical management.<xref rid="epi412640-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref> The identification of many novel epilepsy genes has fueled interest in drug repurposing—the discovery of new indications for approved drugs—as a strategy to improve the outcomes of epilepsy treatment.<xref rid="epi412640-bib-0081" ref-type="bibr">
+<sup>81</sup>
+</xref> Driven by the development of new bioinformatics approaches and the assembly of large patient cohorts through international collaborations, the genetic architecture of the common polygenic epilepsies is also starting to be revealed.<xref rid="epi412640-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref> Progress in this field, for example, by determining polygenic risk scores, may also soon translate to the clinic and ultimately allow development of more effective therapies.</p><p>Considering their potential to identify novel disease biomarkers and therapeutic targets, transcriptomic and epigenomic approaches are likely to be increasingly used in epilepsy research, including those studies involving animal models, in the near future. These applications promise to improve our understanding of gene–environment interactions in epilepsies due to acquired brain insults. “Big data” approaches combining multiple data sets from a range of omics techniques are also gaining traction. The importance of standardization across laboratories and across techniques is therefore critical. The CRFs and CDEs presented in this paper provide useful tools to improve the standardization of experimental designs across a range of epilepsy research‐related methods.</p></sec><sec sec-type="COI-statement" id="epi412640-sec-0038"><title>CONFLICTS OF INTEREST</title><p>MP and PP are Associate Editors for <italic toggle="yes">Epilepsia Open</italic>. None of the other authors has any conflict of interest to disclose. We confirm that we have read the Journal's position on issues involved in ethical publication and affirm that this report is consistent with those guidelines.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="epi412640-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+Appendix S1
+</p></caption><media ns1:href="EPI4-10-S183-s001.zip" position="float" orientation="portrait" /></supplementary-material></sec></body><back><ack id="epi412640-sec-0037"><title>ACKNOWLEDGMENTS</title><p>This report was written by experts selected by the International League Against Epilepsy (ILAE) and the American Epilepsy Society (AES) and was approved for publication by the ILAE and the AES. Opinions expressed by the authors, however, do not represent the policy or position of the ILAE or the AES. We are also grateful to the AES and ILAE for their financial support of the activities of TASK3 working groups. The authors are grateful to Dr Lauren Harte‐Hargrove, director of research at CURE Epilepsy, and Victoria A. Marciniak from the Cardinal Gibbons High School at Raleigh North Carolina, for their expert work in converting the CRFs to the CDE spreadsheets.</p></ack><ref-list content-type="cited-references" id="epi412640-bibl-0001"><title>REFERENCES</title><ref id="epi412640-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="epi412640-cit-0001">
+<string-name name-style="western">
+<surname>Wilkinson</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dumontier</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aalbersberg</surname>
+<given-names>IJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Appleton</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Axton</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baak</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>The FAIR guiding principles for scientific data management and stewardship</article-title>. <source>Sci Data</source>. <year>2016</year>;<volume>3</volume>:<elocation-id>160018</elocation-id>.<pub-id pub-id-type="pmid">26978244</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/sdata.2016.18</pub-id><pub-id pub-id-type="pmcid">PMC4792175</pub-id></mixed-citation></ref><ref id="epi412640-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="epi412640-cit-0002">
+<string-name name-style="western">
+<surname>Harte‐Hargrove</surname>
+<given-names>LC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galanopoulou</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>French</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pitkanen</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whittemore</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scharfman</surname>
+<given-names>HE</given-names>
+</string-name>. <article-title>Common data elements (CDEs) for preclinical epilepsy research: introduction to CDEs and description of core CDEs. A TASK3 report of the ILAE/AES joint translational TASK force</article-title>. <source>Epilepsia Open</source>. <year>2018</year>;<volume>3</volume>:<fpage>13</fpage>–<lpage>23</lpage>.<pub-id pub-id-type="pmid">30450483</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/epi4.12234</pub-id><pub-id pub-id-type="pmcid">PMC6210047</pub-id></mixed-citation></ref><ref id="epi412640-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="epi412640-cit-0003">
+<string-name name-style="western">
+<surname>Barker‐Haliski</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harte‐Hargrove</surname>
+<given-names>LC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ravizza</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smolders</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xiao</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brandt</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>A companion to the preclinical common data elements for pharmacologic studies in animal models of seizures and epilepsy. A report of the TASK3 pharmacology working group of the ILAE/AES joint translational TASK force</article-title>. <source>Epilepsia Open</source>. <year>2018</year>;<volume>3</volume>:<fpage>53</fpage>–<lpage>68</lpage>.<pub-id pub-id-type="pmid">30450485</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/epi4.12254</pub-id><pub-id pub-id-type="pmcid">PMC6210039</pub-id></mixed-citation></ref><ref id="epi412640-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="epi412640-cit-0004">
+<string-name name-style="western">
+<surname>Gorter</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Vliet</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dedeurwaerdere</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buchanan</surname>
+<given-names>GF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Friedman</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Borges</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>A companion to the preclinical common data elements for physiologic data in rodent epilepsy models. A report of the TASK3 physiology working group of the ILAE/AES joint translational TASK force</article-title>. <source>Epilepsia Open</source>. <year>2018</year>;<volume>3</volume>:<fpage>69</fpage>–<lpage>89</lpage>. <pub-id pub-id-type="doi">10.1002/epi1004.12261</pub-id>
+<pub-id pub-id-type="pmid">30411072</pub-id>
+<pub-id pub-id-type="pmcid">PMC6210044</pub-id></mixed-citation></ref><ref id="epi412640-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="epi412640-cit-0005">
+<string-name name-style="western">
+<surname>Mazarati</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>NC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galanopoulou</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harte‐Hargrove</surname>
+<given-names>LC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kalynchuk</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lenck‐Santini</surname>
+<given-names>PP</given-names>
+</string-name>, et al. <article-title>A companion to the preclinical common data elements on neurobehavioral comorbidities of epilepsy: a report of the TASK3 behavior working group of the ILAE/AES joint translational TASK force</article-title>. <source>Epilepsia Open</source>. <year>2018</year>;<volume>3</volume>:<fpage>24</fpage>–<lpage>52</lpage>.<pub-id pub-id-type="pmid">30450484</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/epi4.12236</pub-id><pub-id pub-id-type="pmcid">PMC6210046</pub-id></mixed-citation></ref><ref id="epi412640-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="epi412640-cit-0006">
+<string-name name-style="western">
+<surname>Ono</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagenaar</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giorgi</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fabera</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hanaya</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jefferys</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>A companion to the preclinical common data elements and case report forms for rodent EEG studies. A report of the TASK3 EEG working group of the ILAE/AES joint translational TASK force</article-title>. <source>Epilepsia Open</source>. <year>2018</year>;<volume>3</volume>:<fpage>90</fpage>–<lpage>103</lpage>.<pub-id pub-id-type="pmid">30450486</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/epi4.12260</pub-id><pub-id pub-id-type="pmcid">PMC6210053</pub-id></mixed-citation></ref><ref id="epi412640-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="epi412640-cit-0007">
+<string-name name-style="western">
+<surname>Harte‐Hargrove</surname>
+<given-names>LC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>French</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pitkanen</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galanopoulou</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Whittemore</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scharfman</surname>
+<given-names>HE</given-names>
+</string-name>. <article-title>Common data elements for preclinical epilepsy research: standards for data collection and reporting. A TASK3 report of the AES/ILAE translational TASK force of the ILAE</article-title>. <source>Epilepsia</source>. <year>2017</year>;<volume>58</volume>(<issue>Suppl 4</issue>):<fpage>78</fpage>–<lpage>86</lpage>.<pub-id pub-id-type="pmid">29105074</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/epi.13906</pub-id><pub-id pub-id-type="pmcid">PMC5679401</pub-id></mixed-citation></ref><ref id="epi412640-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="epi412640-cit-0008">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>DH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hicks</surname>
+<given-names>RR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>VE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bergstrom</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cummings</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noble</surname>
+<given-names>LJ</given-names>
+</string-name>, et al. <article-title>Pre‐clinical traumatic brain injury common data elements: toward a common language across laboratories</article-title>. <source>J Neurotrauma</source>. <year>2015</year>;<volume>32</volume>:<fpage>1725</fpage>–<lpage>35</lpage>.<pub-id pub-id-type="pmid">26058402</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/neu.2014.3861</pub-id><pub-id pub-id-type="pmcid">PMC4651035</pub-id></mixed-citation></ref><ref id="epi412640-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="epi412640-cit-0009">
+<string-name name-style="western">
+<surname>Lapinlampi</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Melin</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aronica</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bankstahl</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becker</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernard</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Common data elements and data management: remedy to cure underpowered preclinical studies</article-title>. <source>Epilepsy Res</source>. <year>2017</year>;<volume>129</volume>:<fpage>87</fpage>–<lpage>90</lpage>.<pub-id pub-id-type="pmid">28038337</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.eplepsyres.2016.11.010</pub-id></mixed-citation></ref><ref id="epi412640-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="epi412640-cit-0010">
+<string-name name-style="western">
+<surname>Nehlig</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Vasconcelos</surname>
+<given-names>AP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boyet</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Quantitative autoradiographic measurement of local cerebral glucose utilization in freely moving rats during postnatal development</article-title>. <source>J Neurosci</source>. <year>1988</year>;<volume>8</volume>:<fpage>2321</fpage>–<lpage>33</lpage>.<pub-id pub-id-type="pmid">3249228</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.08-07-02321.1988</pub-id><pub-id pub-id-type="pmcid">PMC6569512</pub-id></mixed-citation></ref><ref id="epi412640-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="epi412640-cit-0011">
+<string-name name-style="western">
+<surname>Amen</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brecheisen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sach‐Peltason</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bergadano</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Refinement of a model of repeated cerebrospinal fluid collection in conscious rats</article-title>. <source>Lab Anim</source>. <year>2017</year>;<volume>51</volume>:<fpage>44</fpage>–<lpage>53</lpage>.<pub-id pub-id-type="pmid">27098142</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0023677216646069</pub-id></mixed-citation></ref><ref id="epi412640-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="epi412640-cit-0012">
+<string-name name-style="western">
+<surname>van Vliet</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Puhakka</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mills</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Srivastava</surname>
+<given-names>PK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>
+<given-names>MR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roncon</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Standardization procedure for plasma biomarker analysis in rat models of epileptogenesis: focus on circulating microRNAs</article-title>. <source>Epilepsia</source>. <year>2017</year>;<volume>58</volume>:<fpage>2013</fpage>–<lpage>24</lpage>.<pub-id pub-id-type="pmid">28960286</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/epi.13915</pub-id></mixed-citation></ref><ref id="epi412640-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="epi412640-cit-0013">
+<string-name name-style="western">
+<surname>Nirogi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kandikere</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mudigonda</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bhyrapuneni</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muddana</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saralaya</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>A simple and rapid method to collect the cerebrospinal fluid of rats and its application for the assessment of drug penetration into the central nervous system</article-title>. <source>J Neurosci Methods</source>. <year>2009</year>;<volume>178</volume>:<fpage>116</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="pmid">19109998</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jneumeth.2008.12.001</pub-id></mixed-citation></ref><ref id="epi412640-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="epi412640-cit-0014">
+<string-name name-style="western">
+<surname>Lim</surname>
+<given-names>NK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moestrup</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>WA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moller</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>FD</given-names>
+</string-name>. <article-title>An improved method for collection of cerebrospinal fluid from anesthetized mice</article-title>. <source>J Vis Exp</source>. <year>2018</year>;<volume>133</volume>:<fpage>56774</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3791/56774</pub-id><pub-id pub-id-type="pmcid">PMC5931779</pub-id><pub-id pub-id-type="pmid">29608146</pub-id></mixed-citation></ref><ref id="epi412640-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="epi412640-cit-0015">
+<string-name name-style="western">
+<surname>Consiglio</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucion</surname>
+<given-names>AB</given-names>
+</string-name>. <article-title>Technique for collecting cerebrospinal fluid in the cisterna magna of non‐anesthetized rats</article-title>. <source>Brain Res Brain Res Protoc</source>. <year>2000</year>;<volume>5</volume>:<fpage>109</fpage>–<lpage>14</lpage>.<pub-id pub-id-type="pmid">10719272</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s1385-299x(99)00062-8</pub-id></mixed-citation></ref><ref id="epi412640-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="epi412640-cit-0016">
+<string-name name-style="western">
+<surname>Leonard</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Logel</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luthman</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Casanova</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirch</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Freedman</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Biological stability of mRNA isolated from human postmortem brain collections</article-title>. <source>Biol Psychiatry</source>. <year>1993</year>;<volume>33</volume>:<fpage>456</fpage>–<lpage>66</lpage>.<pub-id pub-id-type="pmid">8098224</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0006-3223(93)90174-c</pub-id></mixed-citation></ref><ref id="epi412640-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="epi412640-cit-0017">
+<string-name name-style="western">
+<surname>Shabihkhani</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lucey</surname>
+<given-names>GM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wei</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mareninov</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lou</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vinters</surname>
+<given-names>HV</given-names>
+</string-name>, et al. <article-title>The procurement, storage, and quality assurance of frozen blood and tissue biospecimens in pathology, biorepository, and biobank settings</article-title>. <source>Clin Biochem</source>. <year>2014</year>;<volume>47</volume>:<fpage>258</fpage>–<lpage>66</lpage>.<pub-id pub-id-type="pmid">24424103</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.clinbiochem.2014.01.002</pub-id><pub-id pub-id-type="pmcid">PMC3982909</pub-id></mixed-citation></ref><ref id="epi412640-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="epi412640-cit-0018">
+<string-name name-style="western">
+<surname>Sourvinou</surname>
+<given-names>IS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Markou</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lianidou</surname>
+<given-names>ES</given-names>
+</string-name>. <article-title>Quantification of circulating miRNAs in plasma: effect of preanalytical and analytical parameters on their isolation and stability</article-title>. <source>J Mol Diagn</source>. <year>2013</year>;<volume>15</volume>:<fpage>827</fpage>–<lpage>34</lpage>.<pub-id pub-id-type="pmid">23988620</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmoldx.2013.07.005</pub-id></mixed-citation></ref><ref id="epi412640-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="epi412640-cit-0019">
+<string-name name-style="western">
+<surname>Shao</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khin</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kopp</surname>
+<given-names>WC</given-names>
+</string-name>. <article-title>Characterization of effect of repeated freeze and thaw cycles on stability of genomic DNA using pulsed field gel electrophoresis</article-title>. <source>Biopreserv Biobank</source>. <year>2012</year>;<volume>10</volume>:<fpage>4</fpage>–<lpage>11</lpage>.<pub-id pub-id-type="pmid">24849748</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/bio.2011.0016</pub-id><pub-id pub-id-type="pmcid">PMC11844747</pub-id></mixed-citation></ref><ref id="epi412640-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="epi412640-cit-0020">
+<string-name name-style="western">
+<surname>Reid</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillips</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Low</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berkovic</surname>
+<given-names>SF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luscher</surname>
+<given-names>B</given-names>
+</string-name>, et al. <article-title>Multiple molecular mechanisms for a single GABAA mutation in epilepsy</article-title>. <source>Neurology</source>. <year>2013</year>;<volume>80</volume>:<fpage>1003</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="pmid">23408872</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1212/WNL.0b013e3182872867</pub-id><pub-id pub-id-type="pmcid">PMC3653202</pub-id></mixed-citation></ref><ref id="epi412640-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="epi412640-cit-0021">
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>HO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reid</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiu</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>MV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petrou</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Increased thalamic inhibition in the absence seizure prone DBA/2J mouse</article-title>. <source>Epilepsia</source>. <year>2008</year>;<volume>49</volume>:<fpage>921</fpage>–<lpage>5</lpage>.<pub-id pub-id-type="pmid">18294204</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1528-1167.2008.01536.x</pub-id><pub-id pub-id-type="pmcid">PMC3354993</pub-id></mixed-citation></ref><ref id="epi412640-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="epi412640-cit-0022">
+<string-name name-style="western">
+<surname>Gallego Romero</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pai</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tung</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilad</surname>
+<given-names>Y</given-names>
+</string-name>. <article-title>RNA‐seq: impact of RNA degradation on transcript quantification</article-title>. <source>BMC Biol</source>. <year>2014</year>;<volume>12</volume>:<elocation-id>42</elocation-id>. <pub-id pub-id-type="doi">10.1186/1741-7007-1112-1142</pub-id>
+<pub-id pub-id-type="pmid">24885439</pub-id>
+<pub-id pub-id-type="pmcid">PMC4071332</pub-id></mixed-citation></ref><ref id="epi412640-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="epi412640-cit-0023">
+<string-name name-style="western">
+<surname>Mason</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Afshinnekoo</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tighe</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levy</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>International standards for genomes, transcriptomes, and metagenomes</article-title>. <source>J Biomol Tech</source>. <year>2017</year>;<volume>28</volume>:<fpage>8</fpage>–<lpage>18</lpage>.<pub-id pub-id-type="pmid">28337071</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.7171/jbt.17-2801-006</pub-id><pub-id pub-id-type="pmcid">PMC5359768</pub-id></mixed-citation></ref><ref id="epi412640-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="epi412640-cit-0024">
+<article-title>Method of the year 2013</article-title>. <source>Nat Methods</source>. <year>2014</year>;<volume>11</volume>:<fpage>1</fpage>.<pub-id pub-id-type="pmid">24524124</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmeth.2801</pub-id></mixed-citation></ref><ref id="epi412640-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="epi412640-cit-0025">
+<string-name name-style="western">
+<surname>Chi</surname>
+<given-names>KR</given-names>
+</string-name>. <article-title>Singled out for sequencing</article-title>. <source>Nat Methods</source>. <year>2014</year>;<volume>11</volume>:<fpage>13</fpage>–<lpage>7</lpage>.<pub-id pub-id-type="pmid">24524130</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmeth.2768</pub-id></mixed-citation></ref><ref id="epi412640-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="epi412640-cit-0026">
+<string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qin</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cao</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feng</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>W</given-names>
+</string-name>. <article-title>Genome‐wide analysis of DNA methylation profiles in a senescence‐accelerated mouse prone 8 brain using whole‐genome bisulfite sequencing</article-title>. <source>Bioinformatics</source>. <year>2017</year>;<volume>33</volume>:<fpage>1591</fpage>–<lpage>5</lpage>.<pub-id pub-id-type="pmid">28130229</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btx040</pub-id></mixed-citation></ref><ref id="epi412640-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="epi412640-cit-0027">
+<string-name name-style="western">
+<surname>Bryk</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tautz</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Copy number variants and selective sweeps in natural populations of the house mouse (<italic toggle="yes">Mus musculus domesticus</italic>)</article-title>. <source>Front Genet</source>. <year>2014</year>;<volume>5</volume>:<fpage>153</fpage>.<pub-id pub-id-type="pmid">24917877</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fgene.2014.00153</pub-id><pub-id pub-id-type="pmcid">PMC4042557</pub-id></mixed-citation></ref><ref id="epi412640-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="epi412640-cit-0028">
+<string-name name-style="western">
+<surname>Han</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>XM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>YP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>
+<given-names>W</given-names>
+</string-name>, et al. <article-title>Gene expression profiling of two epilepsy models reveals the ECM/integrin signaling pathway is involved in Epiletogenesis</article-title>. <source>Neuroscience</source>. <year>2019</year>;<volume>396</volume>:<fpage>187</fpage>–<lpage>99</lpage>.<pub-id pub-id-type="pmid">30452975</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuroscience.2018.10.021</pub-id></mixed-citation></ref><ref id="epi412640-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="epi412640-cit-0029">
+<string-name name-style="western">
+<surname>Kobow</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reid</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Vliet</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Becker</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carvill</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldman</surname>
+<given-names>AM</given-names>
+</string-name>, et al. <article-title>Epigenetics explained: a topic "primer" for the epilepsy community by the ILAE genetics/epigenetics task force</article-title>. <source>Epileptic Disord</source>. <year>2020</year>;<volume>22</volume>:<fpage>127</fpage>–<lpage>41</lpage>.<pub-id pub-id-type="pmid">32301721</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1684/epd.2020.1143</pub-id></mixed-citation></ref><ref id="epi412640-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="epi412640-cit-0030">
+<string-name name-style="western">
+<surname>Wong</surname>
+<given-names>NC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ng</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>
+<given-names>NE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lunke</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salmanidis</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brumatti</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Exploring the utility of human DNA methylation arrays for profiling mouse genomic DNA</article-title>. <source>Genomics</source>. <year>2013</year>;<volume>102</volume>:<fpage>38</fpage>–<lpage>46</lpage>.<pub-id pub-id-type="pmid">23639479</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ygeno.2013.04.014</pub-id></mixed-citation></ref><ref id="epi412640-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="epi412640-cit-0031">
+<string-name name-style="western">
+<surname>Venø</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reschke</surname>
+<given-names>CR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morris</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Connolly</surname>
+<given-names>NMC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Su</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yan</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>A systems approach delivers a functional microRNA catalog and expanded targets for seizure suppression in temporal lobe epilepsy</article-title>. <source>Proc Natl Acad Sci USA</source>. <year>2020</year>;<volume>117</volume>:<fpage>15977</fpage>–<lpage>88</lpage>.<pub-id pub-id-type="pmid">32581127</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1919313117</pub-id><pub-id pub-id-type="pmcid">PMC7355001</pub-id></mixed-citation></ref><ref id="epi412640-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="epi412640-cit-0032">
+<string-name name-style="western">
+<surname>Myers</surname>
+<given-names>CT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hollingsworth</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muir</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schneider</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thuesmunn</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Knupp</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Parental mosaicism in "De novo" epileptic encephalopathies</article-title>. <source>N Engl J Med</source>. <year>2018</year>;<volume>378</volume>:<fpage>1646</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="pmid">29694806</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJMc1714579</pub-id><pub-id pub-id-type="pmcid">PMC5966016</pub-id></mixed-citation></ref><ref id="epi412640-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="epi412640-cit-0033">
+<string-name name-style="western">
+<surname>Hildebrand</surname>
+<given-names>MS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Myers</surname>
+<given-names>CT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carvill</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Regan</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Damiano</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mullen</surname>
+<given-names>SA</given-names>
+</string-name>, et al. <article-title>A targeted resequencing gene panel for focal epilepsy</article-title>. <source>Neurology</source>. <year>2016</year>;<volume>86</volume>:<fpage>1605</fpage>–<lpage>12</lpage>.<pub-id pub-id-type="pmid">27029629</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1212/WNL.0000000000002608</pub-id><pub-id pub-id-type="pmcid">PMC4844234</pub-id></mixed-citation></ref><ref id="epi412640-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="epi412640-cit-0034">
+<string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuo</surname>
+<given-names>PW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Myers</surname>
+<given-names>CT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>SW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>WC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fu</surname>
+<given-names>TY</given-names>
+</string-name>, et al. <article-title>A novel DCX missense mutation in a family with X‐linked lissencephaly and subcortical band heterotopia syndrome inherited from a low‐level somatic mosaic mother: genetic and functional studies</article-title>. <source>Eur J Paediatr Neurol</source>. <year>2016</year>;<volume>20</volume>:<fpage>788</fpage>–<lpage>94</lpage>.<pub-id pub-id-type="pmid">27292316</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ejpn.2016.05.010</pub-id></mixed-citation></ref><ref id="epi412640-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="epi412640-cit-0035">
+<string-name name-style="western">
+<surname>Carvill</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heavin</surname>
+<given-names>SB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yendle</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McMahon</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Roak</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cook</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Targeted resequencing in epileptic encephalopathies identifies de novo mutations in CHD2 and SYNGAP1</article-title>. <source>Nat Genet</source>. <year>2013</year>;<volume>45</volume>:<fpage>825</fpage>–<lpage>30</lpage>.<pub-id pub-id-type="pmid">23708187</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng.2646</pub-id><pub-id pub-id-type="pmcid">PMC3704157</pub-id></mixed-citation></ref><ref id="epi412640-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="epi412640-cit-0036">
+<string-name name-style="western">
+<surname>Carvill</surname>
+<given-names>GL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crompton</surname>
+<given-names>DE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Regan</surname>
+<given-names>BM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McMahon</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saykally</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zemel</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Epileptic spasms are a feature of DEPDC5 mTORopathy</article-title>. <source>Neurol Genet</source>. <year>2015</year>;<volume>1</volume>:<elocation-id>e17</elocation-id>.<pub-id pub-id-type="pmid">27066554</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1212/NXG.0000000000000016</pub-id><pub-id pub-id-type="pmcid">PMC4807908</pub-id></mixed-citation></ref><ref id="epi412640-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="epi412640-cit-0037">
+<string-name name-style="western">
+<surname>D’Gama</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geng</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Couto</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boyle</surname>
+<given-names>EA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LaCoursiere</surname>
+<given-names>CM</given-names>
+</string-name>, et al. <article-title>Mammalian target of rapamycin pathway mutations cause hemimegalencephaly and focal cortical dysplasia</article-title>. <source>Ann Neurol</source>. <year>2015</year>;<volume>77</volume>:<fpage>720</fpage>–<lpage>5</lpage>.<pub-id pub-id-type="pmid">25599672</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ana.24357</pub-id><pub-id pub-id-type="pmcid">PMC4471336</pub-id></mixed-citation></ref><ref id="epi412640-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="epi412640-cit-0038">
+<string-name name-style="western">
+<surname>Hindson</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ness</surname>
+<given-names>KD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Masquelier</surname>
+<given-names>DA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belgrader</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heredia</surname>
+<given-names>NJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makarewicz</surname>
+<given-names>AJ</given-names>
+</string-name>, et al. <article-title>High‐throughput droplet digital PCR system for absolute quantitation of DNA copy number</article-title>. <source>Anal Chem</source>. <year>2011</year>;<volume>83</volume>:<fpage>8604</fpage>–<lpage>10</lpage>.<pub-id pub-id-type="pmid">22035192</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ac202028g</pub-id><pub-id pub-id-type="pmcid">PMC3216358</pub-id></mixed-citation></ref><ref id="epi412640-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="epi412640-cit-0039">
+<string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>SC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laperriere</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Germain</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Droplet digital PCR versus qPCR for gene expression analysis with low abundant targets: from variable nonsense to publication quality data</article-title>. <source>Sci Rep</source>. <year>2017</year>;<volume>7</volume>:<fpage>2409</fpage>.<pub-id pub-id-type="pmid">28546538</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-017-02217-x</pub-id><pub-id pub-id-type="pmcid">PMC5445070</pub-id></mixed-citation></ref><ref id="epi412640-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="epi412640-cit-0040">
+<string-name name-style="western">
+<surname>Lu</surname>
+<given-names>IL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tung</surname>
+<given-names>CY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>HH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pan</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>
+<given-names>CH</given-names>
+</string-name>, et al. <article-title>Identification of genes associated with cortical malformation using a transposon‐mediated somatic mutagenesis screen in mice</article-title>. <source>Nat Commun</source>. <year>2018</year>;<volume>9</volume>:<fpage>2498</fpage>.<pub-id pub-id-type="pmid">29950674</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-018-04880-8</pub-id><pub-id pub-id-type="pmcid">PMC6021418</pub-id></mixed-citation></ref><ref id="epi412640-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="epi412640-cit-0041">
+<string-name name-style="western">
+<surname>Simeone</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hallgren</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bockman</surname>
+<given-names>CS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aggarwal</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kansal</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Netzel</surname>
+<given-names>L</given-names>
+</string-name>, et al. <article-title>Respiratory dysfunction progresses with age in Kcna1‐null mice, a model of sudden unexpected death in epilepsy</article-title>. <source>Epilepsia</source>. <year>2018</year>;<volume>59</volume>:<fpage>345</fpage>–<lpage>57</lpage>.<pub-id pub-id-type="pmid">29327348</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/epi.13971</pub-id><pub-id pub-id-type="pmcid">PMC7641387</pub-id></mixed-citation></ref><ref id="epi412640-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="epi412640-cit-0042">
+<string-name name-style="western">
+<surname>Paonessa</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Latifi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scarongella</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cesca</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benfenati</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Specificity protein 1 (Sp1)‐dependent activation of the synapsin I gene (SYN1) is modulated by RE1‐silencing transcription factor (REST) and 5′‐cytosine‐phosphoguanine (CpG) methylation</article-title>. <source>J Biol Chem</source>. <year>2013</year>;<volume>288</volume>:<fpage>3227</fpage>–<lpage>39</lpage>.<pub-id pub-id-type="pmid">23250796</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M112.399782</pub-id><pub-id pub-id-type="pmcid">PMC3561544</pub-id></mixed-citation></ref><ref id="epi412640-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="epi412640-cit-0043">
+<string-name name-style="western">
+<surname>Raoof</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bauer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>El Naggar</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Connolly</surname>
+<given-names>NMC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brennan</surname>
+<given-names>GP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brindley</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Dual‐center, dual‐platform microRNA profiling identifies potential plasma biomarkers of adult temporal lobe epilepsy</article-title>. <source>EBioMedicine</source>. <year>2018</year>;<volume>38</volume>:<fpage>127</fpage>–<lpage>41</lpage>.<pub-id pub-id-type="pmid">30396857</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ebiom.2018.10.068</pub-id><pub-id pub-id-type="pmcid">PMC6306312</pub-id></mixed-citation></ref><ref id="epi412640-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="epi412640-cit-0044">
+<string-name name-style="western">
+<surname>Kuramoto</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Voigt</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakanishi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kitada</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakamura</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wakamatsu</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Identification of candidate genes for generalized tonic‐Clonic seizures in Noda epileptic rat</article-title>. <source>Behav Genet</source>. <year>2017</year>;<volume>47</volume>:<fpage>609</fpage>–<lpage>19</lpage>.<pub-id pub-id-type="pmid">28936718</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10519-017-9870-2</pub-id></mixed-citation></ref><ref id="epi412640-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="epi412640-cit-0045">
+<string-name name-style="western">
+<surname>D’Gama</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Woodworth</surname>
+<given-names>MB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hossain</surname>
+<given-names>AA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bizzotto</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hatem</surname>
+<given-names>NE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LaCoursiere</surname>
+<given-names>CM</given-names>
+</string-name>, et al. <article-title>Somatic mutations activating the mTOR pathway in dorsal telencephalic progenitors cause a continuum of cortical Dysplasias</article-title>. <source>Cell Rep</source>. <year>2017</year>;<volume>21</volume>:<fpage>3754</fpage>–<lpage>66</lpage>. <pub-id pub-id-type="doi">10.1016/j.celrep.2017.3711.3106</pub-id>
+<pub-id pub-id-type="pmid">29281825</pub-id>
+<pub-id pub-id-type="pmcid">PMC5752134</pub-id></mixed-citation></ref><ref id="epi412640-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="epi412640-cit-0046">
+<string-name name-style="western">
+<surname>Dunn</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Albury</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maksemous</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benton</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sutherland</surname>
+<given-names>HG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>RA</given-names>
+</string-name>, et al. <article-title>Next generation sequencing methods for diagnosis of epilepsy syndromes</article-title>. <source>Front Genet</source>. <year>2018</year>;<volume>9</volume>:<elocation-id>20</elocation-id>. <pub-id pub-id-type="doi">10.3389/fgene.2018.00020</pub-id>
+<pub-id pub-id-type="pmid">29467791</pub-id>
+<pub-id pub-id-type="pmcid">PMC5808353</pub-id></mixed-citation></ref><ref id="epi412640-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="epi412640-cit-0047">
+<string-name name-style="western">
+<surname>Vieira</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Matos</surname>
+<given-names>AH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>do Canto</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rocha</surname>
+<given-names>CS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carvalho</surname>
+<given-names>BS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pascoal</surname>
+<given-names>VD</given-names>
+</string-name>, et al. <article-title>RNA sequencing reveals region‐specific molecular mechanisms associated with epileptogenesis in a model of classical hippocampal sclerosis</article-title>. <source>Sci Rep</source>. <year>2016</year>;<volume>6</volume>:<elocation-id>22416</elocation-id>.<pub-id pub-id-type="pmid">26935982</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep22416</pub-id><pub-id pub-id-type="pmcid">PMC4776103</pub-id></mixed-citation></ref><ref id="epi412640-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="epi412640-cit-0048">
+<string-name name-style="western">
+<surname>Srivastava</surname>
+<given-names>PK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bagnati</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Delahaye‐Duriez</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ko</surname>
+<given-names>JH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rotival</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Langley</surname>
+<given-names>SR</given-names>
+</string-name>, et al. <article-title>Genome‐wide analysis of differential RNA editing in epilepsy</article-title>. <source>Genome Res</source>. <year>2017</year>;<volume>27</volume>:<fpage>440</fpage>–<lpage>50</lpage>.<pub-id pub-id-type="pmid">28250018</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gr.210740.116</pub-id><pub-id pub-id-type="pmcid">PMC5340971</pub-id></mixed-citation></ref><ref id="epi412640-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="epi412640-cit-0049">
+<string-name name-style="western">
+<surname>Zhao</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gamini</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>von Schack</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Evaluation of two main RNA‐seq approaches for gene quantification in clinical RNA sequencing: polyA+ selection versus rRNA depletion</article-title>. <source>Sci Rep</source>. <year>2018</year>;<volume>8</volume>:<fpage>4781</fpage>.<pub-id pub-id-type="pmid">29556074</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-018-23226-4</pub-id><pub-id pub-id-type="pmcid">PMC5859127</pub-id></mixed-citation></ref><ref id="epi412640-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="epi412640-cit-0050">
+<string-name name-style="western">
+<surname>Buschmann</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haberberger</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirchner</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spornraft</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riedmaier</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schelling</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>Toward reliable biomarker signatures in the age of liquid biopsies ‐ how to standardize the small RNA‐seq workflow</article-title>. <source>Nucleic Acids Res</source>. <year>2016</year>;<volume>44</volume>:<fpage>5995</fpage>–<lpage>6018</lpage>.<pub-id pub-id-type="pmid">27317696</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkw545</pub-id><pub-id pub-id-type="pmcid">PMC5291277</pub-id></mixed-citation></ref><ref id="epi412640-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="epi412640-cit-0051">
+<string-name name-style="western">
+<surname>Henshall</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>Epigenetic changes in status epilepticus</article-title>. <source>Epilepsia</source>. <year>2018</year>;<volume>59</volume>:<fpage>82</fpage>–<lpage>6</lpage>. <pub-id pub-id-type="doi">10.1111/epi.14502</pub-id>
+<pub-id pub-id-type="pmid">30159897</pub-id>
+</mixed-citation></ref><ref id="epi412640-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="epi412640-cit-0052">
+<string-name name-style="western">
+<surname>Lafzi</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moutinho</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Picelli</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Heyn</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Tutorial: guidelines for the experimental design of single‐cell RNA sequencing studies</article-title>. <source>Nat Protoc</source>. <year>2018</year>;<volume>13</volume>:<fpage>2742</fpage>–<lpage>57</lpage>.<pub-id pub-id-type="pmid">30446749</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41596-018-0073-y</pub-id></mixed-citation></ref><ref id="epi412640-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="epi412640-cit-0053">
+<string-name name-style="western">
+<surname>Mizuguchi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Suzuki</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abe</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Umemura</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tokunaga</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kawai</surname>
+<given-names>Y</given-names>
+</string-name>, et al. <article-title>A 12‐kb structural variation in progressive myoclonic epilepsy was newly identified by long‐read whole‐genome sequencing</article-title>. <source>J Hum Genet</source>. <year>2019</year>;<volume>64</volume>:<fpage>359</fpage>–<lpage>68</lpage>.<pub-id pub-id-type="pmid">30760880</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s10038-019-0569-5</pub-id></mixed-citation></ref><ref id="epi412640-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="epi412640-cit-0054">
+<string-name name-style="western">
+<surname>Lamar</surname>
+<given-names>KJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carvill</surname>
+<given-names>GL</given-names>
+</string-name>. <article-title>Chromatin remodeling proteins in epilepsy: lessons from CHD2‐associated epilepsy</article-title>. <source>Front Mol Neurosci</source>. <year>2018</year>;<volume>11</volume>:<fpage>208</fpage>.<pub-id pub-id-type="pmid">29962935</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fnmol.2018.00208</pub-id><pub-id pub-id-type="pmcid">PMC6013553</pub-id></mixed-citation></ref><ref id="epi412640-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="epi412640-cit-0055">
+<string-name name-style="western">
+<surname>Wimmer</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Troscher</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brunner</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rubino</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bien</surname>
+<given-names>CG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weiner</surname>
+<given-names>HL</given-names>
+</string-name>, et al. <article-title>Systematic evaluation of RNA quality, microarray data reliability and pathway analysis in fresh, fresh frozen and formalin‐fixed paraffin‐embedded tissue samples</article-title>. <source>Sci Rep</source>. <year>2018</year>;<volume>8</volume>:<fpage>6351</fpage>.<pub-id pub-id-type="pmid">29679021</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-018-24781-6</pub-id><pub-id pub-id-type="pmcid">PMC5910432</pub-id></mixed-citation></ref><ref id="epi412640-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="epi412640-cit-0056">
+<string-name name-style="western">
+<surname>Henshall</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>Epigenetics and noncoding RNA: recent developments and future therapeutic opportunities</article-title>. <source>Eur J Paediatr Neurol</source>. <year>2019</year>;<volume>12</volume>:<fpage>30121</fpage>–<lpage>7</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ejpn.2019.06.002</pub-id><pub-id pub-id-type="pmid">31235424</pub-id></mixed-citation></ref><ref id="epi412640-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="epi412640-cit-0057">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhong</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meng</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Du</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Systematic comparison of germline variant calling pipelines cross multiple next‐generation sequencers</article-title>. <source>Sci Rep</source>. <year>2019</year>;<volume>9</volume>:<fpage>9345</fpage>.<pub-id pub-id-type="pmid">31249349</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-019-45835-3</pub-id><pub-id pub-id-type="pmcid">PMC6597787</pub-id></mixed-citation></ref><ref id="epi412640-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="epi412640-cit-0058">
+<string-name name-style="western">
+<surname>Conesa</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Madrigal</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tarazona</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gomez‐Cabrero</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cervera</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McPherson</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>A survey of best practices for RNA‐seq data analysis</article-title>. <source>Genome Biol</source>. <year>2016</year>;<volume>17</volume>:<fpage>13</fpage>.<pub-id pub-id-type="pmid">26813401</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-016-0881-8</pub-id><pub-id pub-id-type="pmcid">PMC4728800</pub-id></mixed-citation></ref><ref id="epi412640-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="epi412640-cit-0059">
+<string-name name-style="western">
+<surname>Costa‐Silva</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Domingues</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopes</surname>
+<given-names>FM</given-names>
+</string-name>. <article-title>RNA‐seq differential expression analysis: an extended review and a software tool</article-title>. <source>PLoS One</source>. <year>2017</year>;<volume>12</volume>:<elocation-id>e0190152</elocation-id>.<pub-id pub-id-type="pmid">29267363</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0190152</pub-id><pub-id pub-id-type="pmcid">PMC5739479</pub-id></mixed-citation></ref><ref id="epi412640-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="epi412640-cit-0060">
+<string-name name-style="western">
+<surname>Pirooznia</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kramer</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parla</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goes</surname>
+<given-names>FS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Potash</surname>
+<given-names>JB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCombie</surname>
+<given-names>WR</given-names>
+</string-name>, et al. <article-title>Validation and assessment of variant calling pipelines for next‐generation sequencing</article-title>. <source>Hum Genomics</source>. <year>2014</year>;<volume>8</volume>:<fpage>14</fpage>.<pub-id pub-id-type="pmid">25078893</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1479-7364-8-14</pub-id><pub-id pub-id-type="pmcid">PMC4129436</pub-id></mixed-citation></ref><ref id="epi412640-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="epi412640-cit-0061">
+<string-name name-style="western">
+<surname>Richards</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aziz</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bale</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bick</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Das</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gastier‐Foster</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology</article-title>. <source>Genet Med</source>. <year>2015</year>;<volume>17</volume>:<fpage>405</fpage>–<lpage>23</lpage>.<pub-id pub-id-type="pmid">25741868</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/gim.2015.30</pub-id><pub-id pub-id-type="pmcid">PMC4544753</pub-id></mixed-citation></ref><ref id="epi412640-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="epi412640-cit-0062">
+<string-name name-style="western">
+<surname>Perucca</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bahlo</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berkovic</surname>
+<given-names>SF</given-names>
+</string-name>. <article-title>The genetics of epilepsy</article-title>. <source>Annu Rev Genomics Hum Genet</source>. <year>2020</year>;<volume>21</volume>:<fpage>205</fpage>–<lpage>30</lpage>.<pub-id pub-id-type="pmid">32339036</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-genom-120219-074937</pub-id></mixed-citation></ref><ref id="epi412640-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="epi412640-cit-0063">
+<string-name name-style="western">
+<surname>Maljevic</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reid</surname>
+<given-names>CA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petrou</surname>
+<given-names>S</given-names>
+</string-name>. <article-title>Models for discovery of targeted therapy in genetic epileptic encephalopathies</article-title>. <source>J Neurochem</source>. <year>2017</year>;<volume>143</volume>:<fpage>30</fpage>–<lpage>48</lpage>.<pub-id pub-id-type="pmid">28742937</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jnc.14134</pub-id></mixed-citation></ref><ref id="epi412640-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="epi412640-cit-0064">
+<string-name name-style="western">
+<surname>Oyrer</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maljevic</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scheffer</surname>
+<given-names>IE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berkovic</surname>
+<given-names>SF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petrou</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reid</surname>
+<given-names>CA</given-names>
+</string-name>. <article-title>Ion channels in genetic epilepsy: from genes and mechanisms to disease‐targeted therapies</article-title>. <source>Pharmacol Rev</source>. <year>2018</year>;<volume>70</volume>:<fpage>142</fpage>–<lpage>73</lpage>.<pub-id pub-id-type="pmid">29263209</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/pr.117.014456</pub-id><pub-id pub-id-type="pmcid">PMC5738717</pub-id></mixed-citation></ref><ref id="epi412640-bib-0065"><label>65</label><mixed-citation publication-type="journal" id="epi412640-cit-0065">
+<string-name name-style="western">
+<surname>Zafar</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lin</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bar‐Joseph</surname>
+<given-names>Z</given-names>
+</string-name>. <article-title>Single‐cell lineage tracing by integrating CRISPR‐Cas9 mutations with transcriptomic data</article-title>. <source>Nat Commun</source>. <year>2020</year>;<volume>11</volume>:<fpage>3055</fpage>.<pub-id pub-id-type="pmid">32546686</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-020-16821-5</pub-id><pub-id pub-id-type="pmcid">PMC7298005</pub-id></mixed-citation></ref><ref id="epi412640-bib-0066"><label>66</label><mixed-citation publication-type="journal" id="epi412640-cit-0066">
+<string-name name-style="western">
+<surname>Mitsuhashi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frith</surname>
+<given-names>MC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mizuguchi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miyatake</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Toyota</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adachi</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Tandem‐genotypes: robust detection of tandem repeat expansions from long DNA reads</article-title>. <source>Genome Biol</source>. <year>2019</year>;<volume>20</volume>:<fpage>58</fpage>.<pub-id pub-id-type="pmid">30890163</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-019-1667-6</pub-id><pub-id pub-id-type="pmcid">PMC6425644</pub-id></mixed-citation></ref><ref id="epi412640-bib-0067"><label>67</label><mixed-citation publication-type="journal" id="epi412640-cit-0067">
+<string-name name-style="western">
+<surname>Choi</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yong</surname>
+<given-names>KW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Choi</surname>
+<given-names>JY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cowie</surname>
+<given-names>AC</given-names>
+</string-name>. <article-title>Single‐cell RNA sequencing and its combination with protein and DNA analyses</article-title>. <source>Cell</source>. <year>2020</year>;<volume>9</volume>:<fpage>1130</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/cells9051130</pub-id><pub-id pub-id-type="pmcid">PMC7291268</pub-id><pub-id pub-id-type="pmid">32375335</pub-id></mixed-citation></ref><ref id="epi412640-bib-0068"><label>68</label><mixed-citation publication-type="journal" id="epi412640-cit-0068">
+<string-name name-style="western">
+<surname>Lee</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gurtowksi</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoo</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nattestad</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marcus</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goodwin</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Third‐generation sequencing and the future of genomics</article-title>. <source>BioRxiv</source>. <year>2016</year>. <pub-id pub-id-type="doi">10.1101/048603</pub-id>
+</mixed-citation></ref><ref id="epi412640-bib-0069"><label>69</label><mixed-citation publication-type="journal" id="epi412640-cit-0069">
+<string-name name-style="western">
+<surname>Schadt</surname>
+<given-names>EE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turner</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kasarskis</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>A window into third‐generation sequencing</article-title>. <source>Hum Mol Genet</source>. <year>2010</year>;<volume>19</volume>:<fpage>R227</fpage>–<lpage>40</lpage>.<pub-id pub-id-type="pmid">20858600</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddq416</pub-id></mixed-citation></ref><ref id="epi412640-bib-0070"><label>70</label><mixed-citation publication-type="journal" id="epi412640-cit-0070">
+<string-name name-style="western">
+<surname>Sanchis‐Juan</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stephens</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>French</surname>
+<given-names>CE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gleadall</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Megy</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Penkett</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Complex structural variants in mendelian disorders: identification and breakpoint resolution using short‐ and long‐read genome sequencing</article-title>. <source>Genome Med</source>. <year>2018</year>;<volume>10</volume>:<fpage>95</fpage>.<pub-id pub-id-type="pmid">30526634</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13073-018-0606-6</pub-id><pub-id pub-id-type="pmcid">PMC6286558</pub-id></mixed-citation></ref><ref id="epi412640-bib-0071"><label>71</label><mixed-citation publication-type="journal" id="epi412640-cit-0071">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Q</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gu</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Interrogating the "unsequenceable" genomic trinucleotide repeat disorders by long‐read sequencing</article-title>. <source>Genome Med</source>. <year>2017</year>;<volume>9</volume>:<fpage>65</fpage>.<pub-id pub-id-type="pmid">28720120</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13073-017-0456-7</pub-id><pub-id pub-id-type="pmcid">PMC5514472</pub-id></mixed-citation></ref><ref id="epi412640-bib-0072"><label>72</label><mixed-citation publication-type="journal" id="epi412640-cit-0072">
+<string-name name-style="western">
+<surname>Loomis</surname>
+<given-names>EW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eid</surname>
+<given-names>JS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peluso</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yin</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hickey</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rank</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Sequencing the unsequenceable: expanded CGG‐repeat alleles of the fragile X gene</article-title>. <source>Genome Res</source>. <year>2013</year>;<volume>23</volume>:<fpage>121</fpage>–<lpage>8</lpage>.<pub-id pub-id-type="pmid">23064752</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gr.141705.112</pub-id><pub-id pub-id-type="pmcid">PMC3530672</pub-id></mixed-citation></ref><ref id="epi412640-bib-0073"><label>73</label><mixed-citation publication-type="journal" id="epi412640-cit-0073">
+<string-name name-style="western">
+<surname>Lodato</surname>
+<given-names>MA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodin</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bohrson</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coulter</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barton</surname>
+<given-names>AR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kwon</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Aging and neurodegeneration are associated with increased mutations in single human neurons</article-title>. <source>Science</source>. <year>2018</year>;<volume>359</volume>:<fpage>555</fpage>–<lpage>9</lpage>.<pub-id pub-id-type="pmid">29217584</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aao4426</pub-id><pub-id pub-id-type="pmcid">PMC5831169</pub-id></mixed-citation></ref><ref id="epi412640-bib-0074"><label>74</label><mixed-citation publication-type="journal" id="epi412640-cit-0074">
+<string-name name-style="western">
+<surname>Ayhan</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kulkarni</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berto</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sivaprakasam</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Douglas</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lega</surname>
+<given-names>BC</given-names>
+</string-name>, et al. <article-title>Resolving cellular and molecular diversity along the hippocampal anterior‐to‐posterior axis in humans</article-title>. <source>Neuron</source>. <year>2021</year>;<volume>109</volume>:<fpage>2091</fpage>–<lpage>2105.e6</lpage>.<pub-id pub-id-type="pmid">34051145</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2021.05.003</pub-id><pub-id pub-id-type="pmcid">PMC8273123</pub-id></mixed-citation></ref><ref id="epi412640-bib-0075"><label>75</label><mixed-citation publication-type="journal" id="epi412640-cit-0075">
+<string-name name-style="western">
+<surname>Cid</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marquez‐Galera</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valero</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gal</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Medeiros</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Navarron</surname>
+<given-names>CM</given-names>
+</string-name>, et al. <article-title>Sublayer‐ and cell‐type‐specific neurodegenerative transcriptional trajectories in hippocampal sclerosis</article-title>. <source>Cell Rep</source>. <year>2021</year>;<volume>35</volume>:<elocation-id>109229</elocation-id>.<pub-id pub-id-type="pmid">34107264</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.celrep.2021.109229</pub-id></mixed-citation></ref><ref id="epi412640-bib-0076"><label>76</label><mixed-citation publication-type="journal" id="epi412640-cit-0076">
+<string-name name-style="western">
+<surname>Huang</surname>
+<given-names>AY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodin</surname>
+<given-names>RE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>
+<given-names>SN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dou</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kenny</surname>
+<given-names>CJ</given-names>
+</string-name>, et al. <article-title>Parallel RNA and DNA analysis after deep sequencing (PRDD‐seq) reveals cell type‐specific lineage patterns in human brain</article-title>. <source>Proc Natl Acad Sci USA</source>. <year>2020</year>;<volume>117</volume>:<fpage>13886</fpage>–<lpage>95</lpage>.<pub-id pub-id-type="pmid">32522880</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.2006163117</pub-id><pub-id pub-id-type="pmcid">PMC7322034</pub-id></mixed-citation></ref><ref id="epi412640-bib-0077"><label>77</label><mixed-citation publication-type="journal" id="epi412640-cit-0077">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>DJ</given-names>
+</string-name>. <article-title>Spatial transcriptomics coming of age</article-title>. <source>Nat Rev Gen</source>. <year>2019</year>;<volume>20</volume>:<fpage>317</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41576-019-0129-z</pub-id><pub-id pub-id-type="pmid">30980030</pub-id></mixed-citation></ref><ref id="epi412640-bib-0078"><label>78</label><mixed-citation publication-type="journal" id="epi412640-cit-0078">
+<string-name name-style="western">
+<surname>Moncada</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barkley</surname>
+<given-names>DA‐O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagner</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiodin</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Devlin</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baron</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Integrating microarray‐based spatial transcriptomics and single‐cell RNA‐seq reveals tissue architecture in pancreatic ductal adenocarcinomas</article-title>. <source>Nat Biotechnol</source>. <year>2020</year>;<volume>38</volume>:<fpage>333</fpage>–<lpage>42</lpage>.<pub-id pub-id-type="pmid">31932730</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41587-019-0392-8</pub-id></mixed-citation></ref><ref id="epi412640-bib-0079"><label>79</label><mixed-citation publication-type="journal" id="epi412640-cit-0079">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumar</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ware</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Reviving the transcriptome studies: an insight into the emergence of single‐molecule transcriptome sequencing</article-title>. <source>Front Genet</source>. <year>2019</year>;<volume>10</volume>:<fpage>384</fpage>.<pub-id pub-id-type="pmid">31105749</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fgene.2019.00384</pub-id><pub-id pub-id-type="pmcid">PMC6498185</pub-id></mixed-citation></ref><ref id="epi412640-bib-0080"><label>80</label><mixed-citation publication-type="journal" id="epi412640-cit-0080">
+<string-name name-style="western">
+<surname>Steinlein</surname>
+<given-names>OK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mulley</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Propping</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wallace</surname>
+<given-names>RH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillips</surname>
+<given-names>HA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sutherland</surname>
+<given-names>GR</given-names>
+</string-name>, et al. <article-title>A missense mutation in the neuronal nicotinic acetylcholine receptor alpha 4 subunit is associated with autosomal dominant nocturnal frontal lobe epilepsy</article-title>. <source>Nat Genet</source>. <year>1995</year>;<volume>11</volume>:<fpage>201</fpage>–<lpage>3</lpage>.<pub-id pub-id-type="pmid">7550350</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ng1095-201</pub-id></mixed-citation></ref><ref id="epi412640-bib-0081"><label>81</label><mixed-citation publication-type="journal" id="epi412640-cit-0081">
+<string-name name-style="western">
+<surname>Perucca</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perucca</surname>
+<given-names>E</given-names>
+</string-name>. <article-title>Identifying mutations in epilepsy genes: impact on treatment selection</article-title>. <source>Epilepsy Res</source>. <year>2019</year>;<volume>152</volume>:<fpage>18</fpage>–<lpage>30</lpage>.<pub-id pub-id-type="pmid">30870728</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.eplepsyres.2019.03.001</pub-id></mixed-citation></ref></ref-list></back></article>

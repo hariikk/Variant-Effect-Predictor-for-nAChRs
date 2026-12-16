@@ -1,0 +1,1154 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Omega</journal-id><journal-id journal-id-type="iso-abbrev">ACS Omega</journal-id><journal-id journal-id-type="pmc-domain-id">3686</journal-id><journal-id journal-id-type="pmc-domain">acsomega</journal-id><journal-id journal-id-type="nlm-id">101691658</journal-id><journal-id journal-id-type="publisher-id">ao</journal-id><journal-title-group><journal-title>ACS Omega</journal-title></journal-title-group><issn pub-type="epub">2470-1343</issn><publisher><publisher-name>American Chemical Society</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8771969</article-id><article-id pub-id-type="pmcid-ver">PMC8771969.1</article-id><article-id pub-id-type="pmcaid">8771969</article-id><article-id pub-id-type="pmcaiid">8771969</article-id><article-id pub-id-type="pmid">35071887</article-id><article-id pub-id-type="doi">10.1021/acsomega.1c05465</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Article</subject></subj-group></article-categories><title-group><article-title>Insect RDL Receptor Models for Virtual Screening:
+Impact of the Template Conformational State in Pentameric Ligand-Gated
+Ion Channels</article-title></title-group><contrib-group><contrib contrib-type="author" id="ath1"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0001-7101-7166</contrib-id><name name-style="western"><surname>Felsztyna</surname><given-names initials="I">Iván</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath2"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0001-8223-5193</contrib-id><name name-style="western"><surname>Villarreal</surname><given-names initials="MA">Marcos A.</given-names></name><xref rid="aff3" ref-type="aff">§</xref><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath3"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0001-5282-2557</contrib-id><name name-style="western"><surname>García</surname><given-names initials="DA">Daniel A.</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath4"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-5651-6386</contrib-id><name name-style="western"><surname>Miguel</surname><given-names initials="V">Virginia</given-names></name><xref rid="cor2" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><aff id="aff1"><label>†</label>Facultad
+de Ciencias Exactas, Físicas y Naturales, Departamento de Química.
+Cátedra de Química Biológica, <institution>Universidad Nacional de Córdoba</institution>, Córdoba 5016, <country>Argentina</country></aff><aff id="aff2"><label>‡</label>Instituto
+de Investigaciones Biológicas y Tecnológicas (IIByT), <institution>CONICET-Universidad Nacional de Córdoba</institution>, Córdoba 5016, <country>Argentina</country></aff><aff id="aff3"><label>§</label>Facultad
+de Ciencias Químicas, Departamento de Química Teórica
+y Computacional, <institution>Universidad Nacional de
+Córdoba</institution>, Córdoba 5016, <country>Argentina</country></aff><aff id="aff4"><label>∥</label>Instituto
+de Investigaciones en Físico-Química de Córdoba
+(INFIQC), <institution>CONICET-Universidad Nacional de
+Córdoba</institution>, Córdoba 5016, <country>Argentina</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>dagarcia@unc.edu.ar</email>.</corresp><corresp id="cor2"><label>*</label>Email: <email>virgimiguel@unc.edu.ar</email>.</corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>01</month><year>2022</year></pub-date><pub-date pub-type="collection"><day>18</day><month>01</month><year>2022</year></pub-date><volume>7</volume><issue>2</issue><issue-id pub-id-type="pmc-issue-id">398948</issue-id><fpage>1988</fpage><lpage>2001</lpage><history><date date-type="received"><day>01</day><month>10</month><year>2021</year></date><date date-type="accepted"><day>28</day><month>12</month><year>2021</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>01</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>21</day><month>01</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2022-01-24 15:16:42.680"><day>24</day><month>01</month><year>2022</year></date></event></pub-history><permissions><copyright-statement>© 2022 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2022</copyright-year><copyright-holder>The Authors</copyright-holder><license><ns0:license_ref specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ns0:license_ref><license-p>Permits non-commercial access and re-use, provided that author attribution and integrity are maintained; but does not permit creation of adaptations or other derivative works (<ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">https://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link>).</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="ao1c05465.pdf" /><abstract><p content-type="toc-graphic"><graphic id="ab-tgr1" position="float" orientation="portrait" ns1:href="ao1c05465_0010.jpg" /></p><p>The RDL receptor
+is one of the most relevant protein targets for
+insecticide molecules. It belongs to the pentameric ligand-gated ion
+channel (pLGIC) family. Given that the experimental structures of
+pLGICs are difficult to obtain, homology modeling has been extensively
+used for these proteins, particularly for the RDL receptor. However,
+no detailed assessments of the usefulness of homology models for virtual
+screening (VS) have been carried out for pLGICs. The aim of this study
+was to evaluate which are the determinant factors for a good VS performance
+using RDL homology models, specially analyzing the impact of the template
+conformational state. Fifteen RDL homology models were obtained based
+on different pLGIC templates representing the closed, open, and desensitized
+states. A retrospective VS process was performed on each model, and
+their performance in the prioritization of active ligands was assessed.
+In addition, the three best-performing models among each of the conformations
+were subjected to molecular dynamics simulations (MDS) in complex
+with a representative active ligand. The models showed variations
+in their VS performance parameters that were related to the structural
+properties of the binding site. VS performance tended to improve in
+more constricted binding cavities. The best performance was obtained
+with a model based on a template in the closed conformation. MDS confirmed
+that the closed model was the one that best represented the interactions
+with an active ligand. These results imply that different templates
+should be evaluated and the structural variations between their channel
+conformational states should be specially examined, providing guidelines
+for the application of homology modeling for VS in other proteins
+of the pLGIC family.</p></abstract><funding-group><award-group><funding-source><institution-wrap><institution>Consejo Nacional de Investigaciones CientÃÂ­ficas y TÃÂ©cnicas</institution><institution-id institution-id-type="doi">10.13039/501100002923</institution-id></institution-wrap></funding-source><award-id>11220130100075CO</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>SecretarÃÂ­a de Ciencia y Tecnica, Universidad Nacional de CÃÂ³rdoba</institution><institution-id institution-id-type="doi">NA</institution-id></institution-wrap></funding-source><award-id>NA</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>Ministerio de Ciencia, TecnologÃÂ­a e InnovaciÃÂ³n Productiva</institution><institution-id institution-id-type="doi">10.13039/501100006668</institution-id></institution-wrap></funding-source><award-id>1392-2017</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>Consejo Nacional de Investigaciones CientÃÂ­ficas y TÃÂ©cnicas</institution><institution-id institution-id-type="doi">10.13039/501100002923</institution-id></institution-wrap></funding-source><award-id>22920160100059</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>ao1c05465</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>ao1c05465</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value /></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>Pentameric ligand-gated
+ion channels (pLGICs) constitute a large
+family of transmembrane receptors widely expressed in animals, from
+insects to mammals, as well as in a few bacterial and archaeal species.<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> They mediate fast synaptic transmission in the
+central and peripheral nervous system, allosterically converting the
+binding of a neurotransmitter in their extracellular domain (ECD)
+to the opening of an ionotropic pore in the transmembrane domain (TMD).<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> The pLGIC family include γ-aminobutyric
+acid receptors (GABA<sub>A</sub>-Rs), the nicotinic acetylcholine
+receptor (nAChR), glycine receptors (GlyR), the serotonin 5-HT<sub>3</sub> receptor, the eukaryotic glutamate receptor (GluCl), and
+the bacterial <italic toggle="yes">Erwinia chrysanthemi</italic> and <italic toggle="yes">Gloeobacter violaceus</italic> ligand-gated ion channels (ELIC
+and GLIC, respectively).<sup><xref ref-type="bibr" rid="ref3">3</xref></sup> These proteins
+share an evolutionarily conserved cylinder-shaped architecture, in
+which five identical or different subunits are arranged around a central
+five-fold axis. Each subunit consists of a large ECD containing the
+agonist binding site, a TMD with four α-helices (labeled from
+M1 to M4), which encloses the channel pore, and an intracellular domain
+(ICD) between M3 and M4. Besides the binding of their specific neurotransmitters,
+pLGICs are important targets for many pharmacological drugs and, in
+the case of invertebrates, insecticides.<sup><xref ref-type="bibr" rid="ref4">4</xref></sup></p><p>GABA<sub>A</sub>-Rs are the specific target for γ-aminobutyric
+acid (GABA), the major inhibitory neurotransmitter in both vertebrate
+and invertebrate central nervous systems (CNSs).<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> The binding of GABA selectively regulates the gating of
+chloride anions through the channel pore in neurological synapses.<sup><xref ref-type="bibr" rid="ref6">6</xref></sup> In vertebrates, a diversity of GABA<sub>A</sub>-Rs subtypes exist due to the assembly of different combinations
+of 19 subunit isoforms. The most abundant GABA<sub>A</sub>-R class
+in the human CNS is a heteropentamer with two α subunits, two
+β subunits, and one γ subunit.<sup><xref ref-type="bibr" rid="ref7">7</xref></sup> On the contrary, in insects, the most representative class of GABA<sub>A</sub>-R is a homopentamer, formed by the so-called RDL subunit.
+RDL homopentamers are related to their vertebrate counterparts in
+that their activation opens a chloride channel, but they show significant
+differences in the pharmacological profile.<sup><xref ref-type="bibr" rid="ref8">8</xref></sup> They are widely expressed in the insect CNS, developing essential
+functions such as learning, as well as visual and olfactory processing,
+so their blockage would lead to the insect death. Therefore, RDL receptors
+constitute a relevant target for insecticides.<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref9">9</xref></sup> Different
+sites in this receptor are known to bind several families of insecticidal
+compounds.<sup><xref ref-type="bibr" rid="ref10">10</xref></sup> The noncompetitive antagonist
+type IA (NCA-IA) site, located inside the transmembrane pore (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>), is the target
+for many insecticides that block the channel, ranging from natural
+compounds to synthetic chemicals, including picrotoxinin, polychlorocycloalkanes
+(e.g., lindane and toxaphene), cyclodienes (e.g., dieldrin and α-endosulfan),
+and the phenylpyrazole fipronil.<sup><xref ref-type="bibr" rid="ref10">10</xref>−<xref ref-type="bibr" rid="ref12">12</xref></sup> The NCA-IA site is the
+most studied RDL binding site and the one with the largest amount
+of known active ligands.</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Overall structure of an RDL homology model (template:
+PDB ID: 3RHW) (A) Side view of
+the homopentamer, with each of the subunits in a different color.
+ECD: extracellular domain. TMD: transmembrane domain. (B) Bottom view
+of the receptor from the intracellular region. The TMD of each subunit
+is composed of four α-helices, named M1 to M4. The M2 α-helices
+(shown in orange) surround the channel pore. (C) Sequence of the M2
+residues that constitute the NCA-IA binding site, with their corresponding
+index numbers (above). The asterisks below the sequence indicate the
+residues that face the channel pore and have been reported as the
+key residues for the interaction with insecticides.<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref12">12</xref>,<xref ref-type="bibr" rid="ref21">21</xref></sup> (D) Detailed view of the key residues of
+the NCA-IA site with their corresponding index numbers. Only two subunits
+of the RDL receptor are shown.</p></caption><graphic id="gr1" position="float" orientation="portrait" ns1:href="ao1c05465_0002.jpg" /></fig><p>Because of the difficulties related to the expression and crystallization
+of large-size membrane proteins, the determination of the 3D structures
+of pLGICs has remained elusive. Indeed, there are only 23 unique structures
+deposited in the Protein Data Bank that belong to this family.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> Considering the lack of experimentally obtained
+structures for the entire pLGIC family, there has been a huge development
+of homology models for these proteins.<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> Specifically, the 3D structure of the insect RDL homopentamer has
+not been determined yet. For that reason, several studies have developed
+RDL homology models to study their interactions with agonists in the
+orthosteric site<sup><xref ref-type="bibr" rid="ref15">15</xref></sup> and with insecticide
+molecules in allosteric sites. The first models were obtained by using
+the bacterial ELIC and GLIC as templates.<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref17">17</xref></sup> Later models were based on the <italic toggle="yes">Caenorhabditis elegans</italic> glutamate-gated chloride channel (GluCl),<sup><xref ref-type="bibr" rid="ref17">17</xref>−<xref ref-type="bibr" rid="ref23">23</xref></sup> the human GABA<sub>A</sub>-R β3 homopentamer,<sup><xref ref-type="bibr" rid="ref24">24</xref>−<xref ref-type="bibr" rid="ref26">26</xref></sup> the human Gly-R α3 homopentamer,<sup><xref ref-type="bibr" rid="ref27">27</xref>,<xref ref-type="bibr" rid="ref28">28</xref></sup> and the human GABA<sub>A</sub>-R α1β3γ2 heteropentamer.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> With these models, ligand–protein docking
+studies and molecular dynamics simulations (MDS) have been conducted,
+shedding light on the interactions between RDL and insecticides, as
+well as the effects of some specific mutations on the affinity for
+these ligands. Also, recently, a structure-based virtual screening
+(VS) process of potential antagonists binding to an intersubunit site
+was performed in an RDL homology model based on the GABA<sub>A</sub>-R β3 homopentamer.<sup><xref ref-type="bibr" rid="ref30">30</xref></sup></p><p>Despite
+the considerable usefulness of homology modeling, this
+methodology presents some caveats in the case of GABA<sub>A</sub>-Rs
+and pLGICs in general. In particular, pLGICs are highly dynamic, undergoing
+discrete allosteric transitions between at least three conformational
+states.<sup><xref ref-type="bibr" rid="ref3">3</xref></sup> These conformations are characterized
+by a specific channel gating state. In the resting state, the channel
+is closed by hydrophobic residues in the extracellular end of the
+TMD, while in the activated form, the channel is open, allowing an
+ion current flow.<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> After prolonged exposure
+to agonists, the receptors become desensitized, a state characterized
+by a closed channel, although in a different conformation from that
+of the resting state.<sup><xref ref-type="bibr" rid="ref32">32</xref></sup> The above-mentioned
+homology models of the RDL homopentamer were obtained from templates
+whose structures had been determined in different conformational states.
+As an example, the <italic toggle="yes">C. elegans</italic> GluCl<sup><xref ref-type="bibr" rid="ref33">33</xref></sup> presents an open conformation, while the GABA<sub>A</sub>-R β3 homopentamer is in a desensitized state.<sup><xref ref-type="bibr" rid="ref34">34</xref></sup> However, there has been no detailed investigation
+of the impact that these differences could exert on molecular docking
+and VS performance.</p><p>In order to study any binding site structure
+in detail and to perform
+molecular docking or VS using homology models, it is necessary to
+assess which of the available structures are the most suitable templates
+and to clarify if several templates have to be considered to study
+the consequences of protein motion on the site of interest.<sup><xref ref-type="bibr" rid="ref35">35</xref></sup> An increasingly employed strategy to assess
+homology models consists of using molecular docking to evaluate if
+the binding site can identify known active compounds among decoys.
+A model that displays high enrichment of known ligands can be considered
+as a good representative of the receptor structure and suitable for
+VS. Moreover, the VS performance of structurally different homology
+models of the same protein can be correlated with properties of interest,
+contributing to the understanding of the structural features of the
+system.<sup><xref ref-type="bibr" rid="ref36">36</xref>−<xref ref-type="bibr" rid="ref38">38</xref></sup> This retrospective VS approach has been extensively
+used for the assessment of G protein-coupled receptors (GPCRs) homology
+models, but no intensive studies have been found to apply it in pLGICs.<sup><xref ref-type="bibr" rid="ref36">36</xref>−<xref ref-type="bibr" rid="ref39">39</xref></sup></p><p>Considering that the RDL homopentamer NCA-IA site is located
+inside
+the transmembrane pore, we hypothesize that the conformational state
+of the pLGIC which is used as a template for obtaining a homology
+model of this protein could be relevant for the performance of VS.
+To evaluate this, we obtained 15 homology models of the RDL receptor,
+based on pLGIC templates in different conformational states. A set
+of known active ligands, combined with decoys, were docked to the
+binding site of each model, and the retrospective VS performance was
+assessed. Then, we correlated these results with the structural properties
+of the channel to analyze which are the determinant factors for the
+correct identification of active ligands. Finally, we performed MDS
+with three of the best performing models in complex with the docked
+pose of insecticide fipronil, each one in a different conformational
+state, to assess the possible differences in the interactions with
+this representative ligand. Our work aims not only to develop RDL
+homology models suitable for VS of new insecticides but also to provide
+insights and methodological guidelines that could be useful for the
+application and assessment of homology models for VS in other proteins
+of the pLGIC family.</p></sec><sec id="sec2"><title>Results</title><sec id="sec2.1"><title>Construction of RDL Homology
+Models</title><p>Homology models
+of the insect <italic toggle="yes">Musca domestica</italic> RDL homopentamer
+were generated based on 15 pLGIC templates whose structures had been
+determined in different conformational states of the channel: four
+in the open state, five in the closed state, and six in the desensitized
+state (<xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>). The
+sequence alignments were facilitated by the high structural conservation
+of the pLGIC family, specially in the TMD. Some manual adjustments
+were made in the alignments of the ECDs to avoid the placing of gaps
+inside the α-helix or β-sheet regions. The target sequence
+of the <italic toggle="yes">M. domestica</italic> RDL subunit is
+shown in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S1</ext-link>, and the final alignments
+between the target and each of the template sequences are shown in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S2</ext-link>. The 15 templates present a similar
+global sequence identity (Seq Id) with the target, of around 40–45%,
+although for the two GLIC templates the percentage is lower (22.4%).
+In the case of the TMD, the Seq Id is slightly higher for all the
+templates, while in the M2 α-helix region, where the binding
+site under study is located, the templates cover a wider range of
+Seq Ids, going from 31.8 to 70.8%.</p><table-wrap id="tbl1" position="float" orientation="portrait"><label>Table 1</label><caption><title>Experimental Structures
+of the pLGICs
+Selected as Templates for the Homology Modeling of the RDL Receptor</title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="char" char="." span="1" /><col align="char" char="." span="1" /><col align="char" char="." span="1" /></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1"> </th><th style="border:none;" align="center" colspan="1" rowspan="1"> </th><th style="border:none;" align="center" colspan="1" rowspan="1"> </th><th colspan="3" align="center" char="." rowspan="1">Seq
+Id (%)<hr /></th></tr><tr><th style="border:none;" align="center" colspan="1" rowspan="1">protein</th><th style="border:none;" align="center" colspan="1" rowspan="1">PDB code<xref rid="t1fn1" ref-type="table-fn">a</xref></th><th style="border:none;" align="center" colspan="1" rowspan="1">conformational state of the channel<xref rid="t1fn2" ref-type="table-fn">b</xref></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">global<xref rid="t1fn3" ref-type="table-fn">c</xref></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">TMD<xref rid="t1fn4" ref-type="table-fn">d</xref></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">M2<xref rid="t1fn5" ref-type="table-fn">e</xref></th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">GLIC</td><td style="border:none;" align="left" colspan="1" rowspan="1">3EAM</td><td style="border:none;" align="left" colspan="1" rowspan="1">open<sup><xref ref-type="bibr" rid="ref46">46</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">22.4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">23</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">31.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α1 glycine receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">3JAD</td><td style="border:none;" align="left" colspan="1" rowspan="1">closed<sup><xref ref-type="bibr" rid="ref47">47</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">44.6</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">57.1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">66.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α1 glycine receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">3JAE</td><td style="border:none;" align="left" colspan="1" rowspan="1">open<sup><xref ref-type="bibr" rid="ref47">47</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">44.6</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">57.1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">66.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α1 glycine receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">3JAF</td><td style="border:none;" align="left" colspan="1" rowspan="1">desensitized<sup><xref ref-type="bibr" rid="ref47">47</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">44.6</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">57.1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">66.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">glutamate-gated chloride channel</td><td style="border:none;" align="left" colspan="1" rowspan="1">3RHW</td><td style="border:none;" align="left" colspan="1" rowspan="1">open<sup><xref ref-type="bibr" rid="ref33">33</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">40.5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">46.1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">58.3</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">β3 GABA<sub>A</sub> receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">4COF</td><td style="border:none;" align="left" colspan="1" rowspan="1">desensitized<sup><xref ref-type="bibr" rid="ref34">34</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">45.9</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">55.3</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">58.3</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">glutamate-gated chloride channel</td><td style="border:none;" align="left" colspan="1" rowspan="1">4TNV</td><td style="border:none;" align="left" colspan="1" rowspan="1">closed<sup><xref ref-type="bibr" rid="ref31">31</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">40.5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">46.1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">58.3</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α3 glycine receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">5CFB</td><td style="border:none;" align="left" colspan="1" rowspan="1">closed<sup><xref ref-type="bibr" rid="ref40">40</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">44.7</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">55.5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">70.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α3 glycine
+receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">5TIO</td><td style="border:none;" align="left" colspan="1" rowspan="1">desensitized<sup><xref ref-type="bibr" rid="ref41">41</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">44.7</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">55.5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">70.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α3 glycine receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">5VDH</td><td style="border:none;" align="left" colspan="1" rowspan="1">desensitized<sup><xref ref-type="bibr" rid="ref42">42</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">44.7</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">55.5</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">70.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">chimeric α1 GABA<sub>A</sub>-R/ELIC</td><td style="border:none;" align="left" colspan="1" rowspan="1">6CDU</td><td style="border:none;" align="left" colspan="1" rowspan="1">desensitized<sup><xref ref-type="bibr" rid="ref43">43</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">37.0</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">50.4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">62.5</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">GLIC</td><td style="border:none;" align="left" colspan="1" rowspan="1">6HY9</td><td style="border:none;" align="left" colspan="1" rowspan="1">closed<sup><xref ref-type="bibr" rid="ref44">44</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">22.4</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">23</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">31.8</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α1 glycine receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">6UD3</td><td style="border:none;" align="left" colspan="1" rowspan="1">open<sup><xref ref-type="bibr" rid="ref45">45</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">44.6</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">57.1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">66.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α1 glycine
+receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">6UBS</td><td style="border:none;" align="left" colspan="1" rowspan="1">closed<sup><xref ref-type="bibr" rid="ref45">45</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">44.6</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">57.1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">66.7</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α1 glycine receptor</td><td style="border:none;" align="left" colspan="1" rowspan="1">6UBT</td><td style="border:none;" align="left" colspan="1" rowspan="1">desensitized<sup><xref ref-type="bibr" rid="ref45">45</xref></sup></td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">44.6</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">57.1</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">66.7</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>Code of the protein used as the
+template in the Protein Data Bank.</p></fn><fn id="t1fn2"><label>b</label><p>Conformational state of the channel
+assigned to the protein structure (see references).</p></fn><fn id="t1fn3"><label>c</label><p>Seq Id between the template and
+the whole target sequence (including both the ECD and the TMD).</p></fn><fn id="t1fn4"><label>d</label><p>Seq Id between the template and
+the target TMD, as defined in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S1</ext-link>.</p></fn><fn id="t1fn5"><label>e</label><p>Seq Id between the template
+M2 α-helix
+and the target M2 α-helix, as defined in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S1</ext-link>.</p></fn></table-wrap-foot></table-wrap><p>As a
+measure of the structural quality of the models, QMEAN6 scores
+were calculated and are displayed in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Table S1</ext-link>. This score is a linear combination of six structural descriptors,
+and a higher value (ranging between 0 and 1) reflects a stronger reliability
+for the model.<sup><xref ref-type="bibr" rid="ref48">48</xref></sup> For comparison, the respective
+template structures were also evaluated by QMEAN6. In most cases,
+the homology model scores are comparable to those of the templates
+from which they were built. Additionally, PROCHECK Ramachandran plots
+were obtained for the models, demonstrating the good quality of the
+backbone geometries. In all cases, more than 90% of the residues were
+located in the most favored regions of the plot, while less than 0.7%
+were located in disallowed regions. The root mean square deviations
+(rmsds) between each model and its template were also calculated.
+Considering the whole proteins, rmsd values were very low, going from
+0.2 to 0.47 Å, whereas when taking into account only the M2 region,
+the values were even lower, from 0.04 to 0.26 Å. This structural
+similarity allows us to assign the RDL homology models to the same
+conformational state as that of the template they came from.</p><p>To characterize the common structural features of the closed, open,
+and desensitized states at the NCA-IA binding site, <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref> shows the pore diameter profile,
+obtained using the HOLE<sup><xref ref-type="bibr" rid="ref49">49</xref></sup> software, of
+three representative RDL homology models. Closed models present a
+cylindrical arrangement that becomes progressively funnel-shaped in
+the open and desensitized structures, in which the channel tapers
+toward the intracellular end. Moreover, in closed models, the pore
+is narrower, with a prominent constriction at 9′Leu. In the
+open structures, the pore diameter profile shows an expanded pathway
+for ion permeation, without substantial constriction points. Finally,
+in the desensitized state, there is an important constriction in the
+intracellular end of M2, at the level of -2′Pro. However, it
+is important to consider that the diameter profiles of different models,
+even if they are assigned to the same conformational state, are not
+identical. As can be seen in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S3</ext-link>,
+they present variable values of pore diameter at key residues of the
+binding site. These differences are more pronounced among open and
+closed models, in comparison to the desensitized ones, that share
+more similar profiles. In the case of the closed state, all the models
+share the constriction at 9′Leu, a particularly relevant feature
+because it constitutes the gate that controls ion permeation.</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Pore diameter
+profiles of representative RDL homology models in
+the closed (RDL<sub>C</sub>, blue), open (RDL<sub>O</sub>, red), and
+desensitized (RDL<sub>D</sub>, green) conformational states. The closed
+model was based on template 6UBS, the open model on 3RHW, and the desensitized model on 6UBT. The locations of
+the binding site key residues that face the channel lumen are indicated
+on the right of the plot.</p></caption><graphic id="gr2" position="float" orientation="portrait" ns1:href="ao1c05465_0003.jpg" /></fig></sec><sec id="sec3"><title>Molecular
+Docking and Retrospective VS Performance</title><p>Molecular docking
+screens of active ligands and decoys were carried
+out to evaluate the VS performance of our RDL homology models in different
+channel conformational states. The set of active ligands included
+42 compounds that, when appropriate, were docked in different tautomeric,
+chiral, and ring conformational forms, giving a total of 194 variants.
+On the other hand, the property-matched decoy set included 1734 molecules
+that were selected after filtering an initial larger set obtained
+from DUD-E to match as much as possible the active ligands physicochemical
+properties (see the <xref rid="sec5" ref-type="other">Computational Methods</xref> section).
+The decoys were subjected to the same variant generation protocol
+used for the active ligand set, giving a total of 5729 variants. For
+the subsequent assessment of VS performance, only the best scored
+variant of each ligand was considered.</p><p>Following the molecular
+docking runs, the prioritization of active ligands over decoys was
+assessed for each of the homology models by the receiver operating
+characteristic (ROC) curve. The area under the ROC curve (AUC) was
+calculated as a measure of the general selection of active ligands
+over decoys across the entire screen. In addition, the Boltzmann-enhanced
+discrimination of the ROC (BEDROC) score was also calculated to evaluate
+the early enrichment of active ligands. This parameter is specially
+relevant because the ultimate aim of a VS protocol is to select a
+subset of the top scoring compounds for further experimental validation.</p><p>Considering that the molecular docking performance is strongly
+dependent on the sampling algorithm and the scoring function used,<sup><xref ref-type="bibr" rid="ref50">50</xref></sup> three docking tools were used: AutoDock Vina,
+2Vinardo, and LeDock. <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref> compares the retrospective VS performance parameters obtained
+using AutoDock Vina for each of the RDL homology models. In terms
+of the AUC, almost all the models performed better than random selection,
+presenting AUC values above 0.5, except for the models based on templates 3JAE and 3JAF. The AUC results
+ranged from 0.46 to a maximum of 0.76 for the model based on template 6UBS, a closed structure
+for the α1-glycine receptor. In the case of BEDROC (α
+= 20), there was a wider variation among the models, considering that
+five of them performed worse than random selection, with BEDROC (α
+= 20) values below 0.06 (see the <xref rid="sec5" ref-type="other">Computational Methods</xref> section). BEDROC (α = 20) results for the other 10 models
+ranged from 0.07 to a maximum of 0.30, also corresponding to the model
+based on the 6UBS template. With regard to BEDROC with α = 100, a more challenging
+parameter given that it focuses on the top 1.6% of the ranking, only
+four models performed better than random selection. The model based
+on the 6UBS template
+was also the one that resulted in the highest value of this metric.</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>Retrospective
+VS performance parameters obtained using AutoDock
+Vina for RDL homology models. The bars represent the AUC value (A),
+the BEDROC (α = 20) score (B), and the BEDROC (α = 100)
+score (C). PDB codes of the templates from which the homology models
+were obtained are indicated in the <italic toggle="yes">x</italic> axes (for references,
+see <xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>). Bar colors
+represent the conformational state of the models (blue: closed, red:
+open, and green: desensitized). For each plot, the bars were sorted
+from the left to the right following the improvement of the corresponding
+parameter. The values of the parameters for each model are indicated
+above the bars.</p></caption><graphic id="gr3" position="float" orientation="portrait" ns1:href="ao1c05465_0004.jpg" /></fig><p>It is apparent from the plots
+in <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref> that homology
+models presenting an open
+conformational state of the channel tended to perform worse than closed
+and desensitized ones. This trend becomes more evident when the early
+enrichment parameter BEDROC is evaluated, given that all the open
+models performed worse than random selection. Taking together the
+AUC and BEDROC results, the models based on templates 6UBS and 6UBT can be considered
+as the best performing ones. The former presents a closed channel,
+while the latter corresponds to a desensitized structure. The model
+based on the 3RHW template was the best performing among the open models, although
+with poor results.</p><p>The 2Vinardo performance parameters for each
+homology model are
+presented in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S4</ext-link>. It can be seen
+that the AUC values are consistently lower than the values obtained
+using AutoDock Vina. The same trend was observed in terms of BEDROC,
+where only two models resulted in values above random expectation.
+In addition, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S5</ext-link> depicts the performance
+of each model that was obtained using LeDock. The AUC values were
+also lower than AutoDock Vina results in all the models, while BEDROC
+values were comparable with α = 20 and higher with α =
+100. Although the performances of 2Vinardo and LeDock were, in general
+terms, worse than the results obtained using AutoDock Vina, it is
+important to highlight that the outcomes of the three scoring functions
+agree in two main aspects. First, in the three cases, the results
+show a general trend that favors closed and desensitized models over
+the open structures. This indicates that the three scoring functions
+showed differences in performance that were determined by the conformational
+states of the models. In addition, in all cases, the best performing
+model was the one based on the 6UBS (closed) template. For subsequent analyses
+of the properties that explain the variations of VS performance in
+our RDL homology models, the AutoDock Vina results were used, considering
+the better global performance of this scoring function in the system
+under study.</p></sec><sec id="sec3.1"><title>Relation between Retrospective VS Performance
+and Target/Template
+Seq Id</title><p>To analyze which are the determinant factors for a
+successful VS campaign on RDL homology models, we first evaluated
+the possible correlations of the AUC and BEDROC with the target/template
+Seq Ids. This evaluation was conducted by considering the whole sequences
+of the target and each of the templates, taking only the TMD sequences
+or including exclusively the residues of the M2 region, where the
+NCA-IA binding site is located.</p><p>There were no statistically
+significant correlations (<italic toggle="yes">p</italic> &gt; 0.05) between target/template
+Seq Ids and the homology models retrospective VS performance parameters
+(<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S6</ext-link>). Regarding the global Seq Id,
+homology models with similar Seq Ids, of around 40–45%, resulted
+in a wide range of AUC and BEDROC values. Moreover, the results of
+the two models with the lowest global Seq Id fell in the same range
+as the rest of the structures. This lack of correlation was also observed
+when only the TMD sequences were considered. In the case of the M2
+region, even though the Seq Ids between the target and most of the
+templates are higher, this variable did not explain the differences
+in the VS performance.</p></sec><sec id="sec3.2"><title>Relation between Retrospective VS Performance
+and Structural
+Properties of the Channel</title><p>Considering the lack of correlation
+between RDL homology models VS performance and Seq Ids, as well as
+the observed trend that favors closed and desensitized models over
+the open ones, we now turn to analyze the impact of some structural
+properties of the binding cavity on the prioritization of active ligands
+in the docking screens. First, a correlation analysis was conducted
+to evaluate the relation of the AUC and BEDROC with the solvent-accessible
+(SA) area and SA volume of the binding site in each of the models
+(<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). It can
+be observed in the scatter plots that the AUC and BEDROC values tend
+to decrease as the size of the cavity increases, both in the SA area
+and in the SA volume. Pearson correlation coefficients (<italic toggle="yes">r</italic>) were found to be significant (<italic toggle="yes">p</italic> &lt; 0.05) and
+showed negative values in all cases. The strongest correlation (<italic toggle="yes">r</italic> = −0.84) was the one between the AUC and SA area.
+No clear differences were observed between groups of models corresponding
+to each of the three conformational states. However, it has to be
+considered that, as previously mentioned, the sizes of the channel
+at the binding site are not identical among models assigned to the
+same state (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S3</ext-link>). For this reason,
+the relation of the screening performance and the pore diameter at
+the key residues was further analyzed.</p><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>Correlation analysis
+between VS performance and SA area and volume
+of the binding cavity, as obtained from CASTp 3.0.<sup><xref ref-type="bibr" rid="ref51">51</xref></sup> To account for the screening performance, both AUC (upper
+panels) and BEDROC α = 20 (lower panels) values were included.
+In panels A and C, the SA area is represented, while B and D panels
+refer to the SA volume. Each circle represents a RDL homology model
+based on a different template, and the colors indicate its conformational
+state (blue: closed, red: open, and green: desensitized). The Pearson
+correlation coefficient (<italic toggle="yes">r</italic>) is indicated for each
+case in the upper left corner of the plot.</p></caption><graphic id="gr4" position="float" orientation="portrait" ns1:href="ao1c05465_0005.jpg" /></fig><p><xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref> shows the
+relation between the VS performance and the pore diameter at the four
+residues that face the channel pore in the RDL NCA-IA binding site:
+−2′Pro, 2′Ala, 6′Thr, and 9′Leu.
+The scatter plots not only reflect the common structural features
+of each conformational state, such as the constriction in −2′Pro
+for desensitized models and in 9′Leu for closed channels, but
+also exhibit the differences in pore diameter among models assigned
+to the same state. The most interesting aspect of these plots is that
+the inverse correlation found between the screening performance and
+the size of the cavity can be mainly attributed to the spatial arrangement
+of some specific residues. In particular, remarkable negative correlations
+were found between the AUC and BEDROC with the pore diameter at 2′Ala
+(<italic toggle="yes">r</italic> = −0.85 and <italic toggle="yes">r</italic> = −0.74,
+respectively). Pearson coefficients were also high for the correlations
+between the pore diameter at −2′Pro and screening performance
+parameters. On the contrary, the correlations of the AUC and BEDROC
+with the pore diameter at 6′Thr and 9′Leu were not significant.
+The hydrophobic interactions with −2′Pro and 2′Ala
+seem to be specially relevant for the identification of active ligands
+in the docking screens.</p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Correlation analysis between the VS performance
+parameters (AUC
+and BEDROC α = 20) and the pore diameter at four residues located
+in the NCA-IA binding site: −2′Pro (panels A and E),
+2′Ala (panels B and F), 6′Thr (panels C and G), and
+9′Leu (panels D and H). Each circle represents an RDL homology
+model based on a different template, and the colors indicate its conformational
+state (blue: closed, red: open, and green: desensitized). The Pearson
+correlation coefficient (<italic toggle="yes">r</italic>) is indicated for each
+case in the upper left corner of the plot.</p></caption><graphic id="gr5" position="float" orientation="portrait" ns1:href="ao1c05465_0006.jpg" /></fig></sec><sec id="sec3.3"><title>Molecular Dynamics Simulations</title><p>Three homology models
+of the RDL receptor, based on the templates in the closed (6UBS, RDL<sub>C</sub>), open (3RHW, RDL<sub>O</sub>), and desensitized (6UBT, RDL<sub>D</sub>) states, were subjected
+to MDS to assess their dynamic behavior in the presence of fipronil,
+a canonical NCA-IA insecticide. The initial coordinates were taken
+from the docking poses obtained using AutoDock Vina. These three models
+were selected because they were the best performing among models corresponding
+to each of the conformational states. It is important to highlight
+that in the three cases, fipronil was ranked among the top 10 active
+ligands in the docking screens. Each system was embedded in a hydrated
+1-palmitoyl-2-oleylphosphatidylcholine (POPC) lipid bilayer, equilibrated,
+and simulated for 150 ns.</p><p>The rmsd from the initial structures
+was plotted versus the simulation time to evaluate the stability of
+the models. The protein alpha-carbon (αC) rmsd showed a convergence
+value of 3–3.5 Å (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>A). This value becomes lower when only the αC
+units of the binding sites are considered, with the closed template
+showing rmsd values for the binding site considerably lower than those
+of the open and the desensitized ones (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>B). <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>C shows the superposition of fipronil in several snapshots
+taken along the trajectories. Fipronil remained bound to its binding
+site in the three models along the simulation time, with less orientation
+changes in the closed and desensitized states in comparison to the
+open model. The convergence of the rmsd for the αC and the binding
+stability observed for fipronil led us to conclude that the RDL homology
+models in complex with the insecticide were stable along the simulated
+trajectories. The pore diameter profiles were also calculated along
+the MDS (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S7</ext-link>). Some differences in
+the diameter profiles were observed between the homology models and
+the initial structures used for MDS. These variations are due to the
+movements of the amino acid side chains that occurred during the equilibration
+stage. It can be seen that in the closed model, the pore maintained
+almost the same diameter profile of the initial structure, while the
+open and desensitized models showed marked changes, with their pore
+diameters tending to decrease. These changes in the pore diameter,
+particularly in the open model, may be related both to the instability
+of the protein structure and to the effect of the interactions between
+the channel pore residues and fipronil.</p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>(A) rmsd vs the simulation
+time for the protein αC of the
+three simulated RDL homology models, in the closed (RDL<sub>C</sub>), open (RDL<sub>O</sub>), and desensitized (RDL<sub>D</sub>) conformational
+states. (B) rmsd vs simulation time for the binding site αC.
+(C) Superposition of the fipronil molecule orientation in snapshots
+taken at 10 ns (red), 25 ns (green), 50 ns (blue), 75 ns (magenta),
+100 ns (orange), 125 ns (black), and 150 ns (cyan) for the three simulated
+models in the closed (left), open (middle), and desensitized (right)
+states.</p></caption><graphic id="gr6" position="float" orientation="portrait" ns1:href="ao1c05465_0007.jpg" /></fig><p>To compare the binding modes of
+fipronil in the three RDL homology
+models, its interactions with the binding site residues were assessed
+in the initial docking poses, as well as along the MD trajectories.
+Previous experimental and computational studies have reported that
+the key residues in the NCA-IA site that interact with fipronil are
+−2′Pro, 2′Ala, 6′Thr, and 9′Leu.<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref18">18</xref>,<xref ref-type="bibr" rid="ref21">21</xref></sup> −2′Pro, 2′Ala,
+and 9′Leu present mainly hydrophobic interactions, while 6′Thr
+has been reported to be very relevant for the binding of fipronil
+because it forms hydrogen bonds (H-bonds) with the insecticide molecule.<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref18">18</xref>,<xref ref-type="bibr" rid="ref22">22</xref></sup> The comparison of the docking
+poses shows that the fipronil orientation is different according to
+the conformational state of the channel. It presented a tilted orientation
+in the open and desensitized models, while it was vertically erected
+in the closed model (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S8</ext-link>). Fipronil
+formed several of the expected hydrophobic interactions with RDL residues,
+specially in the desensitized and closed models. However, none of
+the docking poses showed the expected H-bonds with 6′Thr. On
+the contrary, the formation of these H-bonds could be observed in
+the MD trajectories.</p><p>The analysis of the H-bonds between fipronil
+and 6′Thr along
+the MDS is shown in <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>. In the open RDL model, the H-bonds were formed intermittently
+and none of these interactions remained stable in the final part of
+the trajectory (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>A). The desensitized model presented even more unstable H-bonds,
+being mostly absent along the whole simulation time. Lastly, the closed
+model showed the most persistent H-bonds, with two stable interactions
+in the first 50 ns and one that remains until the end of the trajectory.
+The occupancy plot (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>B) indicates that the more stable H-bond is formed with the
+oxygen atom of fipronil acting as the acceptor and the 6′Thr
+side chain as the donor. The other, less stable, H-bond is formed
+with the NH<sub>2</sub> group of fipronil as the donor and the 6′Thr
+side chain as the acceptor. <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>D shows an MD simulation snapshot depicting the two
+H-bonds formed between fipronil atoms and two 6′Thr residues
+from adjacent subunits.</p><fig id="fig7" position="float" orientation="portrait"><label>Figure 7</label><caption><p>Analysis of the H-bonds between fipronil and
+6′Thr in RDL
+homology models along the MD trajectories. (A) Number of H-bonds formed
+between fipronil atoms and the 6′Thr side chain in each of
+the three RDL homology models along the simulation time. (B) Occupancy
+percentage for each of the fipronil atoms that form H-bonds with 6′Thr
+−OH. The atoms of fipronil included in this plot are marked
+in red in the molecular structure depicted in (C). (D) Representative
+snapshot of RDL<sub>6UBS</sub> MD simulation showing in detail two H-bonds: one with
+fipronil O acting as the donor and the 6′Thr side chain as
+the acceptor and the other one with fipronil NH<sub>2</sub> as the
+donor and the 6′Thr side chain as the acceptor. The 6′Thr
+residues belong to two different adjacent subunits. H-bonds are depicted
+in detail with green thick lines.</p></caption><graphic id="gr7" position="float" orientation="portrait" ns1:href="ao1c05465_0008.jpg" /></fig><p>Persistent H-bonds between fipronil and 6′Thr are expected
+to contribute to the binding energy. Calculations of the interaction
+energies between RDL models and fipronil were carried out using <italic toggle="yes">gmx energy</italic> for the last 100 ns of the trajectories. The
+average interaction energy for fipronil in RDL<sub>O</sub> was −168.1
+± 2.3 kJ/mol, in RDL<sub>D</sub> was −158.7 ± 5.0
+kJ/mol, and in RDL<sub>C</sub> was −175.6 ± 1.2 kJ/mol.
+Therefore, MD simulations showed that the binding of fipronil resulted
+to be more energetically favorable in the closed model than that in
+the open and desensitized ones. The contributions of M2 residues to
+the interaction energies were also calculated, considering both the
+electrostatic (calculated by the Coulomb potential) and the van der
+Waals (calculated by the Lennard-Jones potential) forces (<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>). The plot clearly
+indicates the relevant contribution of the electrostatic forces in
+the interaction of fipronil with 6′Thr in the closed model.
+As expected from the analysis of the H-bonds, this energy is lower
+in the open model, while it is insignificant in the desensitized state.
+The interaction energies with −2′Pro and 2′Ala
+are similar among the three models and mostly represented by van der
+Waals forces. In the case of 9′Leu, the energies are considerably
+higher in the open and closed models than that in the desensitized
+one, given that the huge pore diameter at this residue in this conformational
+state may have impeded a stronger interaction with fipronil. In agreement
+with previous studies,<sup><xref ref-type="bibr" rid="ref18">18</xref></sup> some residues
+that do not face the channel pore, such as 5′Val, also showed
+relevant van der Waals interactions with fipronil.</p><fig id="fig8" position="float" orientation="portrait"><label>Figure 8</label><caption><p>Average interaction energies
+between fipronil and the M2 residues
+in the binding site. The contribution of electrostatic (calculated
+by the Coulomb potential) and van der Waals [calculated by the Lennard-Jones
+(LJ) potential] forces are shown for each of the RDL homology models.</p></caption><graphic id="gr8" position="float" orientation="portrait" ns1:href="ao1c05465_0009.jpg" /></fig></sec></sec><sec id="sec4"><title>Discussion and Conclusions</title><p>Homology
+modeling approaches have been intensively used for gaining
+knowledge about the pLGIC structures, in order to elucidate physiologically
+relevant aspects, such as their gating mechanism<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> and their interactions with ligands.<sup><xref ref-type="bibr" rid="ref53">53</xref></sup> Particularly, in the case of GABA<sub>A</sub> receptors,
+efforts have been made to obtain good-quality homology models,<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> both for vertebrate subunits and for the insect
+RDL homopentamer. The most common assumption in homology modeling
+is that the template with the highest Seq Id to the target should
+be selected because it would result in the best obtainable model.
+However, in a previous work, the evaluation of different templates
+has proved to be useful for achieving successful VS in the allosteric
+sites of the vertebrate GABA<sub>A</sub> receptor.<sup><xref ref-type="bibr" rid="ref54">54</xref></sup> Indeed, one of the most challenging aspects in the homology
+modeling of GABA<sub>A</sub> receptors is the highly dynamic behavior
+of this ion channel. The conformational state of the template on which
+the models are based becomes specially relevant in the case of the
+insecticide NCA-IA binding site in the RDL receptor, given that it
+is located inside the channel pore.</p><p>In this work, the retrospective
+VS performance of RDL homology
+models based on different pLGIC templates was assessed. We evaluated
+which were the determinant factors for the correct identification
+of active ligands, by correlating the obtained performance parameters
+with some relevant properties of our models. The most interesting
+finding was that the RDL homology models showed differences in VS
+performance according to their conformational states. With the three
+scoring functions used, closed and desensitized models tended to present
+better results than the open ones. Moreover, the three scoring functions
+agreed on the fact that the best performing model corresponded to
+a closed structure, based on the 6UBS template.</p><p>A note of caution is
+due here since even the best performing model
+presented rather modest enrichment metrics. About this, it is important
+to consider that AUC values of around 0.75 and BEDROC scores of around
+0.2–0.3 are still acceptable. These results do not interfere
+with the aim of this work, considering that the purpose was not to
+adjust a methodology in order to obtain the best achievable metrics
+for VS performance in RDL homology models but to analyze the relations
+between relevant features of the models and their retrospective VS
+performance, specially focusing on the template conformational state.</p><p>The correlations between the VS performance parameters and target–template
+Seq Id were not statistically significant, even when only the binding
+site sequences were considered. Although this observation is contrary
+to the rule of thumb for template selection in homology modeling,
+it is not entirely surprising, considering that previous studies with
+GPCRs arrived to similar conclusions, demonstrating that the target/template
+Seq Id is not always a good predictor of VS performance.<sup><xref ref-type="bibr" rid="ref36">36</xref>−<xref ref-type="bibr" rid="ref38">38</xref></sup> Also, this finding may be somewhat limited by the fact that almost
+all the templates used in this work presented a very similar global
+Seq Id to the target, of about 40–45%, and templates with higher
+identities were not available. Therefore, a thorough exploration with
+a wider spectrum of template Seq Ids with the RDL receptor was not
+possible to achieve.</p><p>On the other hand, significant linear correlations
+were found between
+some structural properties of the channel and VS performance parameters.
+First, negative correlations were observed between the SA area and
+volume of the binding site cavity and the screening performances of
+the RDL models, meaning that molecular docking was more effective
+at the active ligands scoring in models with a more constricted cavity.
+Besides, to analyze if this relation could be assigned to the spatial
+location of some specific residues, the correlations of the ROC AUC
+and BEDROC with the pore diameter were also evaluated. Significant
+negative correlations were found between these performance parameters
+and the pore diameter at −2′Pro and 2′Ala. Thus,
+AUC and BEDROC values were particularly higher in RDL models with
+more constricted pore diameters at the level of these residues. These
+results can explain the bad performance of the closed and desensitized
+models based on templates 3JAD, 5CFB, and 3JAF (see <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>) since these models
+present wide binding site cavities, with the highest pore diameters
+at the key residues among their corresponding groups of models (see <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S3</ext-link>).</p><p>The strongest correlations
+between VS performance and pore diameter
+were found at 2′Ala. This result points to the key role of
+this residue in the recognition of active ligands. This is in agreement
+with a large body of experimental evidence that has demonstrated the
+relevance of this residue for the hydrophobic interactions between
+RDL and NCA-IA ligands, given that a naturally occurring mutation
+at this amino acid leads to the development of resistance for the
+action of insecticides.<sup><xref ref-type="bibr" rid="ref55">55</xref>,<xref ref-type="bibr" rid="ref56">56</xref></sup></p><p>Several previous
+studies have used templates in the open conformational
+state to build RDL homology models for performing molecular docking
+and MD simulations with NCA-IA insecticides.<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref19">19</xref>,<xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref23">23</xref></sup> This choice
+may be based on the fact that under physiological conditions, the
+open state is the one that facilitates the channel blocking by these
+antagonists.<sup><xref ref-type="bibr" rid="ref57">57</xref>,<xref ref-type="bibr" rid="ref58">58</xref></sup> In our docking screens, however,
+a closed model (based on template 6UBS) was the one that obtained the highest
+AUC and BEDROC values, while all the open structures tended to perform
+worse. This result can be explained by considering that a more constricted
+binding cavity, such as the one that the 6UBS-based model presents, may be the most
+representative structure of the blocked channel, which is the final
+state produced by the binding of NCA-I insecticides. Therefore, molecular
+docking could be more effectively describing the interactions with
+the active ligands in this type of structures than that in the models
+with wider cavities. What is somewhat surprising is that in general
+terms, the desensitized models resulted in good VS performance. Although
+not physiologically meaningful, the good performance of this state
+can be explained by its structural features. The desensitized state
+is characterized by a marked constriction in −2′Pro,
+and it is also partly constricted at 2′Ala. Thus, it satisfies
+the determinant features for successful VS that were observed in the
+correlations with the pore diameter. Nonetheless, this analysis on
+the desensitized state can be enriched in the light of our MD simulations.</p><p>MD simulations were performed for three complexes between RDL and
+the insecticide fipronil, each one representing the closed, open,
+and desensitized states. Fipronil was the active ligand selected for
+the simulations because there is a large body of previous evidence
+about its interactions with the RDL receptor.<sup><xref ref-type="bibr" rid="ref19">19</xref>,<xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref59">59</xref></sup> None of the docking poses for fipronil,
+that were used as the initial structures for MD simulations, presented
+the expected H-bonds with 6′Thr.<sup><xref ref-type="bibr" rid="ref19">19</xref>,<xref ref-type="bibr" rid="ref60">60</xref></sup> This may be
+caused by the fact that H-bonds can be more difficult to identify
+than hydrophobic contacts in protein–ligand docking using AutoDock
+Vina.<sup><xref ref-type="bibr" rid="ref61">61</xref></sup> However, the MD trajectories showed
+that these H-bonds did form in the closed model, while they were unstable
+in the open model and did not appear in the desensitized state. This
+shows that although the desensitized models resulted in acceptable
+VS performance parameters, when the best performing model among this
+group was subjected to MD simulations, it was not able to reproduce
+the expected interactions with a representative ligand.</p><p>It is
+important to highlight that the H-bonds with 6′Thr
+influenced the interaction energies between each model and fipronil,
+resulting in a more favorable energy for the closed model. In a previous
+work, Zheng et al. performed molecular docking and MDS of fipronil
+in complex with an RDL homology model in the open conformational state.<sup><xref ref-type="bibr" rid="ref19">19</xref></sup> They found that a H-bond with 6′Thr was
+formed in the docking pose, but it disappeared during the subsequent
+simulation. The comparison of this previous result with our findings
+supports the conclusion that the results of computational studies
+on the interactions between NCA-IA insecticides and RDL homology models
+may vary according to the conformational state of the template on
+which the models are based. Moreover, a closed template may be the
+most suitable and representative conformational state, not only for
+performing VS but also for carrying out MDS to analyze the interactions
+with known ligands.</p><p>Although the present work is a case study
+about the insect RDL
+receptor and the results are particularly valid for the NCA-I insecticide
+binding site, our methodology and results have relevance for future
+computational studies in GABA<sub>A</sub> receptors in general and
+other pLGICs as well, given that these proteins share a common global
+architecture. Particularly, we expect our study to be useful for studying
+binding sites located in the TMD of pLGICs, which can be remarkably
+affected by the channel conformational state. Our results suggest
+some guidelines for the pLGIC homology modeling for VS. The Seq Id
+between the template and the target may not be a good predictor of
+VS performance. Therefore, different templates should be evaluated,
+and the structural variations between their conformational states
+should be examined. Moreover, considering the dynamic behavior of
+these ion channels, templates in the conformational state that better
+represent the final conformation produced by ligand binding should
+be prioritized for building the target structures.</p></sec><sec id="sec5"><title>Computational
+Methods</title><sec id="sec5.1"><title>Selection of Templates and Homology Modeling</title><p>The target
+sequence of the <italic toggle="yes">M. domestica</italic> RDL subunit
+was retrieved from UniProtKB (accession number: <ext-link ext-link-type="pmc:entrez-protein" ns1:href="Q75NA5">Q75NA5</ext-link>) (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S1</ext-link>). The sequence of the predicted cytoplasmic
+loop of the ICD of the RDL subunit was eliminated due to the lack
+of suitable templates for modeling it.<sup><xref ref-type="bibr" rid="ref19">19</xref></sup> Fifteen homopentameric pLGICs, whose structures are available in
+the Protein Data Bank, were selected as templates. This selection
+aimed to include templates in different conformational states (closed,
+open, and desensitized), regardless of their Seq Id with the target
+protein (see <xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>). The sequence alignments between the target and each of the templates
+were performed with the align2d() function of Modeller v9.24.<sup><xref ref-type="bibr" rid="ref62">62</xref></sup> For each template, an iterative alignment–modeling–evaluation
+approach was performed to avoid the placing of gaps inside α-helices
+or β-sheets.<sup><xref ref-type="bibr" rid="ref63">63</xref></sup> With the final alignments,
+400 models were generated in Modeller, with a slow refinement level.
+The quality of the models was evaluated following a consensus approach,<sup><xref ref-type="bibr" rid="ref64">64</xref></sup> combining the Modeller built-in objective (molpdf)
+and discrete optimized protein energy functions, the ProSA z-score<sup><xref ref-type="bibr" rid="ref65">65</xref></sup> and the QMEAN6 normalized score.<sup><xref ref-type="bibr" rid="ref66">66</xref></sup> The percentages of residues located in the disallowed
+regions of the Ramachandran plot, obtained from PROCHECK,<sup><xref ref-type="bibr" rid="ref67">67</xref></sup> were also considered. The best-quality model
+for each template was selected for further studies.</p></sec><sec id="sec5.2"><title>Active Ligand
+and Decoy Sets</title><p>A set of known active
+ligands (IC<sub>50</sub> &lt; 1 μM) for the NCA-IA site of the <italic toggle="yes">M. domestica</italic> RDL receptor was built, including 42
+compounds retrieved from ChEMBL<sup><xref ref-type="bibr" rid="ref68">68</xref></sup> and collected
+from the literature.<sup><xref ref-type="bibr" rid="ref69">69</xref>−<xref ref-type="bibr" rid="ref73">73</xref></sup> The selection of active ligands aimed to include compounds with
+a reported IC<sub>50</sub> value for the displacement of [<sup>3</sup>H]-EBOB, a specific radioligand probe for the RDL NCA-IA site.<sup><xref ref-type="bibr" rid="ref12">12</xref></sup> The list of active compounds is shown in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Table S2</ext-link>. 50 property-matched decoys were obtained
+for each of these ligands by using the DUD-E approach.<sup><xref ref-type="bibr" rid="ref74">74</xref></sup> To reduce the artificial enrichment, efforts
+were made to match as much as possible the physicochemical properties
+of these decoys with the determined physicochemical properties for
+the active ligand set.<sup><xref ref-type="bibr" rid="ref75">75</xref></sup> Therefore, eight
+molecular properties (number of heavy atoms, number of rings, net
+charge, log <italic toggle="yes">P</italic>, number of H-bond acceptors, number
+of H-bond donors, number of rotatable bonds, and polar surface area)
+were calculated using RDKit<sup><xref ref-type="bibr" rid="ref76">76</xref></sup> for the active
+ligand set and for the initial decoy set. The initial decoy set was
+filtered based on the properties that showed the most notable differences
+when compared with the active ligand set properties (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S9A</ext-link>). In this way, decoys with log <italic toggle="yes">P</italic> values above or below the limits of log <italic toggle="yes">P</italic> distribution
+for the active ligands were excluded. The same procedure was carried
+out for the number of heavy atoms. Also, decoys with the net charge
+different from zero were eliminated. In this way, a filtered set of
+decoys was obtained, with more similar physicochemical properties
+with respect to the active ligands (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Figure S9-B</ext-link>). This set of decoys, containing 1734 compounds (approximately 40
+decoys per active ligand), was used for molecular docking screens.</p></sec><sec id="sec5.3"><title>Preparation of Ligand and Receptor Structures</title><p>To treat
+active ligands and decoys in the same way, they were first depicted
+in SMILES format. The active ligands that were not in the ChEMBL database
+were sketched from the closest ChEMBL entry. Then, Gypsum-DL 1.1.7<sup><xref ref-type="bibr" rid="ref77">77</xref></sup> software was used to obtain the geometry-optimized
+3D representations of the compounds. This software also allowed us
+to obtain different tautomeric, chiral, cis/trans isomeric, and ring
+conformational forms for the decoys and the active ligands. This is
+an important consideration to take into account in the structure-based
+drug discovery programs, given that in experimental assays, chemical
+compounds are often not tested in pure forms but rather in mixes containing
+all possible isomers.<sup><xref ref-type="bibr" rid="ref78">78</xref></sup> In all the receptor
+homology models, the rotamers of Thr-6′ (see <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>) were refined using UCSF Chimera.<sup><xref ref-type="bibr" rid="ref79">79</xref></sup></p></sec><sec id="sec5.4"><title>Molecular Docking</title><p>Molecular docking
+calculations were
+performed using AutoDock Vina 1.1.2,<sup><xref ref-type="bibr" rid="ref80">80</xref></sup> 2Vinardo,<sup><xref ref-type="bibr" rid="ref81">81</xref></sup> and LeDock v1.0,<sup><xref ref-type="bibr" rid="ref82">82</xref></sup> using default parameters. Active ligands and decoys were considered
+flexible, whereas the receptors were held rigid. The search space
+for docking calculations in each of the homology models was set around
+the centroid of −2′, 2′, 6′, and 9′
+residues of the five M2 helices (see <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>), with size dimensions of 20 × 20 ×
+20 Å. It was checked that this box size contained the key residues
+of the binding site in all the RDL homology models. For molecular
+docking with AutoDock Vina, both receptor and ligand structures were
+prepared using AutoDock Tools,<sup><xref ref-type="bibr" rid="ref83">83</xref></sup> by assigning
+them partial Gasteiger charges and combining the nonpolar hydrogen
+atoms. In the case of 2Vinardo, the structures were prepared using
+Open Babel.<sup><xref ref-type="bibr" rid="ref84">84</xref></sup> For LeDock, the receptors
+were prepared using LePro, and the ligands were converted to the mol2
+format using Open Babel.</p></sec><sec id="sec5.5"><title>Retrospective VS Performance Metrics</title><p>The enrichment
+of active ligands over decoys was analyzed for each of the RDL homology
+models by calculating the ROC curve with the R package “enrichvs”.<sup><xref ref-type="bibr" rid="ref85">85</xref></sup> Then, the AUC was calculated. The AUC value
+is indicative of the global recovery of active ligands in the docking
+screen and takes values from 0 to 1. An ideal VS process, ranking
+all actives higher than decoys, will have an AUC value of 1, whereas
+if all decoys are ranked higher than actives, it will yield an AUC
+of 0. An AUC of 0.5 represents a VS process that randomly ranks actives
+and decoys. The BEDROC was also calculated using the “enrichvs”
+package. The BEDROC parameter emphasizes the early recognition of
+active ligands.<sup><xref ref-type="bibr" rid="ref86">86</xref></sup> Its calculation involves
+an α coefficient that determines the weight given to the top-ranked
+compounds. In this work, two α coefficients were used: 20 and
+100. With α = 20, 8% of the top-ranked molecules will account
+for 80% of the score, while with α = 100, the 80% of the BEDROC
+value will be determined by the top 1.6% of the ranking.<sup><xref ref-type="bibr" rid="ref86">86</xref></sup> The BEDROC also ranges from 0 to 1, but the
+value it takes in the case of random ranking depends on a variety
+of factors, such as the α coefficient, the number of active
+ligands, and the number of decoys.<sup><xref ref-type="bibr" rid="ref36">36</xref></sup> With
+the active and decoy sets used in this work, random ranking would
+yield a BEDROC score of 0.06 for α = 20 and a score of 0.03
+for α = 100. The standard error of AUC and BEDROC scores were
+calculated using 2000 bootstrap resamplings of the VS rankings through
+the R package “boot”. Plots and other statistical calculations
+were performed in Python 3.7.6.</p></sec><sec id="sec5.6"><title>Molecular Dynamics Simulations</title><p>Three different RDL
+homology models were selected for MDS, according to their retrospective
+VS performance, each one in a different conformational state. The
+obtained docked structure of each fipronil/RDL complex was used for
+MDS using the GROMACS 2018.8 package with the all atom SLIPIDS force
+field<sup><xref ref-type="bibr" rid="ref87">87</xref></sup> for the phospholipids and the AMBER99SB
+force field for the protein.<sup><xref ref-type="bibr" rid="ref88">88</xref></sup> The construction
+of fipronil units to be used in MDS was performed using the protocol
+described before.<sup><xref ref-type="bibr" rid="ref89">89</xref></sup> The optimized structure
+and restrained electrostatic potential charges were obtained as before
+using the Gaussian 03 package,<sup><xref ref-type="bibr" rid="ref90">90</xref></sup> units
+were obtained using the GAFF force field,<sup><xref ref-type="bibr" rid="ref91">91</xref></sup> and parameter files were translated to be used in GROMACS with ACPYPE.<sup><xref ref-type="bibr" rid="ref92">92</xref></sup></p><p>A POPC bilayer patch with 128 lipid molecules
+equilibrated at 293 K was obtained from SLIPIDS online resources (<uri ns1:href="http://www.fos.su.se/~sasha/SLipids/Downloads.html">http://www.fos.su.se/~sasha/SLipids/Downloads.html</uri>) and replicated four times to create a 512-lipid bilayer patch.
+Water molecules were added to increase the size in the <italic toggle="yes">z</italic> axis for the patch to be able to accommodate the RDL model. The
+final bilayer system consisted of 512 POPC molecules with approximately
+90,000 water molecules and a simulation box of 132 × 132 ×
+170 Å. This bilayer was equilibrated for 350 ns at 300 K in order
+to reach a surface tension value of zero.</p><p>Each of the three
+fipronil–RDL complexes was inserted into
+a pre-equilibrated POPC lipid bilayer using the InflateGRO script<sup><xref ref-type="bibr" rid="ref93">93</xref></sup> after 26 iterations of scaling down by 0.95
+and using a strong position-restraining force (100 kcal/mol/Å<sup>2</sup>) on the protein heavy atoms. To electrically neutralize the
+system, chloride ions were inserted randomly into the solvent, according
+to the charge of the model used. The total size was ∼470,000
+atoms for each system. All the systems were initially minimized for
+50,000 steps and then equilibrated for 100 ps in an <italic toggle="yes">NVT</italic> ensemble at 300 K, followed by 1 ns at <italic toggle="yes">NPT</italic>. In
+both cases, a restraint of 10 kcal/mol/Å<sup>2</sup> fixing the
+protein αC was applied. Surface tension reached zero in all
+systems after equilibration. Finally, these equilibrated structures
+were used for MD production runs of 150 ns, in which the restraints
+on the protein αC were removed. The temperature was kept at
+300 K using the Nose–Hoover thermostat,<sup><xref ref-type="bibr" rid="ref94">94</xref></sup> and the Parrinello–Rahman barostat<sup><xref ref-type="bibr" rid="ref95">95</xref></sup> was used to maintain the pressure at 1.01 bar. A simulation
+time step of 2 fs was set. All bonds were constrained using the LINCS
+algorithm. Cutoff distances were set to 1 nm for Lennard-Jones and
+electrostatic interactions. The particle-mesh Ewald method<sup><xref ref-type="bibr" rid="ref96">96</xref></sup> was used for long-range electrostatic interactions.</p></sec></sec></body><back><notes id="notes1" notes-type="si"><title>Supporting Information Available</title><p>The Supporting
+Information is
+available free of charge at <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/10.1021/acsomega.1c05465?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acsomega.1c05465</ext-link>.<list id="silist" list-type="simple"><list-item><p>Target sequence used for
+the homology modeling of the <italic toggle="yes">M. domestica</italic> RDL receptor; sequence alignments used
+for RDL homopentamer homology modeling; quality parameters of the
+RDL homology models; pore diameter profiles, obtained using HOLE software,
+for RDL homology models based on pLGIC templates in the open, closed,
+and desensitized conformational states; retrospective VS performance
+parameters obtained using 2Vinardo for RDL homology models; retrospective
+VS performance parameters obtained using LeDock for RDL homology models;
+correlation analysis between VS performance and target–template
+Seq Ids; pore diameter profiles for the three simulated RDL homology
+models along the trajectories; molecular docking poses obtained using
+AutoDock Vina for fipronil in the binding site of the RDL homology
+models; list of the active ligands used for molecular docking screens
+in the SMILES format; and plots of the physicochemical properties
+of the active ligand set compared to the initial DUD-E decoy set and
+the filtered decoy set (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">PDF</ext-link>)</p></list-item><list-item><p>PDB files of the 15 RDL homology models based on different
+pLGIC templates; PDB files of the initial systems, parameter files
+and topology file of the fipronil molecule for MDS; and list of the
+42 active ligands and the 1734 decoys used for molecular docking screens
+in the SMILES format (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_002.zip">ZIP</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media ns1:href="ao1c05465_si_001.pdf" position="float" orientation="portrait"><caption><p>ao1c05465_si_001.pdf</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile2" position="float" orientation="portrait"><media ns1:href="ao1c05465_si_002.zip" position="float" orientation="portrait"><caption><p>ao1c05465_si_002.zip</p></caption></media></supplementary-material></sec><notes notes-type="funding-statement" id="notes2"><p>This work was
+supported by grants from SECyT-UNC, FONCyT-MINCyT-Argentina (1392-2017),
+and CONICET-Argentina (11220130100075CO).</p></notes><notes notes-type="COI-statement" id="NOTES-d7e1412-autogenerated"><p>The authors
+declare no
+competing financial interest.</p></notes><notes notes-type="" id="notes3"><title>Notes</title><p>All the
+input and data files used for this manuscript
+are available as the <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.1c05465/suppl_file/ao1c05465_si_001.pdf">Supporting Information</ext-link>. With regard to the software, AutoDock Vina is freely available
+to download at <uri ns1:href="http://vina.scripps.edu/">http://vina.scripps.edu/</uri>, with the others as mentioned below: LeDock (<uri ns1:href="http://www.lephar.com/software.htm">http://www.lephar.com/software.htm</uri>), HOLE (<uri ns1:href="http://www.holeprogram.org/">http://www.holeprogram.org/</uri>), gypsum-DL (<uri ns1:href="https://durrantlab.pitt.edu/gypsum-dl/">https://durrantlab.pitt.edu/gypsum-dl/</uri>), Modeller (<uri ns1:href="https://salilab.org/modeller/">https://salilab.org/modeller/</uri>), and GROMACS (<uri ns1:href="http://www.gromacs.org/">http://www.gromacs.org/</uri>). Molecular visualizations were prepared using UCSF Chimera 1.1.13
+(<uri ns1:href="https://www.cgl.ucsf.edu/chimera/">https://www.cgl.ucsf.edu/chimera/</uri>). The version of the Vinardo scoring function used in this work
+is available upon request (<email>mvillarreal@unc.edu.ar</email>).
+The enrichvs R package for the calculation of ROC AUC and BEDROC parameters
+is available at <uri ns1:href="https://cran.r-project.org/src/contrib/Archive/enrichvs/">https://cran.r-project.org/src/contrib/Archive/enrichvs/</uri>.</p></notes><ack><title>Acknowledgments</title><p>I.F. is a doctoral fellow
+of CONICET. M.A.V., D.A.G.,
+and V.M. are Scientific Research Career members of CONICET. The authors
+are grateful to the NVIDIA GPU GRANT program. This work used computational
+resources from CCAD-Universidad Nacional de Córdoba (<uri ns1:href="http://ccad.unc.edu.ar/">http://ccad.unc.edu.ar/</uri>), in
+particular the Mendieta Cluster, which is part of SNCAD—MINCyT,
+Argentina.</p></ack><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Corringer</surname><given-names>P.-J.</given-names></name>; <name name-style="western"><surname>Poitevin</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Prevost</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>Sauguet</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Delarue</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Changeux</surname><given-names>J.-P.</given-names></name>
+<article-title>Structure and Pharmacology
+of Pentameric Receptor Channels:
+From Bacteria to Brain</article-title>. <source>Structure</source>
+<year>2012</year>, <volume>20</volume>, <fpage>941</fpage>–<lpage>956</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2012.05.003</pub-id>.<pub-id pub-id-type="pmid">22681900</pub-id></mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Sauguet</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Shahsavar</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Delarue</surname><given-names>M.</given-names></name>
+<article-title>Crystallographic studies
+of pharmacological
+sites in pentameric ligand-gated ion channels</article-title>. <source>Biochim. Biophys. Acta, Gen. Subj.</source>
+<year>2015</year>, <volume>1850</volume>, <fpage>511</fpage>–<lpage>523</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbagen.2014.05.007</pub-id>.<pub-id pub-id-type="pmid">24836522</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Dacosta</surname><given-names>C. J. B.</given-names></name>; <name name-style="western"><surname>Baenziger</surname><given-names>J. E.</given-names></name>
+<article-title>Gating of Pentameric Ligand-Gated
+Ion Channels: Structural
+Insights and Ambiguities</article-title>. <source>Structure</source>
+<year>2013</year>, <volume>21</volume>, <fpage>1271</fpage>–<lpage>1283</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2013.06.019</pub-id>.<pub-id pub-id-type="pmid">23931140</pub-id></mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Crnjar</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Comitani</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Melis</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Molteni</surname><given-names>C.</given-names></name>
+<article-title>Mutagenesis computer
+experiments in pentameric ligand-gated ion channels: the role of simulation
+tools with different resolution</article-title>. <source>Interface Focus</source>
+<year>2019</year>, <volume>9</volume>, <fpage>20180067</fpage><pub-id pub-id-type="doi">10.1098/rsfs.2018.0067</pub-id>.<pub-id pub-id-type="pmid">31065340</pub-id><pub-id pub-id-type="pmcid">PMC6501341</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Nistri</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Constanti</surname><given-names>A.</given-names></name>
+<article-title>Pharmacological characterization of different types
+of GABA and glutamate receptors in vertebrates and invertebrates</article-title>. <source>Prog. Neurobiol.</source>
+<year>1979</year>, <volume>13</volume>, <fpage>117</fpage>–<lpage>235</lpage>. <pub-id pub-id-type="doi">10.1016/0301-0082(79)90016-9</pub-id>.<pub-id pub-id-type="pmid">227014</pub-id></mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Macdonald</surname><given-names>R. L.</given-names></name>; <name name-style="western"><surname>Olsen</surname><given-names>R. W.</given-names></name>
+<article-title>GABA<sub>A</sub> Receptor Channels</article-title>. <source>Annu. Rev. Neurosci.</source>
+<year>1994</year>, <volume>17</volume>, <fpage>569</fpage>–<lpage>602</lpage>. <pub-id pub-id-type="doi">10.1146/annurev.ne.17.030194.003033</pub-id>.<pub-id pub-id-type="pmid">7516126</pub-id></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Olsen</surname><given-names>R. W.</given-names></name>; <name name-style="western"><surname>Sieghart</surname><given-names>W.</given-names></name>
+<article-title>International Union
+of Pharmacology. LXX. Subtypes
+of γ-aminobutyric acid<sub>A</sub> receptors: classification
+on the basis of subunit composition, pharmacology, and function. Update</article-title>. <source>Pharmacol. Rev.</source>
+<year>2008</year>, <volume>60</volume>, <fpage>243</fpage>–<lpage>260</lpage>. <pub-id pub-id-type="doi">10.1124/pr.108.00505</pub-id>.<pub-id pub-id-type="pmid">18790874</pub-id><pub-id pub-id-type="pmcid">PMC2847512</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>McGonigle</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Lummis</surname><given-names>S. C. R.</given-names></name>
+<article-title>RDL receptors</article-title>. <source>Biochem. Soc.
+Trans.</source>
+<year>2009</year>, <volume>37</volume>, <fpage>1404</fpage>–<lpage>1406</lpage>. <pub-id pub-id-type="doi">10.1042/bst0371404</pub-id>.<pub-id pub-id-type="pmid">19909285</pub-id></mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Buckingham</surname><given-names>S. D.</given-names></name>; <name name-style="western"><surname>Biggin</surname><given-names>P. C.</given-names></name>; <name name-style="western"><surname>Sattelle</surname><given-names>B. M.</given-names></name>; <name name-style="western"><surname>Brown</surname><given-names>L. A.</given-names></name>; <name name-style="western"><surname>Sattelle</surname><given-names>D. B.</given-names></name>
+<article-title>Insect
+GABA Receptors: Splicing, Editing, and Targeting by Antiparasitics
+and Insecticides</article-title>. <source>Mol. Pharmacol.</source>
+<year>2005</year>, <volume>68</volume>, <fpage>942</fpage>–<lpage>951</lpage>. <pub-id pub-id-type="doi">10.1124/mol.105.015313</pub-id>.<pub-id pub-id-type="pmid">16027231</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Ozoe</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Ozoe</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Kita</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Rahman</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Hisano</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Takashima</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Nakata</surname><given-names>Y.</given-names></name>
+<article-title>Multiple Sites of Insecticidal
+Action in Ionotropic GABA Receptors. In Discovery and Synthesis of
+Crop Protection Products</article-title>. <source>ACS Symp. Ser.</source>
+<year>2015</year>, <volume>1204</volume>, <fpage>431</fpage>–<lpage>446</lpage>. <pub-id pub-id-type="doi">10.1021/bk-2015-1204.ch030</pub-id>.</mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Chen</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Durkin</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Casida</surname><given-names>J. E.</given-names></name>
+<article-title>Structural
+model for γ-aminobutyric
+acid receptor noncompetitive antagonist binding: Widely diverse structures
+fit the same site</article-title>. <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>2006</year>, <volume>103</volume>, <fpage>5185</fpage>–<lpage>5190</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.0600370103</pub-id>.<pub-id pub-id-type="pmid">16537435</pub-id><pub-id pub-id-type="pmcid">PMC1458815</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Casida</surname><given-names>J. E.</given-names></name>; <name name-style="western"><surname>Durkin</surname><given-names>K. A.</given-names></name>
+<article-title>Novel GABA receptor pesticide targets</article-title>. <source>Pestic. Biochem. Physiol.</source>
+<year>2015</year>, <volume>121</volume>, <fpage>22</fpage>–<lpage>30</lpage>. <pub-id pub-id-type="doi">10.1016/j.pestbp.2014.11.006</pub-id>.<pub-id pub-id-type="pmid">26047108</pub-id></mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Amundarain</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Viso</surname><given-names>J. F.</given-names></name>; <name name-style="western"><surname>Zamarreño</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Giorgetti</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Costabel</surname><given-names>M.</given-names></name>
+<article-title>Orthosteric and benzodiazepine cavities
+of the α<sub>1</sub>β<sub>2</sub>γ<sub>2</sub> GABA<sub>A</sub> receptor:
+insights from experimentally validated in silico methods</article-title>. <source>J. Biomol. Struct. Dyn.</source>
+<year>2019</year>, <volume>37</volume>, <fpage>1597</fpage>–<lpage>1615</lpage>. <pub-id pub-id-type="doi">10.1080/07391102.2018.1462733</pub-id>.<pub-id pub-id-type="pmid">29633901</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Amundarain</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Ribeiro</surname><given-names>R. P.</given-names></name>; <name name-style="western"><surname>Costabel</surname><given-names>M. D.</given-names></name>; <name name-style="western"><surname>Giorgetti</surname><given-names>A.</given-names></name>
+<article-title>GABA<sub>A</sub> receptor family: overview on structural characterization</article-title>. <source>Future Med. Chem.</source>
+<year>2019</year>, <volume>11</volume>, <fpage>229</fpage>–<lpage>245</lpage>. <pub-id pub-id-type="doi">10.4155/fmc-2018-0336</pub-id>.<pub-id pub-id-type="pmid">30801199</pub-id></mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Comitani</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Cohen</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Ashby</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Botten</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Lummis</surname><given-names>S. C. R.</given-names></name>; <name name-style="western"><surname>Molteni</surname><given-names>C.</given-names></name>
+<article-title>Insights into the binding
+of GABA to the insect RDL
+receptor from atomistic simulations: a comparison of models</article-title>. <source>J. Comput.-Aided Mol. Des.</source>
+<year>2014</year>, <volume>28</volume>, <fpage>35</fpage>–<lpage>48</lpage>. <pub-id pub-id-type="doi">10.1007/s10822-013-9704-0</pub-id>.<pub-id pub-id-type="pmid">24442887</pub-id><pub-id pub-id-type="pmcid">PMC3927061</pub-id></mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Charon</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Taly</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Rodrigo</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Perret</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Goeldner</surname><given-names>M.</given-names></name>
+<article-title>Binding Modes
+of Noncompetitive GABA-Channel Blockers Revisited Using Engineered
+Affinity-Labeling Reactions Combined with New Docking Studies</article-title>. <source>J. Agric. Food Chem.</source>
+<year>2011</year>, <volume>59</volume>, <fpage>2803</fpage>–<lpage>2807</lpage>. <pub-id pub-id-type="doi">10.1021/jf102468n</pub-id>.<pub-id pub-id-type="pmid">20839772</pub-id></mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Nakao</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Banba</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Nomura</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Hirase</surname><given-names>K.</given-names></name>
+<article-title>Meta-diamide insecticides
+acting on distinct sites of RDL GABA receptor from those for conventional
+noncompetitive antagonists</article-title>. <source>Insect Biochem.
+Mol. Biol.</source>
+<year>2013</year>, <volume>43</volume>, <fpage>366</fpage>–<lpage>375</lpage>. <pub-id pub-id-type="doi">10.1016/j.ibmb.2013.02.002</pub-id>.<pub-id pub-id-type="pmid">23416568</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Ashby</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>McGonigle</surname><given-names>I. V.</given-names></name>; <name name-style="western"><surname>Price</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Cohen</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Comitani</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Dougherty</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Molteni</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Lummis</surname><given-names>S. C. R.</given-names></name>
+<article-title>GABA Binding
+to an Insect GABA Receptor: A Molecular Dynamics and Mutagenesis Study</article-title>. <source>Biophys. J.</source>
+<year>2012</year>, <volume>103</volume>, <fpage>2071</fpage>–<lpage>2081</lpage>. <pub-id pub-id-type="doi">10.1016/j.bpj.2012.10.016</pub-id>.<pub-id pub-id-type="pmid">23200041</pub-id><pub-id pub-id-type="pmcid">PMC3512037</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Zheng</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Shao</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Z.</given-names></name>
+<article-title>Binding Difference
+of Fipronil with
+GABA<sub>A</sub>Rs in Fruitfly and Zebrafish: Insights from Homology
+Modeling, Docking, and Molecular Dynamics Simulation Studies</article-title>. <source>J. Agric. Food Chem.</source>
+<year>2014</year>, <volume>62</volume>, <fpage>10646</fpage>–<lpage>10653</lpage>. <pub-id pub-id-type="doi">10.1021/jf503851z</pub-id>.<pub-id pub-id-type="pmid">25302733</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Lees</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Musgaard</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Suwanmanee</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Buckingham</surname><given-names>S. D.</given-names></name>; <name name-style="western"><surname>Biggin</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Sattelle</surname><given-names>D.</given-names></name>
+<article-title>Actions of Agonists,
+Fipronil and
+Ivermectin on the Predominant In Vivo Splice and Edit Variant (RDLbd,
+I/V) of the Drosophila GABA Receptor Expressed in Xenopus Laevis Oocytes</article-title>. <source>PLoS One</source>
+<year>2014</year>, <volume>9</volume>, <elocation-id>e97468</elocation-id><pub-id pub-id-type="doi">10.1371/journal.pone.0097468</pub-id>.<pub-id pub-id-type="pmid">24823815</pub-id><pub-id pub-id-type="pmcid">PMC4019635</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Comitani</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Limongelli</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Molteni</surname><given-names>C.</given-names></name>
+<article-title>The Free Energy Landscape of GABA
+Binding to a Pentameric Ligand-Gated Ion Channel and Its Disruption
+by Mutations</article-title>. <source>J. Chem. Theory Comput.</source>
+<year>2016</year>, <volume>12</volume>, <fpage>3398</fpage>–<lpage>3406</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jctc.6b00303</pub-id>.<pub-id pub-id-type="pmid">27228114</pub-id></mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Zhang</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>He</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Shi</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Liao</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Ren</surname><given-names>T.</given-names></name>
+<article-title>Interactions
+of Fipronil within Fish and Insects: Experimental and Molecular Modeling
+Studies</article-title>. <source>J. Agric. Food Chem.</source>
+<year>2018</year>, <volume>66</volume>, <fpage>5756</fpage>–<lpage>5761</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jafc.8b00573</pub-id>.<pub-id pub-id-type="pmid">29627978</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Li</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Zheng</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Kuang</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Shao</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>J.</given-names></name>
+<article-title>Insights into the synergistic
+mechanism of target resistance: A case Study of N. Lugens RDL-GABA
+receptors and fipronil</article-title>. <source>Biophys. Chem.</source>
+<year>2020</year>, <volume>265</volume>, <fpage>106426</fpage><pub-id pub-id-type="doi">10.1016/j.bpc.2020.106426</pub-id>.<pub-id pub-id-type="pmid">32683200</pub-id></mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Liu</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Ozoe</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Furuta</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Ozoe</surname><given-names>Y.</given-names></name>
+<article-title>4,5-Substituted 3-Isoxazolols
+with Insecticidal Activity Act as Competitive Antagonists of Housefly
+GABA Receptors</article-title>. <source>J. Agric. Food Chem.</source>
+<year>2015</year>, <volume>63</volume>, <fpage>6304</fpage>–<lpage>6312</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jafc.5b01843</pub-id>.<pub-id pub-id-type="pmid">26120732</pub-id></mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Tian</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Hua</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Gao</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>M.</given-names></name>
+<article-title>Systemic stereoselectivity study of flufiprole: Stereoselective
+Bioactivity,
+acute toxicity and environmental fate</article-title>. <source>J. Hazard.
+Mater.</source>
+<year>2016</year>, <volume>320</volume>, <fpage>487</fpage>–<lpage>494</lpage>. <pub-id pub-id-type="doi">10.1016/j.jhazmat.2016.08.045</pub-id>.<pub-id pub-id-type="pmid">27585281</pub-id></mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>Liu</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Shi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Furuta</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Ozoe</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Ju</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Ozoe</surname><given-names>Y.</given-names></name>
+<article-title>4-Aryl-5-carbamoyl-3-isoxazolols
+as competitive antagonists of insect GABA receptors: Synthesis, biological
+activity, and molecular docking studies</article-title>. <source>Bioorg.
+Med. Chem.</source>
+<year>2019</year>, <volume>27</volume>, <fpage>416</fpage>–<lpage>424</lpage>. <pub-id pub-id-type="doi">10.1016/j.bmc.2018.12.018</pub-id>.<pub-id pub-id-type="pmid">30579800</pub-id></mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="journal" id="cit27"><name name-style="western"><surname>Sheng</surname><given-names>C.-W.</given-names></name>; <name name-style="western"><surname>Casida</surname><given-names>J. E.</given-names></name>; <name name-style="western"><surname>Durkin</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Han</surname><given-names>Z.-J.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>C.-Q.</given-names></name>
+<article-title>Fiprole insecticide
+resistance of Laodelphax Striatellus:
+electrophysiological and molecular docking characterization of A2′N
+RDL GABA receptors</article-title>. <source>Pest Manage. Sci.</source>
+<year>2018</year>, <volume>74</volume>, <fpage>2645</fpage>–<lpage>2651</lpage>. <pub-id pub-id-type="doi">10.1002/ps.5059</pub-id>.<pub-id pub-id-type="pmid">29718557</pub-id></mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Zhang</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Bai</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Zheng</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Lu</surname><given-names>X.</given-names></name>
+<article-title>Design, synthesis,
+insecticidal activity and molecular docking of doramectin derivatives</article-title>. <source>Bioorg. Med. Chem.</source>
+<year>2019</year>, <volume>27</volume>, <fpage>2387</fpage>–<lpage>2396</lpage>. <pub-id pub-id-type="doi">10.1016/j.bmc.2018.12.040</pub-id>.<pub-id pub-id-type="pmid">30626556</pub-id></mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>Nakao</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Banba</surname><given-names>S.</given-names></name>
+<article-title>Important amino acids for function of the insect Rdl GABA receptor</article-title>. <source>Pest Manage. Sci.</source>
+<year>2021</year>, <volume>77</volume>, <fpage>3753</fpage>–<lpage>3762</lpage>. <pub-id pub-id-type="doi">10.1002/ps.6121</pub-id>.<pub-id pub-id-type="pmid">33002317</pub-id></mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Gao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Pei</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Luo</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Ju</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>G.</given-names></name>
+<article-title>Exploring
+the Interaction Mechanism
+of Desmethyl-Broflanilide in Insect GABA Receptors and Screening Potential
+Antagonists by in Silico Simulations</article-title>. <source>J. Agric.
+Food Chem.</source>
+<year>2020</year>, <volume>68</volume>, <fpage>14768</fpage>–<lpage>14780</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jafc.0c05728</pub-id>.<pub-id pub-id-type="pmid">33274636</pub-id></mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Althoff</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Hibbs</surname><given-names>R. E.</given-names></name>; <name name-style="western"><surname>Banerjee</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Gouaux</surname><given-names>E.</given-names></name>
+<article-title>X-Ray structures of
+GluCl in apo states reveal a gating mechanism of Cys-loop receptors</article-title>. <source>Nature</source>
+<year>2014</year>, <volume>512</volume>, <fpage>333</fpage>–<lpage>337</lpage>. <pub-id pub-id-type="doi">10.1038/nature13669</pub-id>.<pub-id pub-id-type="pmid">25143115</pub-id><pub-id pub-id-type="pmcid">PMC4255919</pub-id></mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Gielen</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Thomas</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Smart</surname><given-names>T. G.</given-names></name>
+<article-title>The desensitization
+gate of inhibitory
+Cys-loop receptors</article-title>. <source>Nat. Commun.</source>
+<year>2015</year>, <volume>6</volume>, <fpage>6829</fpage><pub-id pub-id-type="doi">10.1038/ncomms7829</pub-id>.<pub-id pub-id-type="pmid">25891813</pub-id><pub-id pub-id-type="pmcid">PMC4410641</pub-id></mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Hibbs</surname><given-names>R. E.</given-names></name>; <name name-style="western"><surname>Gouaux</surname><given-names>E.</given-names></name>
+<article-title>Principles of activation and permeation in an anion-selective
+Cys-loop receptor</article-title>. <source>Nature</source>
+<year>2011</year>, <volume>474</volume>, <fpage>54</fpage>–<lpage>60</lpage>. <pub-id pub-id-type="doi">10.1038/nature10139</pub-id>.<pub-id pub-id-type="pmid">21572436</pub-id><pub-id pub-id-type="pmcid">PMC3160419</pub-id></mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Miller</surname><given-names>P. S.</given-names></name>; <name name-style="western"><surname>Aricescu</surname><given-names>A. R.</given-names></name>
+<article-title>Crystal structure of a human GABA<sub>A</sub> Receptor</article-title>. <source>Nature</source>
+<year>2014</year>, <volume>512</volume>, <fpage>270</fpage>–<lpage>275</lpage>. <pub-id pub-id-type="doi">10.1038/nature13293</pub-id>.<pub-id pub-id-type="pmid">24909990</pub-id><pub-id pub-id-type="pmcid">PMC4167603</pub-id></mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Puthenkalam</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Hieckel</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Simeone</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Suwattanasophon</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Feldbauer</surname><given-names>R. V.</given-names></name>; <name name-style="western"><surname>Ecker</surname><given-names>G. F.</given-names></name>; <name name-style="western"><surname>Ernst</surname><given-names>M.</given-names></name>
+<article-title>Structural
+Studies
+of GABA<sub>A</sub> Receptor Binding Sites: Which Experimental Structure
+Tells us What?</article-title>. <source>Front. Mol. Neurosci.</source>
+<year>2016</year>, <volume>9</volume>, <fpage>44</fpage><pub-id pub-id-type="doi">10.3389/fnmol.2016.00044</pub-id>.<pub-id pub-id-type="pmid">27378845</pub-id><pub-id pub-id-type="pmcid">PMC4910578</pub-id></mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Costanzi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Cohen</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Danfora</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Dolatmoradi</surname><given-names>M.</given-names></name>
+<article-title>Influence
+of the Structural Accuracy of Homology Models on Their Applicability
+to Docking-Based Virtual Screening: The β2 Adrenergic Receptor
+as a Case Study</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2019</year>, <volume>59</volume>, <fpage>3177</fpage>–<lpage>3190</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.9b00380</pub-id>.<pub-id pub-id-type="pmid">31257873</pub-id><pub-id pub-id-type="pmcid">PMC6800073</pub-id></mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>Jaiteh</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rodríguez-Espigares</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Selent</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Carlsson</surname><given-names>J.</given-names></name>
+<article-title>Performance
+of virtual screening against GPCR homology models: Impact of template
+selection and treatment of binding site plasticity</article-title>. <source>PLoS Comput. Biol.</source>
+<year>2020</year>, <volume>16</volume>, <elocation-id>e1007680</elocation-id><pub-id pub-id-type="doi">10.1371/journal.pcbi.1007680</pub-id>.<pub-id pub-id-type="pmid">32168319</pub-id><pub-id pub-id-type="pmcid">PMC7135368</pub-id></mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>Rataj</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Witek</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Mordalski</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kosciolek</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Bojarski</surname><given-names>A. J.</given-names></name>
+<article-title>Impact of Template Choice on Homology Model Efficiency
+in Virtual Screening</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2014</year>, <volume>54</volume>, <fpage>1661</fpage>–<lpage>1668</lpage>. <pub-id pub-id-type="doi">10.1021/ci500001f</pub-id>.<pub-id pub-id-type="pmid">24813470</pub-id></mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Guterres</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Im</surname><given-names>W.</given-names></name>
+<article-title>Improving Protein-Ligand Docking Results with High-Throughput Molecular
+Dynamics Simulations</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2020</year>, <volume>60</volume>, <fpage>2189</fpage>–<lpage>2198</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.0c00057</pub-id>.<pub-id pub-id-type="pmid">32227880</pub-id><pub-id pub-id-type="pmcid">PMC7534544</pub-id></mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="journal" id="cit40"><name name-style="western"><surname>Huang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Michelsen</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Schneider</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Shaffer</surname><given-names>P. L.</given-names></name>
+<article-title>Crystal structure of human glycine
+receptor-α3
+bound to antagonist strychnine</article-title>. <source>Nature</source>
+<year>2015</year>, <volume>526</volume>, <fpage>277</fpage>–<lpage>280</lpage>. <pub-id pub-id-type="doi">10.1038/nature14972</pub-id>.<pub-id pub-id-type="pmid">26416729</pub-id></mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="journal" id="cit41"><name name-style="western"><surname>Huang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Shaffer</surname><given-names>P. L.</given-names></name>; <name name-style="western"><surname>Ayube</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bregman</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Lehto</surname><given-names>S. G.</given-names></name>; <name name-style="western"><surname>Luther</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Matson</surname><given-names>D. J.</given-names></name>; <name name-style="western"><surname>McDonough</surname><given-names>S. I.</given-names></name>; <name name-style="western"><surname>Michelsen</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Plant</surname><given-names>M. H.</given-names></name>; <name name-style="western"><surname>Schneider</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Simard</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Teffera</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Yi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>DiMauro</surname><given-names>E. F.</given-names></name>; <name name-style="western"><surname>Gingras</surname><given-names>J.</given-names></name>
+<article-title>Crystal structures of human glycine
+receptor α3 bound to a novel class of analgesic potentiators</article-title>. <source>Nat. Struct. Mol. Biol.</source>
+<year>2017</year>, <volume>24</volume>, <fpage>108</fpage>–<lpage>113</lpage>. <pub-id pub-id-type="doi">10.1038/nsmb.3329</pub-id>.<pub-id pub-id-type="pmid">27991902</pub-id></mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="journal" id="cit42"><name name-style="western"><surname>Huang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Shaffer</surname><given-names>P. L.</given-names></name>
+<article-title>Crystal
+Structures of Human GlyRα3
+Bound to Ivermectin</article-title>. <source>Structure</source>
+<year>2017</year>, <volume>25</volume>, <fpage>945</fpage>–<lpage>950</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2017.04.007</pub-id>.<pub-id pub-id-type="pmid">28479061</pub-id></mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Wells</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Arjunan</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Cohen</surname><given-names>A. E.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Structural basis of
+neurosteroid anesthetic action
+on GABA<sub>A</sub> receptors</article-title>. <source>Nat. Commun.</source>
+<year>2018</year>, <volume>9</volume>, <fpage>3972</fpage><pub-id pub-id-type="doi">10.1038/s41467-018-06361-4</pub-id>.<pub-id pub-id-type="pmid">30266951</pub-id><pub-id pub-id-type="pmcid">PMC6162318</pub-id></mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Hu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Ataka</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Menny</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Fourati</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Sauguet</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Corringer</surname><given-names>P.-J.</given-names></name>; <name name-style="western"><surname>Koehl</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Heberle</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Delarue</surname><given-names>M.</given-names></name>
+<article-title>Electrostatics,
+proton sensor, and networks governing the gating transition in GLIC,
+a proton-gated pentameric ion channel</article-title>. <source>Proc.
+Natl. Acad. Sci. U.S.A.</source>
+<year>2018</year>, <volume>115</volume>, <fpage>E12172</fpage>–<lpage>E12181</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1813378116</pub-id>.<pub-id pub-id-type="pmid">30541892</pub-id><pub-id pub-id-type="pmcid">PMC6310827</pub-id></mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Kumar</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Basak</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Rao</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Gicheru</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Mayer</surname><given-names>M. L.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>; <name name-style="western"><surname>Chakrapani</surname><given-names>S.</given-names></name>
+<article-title>Mechanisms of activation and desensitization
+of full-length glycine receptor in lipid nanodiscs</article-title>. <source>Nat. Commun.</source>
+<year>2020</year>, <volume>11</volume>, <fpage>3752</fpage><pub-id pub-id-type="doi">10.1038/s41467-020-17364-5</pub-id>.<pub-id pub-id-type="pmid">32719334</pub-id><pub-id pub-id-type="pmcid">PMC7385131</pub-id></mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Bocquet</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Nury</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Baaden</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Le Poupon</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Changeux</surname><given-names>J.-P.</given-names></name>; <name name-style="western"><surname>Delarue</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Corringer</surname><given-names>P.-J.</given-names></name>
+<article-title>X-ray structure
+of a pentameric ligand-gated ion channel in an apparently open conformation</article-title>. <source>Nature</source>
+<year>2009</year>, <volume>457</volume>, <fpage>111</fpage>–<lpage>114</lpage>. <pub-id pub-id-type="doi">10.1038/nature07462</pub-id>.<pub-id pub-id-type="pmid">18987633</pub-id></mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Du</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Lü</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Gouaux</surname><given-names>E.</given-names></name>
+<article-title>Glycine receptor
+mechanism elucidated by electron cryo-microscopy</article-title>. <source>Nature</source>
+<year>2015</year>, <volume>526</volume>, <fpage>224</fpage>–<lpage>229</lpage>. <pub-id pub-id-type="doi">10.1038/nature14853</pub-id>.<pub-id pub-id-type="pmid">26344198</pub-id><pub-id pub-id-type="pmcid">PMC4659708</pub-id></mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Benkert</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Biasini</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Schwede</surname><given-names>T.</given-names></name>
+<article-title>Toward the
+estimation of the absolute
+quality of individual protein structure models</article-title>. <source>Bioinformatics</source>
+<year>2011</year>, <volume>27</volume>, <fpage>343</fpage>–<lpage>350</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btq662</pub-id>.<pub-id pub-id-type="pmid">21134891</pub-id><pub-id pub-id-type="pmcid">PMC3031035</pub-id></mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="journal" id="cit49"><name name-style="western"><surname>Smart</surname><given-names>O. S.</given-names></name>; <name name-style="western"><surname>Neduvelil</surname><given-names>J. G.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Wallace</surname><given-names>B. A.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>
+<article-title>HOLE:
+A program for the analysis of the pore dimensions of ion channel structural
+models</article-title>. <source>J. Mol. Graphics</source>
+<year>1996</year>, <volume>14</volume>, <fpage>354</fpage>–<lpage>360</lpage>. <pub-id pub-id-type="doi">10.1016/s0263-7855(97)00009-x</pub-id>.<pub-id pub-id-type="pmid">9195488</pub-id></mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="journal" id="cit50"><name name-style="western"><surname>Wang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tian</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Hou</surname><given-names>T.</given-names></name>
+<article-title>Comprehensive evaluation
+of ten docking
+programs on a diverse set of protein-ligand complexes: the prediction
+accuracy of sampling power and scoring power</article-title>. <source>Phys. Chem. Chem. Phys.</source>
+<year>2016</year>, <volume>18</volume>, <fpage>12964</fpage>–<lpage>12975</lpage>. <pub-id pub-id-type="doi">10.1039/c6cp01555g</pub-id>.<pub-id pub-id-type="pmid">27108770</pub-id></mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="journal" id="cit51"><name name-style="western"><surname>Tian</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Lei</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Liang</surname><given-names>J.</given-names></name>
+<article-title>CASTp 3.0:
+computed atlas of surface topography of proteins</article-title>. <source>Nucleic Acids Res.</source>
+<year>2018</year>, <volume>46</volume>, <fpage>W363</fpage>–<lpage>W367</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gky473</pub-id>.<pub-id pub-id-type="pmid">29860391</pub-id><pub-id pub-id-type="pmcid">PMC6031066</pub-id></mixed-citation></ref><ref id="ref52"><mixed-citation publication-type="journal" id="cit52"><name name-style="western"><surname>Vijayan</surname><given-names>R. S. K.</given-names></name>; <name name-style="western"><surname>Trivedi</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Roy</surname><given-names>S. N.</given-names></name>; <name name-style="western"><surname>Bera</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Manoharan</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Payghan</surname><given-names>P. V.</given-names></name>; <name name-style="western"><surname>Bhattacharyya</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Ghoshal</surname><given-names>N.</given-names></name>
+<article-title>Modeling the Closed
+and Open State Conformations of the GABA<sub>A</sub> Ion Channel -
+Plausible Structural Insights for Channel Gating</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2012</year>, <volume>52</volume>, <fpage>2958</fpage>–<lpage>2969</lpage>. <pub-id pub-id-type="doi">10.1021/ci300189a</pub-id>.<pub-id pub-id-type="pmid">23116339</pub-id></mixed-citation></ref><ref id="ref53"><mixed-citation publication-type="journal" id="cit53"><name name-style="western"><surname>Payghan</surname><given-names>P.
+V.</given-names></name>; <name name-style="western"><surname>Bera</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Bhattacharyya</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Ghoshal</surname><given-names>N.</given-names></name>
+<article-title>Computational Studies
+for Structure-Based Drug Designing Against Transmembrane Receptors:
+PLGICs and Class A GPCRs</article-title>. <source>Front. Phys.</source>
+<year>2018</year>, <volume>6</volume>, <fpage>52</fpage><pub-id pub-id-type="doi">10.3389/fphy.2018.00052</pub-id>.</mixed-citation></ref><ref id="ref54"><mixed-citation publication-type="journal" id="cit54"><name name-style="western"><surname>Richter</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>De Graaf</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Sieghart</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Varagic</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Mörzinger</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>De Esch</surname><given-names>I. J. P.</given-names></name>; <name name-style="western"><surname>Ecker</surname><given-names>G. F.</given-names></name>; <name name-style="western"><surname>Ernst</surname><given-names>M.</given-names></name>
+<article-title>Diazepam-bound GABA<sub>A</sub> receptor models identify new benzodiazepine binding-site
+ligands</article-title>. <source>Nat. Chem. Biol.</source>
+<year>2012</year>, <volume>8</volume>, <fpage>455</fpage>–<lpage>464</lpage>. <pub-id pub-id-type="doi">10.1038/nchembio.917</pub-id>.<pub-id pub-id-type="pmid">22446838</pub-id><pub-id pub-id-type="pmcid">PMC3368153</pub-id></mixed-citation></ref><ref id="ref55"><mixed-citation publication-type="journal" id="cit55"><name name-style="western"><surname>Cole</surname><given-names>L. M.</given-names></name>; <name name-style="western"><surname>Roush</surname><given-names>R. T.</given-names></name>; <name name-style="western"><surname>Casida</surname><given-names>J. E.</given-names></name>
+<article-title>Drosophila GABA-gated chloride channel:
+Modified [<sup>3</sup>H]EBOB binding site associated with Ala →
+Ser or Gly mutants of Rdl subunit</article-title>. <source>Life Sci.</source>
+<year>1995</year>, <volume>56</volume>, <fpage>757</fpage>–<lpage>765</lpage>. <pub-id pub-id-type="doi">10.1016/0024-3205(95)00006-r</pub-id>.<pub-id pub-id-type="pmid">7885191</pub-id></mixed-citation></ref><ref id="ref56"><mixed-citation publication-type="journal" id="cit56"><name name-style="western"><surname>Nakao</surname><given-names>T.</given-names></name>
+<article-title>Mechanisms
+of resistance to insecticides targeting RDL GABA receptors in planthoppers</article-title>. <source>Neurotoxicology</source>
+<year>2017</year>, <volume>60</volume>, <fpage>293</fpage>–<lpage>298</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuro.2016.03.009</pub-id>.<pub-id pub-id-type="pmid">27000517</pub-id></mixed-citation></ref><ref id="ref57"><mixed-citation publication-type="journal" id="cit57"><name name-style="western"><surname>García</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Vendrell</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Galofré</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Suñol</surname><given-names>C.</given-names></name>
+<article-title>GABA released
+from cultured cortical neurons influences the modulation of t-[<sup>35</sup>S]butylbicyclophosphorothionate binding at the GABA<sub>A</sub> receptor: Effects of thymol</article-title>. <source>Eur. J. Pharmacol.</source>
+<year>2008</year>, <volume>600</volume>, <fpage>26</fpage>–<lpage>31</lpage>. <pub-id pub-id-type="doi">10.1016/j.ejphar.2008.10.013</pub-id>.<pub-id pub-id-type="pmid">18938153</pub-id></mixed-citation></ref><ref id="ref58"><mixed-citation publication-type="book" id="cit58"><person-group person-group-type="allauthors"><name name-style="western"><surname>Ozoe</surname><given-names>Y.</given-names></name></person-group><source>γ-Aminobutyrate-
+and Glutamate-gated Chloride Channels as Targets of Insecticides</source>, <edition>1</edition>st ed.; <publisher-name>Elsevier Ltd.</publisher-name>, <year>2013</year>; Vol. <volume>44</volume>.</mixed-citation></ref><ref id="ref59"><mixed-citation publication-type="journal" id="cit59"><name name-style="western"><surname>Remnant</surname><given-names>E. J.</given-names></name>; <name name-style="western"><surname>Morton</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Daborn</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Lumb</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>Y. T.</given-names></name>; <name name-style="western"><surname>Ng</surname><given-names>H. L.</given-names></name>; <name name-style="western"><surname>Parker</surname><given-names>M. W.</given-names></name>; <name name-style="western"><surname>Batterham</surname><given-names>P.</given-names></name>
+<article-title>The role of
+Rdl in resistance to phenylpyrazoles in Drosophila melanogaster</article-title>. <source>Insect Biochem. Mol. Biol.</source>
+<year>2014</year>, <volume>54</volume>, <fpage>11</fpage>–<lpage>21</lpage>. <pub-id pub-id-type="doi">10.1016/j.ibmb.2014.08.008</pub-id>.<pub-id pub-id-type="pmid">25193377</pub-id></mixed-citation></ref><ref id="ref60"><mixed-citation publication-type="journal" id="cit60"><name name-style="western"><surname>Erkkila</surname><given-names>B. E.</given-names></name>; <name name-style="western"><surname>Sedelnikova</surname><given-names>A. V.</given-names></name>; <name name-style="western"><surname>Weiss</surname><given-names>D. S.</given-names></name>
+<article-title>Stoichiometric Pore
+Mutations of
+the GABA<sub>A</sub>R Reveal a Pattern of Hydrogen Bonding with Picrotoxin</article-title>. <source>Biophys. J.</source>
+<year>2008</year>, <volume>94</volume>, <fpage>4299</fpage>–<lpage>4306</lpage>. <pub-id pub-id-type="doi">10.1529/biophysj.107.118455</pub-id>.<pub-id pub-id-type="pmid">18310243</pub-id><pub-id pub-id-type="pmcid">PMC2480680</pub-id></mixed-citation></ref><ref id="ref61"><mixed-citation publication-type="journal" id="cit61"><name name-style="western"><surname>Nguyen</surname><given-names>N. T.</given-names></name>; <name name-style="western"><surname>Nguyen</surname><given-names>T. H.</given-names></name>; <name name-style="western"><surname>Pham</surname><given-names>T. N. H.</given-names></name>; <name name-style="western"><surname>Huy</surname><given-names>N. T.</given-names></name>; <name name-style="western"><surname>Bay</surname><given-names>M. V.</given-names></name>; <name name-style="western"><surname>Pham</surname><given-names>M. Q.</given-names></name>; <name name-style="western"><surname>Nam</surname><given-names>P. C.</given-names></name>; <name name-style="western"><surname>Vu</surname><given-names>V. V.</given-names></name>; <name name-style="western"><surname>Ngo</surname><given-names>S. T.</given-names></name>
+<article-title>Autodock
+Vina Adopts More Accurate Binding Poses but Autodock4 Forms Better
+Binding Affinity</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2020</year>, <volume>60</volume>, <fpage>204</fpage>–<lpage>211</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.9b00778</pub-id>.<pub-id pub-id-type="pmid">31887035</pub-id></mixed-citation></ref><ref id="ref62"><mixed-citation publication-type="journal" id="cit62"><name name-style="western"><surname>Webb</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Sali</surname><given-names>A.</given-names></name>
+<article-title>Comparative Protein Structure Modeling
+Using MODELLER</article-title>. <source>Curr. Protoc. Bioinf.</source>
+<year>2016</year>, <volume>54</volume>, <fpage>5.6.1</fpage>–<lpage>5.6.37</lpage>. <pub-id pub-id-type="doi">10.1002/cpbi.3</pub-id>.<pub-id pub-id-type="pmcid">PMC5031415</pub-id><pub-id pub-id-type="pmid">27322406</pub-id></mixed-citation></ref><ref id="ref63"><mixed-citation publication-type="journal" id="cit63"><name name-style="western"><surname>Sánchez</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Šali</surname><given-names>A.</given-names></name>
+<article-title>Evaluation of comparative protein structure modeling
+by MODELLER-3</article-title>. <source>Proteins: Struct., Funct., Bioinf.</source>
+<year>1997</year>, <volume>29</volume>, <fpage>50</fpage>–<lpage>58</lpage>. <pub-id pub-id-type="doi">10.1002/(sici)1097-0134(1997)1+&lt;50::aid-prot8&gt;3.0.co;2-s</pub-id>.<pub-id pub-id-type="pmid">9485495</pub-id></mixed-citation></ref><ref id="ref64"><mixed-citation publication-type="journal" id="cit64"><name name-style="western"><surname>Sander</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Frølund</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Bruun</surname><given-names>A. T.</given-names></name>; <name name-style="western"><surname>Ivanov</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Mccammon</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Balle</surname><given-names>T.</given-names></name>
+<article-title>New insights
+into the GABA<sub>A</sub> receptor structure and orthosteric
+ligand binding: Receptor modeling guided by experimental data</article-title>. <source>Proteins: Struct., Funct., Bioinf.</source>
+<year>2011</year>, <volume>79</volume>, <fpage>1458</fpage>–<lpage>1477</lpage>. <pub-id pub-id-type="doi">10.1002/prot.22975</pub-id>.<pub-id pub-id-type="pmcid">PMC3076690</pub-id><pub-id pub-id-type="pmid">21365676</pub-id></mixed-citation></ref><ref id="ref65"><mixed-citation publication-type="journal" id="cit65"><name name-style="western"><surname>Sippl</surname><given-names>M. J.</given-names></name>
+<article-title>Recognition
+of errors in three dimensional structures of proteins</article-title>. <source>Proteins: Struct., Funct., Bioinf.</source>
+<year>1993</year>, <volume>17</volume>, <fpage>355</fpage>–<lpage>362</lpage>. <pub-id pub-id-type="doi">10.1002/prot.340170404</pub-id>.<pub-id pub-id-type="pmid">8108378</pub-id></mixed-citation></ref><ref id="ref66"><mixed-citation publication-type="journal" id="cit66"><name name-style="western"><surname>Studer</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Biasini</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Schwede</surname><given-names>T.</given-names></name>
+<article-title>Assessing the local structural quality
+of transmembrane protein models using statistical potentials (QMEANBrane)</article-title>. <source>Bioinformatics</source>
+<year>2014</year>, <volume>30</volume>, <fpage>i505</fpage>–<lpage>i511</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btu457</pub-id>.<pub-id pub-id-type="pmid">25161240</pub-id><pub-id pub-id-type="pmcid">PMC4147910</pub-id></mixed-citation></ref><ref id="ref67"><mixed-citation publication-type="journal" id="cit67"><name name-style="western"><surname>Laskowski</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>MacArthur</surname><given-names>M. W.</given-names></name>; <name name-style="western"><surname>Moss</surname><given-names>D. S.</given-names></name>; <name name-style="western"><surname>Thornton</surname><given-names>J. M.</given-names></name>
+<article-title>PROCHECK: a program
+to check the stereochemical quality of protein structures</article-title>. <source>J. Appl. Crystallogr.</source>
+<year>1993</year>, <volume>26</volume>, <fpage>283</fpage>–<lpage>291</lpage>. <pub-id pub-id-type="doi">10.1107/s0021889892009944</pub-id>.</mixed-citation></ref><ref id="ref68"><mixed-citation publication-type="journal" id="cit68"><name name-style="western"><surname>Gaulton</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Hersey</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Nowotka</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Bento</surname><given-names>A. P.</given-names></name>; <name name-style="western"><surname>Chambers</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Mendez</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Mutowo</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Atkinson</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Bellis</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>Cibrián-Uhalte</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Davies</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Dedman</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Karlsson</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Magariños</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Overington</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Papadatos</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Smit</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Leach</surname><given-names>A. R.</given-names></name>
+<article-title>The ChEMBL
+database
+in 2017</article-title>. <source>Nucleic Acids Res.</source>
+<year>2017</year>, <volume>45</volume>, <fpage>D945</fpage>–<lpage>D954</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkw1074</pub-id>.<pub-id pub-id-type="pmid">27899562</pub-id><pub-id pub-id-type="pmcid">PMC5210557</pub-id></mixed-citation></ref><ref id="ref69"><mixed-citation publication-type="journal" id="cit69"><name name-style="western"><surname>Deng</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Palmer</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Casida</surname><given-names>J. E.</given-names></name>
+<article-title>House fly brain γ-aminobutyric
+acid-gated chloride channel: target for multiple classes of insecticides</article-title>. <source>Pestic. Biochem. Physiol.</source>
+<year>1991</year>, <volume>41</volume>, <fpage>60</fpage>–<lpage>65</lpage>. <pub-id pub-id-type="doi">10.1016/0048-3575(91)90060-y</pub-id>.</mixed-citation></ref><ref id="ref70"><mixed-citation publication-type="journal" id="cit70"><name name-style="western"><surname>Calder</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Wyatt</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Frenkel</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Casida</surname><given-names>J. E.</given-names></name>
+<article-title>CoMFA validation
+of the superposition of six classes of compounds which block GABA
+receptors non-competitively</article-title>. <source>J. Comput.-Aided
+Mol. Des.</source>
+<year>1993</year>, <volume>7</volume>, <fpage>45</fpage>–<lpage>60</lpage>. <pub-id pub-id-type="doi">10.1007/bf00141574</pub-id>.<pub-id pub-id-type="pmid">8386230</pub-id></mixed-citation></ref><ref id="ref71"><mixed-citation publication-type="journal" id="cit71"><name name-style="western"><surname>Ozoe</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Kuriyama</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Tachibana</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Harimaya</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Takahashi</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Yaguchi</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Suzuki</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Imamura</surname><given-names>K.-i.</given-names></name>; <name name-style="western"><surname>Oyama</surname><given-names>K.</given-names></name>
+<article-title>Isocoumarin
+Derivative as a Novel GABA Receptor Ligand from Neosartorya quadricincta</article-title>. <source>J. Pestic. Sci.</source>
+<year>2004</year>, <volume>29</volume>, <fpage>328</fpage>–<lpage>331</lpage>. <pub-id pub-id-type="doi">10.1584/jpestics.29.328</pub-id>.</mixed-citation></ref><ref id="ref72"><mixed-citation publication-type="journal" id="cit72"><name name-style="western"><surname>Meegalla</surname><given-names>S. K.</given-names></name>; <name name-style="western"><surname>Doller</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Sha</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Soll</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Wisnewski</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Silver</surname><given-names>G. M.</given-names></name>; <name name-style="western"><surname>Dhanoa</surname><given-names>D.</given-names></name>
+<article-title>Synthesis
+and insecticidal activity of fluorinated 2-(2,6-dichloro-4-trifluoromethylphenyl)-2,4,5,6-tetrahydrocyclopentapyrazoles</article-title>. <source>Bioorg. Med. Chem. Lett.</source>
+<year>2006</year>, <volume>16</volume>, <fpage>1702</fpage>–<lpage>1706</lpage>. <pub-id pub-id-type="doi">10.1016/j.bmcl.2005.12.012</pub-id>.<pub-id pub-id-type="pmid">16386419</pub-id></mixed-citation></ref><ref id="ref73"><mixed-citation publication-type="journal" id="cit73"><name name-style="western"><surname>Casida</surname><given-names>J. E.</given-names></name>; <name name-style="western"><surname>Tomizawa</surname><given-names>M.</given-names></name>
+<article-title>Insecticide interactions with γ-aminobutyric
+acid and nicotinic receptors: predictive aspects of structural models</article-title>. <source>J. Pestic. Sci.</source>
+<year>2008</year>, <volume>33</volume>, <fpage>4</fpage>–<lpage>8</lpage>. <pub-id pub-id-type="doi">10.1584/jpestics.r07-07</pub-id>.</mixed-citation></ref><ref id="ref74"><mixed-citation publication-type="journal" id="cit74"><name name-style="western"><surname>Mysinger</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Carchia</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Irwin</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Shoichet</surname><given-names>B. K.</given-names></name>
+<article-title>Directory of Useful
+Decoys, Enhanced (DUD-E): Better Ligands and Decoys for Better Benchmarking</article-title>. <source>J. Med. Chem.</source>
+<year>2012</year>, <volume>55</volume>, <fpage>6582</fpage>–<lpage>6594</lpage>. <pub-id pub-id-type="doi">10.1021/jm300687e</pub-id>.<pub-id pub-id-type="pmid">22716043</pub-id><pub-id pub-id-type="pmcid">PMC3405771</pub-id></mixed-citation></ref><ref id="ref75"><mixed-citation publication-type="journal" id="cit75"><name name-style="western"><surname>Réau</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Langenfeld</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Zagury</surname><given-names>J. F.</given-names></name>; <name name-style="western"><surname>Lagarde</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Montes</surname><given-names>M.</given-names></name>
+<article-title>Decoys Selection
+in Benchmarking Datasets: Overview and Perspectives</article-title>. <source>Front. Pharmacol.</source>
+<year>2018</year>, <volume>9</volume>, <fpage>11</fpage><pub-id pub-id-type="doi">10.3389/fphar.2018.00011</pub-id>.<pub-id pub-id-type="pmid">29416509</pub-id><pub-id pub-id-type="pmcid">PMC5787549</pub-id></mixed-citation></ref><ref id="ref76"><mixed-citation publication-type="computer-program" id="cit76"><person-group person-group-type="allauthors"><name name-style="western"><surname>Landrum</surname><given-names>G.</given-names></name></person-group><source>RDKit Documentation</source>, <year>2019</year>. Release. 09.1. 2019.</mixed-citation></ref><ref id="ref77"><mixed-citation publication-type="journal" id="cit77"><name name-style="western"><surname>Ropp</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Spiegel</surname><given-names>J. O.</given-names></name>; <name name-style="western"><surname>Walker</surname><given-names>J. L.</given-names></name>; <name name-style="western"><surname>Green</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Morales</surname><given-names>G. A.</given-names></name>; <name name-style="western"><surname>Milliken</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Ringe</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Durrant</surname><given-names>J. D.</given-names></name>
+<article-title>Gypsum-DL: an open-source
+program for preparing small-molecule libraries for structure-based
+virtual screening</article-title>. <source>J. Cheminf.</source>
+<year>2019</year>, <volume>11</volume>, <fpage>34</fpage><pub-id pub-id-type="doi">10.1186/s13321-019-0358-3</pub-id>.<pub-id pub-id-type="pmcid">PMC6534830</pub-id><pub-id pub-id-type="pmid">31127411</pub-id></mixed-citation></ref><ref id="ref78"><mixed-citation publication-type="journal" id="cit78"><name name-style="western"><surname>Coudrat</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Christopoulos</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Sexton</surname><given-names>P. M.</given-names></name>; <name name-style="western"><surname>Wootten</surname><given-names>D.</given-names></name>
+<article-title>Structural
+features
+embedded in G protein-coupled receptor co-crystal structures are key
+to their success in virtual screening</article-title>. <source>PLoS
+One</source>
+<year>2017</year>, <volume>12</volume>, <elocation-id>e0174719</elocation-id><pub-id pub-id-type="doi">10.1371/journal.pone.0174719</pub-id>.<pub-id pub-id-type="pmid">28380046</pub-id><pub-id pub-id-type="pmcid">PMC5381884</pub-id></mixed-citation></ref><ref id="ref79"><mixed-citation publication-type="journal" id="cit79"><name name-style="western"><surname>Pettersen</surname><given-names>E. F.</given-names></name>; <name name-style="western"><surname>Goddard</surname><given-names>T. D.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>C. C.</given-names></name>; <name name-style="western"><surname>Couch</surname><given-names>G. S.</given-names></name>; <name name-style="western"><surname>Greenblatt</surname><given-names>D. M.</given-names></name>; <name name-style="western"><surname>Meng</surname><given-names>E. C.</given-names></name>; <name name-style="western"><surname>Ferrin</surname><given-names>T. E.</given-names></name>
+<article-title>UCSF Chimera
+- A visualization system
+for exploratory research and analysis</article-title>. <source>J. Comput.
+Chem.</source>
+<year>2004</year>, <volume>25</volume>, <fpage>1605</fpage>–<lpage>1612</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.20084</pub-id>.<pub-id pub-id-type="pmid">15264254</pub-id></mixed-citation></ref><ref id="ref80"><mixed-citation publication-type="journal" id="cit80"><name name-style="western"><surname>Trott</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Olson</surname><given-names>A. J.</given-names></name>
+<article-title>AutoDock Vina: Improving
+the speed and accuracy of
+docking with a new scoring function, efficient optimization, and multithreading</article-title>. <source>J. Comput. Chem.</source>
+<year>2010</year>, <volume>31</volume>, <fpage>455</fpage>–<lpage>461</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.21334</pub-id>.<pub-id pub-id-type="pmid">19499576</pub-id><pub-id pub-id-type="pmcid">PMC3041641</pub-id></mixed-citation></ref><ref id="ref81"><mixed-citation publication-type="journal" id="cit81"><name name-style="western"><surname>Quiroga</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Villarreal</surname><given-names>M. A.</given-names></name>
+<article-title>Vinardo:
+A Scoring Function Based on Autodock Vina
+Improves Scoring, Docking, and Virtual Screening</article-title>. <source>PLoS One</source>
+<year>2016</year>, <volume>11</volume>, <elocation-id>e0155183</elocation-id><pub-id pub-id-type="doi">10.1371/journal.pone.0155183</pub-id>.<pub-id pub-id-type="pmid">27171006</pub-id><pub-id pub-id-type="pmcid">PMC4865195</pub-id></mixed-citation></ref><ref id="ref82"><mixed-citation publication-type="journal" id="cit82"><name name-style="western"><surname>Liu</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Z.</given-names></name>
+<article-title>Using LeDock as a docking
+tool for computational drug design</article-title>. <source>IOP Conf.
+Ser. Earth Environ. Sci.</source>
+<year>2019</year>, <volume>218</volume>, <fpage>012143</fpage><pub-id pub-id-type="doi">10.1088/1755-1315/218/1/012143</pub-id>.</mixed-citation></ref><ref id="ref83"><mixed-citation publication-type="journal" id="cit83"><name name-style="western"><surname>Morris</surname><given-names>G. M.</given-names></name>; <name name-style="western"><surname>Huey</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Lindstrom</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Sanner</surname><given-names>M. F.</given-names></name>; <name name-style="western"><surname>Belew</surname><given-names>R. K.</given-names></name>; <name name-style="western"><surname>Goodsell</surname><given-names>D. S.</given-names></name>; <name name-style="western"><surname>Olson</surname><given-names>A. J.</given-names></name>
+<article-title>AutoDock4
+and AutoDockTools4: Automated
+docking with selective receptor flexibility</article-title>. <source>J. Comput. Chem.</source>
+<year>2009</year>, <volume>30</volume>, <fpage>2785</fpage>–<lpage>2791</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.21256</pub-id>.<pub-id pub-id-type="pmid">19399780</pub-id><pub-id pub-id-type="pmcid">PMC2760638</pub-id></mixed-citation></ref><ref id="ref84"><mixed-citation publication-type="journal" id="cit84"><name name-style="western"><surname>O’Boyle</surname><given-names>N. M.</given-names></name>; <name name-style="western"><surname>Banck</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>James</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Morley</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Vandermeersch</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Hutchison</surname><given-names>G. R.</given-names></name>
+<article-title>Open Babel:
+An open chemical toolbox</article-title>. <source>J. Cheminf.</source>
+<year>2011</year>, <volume>3</volume>, <fpage>33</fpage><pub-id pub-id-type="doi">10.1186/1758-2946-3-33</pub-id>.<pub-id pub-id-type="pmcid">PMC3198950</pub-id><pub-id pub-id-type="pmid">21982300</pub-id></mixed-citation></ref><ref id="ref85"><mixed-citation publication-type="journal" id="cit85"><name name-style="western"><surname>Yabuuchi</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Niijima</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Takematsu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Ida</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Hirokawa</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Hara</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Ogawa</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Minowa</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tsujimoto</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Okuno</surname><given-names>Y.</given-names></name>
+<article-title>Analysis of multiple compound-protein interactions reveals novel
+bioactive molecules</article-title>. <source>Mol. Syst. Biol.</source>
+<year>2011</year>, <volume>7</volume>, <fpage>472</fpage><pub-id pub-id-type="doi">10.1038/msb.2011.5</pub-id>.<pub-id pub-id-type="pmid">21364574</pub-id><pub-id pub-id-type="pmcid">PMC3094066</pub-id></mixed-citation></ref><ref id="ref86"><mixed-citation publication-type="journal" id="cit86"><name name-style="western"><surname>Truchon</surname><given-names>J.-F.</given-names></name>; <name name-style="western"><surname>Bayly</surname><given-names>C. I.</given-names></name>
+<article-title>Evaluating Virtual Screening Methods: Good and Bad
+Metrics for the “Early Recognition” Problem</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2007</year>, <volume>47</volume>, <fpage>488</fpage>–<lpage>508</lpage>. <pub-id pub-id-type="doi">10.1021/ci600426e</pub-id>.<pub-id pub-id-type="pmid">17288412</pub-id></mixed-citation></ref><ref id="ref87"><mixed-citation publication-type="journal" id="cit87"><name name-style="western"><surname>Jämbeck</surname><given-names>J. P.
+M.</given-names></name>; <name name-style="western"><surname>Lyubartsev</surname><given-names>A. P.</given-names></name>
+<article-title>Derivation
+and Systematic Validation
+of a Refined All-Atom Force Field for Phosphatidylcholine Lipids</article-title>. <source>J. Phys. Chem. B</source>
+<year>2012</year>, <volume>116</volume>, <fpage>3164</fpage>–<lpage>3179</lpage>. <pub-id pub-id-type="doi">10.1021/jp212503e</pub-id>.<pub-id pub-id-type="pmid">22352995</pub-id><pub-id pub-id-type="pmcid">PMC3320744</pub-id></mixed-citation></ref><ref id="ref88"><mixed-citation publication-type="journal" id="cit88"><name name-style="western"><surname>Hornak</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Abel</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Okur</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Strockbine</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Roitberg</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Simmerling</surname><given-names>C.</given-names></name>
+<article-title>Comparison
+of multiple Amber force
+fields and development of improved protein backbone parameters</article-title>. <source>Proteins: Struct., Funct., Bioinf.</source>
+<year>2006</year>, <volume>65</volume>, <fpage>712</fpage>–<lpage>725</lpage>. <pub-id pub-id-type="doi">10.1002/prot.21123</pub-id>.<pub-id pub-id-type="pmcid">PMC4805110</pub-id><pub-id pub-id-type="pmid">16981200</pub-id></mixed-citation></ref><ref id="ref89"><mixed-citation publication-type="journal" id="cit89"><name name-style="western"><surname>Felsztyna</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Sánchez-Borzone</surname><given-names>M. E.</given-names></name>; <name name-style="western"><surname>Miguel</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>García</surname><given-names>D. A.</given-names></name>
+<article-title>The insecticide
+fipronil affects the physical properties of model membranes: A combined
+experimental and molecular dynamics simulations study in Langmuir
+monolayers</article-title>. <source>Biochim. Biophys. Acta, Biomembr.</source>
+<year>2020</year>, <volume>1862</volume>, <fpage>183378</fpage><pub-id pub-id-type="doi">10.1016/j.bbamem.2020.183378</pub-id>.<pub-id pub-id-type="pmid">32464131</pub-id></mixed-citation></ref><ref id="ref90"><mixed-citation publication-type="computer-program" id="cit90"><person-group person-group-type="allauthors"><name name-style="western"><surname>Frisch</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Trucks</surname><given-names>G. W.</given-names></name>; <name name-style="western"><surname>Schlegel</surname><given-names>H. B.</given-names></name>; <name name-style="western"><surname>Scuseria</surname><given-names>G. E.</given-names></name>; <name name-style="western"><surname>Robb</surname><given-names>M. A.</given-names></name>; <name name-style="western"><surname>Cheeseman</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Scalmani</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Barone</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Petersson</surname><given-names>G. A.</given-names></name>; <name name-style="western"><surname>Nakatsuji</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Caricato</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Hratchian</surname><given-names>H. P.</given-names></name>; <name name-style="western"><surname>Izmaylov</surname><given-names>A. F.</given-names></name>; <name name-style="western"><surname>Bloino</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zheng</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Sonnenberg</surname><given-names>J. L.</given-names></name>; <name name-style="western"><surname>Hada</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ehara</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Toyota</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Fukuda</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Hasegawa</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Ishida</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Nakajima</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Honda</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Kitao</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Nakai</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Vreven</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Throssell</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Montgomery</surname><given-names>J. A.</given-names><suffix>Jr.</suffix></name>; <name name-style="western"><surname>Peralta</surname><given-names>J. E.</given-names></name>; <name name-style="western"><surname>Ogliaro</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Bearpark</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Heyd</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Brothers</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Kudin</surname><given-names>K. N.</given-names></name>; <name name-style="western"><surname>Staroverov</surname><given-names>V. N.</given-names></name>; <name name-style="western"><surname>Kobayashi</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Normand</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Raghavachari</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Rendell</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Burant</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Iyengar</surname><given-names>S. S.</given-names></name>; <name name-style="western"><surname>Tomasi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Cossi</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rega</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Millam</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Klene</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Knox</surname><given-names>J. E.</given-names></name>; <name name-style="western"><surname>Cross</surname><given-names>J. B.</given-names></name>; <name name-style="western"><surname>Baken</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Adamo</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Jaramillo</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Gomperts</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Stratmann</surname><given-names>R. E.</given-names></name>; <name name-style="western"><surname>Yazyev</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Austin</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Cammi</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Pomelli</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Ochterski</surname><given-names>J. W.</given-names></name>; <name name-style="western"><surname>Martin</surname><given-names>R. L.</given-names></name>; <name name-style="western"><surname>Morokuma</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Zakrzewski</surname><given-names>V. G.</given-names></name>; <name name-style="western"><surname>Voth</surname><given-names>G. A.</given-names></name>; <name name-style="western"><surname>Salvador</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Dannenberg</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Dapprich</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Daniels</surname><given-names>A. D.</given-names></name>; <name name-style="western"><surname>Farkas</surname><given-names>Ö.</given-names></name>; <name name-style="western"><surname>Foresman</surname><given-names>J. B.</given-names></name>; <name name-style="western"><surname>Ortiz</surname><given-names>J. V.</given-names></name>; <name name-style="western"><surname>Cioslowski</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Fox</surname><given-names>D. J.</given-names></name></person-group><source>Gaussian 03</source>, Revision C.02; <publisher-name>Gaussian, Inc.</publisher-name>: <publisher-loc>Wallingford CT</publisher-loc>, <year>2004</year>.</mixed-citation></ref><ref id="ref91"><mixed-citation publication-type="journal" id="cit91"><name name-style="western"><surname>Wang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wolf</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Caldwell</surname><given-names>J. W.</given-names></name>; <name name-style="western"><surname>Kollman</surname><given-names>P. A.</given-names></name>; <name name-style="western"><surname>Case</surname><given-names>D. A.</given-names></name>
+<article-title>Development
+and testing of a general amber force field</article-title>. <source>J. Comput. Chem.</source>
+<year>2004</year>, <volume>25</volume>, <fpage>1157</fpage>–<lpage>1174</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.20035</pub-id>.<pub-id pub-id-type="pmid">15116359</pub-id></mixed-citation></ref><ref id="ref92"><mixed-citation publication-type="journal" id="cit92"><name name-style="western"><surname>Sousa
+Da Silva</surname><given-names>A. W.</given-names></name>; <name name-style="western"><surname>Vranken</surname><given-names>W. F.</given-names></name>
+<article-title>ACPYPE - AnteChamber PYthon Parser
+InterfacE</article-title>. <source>BMC Res. Notes</source>
+<year>2012</year>, <volume>5</volume>, <fpage>367</fpage><pub-id pub-id-type="doi">10.1186/1756-0500-5-367</pub-id>.<pub-id pub-id-type="pmid">22824207</pub-id><pub-id pub-id-type="pmcid">PMC3461484</pub-id></mixed-citation></ref><ref id="ref93"><mixed-citation publication-type="journal" id="cit93"><name name-style="western"><surname>Kandt</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Ash</surname><given-names>W. L.</given-names></name>; <name name-style="western"><surname>Peter
+Tieleman</surname><given-names>D.</given-names></name>
+<article-title>Setting up and running molecular
+dynamics simulations of membrane proteins</article-title>. <source>Methods</source>
+<year>2007</year>, <volume>41</volume>, <fpage>475</fpage>–<lpage>488</lpage>. <pub-id pub-id-type="doi">10.1016/j.ymeth.2006.08.006</pub-id>.<pub-id pub-id-type="pmid">17367719</pub-id></mixed-citation></ref><ref id="ref94"><mixed-citation publication-type="journal" id="cit94"><name name-style="western"><surname>Evans</surname><given-names>D. J.</given-names></name>; <name name-style="western"><surname>Holian</surname><given-names>B. L.</given-names></name>
+<article-title>The Nose-Hoover
+thermostat</article-title>. <source>J.
+Chem. Phys.</source>
+<year>1985</year>, <volume>83</volume>, <fpage>4069</fpage>–<lpage>4074</lpage>. <pub-id pub-id-type="doi">10.1063/1.449071</pub-id>.</mixed-citation></ref><ref id="ref95"><mixed-citation publication-type="journal" id="cit95"><name name-style="western"><surname>Parrinello</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rahman</surname><given-names>A.</given-names></name>
+<article-title>Polymorphic transitions
+in single crystals: A new molecular
+dynamics method</article-title>. <source>J. Appl. Phys.</source>
+<year>1981</year>, <volume>52</volume>, <fpage>7182</fpage>–<lpage>7190</lpage>. <pub-id pub-id-type="doi">10.1063/1.328693</pub-id>.</mixed-citation></ref><ref id="ref96"><mixed-citation publication-type="journal" id="cit96"><name name-style="western"><surname>Essmann</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Perera</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Berkowitz</surname><given-names>M. L.</given-names></name>; <name name-style="western"><surname>Darden</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Pedersen</surname><given-names>L. G.</given-names></name>
+<article-title>A smooth particle mesh Ewald method</article-title>. <source>J. Chem. Phys.</source>
+<year>1995</year>, <volume>103</volume>, <fpage>8577</fpage>–<lpage>8593</lpage>. <pub-id pub-id-type="doi">10.1063/1.470117</pub-id>.</mixed-citation></ref></ref-list></back></article>

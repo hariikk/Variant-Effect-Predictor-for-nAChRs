@@ -1,0 +1,110 @@
+[
+  {
+    "row_id": 277,
+    "found": "series_statement",
+    "paper_name": "M2 Ser scan Val246-Ala258 (V246S)",
+    "paper_effect": "unclear",
+    "numbers": "Only L248S, V252S, L255S, L256S named with >10-fold leftward EC50 shift; V246S not named, its EC50 is in Table 1 which is absent from the text.",
+    "verdict": "cannot_determine",
+    "suggested_label": "keep",
+    "confidence": "low",
+    "quote": "hydrophilic mutations of the four M2 residues resulted in a dramatic (>10-fold) leftward shift of the dose-response curve when compared with that for the wild type receptor",
+    "reason": "V246S is not one of the four named strong left-shifters; its EC50 sits only in the missing Table 1, so GOF cannot be confirmed or refuted."
+  },
+  {
+    "row_id": 278,
+    "found": "series_statement",
+    "paper_name": "M2 Ser scan Val246-Ala258 (L247S)",
+    "paper_effect": "unclear",
+    "numbers": "L247S not among the four >10-fold left-shifted mutants; its EC50 is in Table 1, which is absent from the text.",
+    "verdict": "cannot_determine",
+    "suggested_label": "keep",
+    "confidence": "low",
+    "quote": "we scanned the M2 region at 7′–19′ positions (Val 246 –Ala 258 ) with hydrophilic serine mutations. (The M2 positions are numbered from intracellular end starting with Ile 240 as 1′.)",
+    "reason": "Variant is within the Ser scan but no number or direction is given in the text for it; Table 1 missing."
+  },
+  {
+    "row_id": 280,
+    "found": "series_statement",
+    "paper_name": "M2 Ser scan Val246-Ala258 (L250S)",
+    "paper_effect": "unclear",
+    "numbers": "L250S not among the four named >10-fold left-shifted mutants (L248S, V252S, L255S, L256S); EC50 only in absent Table 1.",
+    "verdict": "cannot_determine",
+    "suggested_label": "keep",
+    "confidence": "low",
+    "quote": "The largest shift was produced by the mutation at 13′ position (V252S), followed by 9′ position (L248S), and then 17′ (L256S) and 16′ (L255S) positions.",
+    "reason": "Not one of the four strong left-shifters, so a large GOF-like shift is unlikely, but a smaller shift cannot be excluded without Table 1."
+  },
+  {
+    "row_id": 281,
+    "found": "series_statement",
+    "paper_name": "M2 Ser scan Val246-Ala258 (T251S)",
+    "paper_effect": "unclear",
+    "numbers": "T251S not among the four named >10-fold left-shifted mutants; EC50 only in absent Table 1.",
+    "verdict": "cannot_determine",
+    "suggested_label": "keep",
+    "confidence": "low",
+    "quote": "The largest shift was produced by the mutation at 13′ position (V252S), followed by 9′ position (L248S), and then 17′ (L256S) and 16′ (L255S) positions.",
+    "reason": "Not named among the strong left-shifters; direction and size for T251S are only in the missing Table 1."
+  },
+  {
+    "row_id": 283,
+    "found": "series_statement",
+    "paper_name": "M2 Ser scan Val246-Ala258 (F253S)",
+    "paper_effect": "unclear",
+    "numbers": "F253S not among the four named >10-fold left-shifted mutants; EC50 only in absent Table 1.",
+    "verdict": "cannot_determine",
+    "suggested_label": "keep",
+    "confidence": "low",
+    "quote": "hydrophilic mutations of the four M2 residues resulted in a dramatic (>10-fold) leftward shift of the dose-response curve when compared with that for the wild type receptor",
+    "reason": "Absence from the four strong shifters is consistent with little effect, but no EC50 for F253S is given in the text."
+  },
+  {
+    "row_id": 284,
+    "found": "series_statement",
+    "paper_name": "M2 Ser scan Val246-Ala258 (M254S)",
+    "paper_effect": "unclear",
+    "numbers": "M254S not among the four named >10-fold left-shifted mutants; EC50 only in absent Table 1.",
+    "verdict": "cannot_determine",
+    "suggested_label": "keep",
+    "confidence": "low",
+    "quote": "hydrophilic mutations of the four M2 residues resulted in a dramatic (>10-fold) leftward shift of the dose-response curve when compared with that for the wild type receptor",
+    "reason": "Absence from the four strong shifters is consistent with little effect, but no EC50 for M254S is given in the text."
+  },
+  {
+    "row_id": 287,
+    "found": "series_statement",
+    "paper_name": "M2 Ser scan Val246-Ala258 (V257S)",
+    "paper_effect": "unclear",
+    "numbers": "V257S not among the four named >10-fold left-shifted mutants; EC50 only in absent Table 1.",
+    "verdict": "cannot_determine",
+    "suggested_label": "keep",
+    "confidence": "low",
+    "quote": "The largest shift was produced by the mutation at 13′ position (V252S), followed by 9′ position (L248S), and then 17′ (L256S) and 16′ (L255S) positions.",
+    "reason": "Not named among the strong left-shifters; a GOF label would need a smaller shift visible only in the missing Table 1."
+  },
+  {
+    "row_id": 288,
+    "found": "series_statement",
+    "paper_name": "M2 Ser scan Val246-Ala258 (A258S)",
+    "paper_effect": "unclear",
+    "numbers": "A258S not among the four named >10-fold left-shifted mutants; EC50 only in absent Table 1.",
+    "verdict": "cannot_determine",
+    "suggested_label": "keep",
+    "confidence": "low",
+    "quote": "hydrophilic mutations of the four M2 residues resulted in a dramatic (>10-fold) leftward shift of the dose-response curve when compared with that for the wild type receptor",
+    "reason": "Absence from the four strong shifters is consistent with little effect, but no EC50 for A258S is given in the text."
+  },
+  {
+    "row_id": 293,
+    "found": "exact",
+    "paper_name": "D266E",
+    "paper_effect": "NNE",
+    "numbers": "EC50 D266E 355.37 ± 30.60 uM (n=3) vs WT 210.52 ± 24.29 uM (n=6): 1.7-fold higher; K46R 239.53 uM; no significance stated for D266E.",
+    "verdict": "db_label_supported",
+    "suggested_label": "keep",
+    "confidence": "low",
+    "quote": "EC 50 values for WT (210.52 ± 24.29 μ m , n = 6), K46R (239.53 ± 23.03 μ m , n = 3), D266E (355.37 ± 30.60 μ m , n = 3)",
+    "reason": "Functional channel with only 1.7-fold higher EC50 (small), used as a near-wild-type partner in coupling analysis; paper does not call it impaired."
+  }
+]

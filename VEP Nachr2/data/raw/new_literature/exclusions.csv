@@ -1,0 +1,10 @@
+species,gene,native_pos,wt,mt,reason
+Mouse,CHRNE,127,T,A,ortholog wt mismatch (normalize_positions)
+Mouse,CHRNE,127,T,V,ortholog wt mismatch (normalize_positions)
+Mouse,CHRNB1,217,N,K,equivalent-residue numbering not stated per subunit; normalizer guessed an isoform offset
+Mouse,CHRND,217,N,K,equivalent-residue numbering not stated per subunit
+Mouse,CHRNE,217,N,K,equivalent-residue numbering not stated per subunit; normalizer guessed an isoform offset
+Mouse,CHRNA1,189,F,S,ortholog wt mismatch (normalize_positions)
+Human,CHRNA1,233,Y,N,borderline potency shift (2.0-4.4x across five agonists; mean 2.9x < 3x rule)
+Human,CHRND,140,D,N,"PMID 26698174 abstract: deltaD140N attenuates cell surface expression and apparent channel gating (authors: reduced synaptic response) - existing LOF kept; the theta-ratio rule alone would say NNE"
+Human,CHRNA1,138,D,E,"same paper (PMID 26698174); existing LOF kept, theta ratio 0.75 alone is not decisive for expression-limited CMS-pathway variants"

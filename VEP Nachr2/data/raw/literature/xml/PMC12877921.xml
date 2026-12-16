@@ -1,0 +1,1073 @@
+<article xmlns:ns0="http://www.w3.org/1999/xlink" xmlns:ns1="http://www.w3.org/1998/Math/MathML" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Biochemistry</journal-id><journal-id journal-id-type="iso-abbrev">Biochemistry</journal-id><journal-id journal-id-type="pmc-domain-id">319</journal-id><journal-id journal-id-type="pmc-domain">nihpa</journal-id><journal-id journal-id-type="nlm-id">0370623</journal-id><journal-title-group><journal-title>Biochemistry</journal-title></journal-title-group><issn pub-type="ppub">0006-2960</issn><issn pub-type="epub">1520-4995</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>NIHPA Author Manuscripts</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12877921</article-id><article-id pub-id-type="pmcid-ver">PMC12877921.1</article-id><article-id pub-id-type="pmcaid">12877921</article-id><article-id pub-id-type="pmcaiid">12877921</article-id><article-id pub-id-type="manuscript-id">NIHMS2139285</article-id><article-id pub-id-type="pmid">41292192</article-id><article-id pub-id-type="doi">10.1021/acs.biochem.5c00539</article-id><article-id pub-id-type="manuscript-id-alternative">NIHMS2139285</article-id><article-id pub-id-type="manuscript-id-alternative">NIHPA2139285</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Distal Mutations Rewire Allosteric Networks to Control Substrate
+Specificity in PTP1B</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Wang</surname><given-names initials="X">Xiaoyuan</given-names></name><xref rid="A1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Anderson</surname><given-names initials="R">Ryan</given-names></name><xref rid="A1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Liu</surname><given-names initials="J">Jinchan</given-names></name><xref rid="A1" ref-type="aff">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Batista</surname><given-names initials="V">Victor</given-names></name><xref rid="A1" ref-type="aff">1</xref><xref rid="CR1" ref-type="corresp">*</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Loria</surname><given-names initials="JP">J. Patrick</given-names></name><xref rid="A1" ref-type="aff">1</xref><xref rid="A2" ref-type="aff">2</xref><xref rid="CR1" ref-type="corresp">*</xref></contrib></contrib-group><aff id="A1"><label>1</label>Department of Chemistry, Yale University, New Haven, CT
+06511, USA</aff><aff id="A2"><label>2</label>Department of Molecular Biophysics and Biochemistry, Yale
+University, New Haven, CT 06520, USA</aff><author-notes><fn fn-type="con" id="FN1"><p id="P1">Author Contributions</p><p id="P2">The manuscript was written through contributions of all authors. All
+authors have given approval to the final version of the manuscript.</p></fn><corresp id="CR1"><label>*</label><bold>Corresponding Author:</bold> Victor Batista:
+<email>victor.batista@yale.edu</email>, Department of Chemistry, Yale
+University, New Haven, CT 06511, USA, J. Patrick Loria:
+<email>Patrick.loria@yale.edu</email>, Department of Chemistry, Yale
+University, New Haven, CT 06511, USA; Department of Molecular Biophysics and
+Biochemistry, Yale University, New Haven, CT 06520, USA</corresp></author-notes><pub-date pub-type="ppub"><day>16</day><month>12</month><year>2025</year></pub-date><pub-date pub-type="epub"><day>25</day><month>11</month><year>2025</year></pub-date><volume>64</volume><issue>24</issue><issue-id pub-id-type="pmc-issue-id">507000</issue-id><fpage>4661</fpage><lpage>4674</lpage><pub-history><event event-type="nihms-submitted"><date><day>20</day><month>01</month><year>2026</year></date></event><event event-type="pmc-release"><date><day>06</day><month>02</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>07</day><month>02</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-02-07 00:25:12.690"><day>07</day><month>02</month><year>2026</year></date></event></pub-history><permissions><license><license-p>This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns0:href="nihms-2139285.pdf" /><abstract id="ABS1"><p id="P3">Protein tyrosine phosphatase 1B (PTP1B) is a key regulator of cellular
+signaling pathways, and its dysregulation is linked to diabetes, obesity,
+cancer, and immune dysfunction. While the catalytic mechanism of PTP1B is
+conserved across protein tyrosine phosphatases, its regulation by distal
+allosteric sites remains less understood. Here, we investigate how mutations at
+four allosteric sites (Y153, I275, M282, and E297) alter PTP1B substrate
+specificity and enzymatic dynamics. Kinetic analyses with phosphotyrosine
+peptides and p-nitrophenylphosphate reveal that allosteric mutants display
+distinct changes in catalytic efficiency (k<sub>cat</sub>/K<sub>m</sub>), in
+some cases reversing substrate preference relative to wild-type enzyme. Solution
+NMR spectroscopy and microsecond molecular dynamics simulations demonstrate that
+these mutations perturb long-range communication networks, disrupting coupling
+between α3 and α7 helices and altering acid-loop flexibility and
+active-site dynamics. Notably, the E297A mutation has the most pronounced
+effects, rigidifying the acid loop and weakening allosteric communication to the
+catalytic center. Community network analysis highlights the acid loop and
+α7 helix as central hubs linking distal sites to the active site.
+Together, these results establish that distal mutations can reshape
+PTP1B’s dynamic landscape, thereby modulating substrate specificity. This
+work expands understanding of allosteric regulation in PTP1B and provides a
+framework for targeting dynamic networks to control phosphatase activity.</p></abstract><kwd-group><kwd>Enzymes</kwd><kwd>Allostery</kwd><kwd>NMR</kwd><kwd>Computation</kwd><kwd>Substrate specificity</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-manuscript</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="S1"><title>Introduction</title><p id="P4">Protein tyrosine phosphatase 1B (PTP1B, UniProtKB: <ext-link ext-link-type="pmc:entrez-protein" ns0:href="P18031">P18031</ext-link>) is a key signaling
+enzyme that regulates a myriad of biochemical pathways. Dysfunction of PTP1B results
+in several diseases including type-II diabetes, obesity, cancer, and immune system
+compromise.<sup><xref rid="R1" ref-type="bibr">1</xref></sup> Like other
+protein tyrosine phosphatases (PTPs), PTP1B employs a conserved catalytic mechanism
+(<xref rid="F1" ref-type="fig">Fig. 1A</xref>).<sup><xref rid="R2" ref-type="bibr">2</xref></sup> The reaction proceeds in two steps. First,
+the enzyme cleaves phosphotyrosine containing substrates. An absolutely conserved
+cysteine thiolate, located in the so-called P-loop, containing the consensus
+sequence (I/V)-H<underline>C</underline>XAGXGR(S/T), nucleophilically attacks the
+substrate phosphorous. Simultaneously, the adjacent acid loop, which contains the
+conserved catalytic acid (D181), closes around the active site, positioning itself
+to protonate the departing phenyl group; prior works call this loop the WPD loop
+because the founding members of the PTP family have WPD at the N-terminus of this
+loop. It is now clear that most members do not have WPD in this loop, only the
+catalytic acid. Therefore we refer to this loop throughout this work as the acid
+loop. This cleavage releases the dephosphorylated peptide and generates a
+thiophosphate enzyme intermediate. In the second step, the intermediate is
+hydrolyzed through the coordinated actions of D181 and the conserved Q262 located on
+the Q-loop. Substrate specificity for phosphotyrosine over
+phosphoserine/phosphothreonine (pSer/pTy) arises partly from a deep active-site
+binding pocket formed by the pTyr loop, which contains Y46.<sup><xref rid="R3" ref-type="bibr">3</xref></sup></p><p id="P5">Overall, the catalytic site is shaped by several mobile loops, including the
+P-, acid-, Q-, pTyr, and E-loops (<xref rid="F1" ref-type="fig">Fig. 1B</xref>,<xref rid="F1" ref-type="fig">C</xref>) whose conformational dynamics are critical for
+both catalysis and substrate binding.<sup><xref rid="R3" ref-type="bibr">3</xref>,<xref rid="R4" ref-type="bibr">4</xref>,<xref rid="R5" ref-type="bibr">5</xref>–<xref rid="R7" ref-type="bibr">7</xref></sup> Notably, PTP1B as well as other PTPs are the only known enzyme
+family in which a catalytic residue is located on a mobile loop. This unique feature
+has led to the hypothesis that regulation of catalysis may be achieved by
+controlling the acid-loop motion.<sup><xref rid="R4" ref-type="bibr">4</xref></sup>
+Support for this idea came from solution NMR studies showing that the acid-loop
+closure kinetics closely match the timescale for substrate cleavage in related
+PTPs.<sup><xref rid="R5" ref-type="bibr">5</xref></sup></p><p id="P6">Consistent with its role in several disease states, PTP1B has been shown to
+act on multiple intracellular targets.<sup><xref rid="R8" ref-type="bibr">8</xref>–<xref rid="R11" ref-type="bibr">11</xref></sup> Biochemical
+and structural studies indicate that PTP1B preferentially dephosphorylates
+substrates with acidic or hydrophobic residues at the −1 position relative to
+the phosphotyrosine (pY) residue (with “−” indicating
+N-terminal to the pY residue, whereas “+” indicates amino acids just
+C-terminal to the pY group).<sup><xref rid="R12" ref-type="bibr">12</xref>,<xref rid="R13" ref-type="bibr">13</xref></sup> It has been suggested that PTP1B
+favors Met at the +1 position, with weaker preference for Gln and Ser, while
+disfavoring substrates with positively charged residues N-terminal to pY or with
+Gly/Pro flanking the pY site.<sup><xref rid="R13" ref-type="bibr">13</xref></sup>
+<italic toggle="yes">In vivo</italic>, PTP1B has been shown to dephosphorylate the insulin
+receptor (IR),<sup><xref rid="R14" ref-type="bibr">14</xref></sup> Janus kinase 2
+(Jak2),<sup><xref rid="R15" ref-type="bibr">15</xref></sup>
+p62dok,<sup><xref rid="R11" ref-type="bibr">11</xref></sup> and the
+epidermal growth factor receptor (EGFR)<sup><xref rid="R8" ref-type="bibr">8</xref></sup>, among others.<sup><xref rid="R16" ref-type="bibr">16</xref></sup> Complementary, <italic toggle="yes">in vitro</italic> screening studies have
+identified a broad range of substrate diversity for pY peptides cleaved by
+PTP1B.<sup><xref rid="R17" ref-type="bibr">17</xref>,<xref rid="R18" ref-type="bibr">18</xref></sup> This broad substrate specificity implies
+that PTP1B activity is subject to multiple layers of regulation within cells.
+Reported mechanisms include reversible oxidation,<sup><xref rid="R19" ref-type="bibr">19</xref>,<xref rid="R20" ref-type="bibr">20</xref></sup>
+post-translational modification<sup><xref rid="R21" ref-type="bibr">21</xref>–<xref rid="R24" ref-type="bibr">24</xref></sup>, and
+subcellular localization.<sup><xref rid="R25" ref-type="bibr">25</xref>,<xref rid="R26" ref-type="bibr">26</xref></sup> In addition, PTP1B harbors
+allosteric sites, though their physiological roles remain poorly understood. While
+there is limited detail on <italic toggle="yes">in vivo</italic> allostery of PTP1B, we wondered
+if perhaps allosteric sites on PTP1B could alter its substrate specificity. One such
+allosteric site, located between α3 and α6, was identified in an
+inhibitor screen.<sup><xref rid="R27" ref-type="bibr">27</xref></sup> Ligand binding
+at this site restricted closure of the acid-loop and limited catalytic activation.
+Subsequent studies have revealed and characterized additional allosteric sites in
+PTP1B.<sup><xref rid="R28" ref-type="bibr">28</xref>,<xref rid="R29" ref-type="bibr">29</xref>–<xref rid="R34" ref-type="bibr">34</xref></sup></p><p id="P7">Building on our previous work, which identified multiple distal sites of
+PTP1B where mutation perturbs catalytic activity (<xref rid="F1" ref-type="fig">Fig.
+1D</xref>),<sup><xref rid="R34" ref-type="bibr">34</xref>,<xref rid="R35" ref-type="bibr">35</xref></sup> we sought to determine how these mutations
+influence substrate specificity, protein structure, and enzyme dynamics. Here, we
+combine experimental and computational approaches to explore how allosteric
+mutations trigger cascades of altered long-range interactions that rewire
+conformational dynamics on nanosecond to millisecond timescales. These dynamical
+changes remodel the native active site environment, ultimately reshaping the
+conformational ensemble of catalytic residues and substrate-binding
+determinants.</p></sec><sec id="S2"><title>Material and Methods</title><sec id="S3"><title>Site-directed Mutagenesis.</title><p id="P8">Site-directed mutagenesis was performed using the QuickChange
+Site-Directed Mutagenesis Kit using primers listed in <xref rid="SD1" ref-type="supplementary-material">SI Table 1</xref>. The correct DNA plasmid
+sequence was confirmed by DNA sequencing at the Keck DNA Sequencing Core (Yale
+University).</p></sec><sec id="S4"><title>Protein expression and Purification.</title><p id="P9">The expression plasmids containing the gene for WT and mutant PTP1B were
+transformed into BL21(DE3) cells. For kinetics experiments, <italic toggle="yes">E.
+coli</italic> were grown in 50 mL of LB broth with 50 μg/mL kanamycin
+at 37 °C overnight and transferred to 1 L of LB with 50 μg/mL
+kanamycin and grew at 37 °C. Protein induction was achieved with 0.5 mM
+IPTG when the OD<sub>600</sub> of the cell culture reached a value of 1.0 and
+expression was continued at 25 °C for 18 hours at which time the cells
+were harvested by centrifugation at 4 °C and 7400 x g for 45 minutes.</p><p id="P10">For NMR studies, <italic toggle="yes">E. coli</italic> were grown in 5 ml of
+H<sub>2</sub>O LB at 37 °C overnight. After this initial growth
+culture, 2 mL of the LB starting culture was centrifuged at 3000 x g for five
+minutes at room temperature and the pellet was resuspended in 20 mL of LB
+prepared using recycled D<sub>2</sub>O (typically ~ 90% <sup>2</sup>H
+content). After eight hours of growth at 37 °C, the D<sub>2</sub>O LB
+culture was centrifuged at 3000 x g for 10 minutes at room temperature and the
+pellet was resuspended in 100 mL of 2x M9 minimal medium prepared with recycled
+D<sub>2</sub>O and grown at 37 °C overnight and subsequently was
+centrifuged for ten minutes at 3000 x g and room temperature. The resulting cell
+pellet was resuspended in 1 L of 2x M9 minimal medium prepared with 99.9%
+D<sub>2</sub>O, 1 g of <sup>15</sup>NH<sub>4</sub>Cl and 2 g of
+glucose/dextrose and grown until OD<sub>600</sub> reached ca. 0.8. Half an hour
+before induction, 60 mg/ml α-ketobutyric acid and 100mg/ml
+α-ketoisovaleric acid (Cambridge Isotope Labs) was added for the
+<sup>13</sup>C labeling of methyl groups of isoleucine, leucine, and valine
+(ILV). The cells were then induced with 0.5mM IPTG and induction was continued
+for 18 hours before the cells were harvested at 4 °C and 7400 x g for 45
+minutes.</p></sec><sec id="S5"><title>PTP1B purification.</title><p id="P11">The cell pellet was resuspended in 5 mL of lysis buffer (50 mM Tris, 500
+mM NaCl, 5% glycerol, pH 8.0 for each 1 gram of pellet). One tablet of cOmplete
+Mini EDTA-free protease inhibitor was also added and the cells were then lysed
+by sonication on ice. The cell lysate was centrifuged for 45 minutes at 4
+°C at 27000 × g and the supernatant was filtered through a 0.45
+μm filter and loaded to nickel column. The column was washed with 12 CV
+of wash buffer (50 mM Tris, 500 mM NaCl, 20 mM imidazole, 5% glycerol) and the
+protein was eluted with 12 mL of elution buffer (50 mM Tris, 500 mM NaCl, 300 mM
+imidazole, 5% glycerol). Fractions containing the His-tagged PTP1B were pooled
+and the affinity tag was removed with TEV protease under dialysis in 50 mM Tris,
+500 mM NaCl, 20% glycerol, 0.5 mM 2-mecaptoethanol, pH 8.0 at 4 °C with a
+PTP1B:TEV concentration ratio of ca. 3:1. The resulting mixture was loaded to
+the nickel column again and the cleaved PTP1B was then collected from the
+flow-through while the his-tageed TEV was retained on the column. PTP1B
+containing fractions were pooled and concentrated using and Amicon concentrator
+at 4 °C. Typically, <sup>13</sup>C-ILV labeled samples were then
+immediately used in NMR experiments.</p></sec><sec id="S6"><title>Pre-steady-state (Stopped-flow) Kinetics.</title><p id="P12">Purified PTP1B (1–301) was dialyzed in 50 mM Tris, 50 mM
+Bis-tris, 100 mM sodium acetate, pH 6.0 and concentrated to 120 – 260
+μM. Pre-steady-state kinetics experiments were performed using 20 mM
+p-nitrophenylphosphate (pNPP) as the substrate at 3.5 °C to resolve the
+initial burst phase on an Applied Photophysics SX40 instrument. The change of
+absorbance was measured at 410 nm for 200 ms and quantified using a pNP
+extinction coefficient of 1846 cm<sup>−1</sup>M<sup>−1</sup>. A
+total of 4000 points were collected for a single run. Specifically, two separate
+syringes with 120 – 260 mM of enzyme and 40 mM of pNPP were installed
+onto the instrument. The final concentration of enzyme of pNPP in the reaction
+chamber ranged from 60 – 130 μM and 20 mM, respectively.</p><p id="P13">The kinetic rate constants when [S] &gt;&gt; [E] were extracted
+by fitting the average of five runs to the exponential equation as described
+previously.<sup><xref rid="R36" ref-type="bibr">36</xref></sup> The
+absorbance was transformed and normalized by dividing the absorbance by the
+concentration of the enzyme and the extinction coefficient of pNP. Briefly, for
+the PTP reaction scheme in <xref rid="F1" ref-type="fig">Figure 1A</xref>, R is
+the p-nitrophenyl group. For burst kinetics observed for PTP1B, the rapid
+increase in absorbance due to the time-dependent increase in [p-Nitrophenolate]
+upon cleavage and hydrolysis of the phosphate group is modeled as <disp-formula id="FD1">
+<label>(1)</label>
+<ns1:math id="M1" display="block"><ns1:mrow><ns1:mo stretchy="false">[</ns1:mo><ns1:mi>p</ns1:mi><ns1:mo>−</ns1:mo><ns1:mtext>nitrophenolate</ns1:mtext><ns1:mo stretchy="false">]</ns1:mo><ns1:mo>=</ns1:mo><ns1:mtext>A</ns1:mtext><ns1:mi>t</ns1:mi><ns1:mo>+</ns1:mo><ns1:mtext>B</ns1:mtext><ns1:mfenced><ns1:mrow><ns1:mn>1</ns1:mn><ns1:mo>−</ns1:mo><ns1:msup><ns1:mi>e</ns1:mi><ns1:mrow><ns1:mo>−</ns1:mo><ns1:mi>b</ns1:mi><ns1:mi>t</ns1:mi></ns1:mrow></ns1:msup></ns1:mrow></ns1:mfenced><ns1:mo>+</ns1:mo><ns1:mtext>C</ns1:mtext></ns1:mrow></ns1:math>
+</disp-formula></p><p id="P14">In <xref rid="FD1" ref-type="disp-formula">equation 1</xref>, t = time
+in seconds, b = (k<sub>2</sub> + k<sub>3</sub>) and the linear portion, A =
+k<sub>2</sub>k<sub>3</sub> / (k<sub>2</sub> + k<sub>3</sub>), and B is the
+amplitude of the burst. Thus, fitting of the stopped flow data yields both
+forward chemical rate constants for cleavage (k<sub>2</sub>) and hydrolysis
+(k<sub>3</sub>). Stopped flow data was fit with the Kintec Explorer software
+package.</p></sec><sec id="S7"><title>Steady-state kinetics with pNPP.</title><p id="P15">All steady-state pNPP kinetic experiments were performed at 30 °C
+in 50 mM Tris, 50 mM Bis-tris, 100 mM sodium acetate, pH 6.0 in triplicate.
+Initially, 100 nM of PTP1B was added to buffered solutions containing 0.4, 1.0,
+2.0, 4.0, 8.0, 12.0, and 20.0 mM of pNPP. After 10, 20, 30, and 40 seconds, 200
+mL aliquot of this mixture was added to 800 uL of 1.0 M NaOH to quench the
+reaction. The absorbance at each time point was measured at 405 nm and converted
+to concentrations using an extinction coefficient of 18000
+cm<sup>−1</sup>M<sup>−1</sup>. The linear portion of this
+fixed time point assay was used to construct the initial rates, which were
+combined with [S] and the data fit with the Michaelis-Menten expression in Prism
+v10 (Graphad).</p></sec><sec id="S8"><title>Steady-state kinetics with peptides.</title><p id="P16">Phosphorylated peptide substrates were purchased from Lifetein and
+Genescript in HPLC purified form at 95% purity and were used without further
+purification. Peptide cleavage/hydrolysis reactions were monitored continuously
+at 282nm, which shows and absorbance for tyrosine when pY is
+dephosphorylated.<sup><xref rid="R37" ref-type="bibr">37</xref></sup>
+For the peptide stock solution, Insulin Receptor (IR) peptide (sequence
+Ac-TDpYYRKG-NH<sub>2</sub>), modified IR peptide (sequence
+Ac-TDpYYRAG-NH<sub>2</sub>), Janus kinase2 (Jak2) peptide (sequence
+Ac-KEpYYKVK-NH<sub>2</sub>), and p62dok peptide (sequence
+Ac-TALpYSQVQ-NH<sub>2</sub>) were dissolved in 50 mM Tris, 50 mM Bis-tris,
+100 mM sodium acetate at a pH of 6.0, 7.0, 6.0, and 5.0, respectively, to
+prevent aggregation. For each peptide pY is the location of the phosphotyrosine
+group and Ac (NH<sub>2</sub>) are acetyl (amino) groups. The reaction solution
+was prepared by adding appropriate amount of the stock solution to the kinetics
+buffer (50 mM Tris, 50 mM Bis-tris, 100 mM sodium acetate, pH 6.0) so that the
+final peptide concentration was 30 – 130 μM for IR, 30 –
+100 μM for modified IR, 50 – 350 μM for Jak2, and 40
+– 150 μM for p62<sup>dok</sup>. The pH in the final reaction was
+6.0. To initiate the reaction, 25 nM of PTP1B was added to the buffered peptide
+solution at 30 °C and the absorbance was monitored continuously at every
+0.2 s at 282 nm. The reaction was performed in triplicate at four difference
+substrate concentrations. The entire progress curves for all [S] were globally
+fit with Prism version10 using the Lambert function<sup><xref rid="R38" ref-type="bibr">38</xref>,<xref rid="R39" ref-type="bibr">39</xref></sup> approximation of the integrated rate expression <xref rid="FD2" ref-type="disp-formula">eq 2</xref>. <disp-formula id="FD2">
+<label>(2)</label>
+<ns1:math id="M2" display="block"><ns1:mrow><ns1:mi>P</ns1:mi><ns1:mo>=</ns1:mo><ns1:mi>S</ns1:mi><ns1:mo>−</ns1:mo><ns1:msub><ns1:mi>K</ns1:mi><ns1:mi>m</ns1:mi></ns1:msub><ns1:mo>⋅</ns1:mo><ns1:mtext>ln</ns1:mtext><ns1:mspace width="thickmathspace" /><ns1:mn>1.2</ns1:mn><ns1:mfrac><ns1:mrow><ns1:mfrac><ns1:mi>s</ns1:mi><ns1:mrow><ns1:msub><ns1:mi>K</ns1:mi><ns1:mi>m</ns1:mi></ns1:msub></ns1:mrow></ns1:mfrac><ns1:msup><ns1:mi>e</ns1:mi><ns1:mi>x</ns1:mi></ns1:msup></ns1:mrow><ns1:mrow><ns1:mtext>ln</ns1:mtext><ns1:mspace width="thickmathspace" /><ns1:mn>2.4</ns1:mn><ns1:mfenced><ns1:mrow><ns1:mfrac><ns1:mi>S</ns1:mi><ns1:mrow><ns1:msub><ns1:mi>K</ns1:mi><ns1:mi>m</ns1:mi></ns1:msub></ns1:mrow></ns1:mfrac><ns1:msup><ns1:mi>e</ns1:mi><ns1:mi>x</ns1:mi></ns1:msup></ns1:mrow></ns1:mfenced><ns1:mtext>ln</ns1:mtext><ns1:mfenced><ns1:mrow><ns1:mn>1</ns1:mn><ns1:mo>+</ns1:mo><ns1:mn>2.4</ns1:mn><ns1:mo>⋅</ns1:mo><ns1:mfrac><ns1:mi>S</ns1:mi><ns1:mrow><ns1:msub><ns1:mi>K</ns1:mi><ns1:mi>m</ns1:mi></ns1:msub></ns1:mrow></ns1:mfrac><ns1:msup><ns1:mi>e</ns1:mi><ns1:mi>x</ns1:mi></ns1:msup></ns1:mrow></ns1:mfenced></ns1:mrow></ns1:mfrac><ns1:mo>+</ns1:mo><ns1:mtext mathvariant="italic">offset</ns1:mtext></ns1:mrow></ns1:math>
+</disp-formula> to obtain k<sub>cat</sub> and K<sub>m</sub> values.</p><p id="P17">The four optimal concentrations of peptides used above were determined
+by first estimating the kinetic constants in trial experiments with 50 and 100
+μM of peptides and 25 nM of WT enzyme followed by fitting the progress
+curves to obtain an initial k<sub>cat</sub> and K<sub>m</sub>. A Monte-Carlo
+simulation was then performed with the estimated k<sub>cat</sub> and
+K<sub>m</sub> including 5% random uncertainty to determine the optimal
+values of [S] to use.</p></sec><sec id="S9"><title>NMR Experiments.</title><p id="P18"><sup>1</sup>H-<sup>15</sup>N TROSY and <sup>1</sup>H-<sup>13</sup>C
+methyl TROSY two-dimensional spectra for WT and mutant PTP1B were acquired at
+14.1 T. <sup>15</sup>N spectra were acquired with 3412 (1706) t<sub>1</sub>
+(t<sub>2</sub>) points with spectral widths of 10000 (2500) Hz respectively.
+<sup>13</sup>C spectra were acquired with 3778 (1889) t<sub>1</sub>
+(t<sub>2</sub>) points with spectral widths of 8503 (3200) Hz respectively.
+All NMR experiments were conducted at 19° C as calibrated with a methanol
+standard and at pH = 6.8. <sup>13</sup>C methyl multiple quantum relaxation
+dispersion experiments<sup><xref rid="R40" ref-type="bibr">40</xref></sup> were
+conducted at 16.5 T with 3778 (1889) t<sub>1</sub> (t<sub>2</sub>) points,
+spectral widths of 8503 (4400) Hz, carbon carrier frequency at 19.5 ppm, using
+20 ms constant time relaxation period, with τ<sub>cp</sub> values of
+0.41667, 0.5, 0.45455, 0.625, 0.55556, 0.7143, 1, 1.25, 1.66667, 2.5, and 5 ms.
+Relaxation rates were determined using Chemex. (Reference Bouvignies, G.
+Gbouvignies/ChemEx, 2025. <ext-link ns0:href="https://github.com/gbouvignies/ChemEx" ext-link-type="uri">https://github.com/gbouvignies/ChemEx</ext-link>). Amide
+(<sup>1</sup>H/<sup>15</sup>N) chemical shifts were taken from the
+BioMagResBank (accession #5474)<sup><xref rid="R41" ref-type="bibr">41</xref></sup> and methyl (<sup>1</sup>H/<sup>13</sup>C) ILV chemical
+shift assignments were obtained from Torgeson<sup><xref rid="R42" ref-type="bibr">42</xref></sup> and from Cui<sup><xref rid="R35" ref-type="bibr">35</xref></sup>.</p></sec><sec id="S10"><title>MD Simulations.</title><p id="P19">All molecular dynamics (MD) systems were constructed based on the 1.95
+Å crystal structure of human PTP1B (PDB ID: 1SUG), comprising residues
+1–301. Three systems were prepared: wild-type (WT), E297A, and I275A.
+Each system was modeled using psfgen and solvated in a cubic box of TIP3P water
+(90 × 90 × 90 Å<sup>3</sup>),<sup><xref rid="R43" ref-type="bibr">43</xref></sup> with 0.15 M NaCl added to mimic
+physiological ionic strength and ensure system neutrality.</p><p id="P20">Simulations were performed in NAMD<sup><xref rid="R44" ref-type="bibr">44</xref></sup> using the CHARMM36m<sup><xref rid="R45" ref-type="bibr">45</xref></sup> force field for proteins. Each system underwent a
+three-stage equilibration protocol: (1) 1 ns with water and ions relaxed while
+restraining protein atoms, (2) 5 ns with side chains and solvent relaxed and the
+backbone restrained, and (3) 5 ns with all atoms unrestrained. Production
+trajectories were run for 200 ns × 8 replicas per system.</p><p id="P21">The temperature was maintained at 310 K using Langevin dynamics (damping
+coefficient γ = 1.0 ps<sup>−1</sup>), and pressure was controlled
+at 1 atm using an anisotropic Langevin piston barostat<sup><xref rid="R46" ref-type="bibr">46</xref></sup>. Simulations used a 2-fs integration
+time step. Bonded and nonbonded interactions were computed every step.
+Lennard-Jones interactions used a 12 Å cutoff with a switching function
+applied from 10–12 Å. Electrostatics were evaluated using the
+particle mesh Ewald method,<sup><xref rid="R47" ref-type="bibr">47</xref></sup>
+in which pairwise interactions were computed directly within 12 Å, and
+interactions beyond this distance were calculated on the Ewald mesh, updated
+every other step.</p><p id="P22">MD trajectories were analyzed using VMD,<sup><xref rid="R48" ref-type="bibr">48</xref></sup> MDiGest,<sup><xref rid="R49" ref-type="bibr">49</xref></sup> and MDAnalysis<sup><xref rid="R50" ref-type="bibr">50</xref>,<xref rid="R51" ref-type="bibr">51</xref></sup>. All RMSF, correlation, and community calculations were
+performed on Cα atoms for each residue. Per-residue RMSF values for each
+simulation were computed for Cα atoms using VMD and were averaged over
+eight replicas for analysis. RMSF percent differences from WT and CSP data were
+mapped onto the protein structure using MDAnalysis and were visualized using
+Pymol<sup><xref rid="R52" ref-type="bibr">52</xref></sup>.</p><p id="P23">Pairwise correlations and eigenvector centralities<sup><xref rid="R53" ref-type="bibr">53</xref></sup> were computed using the generalized
+correlation coefficients<sup><xref rid="R54" ref-type="bibr">54</xref></sup>
+derived from mutual information<sup><xref rid="R55" ref-type="bibr">55</xref></sup> using default parameters as implemented in MDiGest. The
+resulting correlation matrices and eigenvector centralities were each averaged
+over eight replicas for each protein for analysis.</p><p id="P24">Communities were generated from the averaged correlation and distance
+matrices using the Louvain heuristic scheme<sup><xref rid="R56" ref-type="bibr">56</xref></sup> with 20 iterations as implemented in MDiGest.
+Communities smaller than five residues were redistributed to maximize modularity
+as implemented in MDiGest. Community structure visualizations and the
+corresponding eigenvector centrality plots were generated using MDiGest, Pymol,
+and Matplotlib.<sup><xref rid="R57" ref-type="bibr">57</xref></sup></p><p id="P25">Distance and dihedral measurements were performed using MDAnalysis. For
+residues with multiple equivalent atoms, the center of mass of those atoms were
+used to calculate distances. The corresponding histograms for each protein were
+generated using pandas<sup><xref rid="R58" ref-type="bibr">58</xref></sup>,
+NumPy<sup><xref rid="R59" ref-type="bibr">59</xref></sup>, and
+Matplotlib using all measurements from the eight replicas. Bin sizes of 0.1
+Angstroms and 3.6 degrees were used for distance and dihedral histograms
+respectively.</p></sec></sec><sec id="S11"><title>Results and Discussion</title><sec id="S12"><title>Allosteric mutants alter PTP1B-substrate interactions.</title><p id="P26">We generated single alanine point mutants of PTP1B at positions I275,
+M282, E297, and Y153 previously identified as residues that influence catalytic
+turnover.<sup><xref rid="R34" ref-type="bibr">34</xref></sup> The
+locations of these mutations are shown in <xref rid="F1" ref-type="fig">Figure
+1D</xref>. All are distal from the nucleophilic C215 in the P-loop, with
+distances of 30 Å (M282), 23 Å (I275), 21 Å (E297), and 15
+Å (Y153). Each mutant was expressed successfully and retained catalytic
+activity.</p><p id="P27">Kinetic parameters for phosphotyrosine-containing peptides were
+determined by global fitting of full progress curves at multiple substrate
+concentrations, monitoring absorbance changes at 282 nm.<sup><xref rid="R37" ref-type="bibr">37</xref></sup> For the small-molecule substrate
+<italic toggle="yes">p</italic>-nitrophenylphosphate (pNPP), parameters were obtained
+from linear-rate profiles using standard Michaelis-Menten analysis. The results
+are summarized in <xref rid="F2" ref-type="fig">Figures 2</xref>, <xref rid="F3" ref-type="fig">3</xref> and <xref rid="SD1" ref-type="supplementary-material">SI Figures 1</xref> and <xref rid="SD1" ref-type="supplementary-material">2</xref>.</p><p id="P28">Specificity constants (k<sub>cat</sub>/K<sub>m</sub>) for peptides
+substrates ranged from 5 × 10<sup>5</sup>
+M<sup>−1</sup>s<sup>−1</sup> to 8 × 10<sup>6</sup>
+M<sup>−1</sup>s<sup>−1</sup>, consistent with previously
+reported values for PTP1B.<sup><xref rid="R37" ref-type="bibr">37</xref></sup>
+However, the k<sub>cat</sub>/K<sub>m</sub> values vary substantially among
+mutants and substrates, in some cases switching the relative order of substrate
+specificity. For example, for the IR peptide, I275A displayed the highest
+k<sub>cat</sub>/K<sub>m</sub> while E297A was lowest. In contrast, with the
+p62dok peptide, E297A had the highest k<sub>cat</sub>/K<sub>m</sub> and I275A
+the lowest. Overall, WT PTP1B generally exhibited the highest k<sub>cat</sub>
+values for peptide substrates, with the exception of the IR variant peptide
+(<xref rid="SD1" ref-type="supplementary-material">SI Fig 1</xref> &amp;
+<xref rid="SD1" ref-type="supplementary-material">2</xref>). For pNPP, WT
+showed a lower k<sub>cat</sub> than I275A but higher than the other mutants.
+Notably, in most mutants, reduced K<sub>m</sub> values compensated for lower
+turnover numbers, resulting in elevated k<sub>cat</sub>/K<sub>m</sub> values
+relative to WT (<xref rid="F3" ref-type="fig">Figure 3</xref>, <xref rid="SD1" ref-type="supplementary-material">SI Fig 2</xref>). These steady-state data
+demonstrate that allosteric mutations differentially affect kinetic constants
+across substrates, indicating that distal sites can rewire PTP1B substrate
+specificity.</p><p id="P29">The E297A mutant shows the largest deviations in
+k<sub>cat</sub>/K<sub>m</sub> values relative to WT, with the exception of
+the Jak2 substrate (<xref rid="SD1" ref-type="supplementary-material">SI Figure
+2</xref>). Specifically, k<sub>cat</sub>/K<sub>m</sub> values for E297A
+differ from WT by −18%, +61%, +24%, and −14% for the IR,
+p62<sup>dok</sup>, mutant IR, and Jak2 substrates, respectively. Y153A and
+I275A also exhibit deviations from WT, though to a lesser extent than E297A,
+with both increases and decreases observed depending on the substrate. In
+contrast, M282A consistently yields higher k<sub>cat</sub>/K<sub>m</sub> values
+than WT, ranging from only 0.2% above WT for the IR substrate to 31% above for
+p62dok. Collectively, these data indicate that substrate-dependent differences
+in k<sub>cat</sub>/K<sub>m</sub> between WT and mutants are substantial.
+Notably, the kinetic trend observed with the small-molecule substrate pNPP
+diverges from those of the peptide substrates. Given this distinction, we
+examined pre-steady-state kinetics of WT and mutant enzymes using pNPP as the
+substrate (<xref rid="F2" ref-type="fig">Fig. 2A</xref>).</p><p id="P30">At 3.5° C, pre-steady-state analysis yielded k<sub>2</sub>
+(cleavage) and k<sub>3</sub> (hydrolysis) values of 120 ± 6
+s<sup>−1</sup> and 15.0 ± 0.1 s<sup>−1</sup> for WT,
+124 ± 4 s<sup>−1</sup> and 12.1 ± 0.1 s<sup>−1</sup>
+for I275A, and 111 ± 5 s<sup>−1</sup> and 11.8 ± 0.1
+s<sup>−1</sup> for M282A. The close agreement among these values
+indicates that the I275A and M282A have minimal effects on the individual
+cleavage and hydrolysis steps for pNPP. This conclusion is consistent with
+steady-state kinetic measurements at 30°C, where pNPP k<sub>cat</sub>
+values were 68 ± 2 s<sup>−1</sup> (WT), 73 ± 1
+s<sup>−1</sup> (I275A), and 65 ± 1 s<sup>−1</sup>
+(M282A). Similarly, the K<sub>m</sub> values for I275A (1.0 ± 0.1 mM) and
+M282A (1.2 ± 0.1 mM) were comparable to WT (1.0 ± 0.1 mM).</p><p id="P31">In contrast, mutations Y153A and E297A in the allosteric region (<xref rid="F1" ref-type="fig">Fig. 1C</xref>, <xref rid="F1" ref-type="fig">D</xref>)<sup><xref rid="R34" ref-type="bibr">34</xref></sup> produced
+pronounced reductions in catalytic efficiency. Both mutants exhibited
+approximately two-fold decreases in k<sub>2</sub> (62 ± 3
+s<sup>−1</sup> for Y153A; 71 ± 7 s<sup>−1</sup> for
+E297A), and in k<sub>3</sub> (7.0 ± 0.04 s<sup>−1</sup> for Y153A;
+8.6 ± 0.1 s<sup>−1</sup> for E297A), along with a two-fold
+increase in K<sub>m</sub> (2.4 ± 0.1 mM for Y153A; 2.0 ± 0.1 mM
+for E297A).</p><p id="P32">Taken together, these experiments demonstrate that the allosteric
+mutants not only alter the individual rate constants for pNPP relative to WT but
+also modulate substrate specificity (k<sub>cat</sub>/K<sub>m</sub>) across
+different peptide substrates. This suggests that the allosteric sites play a
+direct role in regulating PTP1B-peptide interactions. To further elucidate the
+connection between the allosteric and active sites, we employed solution NMR
+spectroscopy in combination with μs-timescale molecular dynamics (MD)
+simulations. For the remainder of this work, we focus on E297A, which exhibits
+the most pronounced deviations from WT, and I275A, which behaves similarly to WT
+with the IR peptide but diverges with the other substrates.</p></sec><sec id="S13"><title>Allosteric mutations have distinct effects across the PTP1B
+structure.</title><p id="P33">We mapped the effects of allosteric mutations on the active site and
+substrate-binding pocket using solution NMR spectroscopy and μs-MD
+simulations. Specifically, we combined NMR chemical-shift perturbation (CSP)
+analysis, NMR relaxation experiments, and differential root mean square
+fluctuations (ΔRMSF) analysis of the protein backbone from MD simulations
+(<xref rid="F4" ref-type="fig">Figure 4</xref>).</p><p id="P34">The NMR experiments probed both the amide backbone using
+<sup>15</sup>N-based experiments and the hydrophobic sidechains using
+<sup>13</sup>C-based experiments targeting the methyl groups of isoleucine,
+leucine, and valine (ILV). CSP values, calculated as the differences between WT
+PTP1B and the I275A and E297A mutants, are shown in <xref rid="F4" ref-type="fig">Figure 4</xref>. Statistically significant CSP are
+highlighted as red bars and mapped onto the three-dimensional structure of PTP1B
+(<xref rid="F5" ref-type="fig">Fig. 5</xref>). While I275A and E297A share
+some similarities in their CSP profiles, they also display distinct and
+mutation-specific differences.</p><p id="P35">For the I275A mutant, significant chemical shift changes are observed at
+the N-terminal helices α1’ and α2’ (residues
+1–30), within the acid-loop, and extensively throughout the C-terminal
+region beyond α4, including the Q-loop, α6, and α7.
+Additional perturbations are detected at K41, A77, L144, T178 and F182.
+Importantly, differences in chemical shifts in acid-loop residues T178 and F182
+indicate that this mutation alters the chemical environment of this remote,
+catalytically essential element. The strong perturbations at the N-terminus are
+consistent with structural packing interactions, as the I275 Cδ atom lies
+within 3.0 Å and 3.3 Å from the γ and β carbons of
+M3 and E4, respectively.</p><p id="P36">Complementarity between NMR and MD techniques is evident in this mutant.
+Both approaches reveal altered dynamics at the N-terminal region, α6 and
+α7, as well as the acid loop (<xref rid="F4" ref-type="fig">Figs.
+4</xref> &amp; <xref rid="F5" ref-type="fig">5</xref>). However, MD
+simulations additionally capture deviations between I275A and WT not apparent by
+NMR, particularly in the E-loop, pTyr loop, Q-loop, and P-loop. Notably, the
+P-loop is typically rigid in both NMR and computational studies of the WT
+enzyme,<sup><xref rid="R60" ref-type="bibr">60</xref></sup> suggesting
+that the I275 mutation perturbs multiple aspects of the active site structure
+and dynamics beyond local packing interactions.</p><p id="P37">The E297A mutant exhibits more extensive chemical shift perturbations in
+α7 than I275A, consistent with the location of E297 within this helix. In
+contrast, α5 shows fewer perturbed residues in E297A than in I275A. Both
+mutants display CSP in the acid-loop (T177, F182, G183, and V184) and Q-loop
+(L260, I261, and T263). Simulations suggest that each mutation induces
+rigidification of the acid loop on the fast timescale (<xref rid="F4" ref-type="fig">Fig 4</xref>, <xref rid="F5" ref-type="fig">5</xref>).
+However, the pTyr recognition loop residues in E297A exhibits a smaller increase
+in RMSF relative to WT.</p><p id="P38">At the structural level, E297 disrupts the hydrogen bond linking
+α7 and α3 by eliminating the interaction between the E297
+sidechain O<sup>ε</sup> and the N193 side-chain with
+N<sup>δ2</sup> (<xref rid="F6" ref-type="fig">Fig. 6A</xref>, <xref rid="F6" ref-type="fig">6E</xref>). By comparison, I275A perturbs packing
+between α6 and the N-terminal helices α1’ and
+α2’ (<xref rid="F6" ref-type="fig">Fig. 6D</xref>); distance
+distributions for molecular interactions in this region are significantly
+broadened and shifted towards shorter distances for I275A (<xref rid="SD1" ref-type="supplementary-material">SI Fig. 3</xref>). Consistent with these
+computational results, NMR relaxation dispersion experiments reveal changes near
+α3 at L195 in both mutants (<xref rid="F6" ref-type="fig">Fig.
+6B</xref>). E297A further produces unique dynamical effects in α7.
+Relaxation dispersion and R<sub>2</sub> analyses show marked perturbations for
+L294 and V287, with residues involved in hydrophobic packing within the
+α7 C-terminus (<xref rid="F6" ref-type="fig">Fig. 6C</xref> &amp; <xref rid="SD1" ref-type="supplementary-material">SI Fig. 5</xref>). Specifically,
+the V287 <sup>13</sup>C<sup>γ1</sup>(<sup>13</sup>C<sup>γ2</sup>)
+R<sub>2</sub> values for WT PTP1B are 52.2 ± 0.6
+s<sup>−1</sup> (65.5 ± 1.2 s<sup>−1</sup>), whereas in
+E297A and I275A these rates are, respectively, 25.9 ± 0.1
+s<sup>−1</sup> (34.9 ± 0.5 s<sup>−1</sup>) and 43.4
+± 0.5 s<sup>−1</sup> (unassigned in I275A). Likewise, for L294 the
+<sup>13</sup>C<sup>δ1</sup>(<sup>13</sup>C<sup>δ2</sup>)
+R<sub>2</sub> values for WT, E297A, and I275A are 12.9 ± 0.04
+s<sup>−1</sup> (24.9 ± 0.1 s<sup>−1</sup>), 15.1
+± 0.02 s<sup>−1</sup> (15.6 ± 0.03 s<sup>−1</sup>),
+and 14.0 ± 0.05 s<sup>−1</sup> (23.2 ± 0.2
+s<sup>−1</sup>), respectively. These data confirm that both mutations
+perturb the dynamics of α7, with E297A exerting the stronger effect, as
+shown by the R<sub>2</sub> values (<xref rid="SD1" ref-type="supplementary-material">SI Table 3</xref>).</p><p id="P39">Notably, residues L294 and V287 as well as helix α7 more broadly,
+have been shown to rigidify upon binding of the active-site inhibitor
+TCS-401.<sup><xref rid="R42" ref-type="bibr">42</xref></sup> Previous
+studies also established the role of α7 in PTP1B allosteric
+communication, whereby active-site ligand binding stabilizes the C-terminus and
+dampens conformational exchange throughout PTP1B.<sup><xref rid="R42" ref-type="bibr">42</xref></sup> Together, these findings reinforce the
+central role of α7 as a conduit linking distal mutations and allosteric
+regulation to the catalytic core.</p><p id="P40">Previous computational studies of WT PTP1B identified W291 in α7
+as a structural anchor within the hydrophobic pocket formed by F280 and
+A189.<sup><xref rid="R61" ref-type="bibr">61</xref></sup> Disruption of
+this region in the E297A mutant strengthens the interaction between W291 and
+F280, as observed in MD simulations, while simultaneously increasing the
+distance between W291 and A189, which lies at the C-terminal region of the acid
+loop (<xref rid="SD1" ref-type="supplementary-material">SI Figure 4A</xref>).
+This altered packing is accompanied by decreased <sup>13</sup>C R<sub>2</sub>
+values for nearby I281 (<xref rid="F7" ref-type="fig">Fig 7</xref>, <xref rid="SD1" ref-type="supplementary-material">SI Table 3</xref>) and by
+substantial changes in the χ1 and χ2 dihedral angle distributions
+of W291, indicating conformational rearrangements of this aromatic side chain
+(<xref rid="SD1" ref-type="supplementary-material">SI Fig. 4B</xref>).</p><p id="P41">Other residues within this hydrophobic cluster, including L192, L195,
+and L272, also show significant reductions in R<sub>2</sub> values in both I275A
+and E297A compared to WT (<xref rid="SD1" ref-type="supplementary-material">SI
+Table 3</xref>). Notably, these residues are located near the allosterically
+critical “197” site identified by Keedy et al,<sup><xref rid="R29" ref-type="bibr">29</xref></sup> and L192 independently identified in
+computational work by Kamerlin and coworkers as part of a core allosteric
+communication network that governs PTP1B catalytic activity.<sup><xref rid="R60" ref-type="bibr">60</xref></sup> Collectively, our data reinforces these
+findings, showing that perturbations in α7 propagate through this
+conserved residue network, ultimately relaying allosteric effects to the active
+site.</p><p id="P42">The altered interaction between A189 and W291 is particularly notable,
+as A189 resides at the C-terminus of the acid-loop. Additional perturbations are
+observed in this region, including changes to contacts between S187 and residues
+190 and 191, which cap α3 and serve as a hinge point for acid-loop motion
+(<xref rid="SD1" ref-type="supplementary-material">SI Fig.
+4C</xref>).<sup><xref rid="R31" ref-type="bibr">31</xref></sup></p><p id="P43">Both I275A and E297A mutants exhibit reduced <sup>13</sup>C
+R<sub>2</sub> values for residues near the acid loop compared to WT, with
+the strongest effect in E297A. For example, the
+<sup>13</sup>C<sup>δ1(δ2)</sup> R<sub>2</sub> values of L110
+decrease by 28 s<sup>−1</sup> (36 s<sup>−1</sup>) in E297A
+relative to WT values of 63.3 ± 1.5 s<sup>−1</sup> (75.5 ±
+3.6 s<sup>−1</sup>) (<xref rid="SD1" ref-type="supplementary-material">SI
+Table 3</xref>). In contrast, the reductions in I275A are more modest (9
+s<sup>−1</sup> and 8 s<sup>−1</sup>). L110 resides in the
+E-loop, which has been shown by MD simulations to exhibit coordinated motions
+with the P-loop in the active site and aids in acid loop closure.<sup><xref rid="R60" ref-type="bibr">60</xref></sup> Residue L110 lies in close
+proximity to the active site – 5 Å from the catalytic C215 and 6
+Å from the N-terminal hinge of the acid loop – positioning it as a
+key structural mediator. Thus, while both mutations perturb PTP1B dynamics,
+E297A exerts the more pronounced effect, consistent with its stronger impact on
+catalysis.</p><p id="P44">This trend extends to V184 within the acid loop, where <sup>13</sup>C
+relaxation dispersion profiles are similar for WT and I275A but flat for E297A,
+indicating a loss of millisecond-timescale motions for E297A (<xref rid="F7" ref-type="fig">Fig. 7</xref>). Complementary MD simulations also reveal
+rigidification of the acid-loop on the faster nanosecond timescale, as reflected
+in negative ΔRMSF values (<xref rid="F4" ref-type="fig">Fig. 4</xref>).
+These dynamical changes propagate beyond the acid-loop, influencing other
+elements of the active site. Further support comes from <sup>13</sup>C
+multiple-quantum methyl relaxation dispersion experiments, where E297A shows no
+dispersion in contrast to WT, underscoring a loss of conformational exchange in
+the acid loop of E297A in the millisecond timescale.</p><p id="P45">To further probe the impact of I275A and E297A on the PTP1B active site,
+we analyzed chemical shift changes upon binding of the transition-state analog
+vanadate (VO<sub>4</sub><sup>2−</sup>).<sup><xref rid="R62" ref-type="bibr">62</xref>,<xref rid="R63" ref-type="bibr">63</xref></sup> A correlation plot of
+VO<sub>4</sub><sup>2−</sup>-binding induced methyl <sup>13</sup>C
+chemical shifts for WT, E297A, and I275A is shown in <xref rid="F8" ref-type="fig">Figure 8</xref> and <xref rid="SD1" ref-type="supplementary-material">SI Figure 6</xref>, with notable
+deviations highlighted. For I275A, affected residues include I261, L250, and
+L299. Importantly, I261 lies adjacent to Q262, the catalytic glutamine residue
+that orients a water molecule for the hydrolysis step during catalysis. The
+sidechain of L250 is involved in direct hydrophobic packing with the sidechain
+of I261, while L299 is located in α7, further highlighting the
+aforementioned coupled interactions between the active site and α7. In
+E297A, deviations also involve I261 along with I57, V113 (E-loop), V213
+(P-loop), I275, I281, V287 and L294.</p><p id="P46">Analysis of the VO<sub>4</sub><sup>2−</sup>-binding induced
+methyl proton chemical shift changes (<xref rid="F8" ref-type="fig">Fig.
+8B</xref>) revealed a similar set of affected residues for I275A, including
+L250, L192, L195, I219, and I281. Notably, I219 is located in the P-loop, while
+L192 is near the acid loop and packs against α6, suggesting that mutation
+at I275 perturbs ligand interactions at the active site. I281, positioned at the
+C-terminal end of α6, is also affected. For E297A, deviations were
+detected at L110 in the N-terminus of the E-loop, V155 in “197”
+site,<sup><xref rid="R29" ref-type="bibr">29</xref></sup> and I281 in
+loop L18.</p><p id="P47">The correlation plot of <sup>15</sup>N amide chemical shifts (<xref rid="F8" ref-type="fig">Figure 8A</xref>) from
+VO<sub>4</sub><sup>2−</sup>- binding reveals additional perturbations
+in the protein backbone of the I275A and E297A variants. Affected residues
+include L232, A264, and K292. The connection between L232 in helix α4 and
+the acid loop has been reported previously, as this residue consistently
+exhibits perturbations upon mutations within the acid loop.<sup><xref rid="R34" ref-type="bibr">34</xref></sup> Similarly, residues near Q262, including
+A264 show clear chemical shift perturbations. K292, located in the allosteric
+helix α7, also displays significant deviations relative to the wild
+type.</p><p id="P48">In the E297A variant, chemical shit deviations extend to multiple
+regions: S80 in β3, T177 in the acid loop, T263 in Q-loop, G283 in L18,
+as well as W291, K292, and D298 in α7. Notably, S80 lies within the
+78–95 peptide segment, which undergoes enhanced amide exchange with
+deuterated buffer upon binding of the allosteric inhibitor BB3.<sup><xref rid="R28" ref-type="bibr">28</xref></sup></p><p id="P49">Amide proton shift deviations (<xref rid="F8" ref-type="fig">Figure
+8A</xref>) further highlight structural disruptions in I275A, particularly
+in the N-terminal helices α1’ and α2’ (D11, W16).
+Additional effects are observed at A77 (immediately preceding β3), A264
+(following the Q-loop), and A278 (within α6). For E297A, significant
+perturbations are detected in I10 (in α1’), A27 (after
+α2’), G183 and V184 (acid loop), A228, Q262, V274 (in α6),
+and G283 (in L18).</p></sec><sec id="S14"><title>Alteration of Allosteric Communities.</title><p id="P50">We have investigated allosteric interactions in PTP1B using community
+network analysis derived from molecular dynamics simulations.<sup><xref rid="R64" ref-type="bibr">64</xref>,<xref rid="R65" ref-type="bibr">65</xref></sup> In WT PTP1B (<xref rid="F9" ref-type="fig">Fig.
+9</xref> and <xref rid="SD1" ref-type="supplementary-material">SI Fig.
+7</xref>), the acid loop and α7 helix cluster belong to the same
+community (light brown) and are dynamically coupled, consistent with prior
+reports.<sup><xref rid="R27" ref-type="bibr">27</xref>,<xref rid="R29" ref-type="bibr">29</xref>,<xref rid="R31" ref-type="bibr">31</xref>,<xref rid="R35" ref-type="bibr">35</xref>,<xref rid="R42" ref-type="bibr">42</xref>,<xref rid="R61" ref-type="bibr">61</xref></sup> In both E297A and I275A, however, this community splits:
+α7 forms an independent community, indicating destabilization of
+α7 and loss of coupling with the acid loop. Previous studies have shown
+that destabilization of α7 promotes the open (inactive) conformation of
+the acid loop.<sup><xref rid="R27" ref-type="bibr">27</xref>,<xref rid="R29" ref-type="bibr">29</xref>,<xref rid="R31" ref-type="bibr">31</xref>,<xref rid="R42" ref-type="bibr">42</xref>,<xref rid="R61" ref-type="bibr">61</xref></sup> Although the mutation sites are about 20
+Å apart, E297A and I275A may inhibit PTP1B activity via a similar
+mechanism.</p><p id="P51">Differences emerge in the L11 community (dark brown), another key
+feature in the allosteric regulation of acid loop dynamics. In WT PTP1B, the L11
+community (dark brown) spans the central β-sheet adjacent to the acid
+loop, E-loop, and P-loop. β-sheets have been shown to facilitate
+long-range correlations in proteins, which could link L11 to these important
+loops.<sup><xref rid="R66" ref-type="bibr">66</xref></sup> In I275A, L11
+is isolated from the β-sheet, while in E297A, L11 and the central
+β-sheet merge with the S-loop community (red), which is directly
+C-terminal to the α3 helix. Both NMR and computational studies have
+implicated this region in modulating acid loop dynamics and PTP1B
+activity.<sup><xref rid="R67" ref-type="bibr">67</xref>–<xref rid="R70" ref-type="bibr">70</xref></sup> Thus, differences in the
+allosteric organization of L11 likely contributes to the distinct catalytic
+behavior of the two mutants.</p><p id="P52">Beyond these structural rearrangements, mutations also reshape the
+allosteric network governing substrate recognition. In particular, the pTyr loop
+community (orange in WT and I275A) splits into two communities in E297A. Since
+the pTyr loop harbors key residues for peptide binding, its dynamic decoupling
+from adjacent loops in E297A is likely to alter binding affinity. In WT PTP1B,
+the Q-loop and the N-terminal region of α6 belong to the same community
+(gold), which also includes G220 and I219 of the catalytic P-loop. By contrast,
+in both E297A and I275A, the Q-loop and these P-loop residues disengage from
+α6 and instead couple with the c-terminal end of α4 (light pink).
+Both α4 and α6 have been implicated in regulating PTP1B
+activity;<sup><xref rid="R31" ref-type="bibr">31</xref>,<xref rid="R34" ref-type="bibr">34</xref>,<xref rid="R35" ref-type="bibr">35</xref>,<xref rid="R69" ref-type="bibr">69</xref></sup> suggesting
+that altered connectivity between these elements (i.e., the Q-loop and P-loop)
+contributes to changes in activity and substrate recognition.</p><p id="P53">In WT PTP1B, the P-loop and E-loop belong to the same community (light
+green). However, in both E297A and I275A, the two loops separate into distinct
+communities. Prior work has shown that the E-loop is coordinated with the
+P-loop, and its motions are further correlated with the acid loop in WT
+PTP1B.<sup><xref rid="R60" ref-type="bibr">60</xref>,<xref rid="R71" ref-type="bibr">71</xref></sup> Furthermore, increased flexibility in
+the E-loop (<xref rid="F4" ref-type="fig">Figure 4</xref>) has been suggested to
+influence both substrate binding and catalytic activity.<sup><xref rid="R60" ref-type="bibr">60</xref></sup> Altogether, the differential alterations
+in catalytically important loops — the acid loop, pTyr loop, Q-loop,
+P-loop, and E-loop — are likely to contribute to altered
+substrate-specificity. To identify the most influential structural elements
+within the correlation network, we computed eigenvector centrality from the
+correlation coefficient matrix.<sup><xref rid="R53" ref-type="bibr">53</xref></sup> Eigenvector centrality can measure the strength of each
+residue’s connectivity and communication in the correlation network,
+where a large eigenvector centrality represents a large influence on the
+network.<sup><xref rid="R53" ref-type="bibr">53</xref></sup> Previous
+computational studies using dynamic cross-correlation identified the acid loop
+and nearby regions, such as α3, as displaying high eigenvector
+centrality.<sup><xref rid="R71" ref-type="bibr">71</xref></sup>
+Consistent with these findings, our analysis highlights high centrality for
+residues in the acid loop, as well as in α7 (SI Figure 8). Although
+α3 residues exhibit low centrality in WT PTP1B, both E297A and I275A
+display the largest increases in centrality within α3 and α7
+compared to WT. Prior studies have reported dynamic coupling between these
+helices, suggesting they jointly regulate acid loop dynamics.<sup><xref rid="R31" ref-type="bibr">31</xref>,<xref rid="R35" ref-type="bibr">35</xref>,<xref rid="R42" ref-type="bibr">42</xref>,<xref rid="R61" ref-type="bibr">61</xref></sup> Despite evidence of α7
+destabilization in both mutants, its motions remain central to PTP1B dynamics.
+Importantly, different communities exhibit distinct centrality changes across
+mutants: I275A shows large increases in the α1’ helix (dark blue),
+whereas E297A shows minimal changes in α1’ but strong centrality
+increases in the Q-loop/P-loop community (light pink). These mutation-specific
+alterations in network centrality ultimately lead to differential substrate
+interactions and altered catalytic constants.</p></sec></sec><sec id="S15"><title>Conclusions</title><p id="P54">Enzymes exist as ensembles of conformations, each with distinct
+ligand-binding affinities and catalytic efficiencies. To rationalize the observed
+changes in kinetic parameters, we propose a kinetic model analogous to those
+described previously.<sup><xref rid="R72" ref-type="bibr">72</xref>,<xref rid="R73" ref-type="bibr">73</xref></sup> Our kinetic, computational, and NMR data
+indicate that K<sub>i,1</sub> is biased in WT to favor the E* state relative to
+I275A and E297A. This shift accounts for the primary effect of the
+mutants—reduced peptide K<sub>m</sub> values compared to WT—summarized
+in <xref rid="F10" ref-type="fig">Scheme 1</xref>.</p><p id="P55">From <xref rid="F10" ref-type="fig">Scheme 1</xref>, a Michaelis-Menten-like
+expression can be derived: <disp-formula id="FD3">
+<label>3</label>
+<ns1:math id="M3" display="block"><ns1:mrow><ns1:mi>v</ns1:mi><ns1:mo>=</ns1:mo><ns1:mfrac><ns1:mrow><ns1:msub><ns1:mi>V</ns1:mi><ns1:mrow><ns1:mi>m</ns1:mi><ns1:mo>,</ns1:mo><ns1:mi>e</ns1:mi><ns1:mi>f</ns1:mi><ns1:mi>f</ns1:mi></ns1:mrow></ns1:msub><ns1:mo stretchy="false">[</ns1:mo><ns1:mi>S</ns1:mi><ns1:mo stretchy="false">]</ns1:mo></ns1:mrow><ns1:mrow><ns1:msub><ns1:mi>K</ns1:mi><ns1:mrow><ns1:mi>m</ns1:mi><ns1:mo>,</ns1:mo><ns1:mi>e</ns1:mi><ns1:mi>f</ns1:mi><ns1:mi>f</ns1:mi></ns1:mrow></ns1:msub><ns1:mo stretchy="false">[</ns1:mo><ns1:mi>S</ns1:mi><ns1:mo stretchy="false">]</ns1:mo></ns1:mrow></ns1:mfrac></ns1:mrow></ns1:math>
+</disp-formula></p><p id="P56">Here, the effective kinetic constants are modified by additional equilibria
+(K<sub>i,1</sub> and K<sub>i,2</sub>). We propose that the mutations alter these
+equilibria, shifting the balance between more versus less active and
+binding-competent versus incompetent ensembles. Moreover, the distinct effects on
+k<sub>cat</sub> suggest that mutations differentially perturb K<sub>i,2</sub> in
+a substrate-dependent manner.</p><p id="P57">Accordingly, the effective parameters are: <disp-formula id="FD4">
+<label>4</label>
+<ns1:math id="M4" display="block"><ns1:mrow><ns1:msub><ns1:mi>K</ns1:mi><ns1:mrow><ns1:mi>m</ns1:mi><ns1:mo>,</ns1:mo><ns1:mi>e</ns1:mi><ns1:mi>f</ns1:mi><ns1:mi>f</ns1:mi></ns1:mrow></ns1:msub><ns1:mo>=</ns1:mo><ns1:msub><ns1:mi>K</ns1:mi><ns1:mi>m</ns1:mi></ns1:msub><ns1:mfrac><ns1:mrow><ns1:mn>1</ns1:mn><ns1:mo>+</ns1:mo><ns1:msup><ns1:mrow><ns1:mfenced><ns1:mrow><ns1:msub><ns1:mi>K</ns1:mi><ns1:mrow><ns1:mi>i</ns1:mi><ns1:mo>,</ns1:mo><ns1:mn>1</ns1:mn></ns1:mrow></ns1:msub></ns1:mrow></ns1:mfenced></ns1:mrow><ns1:mrow><ns1:mo>−</ns1:mo><ns1:mn>1</ns1:mn></ns1:mrow></ns1:msup></ns1:mrow><ns1:mrow><ns1:mn>1</ns1:mn><ns1:mo>+</ns1:mo><ns1:msup><ns1:mrow><ns1:mfenced><ns1:mrow><ns1:msub><ns1:mi>K</ns1:mi><ns1:mrow><ns1:mi>i</ns1:mi><ns1:mo>,</ns1:mo><ns1:mn>2</ns1:mn></ns1:mrow></ns1:msub></ns1:mrow></ns1:mfenced></ns1:mrow><ns1:mrow><ns1:mo>−</ns1:mo><ns1:mn>1</ns1:mn></ns1:mrow></ns1:msup></ns1:mrow></ns1:mfrac></ns1:mrow></ns1:math>
+</disp-formula>
+<disp-formula id="FD5">
+<label>5</label>
+<ns1:math id="M5" display="block"><ns1:mrow><ns1:msub><ns1:mi>V</ns1:mi><ns1:mrow><ns1:mi>m</ns1:mi><ns1:mo>,</ns1:mo><ns1:mi>e</ns1:mi><ns1:mi>f</ns1:mi><ns1:mi>f</ns1:mi></ns1:mrow></ns1:msub><ns1:mo>=</ns1:mo><ns1:mfrac><ns1:mrow><ns1:msub><ns1:mi>V</ns1:mi><ns1:mi>m</ns1:mi></ns1:msub></ns1:mrow><ns1:mrow><ns1:mn>1</ns1:mn><ns1:mo>+</ns1:mo><ns1:msup><ns1:mrow><ns1:mfenced><ns1:mrow><ns1:msub><ns1:mi>K</ns1:mi><ns1:mrow><ns1:mi>i</ns1:mi><ns1:mo>,</ns1:mo><ns1:mn>2</ns1:mn></ns1:mrow></ns1:msub></ns1:mrow></ns1:mfenced></ns1:mrow><ns1:mrow><ns1:mo>−</ns1:mo><ns1:mn>1</ns1:mn></ns1:mrow></ns1:msup></ns1:mrow></ns1:mfrac></ns1:mrow></ns1:math>
+</disp-formula> with inhibitory equilibrium constants defined as K<sub>i,1</sub> =
+[E]/[E*] and K<sub>i,2</sub> = [ES]/[(E**S)].</p><p id="P58">Overall, these findings demonstrate that allosteric mutations reshape the
+PTP1B energy landscape to regulate both substrate binding and catalysis. They
+further suggest that studies of enzyme allostery based on small-molecule substrates
+may not fully capture the cellular function of an enzyme compared to the more
+natural peptide substrates.</p></sec><sec sec-type="supplementary-material" id="SM1"><title>Supplementary Material</title><supplementary-material id="SD1" position="float" content-type="local-data" orientation="portrait"><label>supplementary</label><media ns0:href="NIHMS2139285-supplement-supplementary.docx" id="d67e1545" position="anchor" orientation="portrait" /></supplementary-material><p id="P59"><xref rid="SD1" ref-type="supplementary-material">SI Table 1</xref>
+containing oligonucleotide sequences; <xref rid="SD1" ref-type="supplementary-material">SI Table 2</xref> containing enzyme kinetic
+data; <xref rid="SD1" ref-type="supplementary-material">SI Table 3</xref> containing
+NMR relaxation rates; <xref rid="SD1" ref-type="supplementary-material">SI Figure
+1</xref> showing enzyme reaction progress curves; <xref rid="SD1" ref-type="supplementary-material">SI Figure 2</xref> showing fits to kinetic
+data from <xref rid="SD1" ref-type="supplementary-material">SI Figure 1</xref>;
+<xref rid="SD1" ref-type="supplementary-material">SI Figure
+3</xref>–<xref rid="SD1" ref-type="supplementary-material">4</xref>
+showing analysis of Molecular Dynamics simulations; <xref rid="SD1" ref-type="supplementary-material">SI Figure 5</xref> showing NMR relaxation
+dispersion curves; <xref rid="SD1" ref-type="supplementary-material">SI Figure
+6</xref> showing NMR chemical shift perturbations; <xref rid="SD1" ref-type="supplementary-material">SI Figure 7</xref> showing Eigenvector
+analysis of WT and mutants;</p></sec></body><back><ack id="S16"><title>Funding Sources</title><p id="P61">JPL acknowledges funding from NIH R01 GM112781, VSB acknowledges funding
+from the NSF grant # 2412821, RA acknowledges research was supported by the National
+Institute Of General Medical Sciences of the National Institutes of Health under
+Award Number T32GM149438. The content is solely the responsibility of the authors
+and does not necessarily represent the official views of the National Institutes of
+Health. This material is based upon work supported by the National Science
+Foundation Graduate Research Fellowship Program under Grant No DGE-2139841 to RA.
+Any opinions, findings, and conclusions or recommendations expressed in this
+material are those of the authors and do not necessarily reflect the views of the
+National Science Foundation.”</p></ack><fn-group><fn id="FN2"><p id="P62">Accession Codes:</p><p id="P63">(PTP1B, UniProtKB: <ext-link ext-link-type="pmc:entrez-protein" ns0:href="P18031">P18031</ext-link>)</p></fn></fn-group><ref-list><title>REFERENCES</title><ref id="R1"><label>(1)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Feldhammer</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Uetani</surname><given-names>N</given-names></name>; <name name-style="western"><surname>Miranda-Saavedra</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Tremblay</surname><given-names>ML</given-names></name>
+<article-title>PTP1B: A Simple Enzyme for a Complex World</article-title>.
+<source>Crit Rev Biochem Mol Biol</source>
+<year>2013</year>, <volume>48</volume> (<issue>5</issue>),
+<fpage>430</fpage>–<lpage>445</lpage>. <pub-id pub-id-type="doi">10.3109/10409238.2013.819830</pub-id>.<pub-id pub-id-type="pmid">23879520</pub-id>
+</mixed-citation></ref><ref id="R2"><label>(2)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Zhang</surname><given-names>Z-Y</given-names></name>
+<article-title>Chemical and Mechanistic Approaches to the Study of Protein
+Tyrosine Phosphatases</article-title>. <source>Acc. Chem. Res</source>
+<year>2003</year>, <volume>36</volume> (<issue>6</issue>),
+<fpage>385</fpage>–<lpage>392</lpage>. <pub-id pub-id-type="doi">10.1021/ar020122r</pub-id>.<pub-id pub-id-type="pmid">12809524</pub-id>
+</mixed-citation></ref><ref id="R3"><label>(3)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Yu</surname><given-names>Z-H</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Z-Y</given-names></name>
+<article-title>Regulatory Mechanisms and Novel Therapeutic Targeting Strategies
+for Protein Tyrosine Phosphatases</article-title>. <source>Chem. Rev</source>
+<year>2018</year>, <volume>118</volume> (<issue>3</issue>),
+<fpage>1069</fpage>–<lpage>1091</lpage>. <pub-id pub-id-type="doi">10.1021/acs.chemrev.7b00105</pub-id>.<pub-id pub-id-type="pmid">28541680</pub-id>
+<pub-id pub-id-type="pmcid">PMC5812791</pub-id></mixed-citation></ref><ref id="R4"><label>(4)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Shen</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Crean</surname><given-names>RM</given-names></name>; <name name-style="western"><surname>Olsen</surname><given-names>KJ</given-names></name>; <name name-style="western"><surname>Corbella</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Calixto</surname><given-names>AR</given-names></name>; <name name-style="western"><surname>Richan</surname><given-names>T</given-names></name>; <name name-style="western"><surname>Brandao</surname><given-names>TAS</given-names></name>; <name name-style="western"><surname>Berry</surname><given-names>RD</given-names></name>; <name name-style="western"><surname>Tolman</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Loria</surname><given-names>JP</given-names></name>; <name name-style="western"><surname>Johnson</surname><given-names>SJ</given-names></name>; <name name-style="western"><surname>Kamerlin</surname><given-names>SCL</given-names></name>; <name name-style="western"><surname>Hengge</surname><given-names>AC</given-names></name>
+<article-title>Insights into the Importance of WPD-Loop Sequence for Activity
+and Structure in Protein Tyrosine Phosphatases</article-title>. <source>Chem Sci</source>
+<year>2022</year>, <volume>13</volume> (<issue>45</issue>),
+<fpage>13524</fpage>–<lpage>13540</lpage>. <pub-id pub-id-type="doi">10.1039/d2sc04135a</pub-id>.<pub-id pub-id-type="pmid">36507179</pub-id>
+<pub-id pub-id-type="pmcid">PMC9682893</pub-id></mixed-citation></ref><ref id="R5"><label>(5)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Whittier</surname><given-names>SK</given-names></name>; <name name-style="western"><surname>Hengge</surname><given-names>AC</given-names></name>; <name name-style="western"><surname>Loria</surname><given-names>JP</given-names></name>
+<article-title>Conformational Motions Regulate Phosphoryl Transfer in Related
+Protein Tyrosine Phosphatases</article-title>. <source>Science</source>
+<year>2013</year>, <volume>341</volume> (<issue>6148</issue>),
+<fpage>899</fpage>–<lpage>903</lpage>. <pub-id pub-id-type="doi">10.1126/science.1241735</pub-id>.<pub-id pub-id-type="pmid">23970698</pub-id>
+<pub-id pub-id-type="pmcid">PMC4078984</pub-id></mixed-citation></ref><ref id="R6"><label>(6)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Khajehpour</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>L</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Zhadin</surname><given-names>N</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>ZY</given-names></name>; <name name-style="western"><surname>Callender</surname><given-names>R</given-names></name>
+<article-title>Loop Dynamics and Ligand Binding Kinetics in the Reaction
+Catalyzed by the Yersinia Protein Tyrosine Phosphatase</article-title>.
+<source>Biochemistry</source>
+<year>2007</year>, <volume>46</volume> (<issue>14</issue>),
+<fpage>4370</fpage>–<lpage>4378</lpage>. <pub-id pub-id-type="doi">10.1021/bi602335x</pub-id>.<pub-id pub-id-type="pmid">17352459</pub-id>
+</mixed-citation></ref><ref id="R7"><label>(7)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Zhang</surname><given-names>ZY</given-names></name>; <name name-style="western"><surname>Maclean</surname><given-names>D</given-names></name>; <name name-style="western"><surname>McNamara</surname><given-names>DJ</given-names></name>; <name name-style="western"><surname>Sawyer</surname><given-names>TK</given-names></name>; <name name-style="western"><surname>Dixon</surname><given-names>JE</given-names></name>
+<article-title>Protein Tyrosine Phosphatase Substrate Specificity: Size and
+Phosphotyrosine Positioning Requirements in Peptide
+Substrates</article-title>. <source>Biochemistry</source>
+<year>1994</year>, <volume>33</volume> (<issue>8</issue>),
+<fpage>2285</fpage>–<lpage>2290</lpage>.<pub-id pub-id-type="pmid">7509638</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/bi00174a040</pub-id></mixed-citation></ref><ref id="R8"><label>(8)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Zhang</surname><given-names>ZY</given-names></name>; <name name-style="western"><surname>Thieme-Sefler</surname><given-names>AM</given-names></name>; <name name-style="western"><surname>Maclean</surname><given-names>D</given-names></name>; <name name-style="western"><surname>McNamara</surname><given-names>DJ</given-names></name>; <name name-style="western"><surname>Dobrusin</surname><given-names>EM</given-names></name>; <name name-style="western"><surname>Sawyer</surname><given-names>TK</given-names></name>; <name name-style="western"><surname>Dixon</surname><given-names>JE</given-names></name>
+<article-title>Substrate Specificity of the Protein Tyrosine
+Phosphatases</article-title>. <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<year>1993</year>, <volume>90</volume> (<issue>10</issue>),
+<fpage>4446</fpage>–<lpage>4450</lpage>.<pub-id pub-id-type="pmid">7685104</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.90.10.4446</pub-id><pub-id pub-id-type="pmcid">PMC46528</pub-id></mixed-citation></ref><ref id="R9"><label>(9)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Sarmiento</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>Y</given-names></name>; <name name-style="western"><surname>Gordon</surname><given-names>SJ</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>ZY</given-names></name>
+<article-title>Molecular Basis for Substrate Specificity of Protein-Tyrosine
+Phosphatase 1B</article-title>. <source>The Journal of biological chemistry</source>
+<year>1998</year>, <volume>273</volume> (<issue>41</issue>),
+<fpage>26368</fpage>–<lpage>26374</lpage>.<pub-id pub-id-type="pmid">9756867</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.273.41.26368</pub-id></mixed-citation></ref><ref id="R10"><label>(10)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Tonks</surname><given-names>NK</given-names></name>; <name name-style="western"><surname>Neel</surname><given-names>BG</given-names></name>
+<article-title>Combinatorial Control of the Specificity of Protein Tyrosine
+Phosphatases</article-title>. <source>Curr Opin Cell Biol</source>
+<year>2001</year>, <volume>13</volume> (<issue>2</issue>),
+<fpage>182</fpage>–<lpage>195</lpage>. <pub-id pub-id-type="doi">10.1016/s0955-0674(00)00196-4</pub-id>.<pub-id pub-id-type="pmid">11248552</pub-id>
+</mixed-citation></ref><ref id="R11"><label>(11)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Mertins</surname><given-names>P</given-names></name>; <name name-style="western"><surname>Eberl</surname><given-names>HC</given-names></name>; <name name-style="western"><surname>Renkawitz</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Olsen</surname><given-names>JV</given-names></name>; <name name-style="western"><surname>Tremblay</surname><given-names>ML</given-names></name>; <name name-style="western"><surname>Mann</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Ullrich</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Daub</surname><given-names>H</given-names></name>
+<article-title>Investigation of Protein-Tyrosine Phosphatase 1B Function by
+Quantitative Proteomics</article-title>. <source>Mol Cell Proteomics</source>
+<year>2008</year>, <volume>7</volume> (<issue>9</issue>),
+<fpage>1763</fpage>–<lpage>1777</lpage>. <pub-id pub-id-type="doi">10.1074/mcp.M800196-MCP200</pub-id>.<pub-id pub-id-type="pmid">18515860</pub-id>
+<pub-id pub-id-type="pmcid">PMC2556021</pub-id></mixed-citation></ref><ref id="R12"><label>(12)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Sarmiento</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Puius</surname><given-names>YA</given-names></name>; <name name-style="western"><surname>Vetter</surname><given-names>SW</given-names></name>; <name name-style="western"><surname>Keng</surname><given-names>Y-F</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>L</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>Y</given-names></name>; <name name-style="western"><surname>Lawrence</surname><given-names>DS</given-names></name>; <name name-style="western"><surname>Almo</surname><given-names>SC</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Z-Y</given-names></name>
+<article-title>Structural Basis of Plasticity in Protein Tyrosine Phosphatase 1B
+Substrate Recognition</article-title>,. <source>Biochemistry</source>
+<year>2000</year>, <volume>39</volume> (<issue>28</issue>),
+<fpage>8171</fpage>–<lpage>8179</lpage>. <pub-id pub-id-type="doi">10.1021/bi000319w</pub-id>.<pub-id pub-id-type="pmid">10889023</pub-id>
+</mixed-citation></ref><ref id="R13"><label>(13)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Ferrari</surname><given-names>E</given-names></name>; <name name-style="western"><surname>Tinti</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Costa</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Corallino</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Nardozza</surname><given-names>AP</given-names></name>; <name name-style="western"><surname>Chatraryamontri</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Ceol</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Cesareni</surname><given-names>G</given-names></name>; <name name-style="western"><surname>Castagnoli</surname><given-names>L</given-names></name>
+<article-title>Identification of New Substrates of the Protein-Tyrosine
+Phosphatase PTP1B by Bayesian Integration of Proteome
+Evidence</article-title>. <source>J Biol Chem</source>
+<year>2011</year>, <volume>286</volume> (<issue>6</issue>),
+<fpage>4173</fpage>–<lpage>4185</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M110.157420</pub-id>.<pub-id pub-id-type="pmid">21123182</pub-id>
+<pub-id pub-id-type="pmcid">PMC3039405</pub-id></mixed-citation></ref><ref id="R14"><label>(14)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Salmeen</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Andersen</surname><given-names>JN</given-names></name>; <name name-style="western"><surname>Myers</surname><given-names>MP</given-names></name>; <name name-style="western"><surname>Tonks</surname><given-names>NK</given-names></name>; <name name-style="western"><surname>Barford</surname><given-names>D</given-names></name>
+<article-title>Molecular Basis for the Dephosphorylation of the Activation
+Segment of the Insulin Receptor by Protein Tyrosine Phosphatase
+1B</article-title>. <source>Mol Cell</source>
+<year>2000</year>, <volume>6</volume> (<issue>6</issue>),
+<fpage>1401</fpage>–<lpage>1412</lpage>.<pub-id pub-id-type="pmid">11163213</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s1097-2765(00)00137-4</pub-id></mixed-citation></ref><ref id="R15"><label>(15)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Myers</surname><given-names>MP</given-names></name>; <name name-style="western"><surname>Andersen</surname><given-names>JN</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Tremblay</surname><given-names>ML</given-names></name>; <name name-style="western"><surname>Horvath</surname><given-names>CM</given-names></name>; <name name-style="western"><surname>Parisien</surname><given-names>J-P</given-names></name>; <name name-style="western"><surname>Salmeen</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Barford</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Tonks</surname><given-names>NK</given-names></name>
+<article-title>TYK2 and JAK2 Are Substrates of Protein-Tyrosine Phosphatase 1B
+*</article-title>. <source>Journal of Biological Chemistry</source>
+<year>2001</year>, <volume>276</volume> (<issue>51</issue>),
+<fpage>47771</fpage>–<lpage>47774</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.C100583200</pub-id>.<pub-id pub-id-type="pmid">11694501</pub-id>
+</mixed-citation></ref><ref id="R16"><label>(16)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Bakke</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Haj</surname><given-names>FG</given-names></name>
+<article-title>Protein-Tyrosine Phosphatase 1B Substrates and Metabolic
+Regulation</article-title>. <source>Semin Cell Dev Biol</source>
+<year>2015</year>, <volume>0</volume>,
+<fpage>58</fpage>–<lpage>65</lpage>. <pub-id pub-id-type="doi">10.1016/j.semcdb.2014.09.020</pub-id>.<pub-id pub-id-type="pmcid">PMC4339617</pub-id><pub-id pub-id-type="pmid">25263014</pub-id></mixed-citation></ref><ref id="R17"><label>(17)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Ren</surname><given-names>L</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>X</given-names></name>; <name name-style="western"><surname>Luechapanichkul</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Selner</surname><given-names>NG</given-names></name>; <name name-style="western"><surname>Meyer</surname><given-names>TM</given-names></name>; <name name-style="western"><surname>Wavreille</surname><given-names>AS</given-names></name>; <name name-style="western"><surname>Chan</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Iorio</surname><given-names>C</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>X</given-names></name>; <name name-style="western"><surname>Neel</surname><given-names>BG</given-names></name>; <name name-style="western"><surname>Pei</surname><given-names>D</given-names></name>
+<article-title>Substrate Specificity of Protein Tyrosine Phosphatases 1B,
+RPTPalpha, SHP-1, and SHP-2</article-title>. <source>Biochemistry</source>
+<year>2011</year>, <volume>50</volume> (<issue>12</issue>),
+<fpage>2339</fpage>–<lpage>2356</lpage>. <pub-id pub-id-type="doi">10.1021/bi1014453</pub-id>.<pub-id pub-id-type="pmid">21291263</pub-id>
+<pub-id pub-id-type="pmcid">PMC3074353</pub-id></mixed-citation></ref><ref id="R18"><label>(18)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Selner</surname><given-names>NG</given-names></name>; <name name-style="western"><surname>Luechapanichkul</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>X</given-names></name>; <name name-style="western"><surname>Neel</surname><given-names>BG</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Z-Y</given-names></name>; <name name-style="western"><surname>Knapp</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Bell</surname><given-names>CE</given-names></name>; <name name-style="western"><surname>Pei</surname><given-names>D</given-names></name>
+<article-title>Diverse Levels of Sequence Selectivity and Catalytic Efficiency
+of Protein-Tyrosine Phosphatases</article-title>.
+<source>Biochemistry</source>
+<year>2014</year>, <volume>53</volume> (<issue>2</issue>),
+<fpage>397</fpage>–<lpage>412</lpage>. <pub-id pub-id-type="doi">10.1021/bi401223r</pub-id>.<pub-id pub-id-type="pmid">24359314</pub-id>
+<pub-id pub-id-type="pmcid">PMC3954597</pub-id></mixed-citation></ref><ref id="R19"><label>(19)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Denu</surname><given-names>JM</given-names></name>; <name name-style="western"><surname>Dixon</surname><given-names>JE</given-names></name>
+<article-title>Protein Tyrosine Phosphatases: Mechanisms of Catalysis and
+Regulation</article-title>. <source>Current Opinion in Chemical Biology</source>
+<year>1998</year>, <volume>2</volume> (<issue>5</issue>),
+<fpage>633</fpage>–<lpage>641</lpage>. <pub-id pub-id-type="doi">10.1016/S1367-5931(98)80095-1</pub-id>.<pub-id pub-id-type="pmid">9818190</pub-id>
+</mixed-citation></ref><ref id="R20"><label>(20)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Salmeen</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Barford</surname><given-names>D</given-names></name>
+<article-title>Functions and Mechanisms of Redox Regulation of Cysteine-Based
+Phosphatases</article-title>. <source>Antioxidants &amp; Redox Signaling</source>
+<year>2005</year>, <volume>7</volume> (<issue>5–6</issue>),
+<fpage>560</fpage>–<lpage>577</lpage>. <pub-id pub-id-type="doi">10.1089/ars.2005.7.560</pub-id>.<pub-id pub-id-type="pmid">15890001</pub-id>
+</mixed-citation></ref><ref id="R21"><label>(21)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Dadke</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Cotteret</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Yip</surname><given-names>SC</given-names></name>; <name name-style="western"><surname>Jaffer</surname><given-names>ZM</given-names></name>; <name name-style="western"><surname>Haj</surname><given-names>F</given-names></name>; <name name-style="western"><surname>Ivanov</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Rauscher</surname><given-names>F</given-names></name>; <name name-style="western"><surname>Shuai</surname><given-names>K</given-names></name>; <name name-style="western"><surname>Ng</surname><given-names>T</given-names></name>; <name name-style="western"><surname>Neel</surname><given-names>BG</given-names></name>; <name name-style="western"><surname>Chernoff</surname><given-names>J</given-names></name>
+<article-title>Regulation of Protein Tyrosine Phosphatase 1B by
+Sumoylation</article-title>. <source>Nat Cell Biol</source>
+<year>2007</year>, <volume>9</volume> (<issue>1</issue>),
+<fpage>80</fpage>–<lpage>85</lpage>. <pub-id pub-id-type="doi">10.1038/ncb1522</pub-id>.<pub-id pub-id-type="pmid">17159996</pub-id>
+</mixed-citation></ref><ref id="R22"><label>(22)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Dadke</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Kusari</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Kusari</surname><given-names>J</given-names></name>
+<article-title>Phosphorylation and Activation of Protein Tyrosine Phosphatase
+(PTP) 1B by Insulin Receptor</article-title>. <source>Mol Cell Biochem</source>
+<year>2001</year>, <volume>221</volume> (<issue>1</issue>),
+<fpage>147</fpage>–<lpage>154</lpage>. <pub-id pub-id-type="doi">10.1023/A:1010909031310</pub-id>.<pub-id pub-id-type="pmid">11506178</pub-id>
+</mixed-citation></ref><ref id="R23"><label>(23)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Bandyopadhyay</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Kusari</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Kenner</surname><given-names>KA</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>F</given-names></name>; <name name-style="western"><surname>Chernoff</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Gustafson</surname><given-names>TA</given-names></name>; <name name-style="western"><surname>Kusari</surname><given-names>J</given-names></name>
+<article-title>Protein-Tyrosine Phosphatase 1B Complexes with the Insulin
+Receptor in Vivo and Is Tyrosine-Phosphorylated in the Presence of
+Insulin</article-title>. <source>The Journal of biological chemistry</source>
+<year>1997</year>, <volume>272</volume> (<issue>3</issue>),
+<fpage>1639</fpage>–<lpage>1645</lpage>.<pub-id pub-id-type="pmid">8999839</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.272.3.1639</pub-id></mixed-citation></ref><ref id="R24"><label>(24)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Flint</surname><given-names>AJ</given-names></name>; <name name-style="western"><surname>Gebbink</surname><given-names>MF</given-names></name>; <name name-style="western"><surname>Franza</surname><given-names>BR</given-names></name>; <name name-style="western"><surname>Hill</surname><given-names>DE</given-names></name>; <name name-style="western"><surname>Tonks</surname><given-names>NK</given-names></name>
+<article-title>Multi-Site Phosphorylation of the Protein Tyrosine Phosphatase,
+PTP1B: Identification of Cell Cycle Regulated and Phorbol Ester Stimulated
+Sites of Phosphorylation</article-title>. <source>EMBO J</source>
+<year>1993</year>, <volume>12</volume> (<issue>5</issue>),
+<fpage>1937</fpage>–<lpage>1946</lpage>. <pub-id pub-id-type="doi">10.1002/j.1460-2075.1993.tb05843.x</pub-id>.<pub-id pub-id-type="pmid">8491187</pub-id>
+<pub-id pub-id-type="pmcid">PMC413415</pub-id></mixed-citation></ref><ref id="R25"><label>(25)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Frangioni</surname><given-names>JV</given-names></name>; <name name-style="western"><surname>Beahm</surname><given-names>PH</given-names></name>; <name name-style="western"><surname>Shifrin</surname><given-names>V</given-names></name>; <name name-style="western"><surname>Jost</surname><given-names>CA</given-names></name>; <name name-style="western"><surname>Neel</surname><given-names>BG</given-names></name>
+<article-title>The Nontransmembrane Tyrosine Phosphatase PTP-1B Localizes to the
+Endoplasmic Reticulum via Its 35 Amino Acid C-Terminal
+Sequence</article-title>. <source>Cell</source>
+<year>1992</year>, <volume>68</volume> (<issue>3</issue>),
+<fpage>545</fpage>–<lpage>560</lpage>.<pub-id pub-id-type="pmid">1739967</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0092-8674(92)90190-n</pub-id></mixed-citation></ref><ref id="R26"><label>(26)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Frangioni</surname><given-names>JV</given-names></name>; <name name-style="western"><surname>Oda</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Smith</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Salzman</surname><given-names>EW</given-names></name>; <name name-style="western"><surname>Neel</surname><given-names>BG</given-names></name>
+<article-title>Calpain-Catalyzed Cleavage and Subcellular Relocation of Protein
+Phosphotyrosine Phosphatase 1B (PTP-1B) in Human Platelets</article-title>.
+<source>Embo J</source>
+<year>1993</year>, <volume>12</volume> (<issue>12</issue>),
+<fpage>4843</fpage>–<lpage>4856</lpage>.<pub-id pub-id-type="pmid">8223493</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/j.1460-2075.1993.tb06174.x</pub-id><pub-id pub-id-type="pmcid">PMC413938</pub-id></mixed-citation></ref><ref id="R27"><label>(27)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Wiesmann</surname><given-names>C</given-names></name>; <name name-style="western"><surname>Barr</surname><given-names>KJ</given-names></name>; <name name-style="western"><surname>Kung</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Erlanson</surname><given-names>DA</given-names></name>; <name name-style="western"><surname>Shen</surname><given-names>W</given-names></name>; <name name-style="western"><surname>Fahr</surname><given-names>BJ</given-names></name>; <name name-style="western"><surname>Zhong</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>L</given-names></name>; <name name-style="western"><surname>Randal</surname><given-names>M</given-names></name>; <name name-style="western"><surname>McDowell</surname><given-names>RS</given-names></name>; <name name-style="western"><surname>Hansen</surname><given-names>SK</given-names></name>
+<article-title>Allosteric Inhibition of Protein Tyrosine Phosphatase
+1B</article-title>. <source>Nature Structural &amp; Molecular Biology</source>
+<year>2004</year>, <volume>11</volume> (<issue>8</issue>),
+<fpage>730</fpage>–<lpage>737</lpage>. <pub-id pub-id-type="doi">10.1038/nsmb803</pub-id>.<pub-id pub-id-type="pmid">15258570</pub-id></mixed-citation></ref><ref id="R28"><label>(28)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Woods</surname><given-names>VA</given-names></name>; <name name-style="western"><surname>Abzalimov</surname><given-names>RR</given-names></name>; <name name-style="western"><surname>Keedy</surname><given-names>DA</given-names></name>
+<article-title>Native Dynamics and Allosteric Responses in PTP1B Probed by
+High-resolution HDX-MS</article-title>. <source>Protein Sci</source>
+<year>2024</year>, <volume>33</volume> (<issue>6</issue>), <fpage>e5024</fpage>.
+<pub-id pub-id-type="doi">10.1002/pro.5024</pub-id>.<pub-id pub-id-type="pmid">38801229</pub-id>
+<pub-id pub-id-type="pmcid">PMC11129624</pub-id></mixed-citation></ref><ref id="R29"><label>(29)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Keedy</surname><given-names>DA</given-names></name>; <name name-style="western"><surname>Hill</surname><given-names>ZB</given-names></name>; <name name-style="western"><surname>Biel</surname><given-names>JT</given-names></name>; <name name-style="western"><surname>Kang</surname><given-names>E</given-names></name>; <name name-style="western"><surname>Rettenmaier</surname><given-names>TJ</given-names></name>; <name name-style="western"><surname>Brandao-Neto</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Pearce</surname><given-names>NM</given-names></name>; <name name-style="western"><surname>von Delft</surname><given-names>F</given-names></name>; <name name-style="western"><surname>Wells</surname><given-names>JA</given-names></name>; <name name-style="western"><surname>Fraser</surname><given-names>JS</given-names></name>
+<article-title>An Expanded Allosteric Network in PTP1B by Multitemperature
+Crystallography, Fragment Screening, and Covalent Tethering</article-title>.
+<source>eLife</source>
+<year>2018</year>, <volume>7</volume>. <pub-id pub-id-type="doi">10.7554/eLife.36307</pub-id>.<pub-id pub-id-type="pmcid">PMC6039181</pub-id><pub-id pub-id-type="pmid">29877794</pub-id></mixed-citation></ref><ref id="R30"><label>(30)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Chartier</surname><given-names>CA</given-names></name>; <name name-style="western"><surname>Woods</surname><given-names>VA</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y</given-names></name>; <name name-style="western"><surname>van Vlimmeren</surname><given-names>AE</given-names></name>; <name name-style="western"><surname>Johns</surname><given-names>AC</given-names></name>; <name name-style="western"><surname>Jovanovic</surname><given-names>M</given-names></name>; <name name-style="western"><surname>McDermott</surname><given-names>AE</given-names></name>; <name name-style="western"><surname>Keedy</surname><given-names>DA</given-names></name>; <name name-style="western"><surname>Shah</surname><given-names>NH</given-names></name>
+<article-title>Allosteric Regulation of the Tyrosine Phosphatase PTP1B by a
+Protein-Protein Interaction</article-title>. <source>Protein Sci</source>
+<year>2025</year>, <volume>34</volume> (<issue>1</issue>),
+<fpage>e70016</fpage>. <pub-id pub-id-type="doi">10.1002/pro.70016</pub-id>.<pub-id pub-id-type="pmid">39723820</pub-id>
+<pub-id pub-id-type="pmcid">PMC11670308</pub-id></mixed-citation></ref><ref id="R31"><label>(31)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Choy</surname><given-names>MS</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Y</given-names></name>; <name name-style="western"><surname>Machado</surname><given-names>L</given-names></name>; <name name-style="western"><surname>Kunze</surname><given-names>MBA</given-names></name>; <name name-style="western"><surname>Connors</surname><given-names>CR</given-names></name>; <name name-style="western"><surname>Wei</surname><given-names>X</given-names></name>; <name name-style="western"><surname>Lindorff-Larsen</surname><given-names>K</given-names></name>; <name name-style="western"><surname>Page</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Peti</surname><given-names>W</given-names></name>
+<article-title>Conformational Rigidity and Protein Dynamics at Distinct
+Timescales Regulate PTP1B Activity and Allostery</article-title>.
+<source>Mol Cell</source>
+<year>2017</year>, <volume>65</volume> (<issue>4</issue>),
+<fpage>644</fpage>–<lpage>658 e5</lpage>. <pub-id pub-id-type="doi">10.1016/j.molcel.2017.01.014</pub-id>.<pub-id pub-id-type="pmid">28212750</pub-id>
+<pub-id pub-id-type="pmcid">PMC5325675</pub-id></mixed-citation></ref><ref id="R32"><label>(32)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Montalibet</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Skorey</surname><given-names>K</given-names></name>; <name name-style="western"><surname>McKay</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Scapin</surname><given-names>G</given-names></name>; <name name-style="western"><surname>Asante-Appiah</surname><given-names>E</given-names></name>; <name name-style="western"><surname>Kennedy</surname><given-names>BP</given-names></name>
+<article-title>Residues Distant from the Active Site Influence Protein-Tyrosine
+Phosphatase 1B Inhibitor Binding*</article-title>. <source>Journal of Biological Chemistry</source>
+<year>2006</year>, <volume>281</volume> (<issue>8</issue>),
+<fpage>5258</fpage>–<lpage>5266</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M511546200</pub-id>.<pub-id pub-id-type="pmid">16332678</pub-id>
+</mixed-citation></ref><ref id="R33"><label>(33)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Xiao</surname><given-names>P</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>X</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>HM</given-names></name>; <name name-style="western"><surname>Fu</surname><given-names>XL</given-names></name>; <name name-style="western"><surname>Cui</surname><given-names>FA</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>X</given-names></name>; <name name-style="western"><surname>Wen</surname><given-names>SS</given-names></name>; <name name-style="western"><surname>Bi</surname><given-names>WX</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>JP</given-names></name>
+<article-title>The Second-Sphere Residue T263 Is Important for the Function and
+Catalytic Activity of PTP1B via Interaction with the
+WPD-Loop</article-title>. <source>Int J Biochem Cell Biol</source>
+<year>2014</year>, <volume>57</volume>,
+<fpage>84</fpage>–<lpage>95</lpage>. <pub-id pub-id-type="doi">10.1016/j.biocel.2014.10.004</pub-id>.<pub-id pub-id-type="pmid">25450460</pub-id>
+</mixed-citation></ref><ref id="R34"><label>(34)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Cui</surname><given-names>DS</given-names></name>; <name name-style="western"><surname>Beaumont</surname><given-names>V</given-names></name>; <name name-style="western"><surname>Ginther</surname><given-names>PS</given-names></name>; <name name-style="western"><surname>Lipchock</surname><given-names>JM</given-names></name>; <name name-style="western"><surname>Loria</surname><given-names>JP</given-names></name>
+<article-title>Leveraging Reciprocity to Identify and Characterize Unknown
+Allosteric Sites in Protein Tyrosine Phosphatases</article-title>. <source>J Mol Biol</source>
+<year>2017</year>, <volume>429</volume> (<issue>15</issue>),
+<fpage>2360</fpage>–<lpage>2372</lpage>. <pub-id pub-id-type="doi">10.1016/j.jmb.2017.06.009</pub-id>.<pub-id pub-id-type="pmid">28625849</pub-id>
+<pub-id pub-id-type="pmcid">PMC5549688</pub-id></mixed-citation></ref><ref id="R35"><label>(35)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Cui</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Lipchock</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Brookner</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Loria</surname><given-names>JP</given-names></name>
+<article-title>Uncovering the Molecular Interactions in the Catalytic Loop That
+Modulate the Conformational Dynamics in Protein Tyrosine Phosphatase
+1B</article-title>. <source>J. Am. Chem. Soc</source>
+<year>2019</year>, <volume>141</volume>,
+<fpage>12634</fpage>–<lpage>12647</lpage>.<pub-id pub-id-type="pmid">31339043</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/jacs.9b04470</pub-id><pub-id pub-id-type="pmcid">PMC8259405</pub-id></mixed-citation></ref><ref id="R36"><label>(36)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Zhang</surname><given-names>ZY</given-names></name>
+<article-title>Kinetic and Mechanistic Characterization of a Mammalian
+Protein-Tyrosine Phosphatase, PTP1</article-title>. <source>The Journal of biological chemistry</source>
+<year>1995</year>, <volume>270</volume> (<issue>19</issue>),
+<fpage>11199</fpage>–<lpage>11204</lpage>.<pub-id pub-id-type="pmid">7744751</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.270.19.11199</pub-id></mixed-citation></ref><ref id="R37"><label>(37)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Zhang</surname><given-names>ZY</given-names></name>; <name name-style="western"><surname>Maclean</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Thieme-Sefler</surname><given-names>AM</given-names></name>; <name name-style="western"><surname>Roeske</surname><given-names>RW</given-names></name>; <name name-style="western"><surname>Dixon</surname><given-names>JE</given-names></name>
+<article-title>A Continuous Spectrophotometric and Fluorimetric Assay for
+Protein Tyrosine Phosphatase Using Phosphotyrosine-Containing
+Peptides</article-title>. <source>Anal Biochem</source>
+<year>1993</year>, <volume>211</volume> (<issue>1</issue>),
+<fpage>7</fpage>–<lpage>15</lpage>. <pub-id pub-id-type="doi">10.1006/abio.1993.1224</pub-id>.<pub-id pub-id-type="pmid">7686722</pub-id>
+</mixed-citation></ref><ref id="R38"><label>(38)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Goličnik</surname><given-names>M</given-names></name>
+<article-title>Exact and Approximate Solutions for the Decades-Old
+Michaelis-Menten Equation: Progress-Curve Analysis through Integrated Rate
+Equations</article-title>. <source>Biochem Mol Biol Educ</source>
+<year>2011</year>, <volume>39</volume> (<issue>2</issue>),
+<fpage>117</fpage>–<lpage>125</lpage>. <pub-id pub-id-type="doi">10.1002/bmb.20479</pub-id>.<pub-id pub-id-type="pmid">21445903</pub-id>
+</mixed-citation></ref><ref id="R39"><label>(39)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Goudar</surname><given-names>CT</given-names></name>; <name name-style="western"><surname>Sonnad</surname><given-names>JR</given-names></name>; <name name-style="western"><surname>Duggleby</surname><given-names>RG</given-names></name>
+<article-title>Parameter Estimation Using a Direct Solution of the Integrated
+Michaelis-Menten Equation</article-title>. <source>Biochim Biophys Acta</source>
+<year>1999</year>, <volume>1429</volume> (<issue>2</issue>),
+<fpage>377</fpage>–<lpage>383</lpage>. <pub-id pub-id-type="doi">10.1016/s0167-4838(98)00247-7</pub-id>.<pub-id pub-id-type="pmid">9989222</pub-id>
+</mixed-citation></ref><ref id="R40"><label>(40)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Tugarinov</surname><given-names>V</given-names></name>; <name name-style="western"><surname>Sprangers</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Kay</surname><given-names>LE</given-names></name>
+<article-title>Probing Side-Chain Dynamics in the Proteasome by Relaxation
+Violated Coherence Transfer NMR Spectroscopy</article-title>. <source>J. Am. Chem. Soc</source>
+<year>2007</year>, <volume>129</volume> (<issue>6</issue>),
+<fpage>1743</fpage>–<lpage>1750</lpage>. <pub-id pub-id-type="doi">10.1021/ja067827z</pub-id>.<pub-id pub-id-type="pmid">17249677</pub-id>
+</mixed-citation></ref><ref id="R41"><label>(41)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Meier</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Yu-Chin</surname><given-names>L</given-names></name>; <name name-style="western"><surname>Koehn</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Vlattas</surname><given-names>I</given-names></name>; <name name-style="western"><surname>Wareing</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Jahnke</surname><given-names>W</given-names></name>; <name name-style="western"><surname>Wennogle</surname><given-names>LP</given-names></name>; <name name-style="western"><surname>Grzesiek</surname><given-names>S</given-names></name>
+<article-title>Backbone Resonance Assignments of the 298 Amino Acid Catalytic
+Domain of Protein Tyrosine Phosphatase 1B (PTP1B</article-title>. <source>J. Biomol. NMR</source>
+<year>2002</year>, <volume>24</volume> (<issue>2</issue>),
+<fpage>165</fpage>–<lpage>166</lpage>.<pub-id pub-id-type="pmid">12495035</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1023/a:1020949923448</pub-id></mixed-citation></ref><ref id="R42"><label>(42)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Torgeson</surname><given-names>KR</given-names></name>; <name name-style="western"><surname>Clarkson</surname><given-names>MW</given-names></name>; <name name-style="western"><surname>Kumar</surname><given-names>GS</given-names></name>; <name name-style="western"><surname>Page</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Peti</surname><given-names>W</given-names></name>
+<article-title>Cooperative Dynamics across Distinct Structural Elements Regulate
+PTP1B Activity</article-title>. <source>J Biol Chem</source>
+<year>2020</year>, <volume>295</volume> (<issue>40</issue>),
+<fpage>13829</fpage>–<lpage>13837</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.RA120.014652</pub-id>.<pub-id pub-id-type="pmid">32737198</pub-id>
+<pub-id pub-id-type="pmcid">PMC7535920</pub-id></mixed-citation></ref><ref id="R43"><label>(43)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Jorgensen</surname><given-names>WL</given-names></name>; <name name-style="western"><surname>Chandrasekhar</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Madura</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Impey</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Klein</surname><given-names>M</given-names></name>
+<article-title>Comparison of Simple Potential Functions for Simulating Liquid
+Water</article-title>. <source>J. Chem Phys</source>
+<year>1983</year>, <volume>79</volume> (<issue>2</issue>),
+<fpage>926</fpage>–<lpage>935</lpage>.</mixed-citation></ref><ref id="R44"><label>(44)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Phillips</surname><given-names>JC</given-names></name>; <name name-style="western"><surname>Braun</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>W</given-names></name>; <name name-style="western"><surname>Gumbart</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Tajkhorshid</surname><given-names>E</given-names></name>; <name name-style="western"><surname>Villa</surname><given-names>E</given-names></name>; <name name-style="western"><surname>Chipot</surname><given-names>C</given-names></name>; <name name-style="western"><surname>Skeel</surname><given-names>RD</given-names></name>; <name name-style="western"><surname>Kale</surname><given-names>L</given-names></name>; <name name-style="western"><surname>Schulten</surname><given-names>K</given-names></name>
+<article-title>Scalable Molecular Dynamics with NAMD</article-title>. <source>J Comput Chem</source>
+<year>2005</year>, <volume>26</volume> (<issue>16</issue>),
+<fpage>1781</fpage>–<lpage>1802</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.20289</pub-id>.<pub-id pub-id-type="pmid">16222654</pub-id>
+<pub-id pub-id-type="pmcid">PMC2486339</pub-id></mixed-citation></ref><ref id="R45"><label>(45)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Huang</surname><given-names>J</given-names></name>; <name name-style="western"><surname>MacKerell</surname><given-names>AD</given-names></name>
+<article-title>CHARMM36 All-Atom Additive Protein Force Field: Validation Based
+on Comparison to NMR Data</article-title>. <source>J Comput Chem</source>
+<year>2013</year>, <volume>34</volume> (<issue>25</issue>),
+<fpage>2135</fpage>–<lpage>2145</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.23354</pub-id>.<pub-id pub-id-type="pmid">23832629</pub-id>
+<pub-id pub-id-type="pmcid">PMC3800559</pub-id></mixed-citation></ref><ref id="R46"><label>(46)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Martyna</surname><given-names>GJ</given-names></name>; <name name-style="western"><surname>Tobias</surname><given-names>DJ</given-names></name>; <name name-style="western"><surname>Klein</surname><given-names>ML</given-names></name>
+<article-title>Constant Pressure Molecular Dynamics Algorithms</article-title>.
+<source>The Journal of Chemical Physics</source>
+<year>1994</year>, <volume>101</volume> (<issue>5</issue>),
+<fpage>4177</fpage>–<lpage>4189</lpage>. <pub-id pub-id-type="doi">10.1063/1.467468</pub-id>.</mixed-citation></ref><ref id="R47"><label>(47)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Darden</surname><given-names>T</given-names></name>; <name name-style="western"><surname>York</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Pedersen</surname><given-names>L</given-names></name>
+<article-title>Particle Mesh Ewald: An N-Log(N) Method for Ewald Sums in Large
+Systems</article-title>. <source>J. Chem Phys</source>
+<year>1993</year>, <volume>89</volume> (<issue>12</issue>),
+<fpage>10089</fpage>–<lpage>10092</lpage>.</mixed-citation></ref><ref id="R48"><label>(48)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Humphrey</surname><given-names>W</given-names></name>; <name name-style="western"><surname>Dalke</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Schulten</surname><given-names>K</given-names></name>
+<article-title>VMD: Visual Molecular Dynamics</article-title>. <source>J Mol Graph</source>
+<year>1996</year>, <volume>14</volume> (<issue>1</issue>),
+<fpage>33</fpage>–<lpage>38</lpage>,
+<fpage>27</fpage>–<lpage>28</lpage>. <ext-link ns0:href="https://doi.org/0263785596000185%2520%255Bpii%255D" ext-link-type="uri">https://doi.org/0263785596000185%2520%255Bpii%255D</ext-link>.<pub-id pub-id-type="pmid">8744570</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0263-7855(96)00018-5</pub-id></mixed-citation></ref><ref id="R49"><label>(49)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Maschietto</surname><given-names>F</given-names></name>; <name name-style="western"><surname>Allen</surname><given-names>B</given-names></name>; <name name-style="western"><surname>Kyro</surname><given-names>GW</given-names></name>; <name name-style="western"><surname>Batista</surname><given-names>VS</given-names></name>
+<article-title>MDiGest: A Python Package for Describing Allostery from Molecular
+Dynamics Simulations</article-title>. <source>J Chem Phys</source>
+<year>2023</year>, <volume>158</volume> (<issue>21</issue>),
+<fpage>215103</fpage>. <pub-id pub-id-type="doi">10.1063/5.0140453</pub-id>.<pub-id pub-id-type="pmid">37272574</pub-id>
+<pub-id pub-id-type="pmcid">PMC10769569</pub-id></mixed-citation></ref><ref id="R50"><label>(50)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Michaud-Agrawal</surname><given-names>N</given-names></name>; <name name-style="western"><surname>Denning</surname><given-names>EJ</given-names></name>; <name name-style="western"><surname>Woolf</surname><given-names>TB</given-names></name>; <name name-style="western"><surname>Beckstein</surname><given-names>O</given-names></name>
+<article-title>MDAnalysis: A Toolkit for the Analysis of Molecular Dynamics
+Simulations</article-title>. <source>J Comput Chem</source>
+<year>2011</year>, <volume>32</volume> (<issue>10</issue>),
+<fpage>2319</fpage>–<lpage>2327</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.21787</pub-id>.<pub-id pub-id-type="pmid">21500218</pub-id>
+<pub-id pub-id-type="pmcid">PMC3144279</pub-id></mixed-citation></ref><ref id="R51"><label>(51)</label><mixed-citation publication-type="book"><name name-style="western"><surname>Gowers</surname><given-names>RJ</given-names></name>; <name name-style="western"><surname>Linke</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Barnoud</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Reddy</surname><given-names>TJE</given-names></name>; <name name-style="western"><surname>Melo</surname><given-names>MN</given-names></name>; <name name-style="western"><surname>Seyler</surname><given-names>SL</given-names></name>; <name name-style="western"><surname>Domanski</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Dotson</surname><given-names>DL</given-names></name>; <name name-style="western"><surname>Buchoux</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Kenney</surname><given-names>IM</given-names></name>; <name name-style="western"><surname>Beckstein</surname><given-names>O</given-names></name>
+<source>MDAnalysis: A Python Package for the Rapid Analysis of Molecular Dynamics Simulations</source>; LA-UR-19-29136; <publisher-name>Los Alamos
+National Laboratory (LANL)</publisher-name>, <publisher-loc>Los Alamos, NM
+(United States)</publisher-loc>, <year>2019</year>. <pub-id pub-id-type="doi">10.25080/Majora-629e541a-00e</pub-id>.</mixed-citation></ref><ref id="R52"><label>(52)</label><mixed-citation publication-type="other"><collab>Schrodinger</collab>. <source>The PyMOL Molecular Graphics System, Version 1.8</source>,
+<year>2015</year>.</mixed-citation></ref><ref id="R53"><label>(53)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Negre</surname><given-names>CFA</given-names></name>; <name name-style="western"><surname>Morzan</surname><given-names>UN</given-names></name>; <name name-style="western"><surname>Hendrickson</surname><given-names>HP</given-names></name>; <name name-style="western"><surname>Pal</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Lisi</surname><given-names>GP</given-names></name>; <name name-style="western"><surname>Loria</surname><given-names>JP</given-names></name>; <name name-style="western"><surname>Rivalta</surname><given-names>I</given-names></name>; <name name-style="western"><surname>Ho</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Batista</surname><given-names>VS</given-names></name>
+<article-title>Eigenvector Centrality for Characterization of Protein Allosteric
+Pathways</article-title>. <source>Proc Natl Acad Sci U S A</source>
+<year>2018</year>, <volume>115</volume> (<issue>52</issue>),
+<fpage>E12201</fpage>–<lpage>E12208</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1810452115</pub-id>.<pub-id pub-id-type="pmid">30530700</pub-id>
+<pub-id pub-id-type="pmcid">PMC6310864</pub-id></mixed-citation></ref><ref id="R54"><label>(54)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Lange</surname><given-names>OF</given-names></name>; <name name-style="western"><surname>Grubmuller</surname><given-names>H</given-names></name>
+<article-title>Generalized Correlation for Biomolecular
+Dynamics</article-title>. <source>Proteins-Structure Function and Bioinformatics</source>
+<year>2006</year>, <volume>62</volume> (<issue>4</issue>),
+<fpage>1053</fpage>–<lpage>1061</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/prot.20784</pub-id><pub-id pub-id-type="pmid">16355416</pub-id></mixed-citation></ref><ref id="R55"><label>(55)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Kraskov</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Stogbauer</surname><given-names>H</given-names></name>; <name name-style="western"><surname>Grassberger</surname><given-names>P</given-names></name>
+<article-title>Estimating Mutual Information</article-title>. <source>Phys Rev E Stat Nonlin Soft Matter Phys</source>
+<year>2004</year>, <volume>69</volume> (<issue>6 Pt 2</issue>),
+<fpage>066138</fpage>.<pub-id pub-id-type="pmid">15244698</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1103/PhysRevE.69.066138</pub-id></mixed-citation></ref><ref id="R56"><label>(56)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Blondel</surname><given-names>VD</given-names></name>; <name name-style="western"><surname>Guillaume</surname><given-names>J-L</given-names></name>; <name name-style="western"><surname>Lambiotte</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Lefebvre</surname><given-names>E</given-names></name>
+<article-title>Fast Unfolding of Communities in Large Networks</article-title>.
+<source>J. Stat. Mech</source>
+<year>2008</year>, <volume>2008</volume> (<issue>10</issue>),
+<fpage>P10008</fpage>. <pub-id pub-id-type="doi">10.1088/1742-5468/2008/10/P10008</pub-id>.</mixed-citation></ref><ref id="R57"><label>(57)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Hunter</surname><given-names>JD</given-names></name>
+<article-title>Matplotlib: A 2D Graphics Environment</article-title>.
+<source>Computing in Science &amp; Engineering</source>
+<year>2007</year>, <volume>9</volume> (<issue>3</issue>),
+<fpage>90</fpage>–<lpage>95</lpage>. <pub-id pub-id-type="doi">10.1109/MCSE.2007.55</pub-id>.</mixed-citation></ref><ref id="R58"><label>(58)</label><mixed-citation publication-type="other"><collab>team, T. pandas
+development</collab>. <source>Pandas-Dev/Pandas: Pandas</source>,
+<year>2025</year>. <pub-id pub-id-type="doi">10.5281/zenodo.15831829</pub-id>.</mixed-citation></ref><ref id="R59"><label>(59)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Harris</surname><given-names>CR</given-names></name>; <name name-style="western"><surname>Millman</surname><given-names>KJ</given-names></name>; <name name-style="western"><surname>van der Walt</surname><given-names>SJ</given-names></name>; <name name-style="western"><surname>Gommers</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Virtanen</surname><given-names>P</given-names></name>; <name name-style="western"><surname>Cournapeau</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Wieser</surname><given-names>E</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Berg</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Smith</surname><given-names>NJ</given-names></name>; <name name-style="western"><surname>Kern</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Picus</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Hoyer</surname><given-names>S</given-names></name>; <name name-style="western"><surname>van Kerkwijk</surname><given-names>MH</given-names></name>; <name name-style="western"><surname>Brett</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Haldane</surname><given-names>A</given-names></name>; <name name-style="western"><surname>del Río</surname><given-names>JF</given-names></name>; <name name-style="western"><surname>Wiebe</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Peterson</surname><given-names>P</given-names></name>; <name name-style="western"><surname>Gérard-Marchant</surname><given-names>P</given-names></name>; <name name-style="western"><surname>Sheppard</surname><given-names>K</given-names></name>; <name name-style="western"><surname>Reddy</surname><given-names>T</given-names></name>; <name name-style="western"><surname>Weckesser</surname><given-names>W</given-names></name>; <name name-style="western"><surname>Abbasi</surname><given-names>H</given-names></name>; <name name-style="western"><surname>Gohlke</surname><given-names>C</given-names></name>; <name name-style="western"><surname>Oliphant</surname><given-names>TE</given-names></name>
+<article-title>Array Programming with NumPy</article-title>.
+<source>Nature</source>
+<year>2020</year>, <volume>585</volume> (<issue>7825</issue>),
+<fpage>357</fpage>–<lpage>362</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-020-2649-2</pub-id>.<pub-id pub-id-type="pmid">32939066</pub-id>
+<pub-id pub-id-type="pmcid">PMC7759461</pub-id></mixed-citation></ref><ref id="R60"><label>(60)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Crean</surname><given-names>RM</given-names></name>; <name name-style="western"><surname>Biler</surname><given-names>M</given-names></name>; <name name-style="western"><surname>van der Kamp</surname><given-names>MW</given-names></name>; <name name-style="western"><surname>Hengge</surname><given-names>AC</given-names></name>; <name name-style="western"><surname>Kamerlin</surname><given-names>SCL</given-names></name>
+<article-title>Loop Dynamics and Enzyme Catalysis in Protein Tyrosine
+Phosphatases</article-title>. <source>J. Am. Chem. Soc</source>
+<year>2021</year>, <volume>143</volume> (<issue>10</issue>),
+<fpage>3830</fpage>–<lpage>3845</lpage>. <pub-id pub-id-type="doi">10.1021/jacs.0c11806</pub-id>.<pub-id pub-id-type="pmid">33661624</pub-id>
+<pub-id pub-id-type="pmcid">PMC8031367</pub-id></mixed-citation></ref><ref id="R61"><label>(61)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Olmez</surname><given-names>EO</given-names></name>; <name name-style="western"><surname>Alakent</surname><given-names>B</given-names></name>
+<article-title>Alpha7 Helix Plays an Important Role in the Conformational
+Stability of PTP1B</article-title>. <source>Journal of Biomolecular Structure and Dynamics</source>
+<year>2011</year>, <volume>28</volume> (<issue>5</issue>),
+<fpage>675</fpage>–<lpage>693</lpage>. <pub-id pub-id-type="doi">10.1080/07391102.2011.10508599</pub-id>.<pub-id pub-id-type="pmid">21294582</pub-id>
+</mixed-citation></ref><ref id="R62"><label>(62)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Brandao</surname><given-names>TA</given-names></name>; <name name-style="western"><surname>Hengge</surname><given-names>AC</given-names></name>; <name name-style="western"><surname>Johnson</surname><given-names>SJ</given-names></name>
+<article-title>Insights into the Reaction of Protein-Tyrosine Phosphatase 1B:
+Crystal Structures for Transition State Analogs of Both Catalytic
+Steps</article-title>. <source>The Journal of biological chemistry</source>
+<year>2010</year>, <volume>285</volume> (<issue>21</issue>),
+<fpage>15874</fpage>–<lpage>15883</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M109.066951</pub-id>.<pub-id pub-id-type="pmid">20236928</pub-id>
+<pub-id pub-id-type="pmcid">PMC2871455</pub-id></mixed-citation></ref><ref id="R63"><label>(63)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Messmore</surname><given-names>JM</given-names></name>; <name name-style="western"><surname>Raines</surname><given-names>RT</given-names></name>
+<article-title>Pentavalent Organo-Vanadates as Transition State Analogues for
+Phosphoryl Transfer Reactions</article-title>. <source>J. Am. Chem. Soc</source>
+<year>2000</year>, <volume>122</volume>,
+<fpage>9911</fpage>–<lpage>9916</lpage>.<pub-id pub-id-type="pmid">21423825</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ja0021058</pub-id><pub-id pub-id-type="pmcid">PMC3058181</pub-id></mixed-citation></ref><ref id="R64"><label>(64)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Sethi</surname><given-names>A</given-names></name>; <name name-style="western"><surname>Eargle</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Black</surname><given-names>AA</given-names></name>; <name name-style="western"><surname>Luthey-Schulten</surname><given-names>Z</given-names></name>
+<article-title>Dynamical Networks in tRNA:Protein Complexes</article-title>.
+<source>Proc Natl Acad Sci U S A</source>
+<year>2009</year>, <volume>106</volume> (<issue>16</issue>),
+<fpage>6620</fpage>–<lpage>6625</lpage>.<pub-id pub-id-type="pmid">19351898</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0810961106</pub-id><pub-id pub-id-type="pmcid">PMC2672494</pub-id></mixed-citation></ref><ref id="R65"><label>(65)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Rivalta</surname><given-names>I</given-names></name>; <name name-style="western"><surname>Sultan</surname><given-names>MM</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>NS</given-names></name>; <name name-style="western"><surname>Manley</surname><given-names>GA</given-names></name>; <name name-style="western"><surname>Loria</surname><given-names>JP</given-names></name>; <name name-style="western"><surname>Batista</surname><given-names>VS</given-names></name>
+<article-title>Allosteric Pathways in Imidazole Glycerol Phosphate
+Synthase</article-title>. <source>Proceedings of the National Academy of Sciences of the United States of America</source>
+<year>2012</year>, <volume>109</volume> (<issue>22</issue>),
+<fpage>E1428</fpage>–<lpage>36</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1120536109</pub-id>.<pub-id pub-id-type="pmid">22586084</pub-id>
+<pub-id pub-id-type="pmcid">PMC3365145</pub-id></mixed-citation></ref><ref id="R66"><label>(66)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Fenwick</surname><given-names>RB</given-names></name>; <name name-style="western"><surname>Orellana</surname><given-names>L</given-names></name>; <name name-style="western"><surname>Esteban-Martín</surname><given-names>S</given-names></name>; <name name-style="western"><surname>Orozco</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Salvatella</surname><given-names>X</given-names></name>
+<article-title>Correlated Motions Are a Fundamental Property of
+β-Sheets</article-title>. <source>Nat Commun</source>
+<year>2014</year>, <volume>5</volume> (<issue>1</issue>), <fpage>4070</fpage>.
+<pub-id pub-id-type="doi">10.1038/ncomms5070</pub-id>.<pub-id pub-id-type="pmid">24915882</pub-id>
+</mixed-citation></ref><ref id="R67"><label>(67)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Kamerlin</surname><given-names>SCL</given-names></name>; <name name-style="western"><surname>Rucker</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Boresch</surname><given-names>S</given-names></name>
+<article-title>A Targeted Molecular Dynamics Study of WPD Loop Movement in
+PTP1B</article-title>. <source>Biochem Biophys Res Commun</source>
+<year>2006</year>, <volume>345</volume> (<issue>3</issue>),
+<fpage>1161</fpage>–<lpage>1166</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbrc.2006.04.181</pub-id>.<pub-id pub-id-type="pmid">16713994</pub-id>
+</mixed-citation></ref><ref id="R68"><label>(68)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Kamerlin</surname><given-names>SCL</given-names></name>; <name name-style="western"><surname>Rucker</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Boresch</surname><given-names>S</given-names></name>
+<article-title>A Molecular Dynamics Study of WPD-Loop Flexibility in
+PTP1B</article-title>. <source>Biochem Biophys Res Commun</source>
+<year>2007</year>, <volume>356</volume> (<issue>4</issue>),
+<fpage>1011</fpage>–<lpage>1016</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbrc.2007.03.093</pub-id>.<pub-id pub-id-type="pmid">17408595</pub-id>
+</mixed-citation></ref><ref id="R69"><label>(69)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Torgeson</surname><given-names>KR</given-names></name>; <name name-style="western"><surname>Clarkson</surname><given-names>MW</given-names></name>; <name name-style="western"><surname>Granata</surname><given-names>D</given-names></name>; <name name-style="western"><surname>Lindorff-Larsen</surname><given-names>K</given-names></name>; <name name-style="western"><surname>Page</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Peti</surname><given-names>W</given-names></name>
+<article-title>Conserved Conformational Dynamics Determine Enzyme
+Activity</article-title>. <source>Science Advances</source>
+<year>2022</year>, <volume>8</volume> (<issue>31</issue>),
+<fpage>eabo5546</fpage>. <pub-id pub-id-type="doi">10.1126/sciadv.abo5546</pub-id>.<pub-id pub-id-type="pmid">35921420</pub-id>
+<pub-id pub-id-type="pmcid">PMC9348788</pub-id></mixed-citation></ref><ref id="R70"><label>(70)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Peters</surname><given-names>GH</given-names></name>; <name name-style="western"><surname>Frimurer</surname><given-names>TM</given-names></name>; <name name-style="western"><surname>Andersen</surname><given-names>JN</given-names></name>; <name name-style="western"><surname>Olsen</surname><given-names>OH</given-names></name>
+<article-title>Molecular Dynamics Simulations of Protein-Tyrosine Phosphatase
+1B. I. Ligand-Induced Changes in the Protein Motions</article-title>.
+<source>Biophysical Journal</source>
+<year>1999</year>, <volume>77</volume> (<issue>1</issue>),
+<fpage>505</fpage>–<lpage>515</lpage>. <pub-id pub-id-type="doi">10.1016/S0006-3495(99)76907-9</pub-id>.<pub-id pub-id-type="pmid">10388775</pub-id>
+<pub-id pub-id-type="pmcid">PMC1300347</pub-id></mixed-citation></ref><ref id="R71"><label>(71)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Welsh</surname><given-names>CL</given-names></name>; <name name-style="western"><surname>Madan</surname><given-names>LK</given-names></name>
+<article-title>Protein Tyrosine Phosphatase Regulation by Reactive Oxygen
+Species</article-title>. <source>Adv Cancer Res</source>
+<year>2024</year>, <volume>162</volume>,
+<fpage>45</fpage>–<lpage>74</lpage>. <pub-id pub-id-type="doi">10.1016/bs.acr.2024.05.002</pub-id>.<pub-id pub-id-type="pmid">39069369</pub-id>
+<pub-id pub-id-type="pmcid">PMC12316472</pub-id></mixed-citation></ref><ref id="R72"><label>(72)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Butterwick</surname><given-names>JA</given-names></name>; <name name-style="western"><surname>Loria</surname><given-names>JP</given-names></name>; <name name-style="western"><surname>Astrof</surname><given-names>NS</given-names></name>; <name name-style="western"><surname>Kroenke</surname><given-names>CD</given-names></name>; <name name-style="western"><surname>Cole</surname><given-names>R</given-names></name>; <name name-style="western"><surname>Rance</surname><given-names>M</given-names></name>; <name name-style="western"><surname>Palmer</surname><given-names>AG</given-names></name>
+<article-title>Multiple Time Scale Backbone Dynamics of Homologous Thermophilic
+and Mesophilic Ribonuclease HI Enzymes</article-title>. <source>Journal Of Molecular Biology</source>. <year>2004</year>, <volume>339</volume>
+(<issue>4</issue>),
+<fpage>855</fpage>–<lpage>871</lpage>.<pub-id pub-id-type="pmid">15165855</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmb.2004.03.055</pub-id></mixed-citation></ref><ref id="R73"><label>(73)</label><mixed-citation publication-type="journal"><name name-style="western"><surname>Kempf</surname><given-names>JG</given-names></name>; <name name-style="western"><surname>Jung</surname><given-names>J</given-names></name>; <name name-style="western"><surname>Ragain</surname><given-names>C</given-names></name>; <name name-style="western"><surname>Sampson</surname><given-names>NS</given-names></name>; <name name-style="western"><surname>Loria</surname><given-names>JP</given-names></name>
+<article-title>Dynamic Requirements for a Functional Protein
+Hinge</article-title>. <source>Journal of Molecular Biology</source>
+<year>2007</year>, <volume>368</volume> (<issue>1</issue>),
+<fpage>131</fpage>–<lpage>149</lpage>.<pub-id pub-id-type="pmid">17336327</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmb.2007.01.074</pub-id><pub-id pub-id-type="pmcid">PMC2203303</pub-id></mixed-citation></ref></ref-list></back><floats-group><fig position="float" id="F1" orientation="portrait"><label>Figure 1.</label><caption><p id="P64">PTP1B mechanism and structure. (A) General mechanism of protein tyrosine
+phosphatases. After substrate binding (rate k<sub>1</sub>), the nucleophilic
+cysteine on the P-loop attacks the phosphoester-containing substrate
+(k<sub>2</sub>) to form a thiophosphate intermediate as the catalytic
+aspartic acid on the mobile acid loop donates a proton to the leaving group, R.
+In the second step, the same aspartic acid activates a water molecule
+coordinated by Q262 on the Q-loop to hydrolyze the intermediate (k<sub>3</sub>).
+(B) The loop regions surrounding the active site are colored on a crystal
+structure of apo PTP1B (PDB entry 2CM2, left) and vanadate-bound PTP1B (PDB
+entry 3I80, right) with the catalytically important residues displayed in
+sticks. The coloring scheme is: pTyr-loop (residues 45 – 49) in green,
+E-loop (112 – 120) in light yellow, acid loop (177 – 188) in
+orange, P-loop (213 – 223) in red, and Q-loop (254 – 263) in
+violet. The left and right panels show the acid loop in the open conformation
+and closed conformations, respectively. (C) The location of the loops in (B) are
+shown (PDB entry 1G1G) using the same coloring scheme from (B). The allosteric
+sites in cyan consisting of β3, α2, α4, α6,
+α7, and a small part of α3 (193 – 197). Loops L4 (86
+– 90), L11 (149 – 154), L16 (237 – 243), and L18 (280
+– 285) are also shown in cyan. The same regions in panels (C) are shown
+in panel (D) with the same color scheme with the sites of mutations noted in
+black.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0001.jpg" /></fig><fig position="float" id="F2" orientation="portrait"><label>Figure 2.</label><caption><p id="P65">Steady-state and pre-steady kinetics of PTP1B. (A) Steady-state (left)
+and stopped-flow (right) experiments were performed for WT and allosteric
+mutants with pNPP as the substrate. (B) Progress curves representing the
+formation of dephosphorylated peptides as a function of time with WT PTP1B.
+Black lines are the non-linear least squares fit to the gray data points. The
+peptide sequences are shown at the top of each panel. Identical experiments for
+the mutants are shown in the <xref rid="SD1" ref-type="supplementary-material">SI</xref>.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0002.jpg" /></fig><fig position="float" id="F3" orientation="portrait"><label>Figure 3.</label><caption><p id="P66">Bar graph representation of the catalytic efficiency of
+k<sub>cat</sub>/K<sub>m</sub> with different PTP1B peptide and pNPP
+substrates. The substrate is indicated at the top of each panel and highest
+(lowest) k<sub>cat</sub>/K<sub>m</sub> values are indicated in red (blue). The
+mutant PTP1B enzyme is indicated at the bottom of each panel.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0003.jpg" /></fig><fig position="float" id="F4" orientation="portrait"><label>Figure 4.</label><caption><p id="P67">NMR and MD comparison between PTP1B enzymes. <sup>15</sup>N(amide),
+<sup>13</sup>C(ILV) NMR chemical shift perturbations (CSP) between apo WT
+and apo I275A/E297A and the root-mean-square-fluctuation differences obtained
+from MD simulation in the bottom panel. The differences are shown as a function
+of amino acid residue number. For the CSP plots, prolines, unobserved and
+overlapped residues are shown as negative black tics. Amino acid residues whose
+chemical shifts change significantly making their assignments ambiguous are
+indicated as blue bars. That these residues’ chemical shifts move
+significantly indicates they are impacted by the mutation, therefore we color
+them differently from the other residues. Residues with a CSP above the 1.5
+standard deviation over the 10% trimmed mean (horizontal black dotted line) are
+colored in red. The RMSF difference was obtained by subtracting the average WT
+RMSF from the mutant’s. Errors were computed for each residue using the
+standard error of the mean over eight replicas and are indicated with shaded
+regions surrounding the data points. Data representing I275A and E297A are
+colored in red and blue, respectively. The PTP1B secondary structure is
+indicated at the top of the figure and loop regions are indicated with colored
+bars as in <xref rid="F1" ref-type="fig">Figure 1B</xref> &amp; <xref rid="F1" ref-type="fig">C</xref>. The location of the I275A and E297A mutants are
+shown as red and blue stars, respectively.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0004.jpg" /></fig><fig position="float" id="F5" orientation="portrait"><label>Figure 5.</label><caption><p id="P68">Mutation induced changes in PTP1B. (Left) Amide CSP from <xref rid="F4" ref-type="fig">Figure 4</xref> are plotted onto the crystal structure of
+PTP1B. The magnitude of the CSP difference is depicted with a gray-to-red color
+change and an increase in radius of the backbone sausage. Residues exhibiting
+significant amide CSP above the 1.5 standard deviation over the trimmed mean are
+colored in dark red. (Right) PTP1B Root-mean-square-fluctuation percent
+differences (ΔRMSF) from WT are plotted onto the crystal structure, with
+the blue-to-red color gradient indicated more rigid than WT to more flexible
+than WT respectively. The increase in radius also represents the size of the
+ΔRMSF values by percentage. Residues that are overlapped, not observable,
+or unassigned are indicated in black. The P-loop, acid loop, and site of
+mutation are noted with arrows.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0005.jpg" /></fig><fig position="float" id="F6" orientation="portrait"><label>Figure 6.</label><caption><p id="P69">α3 and α7 helices are connected by a hydrogen bond
+network. (A) The distance profile from MD simulations between
+O<sup>ε</sup> of the E297 sidechain with N<sup>δ2</sup>
+sidechain of N193. Carr-Purcell-Meiboom-Gill relaxation dispersion of apo PTP1B
+collected at 800 MHz with a total time of 20 ms showing (B)
+L195<sup>δ1</sup>, (C)V287<sup>γ1</sup>, and (D)
+L294<sup>δ2</sup>. (E) Snapshot from the MD simulation showing that
+E297 interacts with (<bold>1</bold>) S151, (<bold>2</bold>) Y153,
+(<bold>3</bold>) Y152 in L11 and (<bold>4</bold>) N193 in α3,
+indicated by dotted lines.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0006.jpg" /></fig><fig position="float" id="F7" orientation="portrait"><label>Figure 7.</label><caption><p id="P70">(A) Bar graph of the transverse relaxation rates of I281 in apo PTP1B at
+a τ<sub>cpmg</sub> of 0.41667 ms at 800 MHz and 20 ms total relaxation
+time. (B) Carr-Purcell-Meiboom-Gill relaxation dispersion of apo PTP1B collected
+at 800 MHz with a total time of 20 ms showing V184<sup>γ1</sup> and
+I281.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0007.jpg" /></fig><fig position="float" id="F8" orientation="portrait"><label>Figure 8.</label><caption><p id="P71">Correlation plots showing the vanadate-induced chemical shift changes
+comparing WT and mutant enzymes (I275A red, E297A blue). (A)
+<sup>15</sup>N<sup>H</sup> (left) <sup>1</sup>H<sup>N</sup> (right) chemical
+shift changes (apo – bound). In each panel residues with significant
+deviations from the diagonal, indicating mutant-specific differences in response
+to vanadate binding are circles. For <sup>15</sup>N<sup>H</sup> (left), these
+residues are S80 (Group1), L232, I261, T263, A264, W291, D298 (Group 2), G277
+and G283 (Group 3). For <sup>1</sup>H<sup>N</sup> (right) these residues are
+A264 (Group 1), G183 (Group 2), W16 (Group 3), and G283 (Group 4). (B)
+<sup>13</sup>C<sup>me</sup> (left) <sup>1</sup>H<sup>me</sup> (right)
+chemical shift changes (apo – bound). In each panel residues with
+significant deviations from the diagonal, indicating mutant-specific differences
+in response to vanadate binding are circles. For <sup>13</sup>C<sup>me</sup>
+(left) these residues are I261 (Group 1), V287 (Group 2), L250 and L299 (Group 3
+and 4). For <sup>1</sup>H<sup>me</sup> (right) these residues are L110 and V155
+(Group 1), L59 and V212 (Group 2), L192, I219, L250, I281, V287. The
+perpendicular distance between the data points and the diagonal were measured.
+Those above 1.5 standard deviations from the 10% trimmed mean are mapped onto
+the crystal structure (PDB entry 3I80) in spheres with a color gradient in (C)
+and (D), where the VO4<sup>2−</sup> in the center is marked in blue. The
+sites of mutation are indicated with arrows.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0008.jpg" /></fig><fig position="float" id="F9" orientation="portrait"><label>Figure 9.</label><caption><p id="P72">Allosteric communities derived from the generalized correlation
+coefficient from 1.6 μs of MD simulations. Communities are grouped by
+color. Note the change in the α7/α3 community in WT in favor of
+the lone α7 community in I275A and E297A. E297A also shows a switch in
+the community to which the P-loop belongs whereas the P-loop in I275A remains as
+it is in WT PTP1B.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0009.jpg" /></fig><fig position="float" id="F10" orientation="portrait"><label>Scheme 1.</label><caption><p id="P73">Kinetic model for PTP1B considering alternate conformations in both apo
+and substrate (ligand)—bound states.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms-2139285-f0010.jpg" /></fig></floats-group></article>

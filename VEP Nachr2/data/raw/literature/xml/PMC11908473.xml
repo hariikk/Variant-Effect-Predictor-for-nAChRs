@@ -1,0 +1,644 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="tjp16564" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Physiol</journal-id><journal-id journal-id-type="iso-abbrev">J Physiol</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">0266262</journal-id><journal-id journal-id-type="publisher-id">TJP</journal-id><journal-title-group><journal-title>The Journal of Physiology</journal-title></journal-title-group><issn pub-type="ppub">0022-3751</issn><issn pub-type="epub">1469-7793</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11908473</article-id><article-id pub-id-type="pmcid-ver">PMC11908473.1</article-id><article-id pub-id-type="pmcaid">11908473</article-id><article-id pub-id-type="pmcaiid">11908473</article-id><article-id pub-id-type="pmid">39992007</article-id><article-id pub-id-type="doi">10.1113/JP286428</article-id><article-id pub-id-type="publisher-id">TJP16564</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Cardiovascular</subject></subj-group></article-categories><title-group><article-title>Modulation of cardiomyocyte contractility and action potentials with chemogenetic chloride currents</article-title><alt-title alt-title-type="left-running-head">M. Sönmez and others</alt-title><alt-title alt-title-type="right-running-head">Chemogenetic modulation of cardiac physiology</alt-title></title-group><contrib-group><contrib id="tjp16564-cr-0001" contrib-type="author"><name name-style="western"><surname>Sönmez</surname><given-names initials="M">Muhammed</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0009-0004-6040-3757</contrib-id><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref ref-type="bio" rid="d101e47">*</xref></contrib><contrib id="tjp16564-cr-0002" contrib-type="author"><name name-style="western"><surname>Stüdemann</surname><given-names initials="T">Tim</given-names></name><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref ref-type="bio" rid="d101e65">*</xref></contrib><contrib id="tjp16564-cr-0003" contrib-type="author"><name name-style="western"><surname>Manthey</surname><given-names initials="C">Christoph</given-names></name><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="tjp16564-cr-0004" contrib-type="author"><name name-style="western"><surname>Covic</surname><given-names initials="A">Anita</given-names></name><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="tjp16564-cr-0005" contrib-type="author"><name name-style="western"><surname>Shehata</surname><given-names initials="N">Nancy</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-7576-1969</contrib-id><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="tjp16564-cr-0006" contrib-type="author"><name name-style="western"><surname>Im</surname><given-names initials="J">Junsoo</given-names></name><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="tjp16564-cr-0007" contrib-type="author"><name name-style="western"><surname>Schwarzova</surname><given-names initials="B">Barbora</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-7663-7647</contrib-id><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="tjp16564-cr-0008" contrib-type="author"><name name-style="western"><surname>Rössinger</surname><given-names initials="J">Judith</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-0801-7283</contrib-id><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="tjp16564-cr-0009" contrib-type="author"><name name-style="western"><surname>Srikantharajah</surname><given-names initials="R">Rajiven</given-names></name><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="tjp16564-cr-0010" contrib-type="author"><name name-style="western"><surname>Shibamiya</surname><given-names initials="A">Aya</given-names></name><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="tjp16564-cr-0011" contrib-type="author"><name name-style="western"><surname>Schwedhelm</surname><given-names initials="E">Edzard</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-3597-6276</contrib-id><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="tjp16564-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="tjp16564-cr-0012" contrib-type="author"><name name-style="western"><surname>Eschenhagen</surname><given-names initials="T">Thomas</given-names></name><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="tjp16564-cr-0013" contrib-type="author" corresp="yes"><name name-style="western"><surname>Christ</surname><given-names initials="T">Torsten</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8935-5304</contrib-id><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>t.christ@uke.de</email></address></contrib><contrib id="tjp16564-cr-0014" contrib-type="author" corresp="yes"><name name-style="western"><surname>Weinberger</surname><given-names initials="F">Florian</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1961-0517</contrib-id><xref rid="tjp16564-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="tjp16564-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="tjp16564-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><address><email>floriananton.weinberger@cnic.es</email></address></contrib></contrib-group><aff id="tjp16564-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Experimental Pharmacology and Toxicology</named-content>
+<institution>University Medical Center Hamburg‐Eppendorf</institution>
+<city>Hamburg</city>
+<country country="DE">Germany</country>
+</aff><aff id="tjp16564-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">German Centre for Cardiovascular Research (DZHK)</named-content>
+<institution>partner site Hamburg/Kiel/Lübeck</institution>
+<city>Hamburg</city>
+<country country="DE">Germany</country>
+</aff><aff id="tjp16564-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<named-content content-type="organisation-division">Institute of Clinical Pharmacology</named-content>
+<institution>University Medical Center Hamburg‐Eppendorf</institution>
+<city>Hamburg</city>
+<country country="DE">Germany</country>
+</aff><aff id="tjp16564-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Research Group Tissue Engineering and Regenerative Therapies</named-content>
+<institution>Centro Nacional de Investigaciones Cardiovasculares Carlos III (CNIC)</institution>
+<city>Madrid</city>
+<country country="ES">Spain</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Corresponding authors</bold> T. Christ and F. Weinberger: Institute of Experimental Pharmacology and Toxicology, University Medical Centre Hamburg‐Eppendorf 20246, Germany.  Email: <email>t.christ@uke.de</email>, <email>floriananton.weinberger@cnic.es</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>24</day><month>2</month><year>2025</year></pub-date><pub-date pub-type="ppub"><day>15</day><month>3</month><year>2025</year></pub-date><volume>603</volume><issue seq="90">6</issue><issue-id pub-id-type="pmc-issue-id">484208</issue-id><issue-id pub-id-type="doi">10.1113/tjp.v603.6</issue-id><fpage>1399</fpage><lpage>1415</lpage><history><date date-type="received"><day>14</day><month>2</month><year>2024</year></date><date date-type="accepted"><day>22</day><month>1</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>24</day><month>02</month><year>2025</year></date></event><event event-type="pmc-live"><date><day>15</day><month>03</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-09-15 13:30:54.373"><day>15</day><month>09</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2025 The Author(s). <italic toggle="yes">The Journal of Physiology</italic> published by John Wiley &amp; Sons Ltd on behalf of The Physiological Society.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="TJP-603-1399.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:TJP-603-1399.pdf"/><abstract><sec id="tjp16564-sec-0010"><title>Abstract</title><p>Transient perturbation of electrical activity is used in neuroscience to study the impact of specific neuronal cell populations on brain function. Similarly, cardiomyocyte (CM) physiology can be controlled by the activation of artificially expressed ion channels. Pharmacologically selective actuator modules (PSAMs) are engineered ligand‐gated ion channels that can be activated with small molecules. We aimed to use the ‘inhibitory’ PSAMs, (i) PSAM<sup>L141F,Y115F‐GlyR</sup> (PSAM‐GlyR) and (ii) PSAM<sup>L131G,Q139L,Y217F</sup> (ultrapotent PSAM<sup>4</sup>‐GlyR), which consist of modified α7‐nicotinergic acetylcholine receptor ligand binding domains and the ion pore domain of the glycine receptor, to modulate CM physiology with chloride currents. We employed CRISPR/Cas9 to integrate PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR in induced pluripotent stem cells, differentiated CMs and generated engineered heart tissue (EHT). Video optical force recordings, sharp microelectrode action potential measurements and patch‐clamp technique were used to characterize PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR CMs. PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR activation allowed titration of chloride currents in a reversible manner. We found that chloride currents modulated action potential characteristics. Patch clamp recordings showed that channel activation resulted in chloride‐driven currents that depolarized the cell. In EHT, this resulted in a stop of contractility that was fully reversible after wash‐out. We provide a comprehensive characterization of the chemogenetic tools PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR in CMs, demonstrating their utility to modulate CM activity <italic toggle="yes">in vitro</italic> (PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR) but also potential for <italic toggle="yes">in vivo</italic> applications (PSAM<sup>4</sup>‐GlyR).
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="TJP-603-1399-g004.jpg"/></boxed-text>
+</p></sec><sec id="tjp16564-sec-0020"><title>Key points</title><p>
+<list list-type="bullet" id="tjp16564-list-0001"><list-item><p>Pharmacologically selective actuator modules (PSAMs) are engineered ligand‐gated ion channels that can be activated with small molecules.</p></list-item><list-item><p>These chemogenetic tools have been applied in neuroscience to inhibit neuronal activity.</p></list-item><list-item><p>Chemogenetic tools can also be used to modulate cardiomyocyte physiology.</p></list-item><list-item><p>Activation of the PSAMs, PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR depolarized cardiomyocytes and thus stopped cardiac contractility.</p></list-item><list-item><p>Our study characterizes novel tools that can be used to modulate cardiomyocyte physiology in vitro and in vivo.</p></list-item></list>
+</p></sec></abstract><abstract id="tjp16564-abs-0001" abstract-type="graphical"><p>
+<bold>Abstract figure legend</bold> Pluripotent stem cell derived‐cardiomyocytes expressing the chemogenetic tools PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR were used to generate engineered heart tissue. PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR activation modulated cardiomyocyte action potentials and contractility. Created in BioRender.com.
+<boxed-text position="anchor" content-type="graphic" orientation="portrait"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="TJP-603-1399-g004.jpg"/></boxed-text>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="tjp16564-kwd-0001">cardiac electrophysiology</kwd><kwd id="tjp16564-kwd-0002">cardiac function</kwd><kwd id="tjp16564-kwd-0003">cardiomyocyte</kwd><kwd id="tjp16564-kwd-0004">chemogenetics</kwd><kwd id="tjp16564-kwd-0005">pluripotent stem cells</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>EC | Horizon 2020 Framework Programme (H2020)</funding-source><award-id>964800</award-id><award-id>874764</award-id></award-group><award-group id="funding-0002"><funding-source>Philipp Schwartz Initiative of the Alexander von Humboldt</funding-source></award-group><award-group id="funding-0003"><funding-source>Werner Otto Stiftung (Werner‐Otto‐Stiftung)</funding-source></award-group></funding-group><counts><fig-count count="14"/><table-count count="1"/><page-count count="17"/><word-count count="8301"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>15 March 2025</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.5.4 mode:remove_FC converted:14.03.2025</meta-value></custom-meta></custom-meta-group></article-meta><notes><fn-group><fn id="tjp16564-note-0001"><p>Handling Editors: Kim Barrett &amp; Brian Delisle</p></fn><fn id="tjp16564-note-0002"><p>The peer review history is available in the Supporting Information section of this article (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://doi.org/10.1113/JP286428#support-information-section" ext-link-type="uri">https://doi.org/10.1113/JP286428#support‐information‐section</ext-link>).</p></fn><fn id="tjp16564-note-0003" fn-type="equal"><p>M. Sönmez, T. Stüdemann, T. Christ and F. Weinberger contributed equally to this work.</p></fn></fn-group></notes></front><body><sec id="tjp16564-sec-0030"><title>Introduction</title><p>Conventional antiarrhythmic drugs modulate cardiac physiology via ion channels physiologically expressed in cardiomyocytes (CMs). Cardiac expression of non‐cardiac ion channels has been proposed as a tool to fine‐tune electrophysiological properties, e.g. with light (optogenetics) or small molecules (chemogenetics). In this study we used the pharmacologically selective actuator modules (PSAMs) PSAM<sup>L141F,Y115F</sup>‐GlyR (PSAM‐GlyR) and the ultrapotent PSAM PSAM<sup>L131G,Q139L,Y217F</sup> (PSAM<sup>4</sup>‐GlyR) to modulate CM physiology and study the effect of increased chloride conductance on human pluripotent stem cell‐derived CMs (hiPSC‐CMs). PSAMs are engineered ligand‐gated ion channels based on modified α7‐nicotinergic acetylcholine receptor ligand binding domains. Their ligand binding domains have been mutated to selectively interact with synthetic agonists (pharmacological selective effector molecules, PSEMs) (Magnus et al., <xref rid="tjp16564-bib-0017" ref-type="bibr">2011</xref>, <xref rid="tjp16564-bib-0018" ref-type="bibr">2019</xref>). For PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR, the α7‐nicotinergic acetylcholine receptor ligand binding domains have been fused to the chloride‐selective ion pore domain of the glycine receptor α1‐subunit. PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR were described as inhibitory PSAMs and used to silence neuronal activity <italic toggle="yes">in vitro</italic> and <italic toggle="yes">in vivo</italic>, resulting from a substantially reduced input resistance (electrical shunting) (Magnus et al., <xref rid="tjp16564-bib-0017" ref-type="bibr">2011</xref>, <xref rid="tjp16564-bib-0018" ref-type="bibr">2019</xref>). Yet, a recent study described enhanced activity after the activation of PSAM<sup>4</sup>‐GlyR in dopaminergic medium spiny neurons (Gantz et al., <xref rid="tjp16564-bib-0006" ref-type="bibr">2021</xref>). In CMs chloride channels were identified in 1989, but their role is less well understood than the role of sodium and potassium channels. It has been particularly challenging to study effects of chloride channel activation because chloride channel blockers such as 4,4′‐diisothiocyano‐2,2′‐stilbenedisulfonic acid, 9‐anthracene carboxylic acid, tamoxifen and Cd<sup>2+</sup> lack specificity and genetic modifications are non‐reversible and laborious (Varró et al., <xref rid="tjp16564-bib-0026" ref-type="bibr">2021</xref>).</p><p>At present only very few applications have been reported for chemogenetic tools in CMs (Stüdemann et al., <xref rid="tjp16564-bib-0025" ref-type="bibr">2022</xref>; Wexler et al., <xref rid="tjp16564-bib-0027" ref-type="bibr">2023</xref>). Designer receptors solely activated by designer drugs (DREADD) have been used to study Gq signalling in CMs (Kaiser et al., <xref rid="tjp16564-bib-0012" ref-type="bibr">2019</xref>). Recently, the engineered ligand‐gated ion channel PSAM<sup>4</sup>‐5‐HT3 was proposed as a tool for gene therapy to modulate cardiac electrophysiology. In CMs expressing PSAM<sup>4</sup>‐5‐HT3, in which the modified nicotinergic ligand binding domain was fused with the 5‐HT3 receptor ion pore domain, activating the construct with 10 nM varenicline depolarized the membrane potential to −10 mV and stopped beating in isolated CMs. In contrast, in a cell sheet tissue model, varenicline concentrations between 5 and 30 nM increased beating frequency and only a higher varenicline concentration of 100 nM slowed, and even completely stopped, spontaneous activity. The authors suspected diffusion issues of varenicline to be responsible (Wexler et al., <xref rid="tjp16564-bib-0027" ref-type="bibr">2023</xref>). Interpretation is complicated since the conductivity of artificial channels can include several different ions, and the relationship between effects on membrane potential and beating rate may not be linear. Therefore, we have compared effect sizes of drug‐induced currents and subsequent changes in excitability with the chloride‐selective engineered ion channels PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR. PSAM‐GlyR can be activated only with compounds not approved for use in humans, but the slightly modified variant PSAM<sup>4</sup>‐GlyR can be activated by the partial nicotinergic receptor agonist varenicline, approved as a smoking cessation drug (Magnus et al., <xref rid="tjp16564-bib-0018" ref-type="bibr">2019</xref>). Patch clamp recordings demonstrated that channel activation resulted in chloride‐driven currents that depolarized the cell. We found that chloride currents could be titrated in a reversible manner. In engineered heart tissue (EHT), this resulted in a stop of contractility that was fully reversible after wash‐out. In summary, we provide a comprehensive characterization of the novel chemogenetic tools PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR in CMs and describe their utility to ‘inhibit’ CM activity.</p></sec><sec id="tjp16564-sec-0040"><title>Methods</title><sec id="tjp16564-sec-0050"><title>Engineering of the PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR hiPSC‐lines</title><p>We used the previously established iPSC line UKE‐001A (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://hpscreg.eu/cell-line/UKEi001-A" ext-link-type="uri">https://hpscreg.eu/cell‐line/UKEi001‐A</ext-link>) with an intact karyotype at p26 as control cell line and as parental cell line for gene editing. The generation of the PSAM‐GlyR cell line was recently described (Stüdemann et al., <xref rid="tjp16564-bib-0025" ref-type="bibr">2022</xref>). PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR were generated by targeted knock‐in. AAVS1‐CAG‐hrGFP was a gift from Su‐Chun Zhang (Addgene plasmid no. 52344). CAG::PSAML141F, Y115F:GlyR‐IRES‐GFP and pCAG PSAM<sup>4</sup> GlyR IRES EGFP were gifts from Scott Sternson (Addgene plasmid no. 32480 and Addgene plasmid no. 119739). The plasmid vectors contained PSAM‐GlyR or PSAM<sup>4</sup>‐GlyR under the control of a CAG promoter, homology arms (each ∼800 bp in size) for the <italic toggle="yes">AAVS1</italic> locus, and a puromycin resistance cassette upstream of the promoter. PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR were linked to enhanced green fluorescent protein (EGFP) by a 2A linker. Nucleofection with the Cas9 ribonucleoprotein was conducted using a 4D‐Nucleofector (Lonza, Basel, Switzerland) according to the manufacturer's protocol. The selected single guide RNA targeted the <italic toggle="yes">AAVS1</italic> locus between Exon 1 and 2 and was designed using CRISPOR (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://crispor.tefor.net" ext-link-type="uri">http://crispor.tefor.net</ext-link>). Positively edited cells were enriched by fluorescence‐activated cell sorting (Aria Fusion, BD Biosciences, San Jose, CA, USA) and seeded as single cells. Correct transgene integration was verified by PCR amplification followed by Sanger sequencing. The clone characterization strategy was adapted from Oceguera‐Yanez et al. (<xref rid="tjp16564-bib-0021" ref-type="bibr">2016</xref>). For each clone three PCR reactions were performed. One to confirm correct 5′ insertion, one to confirm correct 3′ insertion and one to detect the unedited allele. This combination of reactions allowed us to discriminate homozygous from heterozygous clones. We then performed PCR for the whole transgene including the insertion sites from a subset of clones. These PCR fragments were subsequently Sanger sequenced. Primer sequences are listed in Table <xref rid="tjp16564-tbl-0001" ref-type="table">1</xref>. An overview of this strategy can be found in <xref rid="tjp16564-fig-0008" ref-type="fig">A1</xref>. Homozygous clones were used for this study (clone ASC3 for PSAM<sup>4</sup>‐GlyR; <xref rid="tjp16564-fig-0008" ref-type="fig">A1</xref>). Karyotype was assessed using the Nanostring Karyotype panel by the Nanostring Core Facility of the University Medical Center Hamburg‐Eppendorf (UKE) and did not show major genomic aberrations (<xref rid="tjp16564-fig-0008" ref-type="fig">A1</xref>).</p><table-wrap position="float" id="tjp16564-tbl-0001" content-type="Table" orientation="portrait"><label>Table 1</label><caption><p>Primer sequences for genotyping</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><thead><tr style="border-bottom:solid 1px #000000" valign="bottom"><th align="left" valign="bottom" rowspan="1" colspan="1">Primer Name</th><th align="center" valign="bottom" rowspan="1" colspan="1">Primer colour in illustration <xref rid="tjp16564-fig-0010" ref-type="fig">A3</xref>
+</th><th align="center" valign="bottom" rowspan="1" colspan="1">Sequence</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">3′ insert forward</td><td align="center" rowspan="1" colspan="1">Yellow</td><td align="center" rowspan="1" colspan="1">CTGGGGTGCCTAATGAGTGA</td></tr><tr><td align="left" rowspan="1" colspan="1">CAG for</td><td align="center" rowspan="1" colspan="1">Pink</td><td align="center" rowspan="1" colspan="1">GCTCTAGAGCCTCTGCTAACCATG</td></tr><tr><td align="left" rowspan="1" colspan="1">EYFP rev</td><td align="center" rowspan="1" colspan="1">Blue</td><td align="center" rowspan="1" colspan="1">CGGACACGCTGAACTTGTGG</td></tr><tr><td align="left" rowspan="1" colspan="1">HA‐L genomic for</td><td align="center" rowspan="1" colspan="1">Red</td><td align="center" rowspan="1" colspan="1">TCGACCTACTCTCTTCCGCA</td></tr><tr><td align="left" rowspan="1" colspan="1">HA‐L insert rev</td><td align="center" rowspan="1" colspan="1">Green</td><td align="center" rowspan="1" colspan="1">GTACTCGGTCATCTCGAGCC</td></tr><tr><td align="left" rowspan="1" colspan="1">HA‐R genomic rev</td><td align="center" rowspan="1" colspan="1">Black</td><td align="center" rowspan="1" colspan="1">ACAGTGACCAACCATCCCTG</td></tr><tr><td align="left" rowspan="1" colspan="1">HA‐R insert rev</td><td align="center" rowspan="1" colspan="1">Red</td><td align="center" rowspan="1" colspan="1">GGCTCCATCGTAAGCAAACC</td></tr></tbody></table><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap></sec><sec id="tjp16564-sec-0060"><title>EHT from hiPSC‐CMs expressing PSAM‐GlyR or PSAM<sup>4</sup>‐GlyR</title><p>EHTs were generated from cells and fibrinogen/thrombin as previously described (Breckwoldt et al., <xref rid="tjp16564-bib-0003" ref-type="bibr">2017</xref>). Control, PSAM‐GlyR or PSAM<sup>4</sup>‐GlyR‐CMs were digested with collagenase II (Worthington, NJ, USA, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-nucleotide" xlink:href="LS004176">LS004176</ext-link>; 200 U/mL) in Ca<sup>2+</sup>‐free Hanks' Balanced Salt Solution (HBSS) (Thermo Fisher Scientific, Waltham, MA, USA, 14175‐053) with 1 mM HEPES (pH 7.4), 10 µM Y‐27632, and 30 µM <italic toggle="yes">N</italic>‐benzyl‐<italic toggle="yes">p</italic>‐toluene sulphonamide (TCI, Eschborn, Germany, B3082) for 3.5 h at 37°C (5% CO<sub>2</sub>, 21% O<sub>2</sub>). The dissociated cells were resuspended in Ca<sup>2+</sup>‐containing Dulbecco's modified Eagle's medium (DMEM) with 1% penicillin/streptomycin. Cell concentration was adjusted to 10–15 × 10<sup>6</sup> cells/mL. Fibrin‐based human EHTs were generated in agarose casting moulds with solid silicone racks (100 µL per EHT, 1 × 10<sup>6</sup> cells). The culture medium was changed three times per week. Analysis of contractile force was performed by video‐optical recording. The contraction peak analysis was performed during spontaneous beating. EHTs were measured based on automated video‐optical recording. In short, a video camera was placed above the recording chamber, the deflection of the silicone posts was recorded and analysed with specific software (CTMV, Pforzheim, Germany). The contraction peaks were analysed in terms of frequency, force and contraction (time‐to‐peak, TTP) and relaxation time (RT80) at 80% of peak (Mannhardt et al., <xref rid="tjp16564-bib-0019" ref-type="bibr">2016</xref>).</p></sec><sec id="tjp16564-sec-0070"><title>Drugs, solutions and concentrations</title><p>The compounds varenicline (PZ0004) and picrotoxin (P1675) were provided by Sigma‐Aldrich (St Louis, MO, USA), while the pharmacologically selective effector molecule 89S (PSEM<sup>89S</sup>, cat. no. 6426), was obtained from Tocris (Bristol, UK). Varenicline and PSEM<sup>89S</sup> were prepared as stock solutions in phosphate buffered saline (PBS). Picrotoxin (PTX) was dissolved in dimethyl sulfoxide. The solutions were then aliquoted and stored at −20°C. On the day of the experiment, the stock solutions were warmed to room temperature. Varenicline was diluted to concentrations ranging from 1 nM to 1 µM, PSEM<sup>89S</sup> from 1 µM to 1 mM and PTX was diluted to 50 mM. Dilutions were prepared using the bath solution mentioned above for patch clamping, Tyrode's solution for action potential recordings and Ca<sup>2</sup>⁺‐containing DMEM for force measurements.</p></sec><sec id="tjp16564-sec-0080"><title>Current measurements</title><p>Ion currents were measured at 37°C in the whole‐cell configuration using an Axopatch 200B amplifier (Axon Instruments, Foster City, CA, USA). ISO2 software (MFK, Niedernhausen, Germany) was used for data acquisition and analysis. Heat‐polished pipettes were pulled from borosilicate filamented glass with an external diameter of 1.5 mm and internal diameter of 0.87 mm (HILG1103227; Hilgenberg, Malsfeld, Germany) with a DPZ‐Universal puller (Zeitz Instruments, Munich, Germany). Tip resistances were 2.5–5 MΩ, seal resistances were 3–6 GΩ. Cell capacitance (<italic toggle="yes">C</italic>
+<sub>m</sub>) was calculated from steady‐state current during depolarizing ramp pulses (1 V/s) from −40 to −35 mV. The cells were investigated in a small perfusion chamber placed on the stage of an inverted microscope. Inward currents were measured with the following bath solution (in mM): NaCl 120, KCl 5.4 and HEPES 10, CaCl<sub>2</sub> 2, MgCl<sub>2</sub> 1 and glucose 10 (pH 7.4, adjusted with NaOH). The internal solution included (in mM): DL‐aspartate potassium salt 80, KCl 40, NaCl 8, HEPES 10, Mg‐ATP 5, Tris‐GTP 0.1, EGTA 5 and CaCl<sub>2</sub> 2 (pH 7.4, adjusted with KOH). Currents were measured at a potential of −75 mV, if not otherwise indicated. Cells were exposed to increasing concentration of PSEM<sup>89S</sup>and varenicline.</p><p>Voltage‐dependency of inward current activation was estimated following different test pulse potentials (from −100 to −20 mV, increment 10 mV). We calculated voltage errors in our settings by the following equation (Grey &amp; Santin, <xref rid="tjp16564-bib-0007" ref-type="bibr">2023</xref>):
+<disp-formula id="tjp16564-disp-0001">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="block"><mml:mrow><mml:mtable displaystyle="true"><mml:mtr><mml:mtd columnalign="right"><mml:mrow><mml:mi>Effective</mml:mi><mml:mspace width="0.16em"/><mml:mi>resistance</mml:mi><mml:mspace width="0.16em"/><mml:mfenced separators="" open="(" close=")"><mml:mrow><mml:msub><mml:mi>R</mml:mi><mml:mi>eff</mml:mi></mml:msub><mml:mo>,</mml:mo><mml:mspace width="0.16em"/><mml:mi mathvariant="normal">M</mml:mi><mml:mi mathvariant="normal">Ω</mml:mi></mml:mrow></mml:mfenced></mml:mrow></mml:mtd><mml:mtd><mml:mo>=</mml:mo></mml:mtd><mml:mtd columnalign="left"><mml:mrow><mml:mi>Seal</mml:mi><mml:mspace width="0.16em"/><mml:mi>resistance</mml:mi><mml:mspace width="0.16em"/><mml:mfenced separators="" open="(" close=")"><mml:msub><mml:mi>R</mml:mi><mml:mi mathvariant="normal">s</mml:mi></mml:msub></mml:mfenced></mml:mrow></mml:mtd></mml:mtr><mml:mtr><mml:mtd/><mml:mtd/><mml:mtd columnalign="left"><mml:mrow><mml:mo linebreak="badbreak">×</mml:mo><mml:mspace width="0.16em"/><mml:mo stretchy="false">(</mml:mo><mml:mn>1</mml:mn><mml:mo linebreak="goodbreak">−</mml:mo><mml:mo>%</mml:mo><mml:mi>Comp</mml:mi><mml:mo>/</mml:mo><mml:mn>100</mml:mn><mml:mo stretchy="false">)</mml:mo></mml:mrow></mml:mtd></mml:mtr></mml:mtable></mml:mrow></mml:math>
+</disp-formula>
+<disp-formula id="tjp16564-disp-0002">
+<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="block"><mml:mrow><mml:mtable displaystyle="true"><mml:mtr><mml:mtd columnalign="right"><mml:mrow><mml:mi>Voltage</mml:mi><mml:mspace width="0.16em"/><mml:mi>error</mml:mi></mml:mrow></mml:mtd><mml:mtd><mml:mo>=</mml:mo></mml:mtd><mml:mtd columnalign="left"><mml:mrow><mml:msub><mml:mi>V</mml:mi><mml:mi>Pipette</mml:mi></mml:msub><mml:mo linebreak="badbreak">−</mml:mo><mml:msub><mml:mi>V</mml:mi><mml:mi>Membrane</mml:mi></mml:msub><mml:mo linebreak="goodbreak">=</mml:mo><mml:msub><mml:mi>I</mml:mi><mml:mi mathvariant="normal">f</mml:mi></mml:msub><mml:mspace width="0.16em"/><mml:mfenced separators="" open="(" close=")"><mml:mrow><mml:mi>feedback</mml:mi><mml:mspace width="0.16em"/><mml:mi>current</mml:mi></mml:mrow></mml:mfenced></mml:mrow></mml:mtd></mml:mtr><mml:mtr><mml:mtd/><mml:mtd/><mml:mtd columnalign="left"><mml:mrow><mml:mo linebreak="badbreak">×</mml:mo><mml:mspace width="0.16em"/><mml:msub><mml:mi>R</mml:mi><mml:mi>eff</mml:mi></mml:msub></mml:mrow></mml:mtd></mml:mtr></mml:mtable></mml:mrow></mml:math>
+</disp-formula>
+</p><p>We measured an <italic toggle="yes">R</italic>
+<sub>s</sub> of 4.9 ± 0.1 MΩ (<italic toggle="yes">n</italic> = 134), which was compensated by 80% giving a <italic toggle="yes">R</italic>
+<sub>eff</sub> of 0.98 (MΩ). Even with larger Cl<sup>−</sup> current amplitudes, resulting voltage error was not larger than 1 mV.</p><p>Concentration–response curves and reversal linear regression fit to estimate the reversal potential were plotted with GraphPad Prism software version 6 (GraphPad Software, San Diego, CA, USA).</p></sec><sec id="tjp16564-sec-0090"><title>Action potential measurement</title><p>Actions potential (AP) measurements in PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR EHTs were performed with standard sharp microelectrodes pulled from the glass capillaries mentioned above (Lemoine et al., <xref rid="tjp16564-bib-0016" ref-type="bibr">2017</xref>). Tip resistance was between 25 and 50 MΩ when filled with 2 M KCl. The EHTs were transferred from the 24‐well EHT culture plate into the AP measuring chamber by cutting the silicone posts, and were fixed with needles in an optimal position for AP recording. Tissues were continuously superfused with Tyrode's solution (in mM: NaCl 127, KCl 5.4, MgCl<sub>2</sub> 1.05, CaCl<sub>2</sub> 1.8, glucose 10, NaHCO<sub>3</sub> 22, NaHPO<sub>4</sub> 0.42, balanced with 95% O<sub>2</sub>–5% CO<sub>2</sub> at 36°C, pH 7.4).</p><p>The signals were amplified by a BA‐1s npi amplifier (npi electronic GmbH, Tamm, Germany). APs were recorded and analysed offline using Lab‐Chart software (version 8, ADInstruments Pty Ltd, Castle Hill, NSW, Australia). Drug effects were measured 15 min after adding the substances. AP parameters were averaged from 15 consecutive APs.</p></sec></sec><sec id="tjp16564-sec-0100"><title>Results</title><sec id="tjp16564-sec-0110"><title>PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR EHTs showed subtle physiological alterations</title><p>We differentiated CMs from hiPSCs expressing PSAM‐GlyR or PSAM<sup>4</sup>‐GlyR. The unedited parental hiPSC line (UKEi001‐A) served as control. Both edited cell lines retained pluripotency (stage‐specific embryonic antigen 3 (SSEA3) positivity &gt;99%) and could be differentiated to CMs with high purity (cardiac troponin‐t (cTnt) positivity &gt;90%). Transgene expression (based on GFP positivity) was 93 ± 7% in hiPSC‐CMs (Fig. <xref rid="tjp16564-fig-0001" ref-type="fig">1<italic toggle="yes">A</italic> and <italic toggle="yes">B</italic>
+</xref>). We then generated EHTs to study the physiological consequences of PSAM‐GlyR or PSAM<sup>4</sup>‐GlyR expression and the impact of channel activation on electrical activity and contractility.</p><fig position="float" fig-type="Figure" id="tjp16564-fig-0001" orientation="portrait"><label>Figure 1</label><caption><title>Baseline characterization of PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR hiPSC and hiPSC‐cardiomyocytes</title><p>
+<italic toggle="yes">A</italic> and <italic toggle="yes">B</italic>, flow cytometry of either PSAM‐GlyR or PSAM<sup>4</sup>‐GlyR human induced pluripotent stem cells (hiPSCs; <italic toggle="yes">A</italic>) or hiPSC‐CMs (<italic toggle="yes">B</italic>) stained for SSEA3 or cardiac troponin T. <italic toggle="yes">C</italic>, longitudinal sections of a PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR EHT stained for GFP and ACTN2. α‐Bungarotoxin was used to label PSAM‐GlyR. <italic toggle="yes">D–G</italic>, video‐optical contractility measurement of control, PSAM‐GlyR or PSAM‐GlyR<sup>4</sup> EHT (<italic toggle="yes">n</italic> = 19/39/31 EHTs from <italic toggle="yes">n</italic> = 1/3/3 batches). <italic toggle="yes">D</italic>, contractile force at day 28 of culture. <italic toggle="yes">E</italic>, beating frequency at day 28 of culture. <italic toggle="yes">F</italic>, relaxation time at day 28 of culture. <italic toggle="yes">G</italic>, contraction time at day 28 of culture. Groups were compared using one‐way ANOVA with multiple comparison, and <italic toggle="yes">P</italic>‐values are provided in the graph. Measurements were performed in culture medium. Plotted are means ± SD. [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="TJP-603-1399-g011.jpg"/></fig><p>Similar to WT EHT, PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR EHTs coherently started to beat after 1 week of culture. CMs of both cell lines matured in the EHT format. α‐Bungarotoxin toxin was used to label PSAM‐GlyR in EHT‐CMs. We cannot exclude that individual cells did not express the transgene, but α‐bungarotoxin staining demonstrated transgene expression at least in the vast majority of CMs (Fig. <xref rid="tjp16564-fig-0001" ref-type="fig">1<italic toggle="yes">C</italic>
+</xref>). On average contractile force of PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR EHTs did not differ from control EHT after 4 weeks of culture (the time point when EHTs were used for further experiments; control: 0.18 ± 0.02 mN; PSAM‐GlyR: 0.17 ± 0.04 mN and PSAM<sup>4</sup>‐GlyR: 0.16 ± 0.06 mN; <italic toggle="yes">P</italic> = 0.7865 for PSAM‐GlyR <italic toggle="yes">vs</italic>. control and <italic toggle="yes">P</italic> = 0.3196 for PSAM<sup>4</sup>‐GlyR <italic toggle="yes">vs</italic>. control, <italic toggle="yes">n</italic> = 19/39/31 EHTs from <italic toggle="yes">n</italic> = 1/3/3 batches; Fig. <xref rid="tjp16564-fig-0001" ref-type="fig">1<italic toggle="yes">D</italic>
+</xref>), but there was greater variability in EHTs from genetically modified CMs compared to WT EHT. Beating frequency was similar in PSAM‐GlyR EHT and slightly higher in PSAM<sup>4</sup>‐GlyR compared to controls (control: 48.6 ± 7.3 bpm, PSAM‐GlyR: 49.1 ± 18.4 bpm and PSAM<sup>4</sup>‐GlyR: 57.7 ± 20.7 bpm; <italic toggle="yes">P</italic> = 0.9955 for PSAM‐GlyR <italic toggle="yes">vs</italic>. control and <italic toggle="yes">P</italic> = 0.1844 for PSAM<sup>4</sup>‐GlyR <italic toggle="yes">vs</italic>. control, <italic toggle="yes">n</italic> = 19 (control)/39 (PSAM‐GlyR)/31 (PSAM<sup>4</sup>‐GlyR) EHTs from <italic toggle="yes">n</italic> = 1/3/3 batches; Fig. <xref rid="tjp16564-fig-0001" ref-type="fig">1<italic toggle="yes">E</italic>
+</xref>). Detailed physiological characterization revealed slightly longer relaxation time in PSAM<sup>4</sup>‐GlyR EHT (control: 0.20 ± 0.02 ms and PSAM<sup>4</sup>‐GlyR: 0.25±0.04 ms; <italic toggle="yes">P</italic> = 0.0112; but not TTP), while TTP and relaxation time did not differ between control and PSAM‐GlyR EHT (TTP: control: 0.15 ± 0.01 ms and PSAM‐GlyR: 0.15 ± 0.01 ms; <italic toggle="yes">P</italic> = 0.8606; relaxation time: control: 0.20±0.02 ms and PSAM‐GlyR: 0.20±0.06 ms; <italic toggle="yes">P</italic> = 0.9990, <italic toggle="yes">n</italic> = 19 (control)/39 (PSAM‐GlyR)/31 (PSAM<sup>4</sup>‐GlyR) EHTs from <italic toggle="yes">n</italic> = 1/3/3 batches; Fig. <xref rid="tjp16564-fig-0001" ref-type="fig">1<italic toggle="yes">F</italic> and <italic toggle="yes">G</italic>
+</xref>).</p></sec><sec id="tjp16564-sec-0120"><title>Depolarized diastolic potential in EHT from PSAM‐GlyR but not from PSAM<sup>4</sup>‐GlyR</title><p>Given the small differences in contractility and frequency, we assessed whether the expression of PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR altered electrical activity of EHT. For this purpose, we measured AP in PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR EHT in the absence of an agonist and compared data to the control line. Maximum diastolic potential (MDP) was close to −80 mV and action potential duration at 90% repolarization (APD<sub>90</sub>) accounted for about 240 ms in control EHT (Fig. <xref rid="tjp16564-fig-0002" ref-type="fig">2<italic toggle="yes">A</italic> and <italic toggle="yes">E</italic>
+</xref>). While AP trace and parameters in PSAM<sup>4</sup>‐GlyR EHT were similar to control EHT (Fig. <xref rid="tjp16564-fig-0002" ref-type="fig">2<italic toggle="yes">A–F</italic>
+</xref>), PSAM‐GlyR EHT revealed electrophysiological differences. MDP was less negative (68.2 ± 6.8 <italic toggle="yes">vs</italic>. 78.2 ± 2.8 mV, <italic toggle="yes">P</italic> &lt; 0.0001 for PSAM‐GlyR <italic toggle="yes">vs</italic>. control and 68.2 ± 6.8 <italic toggle="yes">vs</italic>. 76.3 ± 4.9 mV, <italic toggle="yes">P</italic> = 0.0014 for PSAM‐GlyR <italic toggle="yes">vs</italic>. PSAM<sup>4</sup>‐GlyR), the AP amplitude (APA) was smaller (95.6 ± 11.2 <italic toggle="yes">vs</italic>. 117.1±9.2 mV, <italic toggle="yes">P</italic> &lt; 0.0001 for PSAM‐GlyR <italic toggle="yes">vs</italic>. control and 95.6 ± 11.2 <italic toggle="yes">vs</italic>. 109.3 ± 12.1 mV, <italic toggle="yes">P</italic> = 0.0172 for PSAM‐GlyR <italic toggle="yes">vs</italic>. PSAM<sup>4</sup>‐GlyR) and maximum upstroke velocity (<italic toggle="yes">V</italic>
+<sub>max</sub>) was slower in PSAM‐GlyR than in control EHT (104.4 ± 78.6 <italic toggle="yes">vs</italic>. 175.8 ± 60.9 V/s, <italic toggle="yes">P</italic> = 0.0437 for PSAM‐GlyR <italic toggle="yes">vs</italic>. control and 104.4 ± 78.6 <italic toggle="yes">vs</italic>. 191.4 ± 86.2 V/s, <italic toggle="yes">P</italic> = 0.0232 for PSAM‐GlyR <italic toggle="yes">vs</italic>. PSAM<sup>4</sup>‐GlyR; <italic toggle="yes">n</italic> = 16/3 (Control), 10/3 (PSAM) and 11/3 (PSAM<sup>4</sup>) EHTs/batches Fig. <xref rid="tjp16564-fig-0002" ref-type="fig">2<italic toggle="yes">B</italic>, <italic toggle="yes">C</italic> and <italic toggle="yes">F</italic>
+</xref>).</p><fig position="float" fig-type="Figure" id="tjp16564-fig-0002" orientation="portrait"><label>Figure 2</label><caption><title>PSAM‐GlyR EHT but not PSAM<sup>4</sup>‐GlyR EHT had a less negative maximum diastolic potential</title><p>
+<italic toggle="yes">A</italic>, action potential traces recorded in control, PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR EHT. <italic toggle="yes">B–F</italic>, mean values ± SD for various electrophysiological parameters. <italic toggle="yes">B</italic>, maximum diastolic potential (MDP); <italic toggle="yes">C</italic>, amplitude of action potential (APA); <italic toggle="yes">D</italic>, cycle length (CL); <italic toggle="yes">E</italic>, action potential duration at that 90% repolarization (APD<sub>90</sub>); <italic toggle="yes">F</italic>, maximum upstroke velocity (<italic toggle="yes">V</italic>
+<sub>max</sub>). The number of EHT/number of batches is given as <italic toggle="yes">n</italic>/<italic toggle="yes">n</italic> and different shades indicate different batches. Groups (Control, PSAM: PSAM‐GlyR and PSAM<sup>4</sup>: PSAM<sup>4</sup>‐GlyR) are compared using one‐way ANOVA, and <italic toggle="yes">P</italic>‐values are provided in the graph. Measurements were performed in Tyrode's solution. [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="TJP-603-1399-g008.jpg"/></fig></sec><sec id="tjp16564-sec-0130"><title>PSAM‐GlyR expression in hiPSC‐CMs was associated with a constitutively active current</title><p>The partial depolarization (i.e. less negative diastolic potential) in PSAM‐GlyR EHT compared to control and PSAM<sup>4</sup>‐GlyR EHT suggested some constitutive currents in PSAM‐GlyR‐expressing hiPSC‐CMs (Fig. <xref rid="tjp16564-fig-0003" ref-type="fig">3<italic toggle="yes">A</italic>
+</xref>). To study this hypothesis, we compared currents measured at −75 mV in hiPSC‐CMs expressing PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR hiPSC‐CMs in the absence of the agonists PSEM<sup>89S</sup> (PSAM‐GlyR) and varenicline (PSAM<sup>4</sup>‐GlyR), respectively. Currents at −75 mV were larger in PSAM‐GlyR‐ than in PSAM<sup>4</sup>‐GlyR‐expressing hiPSC‐CMs (352.8 ± 289.6 <italic toggle="yes">vs</italic>. 87.0 ± 88.9 pA, <italic toggle="yes">P</italic> &lt; 0.0001, Fig. <xref rid="tjp16564-fig-0003" ref-type="fig">3</xref>; current density: 6.2 ± 5.8 <italic toggle="yes">vs</italic>. 2.77 ± 2.8 pA/pF, <italic toggle="yes">P</italic> = 0.0013, mean ± SD, <italic toggle="yes">n</italic> = 17/5/3 (PSAM) and <italic toggle="yes">n</italic> = 20/5/3 (PSAM<sup>4</sup>), cells/EHTs/batches, Fig. <xref rid="tjp16564-fig-0004" ref-type="fig">4</xref>). To determine the contribution of PSAM‐GlyR to the current, we exposed cells to PTX (Sigma‐Aldrich, P1675), recently reported to block varenicline‐induced currents in PSAM<sup>4</sup>‐5‐HT3‐expressing hiPSC‐CMs (Wexler et al., <xref rid="tjp16564-bib-0027" ref-type="bibr">2023</xref>). As expected, PTX (1 mM) had no effect on currents at −75 mV in control hiPSC‐CMs, but it also did not exert an effect in PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR‐hiPSC‐CMs. Similarly, pre‐treatment with PTX did not prevent or reduce PSEM<sup>89S</sup>‐ (49.9 ± 17.1 <italic toggle="yes">vs</italic>. 51.9±11.3, <italic toggle="yes">P</italic> = 0.8637) or varenicline‐induced currents (36.4 ± 28.6 <italic toggle="yes">vs</italic>. 39.8 ± 20.3 pA/pF, <italic toggle="yes">P</italic> = 0.7220; Fig. <xref rid="tjp16564-fig-0003" ref-type="fig">3<italic toggle="yes">B</italic> and <italic toggle="yes">C</italic>
+</xref>, <italic toggle="yes">n</italic> = 4/2/1 (PSAM) and 17/3/2 (PSAM<sup>4</sup>), cells/EHTs/batches).</p><fig position="float" fig-type="Figure" id="tjp16564-fig-0003" orientation="portrait"><label>Figure 3</label><caption><title>PSAM‐GlyR expression in hiPSC‐CMs associated with some ‘constitutively leak’ current</title><p>
+<italic toggle="yes">A</italic>, time courses of currents measured at −75 mV in hiPSC‐CMs expressing PSAM‐GlyR (red) and hiPSC‐CMs expressing PSAM<sup>4</sup>‐GlyR (blue). Cells were exposed to 1 mM picrotoxin (PTX) initially and then to 50 nM varenicline (hiPSC‐CMs expressing PSAM<sup>4</sup>‐GlyR) or 50 µM PSEM<sup>89S</sup> (hiPSC‐CMs expressing PSAM‐GlyR). <italic toggle="yes">B</italic> and <italic toggle="yes">C</italic>, mean values ± SD for increase in current by 50 µM PSEM<sup>89S</sup> or 50 nM varenicline in the absence and presence of 1 mM PTX. The number of hiPSC‐CMs/number of EHTs/number of batches are given as <italic toggle="yes">n</italic>/<italic toggle="yes">n</italic>/<italic toggle="yes">n</italic> and different shapes within the groups indicate different batches. Groups are compared using unpaired <italic toggle="yes">t</italic> test, and <italic toggle="yes">P</italic>‐values are provided in the graph. [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="TJP-603-1399-g002.jpg"/></fig><fig position="float" fig-type="Figure" id="tjp16564-fig-0004" orientation="portrait"><label>Figure 4</label><caption><title>Charge carrier for PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR was chloride and the agonists PSEM<sup>89S</sup> and varenicline showed the expected potency</title><p>
+<italic toggle="yes">A</italic>, current–voltage relationship of PSAM<sup>89S</sup>‐ and varenicline‐evoked currents. The reversal potential and liquid–liquid junction potential (LLJP) are indicated by an arrow. Mean values ± SD for normalized currents. <italic toggle="yes">n</italic>/<italic toggle="yes">n</italic> indicates the number of hiPSC‐CMs/number of EHTs. <italic toggle="yes">B</italic>, time courses of inward currents at −75 mV in hiPSC‐CMs expressing PSAM‐GlyR or PSAM<sup>4</sup>‐GlyR exposed to increasing concentrations of PSEM<sup>89S</sup> or varenicline. <italic toggle="yes">C</italic>, concentration–effect curve for PSEM<sup>89S</sup> and varenicline. Basal current density of PSAM and PSAM<sup>4</sup>‐GlyR‐hiPSC‐CMs is compared using unpaired <italic toggle="yes">t</italic> test, and <italic toggle="yes">P</italic>‐values are provided in the graph. Mean values ± SD for chloride current density (<italic toggle="yes">I</italic>
+<sub>m</sub>), and <italic toggle="yes">n</italic>/<italic toggle="yes">n</italic>/<italic toggle="yes">n</italic> indicates the number of hiPSC‐CMs/number of EHTs/number of batches. [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-15" orientation="portrait" xlink:href="TJP-603-1399-g013.jpg"/></fig></sec><sec id="tjp16564-sec-0140"><title>PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR activation generated chloride currents</title><p>PTX was reported to partially block the chloride channel pore of PSAM<sup>4</sup>‐GlyR (Magnus et al., <xref rid="tjp16564-bib-0018" ref-type="bibr">2019</xref>). From the failure of PTX to block PSEM<sup>89S</sup>‐ and varenicline‐induced inward currents in our experiments one might suspect that the PSAM‐GlyR‐ and PSAM<sup>4</sup>‐GlyR‐induced currents in hiPSC‐CMs were not chloride‐driven. Therefore, we studied whether the charge carrier for PSAM‐GlyR‐ and PSAM<sup>4</sup>‐GlyR‐induced currents was in fact chloride. We measured PSAM‐GlyR‐ and PSAM<sup>4</sup>‐GlyR‐induced currents at a wide range of test pulse potentials. <italic toggle="yes">I–V</italic> curves were plotted to calculate the reversal potential of the PSEM<sup>89S</sup> (PSAM‐GlyR)‐ and varenicline (PSAM<sup>4</sup>‐GlyR)‐induced currents. When corrected for the calculated liquid potential, the reversal potential amounted to −23 mV, close to the calculated reversal potential of chloride current of –25 mV under our experimental conditions (chloride current concentration in the pipette solution: 52 mM and bath solution: 131 mM) indicating that activation of both engineered receptors indeed caused chloride currents (Fig. <xref rid="tjp16564-fig-0004" ref-type="fig">4<italic toggle="yes">A</italic>
+</xref>, <italic toggle="yes">n</italic> = 3/3/2 (PSAM) and 4/4/2 (PSAM<sup>4</sup>) cells/EHTs/batches).</p></sec><sec id="tjp16564-sec-0150"><title>Varenicline potency was higher for PSAM<sup>4</sup>‐GlyR than PSEM<sup>89S</sup> potency for PSAM‐GlyR</title><p>Whereas PSAM‐GlyR can be activated only with compounds not approved for use in humans in high (micromolar) concentration, the slightly modified variant PSAM<sup>4</sup>‐GlyR was specifically designed for activation with clinically approved drugs in nanomolar concentrations allowing for an <italic toggle="yes">in vivo</italic> application. In fact, in neurons varenicline activated PSAM<sup>4</sup>‐GlyR in nanomolar concentrations, whereas micromolar PSEM<sup>89S</sup> concentrations were necessary to activate PSAM‐GlyR. We studied if this holds true also for CMs. For this purpose, we cumulatively exposed CMs to increasing concentrations of PSEM<sup>89S</sup> (PSAM‐GlyR) or varenicline (PSAM<sup>4</sup>‐GlyR, Fig. <xref rid="tjp16564-fig-0004" ref-type="fig">4<italic toggle="yes">B</italic>
+</xref>). As expected, increasing drug concentrations resulted in larger currents. Transient spike‐like increases in current made precise calculation of <italic toggle="yes">E</italic>
+<sub>max</sub> difficult (Fig. <xref rid="tjp16564-fig-0004" ref-type="fig">4<italic toggle="yes">B</italic>
+</xref>). However, even with this uncertainty in mind, the EC<sub>50</sub> value of varenicline for PSAM<sup>4</sup>‐GlyR was estimated to be a thousand‐fold smaller than PSEM<sup>89S</sup> for PSAM‐GlyR (∼30 nM <italic toggle="yes">vs</italic>. ∼10 µM, Fig. <xref rid="tjp16564-fig-0004" ref-type="fig">4<italic toggle="yes">C</italic>
+</xref>, <italic toggle="yes">n</italic> = 17/5/3 (PSAM) and 20/5/3 (PSAM<sup>4</sup>), cells/EHTs/batches) and close to the originally reported values (Magnus et al., <xref rid="tjp16564-bib-0017" ref-type="bibr">2011</xref>, <xref rid="tjp16564-bib-0018" ref-type="bibr">2019</xref>).</p></sec><sec id="tjp16564-sec-0160"><title>PSEM<sup>89S</sup> prolonged APD in control EHT</title><p>When assessing the effects of PSEM<sup>89S</sup> on EHT contractility, we noticed an increase in relaxation time with increasing concentrations. Therefore, we tested whether the agonists PSEM<sup>89S</sup> and varenicline may have off‐target effects on other cardiac ion channels besides PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR. For this purpose, we used control EHT. While varenicline (at concentrations slightly higher than the EC<sub>50</sub> for current activation (up to 50 nM)) had no effect on AP characteristics, equipotent concentrations of PSEM<sup>89S</sup> (at concentrations required for PSAM‐GlyR activation (10–100 µM)) prolonged APD at voltages below 0 mV (<xref rid="tjp16564-fig-0009" ref-type="fig">A2</xref>, <italic toggle="yes">n</italic> = 8/2 EHTs/batches), suggesting relevant impairment of repolarizing forces.</p></sec><sec id="tjp16564-sec-0170"><title>PSAM<sup>4</sup>‐GlyR‐induced currents depolarized diastolic potential in EHT</title><p>Activation of PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR shifted the diastolic potentials in EHT to less negative values in a concentration‐dependent manner (Fig. <xref rid="tjp16564-fig-0005" ref-type="fig">5<italic toggle="yes">A</italic>
+</xref> and <xref rid="tjp16564-fig-0005" ref-type="fig">
+<italic toggle="yes">B</italic>
+</xref>, data for PSAM are given in <xref rid="tjp16564-fig-0010" ref-type="fig">A3</xref>, <italic toggle="yes">n</italic> = 10/3 EHTs/batches). Maximum depolarization amounted to −30 and −35 mV. AP stopped after increasing varenicline concentration to 30 nM (indicated by the arrow) depending on a depolarization block and we could only measure MDP after this point (Fig. <xref rid="tjp16564-fig-0005" ref-type="fig">5<italic toggle="yes">B</italic>
+</xref>). The EC<sub>50</sub> values for PSAM‐GlyR‐ and PSAM<sup>4</sup>‐GlyR‐induced depolarization (measured by sharp microelectrode) were found close to EC<sub>50</sub> values measured in patch clamp experiments, indicating that full activation of PSAM‐GlyR‐ or PSAM<sup>4</sup>‐GlyR‐induced currents is necessary to depolarize EHT close to the reversal potential of chloride (Fig. <xref rid="tjp16564-fig-0005" ref-type="fig">5<italic toggle="yes">C</italic>
+</xref>). The drop in MDP was paralleled by a substantial decrease in <italic toggle="yes">V</italic>
+<sub>max</sub> (Fig. <xref rid="tjp16564-fig-0005" ref-type="fig">5<italic toggle="yes">C</italic>
+</xref>, <italic toggle="yes">n</italic> = 11/3 EHTs/batches).</p><fig position="float" fig-type="Figure" id="tjp16564-fig-0005" orientation="portrait"><label>Figure 5</label><caption><title>Concentration‐dependent effects of varenicline on action potential characteristics in PSAM<sup>4</sup>‐GlyR EHT</title><p>
+<italic toggle="yes">A</italic>, action potential traces at baseline and at increasing varenicline concentrations. <italic toggle="yes">B</italic>, time course of action membrane potential recorded in PSAM<sup>4</sup>‐GlyR EHT exposed to increasing concentration of varenicline in PSAM<sup>4</sup>‐GlyR EHT. AP stopped at a varenicline concentration of 30 nM (indicated by an arrow). The black line after this point represents only maximal diastolic potential (MDP). <italic toggle="yes">C</italic>, concentration–effect curve for varenicline effect on MDP and maximum upstroke velocity (<italic toggle="yes">V</italic>
+<sub>max</sub>). Note that plotted EC<sub>50</sub> values are calculated from the MDP concentration–response curve. Two out of 11 EHTs stopped beating at 10 nM varenicline and 6 out of 11 EHTs stopped beating at 30 nM varenicline. Mean values ± SD for MDP (black) or <italic toggle="yes">V</italic>
+<sub>max</sub> (red). The number of EHTs/number of batches are given as <italic toggle="yes">n</italic>/<italic toggle="yes">n</italic>. [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-17" orientation="portrait" xlink:href="TJP-603-1399-g009.jpg"/></fig></sec><sec id="tjp16564-sec-0180"><title>Impact of PSAM<sup>4</sup>‐GlyR‐induced depolarization on beating rate in EHT</title><p>Next, we projected the size of the chloride currents determined by patch‐clamp experiments on the AP shape in spontaneously beating EHT (Fig. <xref rid="tjp16564-fig-0006" ref-type="fig">6<italic toggle="yes">A</italic> and <italic toggle="yes">C</italic>
+</xref>). For this purpose, we compared inward currents and AP at matching concentrations of varenicline. With inward currents up to 14 pA/pF (induced by 1–10 nM varenicline), the spontaneous beating rate increased gradually from ∼65 bpm to 85 bpm. In parallel, APD<sub>90</sub> shortened gradually at all repolarization levels (248.5 ± 46.8 <italic toggle="yes">vs</italic>. 214.0 ± 58.7, mean ± SD). However, only slightly larger currents (18 instead of 14 pA/pF) decreased beating rate drastically (6 out of 11 EHTs even stopped, Fig. <xref rid="tjp16564-fig-0006" ref-type="fig">6<italic toggle="yes">B</italic>
+</xref>, <italic toggle="yes">n</italic> = 11/3 EHTs/batches), suggesting a depolarization block.</p><fig position="float" fig-type="Figure" id="tjp16564-fig-0006" orientation="portrait"><label>Figure 6</label><caption><title>Relationship between activated chloride current and AP parameters</title><p>
+<italic toggle="yes">A</italic>, original action potential traces recorded in PSAM<sup>4</sup>‐GlyR EHTs in the presence of cumulatively increasing varenicline concentrations (1 nM steps up to 20 nM), illustrating the shift of the membrane potential. <italic toggle="yes">B</italic>, comparison between the chloride current density on the maximal diastolic potential (MDP) and beating rate in PSAM<sup>4</sup>‐GlyR EHT. Data are taken from patch clamp and sharp microelectrode measurements at matching varenicline concentrations. Note that 2 out of 11 EHTs stopped beating at 10 nM varenicline and 6 out of 11 EHTs stopped beating at 30 nM varenicline. Mean values ± SD for MDP (black) or beating rate (red). The number of EHTs/number of batches are given as <italic toggle="yes">n</italic>/<italic toggle="yes">n</italic>. <italic toggle="yes">C</italic>, maximum beating rate at 10 nM varenicline represented by two action potentials in PSAM<sup>4</sup>‐GlyR EHT. [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-19" orientation="portrait" xlink:href="TJP-603-1399-g007.jpg"/></fig></sec><sec id="tjp16564-sec-0190"><title>Application of PSEM<sup>89S</sup> or varenicline stopped contractility in PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR EHT, respectively</title><p>Next, we studied the effects of PSEM<sup>89S</sup> (PSAM‐GlyR) and varenicline (PSAM<sup>4</sup>‐GlyR) application on EHT contractility. As expected, PSEM<sup>89S</sup> and varenicline (PSAM<sup>4</sup>‐GlyR) stopped contractility in a concentration‐dependent manner in PSAM‐GlyR or PSAM<sup>4</sup>‐GlyR EHTs, respectively (Fig. <xref rid="tjp16564-fig-0007" ref-type="fig">7<italic toggle="yes">A</italic> and <italic toggle="yes">B</italic>
+</xref>, <italic toggle="yes">n</italic> = 7/11/8 EHTs). EHT length measurement revealed that EHTs were stopped in diastole, in a fully relaxed state (Fig. <xref rid="tjp16564-fig-0007" ref-type="fig">7<italic toggle="yes">C</italic>
+</xref>, <italic toggle="yes">n</italic> = 4/3 EHTs per group). Similar to the electrophysiological data, 100 µM PSEM<sup>89S</sup> was needed to fully inhibit contractility, while varenicline inhibited contractility at a much lower concentration (50 nM). In accordance with the current measurements in isolated CMs, PTX did not inhibit the PSEM<sup>89S</sup>‐ or varenicline‐induced stop of contractility. Contractility resumed quickly after wash‐out of PSEM<sup>89S</sup> or varenicline. Importantly and somewhat surprisingly, EHTs could be pharmacologically stopped for days and even weeks without signs of toxicity and quickly recovered to the same force values as their time‐matched controls (Fig. <xref rid="tjp16564-fig-0007" ref-type="fig">7<italic toggle="yes">D</italic> and <italic toggle="yes">E</italic>
+</xref>, <italic toggle="yes">n</italic> = 4/3 EHTs per group). As iPSC‐CMs mature over time in the EHT format, we went on to assess the functionality of the system after a cultivation period of 2 months. In accordance with the data for younger EHTs, PSEM<sup>89S</sup> stopped the contractility (<italic toggle="yes">n</italic> = 3 EHTs). This effect was again fully reversible (Fig. <xref rid="tjp16564-fig-0007" ref-type="fig">7<italic toggle="yes">F</italic>
+</xref>).</p><fig position="float" fig-type="Figure" id="tjp16564-fig-0007" orientation="portrait"><label>Figure 7</label><caption><title>PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR activation stopped contractility in engineered heart tissue</title><p>
+<italic toggle="yes">A</italic>, video‐optical contractility measurement of control (<italic toggle="yes">n</italic> = 7) and PSAM‐GlyR EHT (<italic toggle="yes">n</italic> = 11). <italic toggle="yes">B</italic>, video‐optical contractility measurement of control (<italic toggle="yes">n</italic> = 14) or PSAM<sup>4</sup>‐GlyR EHT (<italic toggle="yes">n</italic> = 8). <italic toggle="yes">C</italic>, change in EHT length from diastole to systole and during PSEM<sup>89S</sup> or varenicline treatment, respectively. Length was normalized to diastolic length. <italic toggle="yes">n</italic> = 4/3. One‐way ANOVA with multiple comparisons. <italic toggle="yes">P</italic>‐values are provided in the graph. <italic toggle="yes">D–F</italic>, contractility measurement during long‐term silencing by constant PSEM<sup>89S</sup> (<italic toggle="yes">D</italic> and <italic toggle="yes">F</italic>) after a culture period of (<italic toggle="yes">D</italic>) ∼1 month and (<italic toggle="yes">F</italic>) ∼2 months or varenicline application (<italic toggle="yes">E</italic>; <italic toggle="yes">n</italic> = 4/3/3 EHTs per group). Mean values ± SD for contractile force (<italic toggle="yes">A</italic> and <italic toggle="yes">B</italic>) and EHT length (<italic toggle="yes">C</italic>). <italic toggle="yes">n</italic> indicates the number of EHTs. [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-21" orientation="portrait" xlink:href="TJP-603-1399-g006.jpg"/></fig></sec></sec><sec id="tjp16564-sec-0200"><title>Discussion</title><p>Modulation of CM physiology offers a vast number of application possibilities in basic and translational cardiovascular science. CM physiology can be controlled with the activation of artificially expressed ion channels. Activation can be achieved with either light (optogenetics) or small (chemogenetics) molecules. Application of light within complex organ systems (e.g. the heart) represents a challenge. Therefore, modulation of cell physiology by chemogenetics has gained interest. We applied the chemogenetic ion channels PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR in hiPSC‐CMs to (i) modulate CM physiology and (ii) study the effect of titrated chloride channel activation on CM. For this we integrated the PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR in the <italic toggle="yes">AAVS1</italic> locus of hiPSC and used clonally expanded cell lines. We have chosen a knock‐in approach over a viral delivery to achieve a stable transgene expression (per cell but also in the cell population). Transgene expression was &gt;90% (indicated by GFP positivity) in iPSC‐CMs and remained stable over the whole study period. Repeated genotyping provided no evidence for clonal heterogeneity. The incomplete transgene expression might have resulted from random silencing in a small subpopulation (Bhagwan et al., <xref rid="tjp16564-bib-0002" ref-type="bibr">2020</xref>). Membranous integration was confirmed by α‐bungarotoxin staining that, even though it did not allow for a quantitative analysis, stained the vast majority of all CMs in the EHTs. The main findings of our study were: (i) activation of chloride channels in hiPSC‐CMs generated currents large enough to clamp the membrane potential to the reversal potential of chloride; (ii) while moderate activation of chloride currents gradually increased the beating frequency of hiPSC‐CMs, full activation inhibited beating abruptly; (iii) inhibition of cardiac contractility was fully reversible even after several weeks; and unexpectedly (iv) PTX did not block PSAM<sup>4</sup>‐GlyR chloride currents; and (v) PSEM<sup>89S</sup> showed relevant off‐target effects.</p><sec id="tjp16564-sec-0210"><title>PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR activate CMs</title><p>PSAMs were initially developed to modulate neuronal activity. ‘Inhibitory’ PSAMs, such as PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR, were specifically designed to silence neuronal activity, by electrical shunting. While this strategy has been successful in hippocampal pyramidal cells, PSAM<sup>4</sup>‐GlyR activation resulted in increased activity in dopamine D1 receptor‐expressing medium spiny neurons (D1‐MSNs) in the ventral striatum. In spiny neurons, PSAM‐GlyR<sup>4</sup> activation depolarized the membrane potential, which caused a depolarization block in some cells, but most neurons showed subthreshold depolarization and increased AP firing (Gantz et al., <xref rid="tjp16564-bib-0006" ref-type="bibr">2021</xref>). In CMs, the maximal diastolic potential lies between −70 and −80 mV (Lemoine et al., <xref rid="tjp16564-bib-0015" ref-type="bibr">2018</xref>). The reversal potential for chloride in CMs is ∼−30 mV (Laflamme &amp; Becker, <xref rid="tjp16564-bib-0014" ref-type="bibr">1996</xref>). Activation of chloride channels therefore will also result in a depolarization, and like the results in spiny neurons, subthreshold depolarization resulted in an activation, i.e. increase in beating frequency. Full activation clamped the membrane potential at the reversal potential of chloride and thereby inhibited electrical activity in hiPSC‐CMs. In this respect our findings with PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR activation do not come as a surprise and are also in line with results from recent work with optogenetic anion channels (Schwarzová et al., <xref rid="tjp16564-bib-0023" ref-type="bibr">2023</xref>).</p></sec><sec id="tjp16564-sec-0220"><title>PSAM<sup>4</sup>‐GlyR superiority over PSAM‐GlyR regarding agonist potency and agonist off‐target effects</title><p>As described for neurons, the potency of varenicline for PSAM<sup>4</sup>‐GlyR was roughly 1000 times higher than of PSEM<sup>89S</sup> for PSAM‐GlyR (Magnus et al., <xref rid="tjp16564-bib-0017" ref-type="bibr">2011</xref>, <xref rid="tjp16564-bib-0018" ref-type="bibr">2019</xref>). Micromolar PSEM<sup>89S</sup> concentrations were necessary to inhibit EHT contractility. While 100 µM stopped contractility instantaneously, 30 µM inhibited contractility within 30–60 s. However, at this concentration PSEM<sup>89S</sup> prolonged AP duration also in control CMs. Ten micromolar PSEM<sup>89S</sup> prolonged APD<sub>90</sub> by 15 ms, and at 100 µM, APD<sub>90</sub> was prolonged by 50 ms. APD was prolonged at voltages below 0 mV, strongly suggesting <italic toggle="yes">I</italic>
+<sub>Kr</sub> block. To our knowledge, there are no data so far on the ability of PSEM<sup>89S</sup> to block hERG channels. From AP recordings in EHT, we estimate an effect on APD by PSEM<sup>89S</sup> similar in size as that between 3 and 10 nM of the HERG channel blocker E‐4031 (Lemoine et al., <xref rid="tjp16564-bib-0015" ref-type="bibr">2018</xref>). Such an amount of hERG channel block should be associated with a substantial pro‐arrhythmogenic risk, disqualifying any <italic toggle="yes">in vivo</italic> application of PSEM<sup>89S</sup>. The situation is different for PSAM<sup>4</sup>‐GlyR. Varenicline‐activated PSAM<sup>4</sup>‐GlyR at concentrations 50 times lower than those needed to block hERG channels (Armstrong et al., <xref rid="tjp16564-bib-0001" ref-type="bibr">2017</xref>).</p><p>In addition to the suspected hERG channel block by PSEM<sup>89S</sup>, we expect another issue when using PSAM‐GlyR hiPSC‐CMs. PSAM<sup>4</sup>‐GlyR‐expressing hiPSC‐CMs had an inward current of ∼100 pA at −75 mV (varenicline absent). In contrast, currents were much higher in PSAM‐GlyR (∼400 pA, again in the absence of an agonist). If we assume 1 pA/pF physiological chloride conductivity in CMs, a total chloride current of ∼40 pA per cell would result (Sakai et al., <xref rid="tjp16564-bib-0022" ref-type="bibr">1995</xref>). The remaining ∼60 pA in PSAM<sup>4</sup>‐GlyR can be easily explained as leak current resulting from a realistic seal resistance of 1.25 GΩ (Heijman &amp; Christ, <xref rid="tjp16564-bib-0009" ref-type="bibr">2023</xref>). Assuming the same seal resistance and physiological chloride conductivity as in PSAM<sup>4</sup>‐GlyR, we have to expect a constitutively active chloride current density of about ∼300 pA that could explain the slightly less negative MDP in PSAM‐GlyR. We cannot rule out that the less negative MDP in PSAM‐expressing EHT may also result from some impairment of depolarizing potassium currents like <italic toggle="yes">I</italic>
+<sub>K1</sub> and <italic toggle="yes">I</italic>
+<sub>Kr</sub>.</p></sec><sec id="tjp16564-sec-0230"><title>Potential of PSAM<sup>4</sup>‐GlyR to modulate beating rate in CMs</title><p>We recently demonstrated that light activated anion‐channels can be used to stop hiPSC‐CMs with prolonged photo stimulation, but also to pace hiPSC‐CMs with pulsed photo stimulation (Schwarzová et al., <xref rid="tjp16564-bib-0023" ref-type="bibr">2023</xref>). Light application in intact animals remains a technical issue. Activation of ion channels by drugs in contrast is a technically rather easy approach. At first glance, our results and the work Wexler et al. (<xref rid="tjp16564-bib-0027" ref-type="bibr">2023</xref>) may be interpreted in a way that is similar to optogenetics: titrated activation of chemogenetics could be used to accelerate as well as inhibit CM activity. While we do see an application potential for inhibiting CM activity (also <italic toggle="yes">in vivo</italic>), we see substantial issues for the use of even PSAM<sup>4</sup>‐GlyR to accelerate CM activity. The work of Wexler et al. (<xref rid="tjp16564-bib-0027" ref-type="bibr">2023</xref>) and this study indicate that titrated activation of PSAM<sup>4</sup> (either PSAM<sup>3</sup>‐5HT3 or PSAM<sup>4</sup>‐GlyR) can modulate beat rate in hiPSC‐CMs. HiPSC‐CMs in the EHT format show signs of maturation, i.e. physiological upstroke velocity and sodium current density, they still show signs of immaturity. Thus, (i) it remains open whether the same holds true for adult human CMs where cardiac inward rectifying potassium currents (<italic toggle="yes">I</italic>
+<sub>K1</sub>) are much higher (Horváth et al., <xref rid="tjp16564-bib-0011" ref-type="bibr">2018</xref>) and are expected to oppose chloride current‐induced depolarization. (ii) Even in case this strategy will work in adult CMs, the use of PSAM<sup>4</sup>‐GlyR and PSAM<sup>4</sup>‐5HT3 to accelerate beating rate carries substantial risks. Shifting the diastolic potential to a less negative potential brings inward channels closer to their activation threshold, facilitating depolarization (i.e. increasing activity). At the same time, steady‐state inactivation of sodium channels takes place (Skibsbye et al., <xref rid="tjp16564-bib-0024" ref-type="bibr">2016</xref>) as illustrated by a drop in <italic toggle="yes">V</italic>
+<sub>max</sub> in our experiments. Since conduction velocity in cardiac tissue critically depends on the activity of sodium channels (Hondeghem &amp; Katzung, <xref rid="tjp16564-bib-0010" ref-type="bibr">1980</xref>), the increase in beating rate will be associated with conduction slowing and thus may generate a substrate for arrhythmias. (iii) In addition, the range of beating rate modulation will be rather small. In hiPSC‐CMs it ranged from 10 to 50 bpm for PSAM<sup>4</sup>‐5HT3 (Wexler et al., <xref rid="tjp16564-bib-0027" ref-type="bibr">2023</xref>) or from 90 to 130 bpm in this study. (iv) Eventually, the range between a subthreshold activation, i.e. an increase in beating frequency and an abrupt inhibition of beating is small. Thus, rather than for accelerating heart rate, PSAM<sup>4</sup>‐GlyR should be a useful tool to stop CM activity.</p></sec><sec id="tjp16564-sec-0240"><title>PTX did not block chloride currents through PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR</title><p>A surprising finding of our study was the lack of an inhibitory effect of PTX on PSAM<sup>4</sup>‐GlyR. Magnus et al. reported that PTX did not reduce basal currents (in the absence of varenicline) in PSAM<sup>4</sup>‐GlyR‐expressing cells, concluding that there was no constitutive activity of PSAM<sup>4</sup>‐GlyR (Magnus et al., <xref rid="tjp16564-bib-0018" ref-type="bibr">2019</xref>). The evidence that PTX indeed inhibited chloride currents in PSAM<sup>4</sup>‐GlyR comes from a single experiment, in which 1 mM PTX reduced an acetylcholine (300 nM)‐stimulated chloride current by 70%. No data on the combination of the more specific agonist varenicline and PTX were reported (Magnus et al., <xref rid="tjp16564-bib-0018" ref-type="bibr">2019</xref>).</p><p>Our experiments do not support the assumption that PTX directly blocks PSAM‐GlyR channels. PTX is used often in physiological research; however, the exact mode of action of PTX is not well understood and depends on the channel (sub)type investigated. It is often called a non‐competitive ion pore antagonist. Biophysical experiments (estimation of the reversal potential in the presence and absence of extracellular chloride; Grutter et al., <xref rid="tjp16564-bib-0008" ref-type="bibr">2005</xref>) demonstrated that chloride ions are indeed the charge carrier of chimaeras between the ligand‐binding domain of the nicotinergic acetylcholine receptor and the ion pore domain of the GABA receptor. PTX antagonized GABA‐induced chloride conductance in neurons. From the non‐competitive mode of inhibition of GABA‐induced chloride currents, the pore‐forming domain was suspected to be a target for PTX (Newland &amp; Cull‐Candy, <xref rid="tjp16564-bib-0020" ref-type="bibr">1992</xref>). However, later sophisticated modelling excluded the possibility of an open‐channel block as the mechanism of antagonism by PTX (Korshoej et al., <xref rid="tjp16564-bib-0013" ref-type="bibr">2010</xref>). This finding is in line with our study where we did not find evidence that PTX blocks chloride currents generated by PSAM<sup>89S</sup> and varenicline with the chloride‐selective ion pore domain of the glycine receptor α<sub>1</sub> subunit being expressed.</p><p>Wexler et al. reported that PTX reversed the varenicline‐induced depolarizing current in PSAM<sup>4</sup>‐5HT3‐expressing CMs. PSAM<sup>4</sup>‐5HT3 constitutes a different form of PSAM, in which the pore‐forming domain was derived from the 5‐HT3 receptor, with Na<sup>+</sup> and K<sup>+</sup> as charge carriers. Partial reversal of the varenicline‐induced depolarization in PSAM<sup>4</sup>‐5HT3‐expressing CMs in the study by Wexler et al. could be explained by an antagonism between varenicline and PTX at the pore‐forming 5‐HT3 receptor domain (Das &amp; Dillon, <xref rid="tjp16564-bib-0004" ref-type="bibr">2005</xref>).</p><p>In this study we provide a comprehensive characterization of the chemogenetic tools PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR in CM. We think that these tools are of interest because we can study the effects of chloride channel activation on action potential characteristics. Moreover, these tools might be of interest to inhibit contractility with high temporal resolution without (major) toxicity as indicated by the full recovery in force even after prolonged time periods. We cannot fully rule out a transient reactivation of electrical activity during prolonged off‐switch periods but have no indication of this at present. Thus, they allow the study of aspects of cardiac biology that were difficult to address so far: (i) the effect of cardiac contractility on maturation, (ii) molecular consequences of unloading, and (iii) the interplay between contractility and metabolism. They could also serve as valuable tools in imaging studies to temporarily inhibit CM contractility. Additionally, even though far‐fetched, PSAM<sup>4</sup>‐GlyR could also find application in humans, e.g. in anti‐arrhythmic gene therapy or to improve safety of pluripotent stem cell‐derived CM transplantation and suppress engraftment‐induced arrhythmias which represent a substantial hurdle towards the successful clinical translation of CM transplantation (Eschenhagen &amp; Weinberger, <xref rid="tjp16564-bib-0005" ref-type="bibr">2024</xref>). Here one could speculate that a transient inhibition selectively of the engrafted calls could prevent engraftment‐induced arrhythmias while not altering the electrophysiology of the host myocardium.</p><p>The tools described here could be successfully used to modulate chloride conductivity and contractility in stem‐cell‐derived CMs in the EHT format. While these CM are more mature than their 2D‐counterparts they are still not fully matured. Whether PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR can also be efficient in fully mature CMs (or stem cell‐derived CMs that mature after transplantation) that possess different electrical properties and experience enhanced workload remains to be seen.</p></sec></sec><sec id="tjp16564-sec-0260"><title>Additional information</title></sec><sec id="tjp16564-sec-0270"><sec sec-type="COI-statement" disp-level="2" id="tjp16564-sec-0290"><title>Competing interests</title><p>The authors have no competing interests.</p></sec><sec disp-level="2" id="tjp16564-sec-0300"><title>Author contributions</title><p>The experiments for this study were performed at the Department of Experimental Pharmacology at the University Hospital Hamburg‐Eppendorf. M.S. designed experiments, acquired data (electrophysiological experiments) and wrote the manuscript. T.S. designed experiments, acquired data (generation of the PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR cell lines, contractility experiments), analysed data, acquired funding and wrote the manuscript. C.M. acquired data (histology and contractility experiments). A.C. acquired data (generation of the PSAM<sup>4</sup>‐GlyR cell line). N.S. acquired data (stem cell culture, cardiomyocyte differentiation and generation of engineered heart tissue). J.I. acquired data (electrophysiological experiments). B.S., J.R., R.S. and A.S. acquired data (stem cell culture and cardiomyocyte differentiation and contractility experiments). E.S. acquired data (varenicline concentration measurements) and critically revised the content. T.E. critically revised the work. T.C. and F.W. conceived the study, designed experiments, acquired funding and wrote the manuscript. All authors have approved the final version of the manuscript and agree to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved. All persons designated as authors qualify for authorship, and all those who qualify for authorship are listed.</p></sec><sec disp-level="2" id="tjp16564-sec-0310"><title>Funding</title><p>This work was supported by a research grant from the Werner Otto Stiftung (to T.S. and F.W.). This work has received funding from the European Union´s Horizon2020 FetOpen RIA (964800; to F.W.) and the European Union's Horizon 2020 research and innovation programme under the grant agreement No 874764 (Reanima to T.E.). M.S. was supported by the Philipp Schwartz Initiative of the Alexander von Humboldt Foundation and the Hamburg Programme for Scholars at Risk (HPSAR).</p></sec></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material position="float" content-type="local-data" orientation="portrait"><caption><p>
+Peer Review History
+</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="TJP-603-1399-s001.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack id="tjp16564-sec-0320"><title>Acknowledgements</title><p>The authors gratefully acknowledge the expert technical assistance of Anna Steenpaß. Authors thank all members of the induced pluripotent stem cell‐derived cardiomyocyte working group at the Institute of Experimental Pharmacology and Toxicology, UKE‐Hamburg, for their support with stem cell culture and hiPSC‐CM differentiation.</p><p>Open access funding enabled and organized by Projekt DEAL.</p></ack><bio id="d101e47"><p>
+<bold>Muhammed Sönmez</bold> studied medicine at Istanbul University Cerrahpasa Medical Faculty, where he also obtained his PhD. Since 2021, he has been working as a postdoctoral researcher in the lab of Prof. Thomas Eschenhagen, under the supervision of PD. Dr. Torsten Christ, focusing on cardiac electrophysiology.</p><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="TJP-603-1399-g003.gif"/></bio><bio id="d101e65"><p>
+<bold>Tim Stüdemann</bold> obtained his PhD in the lab of Prof. Thomas Eschenhagen, working on the mechanisms underlying cardiac cell therapy. He employed optogenetic and chemogenetic tools to understand cardiomyocyte physiology in engineered heart tissues and after transplantation in small animal models. Dr. Stüdemann is now working at TRON, Mainz (Germany), developing mRNA therapeutics for cardiovascular regeneration.</p><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="TJP-603-1399-g001.gif"/></bio><sec sec-type="data-availability" id="tjp16564-sec-0280"><title>Data availability statement</title><p>All data for this study is reported in the main manuscript or the Supplementary information respectively. The PSAM‐GlyR and PSAM<sup>4</sup>‐GlyR cell lines will be made available from the corresponding author via a material transfer agreement.</p></sec><ref-list id="tjp16564-bibl-0001"><title>References</title><ref id="tjp16564-bib-0001"><mixed-citation publication-type="journal" id="tjp16564-cite-0001">
+<string-name name-style="western">
+<surname>Armstrong</surname>, <given-names>L. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kirsch</surname>, <given-names>G. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fedorov</surname>, <given-names>N. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuryshev</surname>, <given-names>Y. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sewell</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Motter</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leggett</surname>, <given-names>C. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Orr</surname>, <given-names>M. S.</given-names>
+</string-name> (<year>2017</year>). <article-title>High‐throughput patch clamp screening in human α6‐containing nicotinic acetylcholine receptors</article-title>. <source>Society for Laboratory Automation and Screening Discovery</source>, <volume>22</volume>(<issue>6</issue>), <fpage>686</fpage>–<lpage>695</lpage>.<pub-id pub-id-type="pmid">28298165</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/2472555217696794</pub-id><pub-id pub-id-type="pmcid">PMC5480602</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0002"><mixed-citation publication-type="journal" id="tjp16564-cite-0002">
+<string-name name-style="western">
+<surname>Bhagwan</surname>, <given-names>J. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mosqueira</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bakar</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>, <given-names>B. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>, <given-names>J. G. W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Denning</surname>, <given-names>C.</given-names>
+</string-name> (<year>2020</year>). <article-title>Variable expression and silencing of CRISPR‐Cas9 targeted transgenes identifies the AAVS1 locus as not an entirely safe harbour</article-title>. <source>F1000Research</source>, <volume>8</volume>, <fpage>1911</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.12688/f1000research.19894.1</pub-id><pub-id pub-id-type="pmcid">PMC7401084</pub-id><pub-id pub-id-type="pmid">32789000</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0003"><mixed-citation publication-type="journal" id="tjp16564-cite-0003">
+<string-name name-style="western">
+<surname>Breckwoldt</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Letuffe‐Brenière</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mannhardt</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schulze</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ulmer</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Werner</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benzin</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klampe</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reinsch</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laufer</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shibamiya</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prondzynski</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mearini</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schade</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fuchs</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neuber</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krämer</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Saleem</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schulze</surname>, <given-names>M. L.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Hansen</surname>, <given-names>A.</given-names>
+</string-name> (<year>2017</year>). <article-title>Differentiation of cardiomyocytes and generation of human engineered heart tissue</article-title>. <source>Nature Protocols</source>, <volume>12</volume>(<issue>6</issue>), <fpage>1177</fpage>–<lpage>1197</lpage>.<pub-id pub-id-type="pmid">28492526</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nprot.2017.033</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0004"><mixed-citation publication-type="journal" id="tjp16564-cite-0004">
+<string-name name-style="western">
+<surname>Das</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Dillon</surname>, <given-names>G. H.</given-names>
+</string-name> (<year>2005</year>). <article-title>Molecular determinants of picrotoxin inhibition of 5‐hydroxytryptamine type 3 receptors</article-title>. <source>Journal of Pharmacology and Experimental Therapeutics</source>, <volume>314</volume>(<issue>1</issue>), <fpage>320</fpage>–<lpage>328</lpage>.<pub-id pub-id-type="pmid">15814570</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/jpet.104.080325</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0005"><mixed-citation publication-type="journal" id="tjp16564-cite-0005">
+<string-name name-style="western">
+<surname>Eschenhagen</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Weinberger</surname>, <given-names>F.</given-names>
+</string-name> (<year>2024</year>). <article-title>Challenges and perspectives of heart repair with pluripotent stem cell‐derived cardiomyocytes</article-title>. <source>Nature Cardiovascular Research</source>, <volume>3</volume>(<issue>5</issue>), <fpage>515</fpage>–<lpage>524</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s44161-024-00472-6</pub-id><pub-id pub-id-type="pmid">39195938</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0006"><mixed-citation publication-type="journal" id="tjp16564-cite-0006">
+<string-name name-style="western">
+<surname>Gantz</surname>, <given-names>S. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ortiz</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belilos</surname>, <given-names>A. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Moussawi</surname>, <given-names>K.</given-names>
+</string-name> (<year>2021</year>). <article-title>Excitation of medium spiny neurons by ‘inhibitory’ ultrapotent chemogenetics via shifts in chloride reversal potential</article-title>. <source>eLife</source>, <volume>10</volume>, <elocation-id>e64241</elocation-id>.<pub-id pub-id-type="pmid">33822716</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.7554/eLife.64241</pub-id><pub-id pub-id-type="pmcid">PMC8024007</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0007"><mixed-citation publication-type="journal" id="tjp16564-cite-0007">
+<string-name name-style="western">
+<surname>Gray</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Santin</surname>, <given-names>J. M.</given-names>
+</string-name> (<year>2023</year>). <article-title>Series resistance errors in whole cell voltage clamp measured directly with dual patch‐clamp recordings: not as bad as you think</article-title>. <source>Journal of Neurophysiology</source>, <volume>129</volume>(<issue>5</issue>), <fpage>1177</fpage>–<lpage>1190</lpage>.<pub-id pub-id-type="pmid">37073967</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/jn.00476.2022</pub-id><pub-id pub-id-type="pmcid">PMC10190937</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0008"><mixed-citation publication-type="journal" id="tjp16564-cite-0008">
+<string-name name-style="western">
+<surname>Grutter</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prado de Carvalho</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dufresne</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taly</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edelstein</surname>, <given-names>S. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Changeux</surname>, <given-names>J. P.</given-names>
+</string-name> (<year>2005</year>). <article-title>Molecular tuning of fast gating in pentameric ligand‐gated ion channels</article-title>. <source>Proceedings of the National Academy of Sciences, USA</source>, <volume>102</volume>(<issue>50</issue>), <fpage>18207</fpage>–<lpage>18212</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0509024102</pub-id><pub-id pub-id-type="pmcid">PMC1312410</pub-id><pub-id pub-id-type="pmid">16319224</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0009"><mixed-citation publication-type="journal" id="tjp16564-cite-0009">
+<string-name name-style="western">
+<surname>Heijman</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Christ</surname>, <given-names>T.</given-names>
+</string-name> (<year>2023</year>). <article-title>Mind the gap: Leak currents and induced pluripotent stem cell‐derived cardiomyocytes in translational cardiac electrophysiology</article-title>. <source>Europace</source>, <volume>25</volume>(<issue>9</issue>), <fpage>1</fpage>–<lpage>3</lpage>.<pub-id pub-id-type="pmid">37522360</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/europace/euad236</pub-id><pub-id pub-id-type="pmcid">PMC10445299</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0010"><mixed-citation publication-type="journal" id="tjp16564-cite-0010">
+<string-name name-style="western">
+<surname>Hondeghem</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Katzung</surname>, <given-names>B. G.</given-names>
+</string-name> (<year>1980</year>). <article-title>Test of a model of antiarrhythmic drug action. Effects of quinidine and lidocaine on myocardial conduction</article-title>. <source>Circulation</source>, <volume>61</volume>(<issue>6</issue>), <fpage>1217</fpage>–<lpage>1224</lpage>.<pub-id pub-id-type="pmid">7371135</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/01.cir.61.6.1217</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0011"><mixed-citation publication-type="journal" id="tjp16564-cite-0011">
+<string-name name-style="western">
+<surname>Horváth</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lemoine</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Löser</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mannhardt</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Flenner</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uzun</surname>, <given-names>A. U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neuber</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breckwoldt</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Girdauskas</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reichenspurner</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Willems</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jost</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wettwer</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eschenhagen</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Christ</surname>, <given-names>T.</given-names>
+</string-name> (<year>2018</year>). <article-title>Low resting membrane potential and low inward rectifier potassium currents are not inherent features of hiPSC‐derived cardiomyocytes</article-title>. <source>Stem Cell Reports</source>, <volume>10</volume>(<issue>3</issue>), <fpage>822</fpage>–<lpage>833</lpage>.<pub-id pub-id-type="pmid">29429959</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.stemcr.2018.01.012</pub-id><pub-id pub-id-type="pmcid">PMC5918194</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0012"><mixed-citation publication-type="journal" id="tjp16564-cite-0012">
+<string-name name-style="western">
+<surname>Kaiser</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tian</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wagner</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barth</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xian</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schröder</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruppenthal</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaestner</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boehm</surname>, <given-names>U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wartenberg</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McMillin</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bone</surname>, <given-names>D. B. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wess</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lipp</surname>, <given-names>P.</given-names>
+</string-name> (<year>2019</year>). <article-title>DREADD technology reveals major impact of Gq signalling on cardiac electrophysiology</article-title>. <source>Cardiovascular Research</source>, <volume>115</volume>(<issue>6</issue>), <fpage>1052</fpage>–<lpage>1066</lpage>.<pub-id pub-id-type="pmid">30321287</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/cvr/cvy251</pub-id><pub-id pub-id-type="pmcid">PMC6736079</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0013"><mixed-citation publication-type="journal" id="tjp16564-cite-0013">
+<string-name name-style="western">
+<surname>Korshoej</surname>, <given-names>A. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holm</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jensen</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lambert</surname>, <given-names>J. D. C.</given-names>
+</string-name> (<year>2010</year>). <article-title>Kinetic analysis of evoked IPSCs discloses mechanism of antagonism of synaptic GABA A receptors by picrotoxin</article-title>. <source>British Journal of Pharmacology</source>, <volume>159</volume>(<issue>3</issue>), <fpage>636</fpage>–<lpage>649</lpage>.<pub-id pub-id-type="pmid">20105180</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1476-5381.2009.00542.x</pub-id><pub-id pub-id-type="pmcid">PMC2828027</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0014"><mixed-citation publication-type="journal" id="tjp16564-cite-0014">
+<string-name name-style="western">
+<surname>Laflamme</surname>, <given-names>M. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Becker</surname>, <given-names>P. L.</given-names>
+</string-name> (<year>1996</year>). <article-title>Ca<sup>2+</sup> ‐induced current oscillations in rabbit ventricular myocytes</article-title>. <source>Circulation Research</source>, <volume>78</volume>(<issue>4</issue>), <fpage>707</fpage>–<lpage>716</lpage>.<pub-id pub-id-type="pmid">8635228</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/01.res.78.4.707</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0015"><mixed-citation publication-type="journal" id="tjp16564-cite-0015">
+<string-name name-style="western">
+<surname>Lemoine</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krause</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koivumäki</surname>, <given-names>J. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prondzynski</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schulze</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Girdauskas</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Willems</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eschenhagen</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Christ</surname>, <given-names>T.</given-names>
+</string-name> (<year>2018</year>). <article-title>Human induced pluripotent stem cell‐derived engineered heart tissue as a sensitive test system for QT prolongation and arrhythmic triggers</article-title>. <source>Circulation: Arrhythmia and Electrophysiology</source>, <volume>11</volume>(<issue>7</issue>), <elocation-id>e006035</elocation-id>.<pub-id pub-id-type="pmid">29925535</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/CIRCEP.117.006035</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0016"><mixed-citation publication-type="journal" id="tjp16564-cite-0016">
+<string-name name-style="western">
+<surname>Lemoine</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mannhardt</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breckwoldt</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prondzynski</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Flenner</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ulmer</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hirt</surname>, <given-names>M. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neuber</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horváth</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kloth</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reichenspurner</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Willems</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hansen</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eschenhagen</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Christ</surname>, <given-names>T.</given-names>
+</string-name> (<year>2017</year>). <article-title>Human iPSC‐derived cardiomyocytes cultured in 3D engineered heart tissue show physiological upstroke velocity and sodium current density</article-title>. <source>Scientific Reports</source>, <volume>7</volume>(<issue>1</issue>), <fpage>5464</fpage>.<pub-id pub-id-type="pmid">28710467</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-017-05600-w</pub-id><pub-id pub-id-type="pmcid">PMC5511281</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0017"><mixed-citation publication-type="journal" id="tjp16564-cite-0017">
+<string-name name-style="western">
+<surname>Magnus</surname>, <given-names>C. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>P. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atasoy</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Su</surname>, <given-names>H. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Looger</surname>, <given-names>L. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sternson</surname>, <given-names>S. M.</given-names>
+</string-name> (<year>2011</year>). <article-title>Chemical and genetic engineering of selective ion channel‐ligand interactions</article-title>. <source>Science</source>, <volume>333</volume>(<issue>6047</issue>), <fpage>1292</fpage>–<lpage>1296</lpage>.<pub-id pub-id-type="pmid">21885782</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1206606</pub-id><pub-id pub-id-type="pmcid">PMC3210548</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0018"><mixed-citation publication-type="journal" id="tjp16564-cite-0018">
+<string-name name-style="western">
+<surname>Magnus</surname>, <given-names>C. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>P. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bonaventura</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zemla</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gomez</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramirez</surname>, <given-names>M. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galvan</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Basu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Michaelides</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sternson</surname>, <given-names>S. M.</given-names>
+</string-name> (<year>2019</year>). <article-title>Ultrapotent chemogenetics for research and potential clinical applications</article-title>. <source>Science</source>, <volume>364</volume>(<issue>6436</issue>), <fpage>1</fpage>–<lpage>15</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.aav5282</pub-id><pub-id pub-id-type="pmcid">PMC7252514</pub-id><pub-id pub-id-type="pmid">30872534</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0019"><mixed-citation publication-type="journal" id="tjp16564-cite-0019">
+<string-name name-style="western">
+<surname>Mannhardt</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breckwoldt</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Letuffe‐Brenière</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schaaf</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schulz</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neuber</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benzin</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Werner</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eder</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schulze</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Klampe</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christ</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hirt</surname>, <given-names>M. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huebner</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moretti</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eschenhagen</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hansen</surname>, <given-names>A.</given-names>
+</string-name> (<year>2016</year>). <article-title>Human engineered heart tissue: Analysis of contractile force</article-title>. <source>Stem Cell Reports</source>, <volume>7</volume>, <fpage>29</fpage>–<lpage>42</lpage>.<pub-id pub-id-type="pmid">27211213</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.stemcr.2016.04.011</pub-id><pub-id pub-id-type="pmcid">PMC4944531</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0020"><mixed-citation publication-type="journal" id="tjp16564-cite-0020">
+<string-name name-style="western">
+<surname>Newland</surname>, <given-names>C. F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cull‐Candy</surname>, <given-names>S. G.</given-names>
+</string-name> (<year>1992</year>). <article-title>On the mechanism of action of picrotoxin on GABA receptor channels in dissociated sympathetic neurones of the rat</article-title>. <source>The Journal of Physiology</source>, <volume>447</volume>(<issue>1</issue>), <fpage>191</fpage>–<lpage>213</lpage>.<pub-id pub-id-type="pmid">1317428</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1992.sp018998</pub-id><pub-id pub-id-type="pmcid">PMC1176032</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0021"><mixed-citation publication-type="journal" id="tjp16564-cite-0021">
+<string-name name-style="western">
+<surname>Oceguera‐Yanez</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>S.‐I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matsumoto</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tan</surname>, <given-names>G. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xiang</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hatani</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kondo</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ikeya</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoshida</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Inoue</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Woltjen</surname>, <given-names>K.</given-names>
+</string-name> (<year>2016</year>). <article-title>Engineering the AAVS1 locus for consistent and scalable transgene expression in human iPSCs and their differentiated derivatives</article-title>. <source>Methods</source>, <volume>101</volume>, <fpage>43</fpage>–<lpage>55</lpage>.<pub-id pub-id-type="pmid">26707206</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ymeth.2015.12.012</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0022"><mixed-citation publication-type="journal" id="tjp16564-cite-0022">
+<string-name name-style="western">
+<surname>Sakai</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hagiwara</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kasanuki</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hosoda</surname>, <given-names>S.</given-names>
+</string-name> (<year>1995</year>). <article-title>Chloride conductance in human atrial cells</article-title>. <source>Journal of Molecular and Cellular Cardiology</source>, <volume>27</volume>(<issue>10</issue>), <fpage>2403</fpage>–<lpage>2408</lpage>.<pub-id pub-id-type="pmid">8576955</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0022-2828(95)92199-0</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0023"><mixed-citation publication-type="journal" id="tjp16564-cite-0023">
+<string-name name-style="western">
+<surname>Schwarzová</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stüdemann</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sönmez</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rössinger</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pan</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eschenhagen</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stenzig</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wiegert</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christ</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Weinberger</surname>, <given-names>F.</given-names>
+</string-name> (<year>2023</year>). <article-title>Modulating cardiac physiology in engineered heart tissue with the bidirectional optogenetic tool BiPOLES</article-title>. <source>Pflugers Archiv: European Journal of Physiology</source>, <volume>475</volume>(<issue>12</issue>), <fpage>1463</fpage>–<lpage>1477</lpage>.<pub-id pub-id-type="pmid">37863976</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00424-023-02869-x</pub-id><pub-id pub-id-type="pmcid">PMC10730631</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0024"><mixed-citation publication-type="journal" id="tjp16564-cite-0024">
+<string-name name-style="western">
+<surname>Skibsbye</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jespersen</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Christ</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maleckar</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van den Brink</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tavi</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Koivumäki</surname>, <given-names>J. T.</given-names>
+</string-name> (<year>2016</year>). <article-title>Refractoriness in human atria: Time and voltage dependence of sodium channel availability</article-title>. <source>Journal of Molecular and Cellular Cardiology</source>, <volume>101</volume>, <fpage>26</fpage>–<lpage>34</lpage>.<pub-id pub-id-type="pmid">27773652</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.yjmcc.2016.10.009</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0025"><mixed-citation publication-type="journal" id="tjp16564-cite-0025">
+<string-name name-style="western">
+<surname>Stüdemann</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rössinger</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Manthey</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geertz</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Srikantharajah</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>von Bibra</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shibamiya</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Köhne</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wiehler</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wiegert</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eschenhagen</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Weinberger</surname>, <given-names>F.</given-names>
+</string-name> (<year>2022</year>). <article-title>Contractile force of transplanted cardiomyocytes actively supports heart function after injury</article-title>. <source>Circulation</source>, <volume>146</volume>(<issue>15</issue>), <fpage>1159</fpage>–<lpage>1169</lpage>.<pub-id pub-id-type="pmid">36073365</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/CIRCULATIONAHA.122.060124</pub-id><pub-id pub-id-type="pmcid">PMC9555755</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0026"><mixed-citation publication-type="journal" id="tjp16564-cite-0026">
+<string-name name-style="western">
+<surname>Varró</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tomek</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nagy</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Virág</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Passini</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodriguez</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Baczkó</surname>, <given-names>I.</given-names>
+</string-name> (<year>2021</year>). <article-title>Cardiac transmembrane ion channels and action potentials: Cellular physiology and arrhythmogenic behavior</article-title>. <source>Physiological Reviews</source>, <volume>101</volume>(<issue>3</issue>), <fpage>1083</fpage>–<lpage>1176</lpage>.<pub-id pub-id-type="pmid">33118864</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physrev.00024.2019</pub-id></mixed-citation></ref><ref id="tjp16564-bib-0027"><mixed-citation publication-type="journal" id="tjp16564-cite-0027">
+<string-name name-style="western">
+<surname>Wexler</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ghiringhelli</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaheen</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glatstein</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huber</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Edri</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abboud</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Landesberg</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shiff</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arbel</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Gepstein</surname>, <given-names>L.</given-names>
+</string-name> (<year>2023</year>). <article-title>Chemogenetics for gene therapy based targeted cardiac electrophysiological modulation</article-title>. <source>Circulation Research</source>, <volume>132</volume>(<issue>5</issue>), <fpage>645</fpage>–<lpage>647</lpage>.<pub-id pub-id-type="pmid">36744466</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/CIRCRESAHA.122.322041</pub-id></mixed-citation></ref></ref-list><app-group><app id="tjp16564-app-0001" content-type="Appendix"><fig position="anchor" fig-type="Figure" id="tjp16564-fig-0008" orientation="portrait"><label>Figure A1</label><caption><title>Molecular characterization of PSAM<sup>4</sup>‐GlyrR knock‐in</title><p>  [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-23" orientation="portrait" xlink:href="TJP-603-1399-g012.jpg"/></fig><fig position="anchor" fig-type="Figure" id="tjp16564-fig-0009" orientation="portrait"><label>Figure A2</label><caption><title>PSEM<sup>89S</sup> but not varenicline prolonged action potential duration</title><p>  [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-25" orientation="portrait" xlink:href="TJP-603-1399-g005.jpg"/></fig><fig position="anchor" fig-type="Figure" id="tjp16564-fig-0010" orientation="portrait"><label>Figure A3</label><caption><title>Concentration‐dependent effect of PSEM<sup>89S</sup> on AP characteristics in PSAM‐GlyR EHT</title><p>  [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://wileyonlinelibrary.com" ext-link-type="uri">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-27" orientation="portrait" xlink:href="TJP-603-1399-g010.jpg"/></fig></app></app-group></back></article></pmc-articleset>

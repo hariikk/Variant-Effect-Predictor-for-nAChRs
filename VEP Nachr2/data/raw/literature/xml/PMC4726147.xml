@@ -1,0 +1,807 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Sci Rep</journal-id><journal-id journal-id-type="iso-abbrev">Sci Rep</journal-id><journal-id journal-id-type="pmc-domain-id">1579</journal-id><journal-id journal-id-type="pmc-domain">scirep</journal-id><journal-id journal-id-type="nlm-id">101563288</journal-id><journal-title-group><journal-title>Scientific Reports</journal-title></journal-title-group><issn pub-type="epub">2045-2322</issn><publisher><publisher-name>Nature Publishing Group</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC4726147</article-id><article-id pub-id-type="pmcid-ver">PMC4726147.1</article-id><article-id pub-id-type="pmcaid">4726147</article-id><article-id pub-id-type="pmcaiid">4726147</article-id><article-id pub-id-type="pmid">26805589</article-id><article-id pub-id-type="doi">10.1038/srep19681</article-id><article-id pub-id-type="pii">srep19681</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Structural Insights into the Quaternary Catalytic Mechanism of Hexameric Human
+Quinolinate Phosphoribosyltransferase, a Key Enzyme in <italic toggle="yes">de novo</italic> NAD
+Biosynthesis</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Youn</surname><given-names initials="HS">Hyung-Seop</given-names></name><xref ref-type="aff" rid="a1">1</xref><xref ref-type="aff" rid="a2">2</xref><xref ref-type="author-notes" rid="n1">*</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Gyun Kim</surname><given-names initials="T">Tae</given-names></name><xref ref-type="aff" rid="a1">1</xref><xref ref-type="aff" rid="a2">2</xref><xref ref-type="author-notes" rid="n1">*</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Kim</surname><given-names initials="MK">Mun-Kyoung</given-names></name><xref ref-type="aff" rid="a1">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Bu Kang</surname><given-names initials="G">Gil</given-names></name><xref ref-type="aff" rid="a1">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Youn Kang</surname><given-names initials="J">Jung</given-names></name><xref ref-type="aff" rid="a1">1</xref><xref ref-type="aff" rid="a2">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Lee</surname><given-names initials="JG">Jung-Gyu</given-names></name><xref ref-type="aff" rid="a1">1</xref><xref ref-type="aff" rid="a2">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Yop An</surname><given-names initials="J">Jun</given-names></name><xref ref-type="aff" rid="a1">1</xref><xref ref-type="aff" rid="a2">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Ryoung Park</surname><given-names initials="K">Kyoung</given-names></name><xref ref-type="aff" rid="a1">1</xref><xref ref-type="aff" rid="a2">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Lee</surname><given-names initials="Y">Youngjin</given-names></name><xref ref-type="aff" rid="a1">1</xref><xref ref-type="aff" rid="a2">2</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Jun Im</surname><given-names initials="Y">Young</given-names></name><xref ref-type="aff" rid="a3">3</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Hyuck Lee</surname><given-names initials="J">Jun</given-names></name><xref ref-type="aff" rid="a4">4</xref><xref ref-type="aff" rid="a5">5</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Hyun Eom</surname><given-names initials="S">Soo</given-names></name><xref ref-type="corresp" rid="c1">a</xref><xref ref-type="aff" rid="a1">1</xref><xref ref-type="aff" rid="a2">2</xref><xref ref-type="aff" rid="a6">6</xref></contrib><aff id="a1"><label>1</label><institution>School of Life Sciences, Gwangju Institute of Science and
+Technology</institution>, Gwangju
+500-712, <country>South Korea</country></aff><aff id="a2"><label>2</label><institution>Steitz Center for Structural Biology, Gwangju Institute of
+Science and Technology</institution>, Gwangju
+500-712, <country>South Korea</country></aff><aff id="a3"><label>3</label><institution>College of Pharmacy, Chonnam National University</institution>,
+Gwangju
+500-757, <country>South Korea</country></aff><aff id="a4"><label>4</label><institution>Division of Polar Life Sciences, Korea Polar Research
+Institute</institution>, Incheon
+406-840, <country>South Korea</country></aff><aff id="a5"><label>5</label><institution>Department of Polar Sciences, Korea University of Science and
+Technology</institution>, Incheon
+406-840, <country>South Korea</country></aff><aff id="a6"><label>6</label><institution>Department of Chemistry, Gwangju Institute of Science and
+Technology</institution>, Gwangju
+500-712, <country>South Korea</country></aff></contrib-group><author-notes><corresp id="c1"><label>a</label>
+<email>eom@gist.ac.kr</email>
+</corresp><fn id="n1"><label>*</label><p>These authors contributed equally to this work.</p></fn></author-notes><pub-date pub-type="epub"><day>25</day><month>01</month><year>2016</year></pub-date><pub-date pub-type="collection"><year>2016</year></pub-date><volume>6</volume><issue-id pub-id-type="pmc-issue-id">262676</issue-id><elocation-id>19681</elocation-id><history><date date-type="received"><day>27</day><month>07</month><year>2015</year></date><date date-type="accepted"><day>14</day><month>12</month><year>2015</year></date></history><pub-history><event event-type="pmc-release"><date><day>25</day><month>01</month><year>2016</year></date></event><event event-type="pmc-live"><date><day>27</day><month>01</month><year>2016</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2023-07-18 12:25:10.000"><day>18</day><month>07</month><year>2023</year></date></event></pub-history><permissions><copyright-statement>Copyright © 2016, Macmillan Publishers Limited</copyright-statement><copyright-year>2016</copyright-year><copyright-holder>Macmillan Publishers Limited</copyright-holder><license xmlns:xlink="http://www.w3.org/1999/xlink" license-type="open-access" xlink:href="http://creativecommons.org/licenses/by/4.0/"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This work is licensed under a Creative Commons Attribution 4.0
+International License. The images or other third party material in this article are
+included in the article’s Creative Commons license, unless indicated
+otherwise in the credit line; if the material is not included under the Creative
+Commons license, users will need to obtain permission from the license holder to
+reproduce the material. To view a copy of this license, visit <ext-link ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link></license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="srep19681.pdf"/><abstract><p>Quinolinate phosphoribosyltransferase (QPRT) catalyses the production of nicotinic
+acid mononucleotide, a precursor of <italic toggle="yes">de novo</italic> biosynthesis of the ubiquitous
+coenzyme nicotinamide adenine dinucleotide. QPRT is also essential for maintaining
+the homeostasis of quinolinic acid in the brain, a possible neurotoxin causing
+various neurodegenerative diseases. Although QPRT has been extensively analysed, the
+molecular basis of the reaction catalysed by human QPRT remains unclear. Here, we
+present the crystal structures of hexameric human QPRT in the apo form and its
+complexes with reactant or product. We found that the interaction between dimeric
+subunits was dramatically altered during the reaction process by conformational
+changes of two flexible loops in the active site at the dimer-dimer interface. In
+addition, the N-terminal short helix α1 was identified as a critical
+hexamer stabilizer. The structural features, size distribution, heat aggregation and
+ITC studies of the full-length enzyme and the enzyme lacking helix α1
+strongly suggest that human QPRT acts as a hexamer for cooperative reactant binding
+via three dimeric subunits and maintaining stability. Based on our comparison of
+human QPRT structures in the apo and complex forms, we propose a drug design
+strategy targeting malignant glioma.</p></abstract><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p>Nicotinamide adenine dinucleotide (NAD), a ubiquitous coenzyme, exists in both oxidised
+(NAD<sup>+</sup>, electron acceptor) and reduced (NADH, electron donor) forms.
+NAD is essential for cell survival and plays a key role in oxidative phosphorylation in
+the cellular respiratory chain. In addition to redox reactions such as oxidative
+phosphorylation, NAD<sup>+</sup> is involved in various cellular processes including
+genomic repair and stability, chromatin modulation, calcium homeostasis, aging and
+apoptosis<xref ref-type="bibr" rid="b1">1</xref><xref ref-type="bibr" rid="b2">2</xref><xref ref-type="bibr" rid="b3">3</xref><xref ref-type="bibr" rid="b4">4</xref><xref ref-type="bibr" rid="b5">5</xref>. In particular, most cancer cells produce
+NAD<sup>+</sup> to sustain rapid growth and to tolerate DNA damage and genetic
+instabilities caused by alkylating agent treatment by acting as a substrate of poly
+(ADP-ribose) polymerase<xref ref-type="bibr" rid="b5">5</xref><xref ref-type="bibr" rid="b6">6</xref><xref ref-type="bibr" rid="b7">7</xref>. Quinolinate phosphoribosyltransferase
+(QPRT, EC 2.4.2.19) belongs to the phosphoribosyltransferase (PRT) family and is
+involved in <italic toggle="yes">de novo</italic> NAD biosynthesis using quinolinic acid (QA) as a precursor in
+both prokaryotes and eukaryotes<xref ref-type="bibr" rid="b8">8</xref>. QPRT catalyses the transfer of QA
+converted from tryptophan and 5-phosphoribosyl-1-pyrophosphate (PRPP), yielding carbon
+dioxide, pyrophosphate and nicotinic acid mononucleotide (NAMN), which is a precursor of
+nicotinate adenine dinucleotide followed by the conversion to NAD (<xref ref-type="supplementary-material" rid="S1">Supplementary Fig. S1</xref>). QA is the first intermediate
+in the <italic toggle="yes">de novo</italic> synthesis of NAD, which is produced via the degradation of
+tryptophan through the metabolic cascade in the brain known as the kynurenine
+pathway<xref ref-type="bibr" rid="b9">9</xref>. In mammals, QA is a potent excitotoxic compound in the
+central nervous system that causes neuronal damage via continuous activation of
+<italic toggle="yes">N</italic>-methyl-D-aspartate receptors<xref ref-type="bibr" rid="b10">10</xref>. QPRT plays a prominent role in
+QA homeostasis in the brain, therefore, malfunction of QPRT increases QA levels, which
+is strongly involved in a series of severe neurodegenerative disorders including
+Huntington’s disease, Alzheimer’s disease, Epilepsia and AIDS
+dementia complex<xref ref-type="bibr" rid="b11">11</xref><xref ref-type="bibr" rid="b12">12</xref><xref ref-type="bibr" rid="b13">13</xref><xref ref-type="bibr" rid="b14">14</xref><xref ref-type="bibr" rid="b15">15</xref><xref ref-type="bibr" rid="b16">16</xref><xref ref-type="bibr" rid="b17">17</xref><xref ref-type="bibr" rid="b18">18</xref>. Regulation of the QA
+level by QPRT <italic toggle="yes">in vivo</italic> affects the kynurenine metabolic pathway in the brain,
+liver and kidney, and contributes to the neuropathological conditions and
+immune-activated diseases<xref ref-type="bibr" rid="b18">18</xref>. QPRT also inhibits the apoptotic inducer
+active caspase-3, suppressing the spontaneous cell death pathway<xref ref-type="bibr" rid="b19">19</xref>.
+Recently, QPRT has attracted attention as a target protein essential for the survival of
+malignant glioma, a type of tumour consisting of glial cells in the central nervous
+system<xref ref-type="bibr" rid="b20">20</xref><xref ref-type="bibr" rid="b21">21</xref>.</p><p>QPRT structures from various organisms have been previously reported. All structures
+exhibit typical features of the type II PRT structure including an N-terminal
+four-stranded open-face β-sandwich domain and a C-terminal
+α/β barrel domain, unlike the
+α<sub>4</sub>/β<sub>5</sub> folds of other members of PRT.
+QPRTs have been shown to exist as dimers or hexamers<xref ref-type="bibr" rid="b22">22</xref><xref ref-type="bibr" rid="b23">23</xref><xref ref-type="bibr" rid="b24">24</xref><xref ref-type="bibr" rid="b25">25</xref><xref ref-type="bibr" rid="b26">26</xref><xref ref-type="bibr" rid="b27">27</xref><xref ref-type="bibr" rid="b28">28</xref><xref ref-type="bibr" rid="b29">29</xref>. QPRTs from eukaryotes, including human
+(<italic toggle="yes">Hs</italic>QPRT), porcine (<italic toggle="yes">Ss</italic>QPRT), rat and yeast (<italic toggle="yes">Sc</italic>QPRT), are known
+to be hexamers in solution<xref ref-type="bibr" rid="b22">22</xref><xref ref-type="bibr" rid="b30">30</xref><xref ref-type="bibr" rid="b31">31</xref><xref ref-type="bibr" rid="b32">32</xref>, which is consistent with the
+results of structural studies of <italic toggle="yes">Hs</italic>QPRT in complex with a tartrate, which mimics
+part of QA and <italic toggle="yes">Sc</italic>QPRT, demonstrating that these molecules form hexameric
+structures. However, most prokaryotic QPRTs exist as dimers, although the enzymes from
+<italic toggle="yes">Helicobacter pylori</italic> and <italic toggle="yes">Thermus thermophilus</italic> have a hexameric
+structure that is identical to <italic toggle="yes">Hs</italic>QPRT-tartrate and <italic toggle="yes">Sc</italic>QPRT<xref ref-type="bibr" rid="b23">23</xref><xref ref-type="bibr" rid="b24">24</xref><xref ref-type="bibr" rid="b26">26</xref><xref ref-type="bibr" rid="b27">27</xref>. Based on its mechanical kinetics, the F181P mutant in the
+dimer-dimer interface of QPRT from <italic toggle="yes">Helicobacter pylori</italic> (<italic toggle="yes">Hp</italic>QPRT) changed
+the oligomer from a hexamer to a dimer, which exhibited dramatically reduced enzyme
+stability and non-functionality<xref ref-type="bibr" rid="b33">33</xref>. Although numerous structures of
+<italic toggle="yes">Hs</italic>QPRT have been determined in one apo form and two complexes with reactant
+QA analogues (tartrate and phthalate), the molecular basis for the existence of
+<italic toggle="yes">Hs</italic>QPRT and the catalysis of the phosphoribosyl transfer reaction as a hexamer
+remains unclear. Here, we report the crystal structures of <italic toggle="yes">Hs</italic>QPRT in the apo form
+with different conformations and the QA (<italic toggle="yes">Hs</italic>QPRT-QA)- and NAMN
+(<italic toggle="yes">Hs</italic>QPRT-NAMN)-bound forms. Comparison of the apo enzyme structures reveal that,
+the reactant (QA) and the reaction product (NAMN) complexes have a conformational change
+that dramatically affected two distinctive flexible loops around the active site as well
+as the interface forming the hexamer, indicating that the reaction mediated by hexameric
+<italic toggle="yes">Hs</italic>QPRT is regulated by the interaction between two dimeric subunits. We also
+found that the N-terminal helix of <italic toggle="yes">Hs</italic>QPRT was critical for hexamer formation. Our
+results provide structural insight into the concerted mode of the reactant binding and
+hexamer stabilisation of <italic toggle="yes">Hs</italic>QPRT. In addition, analysis of the range of structural
+diversity of QPRTs has clinical implications in the development of anticancer agents in
+the treatment of malignant glioma.</p><sec disp-level="1"><title>Results</title><sec disp-level="2"><title>Overall structure of human QPRT</title><p>To investigate the molecular basis of mammalian QPRT in the hexamer state upon
+substrate binding, we determined the structures of <italic toggle="yes">Hs</italic>QPRT in the apo form
+and in complex with its reactant QA as well as the reaction product NAMN at 2.8,
+3.1 and 2.6 Å, respectively. The data collection and
+refinement statistics are summarised in <xref ref-type="table" rid="t1">Table 1</xref>. The
+<italic toggle="yes">Hs</italic>QPRT monomer consists of 12 α-helices and 12
+β-strands arranged into two structural domains: an N-terminal
+open-faced α/β-sandwich domain (residues
+1–112 and 279–288; six-stranded antiparallel
+β-sheets and five α-helices) and a C-terminal open TIM
+α/β-barrel domain (residues 113–278; six
+β-strands and seven α-helices) (<xref ref-type="fig" rid="f1">Fig.
+1a</xref>). The domain architecture and secondary structure elements were
+nearly the same in both the apo form and the substrate complexes (<xref ref-type="fig" rid="f1">Fig. 1b</xref>). The dimer of <italic toggle="yes">Hs</italic>QPRT is formed by a head-to-tail
+interaction of the N-terminal domain of one monomer and the C-terminal domain of
+the other monomer (<xref ref-type="fig" rid="f1">Fig. 1c</xref>). The active sites of the
+twisted bow tie-shaped <italic toggle="yes">Hs</italic>QPRT dimer are located at the interface between
+the α/β-barrel of one subunit and the
+β-sandwich of the other subunit. The active site consists of the
+C-terminal α/β-barrel with one N-terminal
+β-sheet for dimerisation, which is consistent with the dimeric
+interfaces found in other type II PRTs<xref ref-type="bibr" rid="b27">27</xref><xref ref-type="bibr" rid="b34">34</xref>. Each monomer
+extensively connects to three other monomers, indicating that <italic toggle="yes">Hs</italic>QPRT
+forms intra- and inter-contacting arrangements in the hexameric assembly.</p><p>Hexameric <italic toggle="yes">Hs</italic>QPRT is formed by the trimerisation of dimers in a three-fold
+axis, which is similar to other eukaryotic enzymes such as <italic toggle="yes">Ss</italic>QPRT and
+<italic toggle="yes">Sc</italic>QPRT (<xref ref-type="fig" rid="f1">Fig. 1d</xref> and <xref ref-type="supplementary-material" rid="S1">Supplementary Fig. S2</xref>). Size exclusion
+chromatographic analysis revealed that <italic toggle="yes">Hs</italic>QPRT forms a hexamer with an
+estimated molecular weight of approximately 190 kDa. Based on
+biochemical approaches, this hexamerisation is consistent with QPRTs from other
+mammals such as rat and porcine<xref ref-type="bibr" rid="b28">28</xref><xref ref-type="bibr" rid="b29">29</xref><xref ref-type="bibr" rid="b30">30</xref><xref ref-type="bibr" rid="b31">31</xref>.</p></sec><sec disp-level="2"><title>Structural comparison of human and other eukaryotic QPRTs</title><p>Various structures of eukaryotic QPRTs have been reported, such as those from
+human (apo and complexes with tartrate or phthalate, an analogue of QA with a
+benzene ring rather than a pyridine ring)<xref ref-type="bibr" rid="b26">26</xref><xref ref-type="bibr" rid="b29">29</xref>, porcine (NAMN
+complex)<xref ref-type="bibr" rid="b28">28</xref> and yeast (apo, complexes with QA, PRPP or
+phthalate)<xref ref-type="bibr" rid="b27">27</xref>. The apo <italic toggle="yes">Hs</italic>QPRT structure was compared
+with previously reported <italic toggle="yes">Hs</italic>QPRT and <italic toggle="yes">Sc</italic>QPRT apo structures (PDB
+codes 4KWV and 3C2E)<xref ref-type="bibr" rid="b27">27</xref><xref ref-type="bibr" rid="b29">29</xref>. However, the apo structure of
+<italic toggle="yes">Hs</italic>QPRT described by Malik <italic toggle="yes">et al.</italic> is relatively similar to that
+of <italic toggle="yes">Sc</italic>QPRT. Moreover, our apo <italic toggle="yes">Hs</italic>QPRT structure showed a different
+conformation from other structures, particularly in loop L
+(H160–L167) and loop O (A191–V198) (<xref ref-type="fig" rid="f1">Fig.
+1e,f</xref>). Two loops were located in not only the active site but also
+the dimer-dimer interface. The orientations of these loops in our apo structure
+resembled an open structure, whereas that in the other apo structure appeared as
+a more closed dimer-dimer interface, referred to as <italic toggle="yes">Hs</italic>QPRT-open and
+<italic toggle="yes">Hs</italic>QPRT-closed, respectively. Conformational changes in loops L and O
+suggest that apo <italic toggle="yes">Hs</italic>QPRT exists as a dynamically equilibrated structure
+around six active sites located in three dimer-dimer interfaces, potentially
+affecting substrate binding and enzyme turnover rate.</p><p>In addition to analysing complex structures, we also compared the structures of
+QPRT in complex with QA (reactant of <italic toggle="yes">Hs</italic>QPRT), tartrate (PDB code 2JBM)
+and phthalate (PDB code 4KWW) to investigate the differences in the binding mode
+between the substrate and its mimic. Both loops L and O in the two structures of
+<italic toggle="yes">Hs</italic>QPRT in complex with QA analogues were more similar to
+<italic toggle="yes">Hs</italic>QPRT-closed than to <italic toggle="yes">Hs</italic>QPRT-open. Tartrate has a hydroxyl ethyl
+group rather than the pyridine ring of QA, which induces conformational changes
+in H160 and R161 (<xref ref-type="fig" rid="f1">Fig. 1g</xref>). Although R161 showed an ionic
+interaction with a carboxylate in both QA and tartrate, R161 of the tartrate
+complex protruded into the pyridine moiety of QA and created an additional
+interaction with E246 and S268. Alternatively, R161 of <italic toggle="yes">Hs</italic>QPRT-QA rotated
+by approximately 50° to avoid the steric hindrance against the
+pyridine moiety and resulted in a conformational change of the imidazole side
+chain of H160 in addition to its interaction with the carboxylate moiety of QA.
+Moreover, the ε-amino group of K171 was rotated by approximately
+45° because of the difference in the position of the carboxylate
+moiety of QA and tartrate molecules of 2.4 Å. Phthalate
+showed a highly similar mode of binding to that of QA, making <italic toggle="yes">Hs</italic>QPRT the
+stable intermediate state that could not combine with PRPP to produce NAMN.</p><p>In addition to in humans, the NAMN-bound QPRT structure from porcine
+(<italic toggle="yes">Ss</italic>QPRT-NAMN, PDB code 4I9A) showed structural and sequence conservation,
+particularly near the active site. Although the NAMN binding site is similar
+between human and porcine, residues near the dimer-dimer interface showed
+different conformations (<xref ref-type="supplementary-material" rid="S1">Supplementary
+Fig. S3</xref>). In MolA, the residue corresponding to R190 of
+<italic toggle="yes">Ss</italic>QPRT-NAMN is glutamine in human and was rotated by approximately
+180°. In addition, the human protein contains D193 rather than N193
+from porcine, enabling higher ionic contacts with H133′ in MolF and
+indicating that <italic toggle="yes">Hs</italic>QPRT forms a more stable hexameric configuration
+compared to the porcine enzyme.</p></sec><sec disp-level="2"><title>Changes in the dimer-dimer interaction upon substrate binding</title><p>Although the overall folds of hexameric <italic toggle="yes">Hs</italic>QPRT-open and substrate
+complexes were highly similar, specific regions of the structures differed,
+particularly the dimer-dimer interfaces (<xref ref-type="fig" rid="f2">Fig. 2a,b</xref>). In
+the MolA of the <italic toggle="yes">Hs</italic>QPRT-open structure, loop L and loop O located in the
+dimer-dimer interface formed extensive hydrophobic interactions with loop O and
+loop L in the subunit of the adjacent dimer (MolF). Two flexible loops showed
+major differences upon substrate binding, which was not introduced in all QPRT
+structures determined previously including apo structures (<xref ref-type="fig" rid="f3">Fig.
+3a</xref>). Both loops L and O were nearly the same in the two complex
+structures (QA and NAMN) as well as in <italic toggle="yes">Hs</italic>QPRT-closed (<xref ref-type="fig" rid="f3">Fig.
+3a,b</xref>). In the <italic toggle="yes">Hs</italic>QPRT-open structure, loop L of MolA had a
+compact interaction with MolF. In particular, L164 in loop L showed a
+hydrophobic interaction with A192′, F194′ and
+L196′ in loop O of the adjacent subunit. However, the ionic
+interactions of H160 and R161 with the carboxyl moiety of both QA and NAMN
+induced overall rearrangement of loop L and a break in the contact between the
+two dimers that constituted the interaction between loop L of MolA and loop
+O′ of MolF. In the structure of the <italic toggle="yes">Hs</italic>QPRT-substrate complex,
+the side chain of R161 in loop L was moved by approximately
+9.5 Å outward relative to its position within
+<italic toggle="yes">Hs</italic>QPRT-open. G165 and G166 of loop L, which is only conserved in
+mammalian QPRTs (<xref ref-type="supplementary-material" rid="S1">Supplementary Fig.
+S4</xref>), not only participates in the interaction but also provides
+structural flexibility enabling loop L to move dynamically around the
+dimer-dimer interface. Loop O of the <italic toggle="yes">Hs</italic>QPRT-open structure eventually
+opens the loop conformation, showing an approximately
+5.3 Å difference compared to that of the substrate
+complex. Loops L and O were stabilised in an open conformation through
+hydrophobic loop-loop interactions with those of an adjacent subunit. Structural
+comparison of the <italic toggle="yes">Hs</italic>QPRT and substrate complex indicates that loop L
+functions as a lid for substrate binding and that R161 is an allosteric residue
+that not only functions as a key player in the active site in the presence of a
+ligand but also as a mediator between the intermolecular interactions to release
+the product and form a hexamer in the <italic toggle="yes">Hs</italic>QPRT-open structure. This is
+consistent with the kinetic analysis of the effects of various mutations around
+the active sites, which showed that the R161A mutation could abolish substrate
+binding and enzyme activity with a 20% capacity of wild-type<xref ref-type="bibr" rid="b26">26</xref>.
+Consequently, substrate binding of one protomer in one dimer caused
+conformational changes in the adjacent protomer in the other dimer via loops L
+and O. In addition, changes in the interaction between the two dimers upon
+substrate binding also supports that <italic toggle="yes">Hs</italic>QPRT exists as a hexamer that
+induces conformational change in the adjacent two dimers while the substrate
+binds to one dimer to enable reactant binding. This was further explored and is
+described in the next section.</p><p>The mode of binding of the product NAMN molecule to human QPRT also showed a
+distinctive structural difference near the dimer-dimer interface compared to
+that of the reactant QA (<xref ref-type="fig" rid="f3">Fig. 3c</xref>). Two hydroxyl groups of
+D193 in MolA of <italic toggle="yes">Hs</italic>QPRT-QA showed an ionic interaction with
+H133′ of MolF. In contrast, D193 in MolA of <italic toggle="yes">Hs</italic>QPRT-NAMN moved
+by approximately 4.9 Å to form ionic contacts with R189
+in MolA, which enabled only one hydroxyl group to interact with
+H133′ of MolF. These changes in the dimer interactions caused the
+product complex to have a more relaxed hexamer. The contact areas between the
+two dimers in <italic toggle="yes">Hs</italic>QPRT-QA and <italic toggle="yes">Hs</italic>QPRT-NAMN were 2127 and
+2010 Å<sup>2</sup>, respectively. These results
+suggest that QA-bound <italic toggle="yes">Hs</italic>QPRT maintains a stable hexamer to mediate the
+subsequent reaction, such as PRPP binding and phosphoribosyl transfer into QA to
+generate NAMN. After the reaction, a weaker dimer-dimer interaction between
+<italic toggle="yes">Hs</italic>QPRT and NAMN compared to QA appeared to be favourable for release
+of the reaction product. Changes in the interaction between two dimeric subunits
+were found not only in reactant binding but also in the conversion from the
+reactant to the product.</p></sec><sec disp-level="2"><title>Significance of the N-terminal alpha helix in hexamer formation in human
+QPRT</title><p>The N-terminal region of eukaryotic QPRTs from yeast to human mainly consists of
+highly conserved hydrophobic residues such as leucine and proline (<xref ref-type="fig" rid="f4">Fig. 4a</xref>). Although some of the prokaryotic QPRTs such as
+<italic toggle="yes">Hp</italic>QPRT and <italic toggle="yes">Tt</italic>QPRT appear to exist as hexamers, most exhibit a
+dimeric configuration. This finding supports the hypothesis that eukaryotic
+QPRTs maintain the stability of hexamer assembly by generating a hydrophobic
+interaction with the adjacent dimer within the hexamer structure through their
+N-terminus.</p><p>Interestingly, structures of mammalian QPRTs have unique features compared with
+that of the yeast enzyme, such as an α-helix of approximately two
+turns at the N-terminus (helix α1), which is located in the
+dimer-dimer interface such as loops L and O (<xref ref-type="fig" rid="f4">Fig. 4b</xref>).
+Consistent with this hypothesis, helix α1 of MolA
+(A3–P11) in the <italic toggle="yes">Hs</italic>QPRT structure interacts with helix
+α3′ (Y32′–S37′) in
+the adjacent dimer (<xref ref-type="fig" rid="f4">Fig. 4c</xref>). The conformation of helix
+α1 is very similar among apo and complex structures with substrates,
+the root mean square deviations of which are less than
+1.0 Å, as shown in <xref ref-type="fig" rid="f3">Fig. 3b</xref> and
+<xref ref-type="supplementary-material" rid="S1">Supplementary Figure S5</xref>.
+Irrespective of substrate binding, highly conserved N-terminal hydrophobic
+residues L6–P11 in MolA form extensive hydrophobic contacts with
+L30′–A39′ in another subunit of the adjacent
+dimer, MolE. Because the interface between the dimers is mostly hydrophobic,
+interactions mediated by hydrophobic residues in helix α1 are highly
+conserved around mammalian QPRTs and contribute to the formation of the
+dimer-dimer interface. Hydrophobic interactions in helix α1 in
+<italic toggle="yes">Hs</italic>QPRT occupy approximately 30% of the total contact area between the
+two dimers. Thus, two intermolecular interactions, such as MolA-MolE (helix
+α1-helix α3′) and MolA-MolF (loop L-loop
+O′), possibly play an essential role in hexamerisation of the
+<italic toggle="yes">Hs</italic>QPRT structure with sustained dimeric interfaces. To examine the
+role of hydrophobic residues in the N-terminus of <italic toggle="yes">Hs</italic>QPRT involved in the
+oligomeric state, we generated serial N-terminal deletion mutants
+(NΔ4, NΔ8, NΔ9, NΔ10 and
+NΔ12) (<xref ref-type="fig" rid="f4">Fig. 4d</xref>). NΔ4 eluted as a
+hexamer that was similar to wild-type, while NΔ8, NΔ9,
+NΔ10 and NΔ12 were eluted as dimers, indicating that
+<italic toggle="yes">Hs</italic>QPRT hexamerisation may be dependent on three hydrophobic residues,
+L8, L9 and P11. These residues are highly conserved throughout mammalian
+enzymes, presuming that truncated <italic toggle="yes">Hs</italic>QPRT at the N-terminus resembles the
+dimer found in yeast enzyme. This finding is consistent with the result of the
+same experiment using full-length <italic toggle="yes">Sc</italic>QPRT and its N-terminal truncated
+mutant (NΔ10<sup>Sc</sup>) (<xref ref-type="supplementary-material" rid="S1">Supplementary Fig. S6</xref>). The full-length enzyme
+exists as a hexamer, but NΔ10<sup>Sc</sup> was found to be in
+the dimeric state, which is consistent with the size distribution from hexameric
+to dimeric <italic toggle="yes">Hs</italic>QPRT. This indicates that the N-terminal hydrophobic
+residues of eukaryotic QPRTs are important for hexamer formation.</p><p>To determine how helix α1 is involved in hexamer stabilisation in
+<italic toggle="yes">Hs</italic>QPRT, we performed a heat aggregation test using the
+spectrophotometric method. Interestingly, the half-aggregation temperature of
+full-length <italic toggle="yes">Hs</italic>QPRT (83.6 °C) was approximately
+halved for the mutant missing helix α1, which included only nine
+residues (NΔ9, 48.3 °C) (<xref ref-type="fig" rid="f4">Fig.
+4e</xref>). Combined with structural information, these results indicate
+that elimination of the hydrophobic interaction by helix α1
+sufficiently makes <italic toggle="yes">Hs</italic>QPRT sufficiently unstable to maintain the hexameric
+configuration. However, how conversion of hexameric <italic toggle="yes">Hs</italic>QPRT to a dimeric
+protein by eliminating helix α1 affects the enzyme function remains
+unclear, although the NΔ9 mutant has residues forming the intact
+active site. Additionally, Liu <italic toggle="yes">et al.</italic> reported that the reactant QA binds
+to <italic toggle="yes">Hs</italic>QPRT prior to PRPP binding<xref ref-type="bibr" rid="b26">26</xref>. Thus, we evaluated the
+binding affinity of both the full-length protein (hexamer) and the
+NΔ9 mutant (dimer) to the first-order reactant QA using isothermal
+titration calorimetry (ITC) (<xref ref-type="fig" rid="f5">Fig. 5</xref>). The
+<italic toggle="yes">K</italic><sub>d</sub> value between QA and the NΔ9 mutant
+(401 ± 56 μM) was
+decreased by approximately 80-fold than that of the full-length protein
+(4.8 ± 0.4 μM) and
+was similar to the wild-type <italic toggle="yes">Sc</italic>QPRT
+(450 ± 30 μM)<xref ref-type="bibr" rid="b27">27</xref>. The QA binding into full-length <italic toggle="yes">Hs</italic>QPRT is endothermic
+and entropically driven, suggesting that the dynamicity between the open and
+closed conformations of the hexameric <italic toggle="yes">Hs</italic>QPRT is important for binding.
+Such dynamicity is due to the flexible loops formed the dimer-dimer interface
+conserved only in mammalian QPRT (<xref ref-type="supplementary-material" rid="S1">Supplementary Fig. S4</xref>). The dimeric NΔ9 mutant may not
+have structural flexibility because it lacks the dimer-dimer interaction, which
+may affect formation of the closed conformation and make the reaction
+exothermic. Although <italic toggle="yes">Sc</italic>QPRT forms a hexamer, it showed only a closed
+conformation even though the apo form, which may hinder QA accessibility. This
+explains why the NΔ9 mutant showed similar binding affinity to
+<italic toggle="yes">Sc</italic>QPRT. In contrast, full-length <italic toggle="yes">Hs</italic>QPRT stabilised the
+hexamer, which could form an open conformation (<xref ref-type="supplementary-material" rid="S1">Supplementary Fig. S7</xref>). Thus, hexameric
+<italic toggle="yes">Hs</italic>QPRT enhances QA accessibility, improving binding affinity. The
+results of the ITC experiment indicated that <italic toggle="yes">Hs</italic>QPRT exists as hexamer to
+enhance the efficiency of reactant binding by stabilizing the three dynamic
+dimer-dimer interfaces of hexameric <italic toggle="yes">Hs</italic>QPRT to accommodate the reactant.
+Moreover, we measured the binding affinity and calculated the Hill coefficient
+to analyse the cooperativity of binding to the hexameric <italic toggle="yes">Hs</italic>QPRT for QA,
+phthalic acid, PRPP, phthalic acid with saturated PRPP and PRPP with saturated
+phthalic acid. We used phthalic acid rather than QA for bi-substrate binding, as
+the reaction interfered with the affinity measurement in the presence of the two
+substrates. We calculated the Hill coefficient by analysing the Hill plot. The
+<italic toggle="yes">K</italic><sub>d</sub> value of QA was
+4.8 ± 0.4 μM with a
+Hill coefficient of 1.28 ± 0.09, indicating
+that QA binds to hexameric apo <italic toggle="yes">Hs</italic>QPRT with positive cooperativity (<xref ref-type="fig" rid="f5">Fig. 5a</xref> and <xref ref-type="supplementary-material" rid="S1">Supplementary Fig. S8</xref>). The binding property of phthalic acid to
+<italic toggle="yes">Hs</italic>QPRT was very similar to that of QA with a <italic toggle="yes">K</italic><sub>d</sub>
+value and Hill coefficient of
+5.2 ± 0.2 μM and
+1.25 ± 0.02, respectively (<xref ref-type="supplementary-material" rid="S1">Supplementary Fig. S9</xref>). Thus, phthalic acid is
+a good analogue of QA for measuring bi-substrate binding and the cooperativity
+of substrate binding. We could not measure the binding properties of PRPP likely
+because of the low binding affinity of PRPP (<xref ref-type="supplementary-material" rid="S1">Supplementary Fig. S10a</xref>). The
+<italic toggle="yes">K</italic><sub>d</sub> value of PRPP for the yeast enzyme was reported to be
+approximately 10 mM, which exceeds the limit of ITC measurement<xref ref-type="bibr" rid="b27">27</xref>. In order to investigate the binding affinity and cooperativity
+for the binding of the second substrate, we titrated PRPP under saturated
+conditions of phthalic acid and <italic toggle="yes">vice versa</italic> (<xref ref-type="supplementary-material" rid="S1">Supplementary Fig. S10,S11</xref>). Under phthalic
+acid saturated conditions, PRPP binding showed positive cooperativity, with a
+<italic toggle="yes">K</italic><sub>d</sub> value and Hill coefficient of
+124 ± 5 μM and
+1.14 ± 0.01, respectively. These results
+indicate that PRPP binding affinity increases in the presence of the first-order
+substrate QA. Cooperativity of the second substrate (PRPP) binding was lower
+than that of the first substrate (QA). In the reverse experiment, under PRPP
+saturated conditions, phthalic acid binding affinity dramatically decreased by
+approximately 6-fold
+(<italic toggle="yes">K</italic><sub>d</sub> = 33.3 ± 3.7 μM)
+and the positive cooperativity decreased to
+1.11 ± 0.01. This result indicates that PRPP
+inhibits first-order substrate (QA) binding. Based on structural and biochemical
+evidence, mammalian QPRTs including the human enzyme may exist as a hexamer by
+the trimerisation of dimers assisted by helix α1, consisting of only
+nine residues in its N-terminus. Moreover, the hexameric configuration is
+essential for not only stabilizing the hexameric enzyme through intermolecular
+hydrophobic interactions between the two dimers independently of substrate
+binding, but also contributes to cooperative reactant binding.</p></sec></sec><sec disp-level="1"><title>Discussion</title><p>In this study, we examined the molecular basis of the unexpected rearrangement of
+hexamer assembly caused by conformational changes in three dimer-dimer interfaces
+during the reaction process, as well as hexamer stabilisation of <italic toggle="yes">Hs</italic>QPRT by
+the N-terminal short helix α1. Thus, we propose a reaction model for
+<italic toggle="yes">Hs</italic>QPRT (<xref ref-type="fig" rid="f6">Fig. 6</xref>). Although the apo structure of
+<italic toggle="yes">Hs</italic>QPRT showed dynamic movement between the open and closed conformations
+in its active site and its dimer-dimer interface, it can exist as a hexamer through
+extensive hydrophobic contacts with helix α1. Some pentosyltransferases
+(EC 2.4.2) adopt a hexameric configuration through the trimerisation of dimers, such
+as nucleoside phosphorylases (PDB codes 4E1V, 4D8Y and 4R2X)<xref ref-type="bibr" rid="b35">35</xref><xref ref-type="bibr" rid="b36">36</xref><xref ref-type="bibr" rid="b37">37</xref>; however, it is unusual for the short α helix of <italic toggle="yes">Hs</italic>QPRT to
+contribute to hexamer stability while its flexible loops show dynamic conformational
+changes. First, loops L and O of <italic toggle="yes">Hs</italic>QPRT were closed upon QA binding. Next,
+PRPP bound to the carboxylate moiety of QA to produce NAMN. Because PRPP is less
+stable than QA because of its highly reactive pyrophosphate group and therefore
+cannot remain in the active site for a long period of time, it is rational that QA
+can occupy the active site before PRPP enters. This is also consistent with the
+results of a previously reported kinetic analysis performed by Liu <italic toggle="yes">et
+al.</italic><xref ref-type="bibr" rid="b26">26</xref>. As the reaction progresses, <italic toggle="yes">Hs</italic>QPRT changes the
+conformation of loop O in the dimer-dimer interface, making the hexamer slightly
+less stable. Once an NAMN molecule is generated after the phosphoribosyl transfer
+reaction, <italic toggle="yes">Hs</italic>QPRT fully unfastens its active site and regains the apo form,
+which can adopt open and closed states. The dynamicity of these dual conformations
+may provide the driving force to release NAMN.</p><p>NAD<sup>+</sup> plays a key role in cell survival and growth, particularly by
+maintaining redox homeostasis and cellular energy generation. Given the necessity of
+excessive NAD<sup>+</sup> levels in tumour cells to maintain their rapid growth,
+inhibiting NAD<sup>+</sup> biosynthesis is an attractive target for the
+development of anticancer agents. In this context, extensive efforts have been
+exerted to design compounds that induce apoptosis of tumour cells with
+NAD<sup>+</sup> depletion by inhibiting enzymes associated with
+NAD<sup>+</sup> synthesis. However, the design of anticancer agents that
+inhibit NAD<sup>+</sup> biosynthesis has only focused on the salvage pathway, in
+which nicotinamide is a precursor. For instance, FK866 (APO866), a
+low-molecular-weight compound, has been reported to exhibit potent efficacy in a
+series of cancers such as breast, gastric and liver cancer, inhibiting nicotinamide
+phosphoribosyltransferase, a rate-limiting enzyme in the salvage pathway of
+NAD<sup>+</sup> synthesis, and is currently being examined phase II clinical
+trials. Importantly, a recent study suggested that QPRT is highly involved in <italic toggle="yes">de
+novo</italic> NAD<sup>+</sup> synthesis in glioma in which approximately 30% of
+tumours are derived from the brain and central nervous system and 80% from all
+malignant brain tumours<xref ref-type="bibr" rid="b20">20</xref>. Interestingly, QPRT is exclusively
+expressed in the World Health Organization high-grade (WHO grade III–IV)
+glioma and produces NAD<sup>+</sup> using QA taken from normal microglial cells.
+This enables glioma to survive under conditions of oxidative stress and
+NAD<sup>+</sup> depletion caused by therapeutic approaches, including
+irradiation and alkylating agent treatment<xref ref-type="bibr" rid="b21">21</xref>. In this study, we
+determined that <italic toggle="yes">Hs</italic>QPRT structures are present in apo and substrate-bound
+forms. In particular, the novel open conformation first observed in our apo
+structure provides information that can be used in the development of anticancer
+agents for treating high-grade glioma. Thus, agents targeting QPRT in glioma should
+be developed using information from the structures. Despite the substitution of QA
+with phthalate, which has an inhibitory effect in response to <italic toggle="yes">Hs</italic>QPRT, the low
+selectivity related to its simple structure makes NAMN more useful as a starting
+point for developing a novel anti-glioma agent.</p><p>To design an NAMN-based QPRT inhibitor with higher specificity compared to substrates
+with extra moieties, NAMN was placed in the <italic toggle="yes">Hs</italic>QPRT-open structure,
+demonstrating novel conformational changes in the NAMN binding site compared with
+the <italic toggle="yes">Hs</italic>QPRT-NAMN structure (<xref ref-type="fig" rid="f7">Fig. 7</xref>). No hindrance was
+observed when NAMN was placed in the <italic toggle="yes">Hs</italic>QPRT-open structure. The orientations
+of the residues interacting with the ribose and phosphate groups were nearly the
+same in both <italic toggle="yes">Hs</italic>QPRT-open and <italic toggle="yes">Hs</italic>QPRT-NAMN structures such that the
+structures did not have to be further optimised. However, there was a difference in
+the interaction with the nicotinate moiety between the two QPRT structures of both
+structures. In <italic toggle="yes">Hs</italic>QPRT-NAMN, nicotinate interacted with H160, R161, M169 and
+K171 to form a cavity that blocked another interaction with nicotinate, specifically
+through the close ionic contact of the R161 in loop L and K171 with 3-caboxylate in
+nicotinate. In contrast, the ligand binding cavity remained open in the
+<italic toggle="yes">Hs</italic>QPRT-open structure because of the conformational changes in both R161 and
+K171. This cavity consisted of two positively charged patches wrapped around
+3-carboxylate and one negatively charged patch. Modification of the carboxylate
+group in the NAMN molecule with polar moieties connected in the aliphatic chain
+generated an additional hydrogen bond with the cavities in the <italic toggle="yes">Hs</italic>QPRT-open
+structure. These findings suggest that the scaffolds are promising for developing a
+novel anti-glioma agent that selectively targets the first structure of
+<italic toggle="yes">Hs</italic>QPRT-open with unique conformational properties of loops in the substrate
+binding site around the dimer-dimer interface.</p><p>In summary, we reported the structures of <italic toggle="yes">Hs</italic>QPRT associated with <italic toggle="yes">de
+novo</italic> NAD biosynthesis in the apo form with a novel open conformation and in
+complex with QA or NAMN as a reactant or product. We determined the physiological
+relevance of <italic toggle="yes">Hs</italic>QPRT-QA compared with tartrate as a QA mimic. Apo and complex
+structures bound to substrate revealed that loops L and O, located in the
+dimer-dimer interface of hexameric <italic toggle="yes">Hs</italic>QPRT, altered their conformations upon
+substrate binding and played a key role in reactant binding by changing the
+interaction between the two dimers. Moreover, to investigate the function of
+N-terminal hydrophobic residues in eukaryotic QPRTs, we performed structural
+comparisons and several biochemical studies, including size exclusion
+chromatography, a heat aggregation test and ITC measurements. We propose that
+conserved hydrophobic residues in helix α1 stabilise the hexameric
+configuration of eukaryotic QPRTs by reinforcing the dimer-dimer interaction. Based
+on structural and biochemical studies, we determined that <italic toggle="yes">Hs</italic>QPRT exists and
+functions as a hexamer to bind the reactant cooperatively and to maintain its
+stability. Based on the extra cavity of <italic toggle="yes">Hs</italic>QPRT-open compared with
+<italic toggle="yes">Hs</italic>QPRT-NAMN, we also suggest a strategy for drug development targeting
+<italic toggle="yes">Hs</italic>QPRT to treat malignant glioma with high specificity. The results of
+this study provide biological information related to the functional insights of
+<italic toggle="yes">Hs</italic>QPRT and anticancer agent design.</p></sec><sec disp-level="1"><title>Methods</title><sec disp-level="2"><title>Protein expression and purification</title><p>DNA encoding full-length <italic toggle="yes">Hs</italic>QPRT (residues 1–297) was amplified
+from human cDNA (GenBank code 30583300) by polymerase chain reaction using a PCR
+system 2720 thermocycler (Applied Biosystems, Foster City, CA, USA) and
+subcloned into the <italic toggle="yes">Nde</italic>I and <italic toggle="yes">Xho</italic>I sites of the pET21a (Novagen,
+Madison, WI, USA) expression vector. To scale up the over-expressed cells,
+<italic toggle="yes">Hs</italic>QPRT protein was expressed in <italic toggle="yes">Escherichia coli</italic> BL21
+(CodonPlus) strain at 37 °C with 1 mM
+isopropyl-D-thiogalactoside (Pharmacia, Uppsala, Sweden) for 6 h
+after induction. After disrupting the cells by sonication, the cell lysate was
+harvested by low-speed centrifugation at 4 °C and loaded
+onto a gravity-flow column (Bio-Rad, Hercules, CA, USA), which was packed with
+nickel-nitriloacetic acid agarose resin (Peptron, Daejeon, Korea) and
+pre-equilibrated with lysis buffer (50 mM
+NaH<sub>2</sub>PO<sub>4</sub>, pH 7.5 and 300 mM NaCl). After
+washing with lysis buffer, the <italic toggle="yes">Hs</italic>QPRT protein was eluted using lysis
+buffer additionally containing 250 mM imidazole. The protein was
+concentrated using a Centriprep YM-3 (Millipore, Billerica, MA, USA) and then
+subjected to Hiload 16/60 Superdex 200 prep grade (GE Healthcare, Little
+Chalfont, UK) size exclusion chromatography equilibrated with 20 mM
+HEPES-NaOH, pH 7.5 and 100 mM KCl. The fractions containing the
+recombinant protein were confirmed using SDS-PAGE and subsequently pooled and
+concentrated to 15 mg/mL for initial crystallisation. The N-terminal
+truncated <italic toggle="yes">Hs</italic>QPRTs (NΔ4, NΔ8, NΔ9,
+NΔ10 and NΔ12) were prepared using the same procedures
+as used for the full-length protein. All proteins were obtained
+in &gt; 98% purity as confirmed by SDS-PAGE.
+Concentrations for <italic toggle="yes">Hs</italic>QPRT were determined using the following theoretical
+extinction coefficients (26470 M<sup>−1</sup>
+cm<sup>−1</sup>) with PROTPARAM<xref ref-type="bibr" rid="b38">38</xref> and were
+calculated with an additional leucine, glutamate and hexahistidine tag in the
+C-terminus.</p></sec><sec disp-level="2"><title>Crystallisation and data collection</title><p>The crystallisation of apo <italic toggle="yes">Hs</italic>QPRT has been previously described<xref ref-type="bibr" rid="b39">39</xref>. Briefly, plate-like crystals of apo <italic toggle="yes">Hs</italic>QPRT were grown at
+21 °C in 2 μL hanging drops consisting of
+equal volumes of protein solution (15 mg/mL) and mother liquor
+consisting of 100 mM MES-NaOH, pH 5.0, 7–15% (w/v) PEG
+MME 2K and 10 mM potassium thiocyanate. The crystals of
+<italic toggle="yes">Hs</italic>QPRT-QA were grown under mother liquor consisting of 100 mM
+TRIS-HCl, pH 8.0, 6–10% (w/v) PEG 8K, 100 mM magnesium
+acetate and 6 mM PRPP (1:10 molar ratio). Next, the crystal was
+soaked with 6 mM QA for 15 h. Although we performed
+co-crystallisation of QA only, this crystal diffracted poorly. In addition, we
+also collected datasets of the co-crystal of <italic toggle="yes">Hs</italic>QPRT-PRPP and obtained the
+electron density, but we could not find electron density corresponding to PRPP.
+PRPP may contribute in maintaining the crystal packing, although PRPP was not
+detected in the electron density map. During the process of soaking in QA, it is
+likely that PRPP was exhausted by hydrolysis and the reaction observed was QA
+binding at the active site. <italic toggle="yes">Hs</italic>QPRT-NAMN was co-crystallised under a
+reservoir solution under the same conditions for crystallisation of the apo
+enzyme except 100 mM sodium acetate, pH 5.0, rather than MES-NaOH
+was used with protein-NAMN (1:10 molar ratio) pre-incubated at
+4 °C for 15 h. The crystals grew to a
+maximum size of
+0.3 × 0.3 × 0.1 mm
+over one week. The crystals were cryoprotected in the reservoir solution
+supplemented with 25% (v/v) glycerol and flash-frozen under N<sub>2</sub> gas at
+95 K. Native datasets of apo crystals were collected using an ADSC
+Quantum 210 CCD detector at beamline NW12A in PF-AR of the Photon Factory, Japan
+at a wavelength of 1.0000 Å. Datasets of
+<italic toggle="yes">Hs</italic>QPRT-QA and <italic toggle="yes">Hs</italic>QPRT-NAMN were collected using an ADSC Quantum 315
+CCD detector at beamline 5C in the Pohang Accelerator Laboratory, Korea at a
+wavelength of 0.9795 Å.</p></sec><sec disp-level="2"><title>Structure determination</title><p>The apo crystal belonged to the space group <italic toggle="yes">P</italic>2<sub>1</sub> with unit cell
+dimensions of <italic toggle="yes">a</italic> = 76.2,
+<italic toggle="yes">b</italic> = 137.1,
+<italic toggle="yes">c</italic> = 92.7 Å and
+<italic toggle="yes">β</italic> = 103.8°. All
+datasets were processed and scaled using HKL2000<xref ref-type="bibr" rid="b40">40</xref>. The
+asymmetric unit contained one hexamer (MolA–MolF) with a Matthews
+coefficient of 2.46 Å Da<sup>-1</sup> and solvent
+content of 49.8%, as calculated using the Matthews coefficient<xref ref-type="bibr" rid="b41">41</xref>
+in the CCP4i 6.5.0. suite<xref ref-type="bibr" rid="b42">42</xref>. The apo <italic toggle="yes">Hs</italic>QPRT structure was
+determined at 2.8 Å resolution using the molecular
+replacement method with the Phaser<xref ref-type="bibr" rid="b43">43</xref> program using the structure
+of the <italic toggle="yes">Hs</italic>QPRT-tartrate complex (PDB code 2JBM) as a search model. Next,
+refinement cycles were performed using the REFMAC5<xref ref-type="bibr" rid="b44">44</xref> program in
+the CCP4i 6.5.0. suite<xref ref-type="bibr" rid="b42">42</xref>. No electron density was observed in
+some regions of each molecule (residues 159–165 and
+192–197 in MolD and 159–166 in MolE). Phases of
+<italic toggle="yes">Hs</italic>QPRT-QA or <italic toggle="yes">Hs</italic>QPRT-NAMN were obtained by molecular
+replacement with Phaser<xref ref-type="bibr" rid="b43">43</xref> using the <italic toggle="yes">Hs</italic>QPRT-tartrate
+complex as a template. Coordinates of nine QA and twelve NAMN molecules were
+obtained from RCSB Ligand Expo (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://ligand-expo.rcsb.org">http://ligand-expo.rcsb.org</ext-link>) and placed into the density
+corresponds to them. Multiple rounds of refinement were performed using
+REFMAC5<xref ref-type="bibr" rid="b44">44</xref> to final 2.8 (apo), 3.1 (<italic toggle="yes">Hs</italic>QPRT-QA) and 2.6
+(<italic toggle="yes">Hs</italic>QPRT-NAMN) Å resolutions, respectively. The models
+were rebuilt manually using COOT<xref ref-type="bibr" rid="b45">45</xref>. Final crystallographic
+<italic toggle="yes">R</italic><sub>work</sub> and <italic toggle="yes">R</italic><sub>free</sub> values were 20.1 and
+25.9% (<italic toggle="yes">Hs</italic>QPRT-open), 18.5 and 23.9% (<italic toggle="yes">Hs</italic>QPRT-QA) and 21.2 and 21.3%
+(<italic toggle="yes">Hs</italic>QPRT-NAMN). The electron density map of <italic toggle="yes">Hs</italic>QPRT-open and the
+simulated annealing omit map of <italic toggle="yes">Hs</italic>QPRT-QA and <italic toggle="yes">Hs</italic>QPRT-NAMN showed
+clear density for two loops (loops L and O) and the substrate molecules (QA and
+NAMN) bound to the protein (<xref ref-type="supplementary-material" rid="S1">Supplementary
+Fig. S12,S13</xref>). The Ramachandran plots, which were calculated using the
+program PROCHECK<xref ref-type="bibr" rid="b46">46</xref>, showed nearly no residues with torsion angles
+in forbidden areas. Detailed refinement statistics are provided in <xref ref-type="table" rid="t1">Table 1</xref>. All molecular graphics were generated using PyMOL
+(The PyMOL Molecular Graphics System, version 1.3, Schrödinger,
+LLC, New York, NY, USA).</p></sec><sec disp-level="2"><title>Size distribution analysis</title><p>To determine the sizes of the various constructs, we measured the oligomeric
+state of <italic toggle="yes">Hs</italic>QPRT and its N-terminal truncated forms (NΔ4,
+NΔ8, NΔ9, NΔ10 and NΔ12) using
+Superdex 200 10/300 GL (GE Healthcare) size exclusion
+chromatography, which was calibrated using standard proteins, including ferritin
+(440 kDa), catalase (232 kDa) and bovine serum albumin
+(66 kDa) equilibrated with 20 mM HEPES-NaOH, pH 7.5 and
+100 m<italic toggle="yes">M</italic> KCl. To compare the size distribution between
+<italic toggle="yes">Hs</italic>QPRT and its mutants to other eukaryotic QPRT proteins, we prepared
+<italic toggle="yes">Sc</italic>QPRT and its N-terminal truncated form (NΔ10) using the
+same procedures as <italic toggle="yes">Hs</italic>QPRT and then analysed the purification patterns of
+<italic toggle="yes">Sc</italic>QPRT and NΔ10 using Superdex 200 10/300 GL
+(GE Healthcare) size exclusion chromatography.</p></sec><sec disp-level="2"><title>Heat aggregation test</title><p>To evaluate the stability of <italic toggle="yes">Hs</italic>QPRT, the half aggregation temperature was
+determined spectrophotometrically using a previously described method<xref ref-type="bibr" rid="b33">33</xref>. The reaction mixture contained 25 mM HEPES-NaOH, pH
+7.5, 100 mM KCl and 0.2 mg/mL of <italic toggle="yes">Hs</italic>QPRT
+(full-length and NΔ9). To measure the aggregation profile, the
+A<sub>470</sub> of the protein solution was monitored while increasing the
+temperature at a rate of approximately 1 °C per
+2 min. For each sample, experiments were performed in
+triplicate.</p></sec><sec disp-level="2"><title>Isothermal titration calorimetry</title><p>ITC measurements were carried out on a VP-ITC Microcalorimeter (Microcal,
+Northampton, MA, USA). Full-length and NΔ9 <italic toggle="yes">Hs</italic>QPRT and QA were
+dissolved in 25 mM HEPES-NaOH, pH 7.5, 100 mM KCl and were degassed
+for 10 min using a ThermoVac (Microcal). To investigate the QA
+binding properties of the hexamer and dimer, <italic toggle="yes">Hs</italic>QPRT was used as a titrant
+in the sample cell at a concentration of 30 μM
+(full-length) or 3 μM (NΔ9), while QA of
+500 μM was loaded into the syringe. To investigate
+cooperativity, full-length <italic toggle="yes">Hs</italic>QPRT at a concentration of
+20–30 μM was used as a titrant in the sample
+cell, while 800 μM phthalic acid or 2 mM
+PRPP was loaded into the syringe. To generate the saturated condition,
+additional phthalic acid or 200–300 μM of
+PRPP (1:10 molar ratio) was added to the sample cell. Experiments were performed
+at least in duplicate using the following parameters: temperature,
+25 °C; reference power,
+5 μcal/s; injection volume, 2 μL
+first injection followed by 15 μL for the remaining 19
+injections; spacing between injections, 200 s. Data were analysed by
+Origin 7 software provided by the manufacturer with curves fitted with a one set
+of site models. The Hill Plot was constructed using previously described method
+by Dam <italic toggle="yes">et al.</italic><xref ref-type="bibr" rid="b47">47</xref>.</p></sec></sec><sec disp-level="1"><title>Additional Information</title><p><bold>Accession codes</bold>: The coordinates and structure factors for HsQPRT-open,
+HsQPRT-QA and HsQPRT-NAMN have been deposited in the RCSB Protein Data Bank with the
+accession codes 5AYX, 5AYY and 5AYZ.</p><p><bold>How to cite this article</bold>: Youn, H.-S. <italic toggle="yes">et al.</italic> Structural Insights into
+the Quaternary Catalytic Mechanism of Hexameric Human Quinolinate
+Phosphoribosyltransferase, a Key Enzyme in <italic toggle="yes">de novo</italic> NAD Biosynthesis. <italic toggle="yes">Sci.
+Rep.</italic>
+<bold>6</bold>, 19681; doi: 10.1038/srep19681 (2016).</p></sec><sec sec-type="supplementary-material" id="S1"><title>Supplementary Material</title><supplementary-material id="d33e26" content-type="local-data" position="float" orientation="portrait"><caption><title>Supplementary Information</title></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="srep19681-s1.pdf" position="float" orientation="portrait"/></supplementary-material></sec></body><back><ack><p>We thank Professor N. Sakabe and Drs. N. Igarashi, N. Matsugaki, Yeon-Gil Kim and
+Jin-Hong Kim for their kind support during the data collection of structures at
+NW12A beamline of the Photon Factory (Tsukuba, Japan) and 5C beamline of the Pohang
+Accelerator Laboratory (Pohang, Korea). This work was supported by grants obtained
+from the National Research Foundation (NRF; 2007-0056157, 2013029704,
+2013R1A2A2A01068440 and 2013M3A9A7046297) grant funded by the Korea government
+(MSIP), the Basic Science Research Program (2013R1A1A2062629), ICT &amp; Future
+Planning (2015M2A2A4A03044653)” and the “BK21 Plus
+Program” funded by the Ministry of Education, Korea Healthcare
+Technology R&amp;D Project (A092006), “Systems biology
+infrastructure establishment” and the “Steitz Center for
+Structural Biology” grant provided by the Gwangju Institute of Science
+and Technology in 2015, Republic of Korea.</p></ack><ref-list><ref id="b1"><mixed-citation publication-type="journal"><name name-style="western"><surname>Yu</surname><given-names>S. W.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Mediation of poly(ADP-ribose) polymerase-1-dependent cell death by apoptosis-inducing factor</article-title>. <source>Science</source>
+<volume>297</volume>, <fpage>259</fpage>–<lpage>263</lpage> (<year>2002</year>).<pub-id pub-id-type="pmid">12114629</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1072221</pub-id></mixed-citation></ref><ref id="b2"><mixed-citation publication-type="journal"><name name-style="western"><surname>Kim</surname><given-names>M. Y.</given-names></name>, <name name-style="western"><surname>Zhang</surname><given-names>T.</given-names></name> &amp; <name name-style="western"><surname>Kraus</surname><given-names>W. L.</given-names></name>
+<article-title>Poly(ADP-ribosyl)ation by PARP-1: ‘PAR-laying’ NAD+into a nuclear signal</article-title>. <source>Genes Dev.</source>
+<volume>19</volume>, <fpage>1951</fpage>–<lpage>1967</lpage> (<year>2005</year>).<pub-id pub-id-type="pmid">16140981</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gad.1331805</pub-id></mixed-citation></ref><ref id="b3"><mixed-citation publication-type="journal"><name name-style="western"><surname>Ying</surname><given-names>W.</given-names></name>
+<article-title>NAD+ /NADH and NADP+/NADPH in cellular functions and cell death: regulation and biological consequences</article-title>. <source>Antioxid. Redox Signal.</source>
+<volume>10</volume>, <fpage>179</fpage>–<lpage>206</lpage> (<year>2008</year>).<pub-id pub-id-type="pmid">18020963</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/ars.2007.1672</pub-id></mixed-citation></ref><ref id="b4"><mixed-citation publication-type="journal"><name name-style="western"><surname>Haigis</surname><given-names>M. C.</given-names></name> &amp; <name name-style="western"><surname>Guarente</surname><given-names>L. P.</given-names></name>
+<article-title>Mammalian sirtuins-emerging roles in physiology, aging, and calorie restriction</article-title>. <source>Genes Dev.</source>
+<volume>20</volume>, <fpage>2913</fpage>–<lpage>2921</lpage> (<year>2006</year>).<pub-id pub-id-type="pmid">17079682</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gad.1467506</pub-id></mixed-citation></ref><ref id="b5"><mixed-citation publication-type="journal"><name name-style="western"><surname>Kim</surname><given-names>M. Y.</given-names></name>, <name name-style="western"><surname>Mauro</surname><given-names>S.</given-names></name>, <name name-style="western"><surname>Gévry</surname><given-names>N.</given-names></name>, <name name-style="western"><surname>Lis</surname><given-names>J. T.</given-names></name> &amp; <name name-style="western"><surname>Kraus</surname><given-names>W. L.</given-names></name>
+<article-title>NAD+ -dependent modulation of chromatin structure and transcription by nucleosome binding properties of PARP-1</article-title>. <source>Cell</source>
+<volume>119</volume>, <fpage>803</fpage>–<lpage>814</lpage> (<year>2004</year>).<pub-id pub-id-type="pmid">15607977</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2004.11.002</pub-id></mixed-citation></ref><ref id="b6"><mixed-citation publication-type="journal"><name name-style="western"><surname>Beneke</surname><given-names>S.</given-names></name>, <name name-style="western"><surname>Diefenbach</surname><given-names>J.</given-names></name> &amp; <name name-style="western"><surname>Bürkle</surname><given-names>A.</given-names></name>
+<article-title>Poly(ADP-ribosyl)ation inhibitors: promising drug candidates for a wide variety of pathophysiologic conditions</article-title>. <source>Int. J. Cancer</source>
+<volume>111</volume>, <fpage>813</fpage>–<lpage>818</lpage> (<year>2004</year>).<pub-id pub-id-type="pmid">15300792</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/ijc.20342</pub-id></mixed-citation></ref><ref id="b7"><mixed-citation publication-type="journal"><name name-style="western"><surname>Lengauer</surname><given-names>C.</given-names></name>, <name name-style="western"><surname>Kinzler</surname><given-names>K. W.</given-names></name> &amp; <name name-style="western"><surname>Vogelstein</surname><given-names>B.</given-names></name>
+<article-title>Genetic instabilities in human cancers</article-title>. <source>Nature</source>
+<volume>396</volume>, <fpage>643</fpage>–<lpage>649</lpage> (<year>1998</year>).<pub-id pub-id-type="pmid">9872311</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/25292</pub-id></mixed-citation></ref><ref id="b8"><mixed-citation publication-type="journal"><name name-style="western"><surname>Foster</surname><given-names>J. W.</given-names></name> &amp; <name name-style="western"><surname>Moat</surname><given-names>A. G.</given-names></name>
+<article-title>Nicotinamide adenine dinucleotide biosynthesis and pyridine nucleotide cycle metabolism in microbial systems</article-title>. <source>Microbiol. Rev.</source>
+<volume>44</volume>, <fpage>83</fpage>–<lpage>105</lpage> (<year>1980</year>).<pub-id pub-id-type="pmid">6997723</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/mr.44.1.83-105.1980</pub-id><pub-id pub-id-type="pmcid">PMC373235</pub-id></mixed-citation></ref><ref id="b9"><mixed-citation publication-type="journal"><name name-style="western"><surname>Schwarcz</surname><given-names>R.</given-names></name>, <name name-style="western"><surname>Bruno</surname><given-names>J. P.</given-names></name>, <name name-style="western"><surname>Muchowski</surname><given-names>P. J.</given-names></name> &amp; <name name-style="western"><surname>Wu</surname><given-names>H. Q.</given-names></name>
+<article-title>Kynurenines in the mammalian brain: when physiology meets pathology</article-title>. <source>Nat. Rev. Neurosci.</source>
+<volume>13</volume>, <fpage>465</fpage>–<lpage>477</lpage> (<year>2012</year>).<pub-id pub-id-type="pmid">22678511</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrn3257</pub-id><pub-id pub-id-type="pmcid">PMC3681811</pub-id></mixed-citation></ref><ref id="b10"><mixed-citation publication-type="journal"><name name-style="western"><surname>Vega-Naredo</surname><given-names>I.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Melatonin neutralizes neurotoxicity induced by quinolinic acid in brain tissue culture</article-title>. <source>J. Pineal Res.</source>
+<volume>39</volume>, <fpage>266</fpage>–<lpage>275</lpage> (<year>2005</year>).<pub-id pub-id-type="pmid">16150107</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1600-079X.2005.00243.x</pub-id></mixed-citation></ref><ref id="b11"><mixed-citation publication-type="journal"><name name-style="western"><surname>Schwarcz</surname><given-names>R.</given-names></name>, <name name-style="western"><surname>Whetsell</surname><given-names>W. O.</given-names><suffix>Jr.</suffix></name> &amp; <name name-style="western"><surname>Mangano</surname><given-names>R. M.</given-names></name>
+<article-title>Quinolinic acid: an endogenous metabolite that produces axon-sparing lesions in rat brain</article-title>. <source>Science</source>
+<volume>219</volume>, <fpage>316</fpage>–<lpage>318</lpage> (<year>1983</year>).<pub-id pub-id-type="pmid">6849138</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.6849138</pub-id></mixed-citation></ref><ref id="b12"><mixed-citation publication-type="journal"><name name-style="western"><surname>Foster</surname><given-names>A. C.</given-names></name>, <name name-style="western"><surname>Whetsell</surname><given-names>W. O.</given-names><suffix>Jr.</suffix></name>, <name name-style="western"><surname>Bird</surname><given-names>E. D.</given-names></name> &amp; <name name-style="western"><surname>Schwarcz</surname><given-names>R.</given-names></name>
+<article-title>Quinolinic acid phosphoribosyltransferase in human and rat brain: activity in Huntington’s disease and in quinolinate-lesioned rat striatum</article-title>. <source>Brain Res.</source>
+<volume>336</volume>, <fpage>207</fpage>–<lpage>214</lpage> (<year>1985</year>).<pub-id pub-id-type="pmid">3159462</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0006-8993(85)90647-x</pub-id></mixed-citation></ref><ref id="b13"><mixed-citation publication-type="journal"><name name-style="western"><surname>Foster</surname><given-names>A. C.</given-names></name> &amp; <name name-style="western"><surname>Schwarcz</surname><given-names>R.</given-names></name>
+<article-title>Characterization of quinolinic acid phosphoribosyltransferase in human blood and observations in Huntington’s disease</article-title>. <source>J. Neurochem.</source>
+<volume>45</volume>, <fpage>199</fpage>–<lpage>205</lpage> (<year>1985</year>).<pub-id pub-id-type="pmid">2582090</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1471-4159.1985.tb05493.x</pub-id></mixed-citation></ref><ref id="b14"><mixed-citation publication-type="journal"><name name-style="western"><surname>Beal</surname><given-names>M. F.</given-names></name>, <name name-style="western"><surname>Ferrante</surname><given-names>R. J.</given-names></name>, <name name-style="western"><surname>Swartz</surname><given-names>K. J.</given-names></name> &amp; <name name-style="western"><surname>Kowall</surname><given-names>N. W.</given-names></name>
+<article-title>Chronic quinolinic acid lesions in rats closely resemble Huntington’s disease</article-title>. <source>J. Neurosci.</source>
+<volume>11</volume>, <fpage>1649</fpage>–<lpage>1659</lpage> (<year>1991</year>).<pub-id pub-id-type="pmid">1710657</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.11-06-01649.1991</pub-id><pub-id pub-id-type="pmcid">PMC6575424</pub-id></mixed-citation></ref><ref id="b15"><mixed-citation publication-type="journal"><name name-style="western"><surname>Feldblum</surname><given-names>S.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Quinolinic-phosphoribosyl transferase activity is decreased in epileptic human brain tissue</article-title>. <source>Epilepsia</source>
+<volume>29</volume>, <fpage>523</fpage>–<lpage>529</lpage> (<year>1988</year>).<pub-id pub-id-type="pmid">3409840</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1528-1157.1988.tb03756.x</pub-id></mixed-citation></ref><ref id="b16"><mixed-citation publication-type="journal"><name name-style="western"><surname>Guillemin</surname><given-names>G. J.</given-names></name>, <name name-style="western"><surname>Brew</surname><given-names>B. J.</given-names></name>, <name name-style="western"><surname>Noonan</surname><given-names>C. E.</given-names></name>, <name name-style="western"><surname>Takikawa</surname><given-names>O.</given-names></name> &amp; <name name-style="western"><surname>Cullen</surname><given-names>K. M.</given-names></name>
+<article-title>Indoleamine 2,3 dioxygenase and quinolinic acid immunoreactivity in Alzheimer’s disease hippocampus</article-title>. <source>Neuropathol. Appl. Neurobiol.</source>
+<volume>31</volume>, <fpage>395</fpage>–<lpage>404</lpage> (<year>2005</year>).<pub-id pub-id-type="pmid">16008823</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2990.2005.00655.x</pub-id></mixed-citation></ref><ref id="b17"><mixed-citation publication-type="journal"><name name-style="western"><surname>Guillemin</surname><given-names>G. J.</given-names></name>, <name name-style="western"><surname>Wang</surname><given-names>L.</given-names></name> &amp; <name name-style="western"><surname>Brew</surname><given-names>B. J.</given-names></name>
+<article-title>Quinolinic acid selectively induces apoptosis of human astrocytes: potential role in AIDS dementia complex</article-title>. <source>J. Neuroinflammation</source>
+<volume>2</volume>, <fpage>16</fpage> (<year>2005</year>).<pub-id pub-id-type="pmid">16042813</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1742-2094-2-16</pub-id><pub-id pub-id-type="pmcid">PMC1187916</pub-id></mixed-citation></ref><ref id="b18"><mixed-citation publication-type="journal"><name name-style="western"><surname>Braidy</surname><given-names>N.</given-names></name>, <name name-style="western"><surname>Guillemin</surname><given-names>G. J.</given-names></name>, <name name-style="western"><surname>Mansour</surname><given-names>H.</given-names></name>, <name name-style="western"><surname>Chan-Ling</surname><given-names>T.</given-names></name> &amp; <name name-style="western"><surname>Grant</surname><given-names>R.</given-names></name>
+<article-title>Changes in kynurenine pathway metabolism in the brain, liver and kidney of aged female Wistar rats</article-title>. <source>FEBS J.</source>
+<volume>278</volume>, <fpage>4425</fpage>–<lpage>4434</lpage> (<year>2011</year>).<pub-id pub-id-type="pmid">22032336</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1742-4658.2011.08366.x</pub-id></mixed-citation></ref><ref id="b19"><mixed-citation publication-type="journal"><name name-style="western"><surname>Ishidoh</surname><given-names>K.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Quinolinate phosphoribosyl transferase, a key enzyme in <italic toggle="yes">de novo</italic> NAD(+) synthesis, suppresses spontaneous cell death by inhibiting overproduction of active-caspase-3</article-title>. <source>Biochim. Biophys. Acta</source>
+<volume>1803</volume>, <fpage>527</fpage>–<lpage>533</lpage> (<year>2010</year>).<pub-id pub-id-type="pmid">20206212</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbamcr.2010.02.007</pub-id></mixed-citation></ref><ref id="b20"><mixed-citation publication-type="journal"><name name-style="western"><surname>Goodenberger</surname><given-names>M. L.</given-names></name> &amp; <name name-style="western"><surname>Jenkins</surname><given-names>R. B.</given-names></name>
+<article-title>Genetics of adult glioma</article-title>. <source>Cancer Genet.</source>
+<volume>205</volume>, <fpage>613</fpage>–<lpage>621</lpage> (<year>2012</year>).<pub-id pub-id-type="pmid">23238284</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cancergen.2012.10.009</pub-id></mixed-citation></ref><ref id="b21"><mixed-citation publication-type="journal"><name name-style="western"><surname>Sahm</surname><given-names>F.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>The endogenous tryptophan metabolite and NAD+precursor quinolinic acid confers resistance of gliomas to oxidative stress</article-title>. <source>Cancer Res.</source>
+<volume>73</volume>, <fpage>3225</fpage>–<lpage>3234</lpage> (<year>2013</year>).<pub-id pub-id-type="pmid">23548271</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1158/0008-5472.CAN-12-3831</pub-id></mixed-citation></ref><ref id="b22"><mixed-citation publication-type="journal"><name name-style="western"><surname>Eads</surname><given-names>J. C.</given-names></name>, <name name-style="western"><surname>Ozturk</surname><given-names>D.</given-names></name>, <name name-style="western"><surname>Wexler</surname><given-names>T. B.</given-names></name>, <name name-style="western"><surname>Grubmeyer</surname><given-names>C.</given-names></name> &amp; <name name-style="western"><surname>Sacchettini</surname><given-names>J. C.</given-names></name>
+<article-title>A new function for a common fold: the crystal structure of quinolinic acid phosphoribosyltransferase</article-title>. <source>Structure</source>
+<volume>5</volume>, <fpage>47</fpage>–<lpage>58</lpage> (<year>1997</year>).<pub-id pub-id-type="pmid">9016724</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0969-2126(97)00165-2</pub-id></mixed-citation></ref><ref id="b23"><mixed-citation publication-type="journal"><name name-style="western"><surname>Sharma</surname><given-names>V.</given-names></name>, <name name-style="western"><surname>Grubmeyer</surname><given-names>C.</given-names></name> &amp; <name name-style="western"><surname>Sacchettini</surname><given-names>J. C.</given-names></name>
+<article-title>Crystal structure of quinolinic acid phosphoribosyltransferase from Mmycobacterium tuberculosis: a potential TB drug target</article-title>. <source>Structure</source>
+<volume>6</volume>, <fpage>1587</fpage>–<lpage>1599</lpage> (<year>1998</year>).<pub-id pub-id-type="pmid">9862811</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0969-2126(98)00156-7</pub-id></mixed-citation></ref><ref id="b24"><mixed-citation publication-type="journal"><name name-style="western"><surname>Schwarzenbacher</surname><given-names>R.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Crystal structure of a type II quinolic acid phosphoribosyltransferase (TM1645) from Thermotoga maritima at 2.50 A resolution</article-title>. <source>Proteins</source>
+<volume>55</volume>, <fpage>768</fpage>–<lpage>771</lpage> (<year>2004</year>).<pub-id pub-id-type="pmid">15103640</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/prot.20029</pub-id></mixed-citation></ref><ref id="b25"><mixed-citation publication-type="journal"><name name-style="western"><surname>Kim</surname><given-names>M. K.</given-names></name>, <name name-style="western"><surname>Im</surname><given-names>Y. J.</given-names></name>, <name name-style="western"><surname>Lee</surname><given-names>J. H.</given-names></name> &amp; <name name-style="western"><surname>Eom</surname><given-names>S. H.</given-names></name>
+<article-title>Crystal structure of quinolinic acid phosphoribosyltransferase from Helicobacter pylori</article-title>. <source>Proteins</source>
+<volume>63</volume>, <fpage>252</fpage>–<lpage>255</lpage> (<year>2006</year>).<pub-id pub-id-type="pmid">16419067</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/prot.20834</pub-id></mixed-citation></ref><ref id="b26"><mixed-citation publication-type="journal"><name name-style="western"><surname>Liu</surname><given-names>H.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Structural and kinetic characterization of quinolinate phosphoribosyltransferase (hQPRTase) from homo sapiens</article-title>. <source>J. Mol. Biol.</source>
+<volume>373</volume>, <fpage>755</fpage>–<lpage>763</lpage> (<year>2007</year>).<pub-id pub-id-type="pmid">17868694</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmb.2007.08.043</pub-id><pub-id pub-id-type="pmcid">PMC3326535</pub-id></mixed-citation></ref><ref id="b27"><mixed-citation publication-type="journal"><name name-style="western"><surname>Di Luccio</surname><given-names>E.</given-names></name> &amp; <name name-style="western"><surname>Wilson</surname><given-names>D. K.</given-names></name>
+<article-title>Comprehensive X-ray structural studies of the quinolinate phosphoribosyl transferase (BNA6) from Saccharomyces cerevisiae</article-title>. <source>Biochemistry</source>
+<volume>47</volume>, <fpage>4039</fpage>–<lpage>4050</lpage> (<year>2008</year>).<pub-id pub-id-type="pmid">18321072</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/bi7020475</pub-id></mixed-citation></ref><ref id="b28"><mixed-citation publication-type="journal"><name name-style="western"><surname>Youn</surname><given-names>H. S.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Crystal structure of Sus scrofa quinolinate phosphoribosyltransferase in complex with nicotinate mononucleotide</article-title>. <source>PLoS ONE</source>
+<volume>8</volume>, <fpage>e62027</fpage> (<year>2013</year>).<pub-id pub-id-type="pmid">23626766</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0062027</pub-id><pub-id pub-id-type="pmcid">PMC3633916</pub-id></mixed-citation></ref><ref id="b29"><mixed-citation publication-type="journal"><name name-style="western"><surname>Malik</surname><given-names>S. S.</given-names></name>, <name name-style="western"><surname>Patterson</surname><given-names>D. N.</given-names></name>, <name name-style="western"><surname>Ncube</surname><given-names>Z.</given-names></name> &amp; <name name-style="western"><surname>Toth</surname><given-names>E. A.</given-names></name>
+<article-title>The crystal structure of human quinolinic acid phosphoribosyltransferase in complex with its inhibitor phthalic acid</article-title>. <source>Proteins</source>
+<volume>82</volume>, <fpage>405</fpage>–<lpage>414</lpage> (<year>2014</year>).<pub-id pub-id-type="pmid">24038671</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/prot.24406</pub-id></mixed-citation></ref><ref id="b30"><mixed-citation publication-type="journal"><name name-style="western"><surname>Iwai</surname><given-names>K.</given-names></name> &amp; <name name-style="western"><surname>Taguchi</surname><given-names>H.</given-names></name>
+<article-title>Purification and crystallization of quinolinate phosphoribosyltransferase from hog liver</article-title>. <source>Biochem. Biophys. Res. Commun.</source>
+<volume>56</volume>, <fpage>884</fpage>–<lpage>891</lpage> (<year>1974</year>).<pub-id pub-id-type="pmid">4826469</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0006-291x(74)80271-8</pub-id></mixed-citation></ref><ref id="b31"><mixed-citation publication-type="journal"><name name-style="western"><surname>Okuno</surname><given-names>E.</given-names></name> &amp; <name name-style="western"><surname>Schwarcz</surname><given-names>R.</given-names></name>
+<article-title>Purification of quinolinic acid phosphoribosyltransferase from rat liver and brain</article-title>. <source>Biochim. Biophys. Acta</source>
+<volume>841</volume>, <fpage>112</fpage>–<lpage>119</lpage> (<year>1985</year>).<pub-id pub-id-type="pmid">3926003</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0304-4165(85)90280-6</pub-id></mixed-citation></ref><ref id="b32"><mixed-citation publication-type="journal"><name name-style="western"><surname>Okuno</surname><given-names>E.</given-names></name>, <name name-style="western"><surname>White</surname><given-names>R. J.</given-names></name> &amp; <name name-style="western"><surname>Schwarcz</surname><given-names>R.</given-names></name>
+<article-title>Quinolinic acid phosphoribosyltransferase: purification and partial characterization from human liver and brain</article-title>. <source>J. Biochem.</source>
+<volume>103</volume>, <fpage>1054</fpage>–<lpage>1059</lpage> (<year>1988</year>).<pub-id pub-id-type="pmid">3139649</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/oxfordjournals.jbchem.a122379</pub-id></mixed-citation></ref><ref id="b33"><mixed-citation publication-type="journal"><name name-style="western"><surname>Kim</surname><given-names>M. K.</given-names></name>, <name name-style="western"><surname>Kang</surname><given-names>G. B.</given-names></name>, <name name-style="western"><surname>Song</surname><given-names>W. K.</given-names></name> &amp; <name name-style="western"><surname>Eom</surname><given-names>S. H.</given-names></name>
+<article-title>The role of Phe181 in the hexamerization of Helicobacter pylori quinolinate phosphoribosyltransferase</article-title>. <source>Protein J.</source>
+<volume>26</volume>, <fpage>517</fpage>–<lpage>521</lpage> (<year>2007</year>).<pub-id pub-id-type="pmid">17763926</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10930-007-9093-0</pub-id></mixed-citation></ref><ref id="b34"><mixed-citation publication-type="journal"><name name-style="western"><surname>Chappie</surname><given-names>J. S.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>The structure of a eukaryotic nicotinic acid phosphoribosyltransferase reveals structural heterogeneity among type II PRTases</article-title>. <source>Structure</source>
+<volume>13</volume>, <fpage>1385</fpage>–<lpage>1396</lpage> (<year>2005</year>).<pub-id pub-id-type="pmid">16154095</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.str.2005.05.016</pub-id></mixed-citation></ref><ref id="b35"><mixed-citation publication-type="journal"><name name-style="western"><surname>Lashkov</surname><given-names>A. A.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>X-ray structure of Salmonella typhimurium uridine phosphorylase complexed with 5-fluorouracil and molecular modelling of the complex of 5-fluorouracil with uridine phosphorylase from Vibrio cholerae</article-title>. <source>Acta Crystallogr. D Biol. Crystallogr.</source>
+<volume>68</volume>, <fpage>968</fpage>–<lpage>974</lpage> (<year>2012</year>).<pub-id pub-id-type="pmid">22868762</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S090744491201815X</pub-id></mixed-citation></ref><ref id="b36"><mixed-citation publication-type="journal"><name name-style="western"><surname>De Giuseppe</surname><given-names>P. O.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Insights into phosphate cooperativity and influence of substrate modifications on binding and catalysis of hexameric purine nucleoside phosphorylases</article-title>. <source>PLoS ONE</source>
+<volume>7</volume>, <fpage>e44282</fpage> (<year>2012</year>).<pub-id pub-id-type="pmid">22957058</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0044282</pub-id><pub-id pub-id-type="pmcid">PMC3434127</pub-id></mixed-citation></ref><ref id="b37"><mixed-citation publication-type="journal"><name name-style="western"><surname>Safonova</surname><given-names>T. N.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>High-syn conformation of uridine and asymmetry of the hexameric molecule revealed in the high-resolution structures of Shewanella oneidensis MR-1 uridine phosphorylase in the free form and in complex with uridine</article-title>. <source>Acta Crystallogr. D Biol. Crystallogr.</source>
+<volume>70</volume>, <fpage>3310</fpage>–<lpage>3319</lpage> (<year>2014</year>).<pub-id pub-id-type="pmid">25478848</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S1399004714024079</pub-id></mixed-citation></ref><ref id="b38"><mixed-citation publication-type="journal"><name name-style="western"><surname>Gasteiger</surname><given-names>E.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<source>The Proteomics Protocols Handbook</source> (Humana Press, New York, <year>2005</year>).</mixed-citation></ref><ref id="b39"><mixed-citation publication-type="journal"><name name-style="western"><surname>Kang</surname><given-names>G. B.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Crystallization and preliminary X-ray crystallographic analysis of human quinolinate phosphoribosyltransferase</article-title>. <source>Acta Crystallogr. F Struct. Biol. Cryst. Commun.</source>
+<volume>67</volume>, <fpage>38</fpage>–<lpage>40</lpage> (<year>2011</year>).<pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S1744309110041011</pub-id><pub-id pub-id-type="pmcid">PMC3079967</pub-id><pub-id pub-id-type="pmid">21206019</pub-id></mixed-citation></ref><ref id="b40"><mixed-citation publication-type="journal"><name name-style="western"><surname>Otwinowski</surname><given-names>Z.</given-names></name> &amp; <name name-style="western"><surname>Minor</surname><given-names>W.</given-names></name>
+<article-title>Processing of X-ray diffraction data collected in oscillation mode</article-title>. <source>Methods Enzymol.</source>
+<volume>276</volume>, <fpage>307</fpage>–<lpage>326</lpage> (<year>1997</year>).<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0076-6879(97)76066-X</pub-id><pub-id pub-id-type="pmid">27754618</pub-id></mixed-citation></ref><ref id="b41"><mixed-citation publication-type="journal"><name name-style="western"><surname>Matthews</surname><given-names>B. W.</given-names></name>
+<article-title>Solvent content of protein crystals</article-title>. <source>J. Mol. Biol.</source>
+<volume>33</volume>, <fpage>491</fpage>–<lpage>497</lpage> (<year>1968</year>).<pub-id pub-id-type="pmid">5700707</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0022-2836(68)90205-2</pub-id></mixed-citation></ref><ref id="b42"><mixed-citation publication-type="journal"><name name-style="western"><surname>Winn</surname><given-names>M. D.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Overview of the CCP4 suite and current developments</article-title>. <source>Acta Crystallogr. D Biol. Crystallogr.</source>
+<volume>67</volume>, <fpage>235</fpage>–<lpage>242</lpage> (<year>2011</year>).<pub-id pub-id-type="pmid">21460441</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S0907444910045749</pub-id><pub-id pub-id-type="pmcid">PMC3069738</pub-id></mixed-citation></ref><ref id="b43"><mixed-citation publication-type="journal"><name name-style="western"><surname>McCoy</surname><given-names>A. J.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Phaser crystallographic software</article-title>. <source>J. Appl. Crystallogr.</source>
+<volume>40</volume>, <fpage>658</fpage>–<lpage>674</lpage> (<year>2007</year>).<pub-id pub-id-type="pmid">19461840</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S0021889807021206</pub-id><pub-id pub-id-type="pmcid">PMC2483472</pub-id></mixed-citation></ref><ref id="b44"><mixed-citation publication-type="journal"><name name-style="western"><surname>Murshudov</surname><given-names>G. N.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>REFMAC5 for the refinement of macromolecular crystal structures</article-title>. <source>Acta Crystallogr. D Biol. Crystallogr.</source>
+<volume>67</volume>, <fpage>355</fpage>–<lpage>367</lpage> (<year>2011</year>).<pub-id pub-id-type="pmid">21460454</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S0907444911001314</pub-id><pub-id pub-id-type="pmcid">PMC3069751</pub-id></mixed-citation></ref><ref id="b45"><mixed-citation publication-type="journal"><name name-style="western"><surname>Emsley</surname><given-names>P.</given-names></name>, <name name-style="western"><surname>Lohkamp</surname><given-names>B.</given-names></name>, <name name-style="western"><surname>Scott</surname><given-names>W. G.</given-names></name> &amp; <name name-style="western"><surname>Cowtan</surname><given-names>K.</given-names></name>
+<article-title>Features and development of Coot</article-title>. <source>Acta Crystallogr. D Biol. Crystallogr.</source>
+<volume>66</volume>, <fpage>486</fpage>–<lpage>501</lpage> (<year>2010</year>).<pub-id pub-id-type="pmid">20383002</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S0907444910007493</pub-id><pub-id pub-id-type="pmcid">PMC2852313</pub-id></mixed-citation></ref><ref id="b46"><mixed-citation publication-type="journal"><name name-style="western"><surname>Laskowski</surname><given-names>R. A.</given-names></name>, <name name-style="western"><surname>MacArthur</surname><given-names>M. W.</given-names></name>, <name name-style="western"><surname>Moss</surname><given-names>D. S.</given-names></name> &amp; <name name-style="western"><surname>Thornton</surname><given-names>J. M.</given-names></name>
+<article-title>PROCHECK: a program to check the stereochemical quality of protein structures</article-title>. <source>J. Appl. Crystallogr.</source>
+<volume>26</volume>, <fpage>283</fpage>–<lpage>291</lpage> (<year>1993</year>).</mixed-citation></ref><ref id="b47"><mixed-citation publication-type="journal"><name name-style="western"><surname>Dam</surname><given-names>T.</given-names></name>
+<italic toggle="yes">et al.</italic>
+<article-title>Galectins bind to the multivalent glycoprotein asialofetuin with enhanced affinities and a gradient of decreasing binding constants</article-title>. <source>Biochemistry</source>
+<volume>44</volume>, <fpage>12564</fpage>–<lpage>12571</lpage> (<year>2005</year>).<pub-id pub-id-type="pmid">16156668</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/bi051144z</pub-id></mixed-citation></ref></ref-list><fn-group><fn><p><bold>Author Contributions</bold> H.S.Y., T.G.K., M.K.K. and S.H.E. designed the experiments. J.Y.K. performed
+subcloning of human cDNA encoding <italic toggle="yes">Hs</italic>QPRT. H.S.Y. and M.K.K. carried out
+crystallization. H.S.Y., T.G.K., M.K.K., G.B.K., J.G.L., J.Y.A., K.R.P., Y.L.,
+Y.J.I. and J.H.L. performed data collection and structure determination. H.S.Y. and
+T.G.K. performed biochemical experiments. All authors contributed to the data
+analyses. The manuscript was written by H.S.Y. and G.B.K. with critical editorial
+input from T.G.K. and S.H.E.</p></fn></fn-group></back><floats-group><fig id="f1" position="float" orientation="portrait"><label>Figure 1</label><caption><title>Overall structure and comparison of <italic toggle="yes">Hs</italic>QPRT.</title><p>(<bold>a</bold>) Monomeric structure of <italic toggle="yes">Hs</italic>QPRT. The 12 α-helices
+and 12 β-sheets represent
+α1–α12 and
+β1–β12, respectively. (<bold>b</bold>)
+Superimposition of the overall structures of monomeric <italic toggle="yes">Hs</italic>QPRT in the
+apo form (blue), <italic toggle="yes">Hs</italic>QPRT-QA (brown) and <italic toggle="yes">Hs</italic>QPRT-NAMN (green).
+(<bold>c</bold>) Dimeric structure of <italic toggle="yes">Hs</italic>QPRT. Substrate molecules
+(NAMN) are shown as spheres. (<bold>d</bold>) Hexameric structure of <italic toggle="yes">Hs</italic>QPRT
+indicated a trimer of dimers (MolA-MolB, MolC-MolD and MolE-MolF). The two-
+and three-fold axes of the hexamer are indicated as arrows and triangles,
+respectively. (<bold>e,f</bold>) Structural comparison among <italic toggle="yes">Hs</italic>QPRTs in
+<italic toggle="yes">Hs</italic>QPRT-open (blue), <italic toggle="yes">Hs</italic>QPRT-closed (magenta) and yeast apo
+enzyme (orange) in loop L (<bold>e</bold>) and loop O (<bold>f</bold>). (<bold>g</bold>)
+Structural comparison of <italic toggle="yes">Hs</italic>QPRT in complex with QA (brown), tartrate
+(yellow) and phthalate (blue). Conformational changes are shown as two-sided
+arrows.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="srep19681-f1.jpg"/></fig><fig id="f2" position="float" orientation="portrait"><label>Figure 2</label><caption><title>Conformational changes in loops L and O upon substrate binding.</title><p>(<bold>a</bold>) Conformational changes in hexameric <italic toggle="yes">Hs</italic>QPRT-open (blue),
+<italic toggle="yes">Hs</italic>QPRT-QA (brown) and <italic toggle="yes">Hs</italic>QPRT-NAMN (green). Dimeric
+subunits are represented as straight or dashed circles. (<bold>b</bold>) Detailed
+view. Loops of adjacent dimer (MolF) are labelled as primed. Conformational
+changes in loops L and O from <italic toggle="yes">Hs</italic>QPRT-open to substrate complexes are
+displayed as dashed arrows (stereographic views).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="srep19681-f2.jpg"/></fig><fig id="f3" position="float" orientation="portrait"><label>Figure 3</label><caption><title>Detailed view of structural comparison of <italic toggle="yes">Hs</italic>QPRTs.</title><p>(<bold>a</bold>) Detailed structural comparison of loops L and O of <italic toggle="yes">Hs</italic>QPRT
+upon substrate binding of <italic toggle="yes">Hs</italic>QPRT-open (blue), <italic toggle="yes">Hs</italic>QPRT-QA
+(brown), <italic toggle="yes">Hs</italic>QPRT-NAMN (green) and <italic toggle="yes">Hs</italic>QPRT-closed (magenta).
+Residues of <italic toggle="yes">Hs</italic>QPRT-open and the other structures having similar
+conformations (<italic toggle="yes">Hs</italic>QPRT-QA, <italic toggle="yes">Hs</italic>QPRT-NAMN and
+<italic toggle="yes">Hs</italic>QPRT-closed) are labelled blue and red, respectively.
+(stereographic views). (<bold>b</bold>) Root mean square deviations (RMSDs) of
+<italic toggle="yes">Hs</italic>QPRT-QA (brown), <italic toggle="yes">Hs</italic>QPRT-NAMN (green),
+<italic toggle="yes">Hs</italic>QPRT-closed (magenta) and phthalate complex (blue) based on
+<italic toggle="yes">Hs</italic>QPRT-open as a reference. RMSD between <italic toggle="yes">Hs</italic>QPRT-QA and
+<italic toggle="yes">Hs</italic>QPRT-NAMN is coloured in red. (<bold>c</bold>) Structural comparison
+of <italic toggle="yes">Hs</italic>QPRT-QA (brown) and <italic toggle="yes">Hs</italic>QPRT-NAMN (green). Residues showing
+different conformations are indicated as two-sided arrows.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="srep19681-f3.jpg"/></fig><fig id="f4" position="float" orientation="portrait"><label>Figure 4</label><caption><title>Involvement of helix α1 of <italic toggle="yes">Hs</italic>QPRT in dimer-dimer
+interaction.</title><p>(<bold>a</bold>) Multiple sequence alignment of hexameric QPRT homologs. The
+database and accession code of aligned sequences are indicated in
+parentheses. <italic toggle="yes">Homo sapiens</italic> QPRT, human (Uniprot code <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="Q15274">Q15274</ext-link>); <italic toggle="yes">Sus
+scrofa</italic> QPRT, porcine (PDB code 4I9A); <italic toggle="yes">Bos taurus</italic> QPRT, bovine
+(NCBI code <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="AAI02551">AAI02551</ext-link>); <italic toggle="yes">Rattus norvegicus</italic> QPRT, rat (NCBI code
+<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-protein" xlink:href="AAH88177">AAH88177</ext-link>); <italic toggle="yes">Saccharomyces cerevisiae</italic> QPRT, yeast (PDB code 3C2E);
+<italic toggle="yes">Helicobacter pylori</italic> QPRT, Hp (PDB code 2B7N); <italic toggle="yes">Mycobacterium
+tuberculosis</italic> QPRT, Mt (PDB code 1QPO); <italic toggle="yes">Thermus thermophilus</italic>
+QPRT, Tt (PDB code 1 × 1O). Red box
+indicates N-terminal helix α1. Annotation of helices
+α1–α3 (blue cylinders) corresponding to
+<italic toggle="yes">Hs</italic>QPRT. Residue numbers are based on human protein. (<bold>b</bold>)
+Location of helix α1. Six α1 helices in the
+hexameric protein are shown as red ribbons. (<bold>c</bold>) Intermolecular
+interaction between helix α1 and helix α3 of the
+adjacent dimer (stereographic views). Residues of helix α3 in
+the adjacent dimer (MolE) are primed. (<bold>d</bold>) Size exclusion
+chromatographic analysis of <italic toggle="yes">Hs</italic>QPRT in wild-type (blue),
+NΔ4 (light blue), NΔ8 (green), NΔ9
+(yellow), NΔ10 (orange) and NΔ12 (red). The sample
+state was confirmed using SDS-PAGE. (<bold>e</bold>) Heat aggregation profile of
+<italic toggle="yes">Hs</italic>QPRT. Time intervals of approximately 2 min
+(1 °C) are given between data points. Full-length
+and NΔ9 mutant proteins are labelled as circles and triangles,
+respectively.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="srep19681-f4.jpg"/></fig><fig id="f5" position="float" orientation="portrait"><label>Figure 5</label><caption><title>ITC profiles for the binding of QA to <italic toggle="yes">Hs</italic>QPRT.</title><p>(<bold>a</bold>) ITC data of QA (500 μM) injected into
+full-length <italic toggle="yes">Hs</italic>QPRT (30 μM) with N
+(stoichiometry) = 1.0,
+<italic toggle="yes">K</italic><sub>d</sub> = ~4.8 μM,
+ΔH = ~2.2 kcal/mol
+and
+ΔS = ~32 cal/mol.
+(<bold>b</bold>) ITC data of QA (500 μM) injected into
+NΔ9 mutant (3 μM) with
+N = 1.0,
+<italic toggle="yes">K</italic><sub>d</sub> = ~401 μM,
+ΔH = ~−106 kcal/mol
+and
+ΔS = ~−342 cal/mol.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="srep19681-f5.jpg"/></fig><fig id="f6" position="float" orientation="portrait"><label>Figure 6</label><caption><title>Proposed model of reaction catalysis mediated by <italic toggle="yes">Hs</italic>QPRT.</title><p>The three dimer-dimer interfaces showing conformational changes are shown as
+dashed lines. Helices α1 are displayed as red cylinders. QA- and
+PRPP-bound intermediate state not determined yet is faded (lower right).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="srep19681-f6.jpg"/></fig><fig id="f7" position="float" orientation="portrait"><label>Figure 7</label><caption><title>Structural comparison of substrate binding sites.</title><p>Surface representations of substrate binding pockets between
+<italic toggle="yes">Hs</italic>QPRT-NAMN ((<bold>a</bold>), green) and <italic toggle="yes">Hs</italic>QPRT-open ((<bold>b</bold>),
+blue). Positive and negative surface charges of the protein are coloured in
+blue and red, respectively. The NAMN molecule is shown as sticks.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="srep19681-f7.jpg"/></fig><table-wrap position="float" id="t1" orientation="portrait"><label>Table 1</label><caption><title>Data collection and refinement statistics.</title></caption><table frame="hsides" rules="groups" border="1"><colgroup span="1"><col align="left" span="1"/><col align="center" span="1"/><col align="center" span="1"/><col align="center" span="1"/></colgroup><thead valign="bottom"><tr><th align="left" valign="top" charoff="50" colspan="1" rowspan="1">Dataset</th><th align="center" valign="top" charoff="50" colspan="1" rowspan="1"><italic toggle="yes">Hs</italic>QPRT-open</th><th align="center" valign="top" charoff="50" colspan="1" rowspan="1"><italic toggle="yes">Hs</italic>QPRT-QA</th><th align="center" valign="top" charoff="50" colspan="1" rowspan="1"><italic toggle="yes">Hs</italic>QPRT-NAMN</th></tr></thead><tbody valign="top"><tr><td colspan="4" align="left" valign="top" charoff="50" rowspan="1">
+<bold>Data Collection</bold>
+</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">X-ray source</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">PF-NW12A</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">PAL-5C</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">PAL-5C</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Wavelength (Å)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">1.0000</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.9795</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.9795</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Space group</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1"><italic toggle="yes">P</italic>2<sub>1</sub></td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1"><italic toggle="yes">P</italic>3<sub>2</sub>21</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1"><italic toggle="yes">P</italic>2<sub>1</sub></td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Unit cell dimensions (Å,
+°)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">a = 76.2</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">a = 174.2</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">a = 109.2</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1"> </td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">b = 137.1</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">b = 174.2</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">b = 101.2</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1"> </td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">c = 92.7</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">c = 211.7</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">c = 151.6</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1"> </td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">β = 103.8</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">γ = 120</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">β = 92.5</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Resolution (Å)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">48–2.80 (2.87–2.80)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">45–3.09 (3.15–3.09)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">44–2.60 (2.64–2.60)</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Total reflections</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">196103</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">450339</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">669832</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Unique reflections</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">42775</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">64323</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">101429</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Completeness (%)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">97.1 (94.2)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">98.9 (96.3)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">99.2 (99.9)</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">
+<italic toggle="yes">R</italic>
+<sub>merge</sub>
+<xref ref-type="fn" rid="t1-fn1">
+a
+</xref>
+(%)
+</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">6.4 (31.6)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">13.7 (62.6)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">7.8 (41.5)</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Multiplicity</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">4.6</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">6.9</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">6.6</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Wilson B-factor</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">61.2</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">58.3</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">29.9</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">I/σ (I)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">18.3 (4.8)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">10.9 (4.7)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">8.4 (5.1)</td></tr><tr><td colspan="4" align="left" valign="top" charoff="50" rowspan="1">
+<bold>Refinement</bold>
+</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Resolution (Å)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">48–2.80 (2.90–2.80)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">45–3.09 (3.20–3.09)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">44–2.60 (2.69–2.60)</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1"><italic toggle="yes">R</italic><sub>work</sub> total (%)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">20.1 (25.9)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">18.5 (26.0)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">21.2 (30.0)</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1"><italic toggle="yes">R</italic><sub>free</sub><xref ref-type="fn" rid="t1-fn2">b</xref> total (%)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">25.9 (35.6)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">23.9 (33.6)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">21.3 (33.8)</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">R.m.s. bond lengths (Å)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.010</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.009</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.009</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">R.m.s. bond angles (°)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">1.7</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">1.4</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">1.1</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">No. of protein atoms</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">12480</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">18972</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">25296</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">No. of ligand atoms</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1"> </td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">108</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">264</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">No. of water atoms</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">19</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">8</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">254</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Mean B-factor
+(Å<sup>2</sup>)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">64.0</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">48.0</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">32.0</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Protein (Å<sup>2</sup>)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">64.7</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">48.9</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">32.2</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Ligand/ion (Å<sup>2</sup>)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1"> </td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">52.0</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">29.0</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Water (Å<sup>2</sup>)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">46.5</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">34.5</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">28.7</td></tr><tr><td colspan="4" align="left" valign="top" charoff="50" rowspan="1">Ramachandran plot</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Most favored (%)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">90.0</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">91.9</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">94.6</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Additional allowed (%)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">9.0</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">7.6</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">4.9</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Generously allowed (%)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.3</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.5</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.4</td></tr><tr><td align="left" valign="top" charoff="50" colspan="1" rowspan="1">Disallowed (%)</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.1</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.0</td><td align="center" valign="top" charoff="50" colspan="1" rowspan="1">0.0</td></tr></tbody></table><table-wrap-foot><fn id="t1-fn1"><p>Values in parentheses are for the highest resolution shell.</p></fn><fn id="t1-fn2"><p><sup>a</sup><italic toggle="yes">R</italic><sub>merge</sub> = ∑<sub><italic toggle="yes">hkl</italic></sub>∑<sub><italic toggle="yes">i</italic></sub>|<italic toggle="yes">I</italic><sub><italic toggle="yes">i</italic></sub>(<italic toggle="yes">hkl</italic>) −&lt;<italic toggle="yes">I</italic>(<italic toggle="yes">hkl</italic>)&gt;|/∑<sub><italic toggle="yes">hkl</italic></sub> ∑<sub><italic toggle="yes">i</italic></sub>
+<italic toggle="yes">I</italic><sub><italic toggle="yes">i</italic></sub>(<italic toggle="yes">hkl</italic>), where <italic toggle="yes">I</italic><sub><italic toggle="yes">i</italic></sub>(<italic toggle="yes">hkl</italic>) is the intensity of the <italic toggle="yes">i</italic>th observation of reflection <italic toggle="yes">hkl</italic> and &lt;<italic toggle="yes">I</italic>(<italic toggle="yes">hkl</italic>)&gt; is the average intensity of reflection <italic toggle="yes">hkl</italic>.</p></fn><fn id="t1-fn3"><p><sup>b</sup><italic toggle="yes">R</italic><sub>free</sub> calculated with 5% of all reflections excluded from refinement stages using high resolution data.</p></fn></table-wrap-foot></table-wrap></floats-group></article></pmc-articleset>

@@ -367,6 +367,8 @@ MODEL_DISPLAY_NAMES = {
     "svm_rbf": "SVM (RBF)",
     "svm_linear": "SVM (Linear)",
     "random_forest": "Random Forest",
+    "extra_trees": "Extra Trees",
+    "adaboost": "AdaBoost",
     "lightgbm": "LightGBM",
     "knn": "K-Nearest Neighbors",
     "gaussian_nb": "Gaussian Naïve Bayes",

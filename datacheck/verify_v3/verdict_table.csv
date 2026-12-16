@@ -1,0 +1,418 @@
+row,species,gene,orig_pos,pos,wt,mt,label,paper_effect,status,compound,how,quote_verified,quote,pmid,entry_by,technique
+5,human,CHRNA1,46,66,V,G,LOF,LOF,agree,,variant,True,115 ±12 | 7870 ±168 | 0.015 ±0.002,18663134,HM,Patch-clamp
+6,human,CHRNA1,46,66,V,I,LOF,GOF,DISAGREE,,variant,True,434 ±39 | 4740 ±486 | 11,18663134,HM,Patch-clamp
+7,human,CHRNA1,46,66,V,L,LOF,GOF,DISAGREE,,variant,True,328 ±27 | 3140 ±319 | 9.6,18663134,HM,Patch-clamp
+18,human,CHRNA1,132,152,V,A,LOF,LOF,agree,True,variant,True,V132A-P272A | 71800 ± 1680 | 1440 ± 47 | 50 ± 2.0 | −0.66 ± 0.07,18663134; 19279256,HM,Patch-clamp; Single-channel recording
+19,human,CHRNA1,132,152,V,G,LOF,GOF,DISAGREE,,variant,True,718 ±384 | 5180 ±3000 | 7.2,18663134,HM,Patch-clamp
+20,human,CHRNA1,132,152,V,I,LOF,unclear,unclear,,variant,False,,18663134,HM,Patch-clamp
+73,human,CHRNA1,272,292,P,A,GOF,LOF,DISAGREE,,variant,True,"The mutation αP272A increases the channel gating equilibrium constant threefold and αV46A decreases it 470-fold, but the combined mutations produce only a 1.7-fold decrease (Tables I–III). The resulting inter-residue coupling free energy is large, −2.6 kcal/mol (Fig. 7 A, top plane); coupling free energy is negat",18663134; 19279256; 19339970,HM,Patch-clamp; Single-channel recording
+75,human,CHRNA1,272,292,P,I,LOF,LOF,agree,,variant,True,Kinetic Analysis of Wild-Type and α P272 Mutant Receptors :: αP272I | 40 ±12 | 478 ±168 | 12 | 25 ±1 | 8200 ±363 | 328 | 18 ±2 | 3850 ±391 | 0.005 ±0.0007 | 3410 ±152 | 1030 ±14 | 3.3 ±0.15 | 31 ± 1 | 99400 ±1710 | 3.2 | 1.22 ±0.06,18663134,HM,Patch-clamp
+76,human,CHRNA1,272,292,P,L,LOF,LOF,agree,,variant,True,Kinetic Analysis of Wild-Type and α P272 Mutant Receptors :: αP272L | 12 ±8 | 228 ±162 | 19 | NA | NA | – | NA | NA | – | 60.1 ±1.9 | 1420 ±26 | 0.042 ±0.002 | 19 ± 2 | 110000 ±4490 | 5.8 | 3.77 ±0.05,18663134,HM,Patch-clamp
+77,human,CHRNA1,272,292,P,S,LOF,LOF,agree,,variant,True,Kinetic Analysis of Wild-Type and α P272 Mutant Receptors :: αP272S | 153 ±27 | 1120 ±224 | 7.3 | 72 ±2 | 18300 ±500 | 254 | 69 ±6 | 2450 ±125 | 0.028 ±0.0028 | 13200 ±391 | 917 ±12 | 14 ±0.47 | 22 ± 1 | 120000 ±1870 | 5.5 | 0.36 ±0.04,18663134,HM,Patch-clamp
+78,human,CHRNA1,272,292,P,V,GOF,unclear,unclear,False,variant,False,,18663134,HM,Patch-clamp
+9,human,CHRNA1,83,103,E,K,LOF,No net effect,DISAGREE,False,variant,True,nAChRs bearing the αE83K mutation show little reduction in the unitary current over the same range of ethanol concentrations as predicted by simulations.,30302403,HM,Patch-clamp
+11,human,CHRNA1,89,109,D,E,LOF,LOF,agree,,variant,True,"The Ala substitution abolishes receptor expression on the cell surface, while Glu, Asn, Ser, Thr, His, and Lys all give low but measurable expression.",15504901,HM,Patch-clamp
+12,human,CHRNA1,89,109,D,N,LOF,LOF,agree,False,variant,True,"Compared with wild-type receptors, the mutant receptors show marked slowing of the association rate constant, k+.",15504901,HM,Patch-clamp
+13,human,CHRNA1,89,109,D,T,LOF,No net effect,DISAGREE,False,variant,True,"Fitted desensitization rate constants for αD89T, k+d/k−d, in units of s−1 are D1 (41/529) and D2 (65/30).",15504901,HM,Patch-clamp
+31,human,CHRNA1,148,168,T,D,LOF,unclear,unclear,,variant,False,,15504901,HM,Patch-clamp
+32,human,CHRNA1,148,168,T,L,LOF,unclear,unclear,,variant,False,,15504901,HM,Patch-clamp
+33,human,CHRNA1,150,170,T,A,LOF,No net effect,DISAGREE,False,variant,False,"neither αT148L, αT150A, nor mutations at both positions substantially affects the kinetics of receptor activation",15504901,HM,Patch-clamp
+34,human,CHRNA1,150,170,T,D,LOF,LOF,agree,False,variant,False,αT150D markedly slows acetylcholine (ACh) binding to receptors in the resting closed state,15504901,HM,Patch-clamp
+23,human,CHRNA1,137,157,F,A,GOF,GOF,agree,False,variant,True,"Ala mutation of the potential M4-interacting residue on the Cys-loop, F137A, led to a slight leftward shift, corresponding to a gain-of-function",29497086,HM,TEVC
+25,human,CHRNA1,138,158,D,A,LOF,LOF,agree,False,variant,True,D138A (Cys-loop) | No current e,29497086,HM,TEVC
+54,human,CHRNA1,222,242,C,A,GOF,LOF,DISAGREE,False,variant,True,C222A (M1) | 4.75 ± 0.84 | 1.52 ± 0.15 | 8 | 0.51 ± 0.13 | 1.87 ± 0.15 | 9 | 9.3,29497086,HM,TEVC
+55,human,CHRNA1,223,243,L,A,LOF,LOF,agree,False,variant,True,L223A (M1) | No current e | 8,29497086,HM,TEVC
+56,human,CHRNA1,226,246,S,A,LOF,LOF,agree,False,variant,True,S226A (M1) | 12.3 ± 3.3b | 1.52 ± 0.09 | 8 | 3.66 ± 0.82b | 1.26 ± 0.12 | 8 | 3.4,29497086,HM,TEVC
+58,human,CHRNA1,227,247,F,A,No net effect,LOF,DISAGREE,,variant,True,"led to an ~8-fold loss-of-function in the presence of Trp418, reducing C418W-induced potentiation from 16-fold down to 3-fold.",29497086,HM,TEVC
+59,human,CHRNA1,229,249,T,A,LOF,No net effect,DISAGREE,,variant,True,T229A (M1) | 7.72 ± 1.37 | 1.40 ± 0.07 | 8 | 1.30 ± 0.33b | 1.53 ± 0.36 | 8 | 5.9,29497086,HM,TEVC
+60,human,CHRNA1,233,253,F,A,GOF,LOF,DISAGREE,,variant,True,F233A (M1) | 2.63 ± 0.31b | 1.63 ± 0.20 | 9 | 0.21 ± 0.04 | 1.63 ± 0.18 | 8 | 12.5,29497086,HM,TEVC
+63,human,CHRNA1,234,254,Y,A,LOF,LOF,agree,,variant,True,Y234A (M1) | No current e | 8 | No current e | 8 | —,29497086,HM,TEVC
+87,human,CHRNA1,414,434,F,A,GOF,No net effect,DISAGREE,,variant,True,F414A (M4) | 4.47 ± 0.82 | 1.76 ± 0.34 | 10 | 0.32 ± 0.09 | 1.50 ± 0.16 | 8 | 14.0,29497086,HM,TEVC
+88,human,CHRNA1,418,438,C,A,LOF,LOF,agree,False,variant,True,Mutation of Cys418 to Ala led to a slight loss-of-function (Table S3) (see also15).,29497086,HM,TEVC
+89,human,CHRNA1,418,438,C,E,GOF,unclear,unclear,,variant,False,,29497086,HM,TEVC
+90,human,CHRNA1,418,438,C,F,GOF,GOF,agree,False,position_only,True,αM4 C418W potentiates WT-nAChR function.,29497086,HM,TEVC
+91,human,CHRNA1,418,438,C,K,GOF,unclear,unclear,,variant,False,,29497086,HM,TEVC
+93,human,CHRNA1,422,442,T,A,LOF,LOF,agree,False,variant,True,the mutation led to a 7-fold loss-of-function in C418W-nAChR.,29497086,HM,TEVC
+94,human,CHRNA1,432,452,E,A,No net effect,No net effect,agree,False,variant,True,"Ala mutations of the three putative Cys-loop interacting residues on αM4, Q435A, N434A, and E432A had little effect on the dose response to acetylcholine,",29497086,HM,TEVC
+95,human,CHRNA1,434,454,N,A,No net effect,No net effect,agree,False,variant,True,"Ala mutations of the three putative Cys-loop interacting residues on αM4, Q435A, N434A, and E432A had little effect on the dose response to acetylcholine,",29497086,HM,TEVC
+96,human,CHRNA1,435,455,Q,A,No net effect,No net effect,agree,False,variant,True,"Ala mutations of the three putative Cys-loop interacting residues on αM4, Q435A, N434A, and E432A had little effect on the dose response to acetylcholine,",29497086,HM,TEVC
+28,human,CHRNA1,145,165,K,A,LOF,LOF,agree,False,variant,True,nearly a 200-fold slowing of the channel opening rate constant and no change of the channel closing rate constant,15955875,HM,Patch-clamp
+29,human,CHRNA1,145,165,K,E,LOF,LOF,agree,False,variant,False,The fitted rate constants reveal nearly a 200-fold slowing of the channel opening rate constant and no change of the channel closing rate constant,15955875,HM,Patch-clamp
+30,human,CHRNA1,145,165,K,Q,LOF,LOF,agree,False,variant,False,nearly a 200-fold slowing of the channel opening rate constant and no change of the channel closing rate constant,15955875,HM,Patch-clamp
+44,human,CHRNA1,190,210,Y,F,LOF,No net effect,DISAGREE,True,variant,True,the ACh concentration had to be increased to 3 mM to obtain well-defined clusters of single receptor currents,15955875; 19339970,HM,Patch-clamp; Single-channel recording
+46,human,CHRNA1,200,220,D,K,LOF,LOF,agree,False,variant,False,The fitted rate constants reveal nearly a 200-fold slowing of the channel opening rate constant and no change of the channel closing rate constant,15955875,HM,Patch-clamp
+47,human,CHRNA1,200,220,D,N,LOF,LOF,agree,False,variant,True,αD200N | 275± 33 | 4200± 520 | 15 | 137± 16 | 8450± 1050 | 61 | 80± 9 | 14100± 1420 | 0.018 | 635± 112 | 2600± 40 | 0.24 | 28 ± 2 | 105000± 1700 | 3.8,15955875,HM,Patch-clamp
+48,human,CHRNA1,202,222,T,V,LOF,LOF,agree,False,variant,True,αT202V | 360± 6 | 1420± 300 | 4 | 180± 3 | 28400± 640 | 158 | ND | ND | – | 27000± 860 | 1500± 32 | 18 | 32 ± 1 | 113000± 2500 | 3.5,15955875,HM,Patch-clamp
+456,human,CHRND,147,168,K,Q,No net effect,No net effect,agree,False,variant,True,δK147Q | 2 | 1.0 ± 0.3 | 1.2 ± 0.1,15955875,HM,ACh binding
+458,human,CHRND,214,235,D,N,No net effect,No net effect,agree,False,variant,True,δD214N | 2 | 0.6 ± 0.1 | 1.0 ± 0.03,15955875,HM,ACh binding
+37,human,CHRNA1,153,153,T,S,GOF,unclear,unclear,,variant,False,,40992289,HM,RNS
+53,human,CHRNA1,217,237,N,K,GOF,unclear,unclear,,variant,False,,29395675; 8872460,HM,Patch-clamp
+92,human,CHRNA1,418,438,C,W,GOF,unclear,unclear,,variant,False,,16685696; 29395675,HM,Patch-clamp; Patch-clamp; Single-channel recording
+360,human,CHRNB1,220,243,R,C,LOF,LOF,agree,,variant,True,mutations in the CHRNE gene that encodes the AChR ε subunit (30/31) were the commonest cause of AChR deficiency.,29395675; 40768883,HM,RNS
+490,human,CHRNE,184,204,E,K,LOF,unclear,unclear,,variant,False,,29367459; 29395675,HM,Patch-clamp
+495,human,CHRNE,218,238,R,W,LOF,LOF,agree,,variant,False,mutations in the CHRNE gene that encodes the AChR ε subunit (30/31) were the commonest cause of AChR deficiency.,29367459; 29395675,HM,Patch-clamp
+522,human,CHRNE,442,458,C,S,LOF,,unclear,,none,False,,29395675,HM,RNS
+523,human,CHRNE,778,260,L,I,LOF,,unclear,,none,False,,29395675,HM,RNS
+524,human,CHRNE,965,322,C,Y,LOF,,unclear,,none,False,,29395675,HM,RNS
+65,human,CHRNA1,246,246,S,F,GOF,GOF,agree,,variant,True,"The variant was previously reported as pathogenic for SCCMS by Ohno et al., who demonstrated prolonged activation responses to ACh in cells transfected with the variant [6].",41362569,HM,Patch-clamp; Single-channel recording
+68,human,CHRNA1,255,275,V,A,GOF,GOF,agree,False,variant,True,"the lengths of the major burst components was prolonged 8.0- and 4.1-fold (Fig. 3, Table 1), respectively.",27375219,HM,Patch-clamp
+364,human,CHRNB1,266,289,V,A,GOF,GOF,agree,False,variant,True,"The substituting alanine reduces amino acid size by 36% (Creighton, 1993).",27375219,HM,Patch-clamp
+463,human,CHRND,269,290,V,A,GOF,GOF,agree,False,variant,True,"the lengths of the major burst components was prolonged 8.0- and 4.1-fold (Fig. 3, Table 1), respectively.",27375219,HM,Patch-clamp
+504,human,CHRNE,265,285,V,A,GOF,GOF,agree,False,variant,False,"To investigate the effect of the volume of the side-chain of a channel-lining residue, we introduced a still smaller glycine residue (εV265G) and a larger leucine residue (εV265L) at εV265.",27375219,HM,Patch-clamp
+505,human,CHRNE,265,285,V,G,GOF,GOF,agree,False,variant,True,"The van der Waals volumes of the side-chains of glycine and leucine are 0.46- and 1.18- fold of that of valine, respectively.",27375219,HM,Patch-clamp
+506,human,CHRNE,265,285,V,L,GOF,unclear,unclear,,variant,False,,27375219,HM,Patch-clamp
+97,human,CHRNA10,7,31,L,H,No net effect,GOF,DISAGREE,False,variant,False,"His7 of the rat α10 subunit confers the species preference of αD-GeXXA, and is probably part of the binding site of this toxin.",26395518,HM,TEVC
+102,human,CHRNA2,252,252,Y,H,LOF,LOF,agree,False,variant,False,"The mutation reduced the maximal currents by approximately 80% in response to saturating concentrations of nicotine in homo- and heterozygous form, in both the α2β4 and α2β2 nAChR subtypes.",30809122,HM,Whole-cell patch clamp; Patch-clamp
+105,human,CHRNA2,478,478,D,E,GOF,GOF,agree,False,variant,False,The α2 subunit D478E variation only increases the Imax of IS (~2-fold) or HS (1.4–2.1-fold) α2β2-nAChRs.,24950454,HM,TEVC
+106,human,CHRNA2,478,478,D,N,GOF,No net effect,DISAGREE,False,variant,False,The α2 subunit D478N variation only increases the Imax of IS (~2-fold) or HS (1.4–2.1-fold) α2β2-nAChRs.,24950454,HM,TEVC
+114,human,CHRNA4,49,75,D,A,LOF,LOF,agree,False,position_only,True,"For receptors containing Ala substitutions of D49, E52, or E182, without or with divalent cations, the single channel current traces show mainly single brief openings, or infrequently, several openings in quick succession; these divalent cation independent channel openings contrast with those for the wild type (α4).",38454578,HM,Single-channel recording
+115,human,CHRNA4,52,78,E,A,LOF,LOF,agree,False,position_only,True,"For receptors containing Ala substitutions of D49, E52, or E182, without or with divalent cations, the single channel current traces show mainly single brief openings, or infrequently, several openings in quick succession; these divalent cation independent channel openings contrast with those for the wild type (α4).",38454578,HM,Single-channel recording
+126,human,CHRNA4,179,205,E,A,LOF,unclear,unclear,,position_only,False,,38454578,HM,Single-channel recording
+127,human,CHRNA4,182,208,E,A,LOF,LOF,agree,False,position_only,True,"For receptors containing Ala substitutions of D49, E52, or E182, without or with divalent cations, the single channel current traces show mainly single brief openings, or infrequently, several openings in quick succession; these divalent cation independent channel openings contrast with those for the wild type (α4).",38454578,HM,Single-channel recording
+131,human,CHRNA4,198,224,E,A,LOF,LOF,agree,False,position_only,True,"At the principal face of the subunits that forms all three orthosteric sites, α4-β2 and α4-α4, substituting Ala for α4-Glu198 partially blocks potentiation, with the four measures of potentiation showing reduced but still clear differences with compared to without divalent cations (Fig. 6b; Tables S2–S4).",38454578,HM,Single-channel recording
+369,human,CHRNB2,47,72,E,A,LOF,LOF,agree,,position_only,False,"substituting Ala for β2-Glu47 results in predominantly brief, isolated channel openings, or infrequently, several openings in quick succession, without or with divalent cations, in contrast to the diverging temporal sequences of channel openings by the wild type receptor.",38454578,HM,Single-channel recording
+370,human,CHRNB2,49,74,E,A,LOF,LOF,agree,,position_only,False,"substituting Ala for β2-Glu49 results in predominantly brief, isolated channel openings, or infrequently, several openings in quick succession, without or with divalent cations, in contrast to the diverging temporal sequences of channel openings by the wild type receptor.",38454578,HM,Single-channel recording
+385,human,CHRNB2,170,195,D,A,LOF,LOF,agree,,position_only,True,"substituting Ala for β2-Asp170 results in predominantly brief, isolated channel openings, or infrequently, several openings in quick succession, without or with divalent cations, in contrast to the diverging temporal sequences of channel openings by the wild type receptor.",38454578,HM,Single-channel recording
+387,human,CHRNB2,177,202,E,A,LOF,LOF,agree,,variant,False,substituting Ala for β2-Glu177 strongly reduces potentiation.,38454578,HM,Single-channel recording
+390,human,CHRNB2,192,217,D,A,LOF,LOF,agree,,position_only,False,substituting Ala for β2-Asp192 partially blocks potentiation.,38454578,HM,Single-channel recording
+116,human,CHRNA4,88,88,W,A,No net effect,GOF,DISAGREE,False,variant,False,Mutation to alanine (W82A on the β2 subunit or W88A on the α4 subunit) significantly altered the response to acetylcholine measured by oocyte voltage-clamp electrophysiology in both interfaces.,24190916; 24637639,HM,TEVC
+371,human,CHRNB2,57,82,W,A,LOF,GOF,DISAGREE,False,variant,False,Mutation to alanine (W82A on the β2 subunit or W88A on the α4 subunit) significantly altered the response to acetylcholine measured by oocyte voltage-clamp electrophysiology in both interfaces.,19339660; 24637639,HM,TEVC
+140,human,CHRNA4,284,284,S,W,GOF,unclear,unclear,,variant,False,,36292983,HM,Single-channel recording
+143,human,CHRNA4,336,336,R,C,GOF,unclear,unclear,False,variant,False,,24385388; 26952864,HM,Voltage-clamp; Electrophysiology
+146,human,CHRNA4,451,451,P,L,LOF,unclear,unclear,False,variant,True,"Electrophysiological studies found changes in the activation by nAChR agonists in channels containing these α4 rare variants, including changes following incubation with nicotine.",24385388; 26952864,HM,Voltage-clamp; Electrophysiology
+150,human,CHRNA4,487,487,R,Q,GOF,unclear,unclear,False,variant,True,"Electrophysiological studies found changes in the activation by nAChR agonists in channels containing these α4 rare variants, including changes following incubation with nicotine.",19628475; 24385388; 26952864,CC-verified-2026-12,Whole-cell patch clamp; Voltage-clamp; Electrophysiology
+144,human,CHRNA4,336,336,R,H,GOF,GOF,agree,False,variant,True,"Significant functional- and surface-expression-level effects were seen, with both contrasts and points of similarity to outcomes produced by ADNLFE TM-domain mutant subunits.",26561946,HM,TEVC
+398,human,CHRNB2,337,337,V,G,GOF,GOF,agree,False,variant,True,"Significant functional- and surface-expression-level effects were seen, with both contrasts and points of similarity to outcomes produced by ADNLFE TM-domain mutant subunits.",26561946,HM,TEVC
+166,human,CHRNA6,3,36,R,Q,No net effect,No net effect,agree,,variant,True,"The EC50 values of the R3Q, K7T, V32L, I56V, N58K, R63C, M67T, M112V, and I176V mutants in the α6/α3 subunit did not change significantly under the influence of ACh compared to the natural hα6/α3β4 nAChR (Table 3).",37239959,HM,TEVC
+167,human,CHRNA6,7,40,K,T,No net effect,No net effect,agree,,variant,True,"The EC50 values of the R3Q, K7T, V32L, I56V, N58K, R63C, M67T, M112V, and I176V mutants in the α6/α3 subunit did not change significantly under the influence of ACh compared to the natural hα6/α3β4 nAChR (Table 3).",37239959,HM,TEVC
+168,human,CHRNA6,10,43,S,A,No net effect,No net effect,agree,,variant,True,"The S10A, Q14R, K61R, K81N, and N110D mutations in the α6/α3 subunit showed a slight increase in their EC50 values compared to hα6/α3β4 nAChR (Table 3).",37239959,HM,TEVC
+169,human,CHRNA6,14,47,Q,R,No net effect,GOF,DISAGREE,,variant,True,"Among all the single-point mutations in the α6/α3 subunit, the K61R mutation had the largest change in its EC50 value of 202 μM",37239959,HM,TEVC
+170,human,CHRNA6,32,65,V,L,No net effect,LOF,DISAGREE,,variant,True,"h[α6V32L/α3]β4, with a large difference in activity, showed a noticeable change in the IC50 value and a 4.2-fold decrease in the blocking effect (Table 4).",37239959,HM,TEVC
+172,human,CHRNA6,56,89,I,V,No net effect,No net effect,agree,,variant,True,"The EC50 values of the R3Q, K7T, V32L, I56V, N58K, R63C, M67T, M112V, and I176V mutants in the α6/α3 subunit did not change significantly under the influence of ACh compared to the natural hα6/α3β4 nAChR (Table 3).",37239959,HM,TEVC
+174,human,CHRNA6,58,91,N,K,No net effect,No net effect,agree,,variant,True,"The blocking results of the N58K, K81N, N110D, and M112V mutations interacting with TxIB were similar, with slightly enhanced blocking effects of N58K and M112V, with IC50 values of 471 nM and 337 nM, respectively, and slightly reduced blocking effects of K81N and N110D, with IC50 values of 634 nM",37239959,HM,TEVC
+175,human,CHRNA6,61,94,K,R,No net effect,LOF,DISAGREE,,variant,True,"The results showed a significant decrease in the blocking effect of TxIB after hα6/α3 underwent K61R mutation, with a 3.4-fold-increased IC50 of 1.83 μM (Table 4).",37239959,HM,TEVC
+176,human,CHRNA6,63,96,R,C,No net effect,No net effect,agree,,variant,True,"The EC50 values of the R3Q, K7T, V32L, I56V, N58K, R63C, M67T, M112V, and I176V mutants in the α6/α3 subunit did not change significantly under the influence of ACh compared to the natural hα6/α3β4 nAChR (Table 3).",37239959,HM,TEVC
+177,human,CHRNA6,67,100,M,T,No net effect,No net effect,agree,,variant,True,"The EC50 values of the R3Q, K7T, V32L, I56V, N58K, R63C, M67T, M112V, and I176V mutants in the α6/α3 subunit did not change significantly under the influence of ACh compared to the natural hα6/α3β4 nAChR (Table 3).",37239959,HM,TEVC
+178,human,CHRNA6,81,114,K,N,No net effect,LOF,DISAGREE,False,variant,True,"The S10A, Q14R, K61R, K81N, and N110D mutations in the α6/α3 subunit showed a slight increase in their EC50 values compared to hα6/α3β4 nAChR (Table 3).",37239959,HM,TEVC
+187,human,CHRNA6,176,209,I,V,No net effect,No net effect,agree,False,variant,True,"The EC50 values of the R3Q, K7T, V32L, I56V, N58K, R63C, M67T, M112V, and I176V mutants in the α6/α3 subunit did not change significantly under the influence of ACh compared to the natural hα6/α3β4 nAChR (Table 3).",37239959,HM,TEVC
+405,human,CHRNB4,31,57,K,R,No net effect,No net effect,agree,False,variant,True,"The EC50 values of the K31R, R70C, I84V, V115I, and L116Q mutants of the β4 subunit changed very little, being almost indistinguishable from hα6/α3β4 nAChR (Table 1).",37239959,HM,TEVC
+406,human,CHRNB4,33,59,Q,E,No net effect,No net effect,agree,False,variant,True,"The remaining four single-point mutants of the β4 subunit (Q33E, T65A, Y133H, T161S) had slightly larger EC50 values compared to hα6/α3β4 (Table 1).",37239959,HM,TEVC
+407,human,CHRNB4,37,63,A,S,No net effect,No net effect,agree,False,variant,True,"A37S, V53I, L107V, and M160K had slightly reduced EC50 values compared to hα6/α3β4 nAChR (Table 1).",37239959,HM,TEVC
+408,human,CHRNB4,53,79,V,I,No net effect,No net effect,agree,,variant,True,"A37S, V53I, L107V, and M160K had slightly reduced EC50 values compared to hα6/α3β4 nAChR (Table 1).",37239959,HM,TEVC
+411,human,CHRNB4,65,91,T,A,No net effect,No net effect,agree,,variant,True,"The remaining four single-point mutants of the β4 subunit (Q33E, T65A, Y133H, T161S) had slightly larger EC50 values compared to hα6/α3β4 (Table 1).",37239959,HM,TEVC
+412,human,CHRNB4,70,96,R,C,No net effect,No net effect,agree,,variant,True,"The EC50 values of the K31R, R70C, I84V, V115I, and L116Q mutants of the β4 subunit changed very little, being almost indistinguishable from hα6/α3β4 nAChR (Table 1).",37239959,HM,TEVC
+413,human,CHRNB4,84,110,I,V,No net effect,No net effect,agree,,variant,True,"The EC50 values of the K31R, R70C, I84V, V115I, and L116Q mutants of the β4 subunit changed very little, being almost indistinguishable from hα6/α3β4 nAChR (Table 1).",37239959,HM,TEVC
+415,human,CHRNB4,107,133,L,V,No net effect,No net effect,agree,,variant,True,"The IC50 values of TxIB were 1760 nM for the L107V mutant and 1525 nM for the V115I mutant, with 3.3-fold a",37239959,HM,TEVC
+419,human,CHRNB4,115,141,V,I,No net effect,No net effect,agree,False,variant,True,"The EC50 values of the K31R, R70C, I84V, V115I, and L116Q mutants of the β4 subunit changed very little, being almost indistinguishable from hα6/α3β4 nAChR (Table 1).",37239959,HM,TEVC
+420,human,CHRNB4,116,142,L,Q,No net effect,No net effect,agree,False,variant,False,"The IC50 values of TxIB were 1760 nM for the L107V mutant and 1525 nM for the V115I mutant, with 3.3-fold and 2.8-fold increases, respectively, compared to the hα6/α3β4 nAChR.",37239959,HM,TEVC
+425,human,CHRNB4,133,159,Y,H,LOF,No net effect,DISAGREE,False,variant,True,"The blocking effect of the hα6/α3β4K31R mutant was also slightly altered, with a 2.2-fold increase in the IC50 value compared to hα6/α3β4 (Figure 3F). The remaining Q33E, A37S, V53I, T65A, R70C, I84V, and Y133H mutants varied within a small range and were insignificant (Figure 3E).",37239959,HM,TEVC
+428,human,CHRNB4,160,186,M,K,No net effect,No net effect,agree,False,variant,True,"hα6/α3β4M160K and hα6/α3β4T161S showed slight changes in blocking, increasing 1.5-fold and 1.8-fold, respectively (Table 2).",37239959,HM,TEVC
+429,human,CHRNB4,161,187,T,S,No net effect,No net effect,agree,False,variant,True,"hα6/α3β4M160K and hα6/α3β4T161S showed slight changes in blocking, increasing 1.5-fold and 1.8-fold, respectively (Table 2).",37239959,HM,TEVC
+431,human,CHRNB4,165,191,S,I,GOF,No net effect,DISAGREE,,variant,True,"hα6/α3β4S165I had almost identical blocking effects compared to human α6/α3β4, while hα6/α3β4M160K and hα6/α3β4T161S showed slight changes in blocking, increasing 1.5-fold and 1.8-fold, respectively (Table 2).",37239959,HM,TEVC
+171,human,CHRNA6,43,43,S,P,LOF,LOF,agree,,variant,False,‘-‘ve to zero | D: weak | D: yes,24886653,HM,TEVC
+173,human,CHRNA6,57,57,D,N,LOF,LOF,agree,,variant,False,'-‘ve to zero | D: weak | D: yes,24886653,HM,TEVC
+179,human,CHRNA6,87,87,R,C,LOF,LOF,agree,,variant,False,'+’ve to zero | R: strong | R: yes,24886653,HM,TEVC
+180,human,CHRNA6,92,92,D,E,LOF,No net effect,DISAGREE,,variant,False,,24886653,HM,TEVC
+181,human,CHRNA6,96,96,R,H,GOF,LOF,DISAGREE,,variant,False,No | - | -,24886653,HM,TEVC
+182,human,CHRNA6,101,101,E,K,No net effect,unclear,unclear,,variant,False,,24886653,HM,TEVC
+183,human,CHRNA6,112,112,A,V,GOF,GOF,agree,,variant,False,'‘-‘ve to ‘+‘ve | No | E: yes | β2-β3 loop/1MIR,24886653,HM,TEVC
+184,human,CHRNA6,156,156,S,R,LOF,LOF,agree,,variant,False,neutral to ‘+‘ve | S: fully | S: yes | Strand β6,24886653,HM,TEVC
+185,human,CHRNA6,171,171,N,K,LOF,unclear,unclear,,variant,False,,24886653,HM,TEVC
+188,human,CHRNA6,184,184,A,D,GOF,GOF,agree,,variant,True,to increase receptor sensitivity) and a co,24886653,HM,TEVC
+189,human,CHRNA6,199,199,D,Y,GOF,unclear,unclear,,variant,False,,24886653,HM,TEVC
+190,human,CHRNA6,203,203,N,T,No net effect,unclear,unclear,,variant,False,,24886653,HM,TEVC
+193,human,CHRNA6,226,226,I,T,GOF,unclear,unclear,,variant,False,,24886653,HM,TEVC
+194,human,CHRNA6,233,233,S,C,GOF,unclear,unclear,,variant,False,,24886653,HM,TEVC
+206,human,CHRNA7,47,69,N,D,LOF,LOF,agree,,variant,False,6 mutants were nonfunctional,26340455; 26340537,HM,TEVC
+210,human,CHRNA7,55,77,W,G,GOF,LOF,DISAGREE,,variant,False,6 mutants were nonfunctional,19339660; 26340455; 26340537,HM,TEVC
+220,human,CHRNA7,93,115,Y,C,LOF,LOF,agree,,variant,False,6 mutants were nonfunctional,26340455; 26340537; 30348894,HM,TEVC
+257,human,CHRNA7,171,193,N,S,LOF,LOF,agree,,variant,False,6 mutants were nonfunctional,26340455; 26340537,HM,TEVC
+258,human,CHRNA7,173,195,E,K,LOF,LOF,agree,,variant,False,6 mutants were nonfunctional,26340455; 26340537,HM,TEVC
+276,human,CHRNA7,191,213,C,Y,LOF,LOF,agree,,variant,True,List of the SNPs of the human α7 nAChR in this study. :: rs200236230 | C213Y | C191Y | Loop C (binding),26340455; 26340537,HM,TEVC
+278,human,CHRNA7,192,214,K,R,No net effect,LOF,DISAGREE,,variant,True,List of the SNPs of the human α7 nAChR in this study. :: rs143167432 | K214R | K192R | Loop C (binding),26340455; 26340537,HM,TEVC
+284,human,CHRNA7,197,219,D,N,LOF,LOF,agree,,variant,True,List of the SNPs of the human α7 nAChR in this study. :: rs377100778 | D219N | D197N | Loop C (binding),26340455; 26340537,HM,TEVC
+285,human,CHRNA7,205,227,R,C,LOF,LOF,agree,,variant,True,List of the SNPs of the human α7 nAChR in this study. :: rs140316734 | R227C | R205C | Pre-M1 (coupling),26340455; 26340537,HM,TEVC
+286,human,CHRNA7,205,227,R,H,LOF,LOF,agree,,variant,True,List of the SNPs of the human α7 nAChR in this study. :: rs138222088 | R227H | R205H | Pre-M1 (coupling),26340455; 26340537,HM,TEVC
+290,human,CHRNA7,211,233,Y,C,LOF,LOF,agree,,variant,False,"6 mutants were nonfunctional, 4 mutants had reduced current expression, and 1 mutants altered ACh and nicotine efficacy in the opposite direction, and one additional mutant had slightly reduced agonist sensitivity.",26340455; 26340537,HM,TEVC
+291,human,CHRNA7,212,234,G,S,No net effect,LOF,DISAGREE,,variant,False,"6 mutants were nonfunctional, 4 mutants had reduced current expression, and 1 mutants altered ACh and nicotine efficacy in the opposite direction, and one additional mutant had slightly reduced agonist sensitivity.",26340455; 26340537,HM,TEVC
+292,human,CHRNA7,212,234,G,V,No net effect,LOF,DISAGREE,,variant,False,"6 mutants were nonfunctional, 4 mutants had reduced current expression, and 1 mutants altered ACh and nicotine efficacy in the opposite direction, and one additional mutant had slightly reduced agonist sensitivity.",26340455; 26340537,HM,TEVC
+208,human,CHRNA7,55,77,W,C,LOF,LOF,agree,False,variant,True,"One notable exception was the W55C mutant, which showed a 5–6-fold higher EC50 for ACh.",20650284; 20823218,HM,Voltage-clamp; TEVC; TEVC
+213,human,CHRNA7,56,78,L,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+214,human,CHRNA7,57,79,Q,C,LOF,LOF,agree,False,variant,False,"responses to the C116S responses are shown in Figure 4B. Significant changes in the agonist response profiles were seen for W55C (relative to ACh, responses to TMA, QN, and 2MeO4OHBA were all reduced, p < 0.001), Q57C (relative to ACh, responses to QN (p < 0.001) and 2MeO4OHBA (p < 0.05) were reduced),",20650284,HM,Voltage-clamp; TEVC
+218,human,CHRNA7,58,80,M,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+219,human,CHRNA7,59,81,S,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+225,human,CHRNA7,110,132,V,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+226,human,CHRNA7,111,133,N,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+229,human,CHRNA7,112,134,S,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+230,human,CHRNA7,115,137,H,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+231,human,CHRNA7,116,138,C,S,No net effect,LOF,DISAGREE,,variant,True,Responses of the α7C116S mutant showed concentration-dependent desensitization and only 30% identical to the homologous residues in other human nAChR subunits.,20650284; 20823218; 21444659; 30348894,HM,Voltage-clamp; TEVC; TEVC
+232,human,CHRNA7,117,139,Q,C,LOF,No net effect,DISAGREE,,none,False,,20650284,HM,Voltage-clamp; TEVC
+237,human,CHRNA7,119,141,L,C,No net effect,LOF,DISAGREE,,variant,True,"12 failed to show any detectable responses to ACh, even when tested repeatedly with different injection sets and several days of incubation post RNA microinjection.",20650284; 20823218; 21444659; 26742843,HM,Voltage-clamp; TEVC; TEVC
+244,human,CHRNA7,150,172,S,C,LOF,No net effect,DISAGREE,,variant,True,"responses to 2MeO4OHBA were reduced, while responses to TMA and QN were increased, p < 0.01.",20650284,HM,Voltage-clamp; TEVC
+245,human,CHRNA7,151,173,Y,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+246,human,CHRNA7,152,174,G,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+247,human,CHRNA7,153,175,G,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+249,human,CHRNA7,154,176,W,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+250,human,CHRNA7,156,178,L,C,LOF,LOF,agree,,position_only,True,"er (Dundas et al., 2006) and visual inspection of homology models, it is likely that most of the mutants presented in Figure 5 were accessible to sulfhydryl reagent. The two noteworthy exceptions were C116 and L156, which, based on inspection of the homology model, appeared to be protected from bulk solvent by neighboring residues.",20650284,HM,Voltage-clamp; TEVC
+252,human,CHRNA7,165,187,I,C,LOF,LOF,agree,True,variant,True,"Mutations of I165 or G167 to cysteine decreased the relative efficacy of 2MeO4OHBA. The I165C mutation represents a decrease in hydrophobicity and steric bulk, while the mutation at G167 results in an increase in hydrophobicity and steric bulk. These mutations may therefore give a clue regarding the interactions of 2MeO4OHBA in the LBD for binding and/or activation.",20650284; 20823218,HM,Voltage-clamp; TEVC; TEVC
+254,human,CHRNA7,167,189,G,C,LOF,LOF,agree,True,variant,True,"For I165C and G167C, responses to 2MeO4OHBA (relative to ACh) were reduced (p < 0.05), without significant effects on the relative responses to TMA or QN. Note that, although the responses of the L119C mutant to 2MeO4OHBA were not significantly different from the C116S Cys-null contr",20650284,HM,Voltage-clamp; TEVC
+256,human,CHRNA7,169,191,I,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+259,human,CHRNA7,182,204,K,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+260,human,CHRNA7,183,205,R,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+262,human,CHRNA7,184,206,S,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+263,human,CHRNA7,185,207,E,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+265,human,CHRNA7,186,208,R,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+266,human,CHRNA7,187,209,F,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+267,human,CHRNA7,188,210,Y,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+270,human,CHRNA7,189,211,E,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+277,human,CHRNA7,192,214,K,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+280,human,CHRNA7,195,217,Y,C,LOF,unclear,unclear,,none,False,,20650284,HM,Voltage-clamp; TEVC
+282,human,CHRNA7,196,218,P,C,LOF,LOF,agree,False,variant,True,"responses to ACh, TMA and 2MeO4OHBA were significantly increased following MTSEA treatment (p < 0.05).",20650284,HM,Voltage-clamp; TEVC
+381,human,CHRNB2,121,146,L,C,No net effect,LOF,DISAGREE,,variant,True,there was a profound reduction in the ACh-evoked response when co-expressed with either the α4T124C mutant or the wild-type α4.,20650284; 27645992,HM,Voltage-clamp; TEVC; TEVC
+400,human,CHRNB3,126,131,T,C,No net effect,LOF,DISAGREE,,variant,True,The expression of the β3T126C subunit with either α3 and β2 or α6/3 and β2 produced no sensitivity to MTSEA in the ACh responses (data not shown).,20650284,HM,TEVC
+233,human,CHRNA7,117,139,Q,F,LOF,unclear,unclear,,variant,False,,18826295,HM,Voltage-clamp; TEVC
+235,human,CHRNA7,117,139,Q,T,No net effect,unclear,unclear,,variant,False,,28797116,HM,Whole-cell patch clamp
+236,human,CHRNA7,118,140,Y,W,No net effect,unclear,unclear,,variant,False,,28797116,HM,Whole-cell patch clamp
+661,rat,CHRNA7,119,141,L,D,No net effect,GOF,DISAGREE,,variant,False,"The L119D mutation of α7 nAChR, showing a larger effect for epibatidine than for acetylcholine, may implicate this position in pharmacological differences between α7 and α9 nAChRs.",25740413; 28797116,HM,TEVC
+251,human,CHRNA7,160,160,D,S,LOF,unclear,unclear,,variant,False,,32702089,HM,Patch-clamp
+264,human,CHRNA7,185,207,E,Q,LOF,unclear,unclear,,variant,False,,32702089,HM,Patch-clamp
+268,human,CHRNA7,188,210,Y,F,LOF,No net effect,DISAGREE,False,variant,True,"We also use ACh-insensitive α7Y188F subunits (Horenstein et al., 2007) coexpressed with wild-type α7 subunits in different ratios.",17189260; 18817371; 21444659,HM,TEVC
+348,human,CHRNA9,179,179,N,A,No net effect,LOF,DISAGREE,False,variant,False,"Vc1.1 exhibited a 20-fold decrease in potency compared to hα9α10, due to the loss of hydrogen bonding with Vc1.1-D11.",39608712,HM,TEVC
+349,human,CHRNA9,213,213,N,K,LOF,GOF,DISAGREE,False,variant,False,"Vc1.1’s potency doubled at hα9[N213K]α10, whereas it remained unchanged at hα9[N213R]α10 nAChRs.",39608712,HM,TEVC
+350,human,CHRNA9,213,213,N,R,No net effect,No net effect,agree,False,variant,False,Vc1.1’s potency remained unchanged at hα9[N213R]α10 nAChRs.,39608712,HM,TEVC
+377,human,CHRNB2,86,86,E,A,LOF,LOF,agree,False,variant,True,The α3β2[E86A] mutant showed an approximately two-fold decrease in sensitivity to ACh with an EC50 of 20.9 μM.,39608712,HM,TEVC
+389,human,CHRNB2,188,188,K,A,LOF,LOF,agree,False,variant,True,"The β2[K188A] mutation resulted in a more than 30-fold decrease in ACh sensitivity, with an EC50 of 292.2 μM.",39608712,HM,TEVC
+352,human,CHRNB1,9,9,L,S,GOF,unclear,unclear,,position_only,False,,19339970,HM,Single-channel recording
+475,human,CHRNE,121,141,P,L,LOF,GOF,DISAGREE,False,variant,True,channel opening episodes contain both brief and long openings (Fig. 3c),19339970; 29383513; 8755487,HM,Single-channel recording; Patch-clamp
+362,human,CHRNB1,248,271,P,L,LOF,unclear,unclear,False,variant,False,,32504635,HM,Patch-clamp
+402,human,CHRNB3,273,273,V,S,GOF,GOF,agree,False,variant,True,function can be rescued if mutant β3 subunits are substituted that have a gain-of-function V273S amino acid substitution,22309577; 25028511,HM,TEVC
+409,human,CHRNB4,57,57,K,E,LOF,No net effect,DISAGREE,,variant,True,β4(K57E) | −0.06±0.14 (6)*** | 110±23 (5) NS | 62±11 (9)** | 0.79±0.03 (18) NS | 0.000±0.000 (9) NS | 0.84±0.04 (4) NS | 0.83±0.03 (9) NS,24804708,HM,Whole-cell patch clamp
+433,human,CHRNB4,296,296,G,S,GOF,LOF,DISAGREE,,variant,True,β4(G296S) | 5.69 | 0.001 (1) | −1.08,24804708,HM,Whole-cell patch clamp
+457,human,CHRND,187,208,N,Y,LOF,GOF,DISAGREE,False,variant,True,"Single channel currents and the corresponding fitted rate constants show that the δN187Y mutation enhances ACh affinity for one binding site in the resting closed state, but does not affect ACh affinity for the second site.",12356851,HM,Single-channel kinetics
+486,human,CHRNE,175,195,D,N,LOF,unclear,unclear,,variant,False,,12356851,HM,Single-channel kinetics
+487,human,CHRNE,182,202,N,D,GOF,LOF,DISAGREE,False,variant,True,"Fits of Scheme I to Dwell Times from Wild-Type and Mutant AChRs :: εN182D | 187 ± 6 | 1,400 ± 70 | 7.5 | 263 ± 7 | 7,250 ± 110 | 28 | 124 ± 9 | 1,370 ± 110 | 0.091 | 46,600 ± 660 | 1,180 ± 19 | 40 | 48 ± 7 | 167,000 ± 5,900 | 3.5",12356851,HM,Single-channel kinetics
+488,human,CHRNE,182,202,N,F,LOF,LOF,agree,False,variant,True,"Fits of Scheme I to Dwell Times from Wild-Type and Mutant AChRs :: εN182F | 144 ± 12 | 443 ± 50 | 3.0 | 143 ± 4 | 7,130 ± 140 | 50 | 53 ± 4 | 7,880 ± 520 | 0.0067 | 6,860 ± 100 | 3,350 ± 23 | 2.1 | 18 ± 9 | 123,000 ± 2,600 | 6.8",12356851,HM,Single-channel kinetics
+489,human,CHRNE,182,202,N,Y,LOF,GOF,DISAGREE,,variant,False,"Single channel currents and the corresponding fitted rate constants show that the δN187Y mutation enhances ACh affinity for one binding site in the resting closed state, but does not affect ACh affinity for the second site.",12356851,HM,Single-channel kinetics
+464,human,CHRND,273,294,L,F,GOF,GOF,agree,False,variant,False,δL273F prolongs the channel opening bursts 9.4-fold due to a 75-fold increase in channel gating efficiency,31560172,HM,Patch-clamp
+468,human,CHRNE,20,40,R,W,LOF,LOF,agree,False,variant,False,"εP121T is novel. εR20W, εG‐8R, and εY15H reduced receptor expression to 27%, 35%, and 30% of wild‐type εAChR, respectively.",36891870,HM,Patch-clamp
+476,human,CHRNE,121,141,P,T,LOF,GOF,DISAGREE,False,variant,False,"γP121R and εP121T shorten channel opening burst duration to 28% and 18% of corresponding wild‐type AChR by reducing the channel gating equilibrium constant 44‐ and 63‐fold, respectively.",36891870,HM,Patch-clamp
+525,human,CHRNG,121,143,P,R,LOF,GOF,DISAGREE,False,variant,False,"γP121R and εP121T shorten channel opening burst duration to 28% and 18% of corresponding wild‐type AChR by reducing the channel gating equilibrium constant 44‐ and 63‐fold, respectively.",36891870,HM,Patch-clamp
+485,human,CHRNE,159,179,T,P,LOF,LOF,agree,True,variant,True,"in one family this mutation is present in homozygous state, whereas in the second family it is compound heterozygous associated with the known p.S235L mutation",28690392,HM,RNS
+497,human,CHRNE,235,255,S,L,LOF,LOF,agree,False,variant,True,"the p.T159P mutation is present in homozygous form in the sons, while in heterozygous form in carrier parents",28690392,HM,RNS
+492,human,CHRNE,210,210,C,F,LOF,,unclear,True,variant,False,,34932651,HM,RNS
+507,human,CHRNE,269,289,L,F,GOF,unclear,unclear,,variant,False,,27779167; 29395675; 8872460,HM,Patch-clamp
+512,human,CHRNE,311,331,R,Q,LOF,unclear,unclear,,variant,False,,19544078,HM,HEK cell expression
+514,human,CHRNE,325,325,V,L,LOF,LOF,agree,False,variant,True,"According to the MutationTaster, the V325L mutation was predicted to be the causal agent for disease.",31523627,HM,EMG
+515,human,CHRNE,409,429,F,P,LOF,GOF,DISAGREE,False,variant,True,broaden the distribution of open probabilities similar to the original εA411P mutation,10962020,HM,Single-channel recording
+516,human,CHRNE,410,430,V,P,LOF,GOF,DISAGREE,False,variant,True,broaden the distribution of open probabilities similar to the original εA411P mutation,10962020,HM,Single-channel recording
+517,human,CHRNE,411,431,A,P,LOF,LOF,agree,False,variant,True,εA411P causes a congenital myasthenic syndrome,10962020,HM,Patch-clamp
+518,human,CHRNE,412,432,E,P,LOF,GOF,DISAGREE,False,variant,True,broaden the distribution of open probabilities similar to the original εA411P mutation,10962020,HM,Single-channel recording
+519,human,CHRNE,413,433,S,P,LOF,GOF,DISAGREE,False,variant,True,broaden the distribution of open probabilities similar to the original εA411P mutation,10962020,HM,Single-channel recording
+556,mouse,CHRNA6,280,280,L,S,GOF,unclear,unclear,,variant,False,,18940593; 22315221; 25028511,HM,Whole-cell patch clamp; TEVC
+567,mouse,CHRNB4,21,22,R,C,No net effect,unclear,unclear,,variant,False,,24478678,HM,TEVC
+568,mouse,CHRNB4,38,39,R,C,No net effect,unclear,unclear,,variant,False,,24478678,HM,TEVC
+569,mouse,CHRNB4,40,41,N,S,No net effect,unclear,unclear,,variant,False,,24478678,HM,TEVC
+570,mouse,CHRNB4,90,91,A,I,GOF,GOF,agree,,variant,True,augmented nicotine-mediated α3β4 nAChR currents,24478678,HM,TEVC; Whole-cell patch clamp; TEVC
+571,mouse,CHRNB4,108,109,R,H,No net effect,unclear,unclear,,variant,False,,24478678,HM,TEVC
+572,mouse,CHRNB4,135,136,R,Q,No net effect,unclear,unclear,,variant,False,,24478678,HM,TEVC
+573,mouse,CHRNB4,310,311,V,I,No net effect,unclear,unclear,,variant,False,,24478678,HM,TEVC
+574,mouse,CHRNB4,321,322,R,S,No net effect,unclear,unclear,,variant,False,,24478678,HM,TEVC
+575,mouse,CHRNB4,348,372,A,V,No net effect,unclear,unclear,,variant,False,,24478678,HM,TEVC
+576,mouse,CHRNB4,348,349,R,C,LOF,LOF,agree,,variant,True,Macroscopic currents were recorded 4 days after injection with a GeneClamp 500 B amplifier (Axon,24478678,HM,TEVC; Whole-cell patch clamp
+577,mouse,CHRNB4,374,375,T,I,GOF,GOF,agree,False,variant,True,augmented nicotine-mediated α3β4 nAChR currents,24478678,HM,TEVC; TEVC; Whole-cell patch clamp
+578,mouse,CHRNB4,434,427,A,V,No net effect,unclear,unclear,,none,False,,24478678,HM,TEVC
+580,mouse,CHRNB4,447,444,D,Y,GOF,GOF,agree,False,variant,True,augmented nicotine-mediated α3β4 nAChR currents,24478678,HM,TEVC; TEVC; Whole-cell patch clamp
+603,rat,CHRNA10,55,81,W,T,No net effect,LOF,DISAGREE,,variant,True,Maximal evoked currents and concentration-response curve parametersThe number of ::  | α9W55Tα10 | 42 ± 4 | 1022 ± 35 | <0.0001* | 5,28069778,HM,TEVC
+606,rat,CHRNA10,117,113,R,M,No net effect,LOF,DISAGREE,,variant,True,Maximal evoked currents and concentration-response curve parametersThe number of ::  | α9α10R117M | 107 ± 38 | 31 ± 5 | 0.0655 | 5,28069778,HM,TEVC
+608,rat,CHRNA10,190,216,Y,T,LOF,No net effect,DISAGREE,False,variant,True,"To determine the contribution of the principal components of the α9 or α10 subunits to ligand binding and α9α10 nAChR function, we generated Y190T mutant subunits (Torpedo marmorata α1 numbering).",28069778,HM,TEVC
+609,rat,CHRNA10,192,218,C,S,LOF,unclear,unclear,,variant,True,"To further analyze the participation of the principal components of both α9 and α10 to receptor function, we mutated to serine the double cysteines of loop C, C192S/C193S [i.e., double cysteine to serine (CC/SS)], a hallmark of nAChR α subunits (Karlin, 2002).",28069778,HM,TEVC
+736,rat,CHRNA9,55,82,W,T,LOF,LOF,agree,,variant,True,Maximal evoked currents and concentration-response curve parametersThe number of ::  | α9W55Tα10 | 42 ± 4 | 1022 ± 35 | <0.0001* | 5,28069778,HM,TEVC
+746,rat,CHRNA9,190,217,Y,T,LOF,unclear,unclear,False,variant,True,"Due to undetectable expression levels in cell lines when expressing wild-type α9 or α10 subunits, binding studies were performed with chimeric subunits containing the extracellular domain of rat α9 or α10 subunits fused to the C-terminal domain of the 5-HT3A subunit (referred to as α9χ and α10χ, respectively).",28069778,HM,TEVC
+747,rat,CHRNA9,192,219,C,S,LOF,unclear,unclear,True,variant,True,"Figure 3A shows representative responses to increasing concentrations of ACh evoked in Xenopus laevis oocytes expressing mutant receptors bearing the CC/SS substitution in either α9 or α10 subunits, or both. Surprisingly, the CC/SS mutation in α9 subunits resulted in a significant increase in agonist sensitivity, whereas the CC/SS mutation in α10 subunits had no effect.",28069778,HM,TEVC
+621,rat,CHRNA4,359,354,R,A,No net effect,LOF,DISAGREE,False,position_only,True,NF | 7.06 ± 0.10 | 88 | 1.2 ± 0.3 | 6,35600303,HM,TEVC
+622,rat,CHRNA4,361,357,F,A,No net effect,LOF,DISAGREE,False,position_only,True,NF | 7.37 ± 0.08 | 42 | 1.7 ± 0.5 | 3,35600303,HM,TEVC
+623,rat,CHRNA4,362,356,L,A,No net effect,LOF,DISAGREE,False,position_only,True,NF | 7.30 ± 0.06 | 50 | 1.9 ± 0.4 | 4,35600303,HM,TEVC
+626,rat,CHRNA4,371,371,L,A,No net effect,No net effect,agree,False,position_only,True,6 | 7.04 ± 0.04 | 92 | 1.2 ± 0.1 | 4,35600303,HM,TEVC
+627,rat,CHRNA4,372,390,G,A,No net effect,No net effect,agree,False,position_only,True,101 | 6.96 ± 0.05 | 109 | 2.1 ± 0.5 | 4,35600303,HM,TEVC
+628,rat,CHRNA4,373,407,T,A,No net effect,LOF,DISAGREE,False,position_only,True,NF | 7.28 ± 0.10 | 52 | 1.2 ± 0.3 | 3,35600303,HM,TEVC
+629,rat,CHRNA4,377,408,F,A,No net effect,No net effect,agree,False,position_only,True,NF | 7.43 ± 0.05 | 38 | 1.6 ± 0.3 | 4,35600303,HM,TEVC
+630,rat,CHRNA4,379,406,P,A,No net effect,No net effect,agree,False,position_only,True,NF | 7.28 ± 0.06 | 54 | 1.4 ± 0.2 | 6,35600303,HM,TEVC
+754,rat,CHRNB2,351,353,R,A,No net effect,LOF,DISAGREE,False,position_only,True,NF | 7.06 ± 0.10 | 88 | 1.2 ± 0.3 | 6,35600303,HM,TEVC
+755,rat,CHRNB2,353,378,F,A,No net effect,No net effect,agree,False,position_only,True,NF | 7.37 ± 0.08 | 42 | 1.7 ± 0.5 | 3,35600303,HM,TEVC
+756,rat,CHRNB2,354,376,L,A,No net effect,LOF,DISAGREE,False,position_only,True,NF | 7.30 ± 0.06 | 50 | 1.9 ± 0.4 | 4,35600303,HM,TEVC
+757,rat,CHRNB2,363,390,F,A,No net effect,LOF,DISAGREE,False,position_only,True,6 | 7.04 ± 0.04 | 92 | 1.2 ± 0.1 | 4,35600303,HM,TEVC
+758,rat,CHRNB2,364,398,G,A,No net effect,LOF,DISAGREE,False,position_only,True,101 | 6.96 ± 0.05 | 109 | 2.1 ± 0.5 | 4,35600303,HM,TEVC
+759,rat,CHRNB2,365,388,T,A,No net effect,LOF,DISAGREE,False,position_only,True,NF | 7.28 ± 0.10 | 52 | 1.2 ± 0.3 | 3,35600303,HM,TEVC
+760,rat,CHRNB2,371,367,Q,A,No net effect,LOF,DISAGREE,False,position_only,True,NF | 7.28 ± 0.06 | 54 | 1.4 ± 0.2 | 6,35600303,HM,TEVC
+761,rat,CHRNB2,376,392,N,A,No net effect,LOF,DISAGREE,,position_only,True,NF | 7.11 ± 0.04 | 77 | 1.5 ± 0.2 | 8,35600303,HM,TEVC
+624,rat,CHRNA4,364,362,S,A,LOF,LOF,agree,False,variant,True,"Mutations α4S364A, α4S364D, α4S490A, and the WT α4β2 nAChR (2.55 ± 0.08, 2.71 ± 0.05, 1.51 ± 0.08, and 2.33 ± 0.03 μM, re",25957813,HM,TEVC
+625,rat,CHRNA4,364,362,S,D,LOF,LOF,agree,False,variant,True,"Mutations α4S364A, α4S364D, α4S490A, and the WT α4β2 nAChR (2.55 ± 0.08, 2.71 ± 0.05, 1.51 ± 0.08, and 2.33 ± 0.03 μM, re",25957813,HM,TEVC
+631,rat,CHRNA4,417,441,S,A,LOF,No net effect,DISAGREE,,none,False,,25957813,HM,TEVC
+632,rat,CHRNA4,417,414,T,A,LOF,LOF,agree,False,variant,True,"mutations α4T417A, α4S438D, and α4S469A showed no change in the macroscopic peak current (Table 1). At the same time, mutations α4S469D, α4S504A, and α4S504D resulted in non-functional receptors.",25957813,HM,TEVC
+633,rat,CHRNA4,417,414,T,D,LOF,LOF,agree,False,variant,True,"mutations α4T417A, α4S438D, and α4S469A showed no change in the macroscopic peak current (Table 1). At the same time, mutations α4S469D, α4S504A, and α4S504D resulted in non-functional receptors.",25957813,HM,TEVC
+634,rat,CHRNA4,438,435,S,A,LOF,LOF,agree,,variant,False,mutations α4S438A showed no change in the macroscopic peak current (Table 1). The nicotine EC50 value for α4S438A exhibited a significant increase whereas mutations α4S438D and α4S469A exhibited significant decreases in the macroscopic peak currents (Fig. 3).,25957813,HM,TEVC
+635,rat,CHRNA4,438,435,S,D,GOF,GOF,agree,,variant,True,"mutations α4S438D and α4S469A exhibited significant increases in the macroscopic peak currents (2156 ± 475 and 1552 ± 313 nA, respectively) when compared with the WT receptor (387 ± 66 nA) (Table 1). The nicotine EC50 value for α4S438D exhibited a significant decrease whereas mutations α4S438A and α4S469A resulted in non-functional receptors when nicotine was used as an agonist.",25957813,HM,TEVC
+636,rat,CHRNA4,469,465,S,A,GOF,LOF,DISAGREE,,variant,True,"mutations α4T417A, α4S438D, and α4S469A showed no change in the macroscopic peak current (Table 1). At the same time, mutations α4S469D, α4S504A, and α4S504D resulted in non-functional receptors. The ACh EC50 values for all of the functional mutations of the CKII putative sites α4T417A, α4T417D, α4S438A, α4S438D, and α4S469A resulted in significant increases when compared with the WT nAChR (Table 1).",25957813,HM,TEVC
+637,rat,CHRNA4,469,465,S,D,LOF,LOF,agree,,variant,True,"mutations α4T417A, α4S438D, and α4S469A showed no change in the macroscopic peak current (Table 1). At the same time, mutations α4S469D, α4S504A, and α4S504D resulted in non-functional receptors. The ACh EC50 values for all of the functional mutations of the CKII putative sites α4T417A, α4T417D, α4S438A, α4S438D, and α4S469A resulted in significant increases when compared with the WT nAChR (Table 1).",25957813,HM,TEVC
+638,rat,CHRNA4,471,467,S,D,LOF,LOF,agree,,variant,True,"Mutations α4S364A, α4S364D, α4S471D, and α4S490A resulted in receptors with a significant decrease in macroscopic peak current as compared with the wild-type (WT) receptor (Fig. 1). Mutations α4S471A and α4S490D resulted in non-functional receptors.",25957813,HM,TEVC
+639,rat,CHRNA4,490,486,S,A,LOF,LOF,agree,False,variant,True,"Mutations α4S364A, α4S364D, α4S471D, and α4S490A resulted in receptors with a significant decrease in macroscopic peak current as compared with the wild-type (WT) receptor (Fig. 1).",25957813,HM,TEVC
+640,rat,CHRNA4,504,500,S,A,LOF,LOF,agree,False,variant,True,"Mutations α4S469D, α4S504A, and α4S504D resulted in non-functional receptors.",25957813,HM,TEVC
+641,rat,CHRNA4,504,500,S,D,LOF,LOF,agree,False,variant,True,"Mutations α4S469D, α4S504A, and α4S504D also resulted in non-functional receptors.",25957813,HM,TEVC
+642,rat,CHRNA4,516,512,S,A,LOF,LOF,agree,False,variant,True,"The five mutations that exhibited functional channels (α4S516A, α4S516D, α4T536A, α4T536D, and α4S589A) exhibited a significant increase in the ACh EC50 value as compared with the WT receptor (Table 1).",25957813,HM,TEVC
+643,rat,CHRNA4,516,512,S,D,LOF,LOF,agree,False,variant,True,"Mutations α4S516A, α4T536D, and α4S589D exhibited no nicotine-induced currents, an unsurprising outcome given that their response to ACh was significantly decreased.",25957813,HM,TEVC
+644,rat,CHRNA4,536,532,T,D,LOF,LOF,agree,False,variant,True,mutation α4T536D showed a significant decrease in macroscopic peak current (216 ± 85 nA) when compared with the WT receptor,25957813,HM,TEVC
+645,rat,CHRNA4,576,573,Y,A,GOF,LOF,DISAGREE,False,variant,True,"The ACh EC50 values for α4Y576A (55 ± 8 μM) and for α4Y576D (35 ± 7 μM) increased significantly when compared with the WT receptor, which has an EC50 value of 2.33 ± 0.03 μM",25957813,HM,TEVC
+646,rat,CHRNA4,576,573,Y,D,LOF,LOF,agree,False,variant,True,"Mutation α4Y576A exhibited a significant increase in the macroscopic peak current whereas mutation α4Y576D exhibited no significant nicotine-induced current, resulting in a nonfunctional channel",25957813,HM,TEVC
+649,rat,CHRNA4,589,586,S,A,GOF,No net effect,DISAGREE,False,variant,True,Mutation α4S589A displayed a functional receptor with no change in macroscopic peak current (1644 ± 192 nA) when compared with the WT receptor,25957813,HM,TEVC
+650,rat,CHRNA4,589,586,S,D,LOF,LOF,agree,False,variant,True,"mutating the same residue to aspartic acid, α4S589D, resulted in a non-functional receptor (i.e., no significant current was detected)",25957813,HM,TEVC
+733,rat,CHRNA9,6,6,S,N,No net effect,unclear,unclear,,none,False,,22774872,HM,TEVC
+734,rat,CHRNA9,14,18,S,N,No net effect,unclear,unclear,,none,False,,22774872,HM,TEVC
+735,rat,CHRNA9,24,22,A,K,No net effect,unclear,unclear,,none,False,,22774872,HM,TEVC
+737,rat,CHRNA9,56,59,T,I,GOF,LOF,DISAGREE,False,variant,True,The IC50 of α-CTx RgIA for rα9T56Irα10 was increased to 2.5 µM (Table 2).,22774872,HM,TEVC
+740,rat,CHRNA9,71,96,R,G,No net effect,unclear,unclear,,none,False,,22774872,HM,TEVC
+741,rat,CHRNA9,117,153,S,A,No net effect,unclear,unclear,,none,False,,22774872,HM,TEVC
+743,rat,CHRNA9,136,153,S,N,No net effect,unclear,unclear,,none,False,,22774872,HM,TEVC
+768,mouse,CHRNA1,45,65,E,I,GOF,unclear,unclear,,variant,False,,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+769,mouse,CHRNA1,45,65,E,Y,GOF,unclear,unclear,,variant,False,,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+770,mouse,CHRNA1,45,65,E,R,GOF,LOF,DISAGREE,,variant,True,charge-changing mutations alone (E45R or R209Q) reduced the diliganded gating equilibrium constant (Keq),18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+771,mouse,CHRNA1,45,65,E,L,No net effect,unclear,unclear,True,variant,False,,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+772,mouse,CHRNA1,45,65,E,C,No net effect,unclear,unclear,,variant,False,,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+773,mouse,CHRNA1,45,65,E,A,LOF,No net effect,DISAGREE,,variant,True,"Lee and Sine (2005) combined the kinetic results for wt, R209Q, and E45K and E45R (but not E45A) to estimate Φ = 0.43 for this group, which places the R209–E54 perturbation near the middle of the gating reaction, after the movement of many M2 residues, including some near the gate (Φ = 0.65; Mitra et al., 2005; Purohit et al., 2007).",18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+774,mouse,CHRNA1,45,65,E,G,LOF,LOF,agree,,variant,True,Kinetic Analysis of E45 Mutants :: E45G | ACh | 12760 (923) | 5158 (534) | 6448 (1156) | 2.1 0.65) | 0.074 | 3,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+775,mouse,CHRNA1,45,65,E,P,LOF,LOF,agree,,variant,True,Kinetic Analysis of E45 Mutants :: E45P | ACh | 11040 (202) | 6212 (393) | 7765 (982) | 1.43 (0.13) | 0.05 | 4,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+776,mouse,CHRNA1,45,65,E,K,LOF,No net effect,DISAGREE,,variant,True,"single residue is called Φ and, according to this model, implies the relative timing of that residue's gating motion (1 to 0, early to late). Lee and Sine (2005) combined the kinetic results for wt, R209Q, and E45K and E45R (but not E45A) to estimate Φ = 0.43 for this group, which places the R209–E54 perturbation near the middle of the gating reaction, after the movement of many M2 residues, including some near the gate (Φ = 0.65; Mitra et al., 2005; Purohit et al., 2007).",18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+777,mouse,CHRNA1,45,65,E,H,LOF,GOF,DISAGREE,,variant,True,"The REFER for E45 (Φ = 0.77; Fig. 2) spanned an ∼35,805-fold range in Keq value (E45H to E45R), which indicates that the movements of this residue (in two α subunits) is important insofar as this side chain substitution results in a significant (−6.18 kcal /mol) energetic contribution to the gating equilibrium constant. However, we can discern no simple pattern relating the value of Keq to the chemical nature of the side chain at this position.",18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+798,mouse,CHRNA1,207,227,M,A,No net effect,No net effect,agree,False,variant,True,none of the 11 tested mutations changed Keq by about greater than threefold,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+799,mouse,CHRNA1,207,227,M,G,No net effect,No net effect,agree,False,variant,False,none of the 11 tested mutations changed Keq by about greater than threefold,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+800,mouse,CHRNA1,207,227,M,I,No net effect,No net effect,agree,False,variant,False,none of the 11 tested mutations changed Keq by about greater than threefold,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+801,mouse,CHRNA1,211,231,P,G,LOF,LOF,agree,False,variant,True,P211G | ACh | 31402 | 2883 | 3604 | 8.7 | 0.3 | 1,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+802,mouse,CHRNA1,211,231,P,A,LOF,No net effect,DISAGREE,False,variant,True,none of the 11 tested mutations changed Keq by about greater than threefold,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+803,mouse,CHRNA1,209,229,R,Q,LOF,GOF,DISAGREE,False,variant,True,"reduced the diliganded gating equilibrium constant (Keq), but that these mutations in combination yielded AChR having almost wt-like Keq values.",18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+804,mouse,CHRNA1,209,229,R,K,GOF,LOF,DISAGREE,False,variant,True,mutating R209 is to reduce or abolish the expression of functional AChRs.,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+805,mouse,CHRNA1,209,229,R,H,No net effect,LOF,DISAGREE,False,variant,True,mutating R209 is to reduce or abolish the expression of functional AChRs.,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+806,mouse,CHRND,265,286,L,T,GOF,No net effect,DISAGREE,True,variant,True,"The overall pattern was similar to that obtained with ACh on the wt background, with the exception that there was a smaller effect on ko for the R209H construct.",18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+857,mouse,CHRNA1,210,230,L,G,GOF,No net effect,DISAGREE,False,variant,False,"The average coupling energy between 209/45 side chains (six different pairs) was only −0.33 kcal/mol (for both α subunits, combined).",18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+858,mouse,CHRNA1,210,230,L,W,GOF,unclear,unclear,True,variant,False,,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+859,mouse,CHRNA1,210,230,L,A,GOF,LOF,DISAGREE,False,variant,True,L210A | Cho | 96 (8) | 124 (8.5) | 331 (39) | 0.29 (0.009) | 6.3,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+860,mouse,CHRNA1,210,230,L,F,GOF,LOF,DISAGREE,False,variant,True,L210F | Cho | 225 (30) | 316 (55) | 845 (294) | 0.28 (0.06) | 6.1,18040058,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+778,mouse,CHRNA1,127,147,Y,F,GOF,GOF,agree,False,variant,True,openings occur in clusters (open is down) separated by long nonconducting sojourns in “desensitized” states. Each cluster reflects C↔O gating of a single AChR.,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+779,mouse,CHRNA1,127,147,Y,W,GOF,GOF,agree,False,variant,True,1.6 (0.4),18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+780,mouse,CHRNA1,127,147,Y,H,GOF,GOF,agree,False,variant,True,0.33 (0.01),18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+781,mouse,CHRNA1,127,147,Y,P,LOF,LOF,agree,False,variant,False,"0.43, 0.51",18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+782,mouse,CHRNA1,127,147,Y,L,LOF,LOF,agree,False,variant,True,0.29 (0.05),18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+783,mouse,CHRNA1,127,147,Y,G,LOF,unclear,unclear,,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+784,mouse,CHRNA1,127,147,Y,E,LOF,unclear,unclear,,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+785,mouse,CHRNA1,127,147,Y,A,LOF,unclear,unclear,,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+786,mouse,CHRNA1,127,147,Y,Q,LOF,unclear,unclear,,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+787,mouse,CHRNA1,127,147,Y,N,LOF,unclear,unclear,,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+788,mouse,CHRNA1,127,147,Y,C,LOF,LOF,agree,False,variant,True,"Kd = 144 μM, which is in the range of previous measurements for wild-type AChRs exposed to 140 mM NaCl (100–150 μM).",18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+789,mouse,CHRNA1,127,147,Y,S,LOF,No net effect,DISAGREE,False,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+790,mouse,CHRNA1,127,147,Y,M,LOF,LOF,agree,False,variant,True,555 (101) | 4952 (340) | 6190 (425) | 0.089 (0.02) | 0.003,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+791,mouse,CHRNA1,127,147,Y,T,LOF,LOF,agree,False,variant,True,"the mutation αY127T substantially decreases Keq, as do the mutations ɛN39A and δN41A in nearby residues in these non–α subunits.",18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+792,mouse,CHRNA1,127,147,Y,R,LOF,LOF,agree,False,variant,True,336 (25) | 5273 (363) | 6591 (454) | 0.051 (0.003) | 0.0018,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+793,mouse,CHRNA1,127,147,Y,I,LOF,LOF,agree,,variant,True,0.028 (0.006) | 0.001 | 2,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+794,mouse,CHRNA1,127,147,Y,K,LOF,LOF,agree,,variant,True,0.022 (0.005) | 0.0008 | 3,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+795,mouse,CHRNA1,127,147,Y,V,LOF,LOF,agree,,variant,True,0.010 (0.001) | 0.0004 | 3,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+796,mouse,CHRNA1,127,147,Y,D,LOF,LOF,agree,,variant,True,0.0057 (0.002) | 0.0002 | 3,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+797,mouse,CHRNA1,49,69,I,Y,LOF,No net effect,DISAGREE,,variant,True,8.8 (0.45) | 0.3 | 3,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+841,mouse,CHRNA1,97,117,D,H,GOF,unclear,unclear,False,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+842,mouse,CHRNA1,97,117,D,Y,GOF,unclear,unclear,False,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+843,mouse,CHRNA1,97,117,D,M,GOF,unclear,unclear,False,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+844,mouse,CHRND,43,64,I,N,LOF,unclear,unclear,False,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+845,mouse,CHRND,43,64,I,H,LOF,LOF,agree,False,variant,True,δI43H | ACh | 3820 (227) | 1546 (159) | 1932 (198) | 2.04 (0.31) | 0.07 | – | – | 3,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+846,mouse,CHRND,43,64,I,T,LOF,unclear,unclear,True,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+847,mouse,CHRND,43,64,I,A,LOF,unclear,unclear,True,variant,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+861,mouse,CHRNB1,127,150,S,A,GOF,LOF,DISAGREE,,variant,True,βS127A | Cho | 53 | 1296 | 3460.3 | 0.015 | 3.1 | 1,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+862,mouse,CHRNB1,127,150,S,V,No net effect,GOF,DISAGREE,,variant,True,βS127V | Cho | 108 | 1305 | 3484.3 | 0.030 | 1.5 | 1,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+863,mouse,CHRNB1,127,150,S,Y,No net effect,LOF,DISAGREE,,variant,True,βS127Y | Cho | 70 | 850 | 2269.5 | 0.030 | 1.5 | 1,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+864,mouse,CHRNA1,165,165,K,C,LOF,None,unclear,,none,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+865,mouse,CHRNA1,165,165,K,A,LOF,None,unclear,,none,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+866,mouse,CHRNA1,165,165,K,R,LOF,None,unclear,,none,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+867,mouse,CHRNA1,165,165,K,D,LOF,None,unclear,,none,False,,18040059,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+807,mouse,CHRNA1,270,290,A,T,LOF,unclear,unclear,,variant,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+808,mouse,CHRNA1,270,290,A,W,GOF,LOF,DISAGREE,,variant,True,A270W | 591 (38) | 319 (79) | 852 (212) | 0.69 (0.18) | Cho | 15.0 | 4,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+809,mouse,CHRNA1,270,290,A,F,GOF,GOF,agree,,variant,True,A270F | 1717 (70) | 346 (36) | 924 (96) | 1.86 (0.15) | Cho | 40.4 | 3,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+810,mouse,CHRNA1,271,291,V,W,No net effect,LOF,DISAGREE,,variant,True,V271W | 58 (5.2) | 532 (36) | 1420 (97) | 0.04 (0.002) | Cho | 0.87 | 3,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+811,mouse,CHRNA1,271,291,V,I,No net effect,GOF,DISAGREE,,variant,True,V271I | 160 (13) | 988 (72) | 2638 (193) | 0.06 (0.007) | Cho | 1.3 | 3,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+812,mouse,CHRNA1,271,291,V,T,No net effect,unclear,unclear,,variant,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+813,mouse,CHRNA1,272,292,P,G,LOF,LOF,agree,,variant,False,P272G | 0.02 | 4,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+814,mouse,CHRNA1,272,292,P,S,LOF,GOF,DISAGREE,,variant,False,P272S | 7.28 (2.2) | 4,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+815,mouse,CHRNA1,272,292,P,A,GOF,LOF,DISAGREE,,variant,False,P272A | 10.9 (1.3) | 4,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+816,mouse,CHRNA1,293,293,L,V,LOF,unclear,unclear,,none,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+817,mouse,CHRNA1,274,294,I,V,LOF,unclear,unclear,True,variant,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+818,mouse,CHRNA1,274,294,I,L,LOF,GOF,DISAGREE,False,variant,True,6.11(0.68),18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+819,mouse,CHRNA1,274,294,I,F,LOF,LOF,agree,False,variant,True,1.07 (0.18),18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+820,mouse,CHRNA1,274,294,I,T,LOF,LOF,agree,False,variant,True,0.014 (0.002),18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+821,mouse,CHRNA1,275,295,G,L,LOF,GOF,DISAGREE,False,variant,True,9.21 (0.60),18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+822,mouse,CHRNA1,275,295,G,S,LOF,unclear,unclear,,variant,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+823,mouse,CHRNA1,275,295,G,P,LOF,LOF,agree,,variant,True,G275P | 3380 (183) | 8510 (439) | 10638 (549) | 0.32 (0.03) | ACh | 0.01 | 3,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+824,mouse,CHRNA1,276,296,K,A,LOF,No net effect,DISAGREE,,variant,True,K276A | 31689 (4998) | 2778 (219) | 3473 (273) | 9.12 (0.83) | ACh | 0.33 | 3,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+825,mouse,CHRNA1,276,296,K,W,LOF,LOF,agree,,variant,True,K276W | 16628 (2353) | 1942 (35) | 2428 (43) | 6.84 (0.88) | ACh | 0.24 | 3,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+826,mouse,CHRNA1,276,296,K,I,LOF,LOF,agree,,variant,True,K276I | 42316 (4227) | 5985 (418) | 7481 (522) | 5.65 (0.69) | ACh | 0.20 | 3,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+827,mouse,CHRNA1,132,152,V,A,LOF,LOF,agree,,variant,True,11949 (1755) | 2658 (192) | 3322 (240) | 3.59 (0.79) | ACh | 0.13 | 2,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+828,mouse,CHRNA1,132,152,V,I,LOF,LOF,agree,True,variant,True,"Combined, these two mutations caused a 161-fold decrease in Keq, whereas independent action predicts that would be only a 69-fold decrease in Keq.",18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+829,mouse,CHRNA1,132,152,V,H,LOF,LOF,agree,,variant,True,1436 (232) | 1860 (201) | 2325 (252) | 0.62 (0.05) | ACh | 0.20 | 3,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+830,mouse,CHRNA1,132,152,V,F,LOF,LOF,agree,,variant,True,135 (38.5) | 10250 (795) | 12812 (994) | 0.01 (0.004) | ACh | 0.0004 | 2,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+831,mouse,CHRNA1,153,153,T,A,LOF,None,unclear,,none,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+832,mouse,CHRNA1,153,153,T,F,LOF,unclear,unclear,,none,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+833,mouse,CHRNA1,153,153,T,V,LOF,unclear,unclear,,none,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+834,mouse,CHRNA1,153,153,T,H,LOF,unclear,unclear,,none,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+835,mouse,CHRNA1,153,153,T,I,LOF,unclear,unclear,,none,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+836,mouse,CHRNA1,134,154,H,R,LOF,LOF,agree,,variant,True,H134R | 14730 (385) | 2496 (172) | 3120 (215) | 4.79 (0.4) | ACh | 0.17 | 4,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+837,mouse,CHRNA1,134,154,H,Q,LOF,unclear,unclear,,variant,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+838,mouse,CHRNA1,135,155,F,T,LOF,unclear,unclear,,variant,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+839,mouse,CHRNA1,135,155,F,Y,No net effect,unclear,unclear,,variant,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+840,mouse,CHRNA1,135,155,F,L,LOF,unclear,unclear,,variant,False,,18040057,CC-verified-2026-12,Single-channel recording (kinetic analysis)
+848,human,CHRNA1,96,116,A,V,GOF,unclear,unclear,,variant,False,,30635369,CC-verified-2026-12,Single-channel recording (kinetic analysis) [human adult AChR]
+849,human,CHRNA1,97,117,D,A,GOF,unclear,unclear,,variant,False,,30635369,CC-verified-2026-12,Single-channel recording (kinetic analysis) [human adult AChR]
+850,human,CHRNB1,456,479,T,I,GOF,unclear,unclear,,variant,False,,30635369,CC-verified-2026-12,Single-channel recording (kinetic analysis) [human adult AChR]
+851,human,CHRNB1,456,479,T,F,GOF,unclear,unclear,,variant,False,,30635369,CC-verified-2026-12,Single-channel recording (kinetic analysis) [human adult AChR]
+852,human,CHRND,43,64,I,Q,GOF,unclear,unclear,,variant,False,,30635369,CC-verified-2026-12,Single-channel recording (kinetic analysis) [human adult AChR]
+853,human,CHRND,43,64,I,H,LOF,unclear,unclear,,variant,False,,30635369,CC-verified-2026-12,Single-channel recording (kinetic analysis) [human adult AChR]
+854,human,CHRND,265,286,L,T,GOF,No net effect,DISAGREE,,variant,True,"did not influence binding (Jadey et al., 2011).",30635369,CC-verified-2026-12,Single-channel recording (kinetic analysis) [human adult AChR]
+855,human,CHRND,265,286,L,S,GOF,No net effect,DISAGREE,,variant,True,Effect of mutations on ΔG2Cho in human AChRs :: δL265S | 172 | 9.2 | 18.7 | 550 | −3.7,30635369,CC-verified-2026-12,Single-channel recording (kinetic analysis) [human adult AChR]
+856,human,CHRNE,261,281,L,S,GOF,No net effect,DISAGREE,,variant,True,"Effect of mutations on ΔG2Cho in human AChRs :: εL261S | 1,956 | 134 | 14.6 | 429 | −3.6",30635369,CC-verified-2026-12,Single-channel recording (kinetic analysis) [human adult AChR]
+868,mouse,CHRNA1,199,219,L,T,No net effect,unclear,unclear,True,variant,False,,33652901,CC-verified-2026-12,Fluorescent Ca2+ imaging
+869,mouse,CHRNA1,217,237,N,K,GOF,GOF,agree,False,variant,False,revealing a 20-fold shift in the EC50 to lower agonist concentrations for αN217K.,9222901,CC-verified-2026-12,Single-channel recording
+870,mouse,CHRNA1,217,237,N,Q,No net effect,No net effect,agree,False,variant,False,,9222901,CC-verified-2026-12,Single-channel recording
+871,mouse,CHRNA1,217,237,N,E,No net effect,No net effect,agree,False,variant,False,,9222901,CC-verified-2026-12,Single-channel recording
+877,mouse,CHRNA1,149,169,W,F,LOF,No net effect,DISAGREE,,position_only,True,"Each symbol is the average value for a α2βδε receptor (n patches) (wt [11], αY93F [15], αW149W [4], αG153S [5], εD175N [3], αY198F [10], εE181Q [5], εE184A [4], and I [4]; see Table II)",9689026,CC-verified-2026-12,Single-channel recording (HEK293)
+878,mouse,CHRNA1,93,113,Y,F,LOF,No net effect,DISAGREE,,variant,True,The intrinsic rate constant of AChR desensitization is not sensitive to the membrane potential.,9689026,CC-verified-2026-12,Single-channel recording (HEK293)
+879,mouse,CHRNE,175,195,D,N,LOF,No net effect,DISAGREE,,variant,True,a function of the status of the activation gate rather than the occupancy of the binding sites.,9689026,CC-verified-2026-12,Single-channel recording (HEK293)
+880,mouse,CHRNE,184,204,E,I,LOF,No net effect,DISAGREE,,position_only,False,a function of the status of the activation gate rather than the occupancy of the binding sites.,9689026,CC-verified-2026-12,Single-channel recording (HEK293)
+881,mouse,CHRND,268,289,S,T,GOF,GOF,agree,False,variant,True,7.5 ± 0.8 (7) | 11.6 ± 1.5 (2) | 91 ± 19 (4) | ND | 182 (5),17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+882,mouse,CHRND,268,289,S,C,GOF,GOF,agree,False,variant,True,8.0 ± 0.1 (7) | 10.33 ± 0.09 (2) | 72 ± 6 (6) | 478 ± 25 (4) | 444 (4),17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+883,mouse,CHRND,268,289,S,E,GOF,GOF,agree,False,variant,True,12.4 ± 0.5 (2) | 13.2 ± 0.2 (2) | 45 ± 10 (4) | ND | 500 (4),17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+884,mouse,CHRND,268,289,S,D,GOF,GOF,agree,False,variant,True,"15.4 ± 0.1 (2) | 26 ± 2 (9) | 92 ± 25 (4) | ND | 1,000 (3)",17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+885,mouse,CHRND,268,289,S,H,GOF,GOF,agree,False,variant,True,16 ± 2 (2) | 23 ± 3 (2) | 30 ± 6 (4) | ND | 364 (3),17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+886,mouse,CHRND,268,289,S,V,GOF,GOF,agree,False,variant,True,18.7 ± 0.3 (12) | 20.1 ± 0.6 (2) | 104 ± 19 (2) | 316 ± 16 (4) | 400 (2),17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+887,mouse,CHRND,268,289,S,N,GOF,GOF,agree,False,variant,True,24 ± 2 (18) | 44 ± 4 (11) | 70 ± 13 (5) | 497 ± 25 (6) | 500 (7),17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+888,mouse,CHRND,268,289,S,Q,GOF,GOF,agree,False,variant,True,28 ± 1 (2) | 36 ± 2 (11) | 42.1 ± 0.1 (2) | ND | 333 (2),17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+889,mouse,CHRND,268,289,S,A,No net effect,LOF,DISAGREE,False,variant,True,"0.72 ± 0.02 (7) | 0.95 ± 0.08 (2) | 34 ± 8 (4) | ND | 1,333 (3)",17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+890,mouse,CHRND,268,289,S,G,No net effect,GOF,DISAGREE,False,variant,True,1.4 ± 0.1 (10) | 1.85 ± 0.09 (2) | 11 ± 4 (4) | ND | 286 (4),17074980,CC-verified-2026-12,Single-channel/patch recording (HEK293)
+891,mouse,CHRNA1,422,442,T,V,LOF,LOF,agree,False,variant,True,T422V | 2 | 140 ± 10 | 27400 ± 1200 | 70 ± 5 | 54700 ± 2400 |  |  | 28100 ± 1700 | 8600 ± 750 | 3.2 | 758 ± 130 | 3400 ± 300 | 30 ± 4 | 79000,10779322,CC-verified-2026-12,Single-channel recording (HEK293)
+892,mouse,CHRNA1,422,442,T,A,LOF,LOF,agree,False,variant,True,T422A | 2 | 250 ± 10 | 27600 ± 1300 | 120 ± 5 | 55300 ± 2500 |  |  | 12800 ± 400 | 10400 ± 180 | 1.2 | 1430 ± 140 | 4900 ± 260 | 57 ± 5 | 79000,10779322,CC-verified-2026-12,Single-channel recording (HEK293)
+893,mouse,CHRNA1,422,442,T,W,LOF,LOF,agree,False,variant,True,T422W | 2 | 250 ± 20 | 30300 ± 2600 | 120 ± 10 | 60700 ± 5200 |  |  | 13600 ± 700 | 11150 ± 240 | 1.2 | 394 ± 70 | 1680 ± 250 | 166 ± 10 | 79000,10779322,CC-verified-2026-12,Single-channel recording (HEK293)
+894,mouse,CHRNA1,422,442,T,Y,LOF,LOF,agree,False,variant,True,T422Y | 2 | 230 ± 30 | 25000 ± 3300 | 120 ± 14 | 50185 ± 6628 |  |  | 10550 ± 950 | 14700 ± 650 | 0.7 | 1470 ± 370 | 5306 ± 780 | 160 ± 33 | 79000,10779322,CC-verified-2026-12,Single-channel recording (HEK293)
+895,mouse,CHRNA1,422,442,T,C,LOF,LOF,agree,False,variant,True,T422C | 2 | 260 ± 20 | 16000 ± 800 | 130 ± 7 | 33000 ± 1700 |  |  | 6300 ± 130 | 5300 ± 100 | 1.2 | 2100 ± 160 | 3300 ± 140 | 18 ± 1 | 79000,10779322,CC-verified-2026-12,Single-channel recording (HEK293)
+896,mouse,CHRNA1,422,442,T,S,No net effect,No net effect,agree,False,variant,True,130 ± 5 | 73500 ± 4200 | 690 ± 50 | 9100 ± 580 | 49000 | 3900 ± 100,10779322,CC-verified-2026-12,Single-channel recording (HEK293)
+897,mouse,CHRNA1,422,442,T,N,No net effect,No net effect,agree,False,variant,True,110 ± 3 | 32000 ± 700 | 3700 ± 190 | 4600 ± 130 | 49000 | 2900 ± 70,10779322,CC-verified-2026-12,Single-channel recording (HEK293)
+898,mouse,CHRNA1,254,274,T,S,No net effect,unclear,unclear,,variant,False,,10779320,CC-verified-2026-12,Single-channel recording (HEK293)
+899,mouse,CHRNB1,265,288,T,S,GOF,unclear,unclear,,variant,False,,10779320,CC-verified-2026-12,Single-channel recording (HEK293)
+900,mouse,CHRNE,264,284,T,S,GOF,unclear,unclear,,variant,False,,10779320,CC-verified-2026-12,Single-channel recording (HEK293)
+901,human,CHRNB1,308,308,I,S,LOF,unclear,unclear,True,variant,False,,42228531,CC-verified-2026-12,Single-channel recording
+902,human,CHRNA1,233,233,Y,H,GOF,GOF,agree,,variant,True,Mutant hits identified from testing 2816 α1 subunit mutants in the functional sc :: Mutant-3 |  |  | Y233H (T697C) |  |  |  | silent (T1083A),27649498,CC-verified-2026-12,"Ion flux (membrane-potential dye), HEK293, human muscle alpha1beta1deltaepsilon"
+903,human,CHRNA1,275,275,V,M,GOF,GOF,agree,,variant,True,Mutant hits identified from testing 2816 α1 subunit mutants in the functional sc :: Mutant-5 |  | silent (T333C) |  |  | V275M (G823A) |  |,27649498,CC-verified-2026-12,"Ion flux (membrane-potential dye), HEK293, human muscle alpha1beta1deltaepsilon"
+904,human,CHRNA1,429,449,R,A,LOF,GOF,DISAGREE,False,variant,True,"three of 36 mutants do so in the α subunit, with these three mutants leading to larger 4.1-fold, 3.8-fold, and 5.3-fold changes in function (αT422A, αF426A, and αR429A, respectively).",35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+905,human,CHRNA1,426,446,F,A,GOF,GOF,agree,False,variant,True,"being a 3.4-fold gain of function with βV444A. In contrast, three of 36 mutants do so in the α subunit, with these three mutants leading to larger 4.1-fold, 3.8-fold, and 5.3-fold changes in function (αT422A, αF426A, and αR429A, respectively).",35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+906,human,CHRNB1,444,467,V,A,GOF,GOF,agree,False,variant,False,"being a 3.4-fold gain of function with βV444A. In contrast, three of 36 mutants do so in the α subunit, with these three mutants leading to larger 4.1-fold, 3.8-fold, and 5.3-fold changes in function (αT422A, αF426A, and αR429A, respectively).",35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+907,human,CHRNE,430,450,M,A,LOF,LOF,agree,,variant,True,"Of the 155 generated alanine mutants (36 in α, 40 in β, 37 in δ, and 42 in ε), all but one (εM430A) functionally expressed, with each of the functional mutants leading to robust inward currents whose peak amplitudes increase in an ACh concentration–dependent manner (Fig. 2).",35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+908,human,CHRNB1,245,268,Y,A,No net effect,No net effect,agree,,variant,True,Effects of mutating aromatic residues at the M4–M1/M3 interface on nAChR functio :: βY245A | M1 | 7.44 | 5.13 ± 0.10 | 1.56 ± 0.16 | 7,35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+909,human,CHRNB1,452,475,F,A,No net effect,GOF,DISAGREE,,variant,True,10.5 | 4.98 ± 0.07 | 1.69 ± 0.11 | 8,35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+910,human,CHRNB1,464,487,F,A,No net effect,GOF,DISAGREE,False,variant,False,10.55 | 5.08 ± 0.11 | 1.38 ± 0.19 | 10,35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+911,human,CHRND,468,489,F,A,No net effect,GOF,DISAGREE,,variant,True,5.83 | 5.25 ± 0.10 | 1.60 ± 0.27 | 7,35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+912,human,CHRNE,242,262,Y,A,No net effect,LOF,DISAGREE,,variant,True,8.12 | 5.09 ± 0.04 | 1.67 ± 0.11 | 10,35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+913,human,CHRNE,243,263,F,A,No net effect,LOF,DISAGREE,,variant,True,8.02 | 5.10 ± 0.10 | 1.78 ± 0.19 | 9,35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+914,human,CHRNE,290,310,F,A,No net effect,unclear,unclear,,variant,False,,35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+915,human,CHRNE,439,459,F,A,No net effect,LOF,DISAGREE,,variant,True,1.81 ± 0.08,35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"
+916,human,CHRNE,446,466,F,A,No net effect,LOF,DISAGREE,,variant,True,1.51 ± 0.18,35679899,CC-verified-2026-12,"TEVC (oocytes), human adult muscle nAChR"

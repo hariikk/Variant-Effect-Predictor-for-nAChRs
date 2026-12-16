@@ -1,0 +1,4 @@
+ENaC (alexander-hagg/VEP @ 9e7ecaa) RF/combined, curated n=296 (71 human / 225 mouse), 10 Optuna trials, 5 outer folds; seeds 42-46 and 52-56 pooled (50 folds per cell)
+plain         human_only macro 0.395 micro 0.463 | mixed macro 0.381 micro 0.486 | mixed-human macro -0.014 (Wilcoxon p=0.459, n=50)
+position_ssp  human_only macro 0.369 micro 0.468 | mixed macro 0.346 micro 0.457 | mixed-human macro -0.023 (Wilcoxon p=0.302, n=50)
+pmid          human_only macro 0.363 micro 0.468 | mixed macro 0.310 micro 0.403 | mixed-human macro -0.053 (Wilcoxon p=0.003, n=50)

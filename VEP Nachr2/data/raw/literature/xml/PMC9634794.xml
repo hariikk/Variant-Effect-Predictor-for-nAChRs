@@ -1,0 +1,925 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Chem Neurosci</journal-id><journal-id journal-id-type="iso-abbrev">ACS Chem Neurosci</journal-id><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-id journal-id-type="nlm-id">101525337</journal-id><journal-id journal-id-type="publisher-id">cn</journal-id><journal-title-group><journal-title>ACS Chemical Neuroscience</journal-title></journal-title-group><issn pub-type="epub">1948-7193</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>ACS AuthorChoice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9634794</article-id><article-id pub-id-type="pmcid-ver">PMC9634794.1</article-id><article-id pub-id-type="pmcaid">9634794</article-id><article-id pub-id-type="pmcaiid">9634794</article-id><article-id pub-id-type="pmid">36219829</article-id><article-id pub-id-type="doi">10.1021/acschemneuro.2c00401</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>α<sub>1</sub> Proline 277 Residues Regulate
+GABA<sub>A</sub>R Gating through M2-M3 Loop Interaction in the Interface
+Region</article-title></title-group><contrib-group><contrib contrib-type="author" corresp="yes" id="ath1"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-1224-0098</contrib-id><name name-style="western"><surname>Kaczor</surname><given-names initials="PT">Przemyslaw T.</given-names></name><xref rid="cor1" ref-type="other">*</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Michałowski</surname><given-names initials="MA">Michał A.</given-names></name></contrib><contrib contrib-type="author" corresp="yes" id="ath3"><name name-style="western"><surname>Mozrzymas</surname><given-names initials="JW">Jerzy W.</given-names></name><xref rid="cor2" ref-type="other">*</xref></contrib><aff id="aff1">Department of Biophysics
+and Neuroscience, <institution>Wroclaw Medical University</institution>, Chalubinskiego 3a, Wroclaw, Dolnoslaskie50-368, <country>Poland</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>przemyslaw.t.kaczor@gmail.com</email>. Tel.: <phone>+48 71 784 14
+00</phone>.</corresp><corresp id="cor2"><label>*</label>Email: <email>jerzy.mozrzymas@umw.edu.pl</email>. Tel.: <phone>+48 71 784 14 00</phone>.</corresp></author-notes><pub-date pub-type="epub"><day>11</day><month>10</month><year>2022</year></pub-date><pub-date pub-type="collection"><day>02</day><month>11</month><year>2022</year></pub-date><volume>13</volume><issue>21</issue><issue-id pub-id-type="pmc-issue-id">420840</issue-id><fpage>3044</fpage><lpage>3056</lpage><history><date date-type="received"><day>12</day><month>07</month><year>2022</year></date><date date-type="accepted"><day>27</day><month>09</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>04</day><month>11</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>05</day><month>11</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2022-11-07 04:10:11.277"><day>07</day><month>11</month><year>2022</year></date></event></pub-history><permissions><copyright-statement>© 2022 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2022</copyright-year><copyright-holder>The Authors</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="cn2c00401.pdf"/><abstract><p content-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ab-tgr1" position="float" orientation="portrait" xlink:href="cn2c00401_0010.jpg"/></p><p>Cys-loop receptors are a superfamily of transmembrane,
+pentameric
+receptors that play a crucial role in mammalian CNS signaling. Physiological
+activation of these receptors is typically initiated by neurotransmitter
+binding to the orthosteric binding site, located at the extracellular
+domain (ECD), which leads to the opening of the channel pore (gate)
+at the transmembrane domain (TMD). Whereas considerable knowledge
+on molecular mechanisms of Cys-loop receptor activation was gathered
+for the acetylcholine receptor, little is known with this respect
+about the GABA<sub>A</sub> receptor (GABA<sub>A</sub>R), which mediates
+cellular inhibition. Importantly, several static structures of GABA<sub>A</sub>R were recently described, paving the way to more in-depth
+molecular functional studies. Moreover, it has been pointed out that
+the TMD-ECD interface region plays a crucial role in transduction
+of conformational changes from the ligand binding site to the channel
+gate. One of the interface structures implicated in this transduction
+process is the M2-M3 loop with a highly conserved proline (P277) residue.
+To address this issue specifically for α<sub>1</sub>β<sub>2</sub>γ<sub>2L</sub> GABA<sub>A</sub>R, we choose to substitute
+proline α<sub>1</sub>P277 with amino acids with different physicochemical
+features such as electrostatic charge or their ability to change the
+loop flexibility. To address the functional impact of these mutations,
+we performed macroscopic and single-channel patch-clamp analyses together
+with modeling. Our findings revealed that mutation of α<sub>1</sub>P277 weakly affected agonist binding but was critical for
+all transitions of GABA<sub>A</sub>R gating: opening/closing, preactivation,
+and desensitization. In conclusion, we provide evidence that conservative
+α<sub>1</sub>P277 at the interface is strongly involved in regulating
+the receptor gating.</p></abstract><kwd-group><kwd>structure−function relationship</kwd><kwd>Cys-loop receptor</kwd><kwd>M2-M3 loop</kwd><kwd>gating</kwd><kwd>patch clamp</kwd><kwd>interface
+interaction</kwd></kwd-group><funding-group><award-group><funding-source><institution-wrap><institution>Narodowe Centrum Nauki</institution><institution-id institution-id-type="doi">10.13039/501100004281</institution-id></institution-wrap></funding-source><award-id>DEC- 2015/18/A/NZ1/00395</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>cn2c00401</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>cn2c00401</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value/></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>Cys-loop receptors are a superfamily of
+transmembrane pentameric
+receptors that are responsible in mammalian CNS for excitatory or
+inhibitory transmission.<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> Most extensively
+investigated representatives of this superfamily are nicotinic acetylcholine
+(nACh), serotonin (5-HT3), glycine (GlyR), and GABA<sub>A</sub> receptors.
+Cys-loop receptors have transmitter binding sites located on the extracellular
+domain (ECD), which are particularly distant (around 50 Å) from
+the channel gate situated roughly in the middle of the pore in the
+transmembrane domain (TMD).<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> Thus, activation
+of the Cys-loop receptors is believed to occur as a consequence of
+a complex “wave” of structural changes within the receptor
+macromolecule that starts upon ligand binding and eventually leads
+to channel pore opening.<sup><xref ref-type="bibr" rid="ref3">3</xref>−<xref ref-type="bibr" rid="ref9">9</xref></sup> The activation process of the Cys-loop receptor was best described
+for the nicotinic acetylcholine receptors.<sup><xref ref-type="bibr" rid="ref10">10</xref>−<xref ref-type="bibr" rid="ref16">16</xref></sup> Much less is known about anion-selective GABA<sub>A</sub> receptors,
+which in an adult mammalian brain mediate inhibition.<sup><xref ref-type="bibr" rid="ref17">17</xref></sup> Importantly, GABA<sub>A</sub>Rs are targets for many clinically
+important pharmacological agents such as benzodiazepines, barbiturates,
+or anesthetics.<sup><xref ref-type="bibr" rid="ref18">18</xref>−<xref ref-type="bibr" rid="ref22">22</xref></sup> Several studies dedicated to molecular mechanisms of GABA<sub>A</sub>R activation have shown that mutation of residues located near the
+GABA binding site affected not only the binding step but also channel
+gating.<sup><xref ref-type="bibr" rid="ref23">23</xref>−<xref ref-type="bibr" rid="ref27">27</xref></sup> These results suggest that the mechanism of the GABA<sub>A</sub>R activation involving energy transfer from the binding side to the
+channel gate might occur in a form of the widespread structural rearrangements
+as it was proposed for nAChRs.<sup><xref ref-type="bibr" rid="ref6">6</xref></sup> Such a
+mechanism of energy transfer from the ECD to the TMD in GABA<sub>A</sub>Rs would require long-range interactions comprising probably most
+of the receptor macromolecule structures as it was proposed for nAChRs.<sup><xref ref-type="bibr" rid="ref15">15</xref></sup> It has been shown that the interface region
+between the ECD and the TMD plays a crucial role in the activation
+process of the pentameric ligand-gated ion channels.<sup><xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref14">14</xref>,<xref ref-type="bibr" rid="ref28">28</xref>−<xref ref-type="bibr" rid="ref30">30</xref></sup> A key role
+of this interface has been also reported for GABA<sub>A</sub>Rs, where
+mutations introduced to this region strongly affected the receptor
+function in a manner suggesting an impact on receptor gating, although
+these effects were not characterized in detail.<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref31">31</xref>−<xref ref-type="bibr" rid="ref34">34</xref></sup> Moreover, recently reported high-resolution structures revealed
+that the interface region of GABA<sub>A</sub>R plays an important
+role in signal transduction and activation<sup><xref ref-type="bibr" rid="ref35">35</xref>,<xref ref-type="bibr" rid="ref36">36</xref></sup> and overall shaping of GABA<sub>A</sub>R kinetics.<sup><xref ref-type="bibr" rid="ref37">37</xref></sup></p><p>Interestingly, the M2-M3 loop/linker of the GABA<sub>A</sub>R interface
+was found to be important for not only the receptor activation<sup><xref ref-type="bibr" rid="ref4">4</xref></sup> but also in the context of benzodiazepine/volatile
+anesthetic action.<sup><xref ref-type="bibr" rid="ref38">38</xref>,<xref ref-type="bibr" rid="ref39">39</xref></sup> For the M2-M3 loop, the most
+conserved amino acids through all types of Cys-loop receptors (both
+in principal and complementary subunits) are prolines 273 and 277
+(numeration based on the cDNA coding α<sub>1</sub> subunit for <italic toggle="yes">Rattus norvegicus</italic>, 278 for humans, <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>)<italic toggle="yes">.</italic> This local
+interaction mediated by proline is related to the physicochemical
+properties of the pyrrolidine ring and its thermodynamic equilibrium
+between <italic toggle="yes">cis</italic>- and <italic toggle="yes">trans</italic>-isomers.<sup><xref ref-type="bibr" rid="ref40">40</xref>−<xref ref-type="bibr" rid="ref42">42</xref></sup> The presence of well-conserved prolines in the M2-M3 linker is particularly
+intriguing, especially considering their stiffening impact on protein
+local flexibility<sup><xref ref-type="bibr" rid="ref43">43</xref>,<xref ref-type="bibr" rid="ref44">44</xref></sup> and their strategic location,
+potentially influencing interactions with neighboring structures within
+the interface region (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>). Moreover, single proline residues found in the amino acid
+sequence defining the loop structure (around 9–10 residues)
+have a stabilizing effect on its formation kinetics and its physicochemical
+properties.<sup><xref ref-type="bibr" rid="ref45">45</xref></sup> Considering these premises,
+it can be expected that proline within the M2-M3 linker plays a key
+role in determining the flexibility of this loop.<sup><xref ref-type="bibr" rid="ref35">35</xref></sup> The importance of P277 residues for GABA<sub>A</sub>Rs
+was hinted by Bera and co-workers<sup><xref ref-type="bibr" rid="ref34">34</xref></sup> who
+found that substitution of P277 with cysteine caused a relatively
+strong rightward shift in dose–response together with amplitude
+reduction. A rightward shift in the dose–response was also
+reported when substituting P277 with alanine,<sup><xref ref-type="bibr" rid="ref38">38</xref></sup> but the change in EC<sub>50</sub> for GABA was much smaller than
+that reported by Bera and co-workers for the cysteine mutation. It
+remains unclear to what extent the mutation of the P277 residue affects
+the receptor gating. Indeed, as pointed out by Colquhoun,<sup><xref ref-type="bibr" rid="ref46">46</xref></sup> shifts in the dose–responses could result
+from alterations in both agonist affinity and gating. It is also worth
+noting that, as pointed out in the study of Woll et al.,<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> the P277 residue is likely to interact with
+volatile anesthetic, suggesting that this residue can be crucial in
+the GABA<sub>A</sub>R modulation by these compounds. Overall, the
+present evidence clearly indicates that proline 277 within the M2-M3
+loop is strongly involved in the receptor activation and also in the
+receptor modulation by clinically relevant compounds. However, which
+specific gating transitions are affected by this residue and what
+are the underlying structural determinants of its role remain basically
+unknown. To address this issue, we have considered α<sub>1</sub>β<sub>2</sub>γ<sub>2L</sub> receptors with α<sub>1</sub>P277 substitutions. In an attempt to shed light on the mechanistic
+picture of how this residue is involved in shaping the receptor gating
+properties, we have used substituting amino acids showing a wide spectrum
+of physicochemical properties: small alanine, lysine, and glutamic
+acid that carry electrostatic charge on their side chains and, last,
+histidine with its characteristic imidazole ring. Our electrophysiological
+investigations together with extensive modeling revealed that P277
+at the M2-M3 loop is strongly involved in controlling practically
+all transitions of the receptor gating.</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Alignment of the Cys-loop
+receptors’ M2-M3 loop region sequence.
+Note that the proline residue located at the M2-M3 loop is highly
+conserved in both principal and complementary subunits across different
+types of Cys-loop receptors, including those in <italic toggle="yes">Eukaryota</italic> and <italic toggle="yes">Prokaryota</italic> species.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr1" position="float" orientation="portrait" xlink:href="cn2c00401_0002.jpg"/></fig><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Location of P277 in GABA<sub>A</sub>R. The proline 277
+residue
+(pointed with a red arrow) is localized on the α subunit in
+the interface region of GABA<sub>A</sub>R, where many structures from
+the ECD and TMD are interacting. α subunits are highlighted
+with colorization of its secondary structures: α-helices were
+marked with purple tones, β-sheets with yellow tones, loops
+with cyan/white tones, β subunits with gray tones, and γ
+subunit with green tones.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr2" position="float" orientation="portrait" xlink:href="cn2c00401_0003.jpg"/></fig></sec><sec id="sec2"><title>Results</title><sec id="sec2.1"><title>Impact of α<sub>1</sub>P277 Mutation on Macroscopic Currents</title><p>Effects of P277 mutations were first investigated by constructing
+the dose–response relationships. For all mutants except for
+P277E, the macroscopic currents were measured in the excised patch
+configuration that assures high temporal resolution. In the case of
+P277E, the dose–response was constructed from currents recorded
+from lifted cells (whole-cell) because of low expression. For all
+of the considered mutants, the 10 mM concentration of GABA was sufficient
+to reach saturation (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>).</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>α<sub>1</sub>P277 substitutions cause slight rightward shifts
+in dose–responses with respect to WT. Comparison of dose–response
+relationships, normalized to amplitude for sat. [GABA] for P277 mutations
+(P277A, green; P277E, blue; P277H, orange; P277K, red) and to dose–response
+assessed for WT (black symbols and black dashed curve).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr3" position="float" orientation="portrait" xlink:href="cn2c00401_0004.jpg"/></fig><p>As shown in <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>, mutations of the P277 residue had a relatively weak
+effect on the
+dose–response, resulting in a small rightward shift in comparison
+to the WT receptors (the dashed line in <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref> represents Hill’s curve plot for
+WT receptors obtained previously by our group<sup><xref ref-type="bibr" rid="ref47">47</xref></sup> in the same experimental conditions). The smallest change in EC<sub>50</sub> value was observed for P277K (EC<sub>50</sub> = 51.23 μM)
+and the largest one was observed for P277E (EC<sub>50</sub> = 173.02
+μM), while P277A (EC<sub>50</sub> = 62.98 μM) and P277H
+(EC<sub>50</sub> = 79.67 μM) were closer to P277K than to P277E.
+Overall, this analysis suggests that mutations at the P277 residue
+have a minor effect on agonist binding. It remains, however, to be
+elucidated to what extent this residue is involved in regulation of
+the receptor gating. To this end, we have analyzed the kinetics of
+current responses elicited by saturating [GABA] (10 mM for all mutants).</p><p>As already mentioned, in the case of the P277E mutant, recordings
+were made from the lifted cells because of low expression, these recordings
+were characterized by markedly lower time resolution compared to those
+in excised patches, and for this reason, the macroscopic kinetic analysis
+was not performed for this mutant. As shown in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>A,B, the current onset (RT, 10–90%)
+was significantly prolonged for both P277H and P277K (respectively:
+0.72 ± 0.04 ms, <italic toggle="yes">n</italic> = 4; 0.67 ± 0.06 ms, <italic toggle="yes">n</italic> = 6, <italic toggle="yes">p</italic> &lt; 0.05 in each case) when compared
+to WT (0.48 ± 0.01 ms, <italic toggle="yes">n</italic> = 10). However, in
+the case of the P277A mutant, the rising phase of current responses
+was undistinguishable from that measured for the WT receptors (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>A,B). A similar trend
+was observed for parameters describing rapid desensitization: P277H
+and P277K mutations resulted in a slow-down of the τ<sub>fast</sub> time constant (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>C,D; P277H: 4.64 ± 0.13 ms, <italic toggle="yes">n</italic> = 6; P277K: 4.15
+± 0.23 ms, <italic toggle="yes">n</italic> = 6; <italic toggle="yes">p</italic> &lt; 0.05
+for both) compared to WT (3.21 ± 0.29 ms, <italic toggle="yes">n</italic> =
+9) and in increased FR10 (P277H; 0.55 ± 0.04, <italic toggle="yes">n</italic> = 6; P277K: 0.48 ± 0.03, <italic toggle="yes">n</italic> = 6; WT: 0.39 ±
+0.02, <italic toggle="yes">n</italic> = 10; <italic toggle="yes">p</italic> &lt; 0.05 for both
+mutations; <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>E). To assess the extent of desensitization induced by long application,
+the FR500 parameter was used and we observed that P277 mutation tended
+to increase this parameter (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>F), but a statistically significant difference was
+observed only for P277H (P277H: 0.25 ± 0.01, <italic toggle="yes">n</italic> = 5; <italic toggle="yes">p</italic> &lt; 0.05; P277K: 0.19 ± 0.02, <italic toggle="yes">n</italic> = 6; <italic toggle="yes">p</italic> = 0.48; WT: 0.17 ± 0.02, <italic toggle="yes">n</italic> = 12; <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>G). We have also analyzed the deactivation time course (current
+decay after 2 ms pulse of saturating [GABA], <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>H,I). Both P277H and P277K mutations caused
+a strong and similar acceleration of the deactivation time constant
+(P277H: 31.92 ± 4.74 ms, <italic toggle="yes">n</italic> = 6; P277K: 37.14
+± 6.56 ms, <italic toggle="yes">n</italic> = 5) when compared to WT (83.66
+± 7.50 ms, <italic toggle="yes">n</italic> = 12, <italic toggle="yes">p</italic> &lt; 0.05
+for comparison with both mutants). In contrast, the deactivation time
+course for P277A mutants was slightly but significantly prolonged
+with respect to the WT receptors (P277A: 126.47 ± 20.34 ms, <italic toggle="yes">n</italic> = 7, <italic toggle="yes">p</italic> &lt; 0.05; <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>H,I).</p><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>P277 mutations alter macroscopic currents,
+evoked by sat. [GABA],
+indicating alterations in receptor gating. Traces for WT (black),
+P277A (green), P277H (orange), and P277H (red) were normalized to
+better visualize the differences in the time course of currents. (A)
+Examples of the current rising phases and the statistics for RT (10–90%
+of onset time) are shown in panel (B). In panel (C), traces are shown
+in the timescale revealing rapid macroscopic desensitization and panels
+(D) and (E) present statistics for the rapid desensitization component
+assessed as the time constant (τ<sub>fast</sub>) or the FR10
+parameter. In panel (F), traces are presented in the large timescale
+showing biphasic macroscopic desensitization, and statistics for the
+FR500 parameter is shown in panel (G). (H) Current traces recorded
+in response to application of 2 ms pulse of sat. [GABA] (protocol
+to reveal deactivation) and (I) statistics for the weighted deactivation
+time constant (mean τ). Statistically significant differences
+between each case are presented with the inset above bars with asterisks
+(“*”). Insets above current traces indicate the timing
+of agonist applications.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr4" position="float" orientation="portrait" xlink:href="cn2c00401_0005.jpg"/></fig><p>As explained below, model simulations for macroscopic
+currents
+required a strict confrontation with the single-channel data and,
+for this reason, will be presented after the sections dedicated to
+single-channel recordings.</p></sec><sec id="sec2.2"><title>Global Effect of P277 Mutation on GABA<sub>A</sub>R Single-Channel
+Gating Kinetics</title><p>To further investigate the impact of P277
+substitution in the M2-M3 loop, single-channel recordings were carried
+out in conditions of saturating [GABA] in the cell-attached configuration.
+For each substitution (P277A, P277E, P277H, and P277K), a clear cluster
+activity (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>A)
+was observed with different modes of activity, similar to what was
+reported in earlier works.<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref48">48</xref>,<xref ref-type="bibr" rid="ref49">49</xref></sup> Dominant activity mode as described in <xref rid="sec4" ref-type="other">Materials
+and Methods</xref> was used for analysis, and the analysis presented
+below concerns the dominant mode. For each single-channel recording,
+after calculating the signal-to-noise ratio (see <xref rid="sec4" ref-type="other">Materials and Methods</xref>), clusters representing dominant activity
+mode were individually analyzed with the use of different resolutions
+ranging from 50 to 90 μs. The final resultion used in the analysis
+was choosen for each recording based on the exponential function aligment
+(describing shut/open times) to the histogram representing event (shut/open
+time) distribution. In each case, the resolution of 50 μs allowed
+for the best description of event time distribution by exponential
+functions; thus, experimental resolution was set as 50 μs in
+the single-channel analysis of the dominant modes of WT and P277 mutants.
+In each of the considered mutations, a statistically significant shortening
+of burst length (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>B) and <italic toggle="yes">P</italic><sub>open</sub> within the bursts (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>C) was observed compared
+to WT: for P277A (40.61 ± 7.19 ms and 0.75 ± 0.03, respectively, <italic toggle="yes">n</italic> = 5; <italic toggle="yes">p</italic> &lt; 0.05 for burst length and <italic toggle="yes">P</italic><sub>open</sub> compared to WT), P277E (2.31 ± 0.17
+ms, 0.43 ± 0.01, <italic toggle="yes">n</italic> = 5; <italic toggle="yes">p</italic> &lt;
+0.05), P277H (6.59 ± 1.64 ms, 0.50 ± 0.02, <italic toggle="yes">n</italic> = 5; <italic toggle="yes">p</italic> &lt; 0.05), P277K (48.03 ± 13.91 ms,
+0.28 ± 0.02, <italic toggle="yes">n</italic> = 5; <italic toggle="yes">p</italic> &lt;
+0.05), and WT (255.42 ± 65.37 ms, 0.85 ± 0.02, <italic toggle="yes">n</italic> = 5).</p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Single-channel event experimental distribution is affected by P277
+mutations. (A) Examples of typical activity for WT and P277A, P277E,
+P277H, and P277K and examples of recordings in a larger scale for
+WT and P277E. Mean burst lengths (<italic toggle="yes">B</italic>) and <italic toggle="yes">P</italic><sub>open</sub> values for bursts (C) for P277 mutants
+were significantly shorter than for those for WT. (D) Typical examples
+of experimental shut and open time distributions for WT and P277 mutants.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr5" position="float" orientation="portrait" xlink:href="cn2c00401_0006.jpg"/></fig><p>For P277 mutants and WT receptors, open times were
+fairly characterized
+by two components. However, in the case of mutations, we have found
+that three shut time components were sufficient for shut time description
+vs four components in WT. Notably, all the time constants for shut
+times in mutants are roughly 3–10-fold slower than the respective
+ones for WT (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>D and <xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>), which
+is consistent with observed <italic toggle="yes">P</italic><sub>open</sub> reduction.
+We thus performed comparisons of time constants for mutants with the
+respective three shortest components for WT. Considering the above-mentioned
+trend, it is likely that the slowest shut time constant in mutants
+increased so much that it went undetected in the steady-state recordings
+as it could fall into the end-cluster shut time range. This possibility
+would be consistent with a strong reduction in cluster durations in
+mutants. On the other hand, it is also possible that the slowest shut
+time component could simply disappear because of the reshaping of
+the receptor gating scheme upon mutation. As shown in <xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>, P277 mutations strongly affected
+both the time constants and percentages of the shut time components
+with an overall increase in mean shut time. In particular, we observed
+a prominent increase and lowering of the percentage for second and
+third components for P277A and P277K, respectively. On the other hand,
+P277H and P277E mutations were characterized by a large increase in
+both second and third components. Moreover, as shown in <xref rid="tbl2" ref-type="other">Table <xref rid="tbl2" ref-type="other">2</xref></xref>, mutations resulted in a strong
+shortening of the open times, with most substantial changes in the
+second component and in percentages of both of them. In particular,
+in contrast to WT, the short opening component became predominant
+in all mutants.</p><table-wrap id="tbl1" position="float" orientation="portrait"><label>Table 1</label><caption><title>Experimental and Simulated (0 μs
+res, in Square Brackets) Values of Distribution Parameters for Shut
+Times for P277 Mutants and WT<xref rid="t1fn1" ref-type="table-fn">a</xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1"> </th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">P</italic><sub>1</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">τ<sub>1</sub> [ms]</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">P</italic><sub>2</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">τ<sub>2</sub> [ms]</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">P</italic><sub>3</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">τ<sub>3</sub> [ms]</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">P</italic><sub>4</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">τ<sub>4</sub> [ms]</th><th style="border:none;" align="center" colspan="1" rowspan="1">Τ<sub>shut</sub> [ms]</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">WT</td><td style="border:none;" align="left" colspan="1" rowspan="1">62.34 ± 0.84</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.030 ± 0.001</td><td style="border:none;" align="left" colspan="1" rowspan="1">26.02 ± 1.82</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.22 ± 0.12</td><td style="border:none;" align="left" colspan="1" rowspan="1">11.08 ± 2.04</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.76
+± 0.04</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.48 ± 0.15</td><td style="border:none;" align="left" colspan="1" rowspan="1">4.62 ±
+3.15</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.23 ± 0.21</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1">[58.40 ± 2.21]</td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.033 ± 0.001]</td><td style="border:none;" align="left" colspan="1" rowspan="1">[30.30 ± 1.8]</td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.24 ± 2.62]</td><td style="border:none;" align="left" colspan="1" rowspan="1">[10.7 ± 2.54]</td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.97 ± 0.14]</td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.60 ± 0.002]</td><td style="border:none;" align="left" colspan="1" rowspan="1">[14.32 ± 3.16]</td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.26 ± 0.03]</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">P277A</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>55.80 ± 4.02*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.11 ± 0.01*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>40.58 ± 4.12*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.50 ± 0.05*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>3.60 ± 0.76*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.36 ± 0.38*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.34 ± 0.04*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1">[54.90 ±
+5.66]</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[0.11 ± 0.02]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">[42.70 ± 5.18]</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[0.53 ± 0.06]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[2.40 ±
+0.51]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[3.32 ± 0.56]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.35 ± 0.04]</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">P277E</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>19.20 ± 1.07*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.09 ± 0.02*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>32.52 ±
+1.98*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.49 ± 0.07*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>48.32 ± 2.52*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>5.46 ± 0.41*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>3.12 ± 0.17*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[19.90 ±
+0.009]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[0.1 ± 0.02]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">[45.90 ± 9.36]</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[1.97 ± 0.43]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[34.20 ± 9.51]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[7.53 ± 1.26]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[3.20 ± 0.17]*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">P277H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>27.45 ± 0.56*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.15 ± 0.01*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>52.40 ±
+4.83*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.09 ± 0.07*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>22.18 ± 3.97*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.82 ± 0.11*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.23 ± 0.09*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[26.60 ±
+2.50]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[0.16 ± 0.01]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[62.80 ± 0.03]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[1.32
+± 0.21]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[10.60 ± 4.21]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[4.11 ± 0.59]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[1.24 ± 0.09]*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">P277K</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>26.24 ± 1.51*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.29 ± 0.04*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>69.60 ±
+1.97*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.90 ± 0.13*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.23 ± 0.60*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>8.38 ± 1.40*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.71 ± 0.10*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[26.60 ±
+1.59]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[0.3 ± 0.04]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[69.00 ± 2.01]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[1.90 ± 0.13]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">[4.40
+± 2.22]</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[12.97 ± 4.75]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[1.7 ± 0.1]*</bold></td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>Each mean value was obtained from
+five cells. Statistical significance differences with respect to WT
+were marked in boldface and with an asterisk (“*”) on
+the right side of the value.</p></fn></table-wrap-foot></table-wrap><table-wrap id="tbl2" position="float" orientation="portrait"><label>Table 2</label><caption><title>Experimental and Simulated (0 μs
+res, in Square Brackets) Values of Distribution Parameters for Open
+Times for P277 Mutants and WT<xref rid="t2fn1" ref-type="table-fn">a</xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1"> </th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">P</italic><sub>1</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">τ<sub>1</sub> [ms]</th><th style="border:none;" align="center" colspan="1" rowspan="1"><italic toggle="yes">P</italic><sub>2</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">τ<sub>2</sub> [ms]</th><th style="border:none;" align="center" colspan="1" rowspan="1">Τ<sub>open</sub> [ms]</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">WT</td><td style="border:none;" align="left" colspan="1" rowspan="1">20.26 ± 3.86</td><td style="border:none;" align="left" colspan="1" rowspan="1">0.41 ± 0.09</td><td style="border:none;" align="left" colspan="1" rowspan="1">79.74 ± 3.86</td><td style="border:none;" align="left" colspan="1" rowspan="1">2.85 ± 0.15</td><td style="border:none;" align="left" colspan="1" rowspan="1">2.47 ± 0.12</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1">[23.10 ± 7.15]</td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.72 ± 0.26]</td><td style="border:none;" align="left" colspan="1" rowspan="1">76.90 ± 7.15</td><td style="border:none;" align="left" colspan="1" rowspan="1">2.87 ± 0.13</td><td style="border:none;" align="left" colspan="1" rowspan="1">[2.48 ± 0.13]</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">P277A</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>55.7 ± 14.64*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">0.74 ± 0.2</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>44.3 ± 14.64*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.95 ± 0.24*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.29 ± 0.11*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[68.00 ± 8.39]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.94 ±
+0.14]</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[32.00 ± 0.08]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[2.12 ± 0.24]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[1.29 ±
+0.11*]</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">P277E</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>81.7
+± 5.5*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">0.38 ± 0.03</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>18.3 ± 5.5*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.01 ± 0.08*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.48 ± 0.03*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[82.70 ± 5.50]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.42 ± 0.006]</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[17.20 ± 0.06]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[1.1 ± 0.15]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[0.51 ± 0.03*]</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">P277H</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>60.04 ± 16.04*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">0.44 ±
+0.04</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>39.96 ± 16.04*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.97 ± 0.14*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.60 ± 0.02*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[78.70 ±
+8.11]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.51 ± 0.04]</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[21.30 ± 0.08]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[1.07 ± 0.13]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[0.60 ± 0.02*]</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">P277K</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>50.68 ±
+5.8*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">0.33 ± 0.04</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>49.32
+± 5.8*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.61 ± 0.02*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.45 ± 0.01*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">0 μs</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[56.90 ± 10.40]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">[0.33 ± 0.05]</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[43.10 ± 0.1]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[0.65 ± 0.045]*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>[0.48 ± 0.01*]</bold></td></tr></tbody></table><table-wrap-foot><fn id="t2fn1"><label>a</label><p>Each mean value was obtained from
+five cells. Statistical significance differences with respect to WT
+were marked in boldface and with an asterisk (“*”) on
+the right side of the value.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec2.3"><title>Single-Channel Modeling Reveals that P277 Is Crucially Involved
+in GABA<sub>A</sub>R Gating</title><p>To investigate the impact of
+P277 substitution on GABA<sub>A</sub> single-channel kinetic properties,
+we used kinetic models with the ommited binding step (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>A,B) as, in these experiments,
+GABA was continuously present at a saturating concentration (10 mM,
+see also refs (<xref ref-type="bibr" rid="ref8">8</xref>) and (<xref ref-type="bibr" rid="ref49">49</xref>)). Considering that for
+WT receptors, consistently four shut time components were found, and
+the model with four shut states was used (A<sub>2</sub>R, A<sub>2</sub>F, and two desensitized states A<sub>2</sub>D and A<sub>2</sub>D′, <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>A). However, for
+P277 mutants (three shut time components), the model containing only
+one desensitized state was used instead (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>B). Kinetic rates obtained from modeling
+(<xref rid="tbl3" ref-type="other">Table <xref rid="tbl3" ref-type="other">3</xref></xref>) allowed for
+good reproduction of closure and opening distributions (see exemplary
+distributions in <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>C) and of idealized opening and shut times with respective percentages
+were comparable to experimental ones (<xref rid="tbl1" ref-type="other">Tables <xref rid="tbl1" ref-type="other">1</xref></xref> and <xref rid="tbl2" ref-type="other">2</xref>, rows starting
+with 0 μs). Intriguingly, nearly all kinetic rates were affected
+by considered mutations (<xref rid="tbl3" ref-type="other">Table <xref rid="tbl3" ref-type="other">3</xref></xref>). However, the biggest changes were observed for β,
+β′, and δ rates. The only rate constants not significantly
+affected by mutations were as follows: α for P277E and P277K,
+γ for P277E, and the desensitization rate <italic toggle="yes">d</italic> for P277E. Notably, α′ values were increased roughly
+2-fold, while the γ rate was reduced from two to four times.
+Taken altogether, the results of this modeling show that mutation
+of the P277 residue results in an overall change in the receptor gating
+with major effects on flipping and open/shut transitions. In addition,
+the rate constants describing desensitization (<italic toggle="yes">d</italic> and <italic toggle="yes">r</italic>) determined from single-channel data were different from
+those obtained in macroscopic simulations (graph in <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). As discussed in our previous
+reports,<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref23">23</xref></sup> this discrepancy results primarily from
+distinct recording conditions (nonstationary in the macroscopic channel
+and steady state in the single channel).</p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>Model simulation for
+single-channel measurements. Models for simulation
+of single-channel activity were based on the flipped Jones–Westbrook
+model with the omitted binding step to account for sat. [GABA]. The
+activity of WT was simulated with model (A) and P277A mutants with
+model (B). Panel (C) shows simulated (solid black line) and idealized
+(gray dashed line) event distribution for WT and P277 mutations together
+with components (gray solid line).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr6" position="float" orientation="portrait" xlink:href="cn2c00401_0007.jpg"/></fig><table-wrap id="tbl3" position="float" orientation="portrait"><label>Table 3</label><caption><title>Kinetic Rate Constants Describing
+Single-Channel (s-ch) Cluster Activity for WT and P277 Mutants</title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="char" char="±" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">s-ch kinetic rate constants [ms<sup>–1</sup>]</th><th style="border:none;" align="center" char="±" colspan="1" rowspan="1">WT</th><th style="border:none;" align="center" colspan="1" rowspan="1">P277A</th><th style="border:none;" align="center" colspan="1" rowspan="1">P277E</th><th style="border:none;" align="center" colspan="1" rowspan="1">P277H</th><th style="border:none;" align="center" colspan="1" rowspan="1">P277K</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">δ</td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">5.82 ± 0.53</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>3.15 ± 0.44*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.77 ± 0.22*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.19 ± 0.34*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.4 ± 0.13*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">γ</td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">7.12 ± 0.29</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.63 ± 0.53*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">6.76 ± 1.17</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.74 ± 0.36*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.43 ± 0.33*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α</td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">2.77 ± 0.58</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.7 ± 0.15*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">1.36 ± 0.37</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.02 ± 0.14*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">1.62 ± 0.11</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">β</td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">13.82 ± 1.77</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.5 ± 1.32*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.76 ± 0.25*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.39 ±
+0.14*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.63 ± 0.19*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">α′</td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">0.64 ± 0.05</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>1.34 ± 0.28*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.65 ±
+0.06*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.21 ± 0.14*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>3.52 ± 0.59*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">β′</td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">14.08 ± 0.91</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>4.45 ± 1.27*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.26 ± 0.63*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>2.13 ± 0.22*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.9 ± 0.1*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">d</italic></td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">1.81 ±
+0.47</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.13 ± 0.03*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1">1.05
+± 0.42</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.14 ± 0.06*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.02 ± 0.006*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">r</italic></td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">1.22 ± 0.18</td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.34
+± 0.05*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.23 ± 0.06*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.29 ± 0.05*</bold></td><td style="border:none;" align="left" colspan="1" rowspan="1"><bold>0.12 ±
+0.04*</bold></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">d</italic>′</td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">0.11 ± 0.03</td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">r</italic>′</td><td style="border:none;" align="char" char="±" colspan="1" rowspan="1">0.09 ± 0.03</td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td><td style="border:none;" align="left" colspan="1" rowspan="1"> </td></tr></tbody></table></table-wrap><p>Rate constants were determined for a saturating concentration
+of
+GABA with model A for WT and model B for P277 mutants (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>). Significant changes in rate
+constants relative to WT are marked in boldface and with an asterisk
+(*). For each considered case (WT and mutation), the data were obtained
+from five patches.</p></sec><sec id="sec2.4"><title>Macroscopic Current Simulations Largely Confirm the Impact of
+P277 Mutations on Receptor Gating</title><p>To further explore the
+impact of the α<sub>1</sub>P277 residue mutation on the receptor
+function, we performed additional model simulations for macroscopic
+currents. For this purpose, the flipped Jones–Westbrook model
+(<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>A), previously
+proposed by our group,<sup><xref ref-type="bibr" rid="ref50">50</xref></sup> was used. Experimental
+current responses were fitted by optimizing the rate constants in
+the model using ChannelLab software (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>B). Since the considered model (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>A) has only one desensitized
+state, we limited fitting to the time window in which the fast component
+of macroscopic desensitization was predominant (approx. 30 ms, <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>B). Each cell for
+which the current response to long sat. [GABA] application was measured
+contributed to statistics with one complete set of the rate constants.
+Upon modeling the experimental current traces for mutants, we have
+encountered a difficulty that, although fitting with the considered
+model converged, the values of the optimized rate constants strongly
+depended on the initial values. For instance, in the case of the α<sub>1</sub>P277H mutant, for some initial values, the observed current
+phenotype could be well reproduced by a decrease in either α
+or <italic toggle="yes">d</italic> rate constant only. However, a decrease in α
+rate constant (exit from the open state) would predict that the mean
+open time of the α<sub>1</sub>P277H mutant would increase, contrary
+to the single-channel data (<xref rid="tbl2" ref-type="other">Table <xref rid="tbl2" ref-type="other">2</xref></xref>). Thus, we decided to choose for the ChannelLab fitting
+of the starting values of the flipping/unflipping and opening/closing
+rates (δ, γ, α, and β) determined from the
+single-channel analysis (<xref rid="tbl3" ref-type="other">Table <xref rid="tbl3" ref-type="other">3</xref></xref>), while initial values for <italic toggle="yes">d</italic> and <italic toggle="yes">r</italic> were taken from the macroscopic analysis of WT receptors.
+Considering that models employed in single-channel analysis had two
+open states, for macroscopic modeling (one open state), the average
+values of α and β rate constants from single-channel modeling
+were taken as initial values. As explained in detail in our previous
+reports,<sup><xref ref-type="bibr" rid="ref9">9</xref>,<xref ref-type="bibr" rid="ref24">24</xref></sup> estimations for <italic toggle="yes">d</italic> and <italic toggle="yes">r</italic> rate constants from stationary single-channel analysis
+yield markedly different values of these rate constants because of
+distinct experimental conditions. The resulting rate constants for
+the α<sub>1</sub>P277H mutant, estimated with ChannelLab for
+these initial values, are presented in <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>C.</p><fig id="fig7" position="float" orientation="portrait"><label>Figure 7</label><caption><p>Modeling of macroscopic current responses. Simulation
+for evoked
+currents was performed with the flipped Jones–Westbrook model
+(A). Since all experiments were performed under sat. [GABA] conditions,
+values of the rate constants describing the binding steps were taken
+from ref (<xref ref-type="bibr" rid="ref50">50</xref>) and fixed
+in simulations. Additionally, since dose–responses for WT and
+mutants differed slightly (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>), the same <italic toggle="yes">k</italic><sub>on</sub> and <italic toggle="yes">k</italic><sub>off</sub> values were used for all of these receptors.
+Panel (B) shows rate constants for WT, P277H, and P277K. In each case,
+mean values of the rate constants were obtained from fitting at least
+four current responses. Significant changes in values of the rate
+constants were indicated in boldface and with an asterisk (“*”).
+Panel (C) presents experimental current responses for WT, P277H, and
+P277K together with fitted traces using model (A). Insets above traces
+represent sat. [GABA] administration.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr7" position="float" orientation="portrait" xlink:href="cn2c00401_0008.jpg"/></fig><p>The same approach was applied to the α<sub>1</sub>P277K mutant,
+but data for α<sub>1</sub>P277A substitution were not modeled
+because of high similarity to responses mediated by WT receptors.
+Overall, our macroscopic data and modeling confirm that both examined
+mutations of the α<sub>1</sub>P277 residue (α<sub>1</sub>P277H and α<sub>1</sub>P277K) affect the transition into the
+flipped state (decrease in δ rate) and opening/closing rates
+(decrease in β rate and increase in α rate), and additionally,
+in the case of the α<sub>1</sub>P277H mutant, also the desensitization
+rate was affected (decrease in <italic toggle="yes">d</italic>).</p></sec></sec><sec id="sec3"><title>Discussion</title><sec id="sec3.1"><title>P277 Residue Is Critically Involved in GABA<sub>A</sub>R Gating
+but Not Binding</title><p>The major conclusion of the present work
+is that mutations of the α<sub>1</sub>P277 residue strongly
+affect nearly all transitions of the receptor gating, having a relatively
+minor effect on the binding reaction. Our analyses of single-channel
+activity and macroscopic current responses provided consistent evidence
+that preopening (flipping) and open/close transitions are particularly
+strongly affected by this mutation (<xref rid="tbl1" ref-type="other">Tables <xref rid="tbl1" ref-type="other">1</xref></xref> and <xref rid="tbl2" ref-type="other">2</xref>). Surprisingly,
+in the steady-state single-channel recordings, all the rate constants
+for the considered substitutions (except only for <italic toggle="yes">d</italic> for α<sub>1</sub>P277E) describing desensitization (<italic toggle="yes">d</italic> and <italic toggle="yes">r</italic>) were significantly affected by
+the mutations (<xref rid="tbl3" ref-type="other">Table <xref rid="tbl3" ref-type="other">3</xref></xref>), whereas the relative effect on <italic toggle="yes">d</italic> and <italic toggle="yes">r</italic> rate constants appeared more moderate in the case of macroscopic
+recordings (only <italic toggle="yes">d</italic> for α<sub>1</sub>P277H was
+significantly altered, <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>B). This is intriguing because, as discussed in our previous
+reports,<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref9">9</xref>,<xref ref-type="bibr" rid="ref23">23</xref>,<xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref51">51</xref></sup> macroscopic recordings
+of responses to rapid applications of the saturating agonist offer
+optimal conditions to reveal the desensitization onset, whereas steady-state
+measurements are carried out in conditions in which the majority of
+receptors are desensitized. For this reason, stationary single-channel
+recordings typically do not reveal rapid desensitization rate constants,
+which also explains differences in their estimation in macroscopic
+and single-channel recordings (see <xref rid="tbl3" ref-type="other">Table <xref rid="tbl3" ref-type="other">3</xref></xref> and <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>B). A more pronounced difference in desensitization
+rate constants in single-channel recordings compared to macroscopic
+measurements in the present study reflects most likely a higher accuracy
+of the former ones in this set of experiments.</p><p>Our conclusion
+regarding the limited impact of α<sub>1</sub>P277 substitutions
+on the agonist binding is based on the small rightward shift of the
+dose–response relationships (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>). Notably, weak effects on the dose–response
+were observed for substituting residues strongly differing in their
+physicochemical properties: small and neutral alanine and amino acids
+charged with negative or positive charge (glutamate or lysine). This
+observation clearly indicates that α<sub>1</sub>P277 has a weak
+impact on agonist binding reaction being primarily involved in regulating
+the receptor gating. A minor involvement of α<sub>1</sub>P277
+on the agonist binding is not surprising considering a large distance
+between this residue and the binding cassette. Similarly, our previous
+studies on substitutions at residues distant from the orthosteric
+binding site, in the ECD-TMD interface<sup><xref ref-type="bibr" rid="ref8">8</xref></sup> or in the transmembrane domain,<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> also
+reported the weak impact of these mutations on the agonist binding.
+On the other hand, it is worth noting that dose–response relationships
+for point mutations of the H56 residue (numbering derived for the
+cDNA coding α<sub>1</sub> subunit for humans), which is in close
+proximity to P277, were characterized by shifts correlated with the
+side-chain charge: leftward for lysine and rightward for glutamate.<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> Thus, agonist binding could show some sensitivity
+to molecular interactions occurring between residues in the vicinity
+of the interface, but the overall effect is typically limited.</p><p>The impact of α<sub>1</sub>P277 mutation on the receptor
+gating is supported in our macroscopic recordings by the observations
+that the considered substitutions altered practically all characteristics
+of these currents including their onset, macroscopic desensitization,
+and deactivation (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). Considering that the agonist concentration was saturating,
+these observations are attributed to changes in the kinetics of conformational
+transitions between fully bound states (gating). Our macroscopic modeling
+revealed that nearly all the rate constants are altered by the considered
+substitutions (P277H and P277K; <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>B), which appears consistent with observed alterations
+of all parameters describing the time course of macroscopic current
+responses (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). The notion that mutation of the α<sub>1</sub>P277 residue
+causes a global change in the receptor gating is further reinforced
+by our single-channel analysis. Indeed, just the appearance of the
+single-channel traces elicited by saturating [GABA] (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>A) together with dramatic changes
+in burst durations and open probability (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>B,C) reveals obvious changes in the receptors’
+gating caused by the considered mutations. Furthermore, as shown in <xref rid="tbl1" ref-type="other">Tables <xref rid="tbl1" ref-type="other">1</xref></xref> and <xref rid="tbl2" ref-type="other">2</xref>, the vast majority of parameters describing the features
+of shut and open time distributions are significantly affected. It
+is thus not surprising that single-channel modeling revealed profound
+changes in gating properties manifested by alterations of nearly all
+the rate constants included in the models (<xref rid="tbl3" ref-type="other">Table <xref rid="tbl3" ref-type="other">3</xref></xref>). This observation suggests that the α<sub>1</sub>P277 residue is involved in transduction of the molecular
+signal related not only to any specific transition but rather to some
+complex information transfer relevant to all types of conformational
+changes. It is worth emphasizing that a similar <italic toggle="yes">modus operandi</italic> has been observed also for a number of other residues throughout
+the structure of the GABA<sub>A</sub>R macromolecule. Indeed, mutations
+of, e.g., binding site α<sub>1</sub>F64, β2F200,<sup><xref ref-type="bibr" rid="ref23">23</xref>,<xref ref-type="bibr" rid="ref53">53</xref></sup> peripheral α<sub>1</sub>F14, β2F31,<sup><xref ref-type="bibr" rid="ref51">51</xref></sup> interface-located α<sub>1</sub>H55,<sup><xref ref-type="bibr" rid="ref8">8</xref></sup> and transmembrane M2 and M3 helices β2G254V, α<sub>1</sub>G258V, α<sub>1</sub>L300V, and β2L296V<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> affected most of the gating transitions. The
+most remarkable in this context is the observation that microscopic
+desensitization of the GABA<sub>A</sub> receptor is highly sensitive
+to mutations of residues in most of localizations studied by our group
+thus far.<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref9">9</xref>,<xref ref-type="bibr" rid="ref23">23</xref>−<xref ref-type="bibr" rid="ref25">25</xref>,<xref ref-type="bibr" rid="ref50">50</xref>,<xref ref-type="bibr" rid="ref51">51</xref></sup> This feature of desensitization led us to propose the concept of
+a “diffuse desensitization gate”<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref9">9</xref></sup> as
+opposed to the desensitization gate largely restricted to the receptor’s
+transmembrane domains.<sup><xref ref-type="bibr" rid="ref54">54</xref></sup> In general, the
+emerging picture is that structural determinants of various conformational
+transitions are not compartmentalized, but rather specific elements
+of the protein structure are being shared upon distinct phases of
+the receptor activation. This concept of widespread structural gating
+mechanisms appears to hold also with respect to the α<sub>1</sub>P277 residue as it turns out to be important in all conformational
+transitions included in the considered gating scheme. Thus, the results
+of the present study reinforce the view that the ECD-TMD interface
+plays a role of a key “gating transducer” with the α<sub>1</sub>P277 residue being its important element. The impact of the
+interface region in GABA<sub>A</sub>R gating has been proposed also
+in previous studies;<sup><xref ref-type="bibr" rid="ref32">32</xref>,<xref ref-type="bibr" rid="ref33">33</xref></sup> however, we have extended this
+information to specific gating transitions such as preactivation,
+opening/closing, and desensitization. An important role of the interface
+has been also proposed for other Cys-loop receptors such as nAChR<sup><xref ref-type="bibr" rid="ref55">55</xref>,<xref ref-type="bibr" rid="ref56">56</xref></sup> or GlyR.<sup><xref ref-type="bibr" rid="ref57">57</xref></sup></p><p>An important and still
+unresolved issue is the molecular mechanisms
+underlying the role described here of the α<sub>1</sub>P277
+residue in GABA<sub>A</sub>R gating. Our results based on α<sub>1</sub>P277 substitutions with charged amino acids with opposite
+charges show that, in the case of this residue, the receptor gating
+is weakly sensitive to the side-chain electrostatics. Interestingly,
+in the case of a nearby α<sub>1</sub>H55 residue, we observed
+a clear dependence of macroscopic currents’ features (onset
+and macroscopic desensitization) on the side-chain charge of amino
+acid substituting the histidine.<sup><xref ref-type="bibr" rid="ref8">8</xref></sup> Thus,
+even for residues in close proximity within the ECD-TMD interface,
+different molecular scanarios determine their impact on the receptor
+gating. In general, it seems that the extent of changes in GABA<sub>A</sub>R gating (or other Cys-loop reeceptors) caused by substitutions
+of residues in the interface region can be either due to altered steric
+interactions between neighboring structures<sup><xref ref-type="bibr" rid="ref29">29</xref>,<xref ref-type="bibr" rid="ref30">30</xref></sup> or changes in the electrostatic properties.<sup><xref ref-type="bibr" rid="ref31">31</xref>,<xref ref-type="bibr" rid="ref32">32</xref>,<xref ref-type="bibr" rid="ref58">58</xref></sup> Our data would thus indicate that the role
+of P277 in shaping the receptor gating may be limited to steric interactions
+and its impact on the protein backbone.</p><p>Considering the above-described
+functional impact of α<sub>1</sub>P277 mutations, we made an
+attempt to indicate possible local
+molecular interactions of this residue and their likely consequences
+in the context of the present findings. As shown in <xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>, the α<sub>1</sub>P277
+residue is located at the M2-M3 loop being surrounded by α<sub>1</sub>L276 (which points its functional group toward the subunit’s
+transmebrane helix bundle) and α<sub>1</sub>K278 (which is oriented
+toward the neighboring subunit, that is, β<sub>2</sub> or γ<sub>2</sub>). Moreover, the M2-M3 loop is also close to loop 2, enabling
+interaction of α<sub>1</sub>P277 with α<sub>1</sub>D54,
+α<sub>1</sub>H55, and α<sub>1</sub>M57 residues (pointing
+their functional groups in the direction of the TMD), and with the
+Cys-loop, it is mostly the residue L142. These residues form a kind
+of surface ensheating of α<sub>1</sub>P277 from above. In this
+region, the ECD-TMD interface is thus densely packed, making it possible
+that changes in the residue dimensions at position α<sub>1</sub>277 would affect molecular mechanisms underlying gating transitions.
+Consistent with this hypothesis, the α<sub>1</sub>P277A mutation,
+due to alanine size, which is most similar to that of native proline,
+would be expected to induce the smallest structural rearrangements
+and, therefore, weak changes in the receptor function. For other mutations,
+α<sub>1</sub>P277E, α<sub>1</sub>P277H, and α<sub>1</sub>P277K, the increase in side-chain size was bigger than in
+the case of alanine substitution that could explain more pronounced
+effects of these substitutions on the receptor kinetics. Moreover,
+we hypothesized that these point mutations, due to the close proximity
+of α<sub>1</sub>D54, α<sub>1</sub>H55, and α<sub>1</sub>M57 residues at loop 2, will favor electrostatic interactions
+especially for α<sub>1</sub>P277E and α<sub>1</sub>P277K
+cases. However, close proximity with residues with the opposite (α<sub>1</sub>P277K−α<sub>1</sub>D54) or same (α<sub>1</sub>P277E−α<sub>1</sub>D54) electrostatic charge
+turned out not to be a key factor in shaping GABA<sub>A</sub>R properties
+and resulted in a similar effect as seen in <xref rid="tbl1" ref-type="other">Tables <xref rid="tbl1" ref-type="other">1</xref></xref>–<xref rid="tbl3" ref-type="other">3</xref>. The reason
+for this observation may be that according to the experimental structures
+of the receptor,<sup><xref ref-type="bibr" rid="ref59">59</xref></sup> α<sub>1</sub>D54
+forms a salt bridge with α<sub>1</sub>R220 located in the pre-M1
+helix segment. The molecular effect of the charged mutations at α<sub>1</sub>P277 loci could be then just reduced to the disruption (or
+hindrance) of this interaction that is not dependent on the charge
+of the substituting residue. This scenario would be compatible with
+our hypothesis that steric interactions of the M2-M3 loop at the interface
+strongly contribute to the molecular mechanisms underlying gating
+transitions. Another argument for the importance of steric interactions
+is suggested by the analysis of GABA<sub>A</sub>R structures in distinct
+conformational states described in recent studies.<sup><xref ref-type="bibr" rid="ref35">35</xref>−<xref ref-type="bibr" rid="ref37">37</xref>,<xref ref-type="bibr" rid="ref59">59</xref></sup> As shown in <xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>, transition between shut and desensitized states is
+associated with the movement of the M2-M3 loop and, therefore, of
+the α<sub>1</sub>P277 residue. Namely, upon transition from
+the desensitized state to shut state, the α<sub>1</sub>P277
+residue moves toward the channel pore (1.9 and 1.5 A for respective
+two α subunits) and its distance to the H55 residue is reduced
+(by 1.0 and 1.2 A, respectively), indicating local structure tightening,
+thus affecting local steric interactions. Unfortunately, the open
+structure of GABA<sub>A</sub>R is not available and movements of considered
+residues remain unknown, but we may speculate that, considering the
+aforementioned tight packing of residues in this region, a similar
+scenario is likely to take place.</p><fig id="fig8" position="float" orientation="portrait"><label>Figure 8</label><caption><p>Structure of the ECD/TMD interface. Superimposed
+α<sub>1</sub> subunits of GABA<sub>A</sub>R shown in brown (structure
+in the shut
+state with bicuculine bound; PDB code: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="PDB" xlink:href="6X3S">6X3S</ext-link>) and blue colors (structure in the desensitized
+state with GABA bound; PDB code: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="PDB" xlink:href="6X3Z">6X3Z</ext-link>). P277 and neighboring residues shown
+in ball-and-stick representation. Arrows indicate the movement of
+the residues between desensitized and shut states.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr8" position="float" orientation="portrait" xlink:href="cn2c00401_0009.jpg"/></fig><p>Altogether, we provide evidence that the P277 residue
+at the α<sub>1</sub> subunit alters the GABA<sub>A</sub>R gating
+by changing the
+interaction of the M2-M3 loop with its surrounding in the interface
+region. Notably, mutation of this residue causes a minimal change
+in the binding kinetics pointing to the receptors’ feature
+that binding at the orthosteric binding site is a local phenomenon,
+whereas gating is a global one. It can be expected that better understanding
+of molecular mechanisms underlying GABA<sub>A</sub>R activation will
+provide a means to design clinically relevant drugs in the treatment
+of a number of diseases in which synaptic inhibition is impaired.</p></sec></sec><sec id="sec4"><title>Materials and Methods</title><sec id="sec4.1"><title>Cell Culture and Transfection</title><p>All of the electrophysiological
+experiments were performed with use of the HEK293 cell line (human
+embryonic kidney) from EACC (European Collection of Authenticated
+Cell Culture). The cells were cultured in Gibco DMEM with Glutamax
+supplemented with 10% FBS and 1% penicillin/streptomycin (all from
+Thermo Fisher Scientific) in a humidified atmosphere with 5% CO<sub>2</sub> at 37 °C. For experiments, cells were replated on poly-<sc>d</sc>-lysine (1 μg/mL, Sigma)-coated 12 mm ø glass coverslips.
+Cells were allowed to grow on coverslips for at least 48 h. After
+that, transfection of prepared cells was done with FuGene HD (Promega,
+US) not earlier than 24 h before the experiment. The cDNA plasmid
+used for transfection was based on the coding sequence for rat (<italic toggle="yes">R. norvegicus</italic>) GABA<sub>A</sub> receptor α<sub>1</sub>, β<sub>2</sub>, and γ<sub>2L</sub> subunits,
+and also to help identify transfected cells, the eGFP plasmid was
+used. To ensure optimal expression of GABA<sub>A</sub>R and GFP plasmids
+for α<sub>1</sub>:β<sub>2</sub>:γ<sub>2L</sub>:eGFP,
+the following respective amount was used: 0.5:0.5:1.5:0.5 μg.
+Successfully transfected cells during measurements were visualized
+with a fluorescence illuminator (470 nm wavelength, CoolLED, UK) attached
+to a modular inverted microscope (Leica DMi8, Germany).</p></sec><sec id="sec4.2"><title>Macroscopic Current Recordings</title><p>Macroscopic current
+recordings were performed 24 h after transfection using the patch-clamp
+technique. Kinetic description of macroscopic currents for WT, P277A,
+P277H, and P277K was assessed by outside-out excised-patch technique
+configuration. In the case of P277E for the dose–response relationship,
+it was obtained by recordings from lifted cell configuration. In each
+case, recordings were performed at a holding potential of −40
+mV. Evoked macroscopic currents were filtered with an 8-pole low-pass
+Bessel filter set at 10 kHz using an Axopatch 200B (Molecular Devices,
+US) amplifier. The signal was then digitized with a Digidata 1550A
+card (Molecular Devices, US). Signals were acquired and stored with
+pClamp 10.7 software (Molecular Devices, US). Pipettes used in experiments
+were pulled from borosilicate glass (outer ø, 1.5 mm; inner ø,
+1.05 mm; Science Products) using a P-97 horizontal puller (Sutter
+Instruments, US) to achieve the final resistance in the range of 3
+± 0.5 MΩ when filled with an intracellular Ringer solution
+that contained 137 mM KCl, 1 mM CaCl<sub>2</sub>, 2 mM ATP-Mg, 2 mM
+MgCl<sub>2</sub>, 10 mM K-gluconate, 11 mM EGTA, and 10 mM HEPES,
+with the pH adjusted to 7.2 with KOH. An external solution consisted
+of the following: 137 mM NaCl, 5 mM KCl, 2 mM CaCl<sub>2</sub>, 1
+mM MgCl<sub>2</sub>, 10 mM HEPES, and 20 mM <sc>d</sc>-(+)-glucose
+(pH adjusted to 7.2 with NaOH). For experiments with high GABA concentrations
+(&gt;10 mM, mainly for dose–response curve determination),
+a low-chloride
+solution was used to keep osmolarity at ∼330 mOsm: intrapipette
+solution: 87 mM KCl, 1 mM CaCl<sub>2</sub>, 2 mM MgCl<sub>2</sub>,
+50 mM K-gluconate, 11 mM EGTA, 10 mM HEPES, and 2 mM ATP-Mg (pH adjusted
+to 7.2 with KOH); external solution: 87 mM NaCl, 5 mM KCl, 2 mM CaCl<sub>2</sub>, 1 mM MgCl<sub>2</sub>, 10 mM HEPES, and 20 mM <sc>d</sc>-(+)-glucose (pH adjusted to 7.2 with NaOH). Rapid application of
+GABA was performed with a theta glass tube (Science Products, Germany)
+mounted on a piezoelectric-driven translator (Physik Instrumente,
+Germany) as described in detail by refs (<xref ref-type="bibr" rid="ref50">50</xref>), (<xref ref-type="bibr" rid="ref60">60</xref>), and (<xref ref-type="bibr" rid="ref61">61</xref>). Solutions
+were supplied into the two channels of the theta glass tube by a high-precision
+SP220IZ syringe pump (World Precision Instruments, US).</p></sec><sec id="sec4.3"><title>Macroscopic Current Analysis</title><p>Dose–response relationships
+were described with standard Hill’s equation in the form:<disp-formula id="eq1"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="cn2c00401_m001.jpg"/><label>1</label></disp-formula>where [GABA] is the agonist
+concentration, and <italic toggle="yes">n<sub>h</sub></italic> is Hill’s
+coefficient. The time course of the macroscopic desensitization was
+fitted with a single exponential function (Clampfit, Molecular Devices,
+US) as:<disp-formula id="eq2"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="cn2c00401_m002.jpg"/><label>2</label></disp-formula></p><p>The current deactivation
+time course after application of saturating GABA pulse was fitted
+with a biexponential function:<disp-formula id="eq3"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="cn2c00401_m003.jpg"/><label>3</label></disp-formula></p><p>FR10 and FR500 parameters
+were calculated as:<disp-formula id="eq4"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="cn2c00401_m004.jpg"/><label>4</label></disp-formula>where <italic toggle="yes">A</italic><sub>max</sub> refers to the current amplitude [pA], and <italic toggle="yes">A<sub>x</sub></italic> refers to the current value [pA] after <italic toggle="yes">x</italic> ms after its peak.</p><p>The deactivation time constant was calculated
+as:<disp-formula id="eq5"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="cn2c00401_m005.jpg"/><label>5</label></disp-formula>where<disp-formula id="eq6"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="cn2c00401_m006.jpg"/><label>6</label></disp-formula></p><p>The rise time (RT)
+was calculated with the function build in Clampfit
+(Molecular Devices, US) as 10–90% of the macroscopic current
+onset.</p><sec id="sec4.3.1"><title>Kinetic Modeling Based on Macroscopic Recordings</title><p>Kinetic
+modeling based on macroscopic measurements was done using ChannelLab
+software and in-house Python scripts. As the model scheme, the flipped
+Jones–Westbrook model was used in previous work.<sup><xref ref-type="bibr" rid="ref50">50</xref></sup> For the WT receptor, the initial rate values
+for optimization were taken from ref (<xref ref-type="bibr" rid="ref9">9</xref>). Various initial rate values and conditions for
+mutant modeling were used: both unconstrained and constrained WT values
+and rate values taken from the single channel-based mutant models.
+Those multiple approaches were used to examine possible scenarios
+of valid rate sets. Because of the significant distance between α<sub>1</sub>P277 and the agonist binding site and low effect of mutations
+on the receptor EC<sub>50</sub>, the binding and unbinding rates were
+constrained to WT values in each case. For both WT and mutants, the
+rate optimization was done for the first ∼30 ms time window
+of the receptor response to the long pulse of GABA (excluding the
+slow desensitization period, not present in the model). Presented
+rate values are mean values for each fitted trace of the given receptor
+type.</p><p>Finally, the values of FR10 parameters were close to the
+steady state-to-peak ratio calculated as:<disp-formula id="eq7"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="cn2c00401_m007.jpg"/><label>7</label></disp-formula>where <italic toggle="yes">A</italic><sub>max</sub> refers to the current amplitude, and <italic toggle="yes">C</italic> was derived from <xref rid="eq2" ref-type="disp-formula">eq <xref rid="eq2" ref-type="disp-formula">2</xref></xref>.</p></sec></sec><sec id="sec4.4"><title>Single-Channel Recording</title><p>Single-channel recordings
+were performed in the cell-attached configuration of the patch-clamp
+technique at a holding pipette potential of 100 mV. The signal was
+filtered with an 8-pole low-pass Bessel filter set at 100 kHz using
+an Axopatch 200B (Molecular Devices, US) amplifier. The signal was
+digitized with a Digidata 1550B card (Molecular Devices, US) with
+the hum silencer option on. The acquisition of a signal was performed
+with pClamp 10.7 software (Molecular Devices, US). Pipettes used in
+experiments were pulled from borosilicate glass (outer ø, 1.5
+mm; inner ø, 0.86 mm; Science Products, Germany) using a P-1000
+horizontal puller (Sutter Instruments, US). Noise reduction was achieved
+by coating tips of pipettes with Sylgard (Dow Corning, US) and heat-polishing
+them, and the final pipette resistance was in the range of 10–15
+MΩ. Ringer solution used for single-channel recording consisted
+of 102.7 mM NaCl, 20 mM Na-gluconate, 2 mM KCl, 2 mM CaCl<sub>2</sub>, 1.2 mM MgCl<sub>2</sub>, 10 mM HEPES (Carl Roth, Germany), 20 mM
+TEA-Cl, 14 mM <sc>d</sc>-(+)-glucose, and 15 mM sucrose (Carl Roth,
+Germany) and dissolved in deionized water with the pH adjusted to
+7.4 with 2 M NaOH; for intrapipette solution, Ringer solution was
+supplemented with 10 mM GABA. To further reduce the impact of noise
+on the single-channel record quality, the amount of the extracellular
+solution was kept at a minimal possible level. Recorded traces were
+selected for further analysis if the patches had a stable seal resistance
+of at least 10 GΩ.</p></sec><sec id="sec4.5"><title>Single-Channel Analysis</title><p>All stable patches at first
+were filtered to achieve a signal-to-noise ratio of around 15. The
+final cut-off frequency (<italic toggle="yes">f</italic><sub>c</sub>) was calculated
+as:<disp-formula id="eq8"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="cn2c00401_m008.jpg"/><label>8</label></disp-formula></p><p>All mutations showed
+cluster activity with different modes of activity.<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref48">48</xref>,<xref ref-type="bibr" rid="ref49">49</xref></sup> For better distinction of different activity
+modes, all clusters were prescanned with pClamp with an event detection
+function to establish the <italic toggle="yes">P</italic><sub>open</sub> of each
+cluster. Selected clusters of dominant activity mode in the next step
+were idealized with SCAN software (DCProgs, <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.onemol.org.uk/">http://www.onemol.org.uk/</uri>,
+kindly provided by David Colquhoun) and stored in .scn files. For
+further analysis, only traces containing ∼10,000 events (understood
+as a number of closures and openings summed up) were proceeded. In
+next step of analysis, .scn files were used to construct distribution
+of open and shut times with EKDIST (DCProgs). Determination of the
+rate constant between transition states of GABA<sub>A</sub>R was performed
+by Hjcfit (DCProgs) and stored in .scn files by applying the maximum
+likelihood method for the predefined kinetic scheme based on distribution
+of shut and open times. Since all recordings were performed under
+sat. [GABA] with the agonist constantly present in intrapipette solution,
+the binding step and their respectable kinetic rates were omitted
+in our modeling.<sup><xref ref-type="bibr" rid="ref8">8</xref>,<xref ref-type="bibr" rid="ref49">49</xref></sup> The burst length and <italic toggle="yes">P</italic><sub>open</sub> were calculated with EKDIST (DCProgs) using
+the <italic toggle="yes">t</italic>-critical value, which is based on the Jackson
+criterion.<sup><xref ref-type="bibr" rid="ref62">62</xref></sup> All analysis steps are described
+further in ref (<xref ref-type="bibr" rid="ref49">49</xref>).</p></sec></sec><sec id="sec5"><title>Author’s Contribution</title><p>P.T.K. performed experiments,
+data analysis, model simulations,
+alignment, and final data visualization and wrote the first draft
+of the manuscript. M.A.M. performed macroscopic recording simulation,
+visualization of simulated macroscopic data, and structure visualization
+and wrote the first draft of the manuscript. J.W.M. conceived the
+project, provided financial support, supervised project realization,
+and participated in designing of the experiments, data analysis, model
+simulations, and writing and editing of the final version of the manuscript.</p></sec></body><back><notes notes-type="funding-statement" id="notes1"><p>This
+work was
+financed by Polish National Science Centre grant MAESTRO, number DEC-2015/18/A/NZ1/00395.</p></notes><notes notes-type="COI-statement" id="NOTES-d14e2037-autogenerated"><p>The authors declare no
+competing financial interest.</p></notes><glossary id="dl1"><def-list><title>Abbreviations</title><def-item><term>ECD</term><def><p>extracellular
+domain</p></def></def-item><def-item><term>TMD</term><def><p>transmembrane
+domain</p></def></def-item><def-item><term>GABA<sub>A</sub>R</term><def><p>γ-aminobutyric
+acid receptor type A</p></def></def-item><def-item><term>[GABA]</term><def><p>γ-aminobutyric acid concentration</p></def></def-item><def-item><term>WT</term><def><p>wild type of γ-aminobutyric
+acid receptor type A</p></def></def-item><def-item><term>P277</term><def><p>277th residue of the α<sub>1</sub> subunit of γ-aminobutyric
+acid receptor type A</p></def></def-item><def-item><term>P277A/E/H/K</term><def><p>substitution of the P277 residue of the α<sub>1</sub> subunit of γ-aminobutyric acid receptor type A with alanine,
+glutamic acid, histidine, and lysine</p></def></def-item><def-item><term>FR10/500</term><def><p>percentage of the remaining current evoked
+by [GABA] application at 10/500 ms after peak amplitude</p></def></def-item><def-item><term>s-ch</term><def><p>single-channel</p></def></def-item></def-list></glossary><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Thompson</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Lester</surname><given-names>H. A.</given-names></name>; <name name-style="western"><surname>Lummis</surname><given-names>S. C.</given-names></name>
+<article-title>The structural basis of function
+in Cys-loop receptors</article-title>. <source>Q. Rev. Biophys.</source>
+<year>2010</year>, <volume>43</volume>, <fpage>449</fpage>–<lpage>499</lpage>. <pub-id pub-id-type="doi">10.1017/S0033583510000168</pub-id>.<pub-id pub-id-type="pmid">20849671</pub-id></mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Miller</surname><given-names>P. S.</given-names></name>; <name name-style="western"><surname>Smart</surname><given-names>T. G.</given-names></name>
+<article-title>Binding, activation
+and modulation of Cys-loop receptors</article-title>. <source>Trends
+Pharmacol. Sci.</source>
+<year>2010</year>, <volume>31</volume>, <fpage>161</fpage>–<lpage>174</lpage>. <pub-id pub-id-type="doi">10.1016/j.tips.2009.12.005</pub-id>.<pub-id pub-id-type="pmid">20096941</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Pless</surname><given-names>S. A.</given-names></name>; <name name-style="western"><surname>Lynch</surname><given-names>J. W.</given-names></name>
+<article-title>Ligand-specific
+conformational changes in the alpha1
+glycine receptor ligand-binding domain</article-title>. <source>J. Biol.
+Chem.</source>
+<year>2009</year>, <volume>284</volume>, <fpage>15847</fpage>–<lpage>15856</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M809343200</pub-id>.<pub-id pub-id-type="pmid">19286654</pub-id><pub-id pub-id-type="pmcid">PMC2708881</pub-id></mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Wang</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Pless</surname><given-names>S. A.</given-names></name>; <name name-style="western"><surname>Lynch</surname><given-names>J. W.</given-names></name>
+<article-title>Ligand-
+and subunit-specific conformational
+changes in the ligand-binding domain and the TM2-TM3 linker of {alpha}1
+{beta}2 {gamma}2 GABAA receptors</article-title>. <source>J. Biol. Chem.</source>
+<year>2010</year>, <volume>285</volume>, <fpage>40373</fpage>–<lpage>40386</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M110.161513</pub-id>.<pub-id pub-id-type="pmid">20937799</pub-id><pub-id pub-id-type="pmcid">PMC3001017</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Purohit</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Mitra</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Auerbach</surname><given-names>A.</given-names></name>
+<article-title>A stepwise mechanism
+for acetylcholine
+receptor channel gating</article-title>. <source>Nature</source>
+<year>2007</year>, <volume>446</volume>, <fpage>930</fpage>–<lpage>933</lpage>. <pub-id pub-id-type="doi">10.1038/nature05721</pub-id>.<pub-id pub-id-type="pmid">17443187</pub-id></mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Grosman</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Auerbach</surname><given-names>A.</given-names></name>
+<article-title>Mapping the conformational
+wave of
+acetylcholine receptor channel gating</article-title>. <source>Nature</source>
+<year>2000</year>, <volume>403</volume>, <fpage>773</fpage>–<lpage>776</lpage>. <pub-id pub-id-type="doi">10.1038/35001586</pub-id>.<pub-id pub-id-type="pmid">10693806</pub-id></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Cederholm</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Schofield</surname><given-names>P. R.</given-names></name>; <name name-style="western"><surname>Lewis</surname><given-names>T. M.</given-names></name>
+<article-title>Gating mechanisms in Cys-loop receptors</article-title>. <source>Eur. Biophys. J.</source>
+<year>2009</year>, <volume>39</volume>, <fpage>37</fpage>–<lpage>49</lpage>. <pub-id pub-id-type="doi">10.1007/s00249-009-0452-y</pub-id>.<pub-id pub-id-type="pmid">19404635</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Kaczor</surname><given-names>P. T.</given-names></name>; <name name-style="western"><surname>Wolska</surname><given-names>A. D.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>α(1)
+Subunit Histidine 55 at
+the Interface between Extracellular and Transmembrane Domains Affects
+Preactivation and Desensitization of the GABA(A) Receptor</article-title>. <source>ACS Chem. Neurosci.</source>
+<year>2021</year>, <volume>12</volume>, <fpage>562</fpage>–<lpage>572</lpage>. <pub-id pub-id-type="doi">10.1021/acschemneuro.0c00781</pub-id>.<pub-id pub-id-type="pmid">33471498</pub-id><pub-id pub-id-type="pmcid">PMC7875458</pub-id></mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Terejko</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Michałowski</surname><given-names>M. A.</given-names></name>; <name name-style="western"><surname>Iżykowska</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Dominik</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Brzóstowicz</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>Mutations at the M2 and M3 Transmembrane Helices of
+the GABAARs α1 and β2 Subunits Affect Primarily Late Gating
+Transitions Including Opening/Closing and Desensitization</article-title>. <source>ACS Chem. Neurosci.</source>
+<year>2021</year>, <volume>12</volume>, <fpage>2421</fpage>–<lpage>2436</lpage>. <pub-id pub-id-type="doi">10.1021/acschemneuro.1c00151</pub-id>.<pub-id pub-id-type="pmid">34101432</pub-id><pub-id pub-id-type="pmcid">PMC8291490</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Auerbach</surname><given-names>A.</given-names></name>
+<article-title>Agonist activation
+of a nicotinic acetylcholine receptor</article-title>. <source>Neuropharmacology</source>
+<year>2015</year>, <volume>96</volume>, <fpage>150</fpage>–<lpage>156</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuropharm.2014.10.004</pub-id>.<pub-id pub-id-type="pmid">25446670</pub-id><pub-id pub-id-type="pmcid">PMC4398594</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Arias</surname><given-names>H. R.</given-names></name>
+<article-title>Positive
+and negative modulation of nicotinic receptors</article-title>. <source>Adv. Protein Chem. Struct. Biol.</source>
+<year>2010</year>, <volume>80</volume>, <fpage>153</fpage>–<lpage>203</lpage>. <pub-id pub-id-type="doi">10.1016/B978-0-12-381264-3.00005-9</pub-id>.<pub-id pub-id-type="pmid">21109220</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Auerbach</surname><given-names>A.</given-names></name>
+<article-title>Activation
+of endplate nicotinic acetylcholine receptors by agonists</article-title>. <source>Biochem. Pharmacol.</source>
+<year>2015</year>, <volume>97</volume>, <fpage>601</fpage>–<lpage>608</lpage>. <pub-id pub-id-type="doi">10.1016/j.bcp.2015.06.024</pub-id>.<pub-id pub-id-type="pmid">26206191</pub-id><pub-id pub-id-type="pmcid">PMC4600445</pub-id></mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Chakrapani</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bailey</surname><given-names>T. D.</given-names></name>; <name name-style="western"><surname>Auerbach</surname><given-names>A.</given-names></name>
+<article-title>Gating dynamics
+of the acetylcholine
+receptor extracellular domain</article-title>. <source>J. Gen. Physiol.</source>
+<year>2004</year>, <volume>123</volume>, <fpage>341</fpage>–<lpage>356</lpage>. <pub-id pub-id-type="doi">10.1085/jgp.200309004</pub-id>.<pub-id pub-id-type="pmid">15051806</pub-id><pub-id pub-id-type="pmcid">PMC2217457</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Bouzat</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gumilar</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Spitzmaul</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>H. L.</given-names></name>; <name name-style="western"><surname>Rayes</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Hansen</surname><given-names>S. B.</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Sine</surname><given-names>S. M.</given-names></name>
+<article-title>Coupling of agonist
+binding to channel gating in an ACh-binding protein linked to an ion
+channel</article-title>. <source>Nature</source>
+<year>2004</year>, <volume>430</volume>, <fpage>896</fpage>–<lpage>900</lpage>. <pub-id pub-id-type="doi">10.1038/nature02753</pub-id>.<pub-id pub-id-type="pmid">15318223</pub-id></mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Gay</surname><given-names>E. A.</given-names></name>; <name name-style="western"><surname>Yakel</surname><given-names>J. L.</given-names></name>
+<article-title>Gating of nicotinic ACh receptors; new insights into
+structural transitions triggered by agonist binding that induce channel
+opening</article-title>. <source>J. Physiol.</source>
+<year>2007</year>, <volume>584</volume>, <fpage>727</fpage>–<lpage>733</lpage>. <pub-id pub-id-type="doi">10.1113/jphysiol.2007.142554</pub-id>.<pub-id pub-id-type="pmid">17823204</pub-id><pub-id pub-id-type="pmcid">PMC2276999</pub-id></mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Auerbach</surname><given-names>A.</given-names></name>
+<article-title>Gating of
+acetylcholine receptor channels: brownian motion across a broad transition
+state</article-title>. <source>Proc. Natl. Acad. Sci. U. S. A.</source>
+<year>2005</year>, <volume>102</volume>, <fpage>1408</fpage>–<lpage>1412</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.0406787102</pub-id>.<pub-id pub-id-type="pmid">15665102</pub-id><pub-id pub-id-type="pmcid">PMC547815</pub-id></mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Farrant</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Nusser</surname><given-names>Z.</given-names></name>
+<article-title>Variations on an inhibitory theme:
+phasic and tonic
+activation of GABAA receptors</article-title>. <source>Nat. Rev. Neurosci.</source>
+<year>2005</year>, <volume>6</volume>, <fpage>215</fpage>–<lpage>229</lpage>. <pub-id pub-id-type="doi">10.1038/nrn1625</pub-id>.<pub-id pub-id-type="pmid">15738957</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Rudolph</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Knoflach</surname><given-names>F.</given-names></name>
+<article-title>Beyond classical benzodiazepines: novel therapeutic
+potential of GABAA receptor subtypes</article-title>. <source>Nat. Rev.
+Drug Discovery</source>
+<year>2011</year>, <volume>10</volume>, <fpage>685</fpage>–<lpage>697</lpage>. <pub-id pub-id-type="doi">10.1038/nrd3502</pub-id>.<pub-id pub-id-type="pmid">21799515</pub-id><pub-id pub-id-type="pmcid">PMC3375401</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Feng</surname><given-names>H.-J.</given-names></name>; <name name-style="western"><surname>Forman</surname><given-names>S. A.</given-names></name>
+<article-title>Comparison of αβδ
+and αβγ
+GABA(A) receptors: Allosteric modulation and identification of subunit
+arrangement by site-selective general anesthetics</article-title>. <source>Pharmacol. Res.</source>
+<year>2018</year>, <volume>133</volume>, <fpage>289</fpage>–<lpage>300</lpage>. <pub-id pub-id-type="doi">10.1016/j.phrs.2017.12.031</pub-id>.<pub-id pub-id-type="pmid">29294355</pub-id><pub-id pub-id-type="pmcid">PMC6026480</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Ernst</surname><given-names>B. J.</given-names></name>; <name name-style="western"><surname>Clark</surname><given-names>G. F.</given-names></name>; <name name-style="western"><surname>Grundmann</surname><given-names>O.</given-names></name>
+<article-title>The Physicochemical
+and Pharmacokinetic
+Relationships of Barbiturates - From the Past to the Future</article-title>. <source>Curr. Pharm. Des.</source>
+<year>2015</year>, <volume>21</volume>, <fpage>3681</fpage>–<lpage>3691</lpage>. <pub-id pub-id-type="doi">10.2174/1381612821666150331131009</pub-id>.<pub-id pub-id-type="pmid">25824249</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Sieghart</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Savic</surname><given-names>M. M.</given-names></name>
+<article-title>International Union of Basic and Clinical Pharmacology.
+CVI: GABAA Receptor Subtype- and Function-selective Ligands: Key Issues
+in Translation to Humans</article-title>. <source>Pharmacol. Rev.</source>
+<year>2018</year>, <volume>70</volume>, <fpage>836</fpage>–<lpage>878</lpage>. <pub-id pub-id-type="doi">10.1124/pr.117.014449</pub-id>.<pub-id pub-id-type="pmid">30275042</pub-id></mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Rudolph</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Möhler</surname><given-names>H.</given-names></name>
+<article-title>Analysis of GABAA Receptor Function
+and Dissection
+of the Pharmacology of Benzodiazepines and General Anesthetics Through
+Mouse Genetics</article-title>. <source>Annu. Rev. Pharmacol. Toxicol.</source>
+<year>2004</year>, <volume>44</volume>, <fpage>475</fpage>–<lpage>498</lpage>. <pub-id pub-id-type="doi">10.1146/annurev.pharmtox.44.101802.121429</pub-id>.<pub-id pub-id-type="pmid">14744255</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Terejko</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Kaczor</surname><given-names>P. T.</given-names></name>; <name name-style="western"><surname>Michałowski</surname><given-names>M.
+A.</given-names></name>; <name name-style="western"><surname>Dąbrowska</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>The C loop at the orthosteric binding site is critically
+involved in GABAA receptor gating</article-title>. <source>Neuropharmacology</source>
+<year>2020</year>, <volume>166</volume>, <elocation-id>107903</elocation-id><pub-id pub-id-type="doi">10.1016/j.neuropharm.2019.107903</pub-id>.<pub-id pub-id-type="pmid">31972511</pub-id></mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Brodzki</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Michałowski</surname><given-names>M. A.</given-names></name>; <name name-style="western"><surname>Gos</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>Mutations
+of α1F45 residue of GABAA receptor loop G reveal its involvement
+in agonist binding and channel opening/closing transitions</article-title>. <source>Biochem. Pharmacol.</source>
+<year>2020</year>, <volume>177</volume>, <elocation-id>113917</elocation-id><pub-id pub-id-type="doi">10.1016/j.bcp.2020.113917</pub-id>.<pub-id pub-id-type="pmid">32194055</pub-id></mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Jatczak-Śliwa</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kisiel</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Czyzewska</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Brodzki</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>GABA(A)
+Receptor β(2)E155 Residue Located at the Agonist-Binding Site
+Is Involved in the Receptor Gating</article-title>. <source>Front. Cell.
+Neurosci.</source>
+<year>2020</year>, <volume>14</volume>, <fpage>2</fpage>–<lpage>2</lpage>. <pub-id pub-id-type="doi">10.3389/fncel.2020.00002</pub-id>.<pub-id pub-id-type="pmid">32116555</pub-id><pub-id pub-id-type="pmcid">PMC7026498</pub-id></mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>Laha</surname><given-names>K. T.</given-names></name>; <name name-style="western"><surname>Tran</surname><given-names>P. N.</given-names></name>
+<article-title>Multiple tyrosine
+residues at the GABA binding pocket
+influence surface expression and mediate kinetics of the GABAA receptor</article-title>. <source>J. Neurochem.</source>
+<year>2013</year>, <volume>124</volume>, <fpage>200</fpage>–<lpage>209</lpage>. <pub-id pub-id-type="doi">10.1111/jnc.12083</pub-id>.<pub-id pub-id-type="pmid">23121119</pub-id><pub-id pub-id-type="pmcid">PMC3535540</pub-id></mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="journal" id="cit27"><name name-style="western"><surname>Newell</surname><given-names>J. G.</given-names></name>; <name name-style="western"><surname>McDevitt</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Czajkowski</surname><given-names>C.</given-names></name>
+<article-title>Mutation of
+Glutamate 155 of the
+GABAA Receptor β2 Subunit Produces a Spontaneously Open Channel:
+A Trigger for Channel Activation</article-title>. <source>J. Neurosci.</source>
+<year>2004</year>, <volume>24</volume>, <fpage>11226</fpage><pub-id pub-id-type="doi">10.1523/JNEUROSCI.3746-04.2004</pub-id>.<pub-id pub-id-type="pmid">15601928</pub-id><pub-id pub-id-type="pmcid">PMC6730373</pub-id></mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Bertozzi</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Zimmermann</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Engeler</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Hilf</surname><given-names>R. J. C.</given-names></name>; <name name-style="western"><surname>Dutzler</surname><given-names>R.</given-names></name>
+<article-title>Signal Transduction
+at the Domain Interface of Prokaryotic Pentameric Ligand-Gated Ion
+Channels</article-title>. <source>PLoS Biol.</source>
+<year>2016</year>, <volume>14</volume>, <fpage>e1002393</fpage>–<lpage>e1002393</lpage>. <pub-id pub-id-type="doi">10.1371/journal.pbio.1002393</pub-id>.<pub-id pub-id-type="pmid">26943937</pub-id><pub-id pub-id-type="pmcid">PMC4778918</pub-id></mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>Calimet</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Simoes</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Changeux</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Karplus</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Taly</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Cecchini</surname><given-names>M.</given-names></name>
+<article-title>A gating mechanism of pentameric
+ligand-gated ion channels</article-title>. <source>Proc. Natl. Acad.
+Sci. U. S. A.</source>
+<year>2013</year>, <volume>110</volume>, <fpage>E3987</fpage>–<lpage>E3996</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1313785110</pub-id>.<pub-id pub-id-type="pmid">24043807</pub-id><pub-id pub-id-type="pmcid">PMC3801054</pub-id></mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Cymes</surname><given-names>G. D.</given-names></name>; <name name-style="western"><surname>Grosman</surname><given-names>C.</given-names></name>
+<article-title>Signal transduction
+through Cys-loop receptors is mediated
+by the nonspecific bumping of closely apposed domains</article-title>. <source>Proc. Natl. Acad. Sci.</source>
+<year>2021</year>, <volume>118</volume>, <elocation-id>e2021016118</elocation-id><pub-id pub-id-type="doi">10.1073/pnas.2021016118</pub-id>.<pub-id pub-id-type="pmid">33785596</pub-id><pub-id pub-id-type="pmcid">PMC8040799</pub-id></mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Kash</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Dizon</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Trudell</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Harrison</surname><given-names>N. L.</given-names></name>
+<article-title>Charged residues
+in the beta2 subunit involved in GABAA receptor activation</article-title>. <source>J. Biol. Chem.</source>
+<year>2004</year>, <volume>279</volume>, <fpage>4887</fpage>–<lpage>4893</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M311441200</pub-id>.<pub-id pub-id-type="pmid">14610076</pub-id></mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Mercado</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Czajkowski</surname><given-names>C.</given-names></name>
+<article-title>Charged residues in the alpha1 and beta2 pre-M1 regions
+involved in GABAA receptor activation</article-title>. <source>J. Neurosci.</source>
+<year>2006</year>, <volume>26</volume>, <fpage>2031</fpage>–<lpage>2040</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.4555-05.2006</pub-id>.<pub-id pub-id-type="pmid">16481436</pub-id><pub-id pub-id-type="pmcid">PMC6674915</pub-id></mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Kash</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Jenkins</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Kelley</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Trudell</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Harrison</surname><given-names>N. L.</given-names></name>
+<article-title>Coupling
+of agonist binding to channel gating in the GABA(A) receptor</article-title>. <source>Nature</source>
+<year>2003</year>, <volume>421</volume>, <fpage>272</fpage>–<lpage>275</lpage>. <pub-id pub-id-type="doi">10.1038/nature01280</pub-id>.<pub-id pub-id-type="pmid">12529644</pub-id></mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Bera</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Chatav</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Akabas</surname><given-names>M. H.</given-names></name>
+<article-title>GABA(A)
+receptor M2-M3 loop secondary
+structure and changes in accessibility during channel gating</article-title>. <source>J. Biol. Chem.</source>
+<year>2002</year>, <volume>277</volume>, <fpage>43002</fpage>–<lpage>43010</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M206321200</pub-id>.<pub-id pub-id-type="pmid">12226083</pub-id></mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Masiulis</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Desai</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Uchański</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Serna Martin</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Laverty</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Karia</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Malinauskas</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Zivanov</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Pardon</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Kotecha</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Steyaert</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Miller</surname><given-names>K. W.</given-names></name>; <name name-style="western"><surname>Aricescu</surname><given-names>A. R.</given-names></name>
+<article-title>GABA(A) receptor signalling mechanisms
+revealed by structural pharmacology</article-title>. <source>Nature</source>
+<year>2019</year>, <volume>565</volume>, <fpage>454</fpage>–<lpage>459</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-018-0832-5</pub-id>.<pub-id pub-id-type="pmid">30602790</pub-id><pub-id pub-id-type="pmcid">PMC6370056</pub-id></mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Wells</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Arjunan</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Cohen</surname><given-names>A. E.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Structural
+basis of neurosteroid anesthetic action
+on GABA(A) receptors</article-title>. <source>Nat. Commun.</source>
+<year>2018</year>, <volume>9</volume>, <fpage>3972</fpage><pub-id pub-id-type="doi">10.1038/s41467-018-06361-4</pub-id>.<pub-id pub-id-type="pmid">30266951</pub-id><pub-id pub-id-type="pmcid">PMC6162318</pub-id></mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>Laverty</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Desai</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Uchański</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Masiulis</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Stec</surname><given-names>W. J.</given-names></name>; <name name-style="western"><surname>Malinauskas</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Zivanov</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Pardon</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Steyaert</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Miller</surname><given-names>K. W.</given-names></name>; <name name-style="western"><surname>Aricescu</surname><given-names>A. R.</given-names></name>
+<article-title>Cryo-EM structure of the human α1β3γ2
+GABA(A) receptor in a lipid bilayer</article-title>. <source>Nature</source>
+<year>2019</year>, <volume>565</volume>, <fpage>516</fpage>–<lpage>520</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-018-0833-4</pub-id>.<pub-id pub-id-type="pmid">30602789</pub-id><pub-id pub-id-type="pmcid">PMC6364807</pub-id></mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>Nors</surname><given-names>J. W.</given-names></name>; <name name-style="western"><surname>Gupta</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Goldschen-Ohm</surname><given-names>M. P.</given-names></name>
+<article-title>A critical
+residue in the α(1)M2-M3
+linker regulating mammalian GABA(A) receptor pore gating by diazepam</article-title>. <source>eLife</source>
+<year>2021</year>, <volume>10</volume>, <elocation-id>e64400</elocation-id><pub-id pub-id-type="doi">10.7554/eLife.64400</pub-id>.<pub-id pub-id-type="pmid">33591271</pub-id><pub-id pub-id-type="pmcid">PMC7899671</pub-id></mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Woll</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Bhanu</surname><given-names>N. V.</given-names></name>; <name name-style="western"><surname>Garcia</surname><given-names>B. A.</given-names></name>; <name name-style="western"><surname>Covarrubias</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Miller</surname><given-names>K. W.</given-names></name>; <name name-style="western"><surname>Eckenhoff</surname><given-names>R. G.</given-names></name>
+<article-title>Identification
+of binding sites contributing
+to volatile anesthetic effects on GABA type A receptors</article-title>. <source>FASEB J.</source>
+<year>2018</year>, <volume>32</volume>, <fpage>4172</fpage>–<lpage>4189</lpage>. <pub-id pub-id-type="doi">10.1096/fj.201701347R</pub-id>.<pub-id pub-id-type="pmid">29505303</pub-id><pub-id pub-id-type="pmcid">PMC6044061</pub-id></mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="journal" id="cit40"><name name-style="western"><surname>Ge</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Pan</surname><given-names>X. M.</given-names></name>
+<article-title>The contribution
+of proline residues to protein stability
+is associated with isomerization equilibrium in both unfolded and
+folded states</article-title>. <source>Extremophiles</source>
+<year>2009</year>, <volume>13</volume>, <fpage>481</fpage>–<lpage>489</lpage>. <pub-id pub-id-type="doi">10.1007/s00792-009-0233-7</pub-id>.<pub-id pub-id-type="pmid">19262980</pub-id></mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="journal" id="cit41"><name name-style="western"><surname>Reimer</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Scherer</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Drewello</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kruber</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Schutkowski</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Fischer</surname><given-names>G.</given-names></name>
+<article-title>Side-chain effects on peptidyl-prolyl
+cis/trans isomerisation</article-title>. <source>J. Mol. Biol.</source>
+<year>1998</year>, <volume>279</volume>, <fpage>449</fpage>–<lpage>460</lpage>. <pub-id pub-id-type="doi">10.1006/jmbi.1998.1770</pub-id>.<pub-id pub-id-type="pmid">9642049</pub-id></mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="journal" id="cit42"><name name-style="western"><surname>Wedemeyer</surname><given-names>W. J.</given-names></name>; <name name-style="western"><surname>Welker</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Scheraga</surname><given-names>H. A.</given-names></name>
+<article-title>Proline Cis–Trans
+Isomerization
+and Protein Folding</article-title>. <source>Biochemistry</source>
+<year>2002</year>, <volume>41</volume>, <fpage>14637</fpage>–<lpage>14644</lpage>. <pub-id pub-id-type="doi">10.1021/bi020574b</pub-id>.<pub-id pub-id-type="pmid">12475212</pub-id></mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Land</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Campillo-Brocal</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Svedendahl Humble</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Berglund</surname><given-names>P.</given-names></name>
+<article-title>B-factor Guided Proline
+Substitutions in Chromobacterium violaceum Amine Transaminase: Evaluation
+of the Proline Rule as a Method for Enzyme Stabilization</article-title>. <source>ChemBioChem</source>
+<year>2019</year>, <volume>20</volume>, <fpage>1297</fpage>–<lpage>1304</lpage>. <pub-id pub-id-type="doi">10.1002/cbic.201800749</pub-id>.<pub-id pub-id-type="pmid">30637901</pub-id><pub-id pub-id-type="pmcid">PMC6593452</pub-id></mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Yu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Guo</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gan</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>H.</given-names></name>
+<article-title>The role of
+proline substitutions within flexible regions on thermostability of
+luciferase</article-title>. <source>Biochim. Biophys. Acta, Proteins
+Proteomics</source>
+<year>2015</year>, <volume>1854</volume>, <fpage>65</fpage>–<lpage>72</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbapap.2014.10.017</pub-id>.<pub-id pub-id-type="pmid">25448017</pub-id></mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Krieger</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Möglich</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Kiefhaber</surname><given-names>T.</given-names></name>
+<article-title>Effect of proline and glycine residues
+on dynamics and barriers of loop formation in polypeptide chains</article-title>. <source>J. Am. Chem. Soc.</source>
+<year>2005</year>, <volume>127</volume>, <fpage>3346</fpage>–<lpage>3352</lpage>. <pub-id pub-id-type="doi">10.1021/ja042798i</pub-id>.<pub-id pub-id-type="pmid">15755151</pub-id></mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Colquhoun</surname><given-names>D.</given-names></name>
+<article-title>Binding, gating,
+affinity and efficacy: the interpretation of structure-activity relationships
+for agonists and of the effects of mutating receptors</article-title>. <source>Br. J. Pharmacol.</source>
+<year>1998</year>, <volume>125</volume>, <fpage>924</fpage>–<lpage>947</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0702164</pub-id>.<pub-id pub-id-type="pmid">9846630</pub-id><pub-id pub-id-type="pmcid">PMC1565672</pub-id></mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Brodzki</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rutkowski</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Jatczak</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kisiel</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Czyzewska</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>Comparison of kinetic and pharmacological profiles
+of recombinant α1γ2L and α1β2γ2L GABAA
+receptors – A clue to the role of intersubunit interactions</article-title>. <source>Eur. J. Pharmacol.</source>
+<year>2016</year>, <volume>784</volume>, <fpage>81</fpage>–<lpage>89</lpage>. <pub-id pub-id-type="doi">10.1016/j.ejphar.2016.05.015</pub-id>.<pub-id pub-id-type="pmid">27179992</pub-id></mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Lema</surname><given-names>G. M. C.</given-names></name>; <name name-style="western"><surname>Auerbach</surname><given-names>A.</given-names></name>
+<article-title>Modes and models of
+GABA(A) receptor gating</article-title>. <source>J. Physiol.</source>
+<year>2006</year>, <volume>572</volume>, <fpage>183</fpage>–<lpage>200</lpage>. <pub-id pub-id-type="doi">10.1113/jphysiol.2005.099093</pub-id>.<pub-id pub-id-type="pmid">16455693</pub-id><pub-id pub-id-type="pmcid">PMC1779655</pub-id></mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="journal" id="cit49"><name name-style="western"><surname>Kisiel</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Jatczak</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Brodzki</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>Spontaneous
+activity, singly bound states and the impact of alpha1Phe64 mutation
+on GABAAR gating in the novel kinetic model based on the single-channel
+recordings</article-title>. <source>Neuropharmacology</source>
+<year>2018</year>, <volume>131</volume>, <fpage>453</fpage>–<lpage>474</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuropharm.2017.11.030</pub-id>.<pub-id pub-id-type="pmid">29162430</pub-id></mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="journal" id="cit50"><name name-style="western"><surname>Szczot</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kisiel</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Czyzewska</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>α1F64
+Residue at GABA(A) receptor binding site is involved in gating by
+influencing the receptor flipping transitions</article-title>. <source>J. Neurosci.</source>
+<year>2014</year>, <volume>34</volume>, <fpage>3193</fpage>–<lpage>3209</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.2533-13.2014</pub-id>.<pub-id pub-id-type="pmid">24573278</pub-id><pub-id pub-id-type="pmcid">PMC6795308</pub-id></mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="journal" id="cit51"><name name-style="western"><surname>Terejko</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Michałowski</surname><given-names>M. A.</given-names></name>; <name name-style="western"><surname>Dominik</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Andrzejczak</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>Interaction
+between GABAA receptor α1 and β2
+subunits at the N-terminal peripheral regions is crucial for receptor
+binding and gating</article-title>. <source>Biochem. Pharmacol.</source>
+<year>2021</year>, <volume>183</volume>, <elocation-id>114338</elocation-id><pub-id pub-id-type="doi">10.1016/j.bcp.2020.114338</pub-id>.<pub-id pub-id-type="pmid">33189674</pub-id></mixed-citation></ref><ref id="ref52"><mixed-citation publication-type="journal" id="cit52"><name name-style="western"><surname>Kash</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Kim</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Trudell</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Harrison</surname><given-names>N. L.</given-names></name>
+<article-title>Evaluation of a proposed mechanism
+of ligand-gated ion channel activation in the GABAA and glycine receptors</article-title>. <source>Neurosci. Lett.</source>
+<year>2004</year>, <volume>371</volume>, <fpage>230</fpage>–<lpage>234</lpage>. <pub-id pub-id-type="doi">10.1016/j.neulet.2004.09.002</pub-id>.<pub-id pub-id-type="pmid">15519763</pub-id></mixed-citation></ref><ref id="ref53"><mixed-citation publication-type="journal" id="cit53"><name name-style="western"><surname>Kłopotowski</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Czyżewska</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>
+<article-title>Glycine substitution of α1F64
+residue at the loop D of GABAA receptor impairs gating – Implications
+for importance of binding site-channel gate linker rigidity</article-title>. <source>Biochem. Pharmacol.</source>
+<year>2021</year>, <volume>192</volume>, <elocation-id>114668</elocation-id><pub-id pub-id-type="doi">10.1016/j.bcp.2021.114668</pub-id>.<pub-id pub-id-type="pmid">34216603</pub-id></mixed-citation></ref><ref id="ref54"><mixed-citation publication-type="journal" id="cit54"><name name-style="western"><surname>Gielen</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Thomas</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Smart</surname><given-names>T. G.</given-names></name>
+<article-title>The desensitization
+gate of inhibitory
+Cys-loop receptors</article-title>. <source>Nat. Commun.</source>
+<year>2015</year>, <volume>6</volume>, <fpage>6829</fpage><pub-id pub-id-type="doi">10.1038/ncomms7829</pub-id>.<pub-id pub-id-type="pmid">25891813</pub-id><pub-id pub-id-type="pmcid">PMC4410641</pub-id></mixed-citation></ref><ref id="ref55"><mixed-citation publication-type="journal" id="cit55"><name name-style="western"><surname>Lee</surname><given-names>W. Y.</given-names></name>; <name name-style="western"><surname>Free</surname><given-names>C. R.</given-names></name>; <name name-style="western"><surname>Sine</surname><given-names>S. M.</given-names></name>
+<article-title>Binding to gating transduction in
+nicotinic receptors: Cys-loop energetically couples to pre-M1 and
+M2-M3 regions</article-title>. <source>J. Neurosci.</source>
+<year>2009</year>, <volume>29</volume>, <fpage>3189</fpage>–<lpage>3199</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.6185-08.2009</pub-id>.<pub-id pub-id-type="pmid">19279256</pub-id><pub-id pub-id-type="pmcid">PMC2728446</pub-id></mixed-citation></ref><ref id="ref56"><mixed-citation publication-type="journal" id="cit56"><name name-style="western"><surname>Jha</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Cadugan</surname><given-names>D. J.</given-names></name>; <name name-style="western"><surname>Purohit</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Auerbach</surname><given-names>A.</given-names></name>
+<article-title>Acetylcholine receptor
+gating at extracellular transmembrane domain interface: the cys-loop
+and M2-M3 linker</article-title>. <source>J. Gen. Physiol.</source>
+<year>2007</year>, <volume>130</volume>, <fpage>547</fpage>–<lpage>558</lpage>. <pub-id pub-id-type="doi">10.1085/jgp.200709856</pub-id>.<pub-id pub-id-type="pmid">18040057</pub-id><pub-id pub-id-type="pmcid">PMC2151658</pub-id></mixed-citation></ref><ref id="ref57"><mixed-citation publication-type="journal" id="cit57"><name name-style="western"><surname>Wang</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Lynch</surname><given-names>J. W.</given-names></name>
+<article-title>Activation and desensitization induce
+distinct conformational
+changes at the extracellular-transmembrane domain interface of the
+glycine receptor</article-title>. <source>J. Biol. Chem.</source>
+<year>2011</year>, <volume>286</volume>, <fpage>38814</fpage>–<lpage>38824</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M111.273631</pub-id>.<pub-id pub-id-type="pmid">21917927</pub-id><pub-id pub-id-type="pmcid">PMC3207466</pub-id></mixed-citation></ref><ref id="ref58"><mixed-citation publication-type="journal" id="cit58"><name name-style="western"><surname>Xiu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Hanek</surname><given-names>A. P.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Lester</surname><given-names>H. A.</given-names></name>; <name name-style="western"><surname>Dougherty</surname><given-names>D. A.</given-names></name>
+<article-title>A unified
+view of the role of electrostatic interactions in modulating the gating
+of Cys loop receptors</article-title>. <source>J. Biol. Chem.</source>
+<year>2005</year>, <volume>280</volume>, <fpage>41655</fpage>–<lpage>41666</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M508635200</pub-id>.<pub-id pub-id-type="pmid">16216879</pub-id></mixed-citation></ref><ref id="ref59"><mixed-citation publication-type="journal" id="cit59"><name name-style="western"><surname>Kim</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Gharpure</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Teng</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhuang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Howard</surname><given-names>R. J.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Noviello</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Walsh</surname><given-names>R. M.</given-names><suffix>Jr.</suffix></name>; <name name-style="western"><surname>Lindahl</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Hibbs</surname><given-names>R. E.</given-names></name>
+<article-title>Shared structural
+mechanisms of general anaesthetics
+and benzodiazepines</article-title>. <source>Nature</source>
+<year>2020</year>, <volume>585</volume>, <fpage>303</fpage>–<lpage>308</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-020-2654-5</pub-id>.<pub-id pub-id-type="pmid">32879488</pub-id><pub-id pub-id-type="pmcid">PMC7486282</pub-id></mixed-citation></ref><ref id="ref60"><mixed-citation publication-type="book" id="cit60"><person-group person-group-type="allauthors"><name name-style="western"><surname>Jonas</surname><given-names>P.</given-names></name></person-group>, <article-title>Fast Application
+of Agonists to Isolated Membrane Patches</article-title>. In <source>Single-Channel Recording</source><italic toggle="yes">;</italic><person-group person-group-type="editor"><name name-style="western"><surname>Sakmann</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Neher</surname><given-names>E.</given-names></name></person-group>, Eds. <publisher-name>Springer US</publisher-name>: <publisher-loc>Boston, MA</publisher-loc>, <year>1995</year>; pp. <fpage>231</fpage>–<lpage>243</lpage>.</mixed-citation></ref><ref id="ref61"><mixed-citation publication-type="journal" id="cit61"><name name-style="western"><surname>Mozrzymas</surname><given-names>J. W.</given-names></name>; <name name-style="western"><surname>Barberis</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Mercik</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Z·arnowska</surname><given-names>E. D.</given-names></name>
+<article-title>Binding
+Sites, Singly Bound States, and Conformation Coupling Shape GABA-Evoked
+Currents</article-title>. <source>J. Neurophysiol.</source>
+<year>2003</year>, <volume>89</volume>, <fpage>871</fpage>–<lpage>883</lpage>. <pub-id pub-id-type="doi">10.1152/jn.00951.2002</pub-id>.<pub-id pub-id-type="pmid">12574465</pub-id></mixed-citation></ref><ref id="ref62"><mixed-citation publication-type="journal" id="cit62"><name name-style="western"><surname>Jackson</surname><given-names>M. B.</given-names></name>; <name name-style="western"><surname>Wong</surname><given-names>B. S.</given-names></name>; <name name-style="western"><surname>Morris</surname><given-names>C. E.</given-names></name>; <name name-style="western"><surname>Lecar</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Christian</surname><given-names>C. N.</given-names></name>
+<article-title>Successive
+openings of the same acetylcholine receptor channel are correlated
+in open time</article-title>. <source>Biophys. J.</source>
+<year>1983</year>, <volume>42</volume>, <fpage>109</fpage>–<lpage>114</lpage>. <pub-id pub-id-type="doi">10.1016/S0006-3495(83)84375-6</pub-id>.<pub-id pub-id-type="pmid">6301575</pub-id><pub-id pub-id-type="pmcid">PMC1329209</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

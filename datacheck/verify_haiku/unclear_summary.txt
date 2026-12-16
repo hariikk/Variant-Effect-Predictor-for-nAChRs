@@ -1,0 +1,35 @@
+rows: 136 | quote verified (all verdicts): 99.2%
+outcome
+unusable:drug_pharmacology_only    40
+usable_keep                        30
+unusable:mixed_or_conflicting      18
+usable_relabel                     15
+unusable:variant_not_in_text       11
+unusable:compound_only             10
+unusable:no_functional_data         8
+unusable:other                      4
+
+by db label:
+outcome        unusable  usable_keep  usable_relabel
+effect                                              
+GOF                  17            1               3
+LOF                  42           14              11
+No net effect        32           15               1
+
+by species:
+outcome  unusable  usable_keep  usable_relabel
+species                                       
+human          50           23               8
+mouse          10            3               6
+rat            31            4               1
+
+papers: 54
+paper_class
+waste (no usable row)    34
+fully usable             10
+partly usable            10
+paper_class
+fully usable             22
+partly usable            44
+waste (no usable row)    70
+-> C:\Users\harik\Downloads\Computational Chemistry\Variant-Effect-Predictor-for-nAChRs\datacheck\verify_haiku\sonnet_unclear_review.xlsx

@@ -1,0 +1,661 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Brief Bioinform</journal-id><journal-id journal-id-type="iso-abbrev">Brief Bioinform</journal-id><journal-id journal-id-type="pmc-domain-id">721</journal-id><journal-id journal-id-type="pmc-domain">bib</journal-id><journal-id journal-id-type="nlm-id">100912837</journal-id><journal-id journal-id-type="publisher-id">bib</journal-id><journal-title-group><journal-title>Briefings in Bioinformatics</journal-title></journal-title-group><issn pub-type="ppub">1467-5463</issn><issn pub-type="epub">1477-4054</issn><publisher><publisher-name>Oxford University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC12805254</article-id><article-id pub-id-type="pmcid-ver">PMC12805254.1</article-id><article-id pub-id-type="pmcaid">12805254</article-id><article-id pub-id-type="pmcaiid">12805254</article-id><article-id pub-id-type="pmid">41537309</article-id><article-id pub-id-type="doi">10.1093/bib/bbaf719</article-id><article-id pub-id-type="publisher-id">bbaf719</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Problem Solving Protocol</subject></subj-group><subj-group subj-group-type="category-taxonomy-collection"><subject>AcademicSubjects/SCI01060</subject></subj-group></article-categories><title-group><article-title>GPCRact: a hierarchical framework for predicting ligand-induced GPCR activity via allosteric communication modeling</article-title></title-group><contrib-group><contrib contrib-type="author"><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8473-0806</contrib-id><name name-style="western"><surname>Son</surname><given-names initials="H">Hyojin</given-names></name><aff>
+<institution>Department of Bio and Brain Engineering, Korea Advanced Institute of Science and Technology (KAIST)</institution>, <addr-line>291 Daehak-ro, Yuseong-gu, Daejeon 34141</addr-line>, <country country="KR">Republic of Korea</country></aff></contrib><contrib contrib-type="author" corresp="yes"><name name-style="western"><surname>Yi</surname><given-names initials="GS">Gwan-Su</given-names></name><xref rid="cor1" ref-type="corresp" /><aff>
+<institution>Department of Bio and Brain Engineering, Korea Advanced Institute of Science and Technology (KAIST)</institution>, <addr-line>291 Daehak-ro, Yuseong-gu, Daejeon 34141</addr-line>, <country country="KR">Republic of Korea</country></aff></contrib></contrib-group><author-notes><corresp id="cor1">Corresponding author. Department of Bio and Brain Engineering, Korea Advanced Institute of Science and Technology (KAIST), 291 Daehak-ro, Yuseong-gu, Daejeon 34141, Republic of Korea. E-mail: <email>gwansuyi@kaist.ac.kr</email></corresp></author-notes><pub-date pub-type="collection"><month>1</month><year>2026</year></pub-date><pub-date pub-type="epub" iso-8601-date="2026-01-15"><day>15</day><month>1</month><year>2026</year></pub-date><volume>27</volume><issue>1</issue><issue-id pub-id-type="pmc-issue-id">504440</issue-id><elocation-id>bbaf719</elocation-id><history><date date-type="received"><day>09</day><month>10</month><year>2025</year></date><date date-type="rev-recd"><day>30</day><month>11</month><year>2025</year></date><date date-type="accepted"><day>17</day><month>12</month><year>2025</year></date></history><pub-history><event event-type="pmc-release"><date><day>15</day><month>01</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>16</day><month>01</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-01-16 17:25:13.507"><day>16</day><month>01</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© The Author(s) 2026. Published by Oxford University Press.</copyright-statement><copyright-year>2026</copyright-year><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>This is an Open Access article distributed under the terms of the Creative Commons Attribution License (<ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>), which permits unrestricted reuse, distribution, and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="bbaf719.pdf" /><self-uri ns1:href="bbaf719.pdf" /><abstract><title>Abstract</title><p>Accurate prediction of ligand-induced activity for G-protein-coupled receptors (GPCRs) is a cornerstone of drug discovery, yet it is challenged by the need to model allosteric communication—the long-range signaling linking ligand binding to distal conformational changes. Prevailing sequence-based models often fail to capture these three-dimensional dynamics, a limitation frequently masked by averaged performance on simpler Class A targets. To address this, we introduce GPCRact, a novel framework that models the biophysical principles of allosteric modulation in GPCR activation. It first constructs a high-resolution, three-dimensional structure-aware graph from the heavy-atom coordinates of functionally critical residues at binding and allosteric sites. A dual attention architecture then captures the activation process: cross-attention encodes the initial ligand-protein interaction at the binding site, whereas self-attention learns the subsequent intra-protein signal propagation. This hierarchical architecture is built upon an E(n)-Equivariant Graph Neural Network (EGNN) to explicitly model conformational consequences of ligand binding, and is further refined with a tailored loss function and inference logic to mitigate error propagation. Underpinned by GPCRactDB, a comprehensive database we constructed for this study, GPCRact not only achieves state-of-the-art performance but also demonstrates robustly superior accuracy on a curated benchmark of allosterically complex receptors where existing models systematically underperform. Crucially, analysis of the learned attention weights confirms that the model identifies biologically validated allosteric pathways, offering a significant step toward resolving the black box nature of previous methods. Thus, GPCRact provides a more accurate, interpretable, and mechanistically-grounded solution to a long-standing challenge, paving the way for effective structure-guided drug discovery.</p></abstract><abstract abstract-type="graphical"><title>Graphical Abstract</title><p>
+<fig position="float" id="ga1" orientation="portrait"><label>Graphical Abstract</label><graphic position="float" orientation="portrait" ns1:href="bbaf719ga1.jpg" /></fig>
+</p></abstract><kwd-group><kwd>G-protein-coupled receptors (GPCRs)</kwd><kwd>allosteric communication</kwd><kwd>graph neural network</kwd><kwd>interpretable AI</kwd><kwd>drug discovery</kwd></kwd-group><funding-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>National Research Foundation of Korea</institution><institution-id institution-id-type="DOI">10.13039/501100003725</institution-id></institution-wrap>
+</funding-source></award-group><award-group award-type="grant"><funding-source>
+<institution-wrap><institution>Korea government (MSIT)</institution></institution-wrap>
+</funding-source><award-id>RS-2025-24533057</award-id></award-group></funding-group><counts><page-count count="13" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec3"><title>Introduction</title><p>G-protein-coupled receptors (GPCRs) constitute the largest family of therapeutic targets, mediating a vast array of physiological processes and accounting for approximately 34% of all FDA-approved drugs [<xref rid="ref1" ref-type="bibr">1</xref>]. However, their pharmacological complexity presents a significant bottleneck for traditional drug discovery, necessitating computational approaches to efficiently navigate the vast chemical space for lead identification and optimization [<xref rid="ref2" ref-type="bibr">2</xref>]. Structure-based drug discovery has been transformed by recent breakthroughs in deep learning, notably AlphaFold2 [<xref rid="ref3" ref-type="bibr">3</xref>] for protein structure prediction and AlphaFold3 [<xref rid="ref4" ref-type="bibr">4</xref>] for modeling biomolecular interactions. Despite these advances, a critical challenge persists: predicting the functional consequences of ligand binding. GPCR function is governed not by static structures alone but by ligand-induced conformational dynamics and long-range allosteric pathways that link the binding pocket to distal intracellular signaling domains [<xref rid="ref5" ref-type="bibr">5</xref>]. Consequently, accurately predicting ligand-induced GPCR activity—whether a compound acts as an agonist or antagonist—based on its receptor interaction remains a fundamental challenge in computational biology and drug design.</p><p>Fundamentally addressing this challenge requires moving beyond a simplistic binary classification of active or inactive states to define the biophysical basis of GPCR activation. This functional state is not an abstract label but instead is defined by three-dimensional conformational changes at the Ångström-scale. Our analysis of hundreds of GPCR structures revealed a conserved biophysical signature of activation: significant outward displacement of transmembrane helix 6 (TM6) and corresponding inward movement of transmembrane helix 7 (TM7) (<xref rid="f1" ref-type="fig">Fig. 1</xref>). Specifically, the C<inline-formula><tex-math notation="LaTeX" id="ineq02">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> distance between key residues R3.50 and E6.30 increases from approximately 13 Å in the inactive state to 17 Å upon activation, creating the intracellular cavity for G-protein engagement. Conversely, the distance from R3.50 to Y7.53 decreases from approximately 18 Å to 15 Å, stabilizing the conserved NPxxY motif in its active conformation. These specific, measurable structural transitions constitute the physical hallmarks of allosteric activation [<xref rid="ref6" ref-type="bibr">6</xref>]. This reframes the prediction task from a simple classification problem to one of modeling this precise conformational shift.</p><fig position="float" id="f1" orientation="portrait"><label>Figure 1</label><caption><p>Conformational changes upon GPCR activation. Box plots comparing key inter-helical C<inline-formula><tex-math notation="LaTeX" id="ineq07">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> distances between antagonist-bound (inactive) and agonist-bound (active) GPCR structures. (A) Outward displacement of transmembrane helix 6 (TM6) relative to TM3, measured from residue R3.50. (B) Inward movement of transmembrane helix 7 (TM7) relative to TM3, measured from residue R3.50. Statistical significance was determined by a two-sided Welch’s t-test.</p></caption><graphic position="float" orientation="portrait" ns1:href="bbaf719f1.jpg"><alt-text>Two box plots comparing inter-helical distances in Angstroms. Panel A shows the outward displacement of TM6, where the agonist-bound group (active) has a higher median distance of approximately 17 Angstroms compared to the antagonist-bound group. Panel B shows the inward movement of TM7, where the agonist-bound group has a lower median distance than the antagonist-bound group.</alt-text></graphic></fig><p>Existing computational paradigms for activity prediction, while advancing scalability and efficiency, are fundamentally disconnected from this biophysical principle. Predominant sequence-based models, such as DeepREAL [<xref rid="ref7" ref-type="bibr">7</xref>] and AiGPro [<xref rid="ref8" ref-type="bibr">8</xref>], are inherently limited by their reliance on one-dimensional representations, leading to three primary flaws. First, they discard the explicit 3D coordinates constituting the physical medium of allostery, resulting in a loss of the biophysical ground truth. Even sophisticated attempts to mitigate this, such as AiGPro’s use of multiple sequence alignments (MSAs) indexed by the Ballesteros-Weinstein (BW) system [<xref rid="ref9" ref-type="bibr">9</xref>], cannot overcome this core limitation. Second, they create a representation mismatch—treating ligands at the atom level while abstracting the protein to the residue level—thereby precluding the model from learning physically meaningful interactions. Third, they operate as black boxes, offering no mechanistically interpretable insight into the allosteric pathway. In contrast, structure-based approaches, exemplified by the GPCR-IPL score [<xref rid="ref10" ref-type="bibr">10</xref>], directly incorporate pocket-level features from 3D structures. However, their reliance on static snapshots renders them fundamentally unable to model the dynamics of activation—a critical failure to capture the conformational shifts essential to function. Furthermore, their dependence on a small set of resolved complexes leads to a lack of generalizability, severely restricting their utility for large-scale benchmarking. In essence, neither paradigm is designed to learn the process of allosteric activation. It is also crucial to distinguish our predictive framework from classical analytical frameworks for allostery. Biophysical methods, encompassing graph-theoretic approaches such as Protein Contact Networks (PCN) [<xref rid="ref11" ref-type="bibr">11</xref>] and Protein Structure Networks (PSN) [<xref rid="ref12" ref-type="bibr">12</xref>], as well as dynamic profiling techniques like Elastic Network Models (ENM) [<xref rid="ref13" ref-type="bibr">13</xref>] and Perturbation Response Scanning (PRS) [<xref rid="ref14" ref-type="bibr">14</xref>], are powerful analytical tools. They are designed to characterize the intrinsic, state-dependent dynamics and potential communication pathways within a single, known protein structure or conformational state. However, they are not predictive frameworks designed to classify the functional outcome (i.e. agonism or antagonism) resulting from an interaction with a novel, uncharacterized ligand.</p><p>To bridge this critical gap—the lack of a predictive framework that models ligand-induced allosteric communication—we introduce GPCRact, a mechanistically grounded framework that models the key biophysical principles governing GPCR activation: 3D structure, allosteric communication, and the conformational changes leading to a functional state. To address data fragmentation, we first constructed GPCRactDB, a comprehensive database integrating functional and structural information for hundreds of human GPCRs. Leveraging this database, GPCRact introduces three core innovations. First, it constructs a high-resolution structural graph using the heavy-atom coordinates of key residues to precisely capture atomic-level interactions. Second, a dual attention architecture emulates the biological hierarchy of activation: cross-attention models initial ligand-protein interactions at the binding site, while self-attention propagates the allosteric signal to distal domains. This architecture is complemented by a tailored loss function and an inference logic designed to mitigate error propagation across binding and activity predictions. Third, it employs an E(n)-equivariant graph neural network (EGNN) [<xref rid="ref15" ref-type="bibr">15</xref>] that operates directly on atomic coordinates, preserving crucial geometric information to learn features representative of the structural changes inherent to activation. This integrated approach yields superior predictive performance, particularly for allosterically complex receptors where previous models have systematically underperformed. Moreover, analysis of learned attention weights confirms alignment with validated allosteric pathways. GPCRact thus offers a predictive framework that prioritizes both accuracy and mechanistic transparency, advancing structure-guided drug discovery for diverse GPCR targets.</p></sec><sec id="sec4"><title>Materials and methods</title><sec id="sec5"><title>Construction of GPCRactDB</title><p>To build a unified resource for ligand-induced GPCR activity prediction, we constructed GPCRactDB by integrating functional annotations and structural data from public repositories, including DrugBank [<xref rid="ref16" ref-type="bibr">16</xref>], GPCRdb [<xref rid="ref17" ref-type="bibr">17</xref>], and ChEMBL [<xref rid="ref18" ref-type="bibr">18</xref>]. This process involved developing a robust pipeline to annotate the mode of action (MoA) for each interaction. For unstructured bioassay descriptions, particularly those from PubChem [<xref rid="ref19" ref-type="bibr">19</xref>], a dictionary-based named entity recognition (NER) process was employed to parse and classify activity data. To establish a clear functional cutoff for our classification task, all dose–response values (e.g. <inline-formula><tex-math notation="LaTeX" id="ineq08">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${IC}_{50},{EC}_{50},{K}_i,{K}_d$\end{document}</tex-math></inline-formula>) were standardized to <inline-formula><tex-math notation="LaTeX" id="ineq09">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\mu} \mathrm{M}$\end{document}</tex-math></inline-formula>, and a threshold of 10<inline-formula><tex-math notation="LaTeX" id="ineq10">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\mu} \mathrm{M}$\end{document}</tex-math></inline-formula> was applied to distinguish binders (agonists or antagonists) from nonbinders. To ensure data consistency, all the compound and protein identifiers were mapped to standardized formats (InChIKey and UniProt accessions [<xref rid="ref20" ref-type="bibr">20</xref>], respectively). Conflicting MoA annotations for a given ligand-GPCR pair were systematically resolved through a majority voting scheme, with the remaining conflicts addressed by manual curation (see <xref rid="sup1" ref-type="supplementary-material">Supplementary Methods; SM1</xref>).</p><p>Concurrently, structural entries were downloaded in mmCIF format from the RCSB PDB [<xref rid="ref21" ref-type="bibr">21</xref>] and processed via Biopython [<xref rid="ref22" ref-type="bibr">22</xref>]. For each entry, the primary GPCR chain was identified via local sequence alignment (Smith-Waterman [<xref rid="ref23" ref-type="bibr">23</xref>] with the BLOSUM62 [<xref rid="ref24" ref-type="bibr">24</xref>] matrix) against its corresponding UniProt sequence. Ligands were identified from HETATM records, filtered to remove nondrug-like molecules, and assigned standardized InChIKeys. The final step involved annotating each structure using our curated MoA data. Our classification focused on agonism and antagonism, as these two MoAs account for approximately 95% of approved GPCR-targeting drugs [<xref rid="ref17" ref-type="bibr">17</xref>]. Details on the handling of all MoA categories (including partial agonists, inverse agonists, and allosteric modulators) are provided in SM 1.4. Additionally, structures determined in complex with auxiliary proteins were excluded to avoid induced-fit effects that would require separate modeling.</p></sec><sec id="sec6"><title>Biophysical analysis of GPCR activation signatures</title><p>To define the structural hallmarks of GPCR activation, a systematic analysis was performed on the agonist-bound and antagonist-bound holo structures from GPCRactDB. For structural and sequential correspondence, all structures were superimposed on their transmembrane (TM) domains, and the residues were indexed using the BW numbering scheme retrieved from GPCRdb. The conformational change was quantified using two distinct distance metrics relative to the highly conserved R3.50 residue on TM3 [<xref rid="ref25" ref-type="bibr">25</xref>]. The first metric, capturing the outward displacement of TM6, measured the C<inline-formula><tex-math notation="LaTeX" id="ineq11">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> distance from R3.50 to the geometric centroid of key residues on TM6 (E/D6.30, R/K6.34, T/S6.48). The second metric similarly quantified the inward movement of TM7 by measuring the distance from R3.50 to the geometric centroid of key residues on TM7 (Y7.49, I/L7.50, Y7.53). The distributions of the agonist- versus antagonist-bound structures were then compared using a two-sided Welch’s t-test, as depicted in the Introduction (<xref rid="f1" ref-type="fig">Fig. 1</xref>).</p></sec><sec id="sec7"><title>The GPCRact modeling framework</title><sec id="sec8"><title>Overall architecture</title><p>GPCRact is a two-stage, hierarchical deep learning framework designed to model the biophysical process of GPCR activation, from local ligand binding to global allosteric effects (<xref rid="f2" ref-type="fig">Fig. 2</xref>). Its architecture comprises two specialized modules that operate sequentially. Stage 1, the Interaction Module, processes graphs of the ligand and the protein’s binding site to produce a binary prediction of the binding event and an interaction signal. The interaction signal consists of the binding site residues’ feature vectors updated via cross-attention with the ligand. In Stage 2, the Allosteric Propagation Module uses this signal to predict the ligand’s functional activity. The transfer of the interaction signal is controlled by a dynamic gating mechanism before being integrated with the full protein graph. The signal is subsequently propagated throughout the protein structure via a local EGNN and global self-attention [<xref rid="ref26" ref-type="bibr">26</xref>] layers, enabling the model to learn the end-to-end allosteric communication pathway.</p><fig position="float" id="f2" orientation="portrait"><label>Figure 2</label><caption><p>Hierarchical architecture of the GPCRact framework. The model predicts ligand-induced GPCR activity in a two-stage process. Stage 1 (binding): an interaction module uses E(n)-Equivariant graph neural networks (EGNNs) to encode ligand and binding site graphs. Bidirectional cross-attention then models their interaction to predict the binding status (binder/nonbinder) and generate an interaction signal. Stage 2 (activity): For the predicted binders, the interaction signal is injected into the full protein graph. An Allosteric propagation module, using local (EGNN) and global (self-attention) layers, then predicts the final functional activity (agonist/antagonist).</p></caption><graphic position="float" orientation="portrait" ns1:href="bbaf719f2.jpg"><alt-text>A schematic diagram illustrating the model architecture. The left panel labelled Stage 1 shows ligand and protein graphs entering an interaction module with cross-attention to output a binding probability. The right panel labeled Stage 2 shows the interaction signal passing through an Allosteric Propagation Module containing EGNN and self-attention layers to output agonist or antagonist probabilities.</alt-text></graphic></fig></sec><sec id="sec9"><title>Input representation: atomistic structural graphs</title><p>GPCRact uses atomistic graph representations for both proteins <inline-formula><tex-math notation="LaTeX" id="ineq12">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left({G}_p\right)$\end{document}</tex-math></inline-formula> and ligands <inline-formula><tex-math notation="LaTeX" id="ineq13">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left({G}_l\right)$\end{document}</tex-math></inline-formula> to resolve the feature mismatch of prior models. To ensure computational tractability, the protein graph <inline-formula><tex-math notation="LaTeX" id="ineq14">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${G}_p$\end{document}</tex-math></inline-formula> is constructed as a functionally critical subgraph. Specifically, we define two functional regions—a consensus Binding Site (cBS) and a consensus Allosteric Site (cAS)—and construct <inline-formula><tex-math notation="LaTeX" id="ineq14a">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${G}_p$\end{document}</tex-math></inline-formula> from their union. The cBS comprises all residues within 4.0 Å of a bound ligand, while the cAS consists of the top 100 residues ranked by their mean C<inline-formula><tex-math notation="LaTeX" id="ineq15">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> displacement between the receptor's apo and holo states. These sites are derived from a comprehensive analysis of all available experimental holo structures for each receptor, establishing a stable and representative structural prior. We validated that this consensus-based definition is robust, as the sites are highly consistent across diverse ligand-bound structures (<xref rid="sup1" ref-type="supplementary-material">Fig. S1</xref>). Each node is described by a 37-dimensional feature vector encoding residue identity, site membership (cBS or cAS), atomic coordinates, and atomic role (C<inline-formula><tex-math notation="LaTeX" id="ineq15a">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> versus sidechain) (<xref rid="sup1" ref-type="supplementary-material">Table S2</xref>). For the final graph representation, nodes are instantiated at the C<inline-formula><tex-math notation="LaTeX" id="ineq15b">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> atom of each residue and supplemented with key functional sidechain atoms selected to capture specific chemical properties (<xref rid="sup1" ref-type="supplementary-material">Table S3</xref>). The edges in the graph connect the k-Nearest Neighbors (k = 64) for each node in 3D space (<xref rid="sup1" ref-type="supplementary-material">Table S4</xref>). The ligand graph<inline-formula><tex-math notation="LaTeX" id="ineq20">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left({G}_l\right)$\end{document}</tex-math></inline-formula> is a complete molecular graph constructed from a 3D conformer generated from its SMILES string via the ETKDG method [<xref rid="ref27" ref-type="bibr">27</xref>]. Ligand nodes (heavy atoms) are characterized by a 19-dimensional vector encoding elemental and chemical properties, while edges represent covalent bonds.</p></sec><sec id="sec10"><title>Stage 1: interaction module for binding prediction</title><p>The Interaction Module computes a binary prediction for the binding event based on the initial protein-ligand recognition. It takes the atomistic graphs of the ligand<inline-formula><tex-math notation="LaTeX" id="ineq21">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left({G}_l\right)$\end{document}</tex-math></inline-formula> and only the protein’s binding site subgraph as input. First, separate EGNN encoders process each graph independently to generate initial 3D-aware node embeddings. A bidirectional cross-attention mechanism is then employed, where the protein binding site nodes and ligand nodes mutually update their representations by attending to each other’s features. The resulting context-aware embeddings for the binding site and the ligand are then pooled into fixed-size vectors, concatenated, and passed through a multilayer perceptron (MLP), termed the binding head, to yield a single logit for the binding prediction. The feature vectors of the protein binding site nodes, updated via this cross-attention process, constitute the interaction signal passed to Stage 2.</p></sec><sec id="sec11"><title>Stage 2: allosteric propagation module for activity prediction</title><p>The Allosteric Propagation Module is tasked with modeling the signal transduction process from the binding site to distal regions to predict the final functional outcome. The module first receives the interaction signal from Stage 1, which is dynamically modulated by the gating mechanism. Specifically, the signal magnitude is scaled by the binding probability predicted in Stage 1. This gated signal is then injected into the full protein graph<inline-formula><tex-math notation="LaTeX" id="ineq22">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left({G}_p\right)$\end{document}</tex-math></inline-formula> via an element-wise addition to the feature vectors of the binding site nodes. The propagation of this initial perturbation is modeled through a two-step process. First, a series of EGNN layers perform local, structure-aware message passing from the binding site to spatially adjacent residues. Following this, self-attention layers are applied to capture long-range, global interactions across the entire protein structure, yielding a final global conformational state representation. This representation is then pooled and passed to the activity head, an MLP that outputs the final logits for agonist versus antagonist classification.</p></sec></sec><sec id="sec12"><title>Model training and inference strategy</title><sec id="sec13"><title>Hierarchical multitask training</title><p>GPCRact is trained using a hierarchical multitask strategy designed to optimize its two specialized modules concurrently. The framework jointly learns two distinct tasks: (i) a binary classification task for binding prediction, performed by the binding head, and (ii) a binary classification task for activity prediction (agonist versus antagonist), performed by the activity head. While the binding head is trained on all samples, the training of the activity head is conditional. Specifically, a loss mask is applied during each training step, ensuring that the activity loss<inline-formula><tex-math notation="LaTeX" id="ineq23">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left({\mathcal{L}}_{act}\right)$\end{document}</tex-math></inline-formula> is computed and backpropagated only for samples with a ground-truth label of binder. This approach specializes the activity head for its intended function—distinguishing between agonism and antagonism—without being confounded by nonbinding samples during training. The final objective is a composite loss, defined as the weighted sum of the losses from both tasks:<inline-formula><tex-math notation="LaTeX" id="ineq24">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathcal{L}}_{total}={\mathcal{L}}_{bind}+\lambda \cdot{\mathcal{L}}_{act},$\end{document}</tex-math></inline-formula> where <inline-formula><tex-math notation="LaTeX" id="ineq25">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\lambda$\end{document}</tex-math></inline-formula> is a hyperparameter balancing the two tasks.</p></sec><sec id="sec14"><title>Loss functions and optimization</title><p>The binding loss<inline-formula><tex-math notation="LaTeX" id="ineq26">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left({\mathcal{L}}_{bind}\right)$\end{document}</tex-math></inline-formula> is calculated using a Binary Cross-Entropy function on the single logit output from the binding head. The activity loss<inline-formula><tex-math notation="LaTeX" id="ineq27">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\left({\mathcal{L}}_{act}\right)$\end{document}</tex-math></inline-formula>, computed conditionally only for ground-truth binders, uses a Cross-Entropy function on the two-logit output from the activity head. A key limitation in this hierarchical framework is that a binding false negative (FN) in Stage 1—a true binder incorrectly predicted as a nonbinder—prematurely terminates the prediction process, precluding any opportunity for the activity head to evaluate its functional effect. To address this bottleneck, we implemented an error-correcting weight scheme that applies a penalty weight (<inline-formula><tex-math notation="LaTeX" id="ineq28">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${w}_{FN}=1.5$\end{document}</tex-math></inline-formula>) to the activity loss of binding FN samples. This strategy is designed to compensate for the attenuated signal from the gating mechanism for these specific samples; the increased loss forces the activity head to become more sensitive and learn from these low-signal inputs, creating a training dynamic that encourages cooperative error correction. Architectural hyperparameters were determined through sensitivity analysis (<xref rid="sup1" ref-type="supplementary-material">Table S4</xref>). The model was trained end-to-end by minimizing the composite loss<inline-formula><tex-math notation="LaTeX" id="ineq29">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathcal{L}}_{total}$\end{document}</tex-math></inline-formula> using the AdamW optimizer with a learning rate of <inline-formula><tex-math notation="LaTeX" id="ineq30">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$1\bullet{10}^{-4}$\end{document}</tex-math></inline-formula> and a weight decay of <inline-formula><tex-math notation="LaTeX" id="ineq31">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$1\bullet{10}^{-5}$\end{document}</tex-math></inline-formula> (<xref rid="sup1" ref-type="supplementary-material">Table S5</xref>).</p></sec><sec id="sec15"><title>Inference logic</title><p>The final prediction (nonbinder, agonist, or antagonist) is determined via a hierarchical inference process. First, the binding probability, <inline-formula><tex-math notation="LaTeX" id="ineq32">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${P}_{bind}$\end{document}</tex-math></inline-formula>, from the binding head is compared to a primary threshold<inline-formula><tex-math notation="LaTeX" id="ineq33">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\Big({\mathrm{\tau}}_{bind}=$\end{document}</tex-math></inline-formula> 0.5 <inline-formula><tex-math notation="LaTeX" id="ineq34">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\Big)$\end{document}</tex-math></inline-formula>. If <inline-formula><tex-math notation="LaTeX" id="ineq35">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${P}_{bind}&lt;{\mathrm{\tau}}_{bind}$\end{document}</tex-math></inline-formula>, the compound is classified as a nonbinder. Otherwise, the prediction is determined by the activity head. To mitigate the impact of uncertain binding FNs, this baseline rule is supplemented by a confidence-based rescue logic. This logic overrides the initial nonbinder classification if two conditions are met: (i)<inline-formula><tex-math notation="LaTeX" id="ineq36">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${P}_{bind}$\end{document}</tex-math></inline-formula> falls within a predefined uncertainty range [0.4, 0.5], and (ii) the activity head’s Softmax probability for either an agonist or antagonist class exceeds a confidence threshold (<inline-formula><tex-math notation="LaTeX" id="ineq37">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathrm{\tau}}_{conf}=0.95;$\end{document}</tex-math></inline-formula>  <xref rid="sup1" ref-type="supplementary-material">Table S5</xref>. This mechanism allows the model to leverage global allosteric information from the activity head to correct for local uncertainties in the binding head, thereby recovering challenging FN samples. The optimal values for the logic’s hyperparameters were determined via a grid search on the validation set (<xref rid="sup1" ref-type="supplementary-material">Fig. S9C</xref>).</p></sec></sec><sec id="sec16"><title>Model evaluation and benchmarking</title><sec id="sec17"><title>Dataset split</title><p>The final dataset, used for modeling was curated from GPCRactDB to include 195,989 high-confidence interactions, focusing on three classes: full agonists, antagonists, and nonbinders (<xref rid="sup1" ref-type="supplementary-material">Table S1</xref>). To rigorously assess generalizability to novel chemotypes, the dataset was partitioned using a stringent scaffold-based splitting strategy [<xref rid="ref28" ref-type="bibr">28</xref>]. First, Bemis-Murcko scaffolds [<xref rid="ref29" ref-type="bibr">29</xref>] were generated for all ligands and clustered using the Butina algorithm [<xref rid="ref30" ref-type="bibr">30</xref>] based on Tanimoto similarity of ECFP4 [<xref rid="ref31" ref-type="bibr">31</xref>] fingerprints. For the test set allocation, entire ligand clusters were assigned exclusively to the test set until approximately 20% of the data was secured. Crucially, this cluster-based selection was stratified to ensure that class proportions remained representative of the overall dataset while preventing information leakage. Subsequently, the remaining data were randomly divided into training and validation sets at an 80:20 ratio, while preserving overall class proportions.</p></sec><sec id="sec18"><title>Allosteric complexity benchmark</title><p>Given that allosteric modulation is a critical feature for numerous GPCR targets, we designed a benchmark that quantifies each receptor’s allosteric complexity. This complexity was determined by the number of Allosteric Site (AS) residues. For this benchmark, the AS was defined by comparing a receptor’s apo and holo structures; any residue where at least one heavy atom moved more than 4.0 Å between these two states was considered part of the AS after excluding residues that formed the direct binding site.</p></sec><sec id="sec19"><title>Evaluation metrics</title><p>The primary evaluation metric for all the tasks was Balanced Accuracy, chosen for its robustness to class imbalance. The performance was assessed for binary binding prediction, conditional activity prediction, and final three-class prediction (nonbinder, agonist, antagonist). For a comprehensive assessment, we also report Precision, Recall, F1-Score, and Specificity.</p></sec></sec><sec id="sec20"><title>Mechanistic interpretability analysis</title><p>To interpret the model’s learned mechanisms, we analyzed the self-attention weights from the Allosteric Propagation Module. The detailed protocols for weight extraction, quantification, and 3D visualization of allosteric pathways are described in the <xref rid="sup1" ref-type="supplementary-material">SM6</xref>.</p></sec></sec><sec id="sec21"><title>Results</title><sec id="sec22"><title>Sequence-based approaches fail to capture the structural dynamics of activation</title><p>Prevailing models for GPCR activity prediction, such as AiGPro and DeepREAL, are limited by their reliance on MSAs. This approach introduces three critical flaws—concerning the input representation, learning signal, and interaction mechanism—that render the models unable to capture essential structural dynamics.</p><p>First, MSA inputs fail to preserve the receptor’s 3D folding, even with sophisticated BW numbering schemes in AiGPro. Across 94 representative apo GPCR structures, true 3D C<inline-formula><tex-math notation="LaTeX" id="ineq39">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> distances were weakly correlated with 1D MSA separations (median PCC = 0.228; <xref rid="f3" ref-type="fig">Fig. 3A</xref>). This discrepancy highlights an inherent loss of spatial information, evident in the contrast between 3D distance and contact maps (<xref rid="sup1" ref-type="supplementary-material">Fig. S2</xref>).</p><fig position="float" id="f3" orientation="portrait"><label>Figure 3</label><caption><p>Weak correlation of sequence-based features with GPCR structural dynamics. Analysis of multiple sequence alignments (MSAs) used in sequence-based models. (A) Pearson correlation coefficient (PCC) between MSA residue separation and 3D C<inline-formula><tex-math notation="LaTeX" id="ineq40">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> distance (median PCC = 0.228). (B) Correlation between MSA sequence conservation and C<inline-formula><tex-math notation="LaTeX" id="ineq41">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> displacement during activation (median PCC = −0.108). (C) Area under the receiver operating characteristic (AUROC) for a representative model (AiGPro) cross-attention mechanism identifying binding site residues (median AUROC = 0.497).</p></caption><graphic position="float" orientation="portrait" ns1:href="bbaf719f3.jpg"><alt-text>Three statistical plots analyzing sequence-based features. Panel A is a scatter plot showing scattered dots with a weak positive trend between MSA residue separation and 3D distance. Panel B is a scatter plot showing a negative trend between sequence conservation and structural displacement. Panel C is a ROC curve where the line lies close to the diagonal, indicating performance near random chance.</alt-text></graphic></fig><p>Second, the MSA-derived signal of evolutionary conservation negatively correlates with functional activation dynamics. A position’s conservation score, calculated via Shannon Entropy [<xref rid="ref32" ref-type="bibr">32</xref>], was inversely associated with its mean C<inline-formula><tex-math notation="LaTeX" id="ineq42">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> displacement upon activation (median PCC = −0.108; <xref rid="f3" ref-type="fig">Fig. 3B</xref>). This indicates that the models are biased to prioritize structurally static residues, systematically ignoring the dynamic regions essential for function.</p><p>Third, cross-attention mechanisms, which are designed to learn protein-ligand interactions, do not reliably identify physical binding sites. To permit mechanistic analysis, we retrained an AiGPro model and evaluated its attention patterns on a benchmark of 1940 GPCR-ligand pairs. The model’s ability to distinguish true binding residues yielded an AUROC of 0.497—statistically equivalent to random chance (<xref rid="f3" ref-type="fig">Fig. 3C</xref>). This result indicates that the model overfits spurious sequence correlations rather than learning generalizable physical interactions.</p></sec><sec id="sec23"><title>Structural geometry encodes a deterministic signal for G-protein-coupled receptor activation</title><p>To first establish whether resolved 3D structures contain sufficient information to distinguish functional states, we performed an exploratory analysis using an interpretable classification and regression tree (CART) [<xref rid="ref33" ref-type="bibr">33</xref>] model. The model was fit to the entire dataset of 617 known GPCR structures not to test generalizability, but to probe the information content inherent in the geometry itself. The features included intra-receptor C<inline-formula><tex-math notation="LaTeX" id="ineq43">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> distances and per-residue C<inline-formula><tex-math notation="LaTeX" id="ineq44">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> displacements from a reference apo state. A single highest-resolution experimental apo structure was used as the reference where available (see <xref rid="sup1" ref-type="supplementary-material">SM5</xref>). For receptors lacking a high-quality experimental apo structure, the AlphaFold2 predicted model was used as a substitute (<xref rid="sup1" ref-type="supplementary-material">Fig. S3</xref>).</p><p>The resulting decision tree could perfectly partition the dataset into agonist-bound and antagonist-bound states using only a few structural parameters (<xref rid="f4" ref-type="fig">Fig. 4</xref>), demonstrating that these features contain a deterministic signal. Notably, the root node alone—a distance threshold between TM3 and TM6 (Dist_R3.50_6.32 ≤ 13.188 Å)—separated 83.8% of the structures (517/617). Subsequent splits also prioritized distance-based (final state) features over displacement-based (process) features. This analysis confirms that a resolved 3D structure effectively contains the answer to its conformational state.</p><fig position="float" id="f4" orientation="portrait"><label>Figure 4</label><caption><p>A decision tree reveals the deterministic structural signal for GPCR activity. A classification and regression tree (CART) model was fit to the entire dataset of 617 resolved GPCR structures to probe the information content inherent in 3D-derived features.</p></caption><graphic position="float" orientation="portrait" ns1:href="bbaf719f4.jpg"><alt-text>A decision tree diagram. The top root node splits data based on the distance between residues R3.50 and 6.32 being less than or equal to 13.188 Angstroms. The tree branches down into several leaf nodes, classifying samples as either antagonist or agonist based on structural distance thresholds and showing the number of samples in each node.</alt-text></graphic></fig><p>Furthermore, ligand-induced displacements form a conserved, MoA-dependent profile. A BW-aligned mean C<inline-formula><tex-math notation="LaTeX" id="ineq46">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> displacement analysis revealed that agonists elicit larger conformational changes in regions critical for G-protein coupling, namely, the intracellular ends of TM5 and TM6 (<xref rid="sup1" ref-type="supplementary-material">Fig. S4</xref>). In contrast, antagonists induced pronounced shifts in the adjacent regions of extracellular loop 3. Thus, while a resolved 3D structure contains sufficient information to determine activity, predicting this conformational outcome for uncharacterized GPCR-ligand pairs remains a fundamental allosteric problem.</p></sec><sec id="sec24"><title>GPCRactDB: a comprehensive data foundation for ligand-induced activity prediction</title><p>To address the fragmented nature of GPCR functional data, we constructed GPCRactDB, a new large-scale database that unifies functional and structural information. The database was built via a systematic pipeline (<xref rid="f5" ref-type="fig">Fig. 5A</xref>; <xref rid="sup1" ref-type="supplementary-material">Fig. S5</xref>). A high-fidelity MoA annotation pipeline ensures data quality, achieving an average micro-F1 score of 0.885 when validated against a gold-standard set of approved drugs (<xref rid="f5" ref-type="fig">Fig. 5B</xref>). Applying this validated pipeline, we then integrated these sources to construct the final database, which is primarily composed of data from PubChem, BindingDB, and ChEMBL (<xref rid="f5" ref-type="fig">Fig. 5C</xref>). This process yielded GPCRactDB, a comprehensive resource covering six distinct MoA categories and containing 202,925 unique ligand-GPCR interactions across 295 human GPCRs (<xref rid="sup1" ref-type="supplementary-material">Fig. S6</xref>; <xref rid="sup1" ref-type="supplementary-material">Supplementary Data 1</xref>). The resulting dataset is functionally diverse, covering all major MoA and GPCR classes (<xref rid="f5" ref-type="fig">Fig. 5D</xref> and <xref rid="f5" ref-type="fig">E</xref>). This represents a substantial advance in scale and specificity over existing resources such as MolData [<xref rid="ref34" ref-type="bibr">34</xref>] (<xref rid="sup1" ref-type="supplementary-material">Fig. S7</xref>). Finally, these functional annotations were mapped to 1602 experimentally resolved GPCR structures, classifying the human GPCR structural landscape into distinct functional states (<xref rid="f5" ref-type="fig">Fig. 5F</xref>). This integrated database provides the essential foundation for all subsequent analyses.</p><fig position="float" id="f5" orientation="portrait"><label>Figure 5</label><caption><p>Construction and characterization of the GPCRactDB. (A) The data integration pipeline for aggregating and standardizing functional data. (B) Validation of the mode of action (MoA) annotation pipeline against the GPCRdb gold-standard set. (C) Contribution of public data repositories to the final dataset. (D) Distribution of curated MoA labels. (E) Coverage of major GPCR classes. (F) Conformational and ligand-binding states of functionally annotated human GPCRs.</p></caption><graphic position="float" orientation="portrait" ns1:href="bbaf719f5.jpg"><alt-text>A multi-panel figure summarizing the database construction. Panel A illustrates the data processing pipeline flowchart. Panel B displays a bar chart showing validation metrics of the annotation pipeline against a gold-standard set. Panels C and D are bar charts showing data sources and mode of action distributions. Panel E contains pie charts showing GPCR class coverage, and Panel F is a sunburst chart visualizing the hierarchy of conformational states.</alt-text></graphic></fig></sec><sec id="sec25"><title>Optimizing the GPCRact architecture: a bottom-up validation</title><p>The final architecture of GPCRact was established through a series of data-driven, bottom-up validation processes. We began by optimizing components for local ligand binding prediction, then integrated them into the end-to-end framework to optimize the full activity prediction task.</p><p>The design of GPCRact begins with the protein input representation. While computationally efficient, C<inline-formula><tex-math notation="LaTeX" id="ineq47">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula>-only graphs inherently ignore the sidechains critical for ligand interaction. We therefore benchmarked different atomistic graph schemes on a binding prediction task to find an optimal balance of biophysical detail and efficiency, using a test set with a stringent ligand scaffold-based split. Our results confirm that including specific sidechain information is essential for accurate binding prediction (<xref rid="TB1" ref-type="table">Table 1</xref>). A C<inline-formula><tex-math notation="LaTeX" id="ineq48">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula>-only baseline yielded a BAcc of 0.811, whereas a computationally intensive all-heavy-atom graph improved the performance to 0.852. The proposed hybrid representation, C<inline-formula><tex-math notation="LaTeX" id="ineq49">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula> + key functional atoms, achieved the highest performance (BAcc 0.890), establishing its superior balance of predictive power and efficiency.</p><table-wrap position="float" id="TB1" orientation="portrait"><label>Table 1</label><caption><p>Performance of different protein graph representations on the binding prediction task.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Representation</th><th align="left" rowspan="1" colspan="1">Precision</th><th align="left" rowspan="1" colspan="1">Recall</th><th align="left" rowspan="1" colspan="1">F1 Score</th><th align="left" rowspan="1" colspan="1">Specificity</th><th align="left" rowspan="1" colspan="1">BAcc</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">C<inline-formula><tex-math notation="LaTeX" id="ineq50">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula>-only (Baseline)</td><td align="left" rowspan="1" colspan="1">0.962</td><td align="left" rowspan="1" colspan="1">0.874</td><td align="left" rowspan="1" colspan="1">0.916</td><td align="left" rowspan="1" colspan="1">0.747</td><td align="left" rowspan="1" colspan="1">0.811</td></tr><tr><td align="left" rowspan="1" colspan="1">All heavy-atom</td><td align="left" rowspan="1" colspan="1">0.969</td><td align="left" rowspan="1" colspan="1">0.892</td><td align="left" rowspan="1" colspan="1">0.929</td><td align="left" rowspan="1" colspan="1">0.811</td><td align="left" rowspan="1" colspan="1">0.852</td></tr><tr><td align="left" rowspan="1" colspan="1">C<inline-formula><tex-math notation="LaTeX" id="ineq51">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\alpha}$\end{document}</tex-math></inline-formula>+ key functional atoms</td><td align="left" rowspan="1" colspan="1">0.978</td><td align="left" rowspan="1" colspan="1">0.907</td><td align="left" rowspan="1" colspan="1">0.941</td><td align="left" rowspan="1" colspan="1">0.873</td><td align="left" rowspan="1" colspan="1">0.890</td></tr></tbody></table></table-wrap><p>Next, we optimized the protein-ligand interaction module through an ablation study of its cross-attention mechanism (<xref rid="TB2" ref-type="table">Table 2</xref>). A simple feature concatenation baseline performed moderately (BAcc 0.838), and unidirectional attention offered no significant improvement. However, a bidirectional cross-attention mechanism, which allows for mutual feature updates between the protein and ligand, yielded the best performance (BAcc 0.865). This gain was driven by a substantial increase in Specificity (0.896 versus 0.844), confirming the importance of modeling reciprocal interactions.</p><table-wrap position="float" id="TB2" orientation="portrait"><label>Table 2</label><caption><p>Performance of different interaction modeling strategies on the binding prediction task.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Interaction strategy</th><th align="left" rowspan="1" colspan="1">Description</th><th align="left" rowspan="1" colspan="1">Precision</th><th align="left" rowspan="1" colspan="1">Specificity</th><th align="left" rowspan="1" colspan="1">BAcc</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">None (Baseline)</td><td align="left" rowspan="1" colspan="1">Simple concatenation of P &amp; L embeddings</td><td align="left" rowspan="1" colspan="1">0.963</td><td align="left" rowspan="1" colspan="1">0.844</td><td align="left" rowspan="1" colspan="1">0.838</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<inline-formula>
+<tex-math notation="LaTeX" id="ineq52">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{P}\to \mathrm{L}$\end{document}</tex-math>
+</inline-formula> (Unidirectional)</td><td align="left" rowspan="1" colspan="1">Ligand queries information from Protein</td><td align="left" rowspan="1" colspan="1">0.959</td><td align="left" rowspan="1" colspan="1">0.834</td><td align="left" rowspan="1" colspan="1">0.813</td></tr><tr><td align="left" rowspan="1" colspan="1">
+<inline-formula>
+<tex-math notation="LaTeX" id="ineq53">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{L}\to \mathrm{P}$\end{document}</tex-math>
+</inline-formula> (Unidirectional)</td><td align="left" rowspan="1" colspan="1">Protein queries information from Ligand</td><td align="left" rowspan="1" colspan="1">0.963</td><td align="left" rowspan="1" colspan="1">0.846</td><td align="left" rowspan="1" colspan="1">0.832</td></tr><tr><td align="left" rowspan="1" colspan="1">Bidirectional</td><td align="left" rowspan="1" colspan="1">Mutual information exchange between P &amp; L</td><td align="left" rowspan="1" colspan="1">0.934</td><td align="left" rowspan="1" colspan="1">0.896</td><td align="left" rowspan="1" colspan="1">0.865</td></tr></tbody></table></table-wrap><p>Having established the optimal modules for binding prediction, we finalized the end-to-end architecture for the three-class activity prediction task. We performed a stepwise ablation study to validate the final design, comparing distinct information flow strategies and core components for allosteric propagation (<xref rid="TB3" ref-type="table">Table 3</xref>). In this hierarchy, the superior model from each part served as the baseline for the next, demonstrating a clear trajectory of performance improvement.</p><table-wrap position="float" id="TB3" orientation="portrait"><label>Table 3</label><caption><p>Ablation studies validating the GPCRact architecture and core components for three-class activity prediction.</p></caption><table frame="hsides" rules="groups"><colgroup span="1"><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /><col align="left" span="1" /></colgroup><thead><tr><th align="left" rowspan="1" colspan="1">Model configuration</th><th align="left" rowspan="1" colspan="1">BAcc</th><th align="left" rowspan="1" colspan="1">Non-binder recall</th><th align="left" rowspan="1" colspan="1">Antagonist recall</th><th align="left" rowspan="1" colspan="1">Agonist recall</th></tr></thead><tbody><tr><td align="left" colspan="5" rowspan="1">
+<bold>Part A: Framework architecture</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">1a. Unified single-head</td><td align="left" rowspan="1" colspan="1">0.713</td><td align="left" rowspan="1" colspan="1">0.654</td><td align="left" rowspan="1" colspan="1">0.768</td><td align="left" rowspan="1" colspan="1">0.717</td></tr><tr><td align="left" rowspan="1" colspan="1">1b. Shared-representation multitask</td><td align="left" rowspan="1" colspan="1">0.733</td><td align="left" rowspan="1" colspan="1">0.682</td><td align="left" rowspan="1" colspan="1">0.781</td><td align="left" rowspan="1" colspan="1">0.736</td></tr><tr><td align="left" rowspan="1" colspan="1">1c. Hierarchical (Decoupled)</td><td align="left" rowspan="1" colspan="1">0.766</td><td align="left" rowspan="1" colspan="1">0.729</td><td align="left" rowspan="1" colspan="1">0.805</td><td align="left" rowspan="1" colspan="1">0.764</td></tr><tr><td align="left" colspan="5" rowspan="1">
+<bold>Part B: Allosteric propagation layers (Baseline: Model 1c)</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">2a. Hierarchical w/ EGNN-only</td><td align="left" rowspan="1" colspan="1">0.766</td><td align="left" rowspan="1" colspan="1">0.729</td><td align="left" rowspan="1" colspan="1">0.805</td><td align="left" rowspan="1" colspan="1">0.764</td></tr><tr><td align="left" rowspan="1" colspan="1">2b. Hierarchical w/ EGNN + Self-attention</td><td align="left" rowspan="1" colspan="1">0.787</td><td align="left" rowspan="1" colspan="1">0.758</td><td align="left" rowspan="1" colspan="1">0.819</td><td align="left" rowspan="1" colspan="1">0.784</td></tr><tr><td align="left" colspan="5" rowspan="1">
+<bold>Part C: Inter-module signal transfer (Baseline: Model 2b)</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">3a. Direct signal transfer</td><td align="left" rowspan="1" colspan="1">0.787</td><td align="left" rowspan="1" colspan="1">0.758</td><td align="left" rowspan="1" colspan="1">0.819</td><td align="left" rowspan="1" colspan="1">0.784</td></tr><tr><td align="left" rowspan="1" colspan="1">3b. Gated signal transfer</td><td align="left" rowspan="1" colspan="1">0.814</td><td align="left" rowspan="1" colspan="1">0.791</td><td align="left" rowspan="1" colspan="1">0.842</td><td align="left" rowspan="1" colspan="1">0.809</td></tr><tr><td align="left" colspan="5" rowspan="1">
+<bold>Part D: Inference logic strategy (Baseline: Model 3b)</bold>
+</td></tr><tr><td align="left" rowspan="1" colspan="1">4a. Standard inference (w/o Rescue)</td><td align="left" rowspan="1" colspan="1">0.814</td><td align="left" rowspan="1" colspan="1">0.791</td><td align="left" rowspan="1" colspan="1">0.842</td><td align="left" rowspan="1" colspan="1">0.809</td></tr><tr><td align="left" rowspan="1" colspan="1">4b. Confidence-based rescue (Optimized)</td><td align="left" rowspan="1" colspan="1">0.819</td><td align="left" rowspan="1" colspan="1">0.757</td><td align="left" rowspan="1" colspan="1">0.873</td><td align="left" rowspan="1" colspan="1">0.829</td></tr></tbody></table></table-wrap><p>First, we evaluated three architectural frameworks to determine the optimal information flow for activity prediction (Part A). A baseline unified single-head model (1a), which attempts to predict all three classes from a single feature vector, showed moderate performance (BAcc 0.713). Separating the tasks in a shared-representation multitask architecture (1b), where both binding and activity heads use the same final propagated features, improved performance to a BAcc of 0.733. However, our proposed hierarchical (decoupled) architecture (1c) proved optimal, achieving the highest BAcc of 0.766. This design explicitly decouples the information flow: the binding head utilizes local features prior to allosteric propagation, while the activity head uses global features from after. The resulting +3.3%p BAcc gain over the shared model (1b) confirms our hypothesis that specializing each task with the most relevant information is the superior strategy. This is further evidenced by the marked increase in nonbinder recall (0.729 versus 0.682), which underscores the model’s improved ability to identify nonbinders using dedicated local information.</p><p>Crucially, to rigorously verify that this hierarchical design effectively decouples binding from activity prediction without degradation, we conducted a decomposed performance evaluation (<xref rid="sup1" ref-type="supplementary-material">Table S6</xref>). The hierarchical model outperformed the shared-representation baseline in both the binding task and the conditional activity task. Furthermore, consistency analysis confirms that the model rationally treats binding as a functional prerequisite; activity predictions are highly accurate for correctly identified binders but collapse to near-random performance when binding is incorrectly predicted (<xref rid="sup1" ref-type="supplementary-material">Fig. S8</xref>). Subsequently, using the hierarchical model as the new baseline, we evaluated the allosteric propagation module (Part B). Integrating a global self-attention mechanism alongside local EGNN layers (2b) improved the BAcc by +2.1%p to 0.787. This confirms that a hybrid approach—where EGNN captures local geometric changes and self-attention models long-range communication—is essential for modeling allostery.</p><p>We then refined the signal transfer mechanism between the binding and activity modules (Part C). Introducing a gated signal transfer mechanism (3b) provided the most substantial performance boost, increasing the BAcc by +2.7%p to 0.814. This improvement was underpinned by a balanced increase in recall across all classes, with nonbinder recall notably rising from 0.758 to 0.791, confirming that the gate facilitates a cooperative error-correction dynamic.</p><p>As a final optimization step, we implemented a confidence-based rescue mechanism during inference (Part D). Our calibration analysis revealed that the activity head is highly reliable for conditional prediction (ECE = 0.002; <xref rid="sup1" ref-type="supplementary-material">Fig. S9A</xref> and <xref rid="sup1" ref-type="supplementary-material">B</xref>), serving as a trustworthy proxy to recover false negatives from the binding head. Applying this logic with statistically optimized thresholds (<xref rid="sup1" ref-type="supplementary-material">Fig. S9C</xref>) increased the final BAcc to 0.819. Crucially, this refinement recovered a significant portion of functional ligands (antagonist recall +3.1%p, agonist recall +2.0%p), with a controlled trade-off in nonbinder recall (−3.4%p).</p><p>In summary, this sequential validation demonstrates a clear trajectory of performance improvement, with the BAcc progressively increasing from the baseline hierarchical model (1c, 0.766) through the addition of self-attention (2b, 0.787) and the gated architecture (3b, 0.814) to the final inference strategy (4b, 0.819).</p></sec><sec id="sec26"><title>GPCRact demonstrates robust performance on allosterically complex targets</title><p>To evaluate the capacity of GPCRact to model allosteric communication, we benchmarked its performance across targets stratified by structural complexity, which was quantified by the number of Allosteric Site (AS) residues. An analysis of known GPCR structures confirmed that allosteric complexity varies significantly across classes, with Class C receptors possessing a much larger AS network (<xref rid="f6" ref-type="fig">Fig. 6A</xref>). We therefore designated receptors with over 200 AS residues as ‘allosterically complex,’ defining a challenging subset where we hypothesized that sequence-based models would underperform.</p><fig position="float" id="f6" orientation="portrait"><label>Figure 6</label><caption><p>Impact of allosteric complexity on GPCR activity prediction. (A) Distribution of allosteric site (AS) counts across GPCR classes. Receptors with &gt;200 AS residues (red dashed line) are defined as ‘allosterically complex.’ (B) Comparison of balanced accuracy for GPCRact, sequence-based SOTA models (AiGPro, DeepREAL), and a 3D-GNN baseline on benchmark sets stratified by allosteric complexity.</p></caption><graphic position="float" orientation="portrait" ns1:href="bbaf719f6.jpg"><alt-text>Two charts analyzing allosteric complexity. Panel A is a histogram showing the frequency of allosteric site residues, with a red dashed line marking the complexity threshold at 200 residues. Panel B is a line graph comparing model accuracy; the GPCRact line remains stable above 0.8 accuracy, while other models (AiGPro, DeepREAL, 3D-GNN) show a steep decline as the number of allosteric residues increases.</alt-text></graphic></fig><p>Across both subsets (allosterically complex and noncomplex), GPCRact consistently outperformed state-of-the-art sequence-based models, with its advantage becoming most pronounced for complex targets (<xref rid="f6" ref-type="fig">Fig. 6B</xref>). On noncomplex GPCRs, GPCRact already achieved a superior median BAcc of 0.819. This performance gap widened dramatically on the allosterically complex subset, where the accuracies of AiGPro and DeepREAL decreased sharply by 7.0%p and 7.8%p, respectively. In stark contrast, GPCRact’s performance remained highly robust, declining by only 1.8%p to maintain a high BAcc of 0.801. This robustness for complex targets, where sequence-based models systematically underperform, validates GPCRact’s foundational design of leveraging 3D structural information to capture the mechanisms of allosteric communication.</p><p>To distinguish the contributions of input modality versus architectural design, we additionally evaluated a simplified 3D-GNN baseline model. This baseline utilizes the same protein and ligand graphs as GPCRact but lacks the hierarchical architecture and attention-based propagation modules. While this model exhibited greater stability than sequence-based models—declining by only 5.5%p (0.699–0.644) on complex targets—its absolute accuracy remained uncompetitive and substantially lower than that of GPCRact across both subsets. These results indicate that 3D modality alone is insufficient for high performance, and that GPCRact’s architectural design plays a key role in capturing the biophysical determinants of activity.</p></sec><sec id="sec27"><title>Mechanistic insight: GPCRact learns biologically relevant allosteric pathways</title><p>To validate the internal mechanisms of GPCRact and ensure interpretability beyond a black box approach, we analyzed the self-attention weights from the final global integration layer of the Allosteric Propagation Module. We calculated a normalized importance score for each residue and grouped these scores by known functional motifs within several allosterically complex Class A families.</p><p>The analysis revealed that the model’s learned attention quantitatively corresponds to the biological importance of key GPCR activation motifs (<xref rid="f7" ref-type="fig">Fig. 7</xref>). Across all the tested families, the model consistently assigned the highest importance to the highly conserved DRY motif (R3.50), reflecting its universal role as a critical activation switch [<xref rid="ref25" ref-type="bibr">25</xref>]. Meanwhile, the NPxxY (Y7.53) and CWxP (W6.48) motifs exhibited high but variable importance, reflecting family-specific regulatory differences. For example, the NPxxY motif has received significantly more attention in acetylcholine and dopamine receptors, consistent with its prominent role in<inline-formula><tex-math notation="LaTeX" id="ineq54">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\beta}$\end{document}</tex-math></inline-formula>-arrestin-mediated signaling [<xref rid="ref35" ref-type="bibr">35</xref>]. In contrast, the PIF motif consistently received the lowest attention scores across all families. Functionally less critical regions, including flexible loops and termini, also received low scores, collectively demonstrating the model’s ability to distinguish core activation machinery from nonintegral regions.</p><fig position="float" id="f7" orientation="portrait"><label>Figure 7</label><caption><p>Mean self-attention importance of key GPCR functional motifs. Bar chart comparing the mean importance of self-attention for canonical functional regions across several class A receptor families. The importance score for each residue, derived from the model’s self-attention weights, is normalized to a rank percentile (0.0–1.0) for comparison.</p></caption><graphic position="float" orientation="portrait" ns1:href="bbaf719f7.jpg"><alt-text>A grouped bar chart displaying normalized self-attention importance scores (0.0–1.0) on the Y-axis. The X-axis lists receptor families such as Adrenoceptors and Dopamine. Different colored bars represent specific functional motifs (e.g. DRY, NPxxY), where the DRY motif consistently exhibits the highest importance scores across most receptor families.</alt-text></graphic></fig><p>To move beyond correlation and validate the causal nature of these learned weights, we performed an <italic toggle="yes">in silico</italic> point mutation study on the canonical R3.50 activation switch (SM 6.4). We introduced the well-characterized, function-abolishing R3.50A mutation [<xref rid="ref36" ref-type="bibr">36</xref>, <xref rid="ref37" ref-type="bibr">37</xref>] into the <inline-formula><tex-math notation="LaTeX" id="ineq55">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+${\mathrm{\beta}}_2$\end{document}</tex-math></inline-formula>-adrenergic receptor (ADRB2). As shown in <xref rid="sup1" ref-type="supplementary-material">Fig. S10</xref>, this single-residue mutation—which disrupts the physical allosteric pathway—caused the model’s agonist probability to collapse (mean P(Agonist): 0.916–0.457). Crucially, this effect was specific to the functional prediction: the Stage 1 binding probability remained largely unaffected (decreasing by only 0.131). This aligns with the mutation’s distal location relative to the binding site and confirms that the model has learned to strictly decouple the binding event from the functional outcome based on structural integrity.</p><p>Complementing this protein-centric view, we analyzed the ligand-level features driving classification via cross-attention analysis on ADRB2 (<xref rid="sup1" ref-type="supplementary-material">Table S10</xref>). This revealed that the model learns chemically intuitive pharmacophores, assigning significantly higher importance to specific atomic features such as ‘Sulfur in agonists’ and ‘Chlorine in antagonists,’ thereby validating its holistic understanding of the physicochemical determinants of activation [<xref rid="ref38" ref-type="bibr">38</xref>].</p><p>Finally, to contextualize our model’s learned functional map against classical biophysical frameworks, we conducted a comparative analysis with Perturbation Response Scanning (PRS) [<xref rid="ref14" ref-type="bibr">14</xref>] (SM 6.6). First, the mean PRS sensor profile across structural states (apo, agonist-, antagonist-bound) reproduced the well-established characteristic: the highest importance was assigned to physically flexible regions, such as loops (<xref rid="sup1" ref-type="supplementary-material">Fig. S11</xref>). This confirms that PRS accurately captures intrinsic structural flexibility. Second, we evaluated whether a differential, state-dependent PRS profile (agonist- versus antagonist-bound) could reveal a discriminative functional signature. This analysis did not exhibit a consistent pattern at the motif level (e.g. DRY did not show stable directional changes). This result reinforces a fundamental distinction in methodological scope: whereas PRS maps intrinsic physical dynamics, GPCRact is explicitly designed to learn a ligand-conditioned functional map. As shown in <xref rid="sup1" ref-type="supplementary-material">Fig. S12</xref>, our model learns a dynamic attention pattern that systematically assigns differential importance to canonical motifs based on the ligand’s specific MoA.</p><p>To provide a direct visual demonstration of these validated principles, we performed a case study on the M2 muscarinic acetylcholine receptor (CHRM2). Mapping the residues with the highest self-attention scores onto the receptor apo structure [<xref rid="ref39" ref-type="bibr">39</xref>] revealed a physically contiguous pathway of high-importance residues connecting the orthosteric binding site to the distal G-protein coupling site (<xref rid="f8" ref-type="fig">Fig. 8A</xref>).</p><fig position="float" id="f8" orientation="portrait"><label>Figure 8</label><caption><p>Case study on the M2 muscarinic acetylcholine receptor (CHRM2). (A) Visualization of the predicted allosteric pathway on the receptor’s apo structure. Residues with the highest self-attention scores (blue) connect the orthosteric binding site (red) and the G-protein coupling site (yellow). (B) Comparison of the experimental active holo state (green) with the model-inferred conformation from GPCRact (pink), which was derived from the apo structure as input.</p></caption><graphic position="float" orientation="portrait" ns1:href="bbaf719f8.jpg"><alt-text>Two molecular visualization panels. Panel A shows a gray receptor structure with a pathway of blue spheres highlighting high-attention residues connecting the red binding site to the yellow G-protein coupling site. Panel B superimposes a pink ribbon structure (model-inferred) onto a green ribbon structure (experimental active state), showing close alignment of the transmembrane helices.</alt-text></graphic></fig><p>We then investigated whether the model’s internal geometric reasoning corresponded to real-world conformational changes by inspecting the final coordinates from its equivariant layers. Remarkably, when processing only the apo structure, this internal representation—learned solely for the classification task—showed structural similarity to the experimentally determined holo conformation [<xref rid="ref40" ref-type="bibr">40</xref>] (<xref rid="f8" ref-type="fig">Fig. 8B</xref>). The alignment of key residues within both the binding site and the learned allosteric pathway was particularly close. This observation suggests that to correctly classify activity, GPCRact has learned to approximate the geometric transformation from an input apo to an active-like conformation.</p></sec></sec><sec id="sec28"><title>Discussion</title><p>In this study, we developed GPCRact, a hierarchical framework that predicts ligand-induced GPCR activity by modeling allosteric communication. This structure-aware approach directly resolves a central flaw of sequence-based paradigms: their failure to account for the three-dimensional geometry that governs activation dynamics. Consequently, underpinned by our comprehensive GPCRactDB, the framework delivers on two critical fronts: it achieves robust accuracy on allosterically complex receptors while enhancing interpretability by validating its predictions against known biological pathways.</p><p>Our framework is built upon the premise that the final 3D structure of a GPCR complex deterministically encodes its functional state; however, the central challenge is predicting this conformational outcome for unresolved ligand-receptor pairs. GPCRact addresses this by employing a modular architecture designed to learn the mapping from an initial set of ligand and receptor structures to a final functional state. This architecture integrates EGNN and attention mechanisms to capture the biophysical principles connecting ligand binding to the eventual conformational outcome. The framework’s strength derives from its specialization: cross-attention is dedicated to the initial binding event, while a distinct propagation module combines local geometric updates with global information flow to capture long-range allosteric communication. This approach marks a shift from correlational sequence analysis to structure-based causality. It is distinct from sequence-based black box models, which lack 3D physical mechanisms, and classical biophysical frameworks. While powerful, the latter analytical methods (e.g. PRS, ENM) profile state-dependent intrinsic dynamics but are not designed to predict functional outcomes for novel ligands. Recognizing the computational complexity of modeling full-protein dynamics, our framework is strategically designed to learn the minimal sufficient information from key allosteric and binding site regions to achieve its predictive goal. This design enables the activation process to be deconstructed for mechanistic interpretation.</p><p>Beyond predictive accuracy, the ultimate value of GPCRact lies in its mechanistic fidelity. The framework’s significance is validated not by the discovery of novel pathways, but by its ability to independently deduce the functional hierarchy of canonical activation sites, such as the DRY motif, from 3D structural data alone. This recapitulation serves as a critical validation of the model’s internal logic, confirming that it operates on biologically plausible principles rather than spurious correlations. Our mechanistic validation confirms these principles are not just correlational but causal, as the model’s predictions are dependent on the structural integrity of these distal pathways. This mechanistic understanding is further illustrated in our case study on the M2 receptor, where the model’s internal representation, learned solely from an apo input, captured key structural features of the final holo state. This observation reinforces that the model operates on biologically relevant principles rather than simply classifying labels, transforming it into a tool for generating testable hypotheses. The principles of this approach are broadly applicable to other allosteric systems, and GPCRactDB provides an essential foundational resource to catalyze further innovation within the drug discovery community.</p><p>Despite its robust performance and mechanistically grounded design, the GPCRact framework has several key limitations. First, the model relies on simplified input representations to ensure computational efficiency. Specifically, the use of static apo structures does not fully capture the intrinsic flexibility of proteins. Simultaneously, the utilization of a single generated ligand conformer may overlook the conformational diversity of flexible ligands. However, our extensive sensitivity analysis (<xref rid="sup1" ref-type="supplementary-material">Supplementary Results; SR2</xref>) mitigates this concern by demonstrating that predictions remain stable across conformational ensembles, suggesting the model learns robust pharmacophoric features rather than overfitting to specific coordinates. It is important to note that while the framework’s internal coordinate updates can result in a final conformation that resembles the holo state in specific cases, it is not a generative method designed to produce novel holo structures like AlphaFold3 [<xref rid="ref4" ref-type="bibr">4</xref>], nor does it explicitly simulate the atomistic trajectory of activation in the manner of molecular dynamics (MD) simulations [<xref rid="ref41" ref-type="bibr">41</xref>]. Second, the dataset reflects the inherent bias of public GPCR repositories, with Class A receptors constituting approximately 93% of GPCRactDB. Although stratified analysis (<xref rid="sup1" ref-type="supplementary-material">Table S7</xref>) indicates stable performance across Classes B1, C, and F, this imbalance inevitably constrains generalization to rare structural motifs found in underrepresented classes. Third, a fundamental challenge for structure-based models is generalizing to entirely unseen receptor topologies. While GPCRact demonstrates robust generalization to novel chemotypes under the global scaffold-split setting, our multilevel out-of-distribution (OOD) analysis reveals the model’s structural boundaries. In the Leave-One-Receptor-Out analysis (<xref rid="sup1" ref-type="supplementary-material">Table S8</xref>), the model maintained predictive power (BAcc 0.63–0.77) on unseen targets by leveraging family-conserved structural motifs. However, the Leave-One-Family-Out analysis (<xref rid="sup1" ref-type="supplementary-material">Table S9</xref>) showed a further reduction in accuracy when applying to <italic toggle="yes">de novo</italic> receptor families. This performance gradient indicates that the Allosteric Propagation Module encounters a latent-space distribution shift when the geometric manifold of the target differs significantly from those seen during training. Nevertheless, the fact that performance consistently exceeds the random baseline—even in rigorous OOD settings—confirms that the model captures conserved biophysical principles of activation rather than relying solely on simple pattern matching. Finally, the current scope is restricted to orthosteric agonists and antagonists, not yet accounting for complex mechanisms such as inverse agonism or allosteric modulation.</p><p>However, these limitations inform several promising avenues for extending the framework’s scope and impact. Technically, integrating MD data would better capture protein flexibility, while coupling the framework with generative models could enable the design of ligands that actively sculpt the receptor’s conformational landscape. Biologically, its scope can be deepened to address nuanced questions such as predicting G-protein- versus <inline-formula><tex-math notation="LaTeX" id="ineq56">\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+$\mathrm{\beta}$\end{document}</tex-math></inline-formula>-arrestin-biased signaling and explicitly incorporating the effects of allosteric modulators by building upon the foundational allosteric framework established here. Most significantly, the framework’s logic can be effectively leveraged for drug discovery. As demonstrated in our two-stage simulation (<xref rid="sup1" ref-type="supplementary-material">SR4</xref>), this hierarchical approach enables an efficient strategy for not only identifying hits but also prioritizing them by their functional MoA. Furthermore, the principles of this structure-based approach can be extended to other critical target classes where activation dynamics are essential, such as nuclear receptors, to broaden its impact.</p><p>GPCRact unites robust predictive accuracy for allosterically complex targets with deep mechanistic interpretability, resolving a core dilemma in computational drug discovery. This approach marks a paradigm shift, moving beyond the correlational limitations of sequence-based analysis and the predictive limitations of classical biophysics, advancing towards mechanistically grounded model of the causal, biophysical principles governing protein activation. As such, it provides a blueprint for the next generation of predictive tools in structural biology and opens a more efficient and rational era of structure-guided drug discovery.</p><boxed-text id="box01" position="float" orientation="portrait"><sec id="sec29"><title>Key Points</title><list list-type="bullet"><list-item><p>GPCRact introduces a structure-aware framework that models allosteric communication to predict ligand-induced GPCR activity, overcoming a fundamental limitation of traditional sequence-based methods.</p></list-item><list-item><p>Its dual attention architecture on an equivariant graph network hierarchically models the biophysical process of activation: cross-attention for initial ligand binding and self-attention for signal propagation to distal functional sites.</p></list-item><list-item><p>The model achieves state-of-the-art accuracy, with particularly robust performance on allosterically complex receptors, a domain where sequence-based models systematically underperform.</p></list-item><list-item><p>The model’s learned attention weights are consistent with known allosteric pathways, validating its internal logic and establishing a framework for generating plausible hypotheses for uncharacterized GPCR-ligand interactions.</p></list-item></list></sec></boxed-text></sec><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material id="sup1" position="float" content-type="local-data" orientation="portrait"><label>Son_BIB_Supplementary_Publish_bbaf719_Final</label><media ns1:href="son_bib_supplementary_publish_bbaf719_final.docx" position="float" orientation="portrait" /></supplementary-material><supplementary-material id="sup2" position="float" content-type="local-data" orientation="portrait"><label>Son_BIB_SupplementaryData1_bbaf719</label><media ns1:href="son_bib_supplementarydata1_bbaf719.xlsx" position="float" orientation="portrait" /></supplementary-material></sec></body><back><ack id="bbaf719-ack"><title>Acknowledgements</title><p>The authors thank the anonymous reviewers for their constructive comments and suggestions that helped improve the quality of this manuscript.</p></ack><sec id="sec31"><title>Author contributions</title><p>H.S. (Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data Curation, Visualization, Writing—Original Draft, Writing—Review &amp; Editing), and G.-S.Y. (Conceptualization, Writing—Review &amp; Editing, Supervision, Project administration, Funding acquisition)</p><p>Conflicts of interest: The authors declare no conflicts of interest.</p></sec><sec id="sec32"><title>Funding</title><p>This work was supported by the National Research Foundation of Korea (NRF) grant funded by the Korea government (MSIT) (RS-2025-24533057).</p></sec><sec sec-type="data-availability" id="sec33"><title>Data availability</title><p>All raw data used in this study were obtained from the ten public repositories listed in the <xref rid="sup1" ref-type="supplementary-material">Supplementary Methods (SM1)</xref>, with specific versions and access dates provided. Structural data were sourced from the RCSB PDB and the AlphaFold Protein Structure Database. The complete code for data retrieval, curation, model training, and figure generation is publicly available on GitHub at <ext-link ns1:href="https://github.com/hyojin0912/HJ-GPCRact" ext-link-type="uri">https://github.com/hyojin0912/HJ-GPCRact</ext-link>.</p></sec><ref-list id="bib1"><title>References</title><ref id="ref1"><label>1.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hauser</surname>  <given-names>AS</given-names></string-name>, <string-name name-style="western"><surname>Attwood</surname>  <given-names>MM</given-names></string-name>, <string-name name-style="western"><surname>Rask-Andersen</surname>  <given-names>M</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Trends in GPCR drug discovery: New agents, targets and indications</article-title>. <source>Nat Rev Drug Discov</source>  <year>2017</year>;<volume>16</volume>:<fpage>829</fpage>–<lpage>42</lpage>. <pub-id pub-id-type="doi">10.1038/nrd.2017.178</pub-id>.<pub-id pub-id-type="pmid">29075003</pub-id>
+<pub-id pub-id-type="pmcid">PMC6882681</pub-id></mixed-citation></ref><ref id="ref2"><label>2.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Sadybekov</surname>  <given-names>AV</given-names></string-name>, <string-name name-style="western"><surname>Katritch</surname>  <given-names>V</given-names></string-name></person-group>. <article-title>Computational approaches streamlining drug discovery</article-title>. <source>Nature</source>  <year>2023</year>;<volume>616</volume>:<fpage>673</fpage>–<lpage>85</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-023-05905-z</pub-id>.<pub-id pub-id-type="pmid">37100941</pub-id>
+</mixed-citation></ref><ref id="ref3"><label>3.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Jumper</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Evans</surname>  <given-names>R</given-names></string-name>, <string-name name-style="western"><surname>Pritzel</surname>  <given-names>A</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Highly accurate protein structure prediction with AlphaFold</article-title>. <source>Nature</source>  <year>2021</year>;<volume>596</volume>:<fpage>583</fpage>–<lpage>9</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-021-03819-2</pub-id>.<pub-id pub-id-type="pmid">34265844</pub-id>
+<pub-id pub-id-type="pmcid">PMC8371605</pub-id></mixed-citation></ref><ref id="ref4"><label>4.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Abramson</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Adler</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Dunger</surname>  <given-names>J</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Accurate structure prediction of biomolecular interactions with AlphaFold 3</article-title>. <source>Nature</source>  <year>2024</year>;<volume>630</volume>:<fpage>493</fpage>–<lpage>500</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-024-07487-w</pub-id>.<pub-id pub-id-type="pmid">38718835</pub-id>
+<pub-id pub-id-type="pmcid">PMC11168924</pub-id></mixed-citation></ref><ref id="ref5"><label>5.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Latorraca</surname>  <given-names>NR</given-names></string-name>, <string-name name-style="western"><surname>Venkatakrishnan</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Dror</surname>  <given-names>RO</given-names></string-name></person-group>. <article-title>GPCR dynamics: Structures in motion</article-title>. <source>Chem Rev</source>  <year>2017</year>;<volume>117</volume>:<fpage>139</fpage>–<lpage>55</lpage>. <pub-id pub-id-type="doi">10.1021/acs.chemrev.6b00177</pub-id>.<pub-id pub-id-type="pmid">27622975</pub-id>
+</mixed-citation></ref><ref id="ref6"><label>6.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hauser</surname>  <given-names>AS</given-names></string-name>, <string-name name-style="western"><surname>Kooistra</surname>  <given-names>AJ</given-names></string-name>, <string-name name-style="western"><surname>Munk</surname>  <given-names>C</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>GPCR activation mechanisms across classes and macro/microscales</article-title>. <source>Nat Struct Mol Biol</source>  <year>2021</year>;<volume>28</volume>:<fpage>879</fpage>–<lpage>88</lpage>. <pub-id pub-id-type="doi">10.1038/s41594-021-00674-7</pub-id>.<pub-id pub-id-type="pmid">34759375</pub-id>
+<pub-id pub-id-type="pmcid">PMC8580822</pub-id></mixed-citation></ref><ref id="ref7"><label>7.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Cai</surname>  <given-names>T</given-names></string-name>, <string-name name-style="western"><surname>Abbu</surname>  <given-names>KA</given-names></string-name>, <string-name name-style="western"><surname>Liu</surname>  <given-names>Y</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>DeepREAL: A deep learning powered multi-scale modeling framework for predicting out-of-distribution ligand-induced GPCR activity</article-title>. <source>Bioinformatics</source>  <year>2022</year>;<volume>38</volume>:<fpage>2561</fpage>–<lpage>70</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btac154</pub-id>.<pub-id pub-id-type="pmid">35274689</pub-id>
+<pub-id pub-id-type="pmcid">PMC9048666</pub-id></mixed-citation></ref><ref id="ref8"><label>8.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Brahma</surname>  <given-names>R</given-names></string-name>, <string-name name-style="western"><surname>Moon</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Shin</surname>  <given-names>J-M</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>AiGPro: A multi-tasks model for profiling of GPCRs for agonist and antagonist</article-title>. <source>J Chem</source>  <year>2025</year>;<volume>17</volume>:<fpage>12</fpage>. <pub-id pub-id-type="doi">10.1186/s13321-024-00945-7</pub-id>.<pub-id pub-id-type="pmcid">PMC11780767</pub-id><pub-id pub-id-type="pmid">39881398</pub-id></mixed-citation></ref><ref id="ref9"><label>9.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Ballesteros</surname>  <given-names>JA</given-names></string-name>, <string-name name-style="western"><surname>Weinstein</surname>  <given-names>H</given-names></string-name></person-group>. <article-title>[19] integrated methods for the construction of three-dimensional models and computational probing of structure-function relations in G protein-coupled receptors</article-title>. <source>Methods in neurosciences Elsevier</source>  <year>1995</year>;<volume>25</volume>:<fpage>366</fpage>–<lpage>428</lpage>. <pub-id pub-id-type="doi">10.1016/S1043-9471(05)80049-7</pub-id>.</mixed-citation></ref><ref id="ref10"><label>10.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kumar</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Teli</surname>  <given-names>MK</given-names></string-name>, <string-name name-style="western"><surname>Kim</surname>  <given-names>M-h</given-names></string-name></person-group>. <article-title>GPCR-IPL score: Multilevel featurization of GPCR–ligand interaction patterns and prediction of ligand functions from selectivity to biased activation</article-title>. <source>Brief Bioinform</source>  <year>2024</year>;<volume>25</volume>:<fpage>bbae105</fpage>. <pub-id pub-id-type="doi">10.1093/bib/bbae105</pub-id>.<pub-id pub-id-type="pmid">38517694</pub-id>
+<pub-id pub-id-type="pmcid">PMC10959162</pub-id></mixed-citation></ref><ref id="ref11"><label>11.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Di Paola</surname>  <given-names>L</given-names></string-name>, <string-name name-style="western"><surname>Giuliani</surname>  <given-names>A</given-names></string-name></person-group>. <article-title>Protein contact network topology: A natural language for allostery</article-title>. <source>Curr Opin Struct Biol</source>  <year>2015</year>;<volume>31</volume>:<fpage>43</fpage>–<lpage>8</lpage>. <pub-id pub-id-type="doi">10.1016/j.sbi.2015.03.001</pub-id>.<pub-id pub-id-type="pmid">25796032</pub-id>
+</mixed-citation></ref><ref id="ref12"><label>12.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Liang</surname>  <given-names>Z</given-names></string-name>, <string-name name-style="western"><surname>Verkhivker</surname>  <given-names>GM</given-names></string-name>, <string-name name-style="western"><surname>Hu</surname>  <given-names>G</given-names></string-name></person-group>. <article-title>Integration of network models and evolutionary analysis into high-throughput modeling of protein dynamics and allosteric regulation: Theory, tools and applications</article-title>. <source>Brief Bioinform</source>  <year>2020</year>;<volume>21</volume>:<fpage>815</fpage>–<lpage>35</lpage>. <pub-id pub-id-type="doi">10.1093/bib/bbz029</pub-id>.<pub-id pub-id-type="pmid">30911759</pub-id>
+</mixed-citation></ref><ref id="ref13"><label>13.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Atilgan</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Durell</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Jernigan</surname>  <given-names>R</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Elastic network model for protein structural dynamics</article-title>. <source>Biophys J</source>  <year>2001</year>;<volume>80</volume>:<fpage>505</fpage>–<lpage>15</lpage>. <pub-id pub-id-type="doi">10.1016/S0006-3495(01)76033-X</pub-id>.<pub-id pub-id-type="pmid">11159421</pub-id>
+<pub-id pub-id-type="pmcid">PMC1301252</pub-id></mixed-citation></ref><ref id="ref14"><label>14.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Atilgan</surname>  <given-names>C</given-names></string-name>, <string-name name-style="western"><surname>Atilgan</surname>  <given-names>AR</given-names></string-name></person-group>. <article-title>Perturbation-response scanning reveals ligand entry-exit mechanisms of ferric binding protein</article-title>. <source>PLoS Comput Biol</source>  <year>2009</year>;<volume>5</volume>:<fpage>e1000544</fpage>. <pub-id pub-id-type="doi">10.1371/journal.pcbi.1000544</pub-id>.<pub-id pub-id-type="pmid">19851447</pub-id>
+<pub-id pub-id-type="pmcid">PMC2758672</pub-id></mixed-citation></ref><ref id="ref15"><label>15.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Satorras</surname>  <given-names>VG</given-names></string-name>, <string-name name-style="western"><surname>Hoogeboom</surname>  <given-names>E</given-names></string-name>, <string-name name-style="western"><surname>Welling</surname>  <given-names>M</given-names></string-name></person-group>. <part-title>E (n) equivariant graph neural networks</part-title>. In: Meila M, Zhang T, editors. <source>Proceedings of the 38th International Conference on Machine Learning</source>. Cambridge, MA: PMLR; <year>2021</year>;<volume>139</volume>:<fpage>9323</fpage>–<lpage>32</lpage>.</mixed-citation></ref><ref id="ref16"><label>16.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Knox</surname>  <given-names>C</given-names></string-name>, <string-name name-style="western"><surname>Wilson</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Klinger</surname>  <given-names>CM</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>DrugBank 6.0: The DrugBank knowledgebase for 2024</article-title>. <source>Nucleic Acids Res</source>  <year>2024</year>;<volume>52</volume>:<fpage>D1265</fpage>–<lpage>75</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkad976</pub-id>.<pub-id pub-id-type="pmid">37953279</pub-id>
+<pub-id pub-id-type="pmcid">PMC10767804</pub-id></mixed-citation></ref><ref id="ref17"><label>17.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Herrera</surname>  <given-names>LPT</given-names></string-name>, <string-name name-style="western"><surname>Andreassen</surname>  <given-names>SN</given-names></string-name>, <string-name name-style="western"><surname>Caroli</surname>  <given-names>J</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>GPCRdb in 2025: Adding odorant receptors, data mapper, structure similarity search and models of physiological ligand complexes</article-title>. <source>Nucleic Acids Res</source>  <year>2025</year>;<volume>53</volume>:<fpage>D425</fpage>–<lpage>35</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkae1065</pub-id>.<pub-id pub-id-type="pmid">39558158</pub-id>
+<pub-id pub-id-type="pmcid">PMC11701689</pub-id></mixed-citation></ref><ref id="ref18"><label>18.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Gaulton</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Hersey</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Nowotka</surname>  <given-names>M</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>The ChEMBL database in 2017</article-title>. <source>Nucleic Acids Res</source>  <year>2017</year>;<volume>45</volume>:<fpage>D945</fpage>–<lpage>54</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkw1074</pub-id>.<pub-id pub-id-type="pmid">27899562</pub-id>
+<pub-id pub-id-type="pmcid">PMC5210557</pub-id></mixed-citation></ref><ref id="ref19"><label>19.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Wang</surname>  <given-names>Y</given-names></string-name>, <string-name name-style="western"><surname>Bryant</surname>  <given-names>SH</given-names></string-name>, <string-name name-style="western"><surname>Cheng</surname>  <given-names>T</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Pubchem bioassay: 2017 update</article-title>. <source>Nucleic Acids Res</source>  <year>2017</year>;<volume>45</volume>:<fpage>D955</fpage>–<lpage>63</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkw1118</pub-id>.<pub-id pub-id-type="pmid">27899599</pub-id>
+<pub-id pub-id-type="pmcid">PMC5210581</pub-id></mixed-citation></ref><ref id="ref20"><label>20.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<collab>Consortium U</collab>
+</person-group>. <article-title>UniProt: A hub for protein information</article-title>. <source>Nucleic Acids Res</source>  <year>2015</year>;<volume>43</volume>:<fpage>D204</fpage>–<lpage>12</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gku989</pub-id>.<pub-id pub-id-type="pmid">25348405</pub-id>
+<pub-id pub-id-type="pmcid">PMC4384041</pub-id></mixed-citation></ref><ref id="ref21"><label>21.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Burley</surname>  <given-names>SK</given-names></string-name>, <string-name name-style="western"><surname>Berman</surname>  <given-names>HM</given-names></string-name>, <string-name name-style="western"><surname>Kleywegt</surname>  <given-names>GJ</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Protein data Bank (PDB): The single global macromolecular structure archive</article-title>. <source>Protein crystallography: methods and protocols</source>  <year>2017</year>;<volume>1607</volume>:<fpage>627</fpage>–<lpage>41</lpage>. <pub-id pub-id-type="doi">10.1007/978-1-4939-7000-1_26</pub-id>.<pub-id pub-id-type="pmcid">PMC5823500</pub-id><pub-id pub-id-type="pmid">28573592</pub-id></mixed-citation></ref><ref id="ref22"><label>22.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Cock</surname>  <given-names>PJ</given-names></string-name>, <string-name name-style="western"><surname>Antao</surname>  <given-names>T</given-names></string-name>, <string-name name-style="western"><surname>Chang</surname>  <given-names>JT</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Biopython: Freely available python tools for computational molecular biology and bioinformatics</article-title>. <source>Bioinformatics</source>  <year>2009</year>;<volume>25</volume>:<fpage>1422</fpage>–<lpage>3</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btp163</pub-id>.<pub-id pub-id-type="pmid">19304878</pub-id>
+<pub-id pub-id-type="pmcid">PMC2682512</pub-id></mixed-citation></ref><ref id="ref23"><label>23.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Smith</surname>  <given-names>TF</given-names></string-name>, <string-name name-style="western"><surname>Waterman</surname>  <given-names>MS</given-names></string-name></person-group>. <article-title>Identification of common molecular subsequences</article-title>. <source>J Mol Biol</source>  <year>1981</year>;<volume>147</volume>:<fpage>195</fpage>–<lpage>7</lpage>. <pub-id pub-id-type="doi">10.1016/0022-2836(81)90087-5</pub-id>.<pub-id pub-id-type="pmid">7265238</pub-id>
+</mixed-citation></ref><ref id="ref24"><label>24.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Henikoff</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Henikoff</surname>  <given-names>JG</given-names></string-name></person-group>. <article-title>Amino acid substitution matrices from protein blocks</article-title>. <source>Proc Natl Acad Sci</source>  <year>1992</year>;<volume>89</volume>:<fpage>10915</fpage>–<lpage>9</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.89.22.10915</pub-id>.<pub-id pub-id-type="pmid">1438297</pub-id>
+<pub-id pub-id-type="pmcid">PMC50453</pub-id></mixed-citation></ref><ref id="ref25"><label>25.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Venkatakrishnan</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Deupi</surname>  <given-names>X</given-names></string-name>, <string-name name-style="western"><surname>Lebon</surname>  <given-names>G</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Molecular signatures of G-protein-coupled receptors</article-title>. <source>Nature</source>  <year>2013</year>;<volume>494</volume>:<fpage>185</fpage>–<lpage>94</lpage>. <pub-id pub-id-type="doi">10.1038/nature11896</pub-id>.<pub-id pub-id-type="pmid">23407534</pub-id>
+</mixed-citation></ref><ref id="ref26"><label>26.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Vaswani</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Shazeer</surname>  <given-names>N</given-names></string-name>, <string-name name-style="western"><surname>Parmar</surname>  <given-names>N</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Attention is all you need</article-title>. <source>Adv Neural Inf Proces Syst</source>  <year>2017</year>;<volume>30</volume>:5998–6008.</mixed-citation></ref><ref id="ref27"><label>27.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Landrum</surname>  <given-names>G</given-names></string-name>
+</person-group>. <article-title>RDKit: A software suite for cheminformatics, computational chemistry, and predictive modeling</article-title>. <source>Greg Landrum</source>  <year>2013</year>;<volume>8</volume>:<fpage>5281</fpage>.</mixed-citation></ref><ref id="ref28"><label>28.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Son</surname>  <given-names>H</given-names></string-name>, <string-name name-style="western"><surname>Lee</surname>  <given-names>S</given-names></string-name>, <string-name name-style="western"><surname>Kim</surname>  <given-names>J</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>BASE: A web service for providing compound-protein binding affinity prediction datasets with reduced similarity bias</article-title>. <source>BMC bioinformatics</source>  <year>2024</year>;<volume>25</volume>:<fpage>340</fpage>. <pub-id pub-id-type="doi">10.1186/s12859-024-05968-3</pub-id>.<pub-id pub-id-type="pmid">39478454</pub-id>
+<pub-id pub-id-type="pmcid">PMC11526688</pub-id></mixed-citation></ref><ref id="ref29"><label>29.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Bemis</surname>  <given-names>GW</given-names></string-name>, <string-name name-style="western"><surname>Murcko</surname>  <given-names>MA</given-names></string-name></person-group>. <article-title>The properties of known drugs. 1. Molecular frameworks</article-title>. <source>J Med Chem</source>  <year>1996</year>;<volume>39</volume>:<fpage>2887</fpage>–<lpage>93</lpage>. <pub-id pub-id-type="doi">10.1021/jm9602928</pub-id>.<pub-id pub-id-type="pmid">8709122</pub-id>
+</mixed-citation></ref><ref id="ref30"><label>30.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Butina</surname>  <given-names>D</given-names></string-name>
+</person-group>. <article-title>Unsupervised data base clustering based on daylight's fingerprint and Tanimoto similarity: A fast and automated way to cluster small and large data sets</article-title>. <source>J Chem Inf Comput Sci</source>  <year>1999</year>;<volume>39</volume>:<fpage>747</fpage>–<lpage>50</lpage>. <pub-id pub-id-type="doi">10.1021/ci9803381</pub-id>.</mixed-citation></ref><ref id="ref31"><label>31.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rogers</surname>  <given-names>D</given-names></string-name>, <string-name name-style="western"><surname>Hahn</surname>  <given-names>M</given-names></string-name></person-group>. <article-title>Extended-connectivity fingerprints</article-title>. <source>J Chem Inf Model</source>  <year>2010</year>;<volume>50</volume>:<fpage>742</fpage>–<lpage>54</lpage>. <pub-id pub-id-type="doi">10.1021/ci100050t</pub-id>.<pub-id pub-id-type="pmid">20426451</pub-id>
+</mixed-citation></ref><ref id="ref32"><label>32.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Valdar</surname>  <given-names>WS</given-names></string-name>
+</person-group>. <article-title>Scoring residue conservation</article-title>. <source>Proteins: structure, function, and bioinformatics</source>  <year>2002</year>;<volume>48</volume>:<fpage>227</fpage>–<lpage>41</lpage>. <pub-id pub-id-type="doi">10.1002/prot.10146</pub-id>.<pub-id pub-id-type="pmid">12112692</pub-id></mixed-citation></ref><ref id="ref33"><label>33.</label><mixed-citation publication-type="book">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Breiman</surname>  <given-names>L</given-names></string-name>, <string-name name-style="western"><surname>Friedman</surname>  <given-names>J</given-names></string-name>, <string-name name-style="western"><surname>Olshen</surname>  <given-names>RA</given-names></string-name>, <etal>et al.</etal></person-group>  <source>Classification and Regression Trees</source>. <publisher-loc>Boca Raton, FL</publisher-loc>: <publisher-name>Chapman and Hall/CRC</publisher-name>, <year>2017</year>, <pub-id pub-id-type="doi">10.1201/9781315139470</pub-id>.</mixed-citation></ref><ref id="ref34"><label>34.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Keshavarzi Arshadi</surname>  <given-names>A</given-names></string-name>, <string-name name-style="western"><surname>Salem</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Firouzbakht</surname>  <given-names>A</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>MolData, a molecular benchmark for disease and target based machine learning</article-title>. <source>J Chem</source>  <year>2022</year>;<volume>14</volume>:<fpage>10</fpage>. <pub-id pub-id-type="doi">10.1186/s13321-022-00590-y</pub-id>.<pub-id pub-id-type="pmcid">PMC8899453</pub-id><pub-id pub-id-type="pmid">35255958</pub-id></mixed-citation></ref><ref id="ref35"><label>35.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Erlandson</surname>  <given-names>SC</given-names></string-name>, <string-name name-style="western"><surname>McMahon</surname>  <given-names>C</given-names></string-name>, <string-name name-style="western"><surname>Kruse</surname>  <given-names>AC</given-names></string-name></person-group>. <article-title>Structural basis for G protein–coupled receptor signaling</article-title>. <source>Annu Rev Biophys</source>  <year>2018</year>;<volume>47</volume>:<fpage>1</fpage>–<lpage>18</lpage>. <pub-id pub-id-type="doi">10.1146/annurev-biophys-070317-032931</pub-id>.<pub-id pub-id-type="pmid">29498889</pub-id>
+</mixed-citation></ref><ref id="ref36"><label>36.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Rasmussen</surname>  <given-names>SG</given-names></string-name>, <string-name name-style="western"><surname>Choi</surname>  <given-names>H-J</given-names></string-name>, <string-name name-style="western"><surname>Fung</surname>  <given-names>JJ</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Structure of a nanobody-stabilized active state of the β2 adrenoceptor</article-title>. <source>Nature</source>  <year>2011</year>;<volume>469</volume>:<fpage>175</fpage>–<lpage>80</lpage>. <pub-id pub-id-type="doi">10.1038/nature09648</pub-id>.<pub-id pub-id-type="pmid">21228869</pub-id>
+<pub-id pub-id-type="pmcid">PMC3058308</pub-id></mixed-citation></ref><ref id="ref37"><label>37.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Feng</surname>  <given-names>W</given-names></string-name>, <string-name name-style="western"><surname>Song</surname>  <given-names>Z</given-names></string-name></person-group>. <article-title>Effects of D3. 49A, R3. 50A, and A6. 34E mutations on ligand binding and activation of the cannabinoid-2 (CB2) receptor</article-title>. <source>Biochem Pharmacol</source>  <year>2003</year>;<volume>65</volume>:<fpage>1077</fpage>–<lpage>85</lpage>. <pub-id pub-id-type="doi">10.1016/S0006-2952(03)00005-4</pub-id>.<pub-id pub-id-type="pmid">12663043</pub-id>
+</mixed-citation></ref><ref id="ref38"><label>38.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Baker</surname>  <given-names>JG</given-names></string-name>
+</person-group>. <article-title>The selectivity of β-adrenoceptor antagonists at the human β1, β2 and β3 adrenoceptors</article-title>. <source>Br J Pharmacol</source>  <year>2005</year>;<volume>144</volume>:<fpage>317</fpage>–<lpage>22</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0706048</pub-id>.<pub-id pub-id-type="pmid">15655528</pub-id>
+<pub-id pub-id-type="pmcid">PMC1576008</pub-id></mixed-citation></ref><ref id="ref39"><label>39.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Varadi</surname>  <given-names>M</given-names></string-name>, <string-name name-style="western"><surname>Bertoni</surname>  <given-names>D</given-names></string-name>, <string-name name-style="western"><surname>Magana</surname>  <given-names>P</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>AlphaFold protein structure database in 2024: Providing structure coverage for over 214 million protein sequences</article-title>. <source>Nucleic Acids Res</source>  <year>2024</year>;<volume>52</volume>:<fpage>D368</fpage>–<lpage>75</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkad1011</pub-id>.<pub-id pub-id-type="pmid">37933859</pub-id>
+<pub-id pub-id-type="pmcid">PMC10767828</pub-id></mixed-citation></ref><ref id="ref40"><label>40.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Kruse</surname>  <given-names>AC</given-names></string-name>, <string-name name-style="western"><surname>Ring</surname>  <given-names>AM</given-names></string-name>, <string-name name-style="western"><surname>Manglik</surname>  <given-names>A</given-names></string-name>, <etal>et al.</etal></person-group>  <article-title>Activation and allosteric modulation of a muscarinic acetylcholine receptor</article-title>. <source>Nature</source>  <year>2013</year>;<volume>504</volume>:<fpage>101</fpage>–<lpage>6</lpage>. <pub-id pub-id-type="doi">10.1038/nature12735</pub-id>.<pub-id pub-id-type="pmid">24256733</pub-id>
+<pub-id pub-id-type="pmcid">PMC4020789</pub-id></mixed-citation></ref><ref id="ref41"><label>41.</label><mixed-citation publication-type="journal">
+<person-group person-group-type="author">
+<string-name name-style="western">
+<surname>Hollingsworth</surname>  <given-names>SA</given-names></string-name>, <string-name name-style="western"><surname>Dror</surname>  <given-names>RO</given-names></string-name></person-group>. <article-title>Molecular dynamics simulation for all</article-title>. <source>Neuron</source>  <year>2018</year>;<volume>99</volume>:<fpage>1129</fpage>–<lpage>43</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2018.08.011</pub-id>.<pub-id pub-id-type="pmid">30236283</pub-id>
+<pub-id pub-id-type="pmcid">PMC6209097</pub-id></mixed-citation></ref></ref-list></back></article>

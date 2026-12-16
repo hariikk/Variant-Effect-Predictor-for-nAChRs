@@ -1,0 +1,630 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Microb Biotechnol</journal-id><journal-id journal-id-type="iso-abbrev">Microb Biotechnol</journal-id><journal-id journal-id-type="pmc-domain-id">2231</journal-id><journal-id journal-id-type="pmc-domain">microbiotech</journal-id><journal-id journal-id-type="nlm-id">101316335</journal-id><journal-id journal-id-type="publisher-id">MBT2</journal-id><journal-title-group><journal-title>Microbial Biotechnology</journal-title></journal-title-group><issn pub-type="epub">1751-7915</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC7017836</article-id><article-id pub-id-type="pmcid-ver">PMC7017836.1</article-id><article-id pub-id-type="pmcaid">7017836</article-id><article-id pub-id-type="pmcaiid">7017836</article-id><article-id pub-id-type="pmid">31802632</article-id><article-id pub-id-type="doi">10.1111/1751-7915.13516</article-id><article-id pub-id-type="publisher-id">MBT213516</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Articles</subject></subj-group></article-categories><title-group><article-title>CRISPR interference (CRISPRi) as transcriptional repression tool for <italic toggle="yes">Hungateiclostridium thermocellum</italic> DSM 1313</article-title><alt-title alt-title-type="right-running-head">CRISPRi as silencing tool for H. thermocellum</alt-title><alt-title alt-title-type="left-running-head">J. Ganguly <italic toggle="yes">et al</italic>.</alt-title></title-group><contrib-group><contrib id="mbt213516-cr-0001" contrib-type="author"><name name-style="western"><surname>Ganguly</surname><given-names initials="J">Joyshree</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-2007-8513</contrib-id><xref ref-type="aff" rid="mbt213516-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="mbt213516-cr-0002" contrib-type="author"><name name-style="western"><surname>Martin‐Pascual</surname><given-names initials="M">Maria</given-names></name><xref ref-type="aff" rid="mbt213516-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="mbt213516-cr-0003" contrib-type="author" corresp="yes"><name name-style="western"><surname>van Kranenburg</surname><given-names initials="R">Richard</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-5856-1546</contrib-id><xref ref-type="aff" rid="mbt213516-aff-0001">
+<sup>1</sup>
+</xref><xref ref-type="aff" rid="mbt213516-aff-0002">
+<sup>2</sup>
+</xref><address><email>r.van.Kranenburg@corbion.com</email></address></contrib></contrib-group><aff id="mbt213516-aff-0001">
+<label><sup>1</sup></label>
+<institution>Corbion</institution>
+<named-content content-type="street">Arkelsedijk 46</named-content>
+<postal-code>4206</postal-code>
+<city>AC Gorinchem</city>
+<country country="NL">The Netherlands</country>
+</aff><aff id="mbt213516-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">Laboratory of Microbiology</named-content>
+<institution>Wageningen University</institution>
+<named-content content-type="street">Stippeneng 4</named-content>
+<postal-code>6708</postal-code>
+<city>WE Wageningen</city>
+<country country="NL">The Netherlands</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label>
+For correspondence. E‐mail <email>r.van.Kranenburg@corbion.com</email>; Tel. +31 183 695 816; Fax +31 183 695 600.<break /></corresp></author-notes><pub-date pub-type="epub"><day>05</day><month>12</month><year>2019</year></pub-date><pub-date pub-type="collection"><month>3</month><year>2020</year></pub-date><volume>13</volume><issue>2</issue><issue-id pub-id-type="pmc-issue-id">352376</issue-id><issue-id pub-id-type="doi">10.1111/mbt2.v13.2</issue-id><issue-title>Thematic Issue on Synthetic Microbiology</issue-title><fpage>339</fpage><lpage>349</lpage><history><date date-type="received"><day>18</day><month>9</month><year>2019</year></date><date date-type="rev-recd"><day>06</day><month>11</month><year>2019</year></date><date date-type="accepted"><day>12</day><month>11</month><year>2019</year></date></history><pub-history><event event-type="pmc-release"><date><day>05</day><month>12</month><year>2019</year></date></event><event event-type="pmc-live"><date><day>06</day><month>03</month><year>2020</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-12-06 03:25:38.813"><day>06</day><month>12</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2019 The Authors. <italic toggle="yes">Microbial Biotechnology</italic> published by John Wiley &amp; Sons Ltd and Society for Applied Microbiology.</copyright-statement><license license-type="creativeCommonsBy-nc"><ns0:license_ref specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="http://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="MBT2-13-339.pdf" /><self-uri content-type="pdf" ns1:href="file:MBT2-13-339.pdf" /><abstract id="mbt213516-abs-0001"><title>Summary</title><p>
+<italic toggle="yes">Hungateiclostridium thermocellum</italic> DSM 1313 has biotechnological potential as a whole‐cell biocatalyst for ethanol production using lignocellulosic renewable sources. The full exploitation of <italic toggle="yes">H. thermocellum</italic> has been hampered due to the lack of simple and high‐throughput genome engineering tools. Recently in our research group, a thermophilic bacterial CRISPR–Cas9‐based system has been developed as a transcriptional suppression tool for regulation of gene expression. We applied ThermoCas9‐based CRISPR interference (CRISPRi) to repress the <italic toggle="yes">H. thermocellum</italic> central metabolic lactate dehydrogenase (<italic toggle="yes">ldh</italic>) and phosphotransacetylase (<italic toggle="yes">pta</italic>) genes. The effects of repression on target genes were studied based on transcriptional expression and product formation. Single‐guide RNA (sgRNA) under the control of native intergenic 16S/23S rRNA promoter from <italic toggle="yes">H. thermocellum</italic> directing the ThermodCas9 to the promoter region of both <italic toggle="yes">pta</italic> and <italic toggle="yes">ldh</italic> silencing transformants reduced expression up to 67% and 62% respectively. This resulted in 24% and 17% decrease in lactate and acetate production, correspondingly. Hence, the CRISPRi approach for <italic toggle="yes">H. thermocellum</italic> to downregulate metabolic genes can be used for remodelling of metabolic pathways without the requisite for genome engineering. These data established for the first time the feasibility of employing CRISPRi‐mediated gene repression of metabolic genes in <italic toggle="yes">H. thermocellum</italic> DSM 1313.</p></abstract><abstract abstract-type="graphical" id="mbt213516-abs-0002"><p>This work describes the development of CRISPRi for the thermophilic <italic toggle="yes">Hungateiclostridium thermocellum</italic> and its application to silence two genes in central metabolism. These data established for the first time the feasibility of employing CRISPRi‐mediated gene repression in <italic toggle="yes">H. thermocellum</italic> DSM 1313.<boxed-text position="anchor" content-type="graphic" id="mbt213516-blkfxd-0001" orientation="portrait"><graphic position="anchor" id="nlm-graphic-1" orientation="portrait" ns1:href="MBT2-13-339-g005.jpg" /></boxed-text>
+</p></abstract><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>European Commission </institution><institution-id institution-id-type="open-funder-registry">10.13039/501100000780</institution-id></institution-wrap></funding-source><award-id>ITN 642068</award-id></award-group><award-group id="funding-0002"><funding-source>Corbion BV</funding-source></award-group></funding-group><counts><fig-count count="4" /><table-count count="0" /><page-count count="11" /><word-count count="7843" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>March 2020</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:5.7.5 mode:remove_FC converted:18.02.2020</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="mbt213516-cit-1001">
+<source xml:lang="en">Microbial Biotechnology</source> (<year>2020</year>) <volume>13</volume>(<issue>2</issue>), <fpage>339</fpage>–<lpage>349</lpage>
+<pub-id pub-id-type="pmid">31802632</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/1751-7915.13516</pub-id><pub-id pub-id-type="pmcid">PMC7017836</pub-id></mixed-citation>
+</p><fn-group id="mbt213516-ntgp-0001"><fn fn-type="funding" id="mbt213516-note-0001"><p>
+<bold>Funding Information</bold>
+</p><p>This work was supported by Corbion BV, The Netherlands; The European Union Marie Skłodowska‐Curie Innovative Training Networks (ITN) [contract number 642068].</p></fn></fn-group></notes></front><body id="mbt213516-body-0001"><sec id="mbt213516-sec-0001"><title>Introduction</title><p>Microbial conversion of lignocellulosic renewable feedstock to fuels, chemicals and other bio‐based products significantly reduces the dependence on non‐sustainable fossil energy‐based processes. This contributes to the transition towards a bio‐based economy. Non‐model production microbes with native ability of solubilizing lignocellulose have been improved for robust industrial production processes (Akinosho <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0001" ref-type="ref">2014</xref>; Lynd <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0023" ref-type="ref">2016</xref>; Kumar and Sharma, <xref rid="mbt213516-bib-0016" ref-type="ref">2017</xref>). The anaerobic thermophilic bacterium <italic toggle="yes">Hungateiclostridium thermocellum</italic> is proficient at solubilizing cellulose as it possesses a hydrolytic multienzyme complex called the cellulosome. This enzyme complex solubilizes cellulose to cellodextrins that are further metabolized to produce ethanol, acetate, <sc>l</sc>‐lactate, formate, hydrogen gas and carbon dioxide (McBee, <xref rid="mbt213516-bib-0025" ref-type="ref">1954</xref>). Cellulose solubilization has the potential to improve product formation but not cost‐effective for the conversion of lignocellulose to ethanol. Consolidated bioprocessing (CBP) combines enzyme production, cellulose hydrolysis and fermentation into a single step, offering an economical advantage to the current multistep process (Jiang <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0012" ref-type="ref">2017</xref>). In CBP no exogenous hydrolytic enzymes are added, thereby reducing the costs. Moreover, pretreatment, hydrolysis and fermentation steps are combined in one vessel, reducing the number of unit operations (Bhalla <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0003" ref-type="ref">2013</xref>). Besides, fermentation efficiency is improved as it also lowers the cost of the production of biofuels and biochemicals. To this end, the efficient genetic engineering of <italic toggle="yes">H. thermocellum</italic> would render it a highly valuable ‘microbial cell factory’ for biotechnological exploitation.</p><p>Metabolic engineering of <italic toggle="yes">H. thermocellum</italic> is necessary to improve the yield of ethanol or alternative preferred products from mixed‐acid fermentation. However, the current genetic toolbox for <italic toggle="yes">H. thermocellum</italic> is still very limited. A plasmid‐based homologous recombination gene disruption method, including <italic toggle="yes">hpt</italic> and <italic toggle="yes">pyrF</italic>‐based counter selection, has been developed (Tripathi <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0042" ref-type="ref">2010</xref>). Using <italic toggle="yes">hpt</italic> and <italic toggle="yes">pyrF</italic> as a counter‐selection marker few genes such as <italic toggle="yes">pta, ldh</italic>, <italic toggle="yes">adhE</italic>, <italic toggle="yes">cipA</italic>, <italic toggle="yes">cel48S, spooA</italic> and <italic toggle="yes">recA</italic> were deleted to interrogate the genetic base for specific phenotypes and to create modified strains for different functions (Olson <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0030" ref-type="ref">2010</xref>; Argyros <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0002" ref-type="ref">2011</xref>; Brown <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0006" ref-type="ref">2011</xref>; Olson <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0031" ref-type="ref">2013</xref>; van der Veen <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0043" ref-type="ref">2013</xref>; Groom <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0011" ref-type="ref">2018</xref>; Lo <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0022" ref-type="ref">2019</xref>). This tool has not been used extensively, as it is a laborious and time‐consuming process. Subsequently, a Targetron system derived from the thermophilic cyanobacterium <italic toggle="yes">Synechococcus elongatus</italic> has been developed into a genome engineering tool for gene disruption in thermophiles, specifically <italic toggle="yes">H. thermocellum</italic> (Mohr <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0026" ref-type="ref">2013</xref>). Targetron is a genome editing technology derived from mobile group II introns, which efficiently creates site‐specific integrations for gene knockout and knock‐in clostridia. The main limitations for this system include the inability to generate clean knockouts, reduced target specificity due to lack of intron‐encoded protein (IEP) recognition sites for small genes, the variation in the intron‐integration efficiency and the presence of ectopic intron insertion events (Song <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0039" ref-type="ref">2015</xref>; Bruder <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0007" ref-type="ref">2016</xref>; Joseph <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0014" ref-type="ref">2018</xref>).</p><p>The development of simple, and preferably high‐throughput, genome engineering tools is crucial for efficient metabolic engineering, as well as for a full exploitation of this thermophile. The CRISPR–Cas9 technology has provided a precise technique for genome editing, paving the way for a new era in molecular biology. In addition, CRISPRi has commenced as an effective technique for gene downregulation and can be used to modulate gene expression. This approach uses a nuclease‐deficient Cas9 (dCas9) in conjunction with spacer region of a single‐guide RNA to repress specific genes targeting at the promoter and start of the gene. CRISPRi systems have been established in mesophilic clostridial species, including <italic toggle="yes">Clostridium acetobutylicum</italic> and <italic toggle="yes">Clostridium beijerinckii</italic> (Li <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0019" ref-type="ref">2016</xref>; Wang <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0044" ref-type="ref">2016</xref>; Wen <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0045" ref-type="ref">2017</xref>). Recently, a thermophilic Cas9, ThermoCas9, has been isolated from the thermophilic bacterium <italic toggle="yes">Geobacillus thermodenitrificans</italic> T12 (Daas <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0008" ref-type="ref">2018</xref>). It is a type‐IIC Cas9 that is active over a broad temperature range. A dCas9 variant has been generated and used for CRISPRi silencing of the lactate dehydrogenase activity in the thermophilic <italic toggle="yes">Bacillus smithii</italic> (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>).</p><p>High repression of gene expression has been reported when the dCas9‐sgRNA ribonucleoprotein complex targets the non‐coding DNA strand (5’–3’) of a gene, specifically close to the ATG start codon, whereas the effect is less pronounced if the coding strand (3’–5’) is targeted. Furthermore, effective gene silencing is observed when targeting the promoter region, with the strongest effect at the −35 sequence, being independent of the DNA strand (Qi <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0036" ref-type="ref">2013</xref>). It has been hypothesized that the inhibition of the transcription is due to a physical collision between the RNA polymerase and the dCas9<bold>‐</bold>sgRNA complex. During elongation, the RNA polymerase encounters the dCas9<bold>‐</bold>sgRNA, which is bound to the non‐template DNA, pausing the transcription elongation. Alternatively, if dCas9<bold>‐</bold>sgRNA complex is bound to the template strand, slight repressive effect can be observed as the RNA polymerase could still read through the complex. The sgRNA faces the RNA polymerase, which could unzip the complex by helicase activity upon targeting the template strand (Qi <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0036" ref-type="ref">2013</xref>). Moreover, gene knockdowns are less likely to be lethal and frequently permit analysing surviving mutants where drastic knockout techniques fail (Qi <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0036" ref-type="ref">2013</xref>; Pyne <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0035" ref-type="ref">2014</xref>; Peters <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0033" ref-type="ref">2016</xref>).</p><p>In this study, ThermodCas9 was adapted for use in <italic toggle="yes">H. thermocellum</italic> as a tool to enable silencing of gene expression. The CRISPRi system was implemented to effectively knockdown metabolic genes such as lactate dehydrogenase (<italic toggle="yes">ldh</italic>) and phosphotransacetylase (<italic toggle="yes">pta</italic>) via appropriate sgRNA design. Selective repression of the <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> genes decreased lactate and acetate production respectively. Hence, demonstrating the feasibility of employing CRISPRi for the metabolic engineering of <italic toggle="yes">H. thermocellum</italic> and production of bio‐derived chemicals.</p></sec><sec sec-type="results" id="mbt213516-sec-0002"><title>Results</title><sec id="mbt213516-sec-0003"><title>Selection of promoters</title><p>To establish the ThermodCas9‐based CRISPRi tool in <italic toggle="yes">H. thermocellum</italic>, functional promoters are required for efficient expression of the ThermodCas9 and the sgRNA. The pThermoCas9i plasmid (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>) encodes the catalytically inactive variant of ThermoCas9 (ThermodCas9) and the non‐targeting sgRNA‐expressing module under the control of the constitutive <italic toggle="yes">xylL</italic> promoter from <italic toggle="yes">B. smithii</italic> and <italic toggle="yes">pta</italic> promoter from <italic toggle="yes">Bacillus coagulans</italic> respectively. This plasmid was introduced in <italic toggle="yes">H. thermocellum</italic> DSM 1313 via electroporation as described by Olson <italic toggle="yes">et al</italic>. (Olson and Lynd, <xref rid="mbt213516-bib-0029" ref-type="ref">2012</xref>). To validate expression of both genes, RNA was isolated from <italic toggle="yes">H. thermocellum</italic> transformants containing the non‐targeting pThermoCas9i plasmid that were grown in CP medium. RT‐PCR on cDNA showed that the ThermodCas9 gene was expressed, but the sgRNA was not expressed (Fig. <xref rid="mbt213516-fig-0001" ref-type="fig">1</xref>). From this, we concluded that the <italic toggle="yes">xyl</italic>L promoter from <italic toggle="yes">B. smithii</italic> is functional in <italic toggle="yes">H. thermocellum</italic>, but the <italic toggle="yes">pta</italic> promoter from <italic toggle="yes">B. coagulans</italic> is not.</p><fig fig-type="Figure" xml:lang="en" id="mbt213516-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>RT‐PCR of viable <italic toggle="yes">H. thermocellum</italic> transformants, containing the pThermoCas9i plasmid. A. Schematic illustration of plasmid pThermoCas9i_NT (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>). Thermodcas9 gene under control of the <italic toggle="yes">B. smithii xylL</italic> promoter; sgRNA‐expressing module under control of the <italic toggle="yes">B. coagulans pta</italic> promoter; and pNW33n backbone. B, C and D. Non‐targeting 1 and 2, independent pThermoCas9i_NT (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>) transformants of <italic toggle="yes">H. thermocellum</italic> (lanes 2 and 3) showing the RT‐PCR products of 124 bp (B) and 282 bp (C) from thermodcas9 cDNA and the absence of the RT‐PCR product of 169 bp (D) from the sgRNA; WT, RT‐PCR with <italic toggle="yes">H. thermocellum</italic> DSM 1313 wild‐type cDNA; <italic toggle="yes">B. smithii</italic>, RT‐PCR with <italic toggle="yes">B. smithii</italic> harbouring pThermoCas9i_NT (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>) cDNA. E) MQ, RT‐PCR with Milli‐Q water (lane 1); WT, RT‐PCR with <italic toggle="yes">H. thermocellum</italic> DSM 1313 wild‐type DNA (lane 2); WT, RT‐PCR with <italic toggle="yes">H. thermocellum</italic> DSM 1313 wild‐type RNA (lane 3); Non‐targeting 1 and 2, RT‐PCR with <italic toggle="yes">H. thermocellum</italic> transformants 1 and 2 RNA, respectively, (lane 4 and 5); and <italic toggle="yes">B. smithii</italic>, RT‐PCR with <italic toggle="yes">B. smithii</italic> harbouring pThermoCas9i_NT (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>) cDNA (lane 6).</p></caption><graphic id="nlm-graphic-3" position="float" orientation="portrait" ns1:href="MBT2-13-339-g001.jpg" /></fig></sec><sec id="mbt213516-sec-0004"><title>
+<bold>Promoter screening for the establishment of CRISPRi system in <italic toggle="yes">H</italic></bold>
+<italic toggle="yes">. </italic>
+<bold><italic toggle="yes">thermocellum</italic> DSM 1313</bold>
+</title><p>Based on the previous results, it was necessary to replace the <italic toggle="yes">B. coagulans pta</italic> promoter with an alternative one to efficiently express the sgRNA. To develop an efficient system, we decided to assess the use of native promoter of small ribosomal intergenic 16S/23S rRNA from <italic toggle="yes">H. thermocellum</italic>. Due to the limited number of characterized promoters from this anaerobic thermophile, we selected approximately 250 bp long upstream sequence of the 16S and 23S rRNA genes anticipating the presence of promoters (Appendix <xref rid="mbt213516-sup-0002" ref-type="supplementary-material">S1</xref>). Ribosomal promoters are preferred for efficient sgRNA expression (Li <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0018" ref-type="ref">2013</xref>; Xu <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0046" ref-type="ref">2014</xref>). We replaced the <italic toggle="yes">pta</italic> promoter of the initial constructed plasmids with the predicted intergenic 16S/23S rRNA promoters and tested sgRNA expression by RT‐PCR (Fig. <xref rid="mbt213516-fig-0002" ref-type="fig">2</xref>). The intergenic 16S/23S rRNA promoter drove sgRNA gene expression. Therefore, we chose the <italic toggle="yes">xylL</italic> promoter to drive ThermodCas9 gene expression and the 16S/23S rRNA promoter to drive sgRNA expression. </p><fig fig-type="Figure" xml:lang="en" id="mbt213516-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>RT‐PCR of viable <italic toggle="yes">H. thermocellum</italic> transformants, containing the pThermoCas9i plasmid with rRNA promoters. A. Schematic illustration of plasmid pThermoCas9i_NT (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>). The <italic toggle="yes">thermodcas9</italic> gene under control of the <italic toggle="yes">B. smithii xylL</italic> promoter; sgRNA‐expressing module under control of the native rRNA promoter; and pNW33n backbone. B. Non‐targeting 1 and 2, independent pThermoCas9i_NT (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>) transformants of <italic toggle="yes">H. thermocellum</italic> (lanes 2 and 3) showing the RT‐PCR product of 124 bp from <italic toggle="yes">thermodcas9</italic> cDNA; WT, RT‐PCR with <italic toggle="yes">H. thermocellum</italic> DSM 1313 wild‐type cDNA; <italic toggle="yes">B. smithii</italic>, RT‐PCR with <italic toggle="yes">B. smithii</italic> harbouring pThermoCas9i_NT (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>) cDNA. C. WT, RT‐PCR with <italic toggle="yes">H. thermocellum</italic> DSM 1313 wild‐type DNA (lane 1 and 4); MQ, RT‐PCR with Milli‐Q water (lane 2 and 5); and <italic toggle="yes">B. smithii</italic>, RT‐PCR with <italic toggle="yes">B. smithii</italic> harbouring pThermoCas9i_NT cDNA (lane 3). D. Non‐targeting 1 and 2, independent pThermoCas9i_NT (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>) transformants of <italic toggle="yes">H. thermocellum</italic> (lanes 2 and 3) showing the RT‐PCR product of 169 bp from the sgRNA. E) RT‐PCR with the RNA from non‐targeting 1 and 2, independent pThermoCas9i_NT (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>) transformants of <italic toggle="yes">H. thermocellum.</italic>
+</p></caption><graphic id="nlm-graphic-5" position="float" orientation="portrait" ns1:href="MBT2-13-339-g002.jpg" /></fig></sec><sec id="mbt213516-sec-0005"><title>Transcriptional repression on lactate dehydrogenase (<italic toggle="yes">ldh</italic>) and phosphotransacetylase (<italic toggle="yes">pta</italic>) genes</title><p>To investigate the utility of CRISPRi for gene repression in <italic toggle="yes">H. thermocellum</italic>, we aimed to target the non‐template strand of both lactate dehydrogenase (<italic toggle="yes">ldh</italic>) and phosphotransacetylase (<italic toggle="yes">pta</italic>) genes. We constructed pThermoCas9i vectors with the <italic toggle="yes">xylL</italic> promoter expressing the ThermodCas9 and the intergenic 16S/23S rRNA promoter controlling the sgRNA together with a non‐targeting spacer (pThermoCas9i_NT) or a spacer targeting the non‐template DNA strand overlapping either the promoter region or the start of the gene for both <italic toggle="yes">ldh</italic> (<italic toggle="yes">ldh_</italic>P; <italic toggle="yes">ldh_</italic>S) and <italic toggle="yes">pta</italic> (<italic toggle="yes">pta_</italic>P; <italic toggle="yes">pta_</italic>S) genes respectively. Targeting and non‐targeting plasmids were electroporated to <italic toggle="yes">H. thermocellum</italic> DSM 1313. A drop of two orders of magnitude in transformation efficiency was observed when using the targeting plasmid (10<sup>2</sup> CFU µg DNA<sup>−1</sup>) in comparison with the controls (10<sup>4</sup> CFU µg DNA<sup>−1</sup>). All the tested colonies for the targeting plasmid showed a positive band for the expression of the ThermodCas9 and sgRNA. These clones were grown in 50 ml CP medium containing 6 µg ml<sup>−1</sup> thiamphenicol (Tm<sup>R</sup>) and cultured to OD<sub>600</sub> ~ 0.6 and &gt; 1.0. Five millilitres of cells were sampled for RNA extraction and qRT‐PCR analysis to determine the downregulation of the silencing transformants. qRT‐PCR was performed using <italic toggle="yes">gyrA</italic> and <italic toggle="yes">recA</italic> as house‐keeping genes. Eventually, <italic toggle="yes">recA</italic> was used as a reference gene as it appeared more consistent in expression than <italic toggle="yes">gyrA</italic> (data not shown).</p><p>The qRT‐PCR analysis (Fig. <xref rid="mbt213516-fig-0003" ref-type="fig">3</xref>) on RNA isolated from exponentially growing cells harvested at an OD<sub>600</sub> ~ 0.6 showed 62 % and 58% reduction in <italic toggle="yes">ldh</italic> gene expression, using the expression in control transformant cells with the pThermoCas9i_NT (NT control) as the reference, when targeting the promoter (<italic toggle="yes">ldh</italic>_P) and start of the gene region (<italic toggle="yes">ldh</italic>_S) respectively. When harvested at the early stationary phase at an OD<sub>600</sub> &gt; 1.0, the repression effect was still retained 43% for the <italic toggle="yes">ldh</italic>_P, but the <italic toggle="yes">ldh</italic>_S transformant no longer showed repression and had the same expression level as the NT control. Similarly, at an OD<sub>600</sub> ~ 0.6 for the <italic toggle="yes">pta‐</italic>targeting transformants the silencing effect was 67% and 62% when targeting the promoter (<italic toggle="yes">pta</italic>_P) and start of the gene (<italic toggle="yes">pta</italic>_S) respectively. When the OD<sub>600</sub> &gt; 1.0, the expression was 45% and 39% reduced for the <italic toggle="yes">pta</italic>_P and <italic toggle="yes">pta</italic>_S transformants respectively. These data indicate that CRISPRi suppressed the gene expression, and the silencing efficacy was high in comparison to the control.</p><fig fig-type="Figure" xml:lang="en" id="mbt213516-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>Effective suppression of <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> genes by CRISPRi. A. Metabolic pathway representation of <italic toggle="yes">H. thermocellum</italic> DSM1313 for conversion of cellobiose to ethanol and major organic acids production. (ACK, acetate kinase; ADH, alcohol dehydrogenase; AldH, aldehyde dehydrogenase; LDH, lactate dehydrogenase; PFL, pyruvate‐formate lyase; and PTA, phosphotransacetylase). B. Relative <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> gene expression was evaluated using qRT‐PCR in comparison with control non‐targeting (NT) at an OD<sub>600</sub> – 0.6 and 1.0 respectively; positive silencing transformants for <italic toggle="yes">ldh</italic> gene referred as <italic toggle="yes">ldh</italic>_P – targeting the promoter, <italic toggle="yes">ldh</italic> _S – targeting the start of the gene; positive silencing transformants for <italic toggle="yes">pta</italic> gene referred as <italic toggle="yes">pta</italic>_P – targeting the promoter, <italic toggle="yes">pta</italic>_S – targeting the start of the gene. <italic toggle="yes">H. thermocellum</italic> DSM 1313 cells were transformed with both non‐targeting pThermoCas9i_NT and targeting pThermoCas9i_<italic toggle="yes">ldh</italic>/<italic toggle="yes">pta</italic> plasmids. The Tm<sup>R</sup> colonies of both the non‐targeting and targeting plasmids were transferred to 50 ml CP (5 g l<sup>−1</sup> yeast extract) medium containing 6 µg ml<sup>−1</sup> Tm<sup>R</sup> and cultured to OD<sub>600</sub> ~ 0.6 and &gt; 1.0, and 5 ml cells were sampled for qRT‐PCR analysis with technical triplicates. The expression levels were normalized to those in the NT control. Data represent the mean values of three biological replicates and the standard deviation (SD). The level of significance of the differences when results were compared was estimated by means of analysis of variance (ANOVA), with α = 0.05.</p></caption><graphic id="nlm-graphic-7" position="float" orientation="portrait" ns1:href="MBT2-13-339-g003.jpg" /></fig><p>In addition, the impact of the silencing on the other respective genes involved in product formation was evaluated. At OD<sub>600</sub> ~ 0.6, the <italic toggle="yes">ldh</italic> gene for <italic toggle="yes">pta</italic> silencing transformants targeting the promoter (<italic toggle="yes">ldh</italic>_E1) and start of the gene (<italic toggle="yes">ldh</italic>_E2) showed enhanced expression respectively compared with the NT control. For the early stationary phase cultures, the <italic toggle="yes">ldh</italic>_E1 expression was same as NT control but increased for the <italic toggle="yes">ldh</italic>_E2. Contrarily, the <italic toggle="yes">pta</italic> gene had reduced expression compared with the NT control at early exponential phase, for both the <italic toggle="yes">ldh</italic> silencing transformants (<italic toggle="yes">pta</italic>_E1, targeting the promoter and <italic toggle="yes">pta</italic>_E2, targeting the start of the gene). Hence, the non‐targeted metabolic <italic toggle="yes">pta</italic> and <italic toggle="yes">ldh</italic> genes responded differently to the silencing of <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> transformants respectively (data not shown).</p></sec><sec id="mbt213516-sec-0006"><title>Impact of gene silencing on product formation using HPLC</title><p>To evaluate the effect of repression of <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> gene on organic acids production, silencing transformants were cultured to an OD<sub>600</sub> ~ 0.5–1.5, in anaerobic bottles containing 50 ml CP medium (1 g l<sup>−1</sup> yeast extract) for 2 days. Samples were taken at two time points for HPLC analysis for the two transformants in comparison with the NT control. Moreover, the fermentation profile was observed to see the effect of knockdown of <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> genes on other organic acids and ethanol production.</p><p>It was clearly noted that repression of <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> genes at the promoter region led to a 24% and 17% reduction on lactate and acetate production in comparison with NT cells respectively (Fig. <xref rid="mbt213516-fig-0004" ref-type="fig">4</xref>). At time point T1 (OD<sub>600</sub> ~ 0.5–0.7), the acetate production in the <italic toggle="yes">pta</italic> silencing transformants (<italic toggle="yes">pta</italic>_P and <italic toggle="yes">pta</italic>_S) was suppressed. In contrast, the lactate production for these transformants was increased around 25% to the NT control. For the <italic toggle="yes">ldh</italic> silencing transformants (<italic toggle="yes">ldh</italic>_P and <italic toggle="yes">ldh</italic>_S), lactate was reduced drastically with slender decrease in acetate as well. Other products for both <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> silencing transformants such as formate had slightly better yield in all silencing transformants whereas ethanol did not show any significant differences from the control. When the OD<sub>600</sub> &gt; 1.0 (T2), the yield (mol of lactate/mol of cellobiose consumed) for <italic toggle="yes">ldh</italic>_P was 0.36 and <italic toggle="yes">ldh</italic>_S was 0.55 whereas that of NT was 0.48. Thus, lactate production was still low for the <italic toggle="yes">ldh</italic>_P transformant. Contrarily, both the <italic toggle="yes">pta</italic> silencing transformants had similar levels of acetate, formate and ethanol production compared with the NT control (Appendix <xref rid="mbt213516-sup-0002" ref-type="supplementary-material">S2</xref>, Fig. <xref rid="mbt213516-sup-0001" ref-type="supplementary-material">S1</xref>).</p><fig fig-type="Figure" xml:lang="en" id="mbt213516-fig-0004" orientation="portrait" position="float"><label>Figure 4</label><caption><p>Effects of CRISPRi‐mediated suppression on lactate and acetate production and impact on the fermentation profile. For lactate and acetate production, positive transformants referred as <italic toggle="yes">ldh</italic>_P, <italic toggle="yes">ldh</italic> _S, <italic toggle="yes">pta</italic>_P, <italic toggle="yes">pta</italic>_S and control <italic toggle="yes">ldh</italic>_non‐targeting (NT) were analysed in HPLC at OD<sub>600</sub> – 0.5–0.7 (T1). The silencing transformants for <italic toggle="yes">ldh</italic> gene referred as <italic toggle="yes">ldh</italic>_P – targeting the promoter, <italic toggle="yes">ldh</italic> _S – targeting the start of the gene; positive silencing transformants for <italic toggle="yes">pta</italic> gene referred as <italic toggle="yes">pta</italic>_P – targeting the promoter, <italic toggle="yes">pta</italic>_S – targeting the start of the gene<italic toggle="yes">. H. thermocellum</italic> DSM 1313 cells were transformed with both non‐targeting pThermoCas9i_NT and targeting pThermoCas9i_<italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> plasmids. The Tm<sup>R</sup> colonies of both the non‐targeting and targeting plasmids were transferred to 50 ml CP medium (1 g l<sup>−1</sup> yeast extract) containing 6 µg ml<sup>−1</sup> Tm<sup>R</sup> and cultured to OD<sub>600</sub> ~ 0.5–0.7 (T1) and &gt; 1.0 (T2), and 1 ml cells were sampled for 2 days for HPLC analysis. Data represent the mean values of three biological replicates and the standard deviation (SD). The level of significance of the differences when results were compared was estimated by means of analysis of variance (ANOVA), with α = 0.05.</p></caption><graphic id="nlm-graphic-9" position="float" orientation="portrait" ns1:href="MBT2-13-339-g004.jpg" /></fig><p>In summary, HPLC showed decrease in acetate and lactate production at an exponential phase but in the late stationary phase the fermentation products come to same yields as the NT cells. This shows that despite that ThermodCas9 can silence specific metabolic genes, <italic toggle="yes">H. thermocellum</italic> can escape the silencing upon prolonged incubation.</p></sec></sec><sec sec-type="discussion" id="mbt213516-sec-0007"><title>Discussion</title><p>CRISPRi offers reduction in gene expression and can be used to interrogate gene function and modulate cellular activities. Recent studies have explored CRISPRi to control the metabolic pathways in <italic toggle="yes">E. coli</italic> and other non‐model organisms for improved production of numerous biotechnological products (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0028" ref-type="ref">2018</xref>). In this study, we applied the CRISPR‐ThermoCas9‐based transcriptional regulation tool for the first time an effective system in <italic toggle="yes">H. thermocellum</italic> DSM 1313. The existing methods for genome editing and transcriptional regulation purposes are laborious, regularly inefficient and technically complex in the anaerobic bacteria, which are known to be challenging for genetic manipulation. The recent discovery of a thermostable Cas9 coupled to its transformation into a powerful genetic tool has opened new possibilities for genome manipulation of the thermophilic bacteria (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>). The dCas9‐based CRISPRi allows the transcriptional regulation of the gene of interest without completely disrupting its function, resulting in less pleiotropic effects than gene knockouts (Dominguez <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0010" ref-type="ref">2016</xref>; Peters <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0033" ref-type="ref">2016</xref>).</p><p>To evaluate the functionality of the CRISPRi tool in thermophilic clostridia, we targeted two genes of the central metabolism; the lactate dehydrogenase (<italic toggle="yes">ldh</italic>) and phosphotransacetylase (<italic toggle="yes">pta</italic>) in <italic toggle="yes">H. thermocellum</italic> DSM 1313. It has been proven that the deletions of these genes are not detrimental for its survival and allows the increase in ethanol production (Argyros <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0002" ref-type="ref">2011</xref>; Biswas <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0004" ref-type="ref">2014</xref>; Papanek <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0032" ref-type="ref">2015</xref>). We constructed two ThermodCas9 expressing vectors, with sgRNA genes targeting the promoter and start of the gene plus a control plasmid with a non‐targeting sgRNA. Based on previous studies, the target sites were located in the non‐template strand, near the promoter region and start of both <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> genes. According to literature, the highest transcriptional downregulation effect was expected to occur where ThermodCas9 targets the promoter or beginning of the coding sequence, the lowest repression in the transformants where the middle of the gene was targeted (Larson <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0017" ref-type="ref">2013</xref>; Qi <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0036" ref-type="ref">2013</xref>; Yao <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0047" ref-type="ref">2016</xref>).</p><p>The first steps towards the adaptation of ThermodCas9‐based CRISPRi tool showed the <italic toggle="yes">xylL</italic> promoter from <italic toggle="yes">Bacillus smithii</italic> allows the expression of ThermodCas9 protein in <italic toggle="yes">H. thermocellum</italic>. However, the <italic toggle="yes">pta</italic> promoter from <italic toggle="yes">Bacillus coagulans</italic> failed to transcribe the gene encoding the sgRNA. Bacilli and clostridia are closely related bacteria that belong to the phylum Firmicutes (Talukdar <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0040" ref-type="ref">2015</xref>). The close‐relatedness among these two classes might explain the functionality of the <italic toggle="yes">xyl</italic>L promoter from <italic toggle="yes">Bacillus smithii</italic> in <italic toggle="yes">H. thermocellum</italic>, specifically because both are thermophilic strains. <italic toggle="yes">Bacillus coagulans</italic> is also a facultative anaerobic thermophilic bacterium, but the reason for the non‐functioning of the <italic toggle="yes">pta</italic> promoter in <italic toggle="yes">H. thermocellum</italic> remains unclear.</p><p>To develop an efficient CRISPRi tool, we successfully managed to get the activity of putative native intergenic 16S/23S rRNA promoter for the expression of the chimeric sgRNA. The promoter region within 16S/23S intergenic spacer sequence has homology to the prokaryotic consensus promoter structure. In <italic toggle="yes">E. coli</italic>, it has been shown that this promoter has a role in the transcription of ribosomal RNAs (Mankin <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0024" ref-type="ref">1987</xref>; Zacharias and Wagner, <xref rid="mbt213516-bib-0048" ref-type="ref">1989</xref>). Now, we show that this is also likely to be the case for <italic toggle="yes">H. thermocellum</italic>.</p><p>This study shows the first attempt to exploit the CRISPRi tool in thermophilic clostridia to modulate gene expression using the central metabolism phosphotransacetylase (<italic toggle="yes">pta</italic>) and lactate dehydrogenase (<italic toggle="yes">ldh</italic>) genes as examples. The results showed downregulation levels of 67% and 62%, respectively, when the promoter and the start of <italic toggle="yes">pta</italic> gene were targeted. Consequently, the organic acids production changed in comparison with NT control: acetate production decreased between 17% and 27%; formate production increased between 5% and 12%; and ethanol had no significant change. As studied before, the <italic toggle="yes">pta</italic> knockout mutant generated using the Targetron system had 13.5% and 81.5% decreased acetate and lactate production, respectively, and 42% improvement in ethanol production (Mohr <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0026" ref-type="ref">2013</xref>). Contrarily, we observed 30% of increased lactate production and this correlated well with the upsurge in <italic toggle="yes">ldh</italic> gene expression for <italic toggle="yes">pta</italic> silencing transformants. Argyros <italic toggle="yes">et al. </italic>(<xref rid="mbt213516-bib-0002" ref-type="ref">2011</xref>) have shown similar impact of improved lactate titre with <italic toggle="yes">pta</italic> knockout. In addition, no significant increase in ethanol production was noted in comparison with the NT control. The plausible explanation for this could be despite of the silencing, the residual expression still resulted in sufficient enzyme activity for the cell to still produce acetate and ATP instead of ethanol and NAD(P). Besides, further genetic engineering of pyruvate metabolism is required to increase ethanol production as discussed in previous studies (Dash <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0009" ref-type="ref">2017</xref>; Tian <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0041" ref-type="ref">2017</xref>).</p><p>The <italic toggle="yes">ldh</italic> silencing transformants <italic toggle="yes">ldh</italic>_P and <italic toggle="yes">ldh</italic>_S similarly had 62% and 58% downregulation levels with decrease in lactate production in comparison with NT control. Mohr <italic toggle="yes">et al. </italic>(<xref rid="mbt213516-bib-0026" ref-type="ref">2013</xref>) have shown with the <italic toggle="yes">ldh</italic> knockout mutant a 4% reduction in lactate production in comparison with wild type. In contrast, we showed 24% decrease in lactate production and 15% increase in formate; however, no increase in acetate or ethanol was detected. This was also noted with minor reduction in <italic toggle="yes">pta</italic> gene expression at exponential phase for both <italic toggle="yes">ldh</italic>_P and <italic toggle="yes">ldh</italic>_S. In another study, the <italic toggle="yes">ldh</italic> mutants of <italic toggle="yes">H. thermocellum</italic> were characterized, acetate titre was also not altered. However, no prominent difference was observed in gene expression and acetate production in the stationary phase. Thus, signifying lactate dehydrogenase deletion does not affect the flux through the pyruvate node if ethanol is produced (van der Veen <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0043" ref-type="ref">2013</xref>). Moreover, for ethanol production, there were no significant differences observed when compared to the NT control. This result was comparable to earlier reports of <italic toggle="yes">H. thermocellum pta</italic> mutant (Tripathi <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0042" ref-type="ref">2010</xref>). Future work in developing a <italic toggle="yes">H. thermocellum</italic> strain could involve <italic toggle="yes">pta</italic> and <italic toggle="yes">ldh</italic> multiplex silencing or knockout using dead or active thermophilic Cas9, respectively, to study if there is any impact on product formation. Nevertheless, the genetic system developed here demonstrates a step forward towards manipulating <italic toggle="yes">H. thermocellum</italic> strain with slight effects on other genes in the metabolic pathways.</p><p>The main challenge for applying thermophilic CRISPR‐Cas system seems to be its robustness. In previous studies, this system has been successfully applied in <italic toggle="yes">B. smithii</italic> to reduce the highly expressed <italic toggle="yes">ldhL</italic> gene expression for about 90% resulting in 40% reduction in lactate production (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>). Similarly, we have repressive effect for both <italic toggle="yes">pta</italic> and <italic toggle="yes">ldh</italic> genes with reduction in acetate and lactate, respectively. However, at stationary phase the cells overcome the repressive effect with less impact on product formation. This CRISPRi loss‐of‐function effect has been shown in several growth studies where essential genes were targeted (Zhao <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0049" ref-type="ref">2016</xref>; Liu <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0020" ref-type="ref">2017</xref>), correlating it with the presence of suppressor mutations in the dead Cas9 coding sequence at stationary phase. Even a single mutation of the first seven nucleotides intensely decreased repression, suggesting the importance of the ‘seed region’ sequence for binding of both the type I and type II CRISPR systems (Jinek <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0013" ref-type="ref">2012</xref>; Qi <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0036" ref-type="ref">2013</xref>). Therefore, it is likely that the importance of these metabolic genes pose a strong selection pressure for the cells that have overcome this burden by suppressor mutations for survival affecting the repression at stationary phase. Further studies are required to demonstrate that this is actually the case.</p><p>To date, <italic toggle="yes">H. thermocellum</italic> strains have been genetically engineered, improving the production of ethanol using cellulose as a carbohydrate source. Two main strategies have been followed. On one hand, competing pathways for carbon flux are disrupted (Argyros <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0002" ref-type="ref">2011</xref>; Biswas <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0004" ref-type="ref">2014</xref>; Papanek <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0032" ref-type="ref">2015</xref>; Kannuchamy <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0015" ref-type="ref">2016</xref>). In another approach, competing pathways for electron flux are eliminated (Biswas <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0005" ref-type="ref">2015</xref>; Rydzak <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0037" ref-type="ref">2015</xref>; Lo <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0021" ref-type="ref">2017</xref>). This is the first time a silencing tool has been applied to <italic toggle="yes">H. thermocellum</italic> DSM1313 to transcriptionally regulate the expression of genes involved in central metabolism. In this case, qRT‐PCR has shown clear effect on the repression of both the genes in the exponential growth phase which leads to efficient redistribution of the organic acids and ethanol in <italic toggle="yes">H. thermocellum</italic> DSM1313.</p></sec><sec id="mbt213516-sec-0008"><title>Experimental procedures</title><sec id="mbt213516-sec-0009"><title>Bacterial strains and growth conditions</title><p>All bacterial strains used in this study are listed in Table <xref rid="mbt213516-sup-0002" ref-type="supplementary-material">S1</xref>, Supporting information. High efficiency NEB (New England Biolabs, CFU ~ 10<sup>9</sup> μg pUC19<sup>−1</sup>) chemically competent <italic toggle="yes">E. coli</italic> DH5α was used for cloning purposes. <italic toggle="yes">E. coli</italic> Acella (Acella<sup>TM</sup> Chemically Competent cells, Edge Bio) was used for plasmid propagation and isolation when <italic toggle="yes">H. thermocellum</italic> DSM 1313 was transformed to ensure the transfer of Dam‐methylated plasmids. <italic toggle="yes">E. coli</italic> strains were cultured in Lysogeny‐Broth (LB) medium (1% tryptone, 1% NaCl, 0.5% yeast extract) at 37ºC and 200 rpm. When appropriate the medium was supplemented with 20 μg ml<sup>−1</sup> chloramphenicol.</p><p>
+<italic toggle="yes">Hungateiclostridium thermocellum</italic> DSM 1313 was obtained from the German Collection of Microorganisms and Cell Cultures (DSMZ). <italic toggle="yes">H. thermocellum</italic> DSM 1313 wild type and transformants were grown anaerobically in CFTÜD adapted from Olson and Lynd (<xref rid="mbt213516-bib-0029" ref-type="ref">2012</xref>) (0.13% ammonium sulphate, 0.15% potassium phosphate monobasic, 0.013% calcium chloride dehydrated, 0.05% <sc>l</sc>‐cysteine hydrochloride, 1.15% MOPS sodium salt, 0.0001% ferrous sulfate heptahydrate, 0.26% magnesium chloride hexahydrate, 0.45% BD BBL™ Yeast Extract, 0.5% Na‐resazurin solution 0.1% w/v and 0.3% sodium citrate tribasic dihydrate) broth and agar media at 50–60ºC range (Olson and Lynd, <xref rid="mbt213516-bib-0029" ref-type="ref">2012</xref>). For plasmid selection after electrotransformation, 6 μg ml<sup>−1</sup> thiamphenicol was added. For RNA isolation and HPLC analysis, the silencing transformants were grown in CP medium adapted from Plugge, <xref rid="mbt213516-bib-0034" ref-type="ref">2005</xref> (0.408 g l<sup>−1</sup> potassium dihydrogen phosphate, 0.534 g l<sup>−1</sup> sodium phosphate dibasic dihydrate, 0.3 g l<sup>−1</sup> ammonium chloride, 0.3 g l<sup>−1</sup> sodium chloride, 0.1 g l<sup>−1</sup> magnesium chloride hexahydrate, 0.11 g l<sup>−1</sup> calcium chloride dihydrate, 4.0 g l<sup>−1</sup> sodium bicarbonate, 1.0 g l<sup>−1</sup>
+<sc>l</sc>‐cysteine and 5.0 g l<sup>−1</sup> (RNA isolation) or 1.0 g l<sup>−1</sup> (HPLC) yeast extract (BD Bacto), 0.5 mg resazurin, 1 ml vitamin solution, 1 ml trace elements solution I and 1 ml trace elements solution II. The final volume of 50 ml medium was dispensed in serum bottles under 80:20 N<sub>2</sub>/CO<sub>2</sub> atmosphere with ∼70 kPa overpressure and then autoclaved. A stock solution comprising sodium bicarbonate and <sc>l</sc>‐cysteine was autoclaved separately and added later. Likewise, vitamin stock solution was added to calcium chloride dihydrate solution after it was autoclaved. Cellobiose as a carbon source was also autoclaved separately and added later to a final concentration of 5.0 g l<sup>−1</sup> (Plugge, <xref rid="mbt213516-bib-0034" ref-type="ref">2005</xref>). The vitamin solution, 1000 × concentrated, contained per litre 20 mg biotin, 20 mg folic acid, 100 mg pyridoxine‐HCl, 50 mg thiamine‐HCl, 50 mg riboflavin, 50 mg nicotinic acid, 50 mg Ca‐<sc>d</sc>‐pantothenate, 1 mg vitamin B12, 50 mg 4‐aminobenzoid acid and 50 mg lipoic acid.Trace elements solution I, 1000 × concentrated, contained per litre 50 mM HCl, 61.8 mg H<sub>3</sub>BO<sub>4</sub>, 99.0 mg MnCl<sub>2</sub>·4H<sub>2</sub>O, 1.49 g FeCl<sub>2</sub>·4H<sub>2</sub>O, 119 mg CoCl<sub>2</sub>·6H<sub>2</sub>O, 23.8 mg NiCl<sub>2</sub>·6H<sub>2</sub>O, 68.2 mg ZnCl<sub>2</sub> and 17.0 mg CuCl<sub>2</sub>·2H<sub>2</sub>O. Trace elements solution II, which was 1000 × concentrated, contained per litre 10 mM NaOH, 17.3 mg Na<sub>2</sub>SeO<sub>3</sub>, 33.0 mg Na<sub>2</sub>WO<sub>4</sub>·2H<sub>2</sub>O and 24.2 mg Na<sub>2</sub>MoO<sub>4</sub>·2H<sub>2</sub>O.</p></sec><sec id="mbt213516-sec-0010"><title>CRISPRi plasmids construction</title><p>Both the plasmids and primers used in this study are listed in Table <xref rid="mbt213516-sup-0002" ref-type="supplementary-material">S2</xref>, Supporting information. Plasmids were built using fragments with the appropriated overhangs via NEBuilder<sup>®</sup> HiFi DNA assembly cloning kit according to the manufacturer’s protocol. All PCR reactions for amplification of fragments were performed with the NEB Q5<sup>®</sup> High‐Fidelity DNA polymerase (M0491). PCR fragments were subjected to 1% w/v agarose gel electrophoresis and isolated using Zymoclean<sup>TM</sup> Gel DNA Recovery kit. Plasmid pThermoCas9i (Mougiakos <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0027" ref-type="ref">2017</xref>) was used as a template for the construction of all the plasmids. Plasmids were designed for the knockdown of the lactate dehydrogenase (<italic toggle="yes">ldh</italic>: Clo1313_1160) and phosphotransacetylase (<italic toggle="yes">pta</italic>; Clo1313_1185) in the genome of <italic toggle="yes">H. thermocellum</italic> DSM 1313. Two different protospacers were selected for each targeted gene and a non‐targeting with random sequences was used as a control (Table <xref rid="mbt213516-sup-0002" ref-type="supplementary-material">S3</xref>, Supporting information). They differ on the position within the targeted gene. The target sites are the promoter, start of the gene and also the non‐targeting spacer with random sequences. To block transcription, the non‐template strand of the gene was targeted.Plasmids with alternative promoters to drive the sgRNA expression were based on the previously built ThermodCas9 plasmids by exchanging the <italic toggle="yes">B. coagulans pta</italic> promoter of the sgRNA expression module with 250 bp of the <italic toggle="yes">H. thermocellum</italic> intergenic region of the 16S and 23S rRNA genes (Table <xref rid="mbt213516-sup-0002" ref-type="supplementary-material">S1</xref>)<bold>.</bold> All plasmids were introduced by heat shock into chemically competent <italic toggle="yes">E. coli</italic> DH5α cells (Sambrook <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0038" ref-type="ref">1989</xref>). Plasmids were isolated from selected single transformants by using the GeneJET Plasmid Miniprep Kit<sup>®</sup> (Thermo Scientific). Plasmid sequences were confirmed by standard sequencing from Macrogen (MACROGEN Inc. DNA Sequencing Service; Amsterdam, The Netherlands) using the primers present in Table <xref rid="mbt213516-sup-0002" ref-type="supplementary-material">S4</xref>, Supporting information. After sequence confirmation, plasmids were electroporated into <italic toggle="yes">E. coli</italic> Acella (Sambrook <italic toggle="yes">et al.</italic>, <xref rid="mbt213516-bib-0038" ref-type="ref">1989</xref>) before being introduced in <italic toggle="yes">H. thermocellum</italic> by electroporation as described by Olson and Lynd (<xref rid="mbt213516-bib-0029" ref-type="ref">2012</xref>).</p></sec><sec id="mbt213516-sec-0011"><title>RNA isolation</title><p>RNA isolation of <italic toggle="yes">H. thermocellum</italic> mutants, harbouring the pThermoCas9i plasmids, was performed using 5 ml of overnight cultures in the mid‐log phase (OD<sub>600 nm</sub> reached 0.6). In order to harvest the cells, the culture was brought inside the anaerobic chamber where 5 ml was transferred to a 50 ml Greiner tube. Cells were centrifuged aerobically at 4800 <italic toggle="yes">g</italic> and 4ºC for 15 min. The supernatant was carefully decanted, and the pellet was resuspended in 0.5 ml of ice cold TE buffer (pH 8.0). The pellet was placed on ice during the next steps of the protocol, unless otherwise specified. The cell suspension was divided in two 2 screw‐capped tubes containing 0.5 g of zirconium beads, 30 μl of 10% w/v SDS, 30 μl of 3 M sodium acetate (pH 5.2) and 500 μl of Roti<sup>®</sup> aqua Phenol (Carl Roth GmbH, Karlsruhe, Germany). Cells were disrupted in the Fastprep apparatus (MP Biomedicals, Solon, OH, USA) at speed 6 for 40 s, centrifuged at 10 000 rpm and 4ºC, for 5 min. Three hundred microlitres of aqueous phase was transferred to a sterile 1.5 ml Eppendorf tube, and 300 μl of chloroform<bold>‐</bold>isoamyl alcohol (Carl Roth GmbH, Karlsruhe, Germany) was added. The mixture was centrifuged at 14 000 rpm and 4ºC, for 3 min. Two hundred and fifty microlitres of water phase was transferred to a sterile 1.5 ml Eppendorf tube and mixed with 250 μl of the Lysis/Binding buffer of the Maxwell<sup>®</sup> 16 LEV Total RNA Cells Kit. Consequently, the rest of the steps were followed according to the RNA isolation Kit. The purified RNA was measured in the NanoDrop spectrophotometer to determine the quality and the concentration of the elution and stored at −80ºC.</p></sec><sec id="mbt213516-sec-0012"><title>First‐strand cDNA synthesis and RT‐PCR</title><p>The first‐strand cDNA synthesis was performed in a 20‐µl reaction, containing 2500 ng of RNA, 125 ng of random primers, 10 mM dNTP mix, 5× First‐Strand Buffer, 0.1 M DTT, the SuperScript<sup>TM</sup> III RT and RNAse‐free water, following the manufacturer’s instruction of the SuperScript<sup>TM</sup> III Reverse Transcriptase protocol (Invitrogen (Life Technologies Europe BV), The Netherlands). The cDNA as well as RNA was used in RT‐PCR to analyse the expression of both, the ThermodCas9 protein and the sgRNA. The RNA was used as a negative control. The primers BG11642 and BG11643 were used to amplify 169 bp of the sgRNA using the NEB Q5<sup>®</sup> High‐Fidelity DNA polymerase. The primers BG11636 and BG11637 were used to amplify 282 bp of the ThermodCas9 using the NEB Q5<sup>®</sup> High‐Fidelity DNA polymerase.</p></sec><sec id="mbt213516-sec-0013"><title>Quantitative real time PCR</title><p>To assess the functionality of ThermodCas9 based CRISPRi as a silencing tool, a quantitative real‐time PCR (RT‐qPCR) was performed using the cDNA synthesized from the RNA of <italic toggle="yes">H. thermocellum</italic> DSM 1313, expressing the ThermodCas9 and the sgRNA targeting the lactate dehydrogenase (<italic toggle="yes">ldh</italic>) and phosphate acetyltransferase (<italic toggle="yes">pta</italic>) genes. As controls, the cDNA was also synthesized from the RNA of the wild‐type <italic toggle="yes">H. thermocellum</italic> DSM 1313 strain and the transformant strains with ThermodCas9 and the non‐targeting sgRNA. It was used to measure the relative expression level of the <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> genes of the transformant <italic toggle="yes">H. thermocellum</italic>, comparing it to the transformant <italic toggle="yes">H. thermocellum</italic> with the ThermodCas9 and the non‐targeting sgRNA.</p><p>RT‐qPCR was performed by using the iQ<sup>TM</sup> SYBR<sup>®</sup> Green Supermix from Bio‐Rad. The final volume of the reaction was set to 20 μl; thus, all the components were scaled accordingly relevant to the manufacturer’s protocol. The cDNA samples were diluted in sterile Milli‐Q water. The amount of cDNA used as a template was relative to 50 ng of RNA. The house‐keeping gene used to measure the relative expression was the recombinase A (<italic toggle="yes">recA</italic>) of <italic toggle="yes">H. thermocellum</italic> DSM 1313. The primers used to amplify the <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> genes of <italic toggle="yes">H. thermocellum</italic> DSM 1313 were BG14575, BG14580 and BG15853, BG15854 respectively (Table <xref rid="mbt213516-sup-0002" ref-type="supplementary-material">S6</xref>, Supporting information). The RT‐qPCR was run in a Bio‐Rad C1000 Thermal Cycler.</p></sec><sec id="mbt213516-sec-0014"><title>High‐pressure liquid chromatography</title><p>A high‐pressure liquid chromatography (HPLC) system ICS‐5000 was used for the organic acids and ethanol quantification. The system has Aminex HPX 87H column from Bio‐Rad Laboratories and is equipped with a UV1000 detector operating on 210 nm and a RI‐150 40 °C refractive index detector. The mobile phase consisted of 0.16 N H<sub>2</sub>SO<sub>4,</sub> and the column was operated at 0.8 ml min<sup>−1</sup>. All samples were diluted 4:1 with 10 mM DMSO in 0.01 N H<sub>2</sub>SO<sub>4</sub>. The <italic toggle="yes">H. thermocellum</italic> NT control, <italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> silencing transformant strains were grown in CP medium (1 g l<sup>−1</sup> yeast extract) for 2 days and samples were taken at different time points from OD<sub>600</sub> ~ 0.5–1.5 to analyse using HPLC. Sugars (cellobiose, glucose, ethanol and glycerol) and organic acids (acetic acid, lactic acid, succinic acid and formic acid) were used as standards with a concentration range between 1.25 and 25 mM.</p></sec></sec><sec sec-type="COI-statement" id="mbt213516-sec-0016"><title>Conflict of interest</title><p>None declared.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material content-type="local-data" id="mbt213516-sup-0001" position="float" orientation="portrait"><caption><p>
+<bold>Fig. S1</bold>. For lactate and acetate production, positive transformants referred as <italic toggle="yes">ldh</italic>_P, <italic toggle="yes">ldh</italic> _S, <italic toggle="yes">pta</italic>_P, <italic toggle="yes">pta</italic>_S and control <italic toggle="yes">ldh</italic>_non‐targeting (NT) were analyzed in HPLC at OD<sub>600</sub> &gt; 1.0 (T2). The silencing transformants for <italic toggle="yes">ldh</italic> gene referred as <italic toggle="yes">ldh</italic>_P – targeting the promoter, <italic toggle="yes">ldh</italic> _S – targeting the start of the gene; positive silencing transformants for <italic toggle="yes">pta</italic> gene referred as <italic toggle="yes">pta</italic>_P – targeting the promoter, <italic toggle="yes">pta</italic>_S – targeting the start of the gene. <italic toggle="yes">H. thermocellum</italic> DSM 1313 cells were transformed with both non‐targeting pThermoCas9i_NT and targeting pThermoCas9i_<italic toggle="yes">ldh</italic> and <italic toggle="yes">pta</italic> plasmids. The Tm<sup>R </sup>colonies of both the non‐targeting and targeting plasmids were transferred to 50 ml CP medium (1g l<sup>−1</sup> yeast extract) containing 6 µg ml<sup>−1</sup> Tm<sup>R</sup> and cultured to OD<sub>600</sub> ~ 0.5–0.7 (T1) and &gt; 1.0 (T2), and 1 ml cells were sampled for 2 days for HPLC analysis. Data represent the mean values of three biological replicates and the standard deviation (SD). The level of significance of the differences when results were compared was estimated by means of analysis of variance (ANOVA), with α = 0.05.</p></caption><media ns1:href="MBT2-13-339-s001.tif" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="mbt213516-sup-0002" position="float" orientation="portrait"><caption><p>
+<bold>Table S1</bold>. Bacterial strains used in the present study.</p><p>
+<bold>Table S2</bold>. Plasmids used in the present study.</p><p>
+<bold>Table S3</bold>. Spacers used in the present study.</p><p>
+<bold>Table S4</bold>. Primers used in the present study.</p><p>
+<bold>Appendix S1</bold>. Promoter intergenic 16S/23S rRNA_C. thermocellum DSM1313.</p><p>
+<bold>Appendix S2</bold>. Effects of CRISPRi‐mediated suppression on lactate and acetate production and impact on the fermentation profile.</p></caption><media ns1:href="MBT2-13-339-s002.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="mbt213516-sec-0015"><title>Acknowledgements</title><p>The authors thank Ioannis Mougiakos for providing the ThermodCas9 plasmids and technical assistance with plasmid design. We are grateful to Daniel Olson for his advice on the transformation protocol of <italic toggle="yes">H. thermocellum</italic> DSM 1313.</p></ack><ref-list content-type="cited-references" id="mbt213516-bibl-0001"><title>References</title><ref id="mbt213516-bib-0001"><mixed-citation publication-type="journal" id="mbt213516-cit-0001">
+<string-name name-style="western">
+<surname>Akinosho</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yee</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Close</surname>, <given-names>D.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Ragauskas</surname>, <given-names>A.</given-names>
+</string-name> (<year>2014</year>) <article-title>The emergence of <italic toggle="yes">Clostridium thermocellum</italic> as a high utility candidate for consolidated bioprocessing applications</article-title>. <source xml:lang="en">Front Chem</source>
+<volume>2</volume>: <fpage>66</fpage>–<lpage>66</lpage>.<pub-id pub-id-type="pmid">25207268</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fchem.2014.00066</pub-id><pub-id pub-id-type="pmcid">PMC4143619</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0002"><mixed-citation publication-type="journal" id="mbt213516-cit-0002">
+<string-name name-style="western">
+<surname>Argyros</surname>, <given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tripathi</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>, <given-names>T. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rogers</surname>, <given-names>S. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feinberg</surname>, <given-names>L. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>, <given-names>D. G.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2011</year>) <article-title>High ethanol titers from cellulose by using metabolically engineered thermophilic, anaerobic microbes</article-title>. <source xml:lang="en">Appl Environ Microbiol</source>
+<volume>77</volume>: <fpage>8288</fpage>–<lpage>8294</lpage>.<pub-id pub-id-type="pmid">21965408</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/AEM.00646-11</pub-id><pub-id pub-id-type="pmcid">PMC3233045</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0003"><mixed-citation publication-type="journal" id="mbt213516-cit-0003">
+<string-name name-style="western">
+<surname>Bhalla</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bansal</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kumar</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bischoff</surname>, <given-names>K.M.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Sani</surname>, <given-names>R.K.</given-names>
+</string-name> (<year>2013</year>) <article-title>Improved lignocellulose conversion to biofuels with thermophilic bacteria and thermostable enzymes</article-title>. <source xml:lang="en">Biores Technol</source>
+<volume>128</volume>: <fpage>751</fpage>–<lpage>759</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.biortech.2012.10.145</pub-id><pub-id pub-id-type="pmid">23246299</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0004"><mixed-citation publication-type="journal" id="mbt213516-cit-0004">
+<string-name name-style="western">
+<surname>Biswas</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prabhu</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lynd</surname>, <given-names>L.R.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Guss</surname>, <given-names>A. M.</given-names>
+</string-name> (<year>2014</year>) <article-title>Increase in ethanol yield via elimination of lactate production in an ethanol‐tolerant mutant of <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">PLoS ONE One</source>
+<volume>9</volume>: <elocation-id>e86389</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0086389</pub-id><pub-id pub-id-type="pmcid">PMC3917835</pub-id><pub-id pub-id-type="pmid">24516531</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0005"><mixed-citation publication-type="journal" id="mbt213516-cit-0005">
+<string-name name-style="western">
+<surname>Biswas</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>, <given-names>D.G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lynd</surname>, <given-names>L.R.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Guss</surname>, <given-names>A.M.</given-names>
+</string-name> (<year>2015</year>) <article-title>Elimination of hydrogenase active site assembly blocks H<sub>2</sub> production and increases ethanol yield in <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">Biotechnol Biofuels</source>
+<volume>8</volume>: <fpage>20</fpage>.<pub-id pub-id-type="pmid">25763101</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13068-015-0204-4</pub-id><pub-id pub-id-type="pmcid">PMC4355364</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0006"><mixed-citation publication-type="journal" id="mbt213516-cit-0006">
+<string-name name-style="western">
+<surname>Brown</surname>, <given-names>S.D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guss</surname>, <given-names>A.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Karpinets</surname>, <given-names>T.V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parks</surname>, <given-names>J.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smolin</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>S.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2011</year>) <article-title>Mutant alcohol dehydrogenase leads to improved ethanol tolerance in <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">Proc Natl Acad Sci USA</source>
+<volume>108</volume>: <fpage>13752</fpage>.<pub-id pub-id-type="pmid">21825121</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1102444108</pub-id><pub-id pub-id-type="pmcid">PMC3158198</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0007"><mixed-citation publication-type="journal" id="mbt213516-cit-0007">
+<string-name name-style="western">
+<surname>Bruder</surname>, <given-names>M.R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pyne</surname>, <given-names>M.E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moo‐Young</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>, <given-names>D.A.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Chou</surname>, <given-names>C.P.</given-names>
+</string-name> (<year>2016</year>) <article-title>Extending CRISPR‐Cas9 technology from genome editing to transcriptional engineering in the genus <italic toggle="yes">Clostridium</italic>
+</article-title>. <source xml:lang="en">Appl Environ Microbiol</source>
+<volume>82</volume>: <fpage>6109</fpage>.<pub-id pub-id-type="pmid">27496775</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/AEM.02128-16</pub-id><pub-id pub-id-type="pmcid">PMC5068152</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0008"><mixed-citation publication-type="journal" id="mbt213516-cit-0008">
+<string-name name-style="western">
+<surname>Daas</surname>, <given-names>M.J.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vriesendorp</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van de Weijer</surname>, <given-names>A.H. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Oost</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>van Kranenburg</surname>, <given-names>R.</given-names>
+</string-name> (<year>2018</year>) <article-title>Complete genome sequence of <italic toggle="yes">Geobacillus thermodenitrificans</italic> T12, a potential host for biotechnological applications</article-title>. <source xml:lang="en">Curr Microbiol</source>
+<volume>75</volume>: <fpage>49</fpage>–<lpage>56</lpage>.<pub-id pub-id-type="pmid">28900693</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00284-017-1349-0</pub-id><pub-id pub-id-type="pmcid">PMC5765199</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0009"><mixed-citation publication-type="journal" id="mbt213516-cit-0009">
+<string-name name-style="western">
+<surname>Dash</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khodayari</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holwerda</surname>, <given-names>E.K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>, <given-names>D.G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lynd</surname>, <given-names>L.R.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Maranas</surname>, <given-names>C.D.</given-names>
+</string-name> (<year>2017</year>) <article-title>Development of a core <italic toggle="yes">Clostridium thermocellum</italic> kinetic metabolic model consistent with multiple genetic perturbations</article-title>. <source xml:lang="en">Biotechnol Biofuels</source>
+<volume>10</volume>: <fpage>108</fpage>.<pub-id pub-id-type="pmid">28469704</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13068-017-0792-2</pub-id><pub-id pub-id-type="pmcid">PMC5414155</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0010"><mixed-citation publication-type="journal" id="mbt213516-cit-0010">
+<string-name name-style="western">
+<surname>Dominguez</surname>, <given-names>A.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lim</surname>, <given-names>W.A.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Qi</surname>, <given-names>L.S.</given-names>
+</string-name> (<year>2016</year>) <article-title>Beyond editing: repurposing CRISPR‐Cas9 for precision genome regulation and interrogation, <italic toggle="yes">Nature reviews</italic>
+</article-title>. <source xml:lang="en">Mol Cell Biol</source>
+<volume>17</volume>: <fpage>5</fpage>–<lpage>15</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrm.2015.2</pub-id><pub-id pub-id-type="pmcid">PMC4922510</pub-id><pub-id pub-id-type="pmid">26670017</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0011"><mixed-citation publication-type="journal" id="mbt213516-cit-0011">
+<string-name name-style="western">
+<surname>Groom</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>S.K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guss</surname>, <given-names>A.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Westpheling</surname>, <given-names>J.</given-names>
+</string-name> (<year>2018</year>) <article-title>Deletion of the <italic toggle="yes">Clostridium thermocellum recA</italic> gene reveals that it is required for thermophilic plasmid replication but not plasmid integration at homologous DNA sequences</article-title>. <source xml:lang="en">J Ind Microbiol Biotechnol</source>
+<volume>45</volume>: <fpage>753</fpage>–<lpage>763</lpage>.<pub-id pub-id-type="pmid">29808293</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10295-018-2049-x</pub-id><pub-id pub-id-type="pmcid">PMC6483729</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0012"><mixed-citation publication-type="journal" id="mbt213516-cit-0012">
+<string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xin</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dong</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>M.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2017</year>) <article-title>State of the art review of biofuels production from lignocellulose by thermophilic bacteria</article-title>. <source xml:lang="en">Biores Technol</source>
+<volume>245</volume>: <fpage>1498</fpage>–<lpage>1506</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.biortech.2017.05.142</pub-id><pub-id pub-id-type="pmid">28634129</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0013"><mixed-citation publication-type="journal" id="mbt213516-cit-0013">
+<string-name name-style="western">
+<surname>Jinek</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chylinski</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fonfara</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hauer</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doudna</surname>, <given-names>J. A.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Charpentier</surname>, <given-names>E.</given-names>
+</string-name> (<year>2012</year>) <article-title>A programmable dual‐RNA‐guided DNA endonuclease in adaptive bacterial immunity</article-title>. <source xml:lang="en">Science</source> (New York, N.Y.) <volume>337</volume>: <fpage>816</fpage>–<lpage>821</lpage>.<pub-id pub-id-type="pmid">22745249</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1225829</pub-id><pub-id pub-id-type="pmcid">PMC6286148</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0014"><mixed-citation publication-type="journal" id="mbt213516-cit-0014">
+<string-name name-style="western">
+<surname>Joseph</surname>, <given-names>R.C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>N.M.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Sandoval</surname>, <given-names>N.R.</given-names>
+</string-name> (<year>2018</year>) <article-title>Recent developments of the synthetic biology toolkit for <italic toggle="yes">Clostridium</italic>
+</article-title>. <source xml:lang="en">Front Microbiol</source>
+<volume>9</volume>: <fpage>154</fpage>.<pub-id pub-id-type="pmid">29483900</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fmicb.2018.00154</pub-id><pub-id pub-id-type="pmcid">PMC5816073</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0015"><mixed-citation publication-type="journal" id="mbt213516-cit-0015">
+<string-name name-style="western">
+<surname>Kannuchamy</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mukund</surname>, <given-names>N.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Saleena</surname>, <given-names>L. M.</given-names>
+</string-name> (<year>2016</year>) <article-title>Genetic engineering of <italic toggle="yes">Clostridium thermocellum</italic> DSM1313 for enhanced ethanol production</article-title>. <source xml:lang="en">BMC Biotechnol</source>
+<volume>16</volume>(<issue>Suppl 1</issue>): <fpage>34</fpage>.<pub-id pub-id-type="pmid">27213504</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12896-016-0260-2</pub-id><pub-id pub-id-type="pmcid">PMC4896269</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0016"><mixed-citation publication-type="journal" id="mbt213516-cit-0016">
+<string-name name-style="western">
+<surname>Kumar</surname>, <given-names>A.K.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Sharma</surname>, <given-names>S.</given-names>
+</string-name> (<year>2017</year>) <article-title>Recent updates on different methods of pretreatment of lignocellulosic feedstocks: a review</article-title>. <source xml:lang="en">Bioresour Bioprocess</source>
+<volume>4</volume>: <fpage>7</fpage>.<pub-id pub-id-type="pmid">28163994</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40643-017-0137-9</pub-id><pub-id pub-id-type="pmcid">PMC5241333</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0017"><mixed-citation publication-type="journal" id="mbt213516-cit-0017">
+<string-name name-style="western">
+<surname>Larson</surname>, <given-names>M.H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilbert</surname>, <given-names>L.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lim</surname>, <given-names>W.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weissman</surname>, <given-names>J.S.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Qi</surname>, <given-names>L.S.</given-names>
+</string-name> (<year>2013</year>) <article-title>CRISPR interference (CRISPRi) for sequence‐specific control of gene expression</article-title>. <source xml:lang="en">Nat Protoc</source>
+<volume>8</volume>: <fpage>2180</fpage>–<lpage>2196</lpage>.<pub-id pub-id-type="pmid">24136345</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nprot.2013.132</pub-id><pub-id pub-id-type="pmcid">PMC3922765</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0018"><mixed-citation publication-type="journal" id="mbt213516-cit-0018">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>J.‐F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Norville</surname>, <given-names>J.E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aach</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCormack</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bush</surname>, <given-names>J.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2013</year>) <article-title>Multiplex and homologous recombination–mediated genome editing in <italic toggle="yes">Arabidopsis</italic> and <italic toggle="yes">Nicotiana benthamiana</italic> using guide RNA and Cas9</article-title>. <source xml:lang="en">Nat Biotechnol</source>
+<volume>31</volume>: <fpage>688</fpage>.<pub-id pub-id-type="pmid">23929339</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nbt.2654</pub-id><pub-id pub-id-type="pmcid">PMC4078740</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0019"><mixed-citation publication-type="journal" id="mbt213516-cit-0019">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jendresen</surname>, <given-names>C.B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grunberger</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ronda</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jensen</surname>, <given-names>S.I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noack</surname>, <given-names>S.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Nielsen</surname>, <given-names>A.T.</given-names>
+</string-name> (<year>2016</year>) <article-title>Enhanced protein and biochemical production using CRISPRi‐based growth switches</article-title>. <source xml:lang="en">Metab Eng</source>
+<volume>38</volume>: <fpage>274</fpage>–<lpage>284</lpage>.<pub-id pub-id-type="pmid">27647432</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ymben.2016.09.003</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0020"><mixed-citation publication-type="journal" id="mbt213516-cit-0020">
+<string-name name-style="western">
+<surname>Liu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gallay</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kjos</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Domenech</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Slager</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Kessel</surname>, <given-names>S.P.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2017</year>) <article-title>High‐throughput CRISPRi phenotyping identifies new essential genes in <italic toggle="yes">Streptococcus pneumoniae</italic>
+</article-title>. <source xml:lang="en">Mol Syst Biol</source>
+<volume>13</volume>: <fpage>931</fpage>–<lpage>931</lpage>.<pub-id pub-id-type="pmid">28490437</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.15252/msb.20167449</pub-id><pub-id pub-id-type="pmcid">PMC5448163</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0021"><mixed-citation publication-type="journal" id="mbt213516-cit-0021">
+<string-name name-style="western">
+<surname>Lo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>, <given-names>D.G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murphy</surname>, <given-names>S.J.‐L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tian</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hon</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lanahan</surname>, <given-names>A.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2017</year>) <article-title>Engineering electron metabolism to increase ethanol production in <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">Metab Eng</source>
+<volume>39</volume>: <fpage>71</fpage>–<lpage>79</lpage>.<pub-id pub-id-type="pmid">27989806</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ymben.2016.10.018</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0022"><mixed-citation publication-type="journal" id="mbt213516-cit-0022">
+<string-name name-style="western">
+<surname>Lo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zheng</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hon</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>, <given-names>D.G.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Lynd</surname>, <given-names>L.R.</given-names>
+</string-name> (<year>2019</year>) <article-title>,,Correction for Lo <italic toggle="yes">et al</italic>.,Correction for Lo <italic toggle="yes">Clostridium thermocellum</italic> and <italic toggle="yes">Thermoanaerobacterium saccharolyticum</italic>
+</article-title>. <source xml:lang="en">J Bacteriol</source>
+<volume>201</volume>: <elocation-id>e00405‐00418</elocation-id>.<pub-id pub-id-type="pmid">30530845</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/JB.00405-18</pub-id><pub-id pub-id-type="pmcid">PMC6287460</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0023"><mixed-citation publication-type="journal" id="mbt213516-cit-0023">
+<string-name name-style="western">
+<surname>Lynd</surname>, <given-names>L.R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guss</surname>, <given-names>A.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Himmel</surname>, <given-names>M.E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beri</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Herring</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holwerda</surname>, <given-names>E.K.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2016</year>) <article-title>Advances in consolidated bioprocessing using <italic toggle="yes">Clostridium thermocellum</italic> and <italic toggle="yes">Thermoanaerobacter saccharolyticum</italic>
+</article-title>. <source xml:lang="en">Indust Biotechnol</source>
+<volume>10</volume>: <fpage>365</fpage>–<lpage>394</lpage>.</mixed-citation></ref><ref id="mbt213516-bib-0024"><mixed-citation publication-type="journal" id="mbt213516-cit-0024">
+<string-name name-style="western">
+<surname>Mankin</surname>, <given-names>A.S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skripkin</surname>, <given-names>E.A.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Kagramanova</surname>, <given-names>V.K.</given-names>
+</string-name> (<year>1987</year>) <article-title>A putative internal promoter in the 16 S/23 S intergenic spacer of the rRNA operon of archaebacteria and eubacteria</article-title>. <source xml:lang="en">FEBS Lett</source>
+<volume>219</volume>: <fpage>269</fpage>–<lpage>273</lpage>.<pub-id pub-id-type="pmid">3301400</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0014-5793(87)80233-8</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0025"><mixed-citation publication-type="journal" id="mbt213516-cit-0025">
+<string-name name-style="western">
+<surname>McBee</surname>, <given-names>R.H.</given-names>
+</string-name> (<year>1954</year>) <article-title>The characteristics of <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">J Bacteriol</source>
+<volume>67</volume>: <fpage>505</fpage>–<lpage>506</lpage>.<pub-id pub-id-type="pmid">13152068</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/jb.67.4.505-506.1954</pub-id><pub-id pub-id-type="pmcid">PMC357262</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0026"><mixed-citation publication-type="journal" id="mbt213516-cit-0026">
+<string-name name-style="western">
+<surname>Mohr</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hong</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cui</surname>, <given-names>G.Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cui</surname>, <given-names>Q.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2013</year>) <article-title>A targetron system for gene targeting in thermophiles and its application in <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">PLoS ONE One</source>
+<volume>8</volume>: <elocation-id>e69032</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0069032</pub-id><pub-id pub-id-type="pmcid">PMC3706431</pub-id><pub-id pub-id-type="pmid">23874856</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0027"><mixed-citation publication-type="journal" id="mbt213516-cit-0027">
+<string-name name-style="western">
+<surname>Mougiakos</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mohanraju</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bosma</surname>, <given-names>E.F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vrouwe</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Finger Bou</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naduthodi</surname>, <given-names>M.I.S.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2017</year>) <article-title>Characterizing a thermostable Cas9 for bacterial genome editing and silencing</article-title>. <source xml:lang="en">Nat Commun</source>
+<volume>8</volume>: <fpage>1647</fpage>.<pub-id pub-id-type="pmid">29162801</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-017-01591-4</pub-id><pub-id pub-id-type="pmcid">PMC5698299</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0028"><mixed-citation publication-type="journal" id="mbt213516-cit-0028">
+<string-name name-style="western">
+<surname>Mougiakos</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bosma</surname>, <given-names>E.F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ganguly</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Oost</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>van Kranenburg</surname>, <given-names>R.</given-names>
+</string-name> (<year>2018</year>) <article-title>Hijacking CRISPR‐Cas for high‐throughput bacterial metabolic engineering: advances and prospects</article-title>. <source xml:lang="en">Curr Opin Biotechnol</source>
+<volume>50</volume>: <fpage>146</fpage>–<lpage>157</lpage>.<pub-id pub-id-type="pmid">29414054</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.copbio.2018.01.002</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0029"><mixed-citation publication-type="journal" id="mbt213516-cit-0029">
+<string-name name-style="western">
+<surname>Olson</surname>, <given-names>D.G.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Lynd</surname>, <given-names>L.R.</given-names>
+</string-name> (<year>2012</year>) <article-title>Transformation of <italic toggle="yes">Clostridium thermocellum</italic> by electroporation</article-title>. <source xml:lang="en">Methods Enzymol</source>
+<volume>510</volume>: <fpage>317</fpage>–<lpage>330</lpage>.<pub-id pub-id-type="pmid">22608734</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/B978-0-12-415931-0.00017-3</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0030"><mixed-citation publication-type="journal" id="mbt213516-cit-0030">
+<string-name name-style="western">
+<surname>Olson</surname>, <given-names>D.G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tripathi</surname>, <given-names>S.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giannone</surname>, <given-names>R.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caiazza</surname>, <given-names>N.C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hogsett</surname>, <given-names>D.A.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2010</year>) <article-title>Deletion of the Cel48S cellulase from <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">Proc Natl Acad Sci USA</source>
+<volume>107</volume>: <fpage>17727</fpage>–<lpage>17732</lpage>.<pub-id pub-id-type="pmid">20837514</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1003584107</pub-id><pub-id pub-id-type="pmcid">PMC2955147</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0031"><mixed-citation publication-type="journal" id="mbt213516-cit-0031">
+<string-name name-style="western">
+<surname>Olson</surname>, <given-names>D.G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giannone</surname>, <given-names>R.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hettich</surname>, <given-names>R.L.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Lynd</surname>, <given-names>L.R.</given-names>
+</string-name> (<year>2013</year>) <article-title>Role of the CipA scaffoldin protein in cellulose solubilization, as determined by targeted gene deletion and complementation in <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">J Bacteriol</source>
+<volume>195</volume>: <fpage>733</fpage>–<lpage>739</lpage>.<pub-id pub-id-type="pmid">23204466</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/JB.02014-12</pub-id><pub-id pub-id-type="pmcid">PMC3562095</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0032"><mixed-citation publication-type="journal" id="mbt213516-cit-0032">
+<string-name name-style="western">
+<surname>Papanek</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biswas</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rydzak</surname>, <given-names>T.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Guss</surname>, <given-names>A.M.</given-names>
+</string-name> (<year>2015</year>) <article-title>Elimination of metabolic pathways to all traditional fermentation products increases ethanol yields in <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">Metab Eng</source>
+<volume>32</volume>: <fpage>49</fpage>–<lpage>54</lpage>.<pub-id pub-id-type="pmid">26369438</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ymben.2015.09.002</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0033"><mixed-citation publication-type="journal" id="mbt213516-cit-0033">
+<string-name name-style="western">
+<surname>Peters</surname>, <given-names>J.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colavin</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Czarny</surname>, <given-names>T.L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larson</surname>, <given-names>M.H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>, <given-names>S.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2016</year>) <article-title>A Comprehensive, CRISPR‐based functional analysis of essential genes in bacteria</article-title>. <source xml:lang="en">Cell</source>
+<volume>165</volume>: <fpage>1493</fpage>–<lpage>1506</lpage>.<pub-id pub-id-type="pmid">27238023</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2016.05.003</pub-id><pub-id pub-id-type="pmcid">PMC4894308</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0034"><mixed-citation publication-type="journal" id="mbt213516-cit-0034">
+<string-name name-style="western">
+<surname>Plugge</surname>, <given-names>C.M.</given-names>
+</string-name> (<year>2005</year>) <article-title>Anoxic media design, preparation, and considerations</article-title>. <source xml:lang="en">Methods Enzymol</source>
+<volume>397</volume>: <fpage>3</fpage>–<lpage>16</lpage>.<pub-id pub-id-type="pmid">16260282</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0076-6879(05)97001-8</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0035"><mixed-citation publication-type="journal" id="mbt213516-cit-0035">
+<string-name name-style="western">
+<surname>Pyne</surname>, <given-names>M.E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moo‐Young</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chung</surname>, <given-names>D.A.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Chou</surname>, <given-names>C.P.</given-names>
+</string-name> (<year>2014</year>) <article-title>Expansion of the genetic toolkit for metabolic engineering of <italic toggle="yes">Clostridium pasteurianum</italic>: chromosomal gene disruption of the endogenous CpaAI restriction enzyme</article-title>. <source xml:lang="en">Biotechnol Biofuels</source>
+<volume>7</volume>: <fpage>163</fpage>.<pub-id pub-id-type="pmid">25431621</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13068-014-0163-1</pub-id><pub-id pub-id-type="pmcid">PMC4245778</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0036"><mixed-citation publication-type="journal" id="mbt213516-cit-0036">
+<string-name name-style="western">
+<surname>Qi</surname>, <given-names>L.S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larson</surname>, <given-names>M.H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilbert</surname>, <given-names>L.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doudna</surname>, <given-names>J.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weissman</surname>, <given-names>J.S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arkin</surname>, <given-names>A.P.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Lim</surname>, <given-names>W.A.</given-names>
+</string-name> (<year>2013</year>) <article-title>Repurposing CRISPR as an RNA‐guided platform for sequence‐specific control of gene expression</article-title>. <source xml:lang="en">Cell</source>
+<volume>152</volume>: <fpage>1173</fpage>–<lpage>1183</lpage>.<pub-id pub-id-type="pmid">23452860</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cell.2013.02.022</pub-id><pub-id pub-id-type="pmcid">PMC3664290</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0037"><mixed-citation publication-type="journal" id="mbt213516-cit-0037">
+<string-name name-style="western">
+<surname>Rydzak</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lynd</surname>, <given-names>L.R.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Guss</surname>, <given-names>A.M.</given-names>
+</string-name> (<year>2015</year>) <article-title>Elimination of formate production in <italic toggle="yes">Clostridium thermocellum</italic>
+</article-title>. <source xml:lang="en">J Ind Microbiol Biotechnol</source>
+<volume>42</volume>: <fpage>1263</fpage>–<lpage>1272</lpage>.<pub-id pub-id-type="pmid">26162629</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10295-015-1644-3</pub-id><pub-id pub-id-type="pmcid">PMC4536278</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0038"><mixed-citation publication-type="book" id="mbt213516-cit-0038">
+<string-name name-style="western">
+<surname>Sambrook</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fritsch</surname>, <given-names>E. F.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Maniatis</surname>, <given-names>T.</given-names>
+</string-name> (<year>1989</year>) <source xml:lang="en">Molecular Cloning: A Laboratory Manual</source>. <publisher-loc>Cold Spring Harbor, NY</publisher-loc>: <publisher-name>Cold Spring Harbor Laboratory Press</publisher-name>, <fpage>xxxviii</fpage> + 1546 pp.</mixed-citation></ref><ref id="mbt213516-bib-0039"><mixed-citation publication-type="journal" id="mbt213516-cit-0039">
+<string-name name-style="western">
+<surname>Song</surname>, <given-names>C.W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Lee</surname>, <given-names>S.Y.</given-names>
+</string-name> (<year>2015</year>) <article-title>Genome engineering and gene expression control for bacterial strain development</article-title>. <source xml:lang="en">Biotechnol J</source>
+<volume>10</volume>: <fpage>56</fpage>–<lpage>68</lpage>.<pub-id pub-id-type="pmid">25155412</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/biot.201400057</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0040"><mixed-citation publication-type="journal" id="mbt213516-cit-0040">
+<string-name name-style="western">
+<surname>Talukdar</surname>, <given-names>P.K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olguin‐Araneda</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alnoman</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paredes‐Sabja</surname>, <given-names>D.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Sarker</surname>, <given-names>M.R.</given-names>
+</string-name> (<year>2015</year>) <article-title>Updates on the sporulation process in <italic toggle="yes">Clostridium</italic> species</article-title>. <source xml:lang="en">Res Microbiol</source>
+<volume>166</volume>: <fpage>225</fpage>–<lpage>235</lpage>.<pub-id pub-id-type="pmid">25541348</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.resmic.2014.12.001</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0041"><mixed-citation publication-type="journal" id="mbt213516-cit-0041">
+<string-name name-style="western">
+<surname>Tian</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perot</surname>, <given-names>S.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hon</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhou</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liang</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bouvier</surname>, <given-names>J.T.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2017</year>) <article-title>Enhanced ethanol formation by <italic toggle="yes">Clostridium thermocellum</italic> via pyruvate decarboxylase</article-title>. <source xml:lang="en">Microb Cell Fact</source>
+<volume>16</volume>: <fpage>171</fpage>.<pub-id pub-id-type="pmid">28978312</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12934-017-0783-9</pub-id><pub-id pub-id-type="pmcid">PMC5628457</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0042"><mixed-citation publication-type="journal" id="mbt213516-cit-0042">
+<string-name name-style="western">
+<surname>Tripathi</surname>, <given-names>S.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Olson</surname>, <given-names>D.G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Argyros</surname>, <given-names>D.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>, <given-names>B.B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrett</surname>, <given-names>T.F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murphy</surname>, <given-names>D.M.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2010</year>) <article-title>Development of <italic toggle="yes">pyrF</italic>‐based genetic system for targeted gene deletion in <italic toggle="yes">Clostridium thermocellum</italic> and creation of a <italic toggle="yes">pta</italic> mutant</article-title>. <source xml:lang="en">Appl Environ Microbiol</source>
+<volume>76</volume>: <fpage>6591</fpage>.<pub-id pub-id-type="pmid">20693441</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/AEM.01484-10</pub-id><pub-id pub-id-type="pmcid">PMC2950449</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0043"><mixed-citation publication-type="journal" id="mbt213516-cit-0043">
+<string-name name-style="western">
+<surname>van der Veen</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brown</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>, <given-names>C.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tschaplinski</surname>, <given-names>T.J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>, <given-names>M.</given-names>
+</string-name>, <italic toggle="yes">et al</italic> (<year>2013</year>) <article-title>Characterization of <italic toggle="yes">Clostridium thermocellum</italic> strains with disrupted fermentation end‐product pathways</article-title>. <source xml:lang="en">J Ind Microbiol Biotechnol</source>
+<volume>40</volume>: <fpage>725</fpage>–<lpage>734</lpage>.<pub-id pub-id-type="pmid">23645383</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10295-013-1275-5</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0044"><mixed-citation publication-type="journal" id="mbt213516-cit-0044">
+<string-name name-style="western">
+<surname>Wang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Z.T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seo</surname>, <given-names>S.O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lynn</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jin</surname>, <given-names>Y.S.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Blaschek</surname>, <given-names>H.P.</given-names>
+</string-name> (<year>2016</year>) <article-title>Bacterial genome editing with CRISPR‐Cas9: deletion, integration, single nucleotide modification, and desirable "clean" mutant selection in <italic toggle="yes">Clostridium beijerinckii</italic> as an example</article-title>. <source xml:lang="en">ACS Synthet Biol</source>
+<volume>5</volume>: <fpage>721</fpage>–<lpage>732</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acssynbio.6b00060</pub-id><pub-id pub-id-type="pmid">27115041</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0045"><mixed-citation publication-type="journal" id="mbt213516-cit-0045">
+<string-name name-style="western">
+<surname>Wen</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minton</surname>, <given-names>N.P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>, <given-names>Y.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Yang</surname>, <given-names>S.</given-names>
+</string-name> (<year>2017</year>) <article-title>Enhanced solvent production by metabolic engineering of a twin‐clostridial consortium</article-title>. <source xml:lang="en">Metab Eng</source>
+<volume>39</volume>: <fpage>38</fpage>–<lpage>48</lpage>.<pub-id pub-id-type="pmid">27794465</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ymben.2016.10.013</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0046"><mixed-citation publication-type="journal" id="mbt213516-cit-0046">
+<string-name name-style="western">
+<surname>Xu</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Nostrand</surname>, <given-names>J.D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>He</surname>, <given-names>Z.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Zhou</surname>, <given-names>J.</given-names>
+</string-name> (<year>2014</year>) <article-title>Cas9‐based tools for targeted genome editing and transcriptional control</article-title>. <source xml:lang="en">Appl Environ Microbiol</source>
+<volume>80</volume>: <fpage>1544</fpage>–<lpage>1552</lpage>.<pub-id pub-id-type="pmid">24389925</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/AEM.03786-13</pub-id><pub-id pub-id-type="pmcid">PMC3957621</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0047"><mixed-citation publication-type="journal" id="mbt213516-cit-0047">
+<string-name name-style="western">
+<surname>Yao</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cengic</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anfelt</surname>, <given-names>J.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Hudson</surname>, <given-names>E.P.</given-names>
+</string-name> (<year>2016</year>) <article-title>Multiple gene repression in cyanobacteria using CRISPRi</article-title>. <source xml:lang="en">ACS Synthet Biol</source>
+<volume>5</volume>: <fpage>207</fpage>–<lpage>212</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acssynbio.5b00264</pub-id><pub-id pub-id-type="pmid">26689101</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0048"><mixed-citation publication-type="journal" id="mbt213516-cit-0048">
+<string-name name-style="western">
+<surname>Zacharias</surname>, <given-names>M.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Wagner</surname>, <given-names>R.</given-names>
+</string-name> (<year>1989</year>) <article-title>Functional characterization of a putative internal promoter sequence between the 16S and the 23S RNA genes within the <italic toggle="yes">Escherichia coli</italic> rrnB operon</article-title>. <source xml:lang="en">Mol Microbiol</source>
+<volume>3</volume>: <fpage>405</fpage>–<lpage>410</lpage>.<pub-id pub-id-type="pmid">2473375</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1365-2958.1989.tb00185.x</pub-id></mixed-citation></ref><ref id="mbt213516-bib-0049"><mixed-citation publication-type="journal" id="mbt213516-cit-0049">
+<string-name name-style="western">
+<surname>Zhao</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sun</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peters</surname>, <given-names>J.M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gross</surname>, <given-names>C.A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Garner</surname>, <given-names>E.C.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Helmann</surname>, <given-names>J.D.</given-names>
+</string-name> (<year>2016</year>) <article-title>Depletion of undecaprenyl pyrophosphate phosphatases disrupts cell envelope biogenesis in <italic toggle="yes">Bacillus subtilis</italic>
+</article-title>. <source xml:lang="en">J Bacteriol</source>
+<volume>198</volume>: <fpage>2925</fpage>–<lpage>2935</lpage>.<pub-id pub-id-type="pmid">27528508</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1128/JB.00507-16</pub-id><pub-id pub-id-type="pmcid">PMC5055597</pub-id></mixed-citation></ref></ref-list></back></article>

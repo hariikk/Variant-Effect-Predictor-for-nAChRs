@@ -1,0 +1,816 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Chem Neurosci</journal-id><journal-id journal-id-type="iso-abbrev">ACS Chem Neurosci</journal-id><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-id journal-id-type="nlm-id">101525337</journal-id><journal-id journal-id-type="publisher-id">cn</journal-id><journal-title-group><journal-title>ACS Chemical Neuroscience</journal-title></journal-title-group><issn pub-type="epub">1948-7193</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>ACS AuthorChoice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10020961</article-id><article-id pub-id-type="pmcid-ver">PMC10020961.1</article-id><article-id pub-id-type="pmcaid">10020961</article-id><article-id pub-id-type="pmcaiid">10020961</article-id><article-id pub-id-type="pmid">36821490</article-id><article-id pub-id-type="doi">10.1021/acschemneuro.2c00783</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Structural Elucidation of Ivermectin Binding to α7nAChR
+and the Induced Channel Desensitization</article-title></title-group><contrib-group><contrib contrib-type="author" id="ath1"><name name-style="western"><surname>Bondarenko</surname><given-names initials="V">Vasyl</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Chen</surname><given-names initials="Q">Qiang</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath3"><name name-style="western"><surname>Singewald</surname><given-names initials="K">Kevin</given-names></name><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath4"><name name-style="western"><surname>Haloi</surname><given-names initials="N">Nandan</given-names></name><xref rid="aff3" ref-type="aff">§</xref><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" id="ath5"><name name-style="western"><surname>Tillman</surname><given-names initials="TS">Tommy S.</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath6"><name name-style="western"><surname>Howard</surname><given-names initials="RJ">Rebecca J.</given-names></name><xref rid="aff3" ref-type="aff">§</xref><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" id="ath7"><name name-style="western"><surname>Lindahl</surname><given-names initials="E">Erik</given-names></name><xref rid="aff3" ref-type="aff">§</xref><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" id="ath8"><name name-style="western"><surname>Xu</surname><given-names initials="Y">Yan</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff5" ref-type="aff">⊥</xref><xref rid="aff6" ref-type="aff">#</xref><xref rid="aff7" ref-type="aff">∇</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath9"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-2869-2737</contrib-id><name name-style="western"><surname>Tang</surname><given-names initials="P">Pei</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff5" ref-type="aff">⊥</xref><xref rid="aff8" ref-type="aff">○</xref></contrib><aff id="aff1"><label>†</label>Department
+of Anesthesiology and Perioperative Medicine, <institution>University of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff2"><label>‡</label>Department
+of Chemistry, <institution>University of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff3"><label>§</label>Department
+of Biochemistry and Biophysics, Science for Life Laboratory, <institution>Stockholm University</institution>, PO Box 1031, SE-17121 Solna, <country>Sweden</country></aff><aff id="aff4"><label>∥</label>Department
+of Applied Physics, Swedish e-Science Research Center, <institution>KTH Royal Institute of Technology</institution>, PO Box 1031, SE-17121 Solna, <country>Sweden</country></aff><aff id="aff5"><label>⊥</label>Department
+of Pharmacology and Chemical Biology, <institution>University
+of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff6"><label>#</label>Department
+of Structural Biology, <institution>University of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff7"><label>∇</label>Department
+of Physics and Astronomy, <institution>University of
+Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff><aff id="aff8"><label>○</label>Department
+of Computational and Systems Biology, <institution>University
+of Pittsburgh</institution>, Pittsburgh, Pennsylvania 15260, <country>United States</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>ptang@pitt.edu</email>.</corresp></author-notes><pub-date pub-type="epub"><day>23</day><month>02</month><year>2023</year></pub-date><pub-date pub-type="collection"><day>15</day><month>03</month><year>2023</year></pub-date><volume>14</volume><issue>6</issue><issue-id pub-id-type="pmc-issue-id">431492</issue-id><fpage>1156</fpage><lpage>1165</lpage><history><date date-type="received"><day>16</day><month>12</month><year>2022</year></date><date date-type="accepted"><day>09</day><month>02</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>17</day><month>03</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>18</day><month>03</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-09-24 15:25:13.890"><day>24</day><month>09</month><year>2024</year></date></event></pub-history><permissions><copyright-statement>© 2023 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2023</copyright-year><copyright-holder>The Authors</copyright-holder><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="cn2c00783.pdf" /><abstract><p content-type="toc-graphic"><graphic id="ab-tgr1" position="float" orientation="portrait" ns1:href="cn2c00783_0008.jpg" /></p><p>The α7 nicotinic
+acetylcholine receptor (α7nAChR) mediates
+signaling in the central nervous system and cholinergic anti-inflammatory
+pathways. Ivermectin is a positive allosteric modulator of a full-length
+α7nAChR and an agonist of the α7nAChR construct containing
+transmembrane (TMD) and intracellular (ICD) domains, but structural
+insights of the binding have not previously been determined. Here,
+combining nuclear magnetic resonance as a primary experimental tool
+with Rosetta comparative modeling and molecular dynamics simulations,
+we have revealed details of ivermectin binding to the α7nAChR
+TMD + ICD and corresponding structural changes in an ivermectin-induced
+desensitized state. Ivermectin binding was stabilized predominantly
+by hydrophobic interactions from interfacial residues between adjacent
+subunits near the extracellular end of the TMD, where the inter-subunit
+gap was substantially expanded in comparison to the apo structure.
+The ion-permeation pathway showed a profile distinctly different from
+the resting-state profile but similar to profiles of desensitized
+α7nAChR. The ICD also exhibited structural changes, including
+reorientation of the MX and h3 helices relative to the channel axis.
+The resulting structures of the α7nAChR TMD + ICD in complex
+with ivermectin provide opportunities for discovering new modulators
+of therapeutic potential and exploring the structural basis of cytoplasmic
+signaling under different α7nAChR functional states.</p></abstract><kwd-group><kwd>ivermectin binding</kwd><kwd>α7 nicotinic acetylcholine
+receptor</kwd><kwd>α7nAChR</kwd><kwd>channel desensitization</kwd><kwd>NMR</kwd><kwd>modeling</kwd></kwd-group><funding-group><award-group><funding-source><institution-wrap><institution>National Institute on Drug Abuse</institution><institution-id institution-id-type="doi">10.13039/100000026</institution-id></institution-wrap></funding-source><award-id>R01DA046939</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>VetenskapsrÃ¥det</institution><institution-id institution-id-type="doi">10.13039/501100004359</institution-id></institution-wrap></funding-source><award-id>2019-02433</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>cn2c00783</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>cn2c00783</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value /></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>The α7 nicotinic acetylcholine receptor
+(α7nAChR) is
+a major subtype of neuronal nAChRs in the brain that forms pentameric
+channels with high Ca<sup>2+</sup> permeability<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> and mediates critical functions in the central nervous
+system.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> α7nAChR is also a major
+player in the cholinergic anti-inflammatory pathway,<sup><xref ref-type="bibr" rid="ref3">3</xref>,<xref ref-type="bibr" rid="ref4">4</xref></sup> for which anti-inflammatory activities of α7nAChR in non-neuronal
+cells are mainly mediated through interactions of the intracellular
+domain (ICD) with cytoplasmic proteins.<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref6">6</xref></sup> The involvement
+of α7nAChR in a broad spectrum of physiological and pathological
+processes has made this receptor an attractive target for the treatment
+of various disorders and diseases, such as inflammation and pain,<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref7">7</xref></sup> Alzheimer’s disease,<sup><xref ref-type="bibr" rid="ref8">8</xref></sup> schizophrenia,<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> and addiction.<sup><xref ref-type="bibr" rid="ref10">10</xref></sup></p><p>Like other members in the Cys-loop receptor family, α7nAChR
+exhibits distinct conformational changes as it cycles among three
+major functional states: resting, activation, and desensitization.
+Functional-dependent conformational changes in the extracellular domain
+(ECD) and transmembrane domain (TMD) of α7nAChR have been well
+captured in cryo-EM structures.<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref12">12</xref></sup> These structures demonstrate
+a gating cycle from a closed-pore conformation in a resting state
+(PDBIDs: <ext-link ext-link-type="PDB" ns1:href="7EKI">7EKI</ext-link>, <ext-link ext-link-type="PDB" ns1:href="7KOO">7KOO</ext-link>) to
+an open-pore conformation of α7nAChR (PDBIDs: <ext-link ext-link-type="PDB" ns1:href="7EKT">7EKT</ext-link>, <ext-link ext-link-type="PDB" ns1:href="7KOX">7KOX</ext-link>) by co-binding of
+agonist and the positive allosteric modulator PNU-120596, and further
+to a closed-pore conformation in a desensitized state (PDBIDs: <ext-link ext-link-type="PDB" ns1:href="7EKP">7EKP</ext-link>, <ext-link ext-link-type="PDB" ns1:href="7KOQ">7KOQ</ext-link>) when an agonist
+alone was bound. It is noteworthy that similar state-dependent conformational
+changes were observed, including the profiles of the ion-permeation
+pathway, when channel desensitization was induced by different α7nAChR
+agonists.<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref12">12</xref></sup> In contrast to the comprehensive information
+about the ECD and TMD of α7nAChR, the ICD structure and its
+changes over the transition from the resting to a desensitized state
+are only partially resolved in the cryo-EM structures,<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref12">12</xref></sup> largely due to the intrinsic flexibility of the ICD. Recently, we
+determined the full-length ICD structures of the human α7nAChR
+in the resting state through combining nuclear magnetic resonance
+(NMR) and electron spin resonance (ESR) with Rosetta comparative modeling
+that uses the experiments as restraints.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup></p><p>Ivermectin (IVM) is a well-known antiparasitic drug that kills
+parasites by activating glutamate-gated Cl<sup>–</sup> channel
+receptors (GluClRs). It also targets P2X<sub>4</sub> receptors, farnesoid
+X receptors, the G-protein-gated inwardly rectifying K<sup>+</sup> channel, and some Cys-loop receptors.<sup><xref ref-type="bibr" rid="ref14">14</xref></sup> IVM potentiates the Cl<sup>–</sup> -conducting function of
+GluClRs and glycine receptors (GlyRs).<sup><xref ref-type="bibr" rid="ref15">15</xref>−<xref ref-type="bibr" rid="ref18">18</xref></sup> At high concentrations, it activates
+certain GABA<sub>A</sub>Rs and GlyRs.<sup><xref ref-type="bibr" rid="ref19">19</xref>−<xref ref-type="bibr" rid="ref21">21</xref></sup> Structures of Cys-loop
+receptors in complex with IVM, including <italic toggle="yes">Caenorhabditis
+elegans</italic> GluCl,<sup><xref ref-type="bibr" rid="ref15">15</xref></sup> human
+α3GlyR,<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> and zebrafish α1GlyRs,<sup><xref ref-type="bibr" rid="ref17">17</xref>,<xref ref-type="bibr" rid="ref18">18</xref></sup> have been solved. These structures show IVM binding to an inter-subunit
+site in the TMD. IVM is also a positive allosteric modulator (PAM)
+of α7nAChR, and its preapplication strongly enhances agonist-evoked
+currents.<sup><xref ref-type="bibr" rid="ref22">22</xref>−<xref ref-type="bibr" rid="ref24">24</xref></sup> In the absence of the ECD, IVM can even act as an
+agonist to elicit channel currents of <italic toggle="yes">Xenopus</italic> oocytes
+injected with the purified α7nAChR TMD<sup><xref ref-type="bibr" rid="ref25">25</xref></sup> or TMD + ICD<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> that forms ion channels.
+These results also suggest the likelihood of IVM binding to the TMD
+of α7nAChR, but the exact action site of IVM in α7nAChR
+has previously not been determined.</p><p>Here, we reveal molecular
+details of IVM binding to the human α7nAChR
+TMD + ICD, an α7nAChR construct whose functions and structures
+in the resting state have previously been determined by combining
+NMR, ESR experiments, and Rosetta modeling.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> Using a similar approach with additional molecular dynamics (MD)
+simulations, we have determined not only structural insights of IVM
+binding but also structural changes of the α7nAChR TMD + ICD
+in a desensitized state induced by IVM. The resulting structures of
+the α7nAChR TMD + ICD in complex with IVM provide opportunities
+for discovering new α7nAChR modulators of therapeutic potential
+and exploring the structural basis of cytoplasmic signaling under
+different α7nAChR functional states.</p></sec><sec id="sec2"><title>Results and Discussion</title><sec id="sec2.1"><title>IVM-Induced
+Desensitization of the α7nAChR TMD+ICD</title><p>We have previously
+reported a human α7nAChR construct containing
+the TMD and ICD (TMD + ICD) that is suitable for solution NMR structural
+studies.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> The TMD + ICD forms pentameric
+channels that can be activated by IVM and potentiated by the α7nAChR-specific
+PAM PNU-120596 in a concentration-dependent manner.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> It is known that IVM enhances agonist-evoked currents of
+the full-length α7nAChR but cannot activate the channel.<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref23">23</xref></sup> Interestingly, in the absence of the ECD, IVM acts as an agonist,
+eliciting currents in <italic toggle="yes">Xenopus</italic> oocytes injected with
+purified α7nAChR TMD<sup><xref ref-type="bibr" rid="ref25">25</xref></sup> or TMD + ICD<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> channels. Here, we find that the IVM-induced
+channel current of <italic toggle="yes">Xenopus</italic> oocytes injected with
+purified α7nAChR TMD + ICD can disappear in &lt;10 min during
+prolonged IVM application (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>a), an indication of channel desensitization. Correspondingly,
+IVM-induced desensitization of the TMD + ICD can be detected by NMR
+experiments, as demonstrated by chemical shift perturbations upon
+IVM binding (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b). Most residues experiencing chemical shift changes (&gt;10 ppb)
+are
+in the TMD, particularly in the TM1, TM2, and TM3 helices, but changes
+in the ICD residues are also notable (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figures S1 and S2</ext-link>). To differentiate whether the
+observed chemical shift changes result from direct perturbation of
+IVM binding to its contacting residues or conformation changes distal
+from the IVM binding site, we have performed different NMR experiments
+as described below. It is noteworthy that ivermectin can act not only
+as a PAM of α7nAChR but also as an agonist of the α7nAChR
+TMD + ICD. The finding suggests that the ECD is not merely for inducing
+gating upon agonist binding, it also has a role in stabilizing the
+resting state of α7nAChR. This notion is also supported by a
+previous study, which shows spontaneous opening of α1GlyR in
+the absence of the ECD.<sup><xref ref-type="bibr" rid="ref26">26</xref></sup></p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Desensitization of the
+α7nAChR TMD+ICD. (a) Current traces
+of <italic toggle="yes">Xenopus</italic> oocytes injected with purified TMD + ICD
+reconstituted into asolectin vesicles, showing channel activation
+by ivermectin (left) and desensitization by prolonged application
+of ivermectin (right). (b) Overlay of representative <sup>1</sup>H-<sup>15</sup>N TROSY-HSQC NMR spectra of α7nAChR TMD + ICD in LDAO
+micelles in the absence (blue) and presence (red) of 30 μM ivermectin.
+The spectra were collected on an 18.8-tesla NMR spectrometer at 45°C.
+Additional chemical shift changes of the TMD + ICD from the resting
+to a desensitized state induced by different concentrations of ivermectin
+can be found in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S1</ext-link>.</p></caption><graphic id="gr1" position="float" orientation="portrait" ns1:href="cn2c00783_0002.jpg" /></fig></sec><sec id="sec2.2"><title>IVM Binding Site in α7nAChR</title><p>It has been suggested
+previously that IVM would act in the TMD of α7nAChR,<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref23">23</xref></sup> but structural details of the IVM binding have not previously been
+elucidated. To determine where IVM binds in α7nAChR, we performed
+heteronuclear two-dimensional (2D) saturation transfer difference
+(STD) NMR,<sup><xref ref-type="bibr" rid="ref25">25</xref>,<xref ref-type="bibr" rid="ref27">27</xref></sup> which provides information on
+the intermolecular interface of the α7nAChR-IVM complex by cross-saturation
+from IVM to α7nAChR. <sup>1</sup>H signals of IVM were selectively
+saturated (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S3</ext-link>) and then cross-relaxed to the α7nAChR residues in close contact
+to IVM, resulting in a reduction of peak intensities in the measured <sup>1</sup>H-<sup>15</sup>N STD NMR spectra (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S4</ext-link>). <sup>1</sup>H saturation at C11 or C3 near or on
+the benzofuran ring affected more residues than saturating <sup>1</sup>H-C15 in the STD spectra (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>a,b, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S4</ext-link>). These STD experiments with different <sup>1</sup>H saturation
+sites identified IVM-contacting residues and provided experimental
+restraints to guide HADDOCK,<sup><xref ref-type="bibr" rid="ref28">28</xref>,<xref ref-type="bibr" rid="ref29">29</xref></sup> which presents IVM
+binding at a cleft between two adjacent subunits of α7nAChR
+proximal to the extracellular side of the membrane surface (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>c–e).</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Ivermectin
+binding site in the α7nAChR TMD+ICD. (a) 2D saturation
+transfer (STD) NMR spectra of the α7nAChR TMD + ICD with (yellow)
+and without (blue) saturation of IVM C11 proton. Residues displaying
+profound peak intensity changes are marked and used in HADDOCK. Spectra
+with <sup>1</sup>H saturation at other IVM positions are presented
+in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figures S3, S4</ext-link>. (b) IVM chemical structure marked with carbons saturated in STD
+NMR experiments. (c) Top view and (d) side view of a representative
+desensitized α7nAChR TMD + ICD structure showing IVM (green
+surface) bound to an inter-subunit cleft in the TMD. (e) A zoom-in
+view of IVM binding to a cleft between two adjacent subunits colored
+in yellow and orange. The IVM-contacting residues are colored according
+to the residue type: nonpolar—white and polar—green.</p></caption><graphic id="gr2" position="float" orientation="portrait" ns1:href="cn2c00783_0003.jpg" /></fig><p>In the α7-IVM complex structures, IVM is
+in close contact
+(≤ 3.0 Å) with residues L213, I217, and P218 in TM1 and
+F253 in TM2 from the complementary (−) subunit, and the TM3
+residues Q273, A276, M279 and the TM2 residue M254 from the principal
+(+) subunit (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>e). Most of these residues are hydrophobic, highlighting the importance
+of hydrophobic interactions in IVM binding at this site. The insertion
+of IVM deep into the binding pocket is supported by strong STD effects
+observed on M254 (+) and F253 (−) when <sup>1</sup>H on or
+near the benzofuran ring of IVM was selectively saturated. This IVM
+orientation resembles that observed in structures of GlyR-IVM and
+GluClR-IVM complexes,<sup><xref ref-type="bibr" rid="ref15">15</xref>−<xref ref-type="bibr" rid="ref18">18</xref></sup> in which IVM has also placed its benzofuran ring deep into the inter-subunit
+binding site, the disaccharide outside the binding cleft, and the
+spiroketal moiety toward the cytoplasm. Comparing the IVM-contacting
+residues in α7nAChR to corresponding aligned regions in GlyRs
+and GluClR, there is 30–40% sequence identity and more than
+60% sequence similarity (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Table S1</ext-link>). The IVM C5-hydroxyl was reported previously as an
+essential molecular element for activation of α1GlyR<sup><xref ref-type="bibr" rid="ref30">30</xref></sup> and formed a hydrogen bond with α3GlyR
+S267.<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> In α7nAChR, the equivalent
+residue to α3GlyR S267 is M254 (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Table S1</ext-link>), to which the IVM C5-hydroxyl cannot
+form a hydrogen bond, though it has close contact (&lt;3 Å) with
+the sulfur atom of M254. Interactions of IVM with M254 could influence
+IVM actions, as suggested in a previous mutagenesis study that showed
+M254L converted IVM from a PAM into an antagonist.<sup><xref ref-type="bibr" rid="ref23">23</xref></sup></p><p>The IVM binding site almost overlaps with the site
+for the PAM
+PNU-120596 shown in the cryo-EM structure of an α7nAChR complex
+(PDBID: <ext-link ext-link-type="PDB" ns1:href="7EKT">7EKT</ext-link>).<sup><xref ref-type="bibr" rid="ref12">12</xref></sup> However, neither of the two previously
+published desensitized α7nAChR structures (PDBIDs: <ext-link ext-link-type="PDB" ns1:href="7KOQ">7KOQ</ext-link>, <ext-link ext-link-type="PDB" ns1:href="7EKP">7EKP</ext-link>)<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref12">12</xref></sup> presents an inter-subunit space sufficiently large for IVM binding.
+Our α7nAChR-IVM complex structures show a wider inter-subunit
+interfacial space near the extracellular end of the TMD as described
+below.</p></sec><sec id="sec2.3"><title>Structures of the α7-IVM Complex</title><p>Pentameric structures
+of the α7nAChR TMD + ICD in complex with IVM (in short, α7-IVM)
+were obtained using an iterative protocol<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> with structure restraints derived from NMR and ESR experiments (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figures S1–S7, Supporting Information Table S2</ext-link>). The final α7-IVM structures were
+validated by independent restraints that had not been used in structural
+calculations (see the Methods section). The structure quality and
+statistics are summarized in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Table S3</ext-link>. A bundle of the 15 lowest-energy α7-IVM structures
+deposited to PDB (PDBID: <ext-link ext-link-type="PDB" ns1:href="8F4V">8F4V</ext-link>) is presented in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S8</ext-link>.</p><p>In an IVM-induced desensitized state, both
+the TMD and ICD of α7nAChR show conformational changes relative
+to the structure in the resting state (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S9</ext-link>). IVM binding expands the inter-subunit gap near
+the extracellular end of the TMD from ∼7.3 Å in the apo
+α7 to ∼10.8 Å in the α7-IVM complex, measured
+between Cα atoms of A276 and I217 in two adjacent subunits (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S9</ext-link>). Consistent
+with previously observed conformational changes accompanying desensitization
+of α7nAChRs and other Cys-loop receptors,<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref12">12</xref>,<xref ref-type="bibr" rid="ref31">31</xref>−<xref ref-type="bibr" rid="ref33">33</xref></sup> the upper half of the
+TM2 of α7-IVM displays an outward radial movement and a counterclockwise
+lateral rotation (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>a,b), leading the radial (θ) and lateral (φ) tilting
+angles<sup><xref ref-type="bibr" rid="ref34">34</xref></sup> from θ = −1.0 and
+φ = −2.5° in the resting state (PDBID: <ext-link ext-link-type="PDB" ns1:href="7RPM">7RPM</ext-link>) to θ = 6.8°
+and φ = 0.4° in the desensitized state (PDBID: <ext-link ext-link-type="PDB" ns1:href="8F4V">8F4V</ext-link>). These structural
+changes result in a profile of the ion-permeation pathway that is
+nonconductive, but distinctly different from the resting state in
+that the narrowest construction is located closer to the ICD at E238
+(2.20 ± 0.44 Å) with a second constriction (which is the
+main one for the resting state) at L248 (9′) (2.44 ± 0.28
+Å) (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>c,d).
+These constrictive radii are too small to pass a hydrated Na<sup>+</sup> or Ca<sup>2+</sup> ion.<sup><xref ref-type="bibr" rid="ref35">35</xref></sup> The overall
+pore profile of α7-IVM shares the features demonstrated in previously
+reported structures of α7nAChRs and other Cys-loop receptors
+in a desensitized state<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref12">12</xref>,<xref ref-type="bibr" rid="ref31">31</xref>−<xref ref-type="bibr" rid="ref33">33</xref></sup> (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S10</ext-link>).</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>Structures of the α7nAChR TMD+ICD in the IVM-induced
+desensitization
+state. (a) Side view and (b) top view of aligned α7 TMD + ICD
+structures in the IVM-induced desensitized state (orange, PDBID: <ext-link ext-link-type="PDB" ns1:href="8F4V">8F4V</ext-link>) and resting state
+(green, PDBID: <ext-link ext-link-type="PDB" ns1:href="7RPM">7RPM</ext-link>). For clarity, only two subunits are shown in panel (a). The blue
+arrows in panel (b) indicate outward and counterclockwise lateral
+movement of the TM2 helices. (c) Side view of the ion-permeation pathway
+in the IVM-induced desensitized state. The pore lumen is represented
+with blue dots. Side chains of pore-lining residues are colored with
+red or blue for negative and positive charged residues and green or
+white for hydrophilic and hydrophobic residues, respectively. (d)
+Pore profile comparisons of the α7nAChR TMD + ICD in the desensitized
+(purple) and resting (blue) states. The data were average from 15
+structures in each state, and the dashed lines show the standard deviations.
+The narrow pore radii in the TMD (purple) at E238 and L248 changed
+to 2.20 ± 0.45 and 2.44 ± 0.28 Å in the desensitized
+state from 3.47 ± 1.19 and 1.53 ± 0.36 Å in the resting
+state. Source data are provided in a source data file.</p></caption><graphic id="gr3" position="float" orientation="portrait" ns1:href="cn2c00783_0004.jpg" /></fig><p>In the ICD, each subunit contains a flexible loop L (R322-D408)
+connecting MX (W308-L321) and MA (P409-C443) helices. The overall
+“B” shape folding of loop L observed in the resting
+structures<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> is maintained in a desensitized
+state (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>a).
+Salt bridges found in the resting state also exist in the desensitized
+structure (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). A K239-D446 salt bridge links movements of the TM2 and TM4 helices
+in different functional states,<sup><xref ref-type="bibr" rid="ref11">11</xref></sup> and D446
+is critical for expressing functional α7nAChRs on the cell surface.<sup><xref ref-type="bibr" rid="ref36">36</xref></sup> Salt bridges R310-E437 and R368-E430 anchor
+the respective MX and h3 helices to the MA helix that stabilize ICD
+tertiary structures. Residue F367 on h3 is more distal from R426,
+and their Cα–Cα distance changed from ∼9
+Å in the apo structures to ∼13 Å in the α7-IVM
+structures (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). This is largely due to a change of h3 tilting relative to the
+channel axis from ∼70° in the apo structure to ∼38°
+in the α7-IVM structure (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). The orientation of the MX helix is adjusted from
+∼75 to 89°, making the MX helix almost perfectly perpendicular
+to the channel axis (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>). Despite its uptilted appearance compared to the orientation
+in the apo structure (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>), the MX helix does not move upward and outward as shown
+in the “open” channel structures of α7nAChR<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref12">12</xref></sup> and the 5-HT<sub>3A</sub> receptor.<sup><xref ref-type="bibr" rid="ref32">32</xref></sup></p><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>Representative
+interactions stabilizing ICD structures. Salt bridges
+found in the ICD of a subunit in the resting state remain in the IVM-induced
+desensitized state, but the contact between the F367 and R426 side
+chains is lost.</p></caption><graphic id="gr4" position="float" orientation="portrait" ns1:href="cn2c00783_0005.jpg" /></fig><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Structure comparison of the α7nAChR TMD+ICD
+in the IVM-induced
+desensitized state with the resting state. The aligned structures
+representing the resting (lime) and desensitized (orange) states show
+profound displacements not only in the TM1–TM3 but also in
+the ICD, including MX and h3 helices.</p></caption><graphic id="gr5" position="float" orientation="portrait" ns1:href="cn2c00783_0006.jpg" /></fig></sec><sec id="sec2.4"><title>MD Simulations of the α7-IVM Complex</title><p>To assess
+the stability of IVM binding in the α7nAChR TMD+ICD, we performed
+multiple replicates of MD simulations on a representative NMR structure
+of the α7-IVM complex embedded into a homogeneous membrane of
+1-palmitoyl-2-oleoyl phosphatidylcholine (POPC) or a heterogenous
+membrane of POPC, 1-palmitoyl-2-oleoyl phosphatidic acid (POPA), and
+cholesterol (Chol) lipid molecules in 3:1:1 ratio.<sup><xref ref-type="bibr" rid="ref37">37</xref>,<xref ref-type="bibr" rid="ref38">38</xref></sup> During simulations, we observed no significant deviation of IVM
+from its initial binding site (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S11</ext-link>). IVM maintained stable hydrophobic interactions
+and hydrogen bonding with α7 residues in both membrane systems
+and all of the replicates (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>, <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figures S12 and S13</ext-link>). The overall contact patterns in both lipid systems
+are similar (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S14</ext-link>). The benzofuran ring wedges deep into the inter-subunit binding
+site, forming hydrogen bonds with main chain oxygen of L213 and side
+chain N214. It also interacts with hydrophobic residues P218, M254,
+A272, F275, A276, and M279 (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref> and <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Figure S14</ext-link>). The spiroketal moiety faces toward the cytoplasm and
+interacts with I217, L221, A276, M279, and I280. The disaccharide
+moiety is mostly outside the binding cleft facing the extracellular
+side.</p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>IVM interactions with α7nAChR TMD + ICD captured in MD simulations.
+(a) Overall IVM-α7 contacts during five replicating MD simulations
+in the POPC/POPA/Chol membrane system. A contact is counted if two
+atoms from IVM and α7 are within 3.5 Å. Each color represents
+one of five IVM molecules in the TMD + ICD pentamer. (b) Number of
+contacts of IVM to individual residues of α7nAChR in each binding
+interface in each frame of MD simulations in panel (a). (c) Molecular
+view of IVM interacting with α7 residues captured in MD simulations.</p></caption><graphic id="gr6" position="float" orientation="portrait" ns1:href="cn2c00783_0007.jpg" /></fig><p>The new experimental data and models reported here
+provide structural
+illumination of IVM binding to the homo-pentameric human α7nAChR
+TMD + ICD. Despite certain variations in IVM-contacting residues,
+the NMR-identified IVM binding site at the interface of adjacent subunits
+in the α7nAChR TMD has a sequence motif with good overall similarity
+to the IVM sites found in GluCl and glycine receptors,<sup><xref ref-type="bibr" rid="ref15">15</xref>−<xref ref-type="bibr" rid="ref18">18</xref></sup> and the IVM binding poses also exhibit similarities. In addition
+to the NMR-revealed insights into IVM binding, MD simulations corroborate
+stable IVM binding to the α7nAChR TMD site. The molecular details
+and recurring patterns of this binding provide interesting structural
+insight that should be possible to use for developing new α7nAChR
+modulators. The α7-IVM complex structures obtained from the
+current studies are consistent with functional measurements of desensitization
+of the α7nAChR TMD + ICD channel after prolonged IVM application.
+The structural changes between the resting and desensitization states
+are observed in not only the TMD but also the ICD. Since available
+full-length ICD structures are limited, the identified changes of
+the ICD in different functional states are particularly valuable for
+understanding intracellular signaling mediated by interactions between
+the ICD and various cytoplasmic proteins.</p></sec></sec><sec id="sec3"><title>Materials
+and Methods</title><sec id="sec3.1"><title>Protein Expression and Purification and Sample Preparations</title><p>The current studies used the same protein constructs and production
+protocols as used previously for structure determination of the resting-state
+TMD + ICD.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> Full-length human α7nAChR<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> and TMD + ICD were expressed in <italic toggle="yes">Escherichia coli</italic> Rosetta 2(DE3) pLysS (Novagen)<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> in LB broth or M9 minimal media at 15 °C
+for ∼16 or ∼72 h, respectively. As reported previously,<sup><xref ref-type="bibr" rid="ref13">13</xref>,<xref ref-type="bibr" rid="ref39">39</xref></sup> proteins were purified with NiNTA resin (GE Healthcare), and the
+pentamer fraction was isolated by size exclusion chromatography (SEC)
+using a S200 10/300 column (GE Healthcare) equilibrated with 20 mM
+HEPES pH 7.4, 300 mM NaCl, 0.2% DPC, or 0.1% LDAO. Protein purity
+was confirmed by SDS-PAGE. MTSL labeling of unpaired single-cysteine
+full-length α7nAChR or the TMD + ICD α7nAChR was achieved
+by the protocol published previously.<sup><xref ref-type="bibr" rid="ref40">40</xref>,<xref ref-type="bibr" rid="ref41">41</xref></sup> After removing
+the reducing agent DTT by PBS buffer exchange at pH 8, we added a
+∼15- to 25-fold molar excess of the nitroxide spin label MTSL
+(Toronto Research Chemicals) to protein samples for ∼2 h at
+room temperature, followed by overnight incubation at 4 °C to
+ensure &gt;90% labeling efficiency for NMR. For ESR, the desired 60–80%
+labeling efficiency was achieved by adjusting the MTSL amount and
+labeling time. Free MTSL was removed through dialysis and subsequent
+SEC. The TMD + ICD α7nAChR in LDAO micelles was directly used
+for NMR. A typical NMR sample contained 0.2–0.3 mM protein
+in ∼1% LDAO micelles, pH 4.7, and 25 mM NaCl with 5% D<sub>2</sub>O for deuterium lock. Full-length α7nAChR was reconstituted
+in liposomes for ESR, for which solubilized asolectin was added to
+purified protein in detergent at a 10-fold weight excess and gently
+agitated for 1 h before removing detergent using BioBeads. The liposomes
+were then collected by ultracentrifugation at 200,000<italic toggle="yes">g</italic> for 1 h and resuspended by sonication (FB11207 FisherScientific)
+in PBS pH 7.4 prepared in D<sub>2</sub>O. A typical ESR sample contained
+0.1–0.2 mM protein in liposomes in phosphate-buffered saline
+pH 7.4 prepared in D<sub>2</sub>O. IVM (Sigma-Aldrich) was first dissolved
+in DMSO (Fisher Bioreagents) and then added to NMR samples to a desired
+concentration. The same quantity of DMSO was included in control samples
+without IVM to exclude a potential DMSO effect.</p></sec><sec id="sec3.2"><title>Electrophysiology
+Measurements</title><p>TEVC measurements of <italic toggle="yes">Xenopus</italic> oocytes injected with purified α7nAChR TMD
++ ICD (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>a) were
+performed as previously reported.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> Briefly,
+5 ng of the purified α7nAChR TMD + ICD reconstituted in asolectin
+liposomes was injected into <italic toggle="yes">Xenopus laevis</italic> oocytes (stages 5–6). One to two days after the injection,
+channel function was measured in a 20 μL oocyte recording chamber
+(Automate Scientific) perfused at 2.4 mL/min and clamped at −60
+mV with an OC-725C amplifier (Warner Instruments). Recording solutions
+contained 96 mM NaCl, 2 mM KCl, 1.8 mM CaCl<sub>2</sub>, 1 mM MgCl<sub>2</sub>, and 5 mM HEPES at pH 7.0. Data were collected using Clampex
+10.6 (Molecular Devices) and processed with Clampfit 10.6 (Molecular
+Devices). The oocytes used in this study were kindly provided by Dr.
+Thomas Kleyman’s lab after harvesting from commercial female <italic toggle="yes">X. laevis</italic> (Xenopus 1, MI). All animal experimental
+procedures were approved by the Institutional Animal Care and Use
+Committee (IACUC) of the University of Pittsburgh.</p></sec><sec id="sec3.3"><title>NMR Spectroscopy</title><p>NMR spectra were acquired at 318 K
+on a Bruker Avance 800 MHz spectrometer equipped with a triple-resonance
+inverse-detection TCI cryoprobe (Bruker Instruments). TopSpin 3.2
+(Bruker) was used for acquisition, NMRPipe 3.19<sup><xref ref-type="bibr" rid="ref42">42</xref></sup> for processing, and NMRFAM-SPARKY 1.470<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> powered by Sparky 3.190<sup><xref ref-type="bibr" rid="ref44">44</xref></sup> for
+NMR spectral analysis. A list of NMR experiments and the most relevant
+data acquisition parameters are summarized in <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Supporting Information Table S4</ext-link>. A relaxation delay of 1 s
+was used in all NMR spectra, except 1D and 2D STD NMR experiments.
+The <sup>1</sup>H chemical shifts were referenced to the DSS resonance
+at 0 ppm, and the <sup>15</sup>N and <sup>13</sup>C chemical shifts
+were referenced indirectly. STD<sup><xref ref-type="bibr" rid="ref25">25</xref>,<xref ref-type="bibr" rid="ref27">27</xref>,<xref ref-type="bibr" rid="ref45">45</xref></sup> (<xref rid="fig2" ref-type="fig">Figures <xref rid="fig2" ref-type="fig">2</xref></xref> and <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">S3 and S4</ext-link>) and chemical shift perturbation NMR
+experiments (<xref rid="fig1" ref-type="fig">Figures <xref rid="fig1" ref-type="fig">1</xref></xref>b and <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">S1</ext-link>) were used to determine the IVM
+binding site in the α7nAChR TMD + ICD. STD spectra were collected
+in an interleaved fashion with off- and on-resonance saturation of
+selected IVM <sup>1</sup>H peaks for 2 s saturation and a recycle
+time of 3 s. The off-resonance frequency was set at 20 ppm, which
+is far away from <sup>1</sup>H frequencies of the protein and IVM.
+The on-resonance IVM frequencies were selected as indicated in individual
+spectra. The selective saturation was achieved using an IBURP2 pulse
+train (50 ms Gaus1.1000-shaped with an inter-pulse delay of 4 μs).
+The 1D <sup>1</sup>H STD spectra were recorded with a spectral window
+of 16 ppm and 16,384 data points. For IVM <sup>1</sup>H chemical shift
+assignment, 2D NOESY and TOCSY spectra were recorded with mixing times
+of 250 and 60 ms, respectively, at 318 K on a Bruker Avance 600 MHz
+spectrometer equipped with a triple-resonance inverse-detection TCI
+cryoprobe (Bruker Instruments). Spectral width of 10 × 10 ppm
+and 1024 × 256 data points were used.</p><p>2D <sup>1</sup>H-<sup>15</sup>N TROSY–HSQC saturation transfer spectra have windows
+of 13 × 23 ppm and 2048 × 160 data points in the <sup>1</sup>H and <sup>15</sup>N dimension, respectively. Decreases in the α7
+TMD-ICD cross-peak intensity upon saturation of the IVM <sup>1</sup>H peaks were analyzed and used to determine direct interactions between
+the α7 residues and IVM. The chemical shift perturbation NMR
+experiments were performed with <sup>1</sup>H-<sup>15</sup>N TROSY–HSQC
+of the α7nAChR TMD + ICD in the presence of 0, 30, 100, 250,
+and 500 μM IVM using spectral windows of 13 × 23 ppm and
+2048 × 160 data points in the <sup>1</sup>H and <sup>15</sup>N dimension, respectively. 3D TROSY–HNCO NMR spectra of the
+α7nAChR TMD + ICD in the absence and presence of IVM were also
+collected to aid in determination of IVM binding in the TMD + ICD
+(<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Figure S2</ext-link>). Spectral width of 12 ×
+23 × 12 ppm and 1024 × 48 × 56 data points were set
+in the <sup>1</sup>H<sub>N</sub>, <sup>15</sup>N, and <sup>13</sup>C dimensions, respectively. Distance restraints for structure calculations
+of the α7nAChR TMD + ICD in an IVM-induced desensitized state
+were obtained from 2D PRE NMR experiments as used previously for determination
+of the α7nAChR TMD + ICD in the resting state.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup><sup>1</sup>H-<sup>15</sup>N TROSY–HSQC spectra
+in the paramagnetic (I) and diamagnetic (I<sub>0</sub>) conditions
+were acquired for each of eight MTSL-labeled single-cysteine TMD +
+ICD constructs in the presence of ∼200 μM IVM (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Figures S5 and S6</ext-link>). Spectral windows of 13 ×
+23 ppm and 2048 × 176 data points were used in the <sup>1</sup>H<sub>N</sub> and <sup>15</sup>N dimensions, respectively. The diamagnetic
+condition was introduced by ascorbic acid (2–2.5 mM). The same
+spectra, but without IVM, were also collected as a control of the
+PRE data for the α7 TMD + ICD in the resting state. Distance
+restraints were derived using the Solomon and Bloembergen equation<sup><xref ref-type="bibr" rid="ref46">46</xref>,<xref ref-type="bibr" rid="ref47">47</xref></sup> and used along with other structural restraints for structure calculations.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup></p></sec><sec id="sec3.4"><title>ESR Spectroscopy</title><p>Four pulse DEER
+experiments were performed
+on full-length α7nAChR using a Bruker ElexSys E580 Q-band CW/FT
+spectrometer equipped with an ER 5106-QT2 resonator or a Bruker ElexSys
+E680 CW/FT X-band spectrometer equipped with a Bruker EN4118X-MD4
+resonator (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Figure S7</ext-link>). Each sample contained
+a spin concentration of 60–160 μM and was prepared using
+deuterated water and glycerol (20% v/v) as a cryoprotectant for increasing
+relaxation times and flash frozen in 2 × 3 mm<sup>2</sup> or
+3 × 4 mm<sup>2</sup> tubes for Q-band or X-band, respectively.
+The DEER pulse sequence comprises [(π/2)<sub>ν1</sub> –
+τ<sub>1</sub> - (π)<sub>ν1</sub> – <italic toggle="yes">t</italic> + d<italic toggle="yes">t</italic> – (π)<sub>ν2</sub> – τ<sub>2</sub> - (π)<sub>ν1</sub> –
+τ<sub>2</sub> – echo].<sup><xref ref-type="bibr" rid="ref48">48</xref></sup> The
+pump frequency (ν2) was set 70 MHz up-field from the observer
+frequency (ν1). The pulse lengths of (π)<sub>ν1</sub> and (π)<sub>ν2</sub>, pump pulse step size (d<italic toggle="yes">t</italic>), and the number of data points (<italic toggle="yes">n</italic>) were
+optimized for individual samples, with τ<sub>1</sub> of 400
+ns and τ<sub>2</sub> being slightly larger than <italic toggle="yes">n</italic>*d<italic toggle="yes">t</italic>. The time domain DEER signal was analyzed with
+DD.<sup><xref ref-type="bibr" rid="ref49">49</xref></sup></p></sec><sec id="sec3.5"><title>Modeling of the IVM-α7
+TMD + ICD Complex</title><p>Using
+HADDOCK2.4,<sup><xref ref-type="bibr" rid="ref28">28</xref>,<xref ref-type="bibr" rid="ref29">29</xref></sup> we took the STD NMR results in
+combination with chemical shift perturbation data as experimental
+restraints to guide IVM docking to an ensemble structure of the α7nAChR
+TMD + ICD in a desensitized state generated from Rosetta (see below).
+The IVM structure was extracted from a crystal structure of α3GlyR-IVM
+complex<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> (PDBID: <ext-link ext-link-type="PDB" ns1:href="5VDH">5VDH</ext-link>). The standard HADDOCK
+protocols were followed with the modification that (i) the number
+of trials for rigid body minimization was increased from 5 to 10 and
+(ii) as a solvent, water was replaced by DMSO that better mimics the
+environment for the TMD. Finally, the 15 structures with the best
+HADDOCK scores and lowest restraints violation energy were chosen
+for PDB deposition (PDBID: <ext-link ext-link-type="PDB" ns1:href="8F4V">8F4V</ext-link>).</p></sec><sec id="sec3.6"><title>Comparative Modeling in Rosetta</title><p>The protocol used for
+the resting-state TMD + ICD structures<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> was applied for the desensitized structures with new experimental
+structural restraints. The comparative modeling protocol (RosettaCM)<sup><xref ref-type="bibr" rid="ref50">50</xref></sup> in Rosetta 3.7<sup><xref ref-type="bibr" rid="ref51">51</xref></sup> with
+the talaris2014 energy function<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> was used
+for structure calculations. Iterative structural calculations were
+performed on Open Science Grid.<sup><xref ref-type="bibr" rid="ref53">53</xref></sup> Experimental
+structural restraints included hydrogen bonds, NMR NOE and PRE, and
+ESR DEER distance restraints (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Table S2</ext-link>)
+as well as the 3- and 9-residue structural fragment library previously
+generated<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> using CS-Rosetta<sup><xref ref-type="bibr" rid="ref54">54</xref></sup> on the Robetta server<sup><xref ref-type="bibr" rid="ref55">55</xref></sup> with input chemical shifts, RDC, and NOE data. Fivefold symmetry
+was applied in structural calculations. An initial desensitized structural
+model was generated using the TMD of the α3GlyR-IVM crystal
+structure<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> along with the ICD in a representative
+structure of the resting-state TMD + ICD<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> as a template. With specified experimental restraints, an iterative
+folding protocol was run four times. Each iteration generated 1000
+structures, which were ranked later by a total score <italic toggle="yes">S</italic><sub>total</sub> that includes the standard weighted physics-based
+(<italic toggle="yes">S</italic><sub>physics</sub>) and knowledge-based (<italic toggle="yes">S</italic><sub>knowledge</sub>) potentials from the talaris2014 energy
+function<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> and the experimental restraint
+potentials. The top 100 structures were clustered with a 3 Å
+RMSD cutoff<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> using Matlab 2020b (Mathworks),
+and the top ranked structures from each cluster were input as new
+template structures for the next iteration of folding calculations.
+At the end of the 4th run, the 50 lowest-score structures were refined
+with Rosetta FastRelax<sup><xref ref-type="bibr" rid="ref57">57</xref></sup> followed by Chiron<sup><xref ref-type="bibr" rid="ref58">58</xref></sup> to minimize steric clashes and Phenix 1.19<sup><xref ref-type="bibr" rid="ref59">59</xref></sup> for geometry optimization. The structures were
+validated by the <italic toggle="yes">Q</italic>-factor<sup><xref ref-type="bibr" rid="ref60">60</xref></sup> (analogous to the crystallographic <italic toggle="yes">R</italic>-factor) as
+reported previously<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> with 56 PRE restraints
+that were not used in structure calculations. These structures were
+used for NMR restraint-guided IVM docking using HADDOCK.<sup><xref ref-type="bibr" rid="ref28">28</xref>,<xref ref-type="bibr" rid="ref29">29</xref></sup> The final selection of 15 structures was based on the best HADDOCK
+scores and lowest restraints violation energy. The quality of the
+final structures was evaluated using MolProbity<sup><xref ref-type="bibr" rid="ref61">61</xref></sup> and Phenix<sup><xref ref-type="bibr" rid="ref59">59</xref></sup> 1.19 (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">Table S3</ext-link>). VMD<sup><xref ref-type="bibr" rid="ref62">62</xref></sup> was
+used for structure rendering, visualization, and analysis. Pore profiles
+were calculated using the HOLE program.<sup><xref ref-type="bibr" rid="ref63">63</xref></sup></p></sec><sec id="sec3.7"><title>MD Simulations</title><p>Two types of simulation systems were
+prepared by embedding a representative IVM-bound NMR structure into
+(i) a homogeneous membrane of 1-palmitoyl-2-oleoyl phosphatidylcholine
+(POPC) lipids and (ii) a heterogenous membrane of POPC, 1-palmitoyl-2-oleoyl
+phosphatidic acid (POPA), and cholesterol (Chol) lipids in 3:1:1 ratio.<sup><xref ref-type="bibr" rid="ref37">37</xref>,<xref ref-type="bibr" rid="ref38">38</xref></sup> The first system is to represent a model membrane, and the second
+is to a realistic one.<sup><xref ref-type="bibr" rid="ref36">36</xref></sup> The systems were
+built using the Membrane Builder module of CHARMM-GUI.<sup><xref ref-type="bibr" rid="ref64">64</xref></sup> Each system was solvated with TIP3P water<sup><xref ref-type="bibr" rid="ref65">65</xref></sup> and neutralized in 0.15 M KCl to generate systems,
+each containing ∼200,000 atoms with dimensions of 120 ×
+120 × 150 Å<sup>3</sup>. To allow for better sampling, five
+independent replicas of each system were built by randomly configuring
+initial lipid placement around the protein–ligand system.<sup><xref ref-type="bibr" rid="ref166">166</xref></sup> Following the default CHARMM-GUI settings,
+each system was energy-minimized and then relaxed in simulations at
+constant pressure (1 bar) and temperature (300 K) for 25 ns, during
+which the position restraints on the protein were gradually released.
+For production runs, all restraints were released except Cα
+atoms of the ICD and pore-facing TMD helix that were restrained with
+a mild force constant of 20 KJ mol<sup>–1</sup>nm<sup>–2</sup>. These restraints were applied to maintain the highly dynamic part
+of the protein in the positions determined experimentally. MD simulations
+were performed using GROMACS-2022<sup><xref ref-type="bibr" rid="ref66">66</xref></sup> utilizing
+CHARMM36m<sup><xref ref-type="bibr" rid="ref67">67</xref></sup> force field parameters for
+proteins and lipids, respectively. The force field parameters for
+IVM were generated using the CHARMM General Force Field (CGenFF).<sup><xref ref-type="bibr" rid="ref68">68</xref>−<xref ref-type="bibr" rid="ref70">70</xref></sup> Bonded and short-range nonbonded interactions were calculated every
+2 fs, and periodic boundary conditions were employed in all three
+dimensions. The particle mesh Ewald (PME) method<sup><xref ref-type="bibr" rid="ref71">71</xref></sup> was used to calculate long-range electrostatic interactions
+with a grid density of 0.1 nm<sup>–3</sup>. A force-based smoothing
+function was employed for pairwise nonbonded interactions at 1 nm
+with a cutoff of 1.2 nm. Pairs of atoms whose interactions were evaluated
+were searched and updated every 20 steps. A cutoff (1.2 nm) slightly
+longer than the nonbonded cutoff was applied to search for the interacting
+atom pairs. Constant pressure was maintained at 1 bar using the Parrinello–Rahman
+algorithm.<sup><xref ref-type="bibr" rid="ref72">72</xref></sup> Temperature coupling was kept
+at 300 K with the v-rescale algorithm.<sup><xref ref-type="bibr" rid="ref73">73</xref></sup></p></sec></sec></body><back><notes notes-type="data-availability" id="notes-3"><title>Data Availability Statement</title><p>The atomic coordinates
+and structural restraints for 15 structures of the α7nAChR TMD
++ ICD in complex with IVM have been deposited in the Protein Data
+Bank with the accession code <ext-link ext-link-type="PDB" ns1:href="8F4V">8F4V</ext-link>. The chemical shift values have been deposited in
+the Biological Magnetic Resonance Data Bank (BMRB), accession number
+31058 [https://dx.doi.org/10.13018/BMR31058]. MD simulation trajectories
+were deposited into Zenodo (https://zenodo.org/record/7415043). Other
+data that support the findings of this study are available upon reasonable
+request to the corresponding author.</p></notes><notes id="notes-1" notes-type="si"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge at <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/10.1021/acschemneuro.2c00783?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acschemneuro.2c00783</ext-link>.<list id="silist" list-type="simple"><list-item><p>Results showing NMR chemical
+shift changes in the absence
+and presence of ivermectin (Figure S1), IVM-induced chemical shift
+changes observed in 3D experiments (Figure S2), selective saturation
+of <sup>1</sup>H NMR signals of ivermectin (Figure S3), overlay of
+the 2D saturation transfer spectra of the α7nAChR TMD + ICD
+(Figure S4), PRE NMR for structure determination of the α7nAChR
+TMD + ICD in an IVM-induced desensitized state (Figure S5), quantified
+changes of normalized PRE (I<italic toggle="yes">/</italic>I<sub>0</sub>) from
+different MTSL-labeling sites based on their corresponding NMR spectra
+(Figure S6), representative DEER ESR data for quaternary structure
+restraints of α7nAChR in a desensitized state (Figure 7), a
+stereo image of structures of the desensitized α7nAChR TMD +
+ICD (Figure S8), IVM binding expands the inter-subunit gap near the
+extracellular end of the TMD (Figure S9), pore profile comparisons
+of the desensitized α7nAChR TMD + ICD with previously published
+desensitized structures (Figure S10), RMSD of IVM heavy atoms over
+the course of MD simulations in two different membrane systems (Figure
+S11), IVM-protein contacts over the course of MD simulations in two
+membrane systems (Figure S12), hydrogen bonds between IVM and α7nAChR
+over the course of MD simulations in two membrane systems (Figure
+S13), and average contacts of different IVM moieties to individual
+residues of α7nAChR in each frame of MD simulations (Figure
+S14). Sequence alignment of IVM binding sites (Table S1), NMR and
+ESR experimental restraints for α7nAChR structure calculations
+(Table S2), statistics for the 15 refined α7nAChR structures
+in a desensitized state (Table S3), and NMR samples, experiments,
+and most relevant acquisition parameters (Table S4) (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_001.pdf">PDF</ext-link>)</p></list-item><list-item><p>Source data underlying <xref rid="fig3" ref-type="fig">Figures <xref rid="fig3" ref-type="fig">3</xref></xref>c,d and <xref rid="fig6" ref-type="fig">6</xref>b and Figures
+S1, S6, S7, S10, and S14 (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00783/suppl_file/cn2c00783_si_002.xlsx">XLSX</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media ns1:href="cn2c00783_si_001.pdf" position="float" orientation="portrait"><caption><p>cn2c00783_si_001.pdf</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile2" position="float" orientation="portrait"><media ns1:href="cn2c00783_si_002.xlsx" position="float" orientation="portrait"><caption><p>cn2c00783_si_002.xlsx</p></caption></media></supplementary-material></sec><notes notes-type="" id="notes-2"><title>Author Contributions</title><p>V.B. performed
+NMR experiments and structural calculations; V.B., Q.C., and P.T.
+analyzed NMR results and performed HADDOCK as well as data analysis.
+T.S.T. made protein constructs and performed functional characterizations;
+K.S. performed ESR experiments and data analysis; N.H., R.J.H., and
+E.L. performed MD simulations and data analysis. P.T. and Y.X. designed
+the project and wrote the manuscript with input from other authors.
+All authors reviewed the results and approved the final version of
+the manuscript.</p></notes><notes notes-type="COI-statement" id="NOTES-d14e1139-autogenerated"><p>The authors declare no
+competing financial interest.</p></notes><ack><title>Acknowledgments</title><p>The authors thank Ms. Alysia Mandato,
+Dr. Matthew J. Lawless,
+and Dr. Sunil Saxena for their input on ESR data. The structural calculations
+were performed using computational resources provided by the Open
+Science Grid, which is supported by the National Science Foundation
+award 1148698 and the U.S. Department of Energy’s Office of
+Science. MD simulations were performed using the computing facilities
+of Karolina Supercomputer through Euro-HPC (Grant no. EHPC-REG-2021R0074)
+and Swedish National Infrastructure for Computing (SNIC). The reported
+research was supported by Vetenskapsrådet (VR) grant 2019-02433
+(to E.L.) and the National Institute on Drug Abuse (NIDA) of the US
+National Institutes of Health (NIH) under grant award number R01DA046939
+(to P.T.). The content is solely the responsibility of the authors
+and does not necessarily represent the official views of the National
+Institute on Drug Abuse or the National Institutes of Health.</p></ack><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Couturier</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bertrand</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Matter</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Hernandez</surname><given-names>M. C.</given-names></name>; <name name-style="western"><surname>Bertrand</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Millar</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Valera</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Barkas</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Ballivet</surname><given-names>M.</given-names></name>
+<article-title>A neuronal nicotinic acetylcholine
+receptor subunit
+(alpha 7) is developmentally regulated and forms a homo-oligomeric
+channel blocked by alpha-BTX</article-title>. <source>Neuron</source>
+<year>1990</year>, <volume>5</volume>, <fpage>847</fpage>–<lpage>856</lpage>. <pub-id pub-id-type="doi">10.1016/0896-6273(90)90344-f</pub-id>.<pub-id pub-id-type="pmid">1702646</pub-id></mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Letsinger</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Gu</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Yakel</surname><given-names>J.</given-names></name>
+<article-title>L. alpha7
+nicotinic acetylcholine receptors in the
+hippocampal circuit: taming complexity</article-title>. <source>Trends
+Neurosci.</source>
+<year>2022</year>, <volume>45</volume>, <fpage>145</fpage>–<lpage>157</lpage>. <pub-id pub-id-type="doi">10.1016/j.tins.2021.11.006</pub-id>.<pub-id pub-id-type="pmid">34916082</pub-id><pub-id pub-id-type="pmcid">PMC8914277</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yu</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ochani</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Amella</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Tanovic</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Susarla</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Ulloa</surname><given-names>L.</given-names></name>; et al. <article-title>Nicotinic
+acetylcholine receptor alpha7 subunit is an essential regulator
+of inflammation</article-title>. <source>Nature</source>
+<year>2003</year>, <volume>421</volume>, <fpage>384</fpage>–<lpage>388</lpage>. <pub-id pub-id-type="doi">10.1038/nature01339</pub-id>.<pub-id pub-id-type="pmid">12508119</pub-id></mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Pavlov</surname><given-names>V. A.</given-names></name>; <name name-style="western"><surname>Tracey</surname><given-names>K. J.</given-names></name>
+<article-title>Neural regulation of immunity: molecular mechanisms
+and clinical translation</article-title>. <source>Nat. Neurosci.</source>
+<year>2017</year>, <volume>20</volume>, <fpage>156</fpage>–<lpage>166</lpage>. <pub-id pub-id-type="doi">10.1038/nn.4477</pub-id>.<pub-id pub-id-type="pmid">28092663</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>de
+Jonge</surname><given-names>W. J.</given-names></name>; <name name-style="western"><surname>Ulloa</surname><given-names>L.</given-names></name>
+<article-title>The alpha7 nicotinic acetylcholine
+receptor as a pharmacological target for inflammation</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2007</year>, <volume>151</volume>, <fpage>915</fpage>–<lpage>929</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0707264</pub-id>.<pub-id pub-id-type="pmid">17502850</pub-id><pub-id pub-id-type="pmcid">PMC2042938</pub-id></mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Baez-Pagan</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Delgado-Velez</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Lasalde-Dominicci</surname><given-names>J.
+A.</given-names></name>
+<article-title>Activation of the Macrophage
+alpha7 Nicotinic Acetylcholine Receptor and Control of Inflammation</article-title>. <source>J. Neuroimmune Pharmacol.</source>
+<year>2015</year>, <volume>10</volume>, <fpage>468</fpage>–<lpage>476</lpage>. <pub-id pub-id-type="doi">10.1007/s11481-015-9601-5</pub-id>.<pub-id pub-id-type="pmid">25870122</pub-id><pub-id pub-id-type="pmcid">PMC4546521</pub-id></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Alsharari</surname><given-names>S. D.</given-names></name>; <name name-style="western"><surname>Freitas</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Damaj</surname><given-names>M. I.</given-names></name>
+<article-title>Functional role
+of alpha7 nicotinic
+receptor in chronic neuropathic and inflammatory pain: studies in
+transgenic mice</article-title>. <source>Biochem. Pharmacol.</source>
+<year>2013</year>, <volume>86</volume>, <fpage>1201</fpage>–<lpage>1207</lpage>. <pub-id pub-id-type="doi">10.1016/j.bcp.2013.06.018</pub-id>.<pub-id pub-id-type="pmid">23811428</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Taly</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Corringer</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Guedin</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Lestage</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Changeux</surname><given-names>J. P.</given-names></name>
+<article-title>Nicotinic
+receptors: allosteric transitions and therapeutic targets in the nervous
+system</article-title>. <source>Nat. Rev. Drug Discovery</source>
+<year>2009</year>, <volume>8</volume>, <fpage>733</fpage>–<lpage>750</lpage>. <pub-id pub-id-type="doi">10.1038/nrd2927</pub-id>.<pub-id pub-id-type="pmid">19721446</pub-id></mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Wallace</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Bertrand</surname><given-names>D.</given-names></name>
+<article-title>Alpha7 neuronal nicotinic receptors as a drug target
+in schizophrenia</article-title>. <source>Expert Opin. Ther. Targets</source>
+<year>2013</year>, <volume>17</volume>, <fpage>139</fpage>–<lpage>155</lpage>. <pub-id pub-id-type="doi">10.1517/14728222.2013.736498</pub-id>.<pub-id pub-id-type="pmid">23231385</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Feduccia</surname><given-names>A. A.</given-names></name>; <name name-style="western"><surname>Chatterjee</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bartlett</surname><given-names>S. E.</given-names></name>
+<article-title>Neuronal nicotinic acetylcholine
+receptors: neuroplastic changes underlying alcohol and nicotine addictions</article-title>. <source>Front. Mol. Neurosci.</source>
+<year>2012</year>, <volume>5</volume>, <fpage>83</fpage><pub-id pub-id-type="doi">10.3389/fnmol.2012.00083</pub-id>.<pub-id pub-id-type="pmid">22876217</pub-id><pub-id pub-id-type="pmcid">PMC3411089</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Noviello</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Gharpure</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Mukhtasimova</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Cabuco</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Baxter</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Borek</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Sine</surname><given-names>S. M.</given-names></name>; <name name-style="western"><surname>Hibbs</surname><given-names>R. E.</given-names></name>
+<article-title>Structure and gating
+mechanism of the alpha7 nicotinic acetylcholine receptor</article-title>. <source>Cell</source>
+<year>2021</year>, <volume>184</volume>, <fpage>2121</fpage>–<lpage>2134.e13</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2021.02.049</pub-id>.<pub-id pub-id-type="pmid">33735609</pub-id><pub-id pub-id-type="pmcid">PMC8135066</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Zhao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Eric Xu</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Tian</surname><given-names>C.</given-names></name>
+<article-title>Structural basis of human alpha7
+nicotinic acetylcholine receptor activation</article-title>. <source>Cell Res.</source>
+<year>2021</year>, <volume>31</volume>, <fpage>713</fpage>–<lpage>716</lpage>. <pub-id pub-id-type="doi">10.1038/s41422-021-00509-6</pub-id>.<pub-id pub-id-type="pmid">33958730</pub-id><pub-id pub-id-type="pmcid">PMC8169775</pub-id></mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Bondarenko</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Wells</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Singewald</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Lawless</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Caporoso</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Brandon</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Coleman</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Saxena</surname><given-names>S.</given-names></name>; et al. <article-title>Structures
+of highly flexible intracellular domain
+of human alpha7 nicotinic acetylcholine receptor</article-title>. <source>Nat. Commun.</source>
+<year>2022</year>, <volume>13</volume>, <elocation-id>793</elocation-id><pub-id pub-id-type="doi">10.1038/s41467-022-28400-x</pub-id>.<pub-id pub-id-type="pmid">35145092</pub-id><pub-id pub-id-type="pmcid">PMC8831596</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Chen</surname><given-names>I. S.</given-names></name>; <name name-style="western"><surname>Kubo</surname><given-names>Y.</given-names></name>
+<article-title>Ivermectin and its
+target molecules: shared and unique modulation
+mechanisms of ion channels and receptors by ivermectin</article-title>. <source>J. Physiol.</source>
+<year>2018</year>, <volume>596</volume>, <fpage>1833</fpage>–<lpage>1845</lpage>. <pub-id pub-id-type="doi">10.1113/JP275236</pub-id>.<pub-id pub-id-type="pmid">29063617</pub-id><pub-id pub-id-type="pmcid">PMC5978302</pub-id></mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Hibbs</surname><given-names>R. E.</given-names></name>; <name name-style="western"><surname>Gouaux</surname><given-names>E.</given-names></name>
+<article-title>Principles of activation
+and permeation in an anion-selective
+Cys-loop receptor</article-title>. <source>Nature</source>
+<year>2011</year>, <volume>474</volume>, <fpage>54</fpage>–<lpage>60</lpage>. <pub-id pub-id-type="doi">10.1038/nature10139</pub-id>.<pub-id pub-id-type="pmid">21572436</pub-id><pub-id pub-id-type="pmcid">PMC3160419</pub-id></mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Huang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Shaffer</surname><given-names>P. L.</given-names></name>
+<article-title>Crystal Structures of Human GlyRalpha3
+Bound to Ivermectin</article-title>. <source>Structure</source>
+<year>2017</year>, <volume>25</volume>, <fpage>945</fpage>–<lpage>950.e2</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2017.04.007</pub-id>.<pub-id pub-id-type="pmid">28479061</pub-id></mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Kumar</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Basak</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Rao</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Gicheru</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Mayer</surname><given-names>M. L.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>; <name name-style="western"><surname>Chakrapani</surname><given-names>S.</given-names></name>
+<article-title>Mechanisms
+of activation and desensitization
+of full-length glycine receptor in lipid nanodiscs</article-title>. <source>Nat. Commun.</source>
+<year>2020</year>, <volume>11</volume>, <elocation-id>3752</elocation-id><pub-id pub-id-type="doi">10.1038/s41467-020-17364-5</pub-id>.<pub-id pub-id-type="pmid">32719334</pub-id><pub-id pub-id-type="pmcid">PMC7385131</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Du</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Lu</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Gouaux</surname><given-names>E.</given-names></name>
+<article-title>Glycine receptor mechanism
+elucidated by electron cryo-microscopy</article-title>. <source>Nature</source>
+<year>2015</year>, <volume>526</volume>, <fpage>224</fpage>–<lpage>229</lpage>. <pub-id pub-id-type="doi">10.1038/nature14853</pub-id>.<pub-id pub-id-type="pmid">26344198</pub-id><pub-id pub-id-type="pmcid">PMC4659708</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Estrada-Mondragon</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Lynch</surname><given-names>J. W.</given-names></name>
+<article-title>Functional characterization of ivermectin
+binding sites
+in alpha1beta2gamma2L GABA(A) receptors</article-title>. <source>Front.
+Mol. Neurosci.</source>
+<year>2015</year>, <volume>8</volume>, <fpage>55</fpage><pub-id pub-id-type="doi">10.3389/fnmol.2015.00055</pub-id>.<pub-id pub-id-type="pmid">26441518</pub-id><pub-id pub-id-type="pmcid">PMC4585179</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Adelsberger</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Lepier</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Dudel</surname><given-names>J.</given-names></name>
+<article-title>Activation of rat recombinant
+alpha(1)beta(2)gamma(2S)
+GABA(A) receptor by the insecticide ivermectin</article-title>. <source>Eur. J. Pharmacol.</source>
+<year>2000</year>, <volume>394</volume>, <fpage>163</fpage>–<lpage>170</lpage>. <pub-id pub-id-type="doi">10.1016/s0014-2999(00)00164-3</pub-id>.<pub-id pub-id-type="pmid">10771281</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Shan</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Haddrill</surname><given-names>J. L.</given-names></name>; <name name-style="western"><surname>Lynch</surname><given-names>J. W.</given-names></name>
+<article-title>Ivermectin,
+an unconventional agonist
+of the glycine receptor chloride channel</article-title>. <source>J.
+Biol. Chem.</source>
+<year>2001</year>, <volume>276</volume>, <fpage>12556</fpage>–<lpage>12564</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M011264200</pub-id>.<pub-id pub-id-type="pmid">11278873</pub-id></mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Krause</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Buisson</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Bertrand</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Corringer</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Galzi</surname><given-names>J. L.</given-names></name>; <name name-style="western"><surname>Changeux</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Bertrand</surname><given-names>D.</given-names></name>
+<article-title>Ivermectin:
+a positive
+allosteric effector of the alpha7 neuronal nicotinic acetylcholine
+receptor</article-title>. <source>Mol. Pharmacol.</source>
+<year>1998</year>, <volume>53</volume>, <fpage>283</fpage>–<lpage>294</lpage>. <pub-id pub-id-type="doi">10.1124/mol.53.2.283</pub-id>.<pub-id pub-id-type="pmid">9463487</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Collins</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Millar</surname><given-names>N. S.</given-names></name>
+<article-title>Nicotinic acetylcholine receptor transmembrane mutations
+convert ivermectin from a positive to a negative allosteric modulator</article-title>. <source>Mol. Pharmacol.</source>
+<year>2010</year>, <volume>78</volume>, <fpage>198</fpage>–<lpage>204</lpage>. <pub-id pub-id-type="doi">10.1124/mol.110.064295</pub-id>.<pub-id pub-id-type="pmid">20463059</pub-id><pub-id pub-id-type="pmcid">PMC2917854</pub-id></mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Raymond</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Mongan</surname><given-names>N. P.</given-names></name>; <name name-style="western"><surname>Sattelle</surname><given-names>D. B.</given-names></name>
+<article-title>Anthelmintic
+actions on homomer-forming
+nicotinic acetylcholine receptor subunits: chicken alpha7 and ACR-16
+from the nematode <italic toggle="yes">Caenorhabditis elegans</italic></article-title>. <source>Neuroscience</source>
+<year>2000</year>, <volume>101</volume>, <fpage>785</fpage>–<lpage>791</lpage>. <pub-id pub-id-type="doi">10.1016/s0306-4522(00)00279-7</pub-id>.<pub-id pub-id-type="pmid">11113327</pub-id></mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Bondarenko</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Mowrey</surname><given-names>D. D.</given-names></name>; <name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Seyoum</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>NMR structures of the human alpha7 nAChR transmembrane
+domain and
+associated anesthetic binding sites</article-title>. <source>Biochim.
+Biophys. Acta</source>
+<year>2014</year>, <volume>1838</volume>, <fpage>1389</fpage>–<lpage>1395</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbamem.2013.12.018</pub-id>.<pub-id pub-id-type="pmid">24384062</pub-id><pub-id pub-id-type="pmcid">PMC4003566</pub-id></mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>Mowrey</surname><given-names>D. D.</given-names></name>; <name name-style="western"><surname>Cui</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Jia</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Ma</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Makhov</surname><given-names>A. M.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>
+<article-title>Open-channel
+structures of the human
+glycine receptor alpha1 full-length transmembrane domain</article-title>. <source>Structure</source>
+<year>2013</year>, <volume>21</volume>, <fpage>1897</fpage>–<lpage>1904</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2013.07.014</pub-id>.<pub-id pub-id-type="pmid">23994010</pub-id><pub-id pub-id-type="pmcid">PMC3864581</pub-id></mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="journal" id="cit27"><name name-style="western"><surname>Mayer</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Meyer</surname><given-names>B.</given-names></name>
+<article-title>Characterization of
+ligand binding by saturation transfer difference
+NMR spectroscopy</article-title>. <source>Angew. Chem., Int. Ed.</source>
+<year>1999</year>, <volume>38</volume>, <fpage>1784</fpage>–<lpage>1788</lpage>. <pub-id pub-id-type="doi">10.1002/(Sici)1521-3773(19990614)38:12&lt;1784::Aid-Anie1784&gt;3.3.Co;2-H</pub-id>.<pub-id pub-id-type="pmid">29711196</pub-id></mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Honorato</surname><given-names>R. V.</given-names></name>; <name name-style="western"><surname>Koukos</surname><given-names>P. I.</given-names></name>; <name name-style="western"><surname>Jimenez-Garcia</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Tsaregorodtsev</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Verlato</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Giachetti</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Rosato</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Bonvin</surname><given-names>A.</given-names></name>
+<article-title>Structural
+Biology in the Clouds: The WeNMR-EOSC Ecosystem</article-title>. <source>Front. Mol. Biosci.</source>
+<year>2021</year>, <volume>8</volume>, <elocation-id>729513</elocation-id><pub-id pub-id-type="doi">10.3389/fmolb.2021.729513</pub-id>.<pub-id pub-id-type="pmid">34395534</pub-id><pub-id pub-id-type="pmcid">PMC8356364</pub-id></mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>van
+Zundert</surname><given-names>G. C. P.</given-names></name>; <name name-style="western"><surname>Rodrigues</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Trellet</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Schmitz</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Kastritis</surname><given-names>P. L.</given-names></name>; <name name-style="western"><surname>Karaca</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Melquiond</surname><given-names>A. S. J.</given-names></name>; <name name-style="western"><surname>van Dijk</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>de Vries</surname><given-names>S. J.</given-names></name>; <name name-style="western"><surname>Bonvin</surname><given-names>A.</given-names></name>
+<article-title>The HADDOCK2.2 Web
+Server: User-Friendly Integrative Modeling of Biomolecular Complexes</article-title>. <source>J. Mol. Biol.</source>
+<year>2016</year>, <volume>428</volume>, <fpage>720</fpage>–<lpage>725</lpage>. <pub-id pub-id-type="doi">10.1016/j.jmb.2015.09.014</pub-id>.<pub-id pub-id-type="pmid">26410586</pub-id></mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Michael</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Meinke</surname><given-names>P. T.</given-names></name>; <name name-style="western"><surname>Shoop</surname><given-names>W.</given-names></name>
+<article-title>Comparison
+of ivermectin, doramectin,
+selamectin, and eleven intermediates in a nematode larval development
+assay</article-title>. <source>J. Parasitol.</source>
+<year>2001</year>, <volume>87</volume>, <fpage>692</fpage>–<lpage>696</lpage>. <pub-id pub-id-type="doi">10.1645/0022-3395(2001)087[0692:COIDSA]2.0.CO;2</pub-id>.<pub-id pub-id-type="pmid">11426737</pub-id></mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Basak</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Gicheru</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Samanta</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Molugu</surname><given-names>S. K.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Fuente</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Hughes</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>D. J.</given-names></name>; <name name-style="western"><surname>Nieman</surname><given-names>M. T.</given-names></name>; <name name-style="western"><surname>Moiseenkova-Bell</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Chakrapani</surname><given-names>S.</given-names></name>
+<article-title>Cryo-EM structure of 5-HT3A receptor
+in its resting conformation</article-title>. <source>Nat. Commun.</source>
+<year>2018</year>, <volume>9</volume>, <elocation-id>514</elocation-id><pub-id pub-id-type="doi">10.1038/s41467-018-02997-4</pub-id>.<pub-id pub-id-type="pmid">29410406</pub-id><pub-id pub-id-type="pmcid">PMC5802770</pub-id></mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Basak</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Gicheru</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Rao</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S. P.</given-names></name>; <name name-style="western"><surname>Chakrapani</surname><given-names>S.</given-names></name>
+<article-title>Cryo-EM reveals
+two distinct serotonin-bound conformations of full-length 5-HT3A receptor</article-title>. <source>Nature</source>
+<year>2018</year>, <volume>563</volume>, <fpage>270</fpage>–<lpage>274</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-018-0660-7</pub-id>.<pub-id pub-id-type="pmid">30401837</pub-id><pub-id pub-id-type="pmcid">PMC6237196</pub-id></mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Gharpure</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Teng</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhuang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Noviello</surname><given-names>C. M.</given-names></name>; <name name-style="western"><surname>Walsh</surname><given-names>R. M.</given-names><suffix>Jr</suffix></name>; <name name-style="western"><surname>Cabuco</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Howard</surname><given-names>R. J.</given-names></name>; <name name-style="western"><surname>Zaveri</surname><given-names>N. T.</given-names></name>; <name name-style="western"><surname>Lindahl</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Hibbs</surname><given-names>R. E.</given-names></name>
+<article-title>Agonist
+Selectivity and Ion Permeation
+in the alpha3beta4 Ganglionic Nicotinic Receptor</article-title>. <source>Neuron</source>
+<year>2019</year>, <volume>104</volume>, <fpage>501</fpage>–<lpage>511.e6</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2019.07.030</pub-id>.<pub-id pub-id-type="pmid">31488329</pub-id><pub-id pub-id-type="pmcid">PMC6842111</pub-id></mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Mowrey</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>M. H.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>L. T.</given-names></name>; <name name-style="western"><surname>Willenbring</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Lu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Wymore</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Asymmetric ligand binding
+facilitates conformational transitions in pentameric ligand-gated
+ion channels</article-title>. <source>J. Am. Chem. Soc.</source>
+<year>2013</year>, <volume>135</volume>, <fpage>2172</fpage>–<lpage>2180</lpage>. <pub-id pub-id-type="doi">10.1021/ja307275v</pub-id>.<pub-id pub-id-type="pmid">23339564</pub-id><pub-id pub-id-type="pmcid">PMC3582375</pub-id></mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Volkov</surname><given-names>A. G.</given-names></name>; <name name-style="western"><surname>Paula</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Deamer</surname><given-names>D. W.</given-names></name>
+<article-title>Two mechanisms of permeation of small
+neutral molecules and hydrated ions across phospholipid bilayers</article-title>. <source>Bioelectrochem. Bioenerg.</source>
+<year>1997</year>, <volume>42</volume>, <fpage>153</fpage>–<lpage>160</lpage>. <pub-id pub-id-type="doi">10.1016/S0302-4598(96)05097-0</pub-id>.</mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>da
+Costa Couto</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Price</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Mesoy</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Capes</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Lummis</surname><given-names>S. C. R.</given-names></name>
+<article-title>The M4 Helix Is Involved in alpha7 nACh Receptor Function</article-title>. <source>ACS Chem. Neurosci.</source>
+<year>2020</year>, <volume>11</volume>, <fpage>1406</fpage>–<lpage>1412</lpage>. <pub-id pub-id-type="doi">10.1021/acschemneuro.0c00027</pub-id>.<pub-id pub-id-type="pmid">32364364</pub-id></mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>daCosta</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Ogrel</surname><given-names>A. A.</given-names></name>; <name name-style="western"><surname>McCardy</surname><given-names>E. A.</given-names></name>; <name name-style="western"><surname>Blanton</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Baenziger</surname><given-names>J. E.</given-names></name>
+<article-title>Lipid-protein
+interactions at the nicotinic acetylcholine receptor. A functional
+coupling between nicotinic receptors and phosphatidic acid-containing
+lipid bilayers</article-title>. <source>J. Biol. Chem.</source>
+<year>2002</year>, <volume>277</volume>, <fpage>201</fpage>–<lpage>208</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M108341200</pub-id>.<pub-id pub-id-type="pmid">11682482</pub-id></mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>Cheng</surname><given-names>M. H.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Anionic lipid and cholesterol
+interactions with alpha4beta2
+nAChR: insights from MD simulations</article-title>. <source>J. Phys.
+Chem. B</source>
+<year>2009</year>, <volume>113</volume>, <fpage>6964</fpage>–<lpage>6970</lpage>. <pub-id pub-id-type="doi">10.1021/jp900714b</pub-id>.<pub-id pub-id-type="pmid">19419220</pub-id><pub-id pub-id-type="pmcid">PMC2698126</pub-id></mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Tillman</surname><given-names>T. S.</given-names></name>; <name name-style="western"><surname>Alvarez</surname><given-names>F. J.</given-names></name>; <name name-style="western"><surname>Reinert</surname><given-names>N. J.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Xiao</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Functional Human alpha7
+Nicotinic Acetylcholine Receptor (nAChR) Generated from <italic toggle="yes">Escherichia coli</italic></article-title>. <source>J. Biol.
+Chem.</source>
+<year>2016</year>, <volume>291</volume>, <fpage>18276</fpage>–<lpage>18282</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M116.729970</pub-id>.<pub-id pub-id-type="pmid">27385587</pub-id><pub-id pub-id-type="pmcid">PMC5000075</pub-id></mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="journal" id="cit40"><name name-style="western"><surname>Bondarenko</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Wells</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Singewald</surname><given-names>K. C.</given-names></name>; <name name-style="western"><surname>Saxena</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>(19)F Paramagnetic
+Relaxation-Based NMR for Quaternary Structural Restraints of Ion Channels</article-title>. <source>ACS Chem. Biol.</source>
+<year>2019</year>, <volume>14</volume>, <fpage>2160</fpage>–<lpage>2165</lpage>. <pub-id pub-id-type="doi">10.1021/acschembio.9b00692</pub-id>.<pub-id pub-id-type="pmid">31525026</pub-id><pub-id pub-id-type="pmcid">PMC7092367</pub-id></mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="journal" id="cit41"><name name-style="western"><surname>Kinde</surname><given-names>M. N.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Lawless</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Mowrey</surname><given-names>D. D.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Saxena</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Conformational Changes
+Underlying Desensitization of the Pentameric Ligand-Gated Ion Channel
+ELIC</article-title>. <source>Structure</source>
+<year>2015</year>, <volume>23</volume>, <fpage>995</fpage>–<lpage>1004</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2015.03.017</pub-id>.<pub-id pub-id-type="pmid">25960405</pub-id><pub-id pub-id-type="pmcid">PMC4456284</pub-id></mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="journal" id="cit42"><name name-style="western"><surname>Delaglio</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Grzesiek</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Vuister</surname><given-names>G. W.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Pfeifer</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Bax</surname><given-names>A.</given-names></name>
+<article-title>NMRPipe: a multidimensional spectral
+processing system based on UNIX
+pipes</article-title>. <source>J. Biomol. NMR</source>
+<year>1995</year>, <volume>6</volume>, <fpage>277</fpage>–<lpage>293</lpage>. <pub-id pub-id-type="doi">10.1007/BF00197809</pub-id>.<pub-id pub-id-type="pmid">8520220</pub-id></mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Lee</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Tonelli</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Markley</surname><given-names>J. L.</given-names></name>
+<article-title>NMRFAM-SPARKY: enhanced software
+for biomolecular NMR spectroscopy</article-title>. <source>Bioinformatics</source>
+<year>2015</year>, <volume>31</volume>, <fpage>1325</fpage>–<lpage>1327</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btu830</pub-id>.<pub-id pub-id-type="pmid">25505092</pub-id><pub-id pub-id-type="pmcid">PMC4393527</pub-id></mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="book" id="cit44"><person-group person-group-type="allauthors"><name name-style="western"><surname>Goddard</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Kneller</surname><given-names>D.</given-names></name></person-group><source>Sparky 3 NMR Software</source>; <publisher-name>University of California</publisher-name>: <publisher-loc>San Francisco</publisher-loc>, <year>2001</year>.</mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Cui</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Bondarenko</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Ma</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Canlas</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Brandon</surname><given-names>N. R.</given-names></name>; <name name-style="western"><surname>Johansson</surname><given-names>J. S.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tang</surname><given-names>P.</given-names></name>
+<article-title>Four-alpha-helix bundle
+with designed anesthetic binding pockets. Part II: halothane effects
+on structure and dynamics</article-title>. <source>Biophys. J.</source>
+<year>2008</year>, <volume>94</volume>, <fpage>4464</fpage>–<lpage>4472</lpage>. <pub-id pub-id-type="doi">10.1529/biophysj.107.117853</pub-id>.<pub-id pub-id-type="pmid">18310239</pub-id><pub-id pub-id-type="pmcid">PMC2480694</pub-id></mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Solomon</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Bloembergen</surname><given-names>N.</given-names></name>
+<article-title>Nuclear Magnetic
+Interactions in the Hf Molecule</article-title>. <source>J. Chem. Phys.</source>
+<year>1956</year>, <volume>25</volume>, <fpage>261</fpage>–<lpage>266</lpage>. <pub-id pub-id-type="doi">10.1063/1.1742867</pub-id>.</mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Battiste</surname><given-names>J. L.</given-names></name>; <name name-style="western"><surname>Wagner</surname><given-names>G.</given-names></name>
+<article-title>Utilization of site-directed spin labeling and high-resolution
+heteronuclear nuclear magnetic resonance for global fold determination
+of large proteins with limited nuclear overhauser effect data</article-title>. <source>Biochemistry</source>
+<year>2000</year>, <volume>39</volume>, <fpage>5355</fpage>–<lpage>5365</lpage>. <pub-id pub-id-type="doi">10.1021/bi000060h</pub-id>.<pub-id pub-id-type="pmid">10820006</pub-id></mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Pannier</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Veit</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Godt</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Jeschke</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Spiess</surname><given-names>H. W.</given-names></name>
+<article-title>Dead-time
+free measurement of dipole-dipole interactions between electron spins</article-title>. <source>J. Magn. Reson.</source>
+<year>2000</year>, <volume>142</volume>, <fpage>331</fpage>–<lpage>340</lpage>. <pub-id pub-id-type="doi">10.1006/jmre.1999.1944</pub-id>.<pub-id pub-id-type="pmid">10648151</pub-id></mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="journal" id="cit49"><name name-style="western"><surname>Stein</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Beth</surname><given-names>A. H.</given-names></name>; <name name-style="western"><surname>Hustedt</surname><given-names>E. J.</given-names></name>
+<article-title>A Straightforward
+Approach to the
+Analysis of Double Electron-Electron Resonance Data</article-title>. <source>Methods Enzymol.</source>
+<year>2015</year>, <volume>563</volume>, <fpage>531</fpage>–<lpage>567</lpage>. <pub-id pub-id-type="doi">10.1016/bs.mie.2015.07.031</pub-id>.<pub-id pub-id-type="pmid">26478498</pub-id><pub-id pub-id-type="pmcid">PMC5231402</pub-id></mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="journal" id="cit50"><name name-style="western"><surname>Song</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>DiMaio</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>R. Y.</given-names></name>; <name name-style="western"><surname>Kim</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Miles</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Brunette</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Thompson</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Baker</surname><given-names>D.</given-names></name>
+<article-title>High-resolution
+comparative
+modeling with RosettaCM</article-title>. <source>Structure</source>
+<year>2013</year>, <volume>21</volume>, <fpage>1735</fpage>–<lpage>1742</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2013.08.005</pub-id>.<pub-id pub-id-type="pmid">24035711</pub-id><pub-id pub-id-type="pmcid">PMC3811137</pub-id></mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="journal" id="cit51"><name name-style="western"><surname>Leaver-Fay</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Tyka</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Lewis</surname><given-names>S. M.</given-names></name>; <name name-style="western"><surname>Lange</surname><given-names>O. F.</given-names></name>; <name name-style="western"><surname>Thompson</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Jacak</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Kaufman</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Renfrew</surname><given-names>P. D.</given-names></name>; <name name-style="western"><surname>Smith</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Sheffler</surname><given-names>W.</given-names></name>; et al. <article-title>ROSETTA3:
+an object-oriented software suite
+for the simulation and design of macromolecules</article-title>. <source>Methods Enzymol.</source>
+<year>2011</year>, <volume>487</volume>, <fpage>545</fpage>–<lpage>574</lpage>. <pub-id pub-id-type="doi">10.1016/B978-0-12-381270-4.00019-6</pub-id>.<pub-id pub-id-type="pmid">21187238</pub-id><pub-id pub-id-type="pmcid">PMC4083816</pub-id></mixed-citation></ref><ref id="ref52"><mixed-citation publication-type="journal" id="cit52"><name name-style="western"><surname>Leaver-Fay</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>O’Meara</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Tyka</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Jacak</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Song</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Kellogg</surname><given-names>E. H.</given-names></name>; <name name-style="western"><surname>Thompson</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Davis</surname><given-names>I. W.</given-names></name>; <name name-style="western"><surname>Pache</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Lyskov</surname><given-names>S.</given-names></name>; et al. <article-title>Scientific benchmarks for guiding macromolecular energy
+function improvement</article-title>. <source>Methods Enzymol.</source>
+<year>2013</year>, <volume>523</volume>, <fpage>109</fpage>–<lpage>143</lpage>. <pub-id pub-id-type="doi">10.1016/B978-0-12-394292-0.00006-0</pub-id>.<pub-id pub-id-type="pmid">23422428</pub-id><pub-id pub-id-type="pmcid">PMC3724755</pub-id></mixed-citation></ref><ref id="ref53"><mixed-citation publication-type="journal" id="cit53"><name name-style="western"><surname>Pordes</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Petravick</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Kramer</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Olson</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Livny</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Roy</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Avery</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Blackburn</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Wenaus</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Würthwein</surname><given-names>F.</given-names></name>; et al. <article-title>The open science grid</article-title>. <source>J. Phys.: Conf. Ser.</source>
+<year>2007</year>, <volume>78</volume>, <elocation-id>012057</elocation-id><pub-id pub-id-type="doi">10.1088/1742-6596/78/1/012057</pub-id>.</mixed-citation></ref><ref id="ref54"><mixed-citation publication-type="journal" id="cit54"><name name-style="western"><surname>Shen</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Lange</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Delaglio</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Rossi</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Aramini</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Eletsky</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Singarapu</surname><given-names>K. K.</given-names></name>; <name name-style="western"><surname>Lemak</surname><given-names>A.</given-names></name>; et al. <article-title>Consistent blind protein
+structure generation from
+NMR chemical shift data</article-title>. <source>Proc Natl Acad Sci
+USA</source>
+<year>2008</year>, <volume>105</volume>, <fpage>4685</fpage>–<lpage>4690</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.0800256105</pub-id>.<pub-id pub-id-type="pmid">18326625</pub-id><pub-id pub-id-type="pmcid">PMC2290745</pub-id></mixed-citation></ref><ref id="ref55"><mixed-citation publication-type="journal" id="cit55"><name name-style="western"><surname>Kim</surname><given-names>D. E.</given-names></name>; <name name-style="western"><surname>Chivian</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Baker</surname><given-names>D.</given-names></name>
+<article-title>Protein structure
+prediction and
+analysis using the Robetta server</article-title>. <source>Nucleic Acids
+Res.</source>
+<year>2004</year>, <volume>32</volume>, <fpage>W526</fpage>–<lpage>531</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkh468</pub-id>.<pub-id pub-id-type="pmid">15215442</pub-id><pub-id pub-id-type="pmcid">PMC441606</pub-id></mixed-citation></ref><ref id="ref56"><mixed-citation publication-type="journal" id="cit56"><name name-style="western"><surname>Bender</surname><given-names>B. J.</given-names></name>; <name name-style="western"><surname>Cisneros</surname><given-names>A.</given-names><suffix>3rd</suffix></name>; <name name-style="western"><surname>Duran</surname><given-names>A. M.</given-names></name>; <name name-style="western"><surname>Finn</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Fu</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Lokits</surname><given-names>A. D.</given-names></name>; <name name-style="western"><surname>Mueller</surname><given-names>B. K.</given-names></name>; <name name-style="western"><surname>Sangha</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Sauer</surname><given-names>M. F.</given-names></name>; <name name-style="western"><surname>Sevy</surname><given-names>A. M.</given-names></name>; et al. <article-title>Protocols for Molecular Modeling with Rosetta3 and
+RosettaScripts</article-title>. <source>Biochemistry</source>
+<year>2016</year>, <volume>55</volume>, <fpage>4748</fpage>–<lpage>4763</lpage>. <pub-id pub-id-type="doi">10.1021/acs.biochem.6b00444</pub-id>.<pub-id pub-id-type="pmid">27490953</pub-id><pub-id pub-id-type="pmcid">PMC5007558</pub-id></mixed-citation></ref><ref id="ref57"><mixed-citation publication-type="journal" id="cit57"><name name-style="western"><surname>Tyka</surname><given-names>M. D.</given-names></name>; <name name-style="western"><surname>Keedy</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Andre</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Dimaio</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Song</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>D. C.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>J. S.</given-names></name>; <name name-style="western"><surname>Baker</surname><given-names>D.</given-names></name>
+<article-title>Alternate states of
+proteins revealed by detailed energy landscape mapping</article-title>. <source>J. Mol. Biol.</source>
+<year>2011</year>, <volume>405</volume>, <fpage>607</fpage>–<lpage>618</lpage>. <pub-id pub-id-type="doi">10.1016/j.jmb.2010.11.008</pub-id>.<pub-id pub-id-type="pmid">21073878</pub-id><pub-id pub-id-type="pmcid">PMC3046547</pub-id></mixed-citation></ref><ref id="ref58"><mixed-citation publication-type="journal" id="cit58"><name name-style="western"><surname>Ramachandran</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kota</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Ding</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Dokholyan</surname><given-names>N. V.</given-names></name>
+<article-title>Automated
+minimization of steric clashes in protein structures</article-title>. <source>Proteins</source>
+<year>2011</year>, <volume>79</volume>, <fpage>261</fpage>–<lpage>270</lpage>. <pub-id pub-id-type="doi">10.1002/prot.22879</pub-id>.<pub-id pub-id-type="pmid">21058396</pub-id><pub-id pub-id-type="pmcid">PMC3058769</pub-id></mixed-citation></ref><ref id="ref59"><mixed-citation publication-type="journal" id="cit59"><name name-style="western"><surname>Adams</surname><given-names>P. D.</given-names></name>; <name name-style="western"><surname>Afonine</surname><given-names>P. V.</given-names></name>; <name name-style="western"><surname>Bunkoczi</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>V. B.</given-names></name>; <name name-style="western"><surname>Davis</surname><given-names>I. W.</given-names></name>; <name name-style="western"><surname>Echols</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Headd</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Hung</surname><given-names>L. W.</given-names></name>; <name name-style="western"><surname>Kapral</surname><given-names>G. J.</given-names></name>; <name name-style="western"><surname>Grosse-Kunstleve</surname><given-names>R. W.</given-names></name>; et al. <article-title>PHENIX: a comprehensive Python-based system
+for macromolecular structure solution</article-title>. <source>Acta
+Crystallogr., Sect. D: Biol. Crystallogr.</source>
+<year>2010</year>, <volume>66</volume>, <fpage>213</fpage>–<lpage>221</lpage>. <pub-id pub-id-type="doi">10.1107/S0907444909052925</pub-id>.<pub-id pub-id-type="pmid">20124702</pub-id><pub-id pub-id-type="pmcid">PMC2815670</pub-id></mixed-citation></ref><ref id="ref60"><mixed-citation publication-type="journal" id="cit60"><name name-style="western"><surname>Iwahara</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Schwieters</surname><given-names>C. D.</given-names></name>; <name name-style="western"><surname>Clore</surname><given-names>G. M.</given-names></name>
+<article-title>Ensemble approach
+for NMR structure
+refinement against (1)H paramagnetic relaxation enhancement data arising
+from a flexible paramagnetic group attached to a macromolecule</article-title>. <source>J. Am. Chem. Soc.</source>
+<year>2004</year>, <volume>126</volume>, <fpage>5879</fpage>–<lpage>5896</lpage>. <pub-id pub-id-type="doi">10.1021/ja031580d</pub-id>.<pub-id pub-id-type="pmid">15125681</pub-id></mixed-citation></ref><ref id="ref61"><mixed-citation publication-type="journal" id="cit61"><name name-style="western"><surname>Chen</surname><given-names>V. B.</given-names></name>; <name name-style="western"><surname>Arendall</surname><given-names>W. B.</given-names><suffix>3rd</suffix></name>; <name name-style="western"><surname>Headd</surname><given-names>J. J.</given-names></name>; <name name-style="western"><surname>Keedy</surname><given-names>D. A.</given-names></name>; <name name-style="western"><surname>Immormino</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Kapral</surname><given-names>G. J.</given-names></name>; <name name-style="western"><surname>Murray</surname><given-names>L. W.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>J. S.</given-names></name>; <name name-style="western"><surname>Richardson</surname><given-names>D. C.</given-names></name>
+<article-title>MolProbity: all-atom structure validation for macromolecular
+crystallography</article-title>. <source>Acta Crystallogr., Sect. D:
+Biol. Crystallogr.</source>
+<year>2010</year>, <volume>66</volume>, <fpage>12</fpage>–<lpage>21</lpage>. <pub-id pub-id-type="doi">10.1107/S0907444909042073</pub-id>.<pub-id pub-id-type="pmid">20057044</pub-id><pub-id pub-id-type="pmcid">PMC2803126</pub-id></mixed-citation></ref><ref id="ref62"><mixed-citation publication-type="journal" id="cit62"><name name-style="western"><surname>Humphrey</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Dalke</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Schulten</surname><given-names>K.</given-names></name>
+<article-title>VMD: visual
+molecular dynamics</article-title>. <source>J. Mol. Graph.</source>
+<year>1996</year>, <volume>14</volume>, <fpage>33</fpage>–<lpage>38</lpage>. <pub-id pub-id-type="doi">10.1016/0263-7855(96)00018-5</pub-id>.<pub-id pub-id-type="pmid">8744570</pub-id></mixed-citation></ref><ref id="ref63"><mixed-citation publication-type="journal" id="cit63"><name name-style="western"><surname>Smart</surname><given-names>O. S.</given-names></name>; <name name-style="western"><surname>Neduvelil</surname><given-names>J. G.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Wallace</surname><given-names>B. A.</given-names></name>; <name name-style="western"><surname>Sansom</surname><given-names>M. S.</given-names></name>
+<article-title>HOLE: a
+program for the analysis of the pore dimensions of ion channel structural
+models</article-title>. <source>J. Mol. Graph.</source>
+<year>1996</year>, <volume>14</volume>, <fpage>354</fpage>–<lpage>360</lpage>. <pub-id pub-id-type="doi">10.1016/s0263-7855(97)00009-x</pub-id>.<pub-id pub-id-type="pmid">9195488</pub-id></mixed-citation></ref><ref id="ref64"><mixed-citation publication-type="journal" id="cit64"><name name-style="western"><surname>Jo</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kim</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Iyer</surname><given-names>V. G.</given-names></name>; <name name-style="western"><surname>Im</surname><given-names>W.</given-names></name>
+<article-title>CHARMM-GUI: a web-based
+graphical
+user interface for CHARMM</article-title>. <source>J. Comput. Chem.</source>
+<year>2008</year>, <volume>29</volume>, <fpage>1859</fpage>–<lpage>1865</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.20945</pub-id>.<pub-id pub-id-type="pmid">18351591</pub-id></mixed-citation></ref><ref id="ref65"><mixed-citation publication-type="journal" id="cit65"><name name-style="western"><surname>Jorgensen</surname><given-names>W. L.</given-names></name>; <name name-style="western"><surname>Chandrasekhar</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Madura</surname><given-names>J. D.</given-names></name>; <name name-style="western"><surname>Impey</surname><given-names>R. W.</given-names></name>; <name name-style="western"><surname>Klein</surname><given-names>M. L.</given-names></name>
+<article-title>Comparison
+of Simple Potential Functions for Simulating Liquid Water</article-title>. <source>J. Chem. Phys.</source>
+<year>1983</year>, <volume>79</volume>, <fpage>926</fpage>–<lpage>935</lpage>. <pub-id pub-id-type="doi">10.1063/1.445869</pub-id>.</mixed-citation></ref><ref id="ref166"><mixed-citation publication-type="journal" id="cit166"><name name-style="western"><surname>Licari</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Dehghani-Ghahnaviyeh</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Tajkhorshid</surname><given-names>E.</given-names></name>
+<article-title>Membrane Mixer:
+A Toolkit for Efficient Shuffling of Lipids in Heterogeneous Biological
+Membranes</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2022</year>, <volume>62</volume>, <fpage>986</fpage>–<lpage>996</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jcim.1c01388</pub-id>.<pub-id pub-id-type="pmid">35104125</pub-id><pub-id pub-id-type="pmcid">PMC8892574</pub-id></mixed-citation></ref><ref id="ref66"><mixed-citation publication-type="journal" id="cit66"><name name-style="western"><surname>Páll</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Zhmurov</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Bauer</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Abraham</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Lundborg</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Gray</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Hess</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Lindahl</surname><given-names>E.</given-names></name>
+<article-title>Heterogeneous parallelization
+and acceleration of molecular dynamics simulations in GROMACS</article-title>. <source>J. Chem. Phys.</source>
+<year>2020</year>, <volume>153</volume>, <elocation-id>134110</elocation-id><pub-id pub-id-type="doi">10.1063/5.0018516</pub-id>.<pub-id pub-id-type="pmid">33032406</pub-id></mixed-citation></ref><ref id="ref67"><mixed-citation publication-type="journal" id="cit67"><name name-style="western"><surname>Huang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Rauscher</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Nawrocki</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Ran</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Feig</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>de Groot</surname><given-names>B. L.</given-names></name>; <name name-style="western"><surname>Grubmuller</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>MacKerell</surname><given-names>A. D.</given-names><suffix>Jr.</suffix></name>
+<article-title>CHARMM36m: an improved force field
+for folded and intrinsically
+disordered proteins</article-title>. <source>Nat. Methods</source>
+<year>2017</year>, <volume>14</volume>, <fpage>71</fpage>–<lpage>73</lpage>. <pub-id pub-id-type="doi">10.1038/nmeth.4067</pub-id>.<pub-id pub-id-type="pmid">27819658</pub-id><pub-id pub-id-type="pmcid">PMC5199616</pub-id></mixed-citation></ref><ref id="ref68"><mixed-citation publication-type="journal" id="cit68"><name name-style="western"><surname>Vanommeslaeghe</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Raman</surname><given-names>E. P.</given-names></name>; <name name-style="western"><surname>MacKerell</surname><given-names>A. D.</given-names><suffix>Jr.</suffix></name>
+<article-title>Automation of
+the CHARMM General Force Field (CGenFF) II: assignment of bonded parameters
+and partial atomic charges</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2012</year>, <volume>52</volume>, <fpage>3155</fpage>–<lpage>3168</lpage>. <pub-id pub-id-type="doi">10.1021/ci3003649</pub-id>.<pub-id pub-id-type="pmid">23145473</pub-id><pub-id pub-id-type="pmcid">PMC3528813</pub-id></mixed-citation></ref><ref id="ref69"><mixed-citation publication-type="journal" id="cit69"><name name-style="western"><surname>Vanommeslaeghe</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>MacKerell</surname><given-names>A. D.</given-names><suffix>Jr.</suffix></name>
+<article-title>Automation of the CHARMM General
+Force Field (CGenFF) I: bond perception and atom typing</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2012</year>, <volume>52</volume>, <fpage>3144</fpage>–<lpage>3154</lpage>. <pub-id pub-id-type="doi">10.1021/ci300363c</pub-id>.<pub-id pub-id-type="pmid">23146088</pub-id><pub-id pub-id-type="pmcid">PMC3528824</pub-id></mixed-citation></ref><ref id="ref70"><mixed-citation publication-type="journal" id="cit70"><name name-style="western"><surname>Vanommeslaeghe</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Hatcher</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Acharya</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Kundu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Zhong</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Shim</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Darian</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Guvench</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Lopes</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Vorobyov</surname><given-names>I.</given-names></name>; et al. <article-title>CHARMM general force field: A force field for
+drug-like molecules compatible with the CHARMM all-atom additive biological
+force fields</article-title>. <source>J. Comput. Chem.</source>
+<year>2010</year>, <volume>31</volume>, <fpage>671</fpage>–<lpage>690</lpage>. <pub-id pub-id-type="doi">10.1002/jcc.21367</pub-id>.<pub-id pub-id-type="pmid">19575467</pub-id><pub-id pub-id-type="pmcid">PMC2888302</pub-id></mixed-citation></ref><ref id="ref71"><mixed-citation publication-type="journal" id="cit71"><name name-style="western"><surname>Darden</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>York</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Pedersen</surname><given-names>L.</given-names></name>
+<article-title>Particle Mesh Ewald - an N.Log(N)
+Method for Ewald Sums in Large Systems</article-title>. <source>J. Chem.
+Phys.</source>
+<year>1993</year>, <volume>98</volume>, <fpage>10089</fpage>–<lpage>10092</lpage>. <pub-id pub-id-type="doi">10.1063/1.464397</pub-id>.</mixed-citation></ref><ref id="ref72"><mixed-citation publication-type="journal" id="cit72"><name name-style="western"><surname>Parrinello</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Rahman</surname><given-names>A.</given-names></name>
+<article-title>Crystal-Structure and
+Pair Potentials - a Molecular-Dynamics
+Study</article-title>. <source>Phys. Rev. Lett.</source>
+<year>1980</year>, <volume>45</volume>, <fpage>1196</fpage>–<lpage>1199</lpage>. <pub-id pub-id-type="doi">10.1103/PhysRevLett.45.1196</pub-id>.</mixed-citation></ref><ref id="ref73"><mixed-citation publication-type="journal" id="cit73"><name name-style="western"><surname>Bussi</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Donadio</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Parrinello</surname><given-names>M.</given-names></name>
+<article-title>Canonical
+sampling through velocity
+rescaling</article-title>. <source>J. Chem. Phys.</source>
+<year>2007</year>, <volume>126</volume>, <elocation-id>014101</elocation-id><pub-id pub-id-type="doi">10.1063/1.2408420</pub-id>.<pub-id pub-id-type="pmid">17212484</pub-id></mixed-citation></ref></ref-list></back></article>

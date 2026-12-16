@@ -1,0 +1,11 @@
+homolog,uniprot,numbering,wt,pos,mt,effect,pmid,doi,assay,evidence,status
+GLRA1,P23415,mature,Q,177,K,LOF,28724750,10.1523/JNEUROSCI.0009-17.2017,patch clamp HEK293 + mouse shaky,"alpha1(Q177K)beta: surface expression 33% of WT, reduced agonist-induced current amplitudes and potency, faster decay; recessive lethal startle phenotype",included
+GLRB,P48167,mature,M,177,R,LOF,23238346,10.1016/j.nbd.2012.12.001,patch clamp HEK293,"EC50 39+/-4 uM (WT alpha1beta) -> 162+/-3 uM; decreased maximal responses",included
+GLRB,P48167,mature,W,310,C,LOF,23238346,10.1016/j.nbd.2012.12.001,YFP quench + patch clamp,"no change in glycine EC50 but significantly reduced maximal currents and surface expression (homo- and heterozygous stoichiometry)",included
+GLRA2,P23416,mature,N,38,K,LOF,35571374,10.3389/fnmol.2022.886729,HEK293 + artificial synapse electrophysiology,"reduced cell-surface expression, reduced glycine affinity, reduced IPSC magnitude; authors: consistent with a loss of function",included
+GLRA2,P23416,mature,K,213,E,GOF,35571374,10.3389/fnmol.2022.886729,HEK293 + artificial synapse electrophysiology,"slightly reduced surface expression but larger IPSCs with faster rise/decay; authors classify as pathogenic gain-of-function",included
+GLRA2,P23416,mature,T,269,M,GOF,35571374,10.3389/fnmol.2022.886729,HEK293 + artificial synapse electrophysiology,"high glycine sensitivity plus large leak current; authors: gain-of-function predicted to increase glycinergic signalling",included
+GLRB,P48167,mature,L,285,R,"LOF/GOF",23238346,10.1016/j.nbd.2012.12.001,patch clamp HEK293,"9' position: spontaneous leak activity (GOF-like) but reduced peak currents and surface expression (LOF-like)",excluded_mixed
+GLRA2,P23416,mature,V,-22,L,"partial LOF",35571374,10.3389/fnmol.2022.886729,HEK293,"signal-peptide variant (negative numbering); not in the mature protein",excluded_signal_peptide
+GABRA1,P14867,precursor,A,332,V,"change of function",32047208,10.1038/s41598-020-59323-6,TEVC oocytes,"GABA EC50 left-shifted (6.8 -> 0.5 uM) but faster desensitization and lower absolute currents in alpha1beta3gamma2; authors: molecular change of function",excluded_mixed
+GABRG2,P18507,precursor,M,199,V,unknown,27066572,10.1212/NXG.0000000000000035,none,"missense found in a febrile-seizure family; no functional assay in the paper",excluded_no_function

@@ -1,0 +1,1126 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Chem Neurosci</journal-id><journal-id journal-id-type="iso-abbrev">ACS Chem Neurosci</journal-id><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-id journal-id-type="nlm-id">101525337</journal-id><journal-id journal-id-type="publisher-id">cn</journal-id><journal-title-group><journal-title>ACS Chemical Neuroscience</journal-title></journal-title-group><issn pub-type="epub">1948-7193</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>ACS AuthorChoice</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC9585581</article-id><article-id pub-id-type="pmcid-ver">PMC9585581.1</article-id><article-id pub-id-type="pmcaid">9585581</article-id><article-id pub-id-type="pmcaiid">9585581</article-id><article-id pub-id-type="pmid">36183275</article-id><article-id pub-id-type="doi">10.1021/acschemneuro.2c00544</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Research Article</subject></subj-group></article-categories><title-group><article-title>Developing
+Photoaffinity Probes for Dopamine Receptor
+D<sub>2</sub> to Determine Targets of Parkinson’s Disease Drugs</article-title></title-group><contrib-group><contrib contrib-type="author" id="ath1"><name name-style="western"><surname>Kim</surname><given-names initials="ST">Spencer
+T.</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Doukmak</surname><given-names initials="EJ">Emma J.</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath3"><name name-style="western"><surname>Flax</surname><given-names initials="RG">Raymond G.</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath4"><name name-style="western"><surname>Gray</surname><given-names initials="DJ">Dylan J.</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath5"><name name-style="western"><surname>Zirimu</surname><given-names initials="VN">Victoria N.</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath6"><name name-style="western"><surname>de Jong</surname><given-names initials="E">Ebbing</given-names></name><xref rid="aff3" ref-type="aff">§</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath7"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-3371-8468</contrib-id><name name-style="western"><surname>Steinhardt</surname><given-names initials="RC">Rachel C.</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref><xref rid="aff4" ref-type="aff">∥</xref></contrib><aff id="aff1"><label>†</label>Department
+of Chemistry, <institution>Syracuse University</institution>, Syracuse, New York 13244, <country>United States</country></aff><aff id="aff2"><label>‡</label>BioInspired
+Institute, <institution>Syracuse University</institution>, Syracuse, New York 13244, <country>United States</country></aff><aff id="aff3"><label>§</label><institution>SUNY
+Upstate Medical University</institution>, Syracuse, New York 13244, <country>United States</country></aff><aff id="aff4"><label>∥</label>Department
+of Biomedical and Chemical Engineering, <institution>Syracuse University</institution>, Syracuse, New York 13244, <country>United States</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>rcsteinh@syr.edu</email>.</corresp></author-notes><pub-date pub-type="epub"><day>02</day><month>10</month><year>2022</year></pub-date><pub-date pub-type="collection"><day>19</day><month>10</month><year>2022</year></pub-date><volume>13</volume><issue>20</issue><issue-id pub-id-type="pmc-issue-id">419615</issue-id><fpage>3008</fpage><lpage>3022</lpage><history><date date-type="received"><day>09</day><month>09</month><year>2022</year></date><date date-type="accepted"><day>14</day><month>09</month><year>2022</year></date></history><pub-history><event event-type="pmc-release"><date><day>21</day><month>10</month><year>2022</year></date></event><event event-type="pmc-live"><date><day>22</day><month>10</month><year>2022</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-08-31 14:25:17.650"><day>31</day><month>08</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2022 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2022</copyright-year><copyright-holder>The Authors</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="cn2c00544.pdf"/><abstract><p content-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ab-tgr1" position="float" orientation="portrait" xlink:href="cn2c00544_0012.jpg"/></p><p>Dopaminergic pathways control highly consequential aspects
+of physiology
+and behavior. One of the most therapeutically important and best-studied
+receptors in these pathways is dopamine receptor D<sub>2</sub> (DRD2).
+Unfortunately, DRD2 is challenging to study with traditional molecular
+biological techniques, and most drugs designed to target DRD2 are
+ligands for many other receptors. Here, we developed probes able to
+both covalently bind to DRD2 using photoaffinity labeling and provide
+a chemical handle for detection or affinity purification. These probes
+behaved like good DRD2 agonists in traditional biochemical assays
+and were able to perform in chemical–biological assays of cell
+and receptor labeling. Rat whole brain labeling and affinity enrichment
+using the probes permitted proteomic analysis of the probes’
+interacting proteins. Bioinformatic study of the hits revealed that
+the probes bound noncanonically targeted proteins in Parkinson’s
+disease network as well as the retrograde endocannabinoid signaling,
+neuronal nitric oxide synthase, muscarinic acetylcholine receptor
+M1, GABA receptor, and dopamine receptor D<sub>1</sub> (DRD1) signaling
+networks. Follow-up analysis may yield insights into how this pathway
+relates specifically to Parkinson’s disease symptoms or provide
+new targets for treatments. This work reinforces the notion that the
+combination of chemical biology and omics-based approaches provides
+a broad picture of a molecule’s “interactome”
+and may also give insight into the pleiotropy of effects observed
+for a drug or perhaps indicate new applications.</p></abstract><kwd-group><kwd>dopamine receptors</kwd><kwd>photo-cross-linking</kwd><kwd>photoaffinity
+labeling (PAL)</kwd><kwd>proteomics</kwd><kwd>bioinformatics</kwd><kwd>endocannabinoid pathway</kwd><kwd>GABA receptor</kwd><kwd>muscarinic
+receptor M1</kwd><kwd>pramipexole</kwd><kwd>ropinirole</kwd><kwd>DRD2</kwd></kwd-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>cn2c00544</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>cn2c00544</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value/></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><label>1</label><title>Introduction</title><p>Physiological states ranging
+from euphoria to psychosis are governed
+by the neuroanatomical pathways of the dopaminergic nervous system.<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> The dopaminergic neurons comprising this system
+function via binding of the neurotransmitter dopamine to its receptors.
+There are a handful of subtypes of dopamine receptors expressed by
+these neurons that control diverse aspects of behavior, and it is
+hypothesized that individual subtypes combine and contribute to different
+biochemical pathways.<sup><xref ref-type="bibr" rid="ref2">2</xref>,<xref ref-type="bibr" rid="ref3">3</xref></sup> Unfortunately, though, it is extremely
+difficult to selectively target individual dopamine receptor subtypes,
+let alone pathways, with drugs or other nonendogenous stimuli.<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> From the standpoint of directing neurochemistry
+via small molecules, the wide variety of physiological responses controlled
+by the dopaminergic system—coupled with the lack of selective
+drugs—makes drug/probe development highly challenging.</p><p>There are canonically five subtypes of dopamine receptors, D<sub>1–5</sub>, which are separated into two families: D<sub>1</sub>-like (D<sub>1</sub> and D<sub>5</sub>) and D<sub>2</sub>-like (D<sub>2–4</sub>), with receptors D<sub>1</sub> and D<sub>2</sub> exhibiting the highest expression density of all dopamine receptors
+in the human central nervous system.<sup><xref ref-type="bibr" rid="ref4">4</xref></sup> Further,
+there are several isoforms of the individual receptor subtypes.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> Perhaps, the best-studied and most medically
+important dopamine receptor is D<sub>2</sub> (DRD2), which is the
+focus of therapeutic intervention for diseases such as psychosis and
+Parkinson’s.<sup><xref ref-type="bibr" rid="ref6">6</xref></sup> In fact, dopamine
+receptors 1, 3, and 4 are also bound/blocked to some degree by drugs
+targeting DRD2, but it is unclear how much the pharmacodynamics of
+these subtypes contribute to the drug’s clinical effectiveness.<sup><xref ref-type="bibr" rid="ref1">1</xref></sup></p><p>This poor selectivity of available drugs
+is likely due in large
+part to the lack of structural data regarding DRD2, coupled with the
+high structural homology between receptor subtypes.<sup><xref ref-type="bibr" rid="ref7">7</xref>−<xref ref-type="bibr" rid="ref9">9</xref></sup> Only a handful
+of structures exist, and those that do rely on extensive mutation
+to enable easier isolation and temperature stability—even to
+the point of altering the receptor’s ligand binding.<sup><xref ref-type="bibr" rid="ref10">10</xref>,<xref ref-type="bibr" rid="ref11">11</xref></sup> It is hypothesized that DRD2 does not have a “rigid”
+orthosteric site, further complicating analysis.<sup><xref ref-type="bibr" rid="ref11">11</xref></sup></p><p>Combined photoaffinity labeling and proteomic analysis
+are powerful
+tools for showing the breadth of proteins bound by a drug, as well
+as the specific peptide sequence in the vicinity of the drug binding
+site.<sup><xref ref-type="bibr" rid="ref12">12</xref></sup> These works are enabled by the
+strategies used in activity-based protein profiling (ABPP), photoaffinity
+labeling, and advances in mass spectrometry.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> This strategy has recently been used to great effect to study the
+activity profiles of NSAIDs, cannabinoid drugs, and methamphetamine,
+for example.<sup><xref ref-type="bibr" rid="ref14">14</xref>−<xref ref-type="bibr" rid="ref16">16</xref></sup> Detailed receptor binding site studies have been
+enabled by photo-cross-linking the CNS drugs granisetron, propofol,
+glutamate receptor modulators, and others.<sup><xref ref-type="bibr" rid="ref17">17</xref>−<xref ref-type="bibr" rid="ref19">19</xref></sup> DRD2 itself
+has a long history of use with photoaffinity technology to aid the
+biochemical characterization of this hard-to-handle membrane-bound
+protein.<sup><xref ref-type="bibr" rid="ref20">20</xref>,<xref ref-type="bibr" rid="ref21">21</xref></sup></p><p>Here, we have adapted these technologies
+to show both broad target
+engagement of probes based on DRD2-binding pharmacophores and the
+specific peptides in the local environment of the probe when bound
+to the DRD2 receptor. Together, these data may show potential targets
+of drugs based on similar scaffolds, as well as provide more insight
+into the functional structure of DRD2.</p></sec><sec id="sec2"><label>2</label><title>Results and Discussion</title><sec id="sec2.1"><label>2.1</label><title>Design of Probes</title><p>The framework for
+our probe design was to employ a DRD2-binding pharmacophore attached
+to a photoreactive group and an alkyne for CuAAC chemistry. To fabricate
+novel ligands for DRD2, we required a pharmacophore to retain high
+affinity while tolerating the addition of (1) a photoaffinity group
+for covalent attachment to the receptor and (2) an alkyne as a handle
+for attachment of a fluorophore. For the photoaffinity moiety, two
+of the most common photo-cross-linking groups are benzophenones and
+diazirines, which upon irradiation with UV light generate ketyl radicals
+and carbenes, respectively.<sup><xref ref-type="bibr" rid="ref22">22</xref></sup> There are
+benefits and drawbacks to both groups; for example, benzophenone generates
+a longer-lived reactive intermediate and is relatively easy to synthesize
+but is hampered by its large size. In contrast, the carbene is highly
+reactive and shorter-lived—which can be advantageous—but
+is relatively harder to synthesize in high yield and may degrade quickly.
+Additionally, off-target/nonspecific binding proteomic profiles vary
+for probes incorporating the two different cross-linkers.<sup><xref ref-type="bibr" rid="ref23">23</xref>−<xref ref-type="bibr" rid="ref25">25</xref></sup> We thus chose to assay the performance of both groups as cross-linking
+moieties in our probes and synthesized a panel of derivatives to assay,
+which focused on replacing the N-alkyl groups of ropinirole with photo-cross-linking
+groups. This allowed us to leave the ropinirole pharmacophore mostly
+intact while adding new functionality for photo-cross-linking and
+CuAAC chemistry.</p><p>We chose to build our probes based on the core
+structures of two highly prescribed DRD2 agonists: ropinirole and
+pramipexole (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>b, <bold>1</bold> and <bold>2</bold>) (in 2018, they were ranked
+as the 147th and 187th most-prescribed drugs in the United States,
+although ropinirole’s manufacture has since been discontinued).<sup><xref ref-type="bibr" rid="ref26">26</xref>,<xref ref-type="bibr" rid="ref27">27</xref></sup> The drugs treat the symptoms of Parkinson’s disease and other
+neurological maladies. However, both come with many serious adverse
+drug reactions, such as confusion, hallucinations, psychosis, excessive
+somnolence—which may persist even after discontinuing use—and
+tardive dyskinesia.<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref28">28</xref></sup> Troublingly, as much as 74% of
+patients experience such adverse drug reactions in the case of pramipexole.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> The high demand for such treatments and the
+high adverse reaction rate to currently available drugs highlight
+the need for (1) a better understanding of how DRD2 ligands bind the
+receptor; (2) elucidation of the biophysics of how small molecules
+can direct DRD2 to various signaling pathways; and (3) the other off-target
+proteins such drugs engage. These three factors are critical for both
+effective DRD2 drugs and preventing off-target effects.</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>(a) Photoaffinity
+labeling for the simultaneous determination of
+protein targets and sites of probe labeling. Probes bear two handles:
+one for visualization and one for enrichment. This allows monitoring
+of probe–target interactions by imaging as well as enrichment
+for proteomics. (b) Ropinirole, pramipexole, and clickable, photo-cross-linkable
+target probes based on their pharmacophores.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr3" position="float" orientation="portrait" xlink:href="cn2c00544_0002.jpg"/></fig><p>From a chemical perspective, these scaffolds represent
+two very
+distinct structures. Ropinirole is a substituted oxindole, while pramipexole
+is a cyclohexyl-thiazoline with a chiral center. The two molecules
+have different three-dimensional structures and surface areas, and
+H-bond donating and accepting potential. Their most critical similarity
+is that they are both substituted with an alkylamine. Through structure–activity
+studies and comparison with the native ligand, dopamine, it can be
+surmised that this basic nitrogen is critical to receptor binding.<sup><xref ref-type="bibr" rid="ref30">30</xref>−<xref ref-type="bibr" rid="ref36">36</xref></sup> Conversely, the analysis of DRD2 ligands—as well as work
+on structurally related receptors—indicated that this basic
+nitrogen was a likely region to permit more steric bulk to be attached
+to a pharmacophore.<sup><xref ref-type="bibr" rid="ref33">33</xref>,<xref ref-type="bibr" rid="ref37">37</xref>,<xref ref-type="bibr" rid="ref38">38</xref></sup></p></sec><sec id="sec2.2"><label>2.2</label><title>Synthesis of Probes</title><p>The synthesis
+of ropinirole derivatives started with the commercially available
+4-substituted hydroxyindole <bold>9</bold> (<xref rid="sch1" ref-type="scheme">Scheme <xref rid="sch1" ref-type="scheme">1</xref></xref>a). With the goal of substituting the alcohol
+for an amino group as in published ropinirole syntheses, we began
+by mesylating the alcohol to provide <bold>10</bold>. This is because,
+in our hands, tosylation of <bold>9</bold> gave a mixture of products,
+which were challenging to separate via chromatography, whereas mesylate <bold>10</bold> synthesis proceeded cleanly. The yield suffers some from
+the likely competing elimination reaction; this may be due to the
+easier formation of an antiperiplanar conformation for a more facile
+E2 elimination reaction versus syn elimination.<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> The mesyl was displaced with sodium azide to provide <bold>11</bold>, which was then reduced to amine <bold>12</bold> using
+polymer-bound triphenylphosphine. To alkylate or acylate amines <bold>12</bold> and <bold>13</bold> (<xref rid="sch1" ref-type="scheme">Scheme <xref rid="sch1" ref-type="scheme">1</xref></xref>b), we synthesized known linkers <bold>14</bold> and <bold>15</bold>.</p><fig id="sch1" position="float" orientation="portrait"><label>Scheme 1</label><caption><title>Synthesis of Ropinirole-Based Targets with Multifunctional
+Cross-Linkers
+(a) (i) MsCl, TEA, CH<sub>2</sub>Cl<sub>2</sub>, 74%; (ii) NaN<sub>3</sub>, H<sub>2</sub>O, 72%; (iii) polymer-bound PPh<sub>3</sub>, 22%; (iv) <italic toggle="yes">N</italic>-propylamine, reflux 29%. (b) (i) CsCO<sub>3</sub>, KI, <bold>14</bold>, 33% for <bold>5</bold>, 10% for <bold>3</bold>; (ii) EDC-HCl, HATU, DIPEA, <bold>15</bold>, 27% for <bold>6</bold>; 32% for <bold>4</bold></title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr1" position="float" orientation="portrait" xlink:href="cn2c00544_0010.jpg"/></fig><p>For pramipexole, derivatives were synthesized
+by alkylation or
+acylation of commercially available aminothiazole <bold>2</bold> to
+furnish a set of pramipexole derivatives (<xref rid="sch2" ref-type="scheme">Scheme <xref rid="sch2" ref-type="scheme">2</xref></xref>). With the probes in hand, we then turned
+our attention to biochemical analysis.</p><fig id="sch2" position="float" orientation="portrait"><label>Scheme 2</label><caption><title>Synthesis of Pramipexole-Based
+Targets with Multifunctional Cross-Linkers.
+(i) CsCO<sub>3</sub>, KI, <bold>14</bold>, 79%; (ii) EDC-HCl, HATU,
+DIPEA, <bold>15</bold>, 45%</title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr2" position="float" orientation="portrait" xlink:href="cn2c00544_0011.jpg"/></fig></sec><sec id="sec2.3"><label>2.3</label><title>Pharmacological Analysis of Probes</title><p>DRD2 is able to transduce extracellular ligand binding into intracellular
+signals via a variety of effector molecules, notably the G<sub>i</sub> protein and β-arrestin.<sup><xref ref-type="bibr" rid="ref40">40</xref>,<xref ref-type="bibr" rid="ref41">41</xref></sup> We reasoned that if
+our probes could recapitulate the biological activity of the core
+pharmacophore, it was likely that they were binding the receptor in
+a similar fashion to the original receptor. We thus focused on these
+two pharmacologically important signal transduction pathways, G<sub>i</sub> protein and β-arrestin, to determine how well our derivatized
+pramipexole and ropinirole recreated the activity of the original
+drug.</p></sec><sec id="sec2.4"><label>2.4</label><title>Intracellular Ca<sup>2+</sup> Mobilization
+Assay</title><p>Intracellular calcium measurement was used to determine
+G-protein-mediated signaling by DRD2. Because DRD2 is linked to the
+G-protein subtype G<sub>i</sub>, agonist binding inhibits adenyl cyclase
+activity.<sup><xref ref-type="bibr" rid="ref42">42</xref></sup> To mitigate this effect, we
+created an HEK293T cell line stably expressing human DRD2, long form,
+and a chimeric G-protein, G<sub>qi</sub>, which alters the DRD2 receptor’s
+G-protein coupling so that signaling can occur through G<sub>q</sub>, resulting in an intracellular calcium flux.<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> The assay is performed by first loading the cell line with
+a calcium-sensing dye. Binding of the ligand to the receptor results
+in an influx of calcium to the cytoplasm, which can be characterized
+in real time by monitoring the increase in dye fluorescence with confocal
+microscopy.</p><p>Our calcium flux bioactivity data, shown in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>, suggest regions
+on the pramipexole and ropinirole pharmacophores that are highly tolerant
+toward extensive elaboration into a multifunctional probe, as well
+as those necessary for receptor binding. We found that ropinirole
+derivative <bold>5</bold> and pramipexole derivative <bold>7</bold> are active with low micromolar potency. Both probes have extensive
+bulk and molecular weight added to the basic nitrogen. The key requirement
+appears to be the retention of basicity of the nitrogen within the
+context of the pharmacophore, as evidenced by the greatly diminished
+activity of probes <bold>4</bold> and <bold>8</bold>. These probes
+contain chemically similar substitutions, except for the employment
+of an amide bond to derivatize the key nitrogen. The activity constants
+are tabulated in <xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>.</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Intracellular calcium flux assay. HEK293T cell line stably expressing
+constructs for human DRD2 and a chimeric G-protein is loaded with
+calcium-sensing dye, Fura-4. After dosing the probe, confocal microscopy
+is used to determine the calcium flux in the cell by change in dye
+fluorescence. EC<sub>50</sub> curves determined with GraphPad software
+using a Hill slope of 1.0.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr4" position="float" orientation="portrait" xlink:href="cn2c00544_0003.jpg"/></fig><table-wrap id="tbl1" position="float" orientation="portrait"><label>Table 1</label><caption><title>Constants from Ca Assay<xref rid="t1fn1" ref-type="table-fn">a</xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">compound</th><th style="border:none;" align="center" colspan="1" rowspan="1">EC<sub>50</sub></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">R</italic><sup>2</sup></th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.67 μM</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.95</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">7</td><td style="border:none;" align="left" colspan="1" rowspan="1">2.19 μM</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.95</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ropinirole</td><td style="border:none;" align="left" colspan="1" rowspan="1">124 nm</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.95</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">pramipexole</td><td style="border:none;" align="left" colspan="1" rowspan="1">3.72 nm</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.96</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p><italic toggle="yes">R</italic><sup>2</sup> value
+is calculated using nonlinear regression.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec2.5"><label>2.5</label><title>PRESTO-TANGO Assay</title><p>To characterize
+the response of the β-arrestin effector pathway to our ligands,
+we used the Parallel-Receptor-ome Expression and Screening via Transcriptional
+Output TANGO (PRESTO-TANGO) assay developed in the Roth lab.<sup><xref ref-type="bibr" rid="ref44">44</xref>,<xref ref-type="bibr" rid="ref45">45</xref></sup> This assay uses luciferase activity to monitor β-arrestin
+recruitment by DRD2 (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>a).</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>β-Arrestin recruitment analysis. (a) PRESTO-TANGO assay schematic:
+a ligand binds a chimeric DRD2 receptor, which then recruits β-arrestin
+fused with a TEV protease. The protease cuts a site between the receptor
+and a fused transcription factor, which then transits to the nuclease
+to initiate transcription of a luciferase gene. The luciferase activity
+is subsequently quantified. (b) Agonism of β-arrestin recruitment
+is quantified in EC<sub>50</sub> curves via the detection of luciferase
+activity, using a Hill slope of 1.0.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr5" position="float" orientation="portrait" xlink:href="cn2c00544_0004.jpg"/></fig><p>The β-arrestin recruitment data (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>b) indicate that
+probes <bold>5</bold> and <bold>7</bold> are again the most active
+derivatives, like what was found
+with the calcium assay. However, in contrast to the calcium assay,
+both pramipexole and ropinirole demonstrate low nanomolar activity,
+and probes <bold>5</bold> and <bold>7</bold> exhibit low micromolar
+activity, a difference of approximately ∼1000× for both
+probes vs their parent compounds. This is different than the calcium
+assay, where ropinirole and <bold>5</bold> instead showed only an
+approximate 10× difference. This may indicate that the substitutions
+on <bold>5</bold> are more disruptive of receptor binding interactions
+involving G-protein signaling vs β-arrestin. The activity constants
+are tabulated in <xref rid="tbl2" ref-type="other">Table <xref rid="tbl2" ref-type="other">2</xref></xref>.</p><table-wrap id="tbl2" position="float" orientation="portrait"><label>Table 2</label><caption><title>Constants from PRESTO-TANGO Assay<xref rid="t2fn1" ref-type="table-fn">a</xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">compound</th><th style="border:none;" align="center" colspan="1" rowspan="1">EC<sub>50</sub></th><th style="border:none;" align="center" char="." colspan="1" rowspan="1"><italic toggle="yes">R</italic><sup>2</sup></th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">5</td><td style="border:none;" align="left" colspan="1" rowspan="1">1.32 μM</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.96</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">7</td><td style="border:none;" align="left" colspan="1" rowspan="1">990 nm</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.97</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ropinirole</td><td style="border:none;" align="left" colspan="1" rowspan="1">6.14 nm</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.99</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">pramipexole</td><td style="border:none;" align="left" colspan="1" rowspan="1">2.09 nm</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">0.94</td></tr></tbody></table><table-wrap-foot><fn id="t2fn1"><label>a</label><p><italic toggle="yes">R</italic><sup>2</sup> value
+is calculated using nonlinear regression.</p></fn></table-wrap-foot></table-wrap></sec><sec id="sec2.6"><label>2.6</label><title>Colocalization Analysis via Confocal Microscopy
+of Cells</title><p>After the biochemical characterization of the dynamic
+interaction between the probe and target, we set out to characterize
+the static interaction: colocalization of probe and receptor in cells,
+with an emphasis on both on- and off-target labeling. Specifically,
+due to the known propensity for photo-cross-linking groups to nonspecifically
+label, we wanted a holistic view of how the probes interacted with
+whole cells. Thus, we treated our DRD2-expressing cell line with a
+5 μM solution of the probe, photo-cross-linked, “clicked”
+on an azido fluorophore, and labeled the DRD2 receptor via an antibody
+conjugated to a complementary fluorophore (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>a). Our results (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>b) indicate that there is indeed background
+labeling with the probes. However, it was also possible to see some
+qualitative differences—probes <bold>5</bold> and <bold>7</bold> appeared to label DRD2-expressing cells with a higher avidity relative
+to the other probes. We therefore proceeded to quantify the specific
+vs nonspecific binding of the probe.</p><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>Photo-cross-linking of dye-clicked probe:
+confocal microscopy.
+(a) Schematic of the methodology used in the labeling process. Cells
+stably expressing DRD2 fused to an N-terminal Strep Tag II are treated
+with DRD2-targeting probes <bold>5</bold> or <bold>7</bold> at 5 μM,
+photo-cross-linked, and excess probe is washed out. An Alexa Fluor
+555 azide is then clicked to the probe, washed out, and cells are
+treated with an anti-Strep-Tag II antibody and fluorescent secondary
+to visualize DRD2. Nuclei were stained with DAPI. (b) Confocal microscopy
+results of labeled cells. All probes show some degree of labeling.
+However, probes <bold>5</bold> and <bold>7</bold> show a notable increase
+in the labeling density. Images taken with 40× magnification,
+scale bar: 10 μm.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr6" position="float" orientation="portrait" xlink:href="cn2c00544_0005.jpg"/></fig></sec><sec id="sec2.7"><label>2.7</label><title>Flow Cytometry Quantification of Probe Labeling
+of Cells</title><p>Flow cytometry was used to quantify the number of
+cells that were successfully labeled by probes <bold>5</bold> and <bold>7</bold> as these were the most promising biochemically and seemed
+to display the highest propensity for labeling DRD2-expressing cells.
+To perform the quantification, our 293T cell line-expressing DRD2
+or unmodified 293T cells as a negative control were treated with probes
+at a 100 nm concentration, the lower concentration than the EC<sub>50</sub> determination, likely due in large part to the covalent
+nature of the binding event versus the noncovalent EC<sub>50</sub> assays. The probes were covalently cross-linked to the cells with
+UV, and the unbound probe was washed out. The azide-containing fluorescent
+dye was then clicked onto the probe, the unbound dye was washed out,
+and the cells were analyzed by flow cytometry (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>a). The results show that there is a highly
+statistically significant increase in the labeling of cells expressing
+DRD2 over those that do not (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>b), with a <italic toggle="yes">P-</italic>value of less than 0.0001.
+High background labeling is well known for photo-cross-linking methodologies
+and has been extensively discussed in the literature.<sup><xref ref-type="bibr" rid="ref23">23</xref>−<xref ref-type="bibr" rid="ref25">25</xref></sup> In these experiments, we were encouraged to see that the inclusion
+of the DRD2-binding pharmacophore enhanced the probes’ selectivity
+for DRD2-expressing cells.</p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Flow cytometry quantification of probe labeling.
+(a) Schematic
+of flow cytometry workflow. (b) DRD2-expressing 293T cells or untransduced
+293T cells (negative control) are treated with a 100 nm probe, which
+is photo-cross-linked, and an Alexa Fluor 555 azide is then “clicked”
+onto the probe. The cells were then analyzed by flow cytometry. <italic toggle="yes">P</italic> values determined using two-way ANOVA in GraphPad; ****
+corresponds to <italic toggle="yes">P</italic> &lt; 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr7" position="float" orientation="portrait" xlink:href="cn2c00544_0006.jpg"/></fig></sec><sec id="sec2.8"><label>2.8</label><title>Western Blot Analysis of DRD2-Probe Binding</title><p>To observe the photo-cross-linking of DRD2 at the protein level,
+we analyzed the colocalization of DRD2 by clicking a fluorophore on
+the probe and performing Western blots. We further observed the competition
+with the parent pharmacophore of each probe and the ability of a negative
+control benzophenone (<bold>16</bold>) to cross-link to DRD2. Our
+DRD2-expressing cells or unmodified 293T cells (control group) were
+suspended in media, treated with the probe at a 100 nm concentration,
+and photo-cross-linked. The cells were then lysed, and the membrane
+fraction was separated and enriched for DRD2 by pulldown of the Strep
+Tag II fusion using magnetic beads. After “clicking”
+a fluorescent tag to the probe, the membrane fraction was run on an
+SDS-PAGE gel, transferred to a nitrocellulose membrane, and treated
+with antibodies against DRD2 and Strep Tag II. The Western blot (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref> and Supporting Information <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">Figure S1</ext-link>) showed that the probe fluorescence
+colocalized with the signal for the anti-DRD2 antibody, suggesting
+that the probe was binding DRD2. We also observed many nonspecific
+binding bands for the probe, which is consistent with our other studies,
+as well as the observations of the field when it relates to photo-cross-linking
+groups. The competition assay showed that a 50 μM concentration
+of competitor was sufficient to greatly diminish the binding of <bold>5</bold> and <bold>7</bold>, indicating that the probes bind at the
+same site as the parent pharmacophore. The negative control probe <bold>16</bold> did not show colocalization with the DRD2 band. Overall,
+these results supported the conclusion that probes <bold>5</bold> and <bold>7</bold> were binding to the DRD2 receptor. With this confirmation,
+we proceeded to proteomic analysis of probe interactions.</p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>Photo-cross-linking
+of probes <bold>5</bold> and <bold>7</bold> to DRD2 visualized with
+Western blot. Lanes 1–5 correspond
+to samples with probe <bold>5</bold> at 100 nm, lanes 6–10
+correspond to samples treated with probe <bold>7</bold> at 100 nm,
+and lanes 11–14 correspond to samples treated with negative
+control probe <bold>16</bold>. Lanes: 1, 6, and 11 are the anti-DRD2
+antibody channel, lanes 2, 3, 7, 8, and 12 are fluorescence of the
+Alexa Fluor 555 clicked to the probes <bold>5</bold>, <bold>7</bold>, or <bold>16</bold>, lanes 4, 9, and 13 are the anti-Strep Tag antibody
+channel, and lanes 5, 10, and 14 are the overlaid channels for the
+respective probes.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr8" position="float" orientation="portrait" xlink:href="cn2c00544_0007.jpg"/></fig></sec><sec id="sec2.9"><label>2.9</label><title>Identification of Primary Rat Brain Protein
+Networks Covalently Modified by Probes (Interactome) via Mass Spectrometry
+Proteomics</title><p>We used a combination of affinity purification
+and proteomic analysis to identify the pathways that associate with
+proteins bound by probes <bold>5</bold> and <bold>7</bold>, following
+the workflow shown in <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>. DRD2 is a membrane-bound GPCR, and, as mentioned previously,
+it is known to be exceedingly difficult to study in isolation from
+its host cell. Further, DRD2 expression levels differ widely according
+to brain region, layer, and other biochemical variables.<sup><xref ref-type="bibr" rid="ref46">46</xref>−<xref ref-type="bibr" rid="ref48">48</xref></sup> Thus, to validate our approach, we first determined whether we could
+detect the DRD2 expression using our mutant cell line, which exogenously
+expresses DRD2. We found that DRD2 protein could indeed be detected
+via mass spectrometry following photo-cross-linking of probe and biotin–streptavidin
+pulldown. We were encouraged that we were able to detect the DRD2
+protein, although we were unable to determine the specific peptide
+modified by our probes (see Supporting Information <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_002.xlsx">Excel File 1</ext-link>). With these data, we proceeded to our experiments
+in primary cells.</p><fig id="fig7" position="float" orientation="portrait"><label>Figure 7</label><caption><p>Workflow for affinity purification and proteomic analysis.
+Whole
+brain tissue is homogenized and lysed, and endogenous biotin is removed.
+The lysate is treated with probe, photo-cross-linked, and biotin is
+clicked onto the probe. Streptavidin beads pull down proteins and
+their interactors via the linked biotin. An example Coomassie-stained
+gel of resulting proteins is shown in the inset. The proteins are
+trypsin-digested while on-bead, eluted, desalted, and peptides are
+run on LC-MS. Proteomic analysis (SEQUEST) is performed to ID the
+proteins, followed by bioinformatic analysis of functional protein
+association networks (KEGG, STRING).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr9" position="float" orientation="portrait" xlink:href="cn2c00544_0008.jpg"/></fig><p>Whole brain assays were designed to assay the binding
+partners
+of <bold>5</bold> and <bold>7</bold>, as well as a control for the
+inherent binding of the benzophenone cross-linker using molecule <bold>16</bold> (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>). Here, we use a protein extraction methodology that does not bias
+the assay toward the membrane fraction. We chose this methodology
+to maximize the amount of unique hits we were likely to record. A
+drawback to this assay, however, is that GPCRs need highly specific
+extraction/purification conditions to be detected by LC-MS (or other
+protein detection methodologies) at the end point. Thus, by biasing
+our assay toward a “wide lens” to record a picture of
+diverse interactions, we missed the specific focus necessary to observe
+DRD2 and structurally related GPCRs, and we were unable to directly
+observe DRD2 in the proteomic analysis.</p><p>To perform the assay,
+the whole brain minus the olfactory bulb
+from an adult female Sprague Dawley rat was homogenized and treated
+with probes or linker control <bold>16</bold> at a 50 μM concentration
+and photo-cross-linked. A streptavidin resin was used to deplete endogenous
+biotin and then clicked with azido biotin, followed by streptavidin
+pulldown. Coomassie gels of the pulldowns are shown in <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>. The streptavidin beads were
+processed by tryptic digest, followed by LC/MS proteomic analysis.
+Proteins identified in both control <bold>16</bold> and the <bold>5</bold> and <bold>7</bold> treated samples were removed as background
+(for full results, see the Supporting Information, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_003.xlsx">Excel File 2</ext-link>). We found that probes <bold>5</bold> and <bold>7</bold> had 58 proteins in common, probe <bold>5</bold> showed 81
+unique proteins, and probe <bold>7</bold> had 57 hits. All targets
+(peptides and proteins) were identified with a maximum false discovery
+rate of 5% or a <italic toggle="yes">q</italic>-value of &gt;0.05. Most peptides
+and
+proteins were identified with a false discovery rate of 1%, <italic toggle="yes">q</italic>-value of &gt;0.01 (Supporting Information, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_003.xlsx">Excel File 2</ext-link>).</p><p>γ-Aminobutyric acid
+receptor subunit α1 and neuronal
+nitric oxide synthase (nNOS) were two of the most interesting hits
+in common between the two probes. γ-Aminobutyric acid is the
+major inhibitory neurotransmitter, and the γ-aminobutyric acid
+receptor subunit α1 is the target of sedative/hypnotic drugs.<sup><xref ref-type="bibr" rid="ref49">49</xref>−<xref ref-type="bibr" rid="ref51">51</xref></sup> nNOS catalyzes the production of the neurotransmitter nitric oxide
+in the brain. Nitric oxide regulation contributes to a variety of
+physiological states, such as long-term potentiation, and diseases,
+such as schizophrenia.<sup><xref ref-type="bibr" rid="ref52">52</xref>,<xref ref-type="bibr" rid="ref53">53</xref></sup> The inclusion of these neurotransmission-associated
+proteins as hits in our pulldown assay for both the ropinirole- and
+pramipexole-derived probes suggests that these neurotransmitter pathways
+may be contributing to the pharmacology of these drugs. In the hits
+unique to each of the probes, for <bold>5</bold> two of the standout
+hits were the muscarinic acetylcholine receptor M1 and CB1 cannabinoid
+receptor-interacting protein 1. The muscarinic acetylcholine receptors
+are GPCRs for the neurotransmitter acetylcholine. These receptors
+are critical to the fundamental neurological function, in addition
+to being effective drug targets.<sup><xref ref-type="bibr" rid="ref54">54</xref></sup> Endogenous
+cannabinoids typically act presynaptically to suppress neurotransmitter
+release, and endocannabinoid receptors are GPCRs and are abundantly
+expressed in the brain.<sup><xref ref-type="bibr" rid="ref55">55</xref></sup> CB1 cannabinoid
+receptor-interacting protein 1 competes with β-arrestin for
+binding to the cannabinoid receptor and may inhibit β-arrestin-mediated
+internalization of the cannabinoid receptor.<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> These proteins may play a role in eliciting distinctive physiological
+responses for ropinirole.</p><p>As many of the most medically relevant
+brain proteins (including
+DRD2) have highly variable and exquisitely controlled expression levels,
+their presence at any one point in time may be extremely low in abundance.
+Therefore, we used bioinformatic analysis on the LC/MS hits to understand
+the broader pathways that may be targeted by these probes. In an initial
+search, we determined pathways that ropinirole and pramipexole are
+already known to interact with, via the STICH platform, which catalogs
+drug–pathway interactions, and KEGG database, which here we
+used to determine disease-associated pathways.<sup><xref ref-type="bibr" rid="ref57">57</xref>−<xref ref-type="bibr" rid="ref64">64</xref></sup> For ropinirole, KEGG analysis indicated that in addition to the
+anticipated dopaminergic synapse and neuroactive ligand–receptor
+interaction pathways, ropinirole also interacts with the tryptophan
+metabolism, cocaine addiction, alcoholism, gap junction, and chemical
+carcinogenesis pathways. For pramipexole, the dopaminergic synapse,
+neuroactive ligand–receptor interaction, cocaine addiction,
+alcoholism, and gap junction pathways are again represented, with
+the addition of the serotonergic synapse pathways via the serotonin
+receptors Htr2a and Htr2c (see Supporting Information <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">Figures S2 and S3 and Tables S1 and S2</ext-link> for further
+details). With this information in mind, we then turned to analyzing
+the pathways represented by the hits from our LC/MS experiments.</p><p>For the hits in common between probes <bold>5</bold> and <bold>7</bold>, KEGG analysis indicated that there was significant enrichment
+in proteins from pathways directly involved in Parkinson’s
+disease, Alzheimer’s disease, and amyotrophic lateral sclerosis,
+among others (see Supporting Information <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">Table S3</ext-link>). These data serve as a positive confirmation that probes <bold>5</bold> and <bold>7</bold> are recapitulating the mechanism of action
+of their parent pharmacophores, which are Parkinson’s disease
+treatments. We next analyzed and visualized the biochemical connections
+between hits using the STRING database. The hits had significantly
+more interactions than expected for a random collection of proteins
+(<italic toggle="yes">p</italic>-value &lt; 1 × 10<sup>–16</sup>; Supporting
+Information <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">Table S4</ext-link>). There was significant
+enrichment in Parkinson’s disease, Alzheimer’s disease,
+regulation of ornithine decarboxylase and RAS signaling pathways,
+parkin–ubiquitin pathway (early-onset Parkinson’s disease),
+and oxidative phosphorylation pathways, among others (see Supporting
+Information <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">Tables S4 and S5</ext-link>).<sup><xref ref-type="bibr" rid="ref65">65</xref></sup></p><p>For hits unique to probe <bold>5</bold>, KEGG analysis indicated
+retrograde endocannabinoid signaling, Huntington’s disease,
+and nonalcoholic fatty liver disease among others (Supporting Information <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">Table S8</ext-link>). The endocannabinoid pathway members
+targeted by <bold>5</bold> were visualized by STRING (<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>, Supporting Information <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">Table S7</ext-link>). The targeting of this pathway is particularly
+intriguing as this mechanism suppresses neurotransmitter release,
+as well as regulating motor control.<sup><xref ref-type="bibr" rid="ref66">66</xref></sup> We
+then analyzed hits unique to <bold>7</bold>. A combination of molecular
+function (gene ontology) analysis and STRING analysis indicated that
+the dopamine receptor D1 receptor binding pathway as a hit (Supporting
+information, <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">Tables S9 and S10</ext-link>). Dopamine
+receptor D1 is bound poorly by pramipexole. However, dopamine receptors
+dimerize, multimerize, and oligomerize, and our assay may be detecting
+some of the more biochemically robust members of this pathway: the
+cytosolic intracellular signal transduction proteins.<sup><xref ref-type="bibr" rid="ref67">67</xref>,<xref ref-type="bibr" rid="ref68">68</xref></sup> These combined data suggest that there may be multiple disease-related
+and neurological targets for these drugs, which may contribute to
+their overall pharmacology.</p><fig id="fig8" position="float" orientation="portrait"><label>Figure 8</label><caption><p>Protein networks identified by bioinformatic
+analysis. (a) Both
+probes <bold>5</bold> and <bold>7</bold> hit multiple genes in Parkinson’s
+disease network according to STRING and KEGG analyses. (b) Probe <bold>5</bold> (ropinirole-based) hit many genes in the retrograde endocannabinoid
+signaling pathway according to STRING and KEGG analyses. (c) Probe <bold>7</bold> (pramipexole-based) hit genes in the dopamine receptor D<sub>1</sub> (DRD1) signaling network according to STRING and gene ontology
+analyses.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr10" position="float" orientation="portrait" xlink:href="cn2c00544_0009.jpg"/></fig></sec></sec><sec id="sec3"><label>3</label><title>Conclusions</title><p>In conclusion, the design
+and use of bioactive photoaffinity probes
+for DRD2 were demonstrated. These probes demonstrated excellent activity
+in “workhorse” biochemical assays used for traditional
+dopamine receptor-targeted drugs, as well as chemical–biological
+techniques of receptor and cell labeling, and chemiproteomics. Most
+drugs have a variety of targets that may be missed by focusing on
+a small set of biochemical assays or looking at drug activity through
+the lens of a particular disease symptom. Here, our work reinforces
+the notion that omics-based approaches, which provide a broad picture
+of a molecule’s “interactome”, may also give
+insight into the pleiotropy of effects observed for a drug or perhaps
+indicate new applications.<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref69">69</xref>−<xref ref-type="bibr" rid="ref71">71</xref></sup> Specifically, probes <bold>5</bold> and <bold>7</bold> bound other
+protein networks including the retrograde endocannabinoid signaling
+pathway, neuronal nitric oxide synthase, GABA receptor components,
+and muscarinic acetylcholine receptor M1. Follow-up analysis may yield
+insights into how this pathway relates specifically to Parkinson’s
+disease symptoms or provide new targets for treatments.</p></sec><sec id="sec4"><label>4</label><title>Methods</title><sec id="sec4.1"><label>4.1</label><title>Chemistry</title><p>For general synthesis methods,
+see the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">Supporting Information</ext-link>. Compounds <bold>14</bold> and <bold>15</bold> were synthesized as described previously;
+compound <bold>16</bold> was obtained commercially from Sigma-Aldrich.<sup><xref ref-type="bibr" rid="ref72">72</xref>,<xref ref-type="bibr" rid="ref73">73</xref></sup></p><sec id="sec4.1.1"><label>4.1.1</label><title>2-(2-Oxoindolin-4-yl)ethyl Methanesulfonate
+(<bold>10</bold>)</title><p>To a solution of 4-(2-hydroxyethyl)oxyindole
+(10 g, 56.4 mmol) in pyridine (22 mL, 282 mmol) was added methanesulfonyl
+chloride (5.24 mL, 67.7 mmol) in CH<sub>2</sub>Cl<sub>2</sub> (50
+mL) dropwise at 5–10 °C. The reaction was stirred at this
+temperature for 3 h, then aqueous NaHSO<sub>4</sub> (50 mL) was added,
+and the organics were extracted with CH<sub>2</sub>Cl<sub>2</sub> (3
+× 50 mL). The combined organic layers were washed with saturated
+aqueous Na<sub>2</sub>CO<sub>3</sub>, water, saturated aqueous NH<sub>4</sub>Cl, and brine. The layers were then dried over MgSO<sub>4</sub>, filtered, and concentrated in vacuo to yield 10 as a pale yellow
+solid (12.7 g, 49.9 mmol, 88%). <sup>1</sup>H NMR (CDCl<sub>3</sub>) δ 8.63 (s, 1H), 7.22 (t, <italic toggle="yes">J</italic> = 7.8 Hz, 1H),
+6.91 (d, <italic toggle="yes">J</italic> = 7.6 Hz, 1H), 6.83 (d, <italic toggle="yes">J</italic> = 7.6 Hz, 1H), 4.46 (t, <italic toggle="yes">J</italic> = 6.8 Hz, 2H), 3.54 (s,
+2H), 3.03 (t, <italic toggle="yes">J</italic> = 6.7 Hz, 2H), 2.93 (s, 3H); <sup>13</sup>C NMR (100 MHz, acetone-<italic toggle="yes">d</italic><sub>6</sub>) δ
+177.3, 142.7, 132.8, 128.5, 124.7, 122.8, 108.7, 68.9, 37.5, 35.1,
+32.9; HRMS (ESI+) <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> calcd for
+fragment C<sub>11</sub>H<sub>13</sub>NO<sub>4</sub>S [M + H]<sup>+</sup> 256.06, found 256.0644.</p></sec><sec id="sec4.1.2"><label>4.1.2</label><title>4-(2-Azidoethyl)indolin-2-one (<bold>11</bold>)</title><p>To a solution of mesylate <bold>10</bold> (1.53 g, 5.99
+mmol) in DMF (234 mL) was added NaN<sub>3</sub> (1.17 g, 18.0 mmol)
+and the reaction mixture was refluxed at 60 °C. After 5 h, water
+(1000 mL) and diethyl ether (500 mL) were added, and the phases were
+separated. The aqueous layer was extracted with diethyl ether (2 ×
+100 mL), and the combined organics were washed with water, dried over
+MgSO<sub>4</sub>, and concentrated in vacuo. Purification by column
+chromatography (silica, 40% EtOAc in hexanes) afforded <bold>11</bold> as a yellow solid (573 mg, 2.83 mmol, 72%). <sup>1</sup>H NMR (400
+MHz, CDCl<sub>3</sub>) δ 9.02 (bs, 1H), 7.19 (t, <italic toggle="yes">J</italic> = 8.0 Hz, 1H), 6.88 (d, <italic toggle="yes">J</italic> = 7.6 Hz, 1H), 6.81 (d, <italic toggle="yes">J</italic> = 7.6 Hz, 1H), 3.55 (t, <italic toggle="yes">J</italic> = 6.8 Hz, 2H),
+3.52 (s, 2H), 2.82 (t, <italic toggle="yes">J</italic> = 6.8 Hz, 2H); <sup>13</sup>C NMR (100 MHz, CDCl<sub>3</sub>) δ 177.2, 142.6, 134.6, 128.4,
+124.4, 122.6, 108.3, 51.4, 35.0, 32.5; HRMS (ESI+) <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> calcd for fragment C<sub>10</sub>H<sub>11</sub>ON<sub>4</sub> [M + H]<sup>+</sup> 203.09, found 203.0934.</p></sec><sec id="sec4.1.3"><label>4.1.3</label><title>4-(2-Aminoethyl)indolin-2-one <bold>(12)</bold></title><p>To a solution of <bold>11</bold> (1.25 g, 6.18 mmol) in
+THF (100 mL) were added water (0.67 mL, 37.11 mmol) and resin-linked
+triphenylphosphine (mesh, 3 mmol/g, 4.12 g), and the resulting slurry
+was stirred gently at 85° C overnight. The reaction mixture was
+then filtered by gravity, rinsed 3× with THF, and concentrated
+in vacuo. The resulting residue was then dissolved in 1 M NaHSO<sub>4</sub> (80 mL) and poured into a separatory funnel containing 80
+mL of diethyl ether. The aqueous layer was basified to pH 9 with 2
+M NaOH, extracted with ethyl acetate (3 × 80 mL), dried over
+MgSO<sub>4</sub>, filtered, and concentrated in vacuo. The resulting
+oil was purified by column chromatography (Biotage Sfar KP-Amino,
+0–10% MeOH in CH<sub>2</sub>Cl<sub>2</sub>) yielding <bold>12</bold> as a light brown solid (240 mg, 1.36 mmol, 22%). <sup>1</sup>H NMR (400 MHz, acetone-<italic toggle="yes">d</italic><sub>6</sub>) δ 9.30
+(bs, 1H), 7.10 (t, 1H, <italic toggle="yes">J</italic> = 8 Hz), 6.84 (d, 1H, <italic toggle="yes">J</italic> = 8.4 Hz), 6.72 (d, 1H, <italic toggle="yes">J</italic> = 8 Hz), 3.48
+(s, 2H), 3.44 (t, 2H, <italic toggle="yes">J</italic> = 7.6 Hz), 2.81 (t, 2H, <italic toggle="yes">J</italic> = 6.8 Hz), 2.82 (bs, 2H); <sup>13</sup>C NMR (100 MHz,
+D<sub>2</sub>O) δ 180.1, 142.5, 133.2, 128.4,124.9, 122.9, 109.0,
+39.2, 30.8, 23.2; HRMS (ESI+) <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> calcd for fragment C<sub>10</sub>H<sub>12</sub>N<sub>2</sub>O [M
++ H]<sup>+</sup> 177.09, found 177.1019.</p></sec><sec id="sec4.1.4"><label>4.1.4</label><title>2-(2-Oxoindolin-4-yl)ethyl Methanesulfonate (<bold>13</bold>)</title><p>Compound <bold>13</bold> was synthesized from <bold>10</bold> according to the general method of Capuano et al.<sup><xref ref-type="bibr" rid="ref33">33</xref></sup> The spectra matched those reported.</p></sec><sec id="sec4.1.5"><label>4.1.5</label><title>4-(2-((4-(4-(Prop-2-yn-1-yloxy)benzoyl)benzyl)(propyl)amino)ethyl)indolin-2-one
+(<bold>3</bold>)</title><p>Compound <bold>3</bold> was made according
+to the general method of Chen et al., with some modifications.<sup><xref ref-type="bibr" rid="ref74">74</xref></sup> A 10 mL round-bottomed flask was charged with <bold>13</bold> (100 mg, 0.46 mmol), benzophenone cross-linker <bold>14</bold> (158 mg, 0.46 mmol), cesium carbonate (150 mg, 0.46 mmol), and potassium
+iodide (115 mg, 0.69 mmol). Acetonitrile (3 mL) was added to the mixture,
+and the reaction was stirred under reflux at 85 °C for 2 h. The
+solvent was evaporated in vacuo, washed with water (5 mL), and extracted
+with ethyl acetate (3 × 5 mL). The combined organic layers were
+washed with water and brine, dried over MgSO<sub>4</sub>, filtered,
+and concentrated. The resulting crude product was purified by column
+(silica, 2.5% MeOH in CH<sub>2</sub>C<sub>l2</sub>) to yield <bold>3</bold> as an amorphous orange solid (71 mg, 0.015 mmol, 33%) (400
+MHz, acetone-<italic toggle="yes">d</italic><sub>6</sub>) δ 9.29 (bs, 1H),
+7.82 (d, <italic toggle="yes">J</italic> = 8.8 Hz, 2H), 7.67 (d, <italic toggle="yes">J</italic> = 8.2 Hz, 2H), 7.46 (d, <italic toggle="yes">J</italic> = 8.1 Hz, 2H), 7.17 (d, <italic toggle="yes">J</italic> = 8.8 Hz, 2H), 7.09 (t, <italic toggle="yes">J</italic> = 7.8 Hz, 1H),
+6.79 (d, <italic toggle="yes">J</italic> = 7.8 Hz, 1H), 6.71 (d, <italic toggle="yes">J</italic> = 7.7 Hz, 1H), 4.93 (d, <italic toggle="yes">J</italic> = 2.4 Hz, 2H), 3.75 (s,
+2H), 3.31 (s, 2H), 3.16 (t, <italic toggle="yes">J</italic> = 2.4 Hz, 1H), 2.74
+(m, 4H), 2.57 (t, <italic toggle="yes">J</italic> = 7.2 Hz, 2H), 1.56 (m, 2H),
+0.91 (t, <italic toggle="yes">J</italic> = 7.4 Hz, 3H).; <sup>13</sup>C (100 MHz,
+CDCl<sub>3</sub>) δ 195.3, 177.1, 160.9, 144.7, 142.3, 137.1,
+136.7, 132.5, 132.4, 131.2, 129.9, 128.3, 128.0, 123.9, 123.1, 114.4,
+107.5, 77.9, 76.1, 58.5, 55.9, 53.9, 34.9, 31.0, 20.4, 11.9. HRMS
+(ESI+) <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> calcd for fragment C<sub>30</sub>H<sub>30</sub>N<sub>2</sub>O<sub>3</sub> [M + H]<sup>+</sup> 467.23, found 467.2315.</p></sec><sec id="sec4.1.6"><label>4.1.6</label><title>3-(3-(But-3-yn-1-yl)-3<italic toggle="yes">H</italic>-diazirin-3-yl)-<italic toggle="yes">N</italic>-(2-(2-oxoindolin-4-yl)ethyl)-<italic toggle="yes">N</italic>-propylpropanamide <bold>(4)</bold></title><p>Compound <bold>4</bold> was made according to the general method of Saghatelian
+et al., with modifications.<sup><xref ref-type="bibr" rid="ref75">75</xref></sup> To a 5 mL
+vial containing 3-(3-(but-3-yn-1-yl)-3<italic toggle="yes">H</italic>-diazirin-3-yl)propanoic
+acid <bold>15</bold> (25 mg, 0.15 mmol) in CH<sub>2</sub>Cl<sub>2</sub> (2 mL), amine <bold>13</bold> (42 mg, 0.16 mmol), DIPEA (79 μL,
+0.45 mmol), EDC-HCl (43 mg, 0.22 mmol), and HATU (86 mg, 0.23 mmol)
+were added. The reaction mixture was stirred at room temperature overnight
+in the dark for 24 h and concentrated in vacuo. The crude residue
+was diluted with CH<sub>2</sub>Cl<sub>2</sub> (5 mL), washed with
+water (5 × 10 mL) and brine, then dried over anhydrous Na<sub>2</sub>SO<sub>4</sub>, and volatiles were removed in vacuo. The resulting
+oil was purified by flash column chromatography (silica, 70% EtOAc
+in hexanes) to provide <bold>4</bold> as a colorless solid (14.81
+mg, 0.04 mmol, 27% yield). <sup>1</sup>H NMR (600 MHz, CDCl<sub>3</sub>) <sup>1</sup>H NMR (600 MHz, CDCl<sub>3</sub>) isomer 1 (66%): δ
+8.42 (bs, 1H), 7.14 (t, <italic toggle="yes">J</italic> = 7.7 Hz, 1H), 6.85 (d, <italic toggle="yes">J</italic> = 7.8 Hz, 1H), 6.74 (d, <italic toggle="yes">J</italic> = 7.7 Hz, 1H),
+3.51 (s, 2H), 3.47 (t, <italic toggle="yes">J</italic> = 7.8 Hz, 2H), 3.10 (t, <italic toggle="yes">J</italic> = 7.6 Hz, 2H), 2.77 (m, 2H), 2.03 (t, <italic toggle="yes">J</italic> = 7.3 Hz, 2H), 1.98 (m, 2H), 1.87 (t, <italic toggle="yes">J</italic> = 7.1 Hz,
+2H), 1.81 (m, 1H), 1.66 (t, <italic toggle="yes">J</italic> = 7.4 Hz, 2H), 1.58
+(t, <italic toggle="yes">J</italic> = 7.3 Hz, 2H), 0.90 (t, <italic toggle="yes">J</italic> =
+7.4 Hz, 3H); isomer 2 (33%): δ 8.531 (bs, 1H), 7.19 (t, <italic toggle="yes">J</italic> = 7.7 Hz, 1H), 6.80 (d, <italic toggle="yes">J</italic> = 1.9 Hz, 1H),
+6.79 (d, <italic toggle="yes">J</italic> = 1.9 Hz, 1H), 3.46 (s, 2H), 3.42 (t, <italic toggle="yes">J</italic> = 7.4 Hz, 2H), 3.29 (t, <italic toggle="yes">J</italic> = 7.7 Hz, 2H),
+2.70 (m, 2H), 2.031 (t, <italic toggle="yes">J</italic> = 7.5 Hz, 2H), 2.03 (m,
+2H), 1.73 (m, 3H), 1.58 (m, 2H), 1.54 (m, 2H), 0.88 (t, <italic toggle="yes">J</italic> = 7.6 Hz, 3H); 13C NMR (150 MHz, CDCl<sub>3</sub>); isomer 1 (66%):
+δ 177.4, 170.9, 142.6, 135.6, 128.2, 124.4, 122.9, 108.0, 82.9,
+69.3, 50.2, 46.8, 38.8, 35.1, 32.7, 31.3, 28.0, 27.0, 22.3, 13.4,
+11.4; isomer 2 (33%): δ 176.9, 170.7, 142.9, 134.6, 128.7, 124.1,
+122.9, 108.5, 77.3, 69.3, 47.8, 47.7, 34.9, 32.7, 32.5, 28.1, 28.0,
+26.7, 21.0, 13.4, 11.5. HRMS (ESI+) <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> calcd for fragment C<sub>21</sub>H<sub>26</sub>N<sub>4</sub>O<sub>2</sub> [M + H]<sup>+</sup> 367.21, found 367.2138.</p></sec><sec id="sec4.1.7"><label>4.1.7</label><title>4-(2-((4-(4-(Prop-2-yn-1-yloxy)benzoyl)benzyl)amino)ethyl)indolin-2-one
+(<bold>5</bold>)</title><p>Compound <bold>5</bold> was made according
+to the general method of Chen et al., with modifications.<sup><xref ref-type="bibr" rid="ref59">59</xref></sup> The reaction vessel was charged with <bold>12</bold> (40 mg, 0.22 mmol), benzophenone <bold>14</bold> (78 mg, 0.22 mmol),
+cesium carbonate (108 mg, 0.33 mmol), and potassium iodide (55 mg,
+0.33 mmol). Acetonitrile (5 mL) was added, and the reaction was stirred
+under reflux at 100 °C for 24 h, concentrated in vacuo, washed
+with water, and extracted with ethyl acetate. The combined organic
+layers were washed with brine and dried over MgSO<sub>4</sub>, filtered,
+and concentrated. The resulting crude residue was purified by flash
+column (silica, 0–10% MeOH in CH<sub>2</sub>Cl<sub>2</sub>)
+to afford product <bold>5</bold> as an orange oil (10 mg, 0.024 mmol,
+10%). 1H NMR (400 MHz, acetonitrile-<italic toggle="yes">d</italic><sub>3</sub>) δ 8.32 (bs, 1H), 7.78 (m, 2H), 7.67 (t, <italic toggle="yes">J</italic> = 7.2 Hz, 2H), 7.52 (m, 2H), 7.08 (m, 3H), 6.69 (t, <italic toggle="yes">J</italic> = 8.2 Hz, 1H), 4.84 (d, <italic toggle="yes">J</italic> = 2.4 Hz, 2H), 4.61 (m,
+1H), 4.28 (m, 1H), 3.93 (s, 1H), 2.86 (t, <italic toggle="yes">J</italic> = 2.4
+Hz, 1H), 2.27 (bs, 1H), 1.56 (s, 2H), 1.03 (s, 2H); <sup>13</sup>C
+δ (100 MHz, acetonitrile-<italic toggle="yes">d</italic><sub>3</sub>) δ
+195.6, 177.9, 161.8, 147.6, 145.3, 142.8, 138.2, 137.4, 133.1, 133.0,
+132.0, 131.6, 131.0, 130.5, 129.6, 128.9, 128.7, 123.0, 115.4, 115.2,
+107.4, 79.1, 77.3, 56.7, 54.1, 45.6, 23.0 HRMS (ESI+) <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> calcd for fragment C<sub>27</sub>H<sub>24</sub>N<sub>2</sub>O<sub>3</sub> [M + H]<sup>+</sup> 425.18, found 425.1852.</p></sec><sec id="sec4.1.8"><label>4.1.8</label><title>3-(3-(But-3-yn-1-yl)-3<italic toggle="yes">H</italic>-diazirin-3-yl)-<italic toggle="yes">N</italic>-(2-(2-oxoindolin-4-yl)ethyl)propanamide <bold>(6)</bold></title><p>Compound <bold>6</bold> was made according to
+the general method of Saghatelian et al., with modifications.<sup><xref ref-type="bibr" rid="ref75">75</xref></sup> To a 5 mL vial containing 3-(3-(but-3-yn-1-yl)-3<italic toggle="yes">H</italic>-diazirin-3-yl)propanoic acid <bold>15</bold> (25 mg, 0.15
+mmol) in CH<sub>2</sub>Cl<sub>2</sub> (2 mL), amine <bold>12</bold> (29 mg, 0.16 mmol), DIPEA (79 μL, 0.45 mmol), EDC-HCl (43
+mg, 0.22 mmol), and HATU (86 mg, 0.23 mmol) were added. The reaction
+mixture was stirred at room temperature overnight in the dark for
+20 h and concentrated in vacuo. The crude residue was diluted with
+CH<sub>2</sub>Cl<sub>2</sub> (5 mL), washed with water (5 × 10
+mL) and brine, then dried over anhydrous Na<sub>2</sub>SO<sub>4</sub>, and volatiles were removed in vacuo. The crude residue was dissolved
+in acetonitrile and washed with hexanes, and the acetonitrile layer
+was evaporated to provide <bold>6</bold> as a colorless solid (17
+mg, 0.052 mmol, 32%). <sup>1</sup>H NMR (400 MHz, CDCl<sub>3</sub>) δ 7.83 (bs, 1 h), 7.18 (t, <italic toggle="yes">J</italic> = 8.0 Hz, 1H),
+6.83 (d, <italic toggle="yes">J</italic> = 8.0 Hz, 1H), 6.69 (d, <italic toggle="yes">J</italic> = 7.6 Hz, 1H), 3.93 (s, 2H), 3.63 (d, <italic toggle="yes">J</italic> = 16.4
+Hz, 1H), 3.10 (d, <italic toggle="yes">J</italic> = 5.2 Hz, 2H), 2.17 (m, 1H),
+2.02 (td, <italic toggle="yes">J</italic> = 7.2 Hz, 1.6 Hz, 3H), 1.95 (t, <italic toggle="yes">J</italic> = 2.6 Hz, 1H), 1.86 (m, 4H), 1.65 (td, <italic toggle="yes">J</italic> = 7.6 Hz, 2.8 Hz, 2H); <sup>13</sup>C (100 MHz, acetone-<italic toggle="yes">d</italic><sub>6</sub>) δ 176.7, 172.0, 143.7, 136.3, 129.2,
+126.0, 123.1, 107.2, 83.7, 70.4, 54.2, 42.6, 41.9, 38.7, 35.7, 33.3,
+32.9, 13.6; HRMS (ESI−) <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> calcd for fragment C<sub>18</sub>H<sub>20</sub>N<sub>4</sub>O<sub>2</sub> [M]<sup>-</sup> 324.16, found 324.1545.</p></sec><sec id="sec4.1.9"><label>4.1.9</label><title>(<italic toggle="yes">S</italic>)-(4-(((2-Amino-4,5,6,7-tetrahydrobenzo[<italic toggle="yes">d</italic>]thiazol-6-yl)amino)methyl)phenyl)(4-(prop-2-yn-1-yloxy)phenyl)methanone
+(<bold>7</bold>)</title><p>A 10 mL round-bottom flask was charged with <bold>2</bold> (42 mg, 0.25 mmol), benzophenone cross-linker <bold>14</bold> (83 mg, 0.25 mmol), cesium carbonate (123 mg, 0.38 mmol), and potassium
+iodide (56 mg, 0.38 mmol). Acetonitrile (5 mL) was added to the mixture,
+and the reaction was stirred at room temperature for 48 h. The solvent
+was evaporated in vacuo, washed with water, and extracted with ethyl
+acetate (3 × 5 mL). The combined organic layers were washed with
+water and brine, dried over MgSO<sub>4</sub>, filtered, and concentrated.
+The resulting crude product was purified by column (silica, MeOH/EtOAc,
+10:90) to provide <bold>7</bold> as a yellow solid (66 mg, 0.052 mmol,
+79%). <sup>1</sup>H NMR (400 MHz, DMSO-<italic toggle="yes">d</italic><sub>6</sub>) δ 7.74 (d, 2H, <italic toggle="yes">J</italic> = 6.2 Hz), 7.65 (d, 2H, <italic toggle="yes">J</italic> = 8.0 Hz), 7.52 (d, 2H, <italic toggle="yes">J</italic> = 8.0 Hz),
+7.13 (d, 2H, <italic toggle="yes">J</italic> = 8.8 Hz), 6.59 (s, 2H), 4.92 (d,
+2H, <italic toggle="yes">J</italic> = 2.4 Hz), 3.87 (s, 2H), 3.64 (d, 1H, <italic toggle="yes">J</italic> = 2.4 Hz), 2.76 (m, 2H), 2.46 (s, 1H), 2.32 (m, 2H), 1.96
+(m, 1H), 1.56 (m, 1H), 1.22 (m, 1H); <sup>13</sup>C NMR (100 MHz,
+DMSO-<italic toggle="yes">d</italic><sub>6</sub>) δ 194.6, 166.3, 161.1,
+146.6, 145.0, 136.3, 132.4, 130.8, 129.9, 128.3, 115.1, 113.5, 79.2,
+79.1, 56.2, 53.5, 50.4, 31.1, 29.9, 29.5, 25.3; HRMS (ESI+) <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> calcd for fragment C<sub>24</sub>H<sub>23</sub>N<sub>3</sub>O<sub>2</sub>S [M + H]<sup>+</sup> 418.15, found
+418.1588.</p></sec><sec id="sec4.1.10"><label>4.1.10</label><title>(<italic toggle="yes">S</italic>)-<italic toggle="yes">N</italic>-(2-Amino-4,5,6,7-tetrahydrobenzo[<italic toggle="yes">d</italic>]thiazol-6-yl)-3-(3-(but-3-yn-1-yl)-3<italic toggle="yes">H</italic>-diazirin-3-yl)propanamide (<bold>8</bold>)</title><p>To
+a 10 mL round-bottom flask containing 3-(3-(but-3-yn-l-yl)-3<italic toggle="yes">H</italic>-diazirin-3-yl)propanoic acid <bold>15</bold> (50 mg, 0.30
+mmol) in CH<sub>2</sub>Cl<sub>2</sub> (5 mL), <bold>2</bold> (56 mg,
+0.33 mmol), DIPEA (157 μL, 0.9 mmol), EDC-HCl (87 mg, 0.45 mmol),
+and HOAt (172 mg, 0.45 mmol) were added. The reaction mixture was
+stirred at room temperature, protected from light, for 48 h. The reaction
+was diluted with CH<sub>2</sub>Cl<sub>2</sub> (10 mL) and washed successively
+with saturated aqueous NH<sub>4</sub>CI (10 mL) and saturated aqueous
+NaHCO<sub>3</sub> (10 mL), then dried over MgSO<sub>4</sub>, filtered,
+and concentrated. The resulting crude product was purified by column
+(silica, MeOH/EtOAc, 15:85) to yield <bold>8</bold> as a yellow solid
+(43 mg, 0.14 mmol, 45%). <sup>1</sup>H NMR (400 MHz, DMSO-<italic toggle="yes">d</italic><sub>6</sub>) δ 7.93 (d, 1H, <italic toggle="yes">J</italic> =
+4.8 Hz), 6.64 (s, 2H), 3.96 (m, 1H), 2.73 (m, 2H), 2.36 (m, 2H), 1.95
+(m, 5H), 1.62 (m, 5H), 1.24 (s, 1H); <sup>13</sup>C NMR (100 MHz,
+DMSO-<italic toggle="yes">d</italic><sub>6</sub>) δ 170.6, 166.5, 144.7,
+112.8, 83.6, 72.2, 45.4, 31.9. 30.0, 29.2, 28.7, 28.6, 24.9, 13.1;
+HRMS (ESI+) <italic toggle="yes">m</italic>/<italic toggle="yes">z</italic> calcd for fragment
+C<sub>15</sub>H<sub>19</sub>N<sub>5</sub>OS [M + H]<sup>+</sup> 318.13,
+found 318.1379.</p></sec></sec><sec id="sec4.2"><label>4.2</label><title>Cloning of DRD2 Receptor Constructs</title><p>The transfer plasmid vector was derived from pHR-CMV-TetO2-IRES-mRuby2
+(addgene #113885) linearized with the following primers: FORWARD 5′-TCCTGAAGATCCACTGCCTTGAGGTGCTGTTTCAGGG-3′,
+REVERSE 5′-CAGGACAGATTCAGTGGATCTTTCAGCTACGCAACCCATCAG-3′.
+The gene insert was amplified from GFP-DRD2 (addgene #24099) linearized
+with the following primers: FORWARD 5′-GATGGGTTGCGTAGCTGAAAGATCCACTGAATCTGTCCTGGTATGA-3′,
+REVERSE 5′-CCCTGAAACAGCACCTCAAGGCAGTGGAGGATCTTCAGGAAGG-3′.
+Linearized fragments were assembled via Gibson assembly.</p></sec><sec id="sec4.3"><label>4.3</label><title>Cloning of Recombinant Gqi5</title><p>A human
+codon-optimized DNA fragment of the Gqi5 chimera was synthesized (IDT
+Technologies) and amplified from the following primers: FORWARD 5′-AGCTGTACCCGGTCGCAATGACCCTGGAGAGCATCATGG-3′,
+REVERSE 5′-TGTGCGGGCAGGCAGAGTCAGAACAGGCCGCAGTCC-3′.
+A pcDNA3.1 vector was derived from GFP-DRD2 (Addgene #24099) linearized
+with the following primers: FORWARD 5′-AGGACTGCGGCCTGTTCTGACTCTGCTGCCTGCCCG-3′.
+REVERSE: CCAGGGTCATGGTGGCGACCGGG. Linearized fragments were assembled
+via Gibson assembly.</p></sec><sec id="sec4.4"><label>4.4</label><title>Stable Cell Line Generation</title><p>A stable
+HEK293T-derived cell line-expressing DRD2-Strep Tag II fusion was
+generated via lentiviral transduction following the method of Elegheert
+et al.<sup><xref ref-type="bibr" rid="ref76">76</xref></sup> The initial expansion of the polyclonally
+transduced cells was enriched for the top 10% of expressing cells
+via fluorescence-assisted cell sorting (BD FACS Aria III). Expression
+levels remained high for &gt;90% of the population after 15 passages.</p></sec><sec id="sec4.5"><label>4.5</label><title>Intracellular Ca<sup>2+</sup> Mobilization
+Assay</title><p>A stable HEK293T-derived cell line-expressing DRD2-Strep
+Tag II fusion was maintained in DMEM supplemented with 10% FBS, 100
+U/mL penicillin, and 100 μg/mL streptomycin in a humidified
+atmosphere at 37 °C in 5% CO<sub>2</sub>. On day 1, cells were
+plated at a density of 4 × 10<sup>4</sup> cells/cm<sup>2</sup> in a poly-<sc>d</sc>-lysine-coated 18-well chambered coverslip (Ibidi).
+The following day (day 2), cells were transfected with a 10×
+solution of 3:1 mixture of Gqi5/Optifect Transfection Reagent (Thermo)
+in unsupplemented DMEM. On day 3, the transfection media was removed
+and calcium-sensitive dye loading was performed following the protocol
+of the Fluo-4 Direct Calcium Assay Kit (Invitrogen). 5× drug
+stimulation solutions were prepared in filter-sterilized HBSS. Once
+Fluo-4 loading was complete, a time series acquisition at a rate of
+1 fps was recorded using a Zeiss LSM 980 with Airyscan 2. Basal fluorescence
+was recorded for 20 s, followed by the addition of drug solution to
+a 1× final concentration and acquisition for an additional 40
+s. Results in the form of fold fluorescence increase over basal were
+averaged over 50 cells in ImageJ (NIH), and GraphPad Prism was used
+for the analysis of data.</p></sec><sec id="sec4.6"><label>4.6</label><title>β Arrestin Assay</title><p>HTLA cells
+were a gift from the laboratory of G. Barnea and were maintained in
+DMEM supplemented with 10% FBS, 100 U/mL penicillin, 100 μg/mL
+streptomycin, 2 μg/mL puromycin, 100 μg/mL hygromycin
+B, and 100 μg/mL G418 in a humidified atmosphere at 37 °C
+in 5% CO<sub>2</sub>. On day 1, cells were plated at a density of
+1 × 10<sup>5</sup> cells/cm<sup>2</sup> in a black wall, clear-bottom
+96-well plate (Nunc). The following day (day 2), cells were transfected
+with a 10× solution of 3:1 mixture of DRD2-TANGO/Optifect Transfection
+Reagent (Thermo) in unsupplemented DMEM. On day 3, 1× drug stimulation
+solutions were prepared in filter-sterilized unsupplemented DMEM.
+The transfection media was shaken or aspirated from the wells, and
+drug stimulation solutions were gently added. On day 4, drug solutions
+were removed from one well every 10 s (to maintain consistency of
+incubation time) and 50 μL per well of Bright-Glo solution (Promega)
+diluted 20-fold in HBSS was added. After incubation for 2 min at room
+temperature, luminescence was counted with an integration time of
+10 s in a Spectramax i3x plate reader (Molecular Devices).</p></sec><sec id="sec4.7"><label>4.7</label><title>Photo-Cross-Linking of DRD2-Expressing 293T
+Cells and Primary Neurons with Probes</title><p>For all irradiation
+experiments, a Chemglass Biogrow CLS-1625 UV Lamp (New Jersey) was
+used and set to an irradiation wavelength of 365 nm, with a lamp power
+of 6 W. All samples were irradiated for 30 min at approximately 2
+cm from the lamp.</p></sec><sec id="sec4.8"><label>4.8</label><title>Click Chemistry Conjugation and Microscopy</title><p>HEK293T cells and a stable HEK293T-derived cell line-expressing
+DRD2-Strep Tag II fusion were maintained in DMEM supplemented with
+10% FBS, 100 U/mL penicillin, and 100 μg/mL streptomycin in
+a humidified atmosphere at 37 °C in 5% CO<sub>2</sub>. Cells
+were plated at a density of 4 × 10<sup>4</sup> cells/cm<sup>2</sup> in a poly-<sc>d</sc>-lysine-coated 18-well chambered coverslip (Ibidi)
+and allowed to grow to a 70% confluency. Probe solutions at a concentration
+of 5 μM were prepared in sterile-filtered HBSS. Media was removed
+from the wells, and probe solutions were added and allowed to incubate
+for 2 min. The probe solutions were removed, and the cells were washed
+twice with HBSS and irradiated with a 365 nm UV lamp (8 W, 2 cm distance)
+for 30 min at room temperature. The HBSS was removed, and the cells
+were fixed in 4% paraformaldehyde solution in PBS (15 min at room
+temperature), washed twice with PBS, and permeabilized in 0.2% Tween-20
+in PBS for 20 min at room temperature. Permeabilized cells were then
+blocked for 1 h at room temperature, then treated with freshly premixed
+Click-iT Kit (Invitrogen) reaction buffer (1× reaction buffer,
+5 μM AF555 picolyl azide (AAT Bioquest), 100:0 CuSO<sub>4</sub>/copper protectant, 1× reaction buffer additive), and incubated
+in the dark with constant shaking for 30 min at room temperature.
+The cells were then washed 3 times with TBS with 3% BSA and incubated
+with 1 μg/mL Anti-Strep Tag II rabbit polyclonal antibody (Abcam,
+ab76949) in TBS with 3% BSA overnight at 4 °C. The primary antibody
+solution was then removed, and the cells were washed 3 times with
+a 5 min TBS incubation. The cells were then incubated with a 0.1 μg/mL
+Alexa Fluor 488 conjugated goat antirabbit IgG (Abcam, ab150077) in
+TBS with 3% BSA for 1 h at room temperature with constant shaking.
+The cells were then washed 3 times with TBS and imaged for Alexa Fluor
+488 fluorescence and AF555 fluorescence using a Zeiss LSM 980 with
+Airyscan 2. Images were processed using Fiji (NIH).</p></sec><sec id="sec4.9"><label>4.9</label><title>Western Blot</title><p>A stable HEK293T-derived
+cell line-expressing DRD2-Strep Tag II fusion was maintained in DMEM
+supplemented with 10% FBS, 100 U/mL penicillin, and 100 μg/mL
+streptomycin in a humidified atmosphere at 37 °C in 5% CO<sub>2</sub>. Cells were plated at a density of 4 × 10<sup>4</sup> cells/cm<sup>2</sup> in T300 tissue culture flasks (CellTreat) and
+allowed to grow to an 80% confluency. At confluency, media was removed
+and cells were washed once with cold HBSS, followed by incubation
+for 15 min in cold HBSS with 0.53 mM EDTA. Following incubation, cells
+were scraped off of the bottom of the flask and the cell suspension
+was transferred to a 15 mL conical tube and then pelleted at 500<italic toggle="yes">g</italic> for 5 min. The supernatant was removed, and the cell pellet
+was resuspended in HBSS followed by centrifugation at 500<italic toggle="yes">g</italic> for 5 min. Probe solutions (<bold>5</bold>, <bold>7</bold>, and <bold>16</bold>) at a concentration of 100 nM and competitor (ropinirole
+or pramipexole) at a concentration of 50 μM were prepared in
+both sterile-filtered HBSS. The supernatant of the cell pellet was
+removed, and the cells were resuspended in probe solution and incubated
+at room temperature for 2 min followed by centrifugation at 500<italic toggle="yes">g</italic> for 5 min. The cell pellet was resuspended in either HBSS
+or 50 μM competitor solution in HBSS and irradiated with a 365
+nm UV lamp (8 W, 2 cm distance) for 30 min at room temperature. The
+cells were then pelleted at 500<italic toggle="yes">g</italic> for 5 min, and the
+supernatant was removed. Membrane fractionation was performed following
+the MEM-PER Membrane Protein Extraction Kit (Thermo). The solubilized
+membrane fraction was incubated with hydrophilic streptavidin magnetic
+beads (NEB) for 1 h at room temperature. The flow-through was removed,
+and the beads were washed twice with PBS. The beads were then treated
+with freshly premixed Click-iT Kit (Invitrogen) reaction buffer (1×
+reaction buffer, 5 μM AF555 picolyl azide (AAT Bioquest), 100:0
+CuSO<sub>4</sub>:Copper Protectant, 1× reaction buffer additive)
+and incubated in the dark with constant shaking for 30 min at room
+temperature. The captured proteins were eluted by incubation in 6
+M urea SDS-PAGE loading buffer (6 M urea, 200 mM tris, 4% SDS, 20%
+glycerol, 2% β-mercaptoethanol, 20 mM EDTA, 0.04% bromophenol
+blue, pH 7.4) at 65 °C for 10 min. Samples were then separated
+via SDS-PAGE using a NuPAGE 4–12% bis–tris precast gel
+(Invitrogen). The gel was then transferred to a PVDF membrane via
+an iBlot 2 gel transfer device, and the membrane was blocked for 1
+h at room temperature in TBST with 5% BSA. Following blocking, the
+membrane was incubated with either 1 μg/mL Anti-Strep Tag II
+rabbit polyclonal antibody (Abcam, ab76949) or 2 μg/mL Anti-DRD2
+rabbit polyclonal antibody (AbClonal, A12930) in TBST with 5% BSA
+overnight at 4 °C. The primary antibody solution was removed,
+and the membrane was washed 3 times with a 5 min TBST incubation.
+The membrane was then incubated with 0.1 μg/mL IRdye680RD conjugated
+goat antirabbit IgG (Abcam, ab216777) in TBST with 5% BSA for 1 h
+at room temperature with constant shaking. The membrane was washed
+3 times with TBST and imaged using an Azure Sapphire Biomolecular
+Imager. Images were processed using Fiji (NIH).</p></sec><sec id="sec4.10"><label>4.10</label><title>Photoaffinity Quantification Using FACS</title><p>HEK293T cells and a stable HEK293T-derived cell line-expressing
+DRD2-Strep Tag II fusion were maintained in DMEM supplemented with
+10% FBS, 100 U/mL penicillin, and 100 μg/mL streptomycin in
+a humidified atmosphere at 37 °C in 5% CO<sub>2</sub>. Cells
+were plated at a density of 4 × 10<sup>4</sup> cells/cm<sup>2</sup> in T75 tissue culture flasks (CellTreat) and allowed to grow to
+an 80% confluency. At confluency, media was removed and cells were
+washed once with cold HBSS, followed by incubation for 15 min in cold
+HBSS with 0.53 mM EDTA. Following incubation, cells were scraped off
+of the bottom of the flask and the cell suspension was transferred
+to a 15 mL conical tube and then pelleted at 500<italic toggle="yes">g</italic> for 5 min. The supernatant was removed, and the cell pellet was
+resuspended in HBSS followed by centrifugation at 500<italic toggle="yes">g</italic> for 5 min. Probe solutions at a concentration of 100 nM were prepared
+in sterile-filtered HBSS. The supernatant of the cell pellet was removed,
+and the cells were resuspended in probe solution and incubated at
+room temperature for 2 min followed by centrifugation at 500<italic toggle="yes">g</italic> for 5 min. The cell pellet was then washed twice with
+HBSS and irradiated with a 365 nm UV lamp (8 W, 2 cm distance) for
+30 min at room temperature. The cells were then pelleted at 500<italic toggle="yes">g</italic> for 5 min, the supernatant was removed, and the cell pellet
+was fixed in 4% paraformaldehyde solution in PBS (15 min at room temperature),
+washed twice with PBS, and permeabilized in 0.2% Tween-20 in PBS for
+20 min at room temperature. Permeabilized cells were then incubated
+in PBS with 5% BSA for 1 h at room temperature and then treated with
+freshly premixed Click-iT Kit (Invitrogen) reaction buffer (1×
+reaction buffer, 5 μM AF555 picolyl azide (AAT Bioquest), 100:0
+CuSO<sub>4</sub>:Copper Protectant, 1× reaction buffer additive)
+and incubated in the dark with constant shaking for 30 min at room
+temperature. The cells were then washed 3 times with PBS with 5% BSA
+and analyzed with a BD Accuri C6 flow cytometer. Samples were gated
+on forward scatter and side scatter to exclude cell debris and aggregates,
+and red channel fluorescence was analyzed for the percent of events
+with increased fluorescence over basal.</p></sec><sec id="sec4.11"><label>4.11</label><title>LC/MS Sample Prep of DRD2 Stable Cell Line
+with Probe 5 or 7</title><p>HEK293T cells and a stable HEK293T-derived
+cell line-expressing DRD2-Strep Tag II fusion were maintained in DMEM
+supplemented with 10% FBS, 100 U/mL penicillin, and 100 μg/mL
+streptomycin in a humidified atmosphere at 37 °C in 5% CO<sub>2</sub>. Cells were plated at a density of 4 × 10<sup>4</sup> cells/cm<sup>2</sup> in T300 tissue culture flasks (CellTreat) and
+allowed to grow to an 80% confluency. At confluency, media was removed,
+and cells were washed once with cold HBSS, followed by incubation
+for 15 min in cold HBSS. Following incubation, cells were scraped
+off of the bottom of the flask and the cell suspension was transferred
+to a 50 mL conical tube and then pelleted at 500<italic toggle="yes">g</italic> for 5 min. Solutions containing a 30 μM probe were prepared
+in sterile-filtered HBSS. The supernatant of the cell pellet was removed,
+and the cells were resuspended in probe solution and incubated at
+room temperature for 2 min followed by centrifugation at 500<italic toggle="yes">g</italic> for 5 min. The cell pellet was then resuspended in HBSS
+and irradiated with a 365 nm UV lamp (8 W, 2 cm distance) for 30 min
+at room temperature. The cells were then pelleted at 500<italic toggle="yes">g</italic> for 5 min, and the supernatant was removed. Membrane fractionation
+was performed following the MEM-PER Membrane Protein Extraction Kit
+(Thermo). The solubilized membrane fraction was incubated with hydrophilic
+streptavidin magnetic beads (NEB) for 1 h at room temperature. The
+flow-through was removed, and the beads were washed twice with PBS.</p></sec><sec id="sec4.12"><label>4.12</label><title>Rat Whole Brain Photo-Cross-Linking</title><p>To prepare the homogenate, adult rat brain tissue was microdissected
+and the olfactory bulb was discarded and sliced into 1 mm pieces.
+The pieces were suspended in a phosphate-based NP-40 lysis buffer
+(150 mM NaCl, 50 mM phosphate, 1% NP-40, pH 8.0), homogenized with
+a handheld homogenizer (IKA T-18 digital homogenizer), and incubated
+on ice for 30 min. The homogenate was then cleared via centrifugation
+(16,000<italic toggle="yes">g</italic>, 20 min), and the supernatant was reserved.
+The total protein concentration was determined via BCA assay (Pierce)
+and adjusted to 6 mg/mL. Probe solutions at a concentration of 5 mM
+were prepared in sterile-filtered HBSS and were added to protein solutions
+to a final concentration of 50 μM. Samples were inverted 3×
+to mix and irradiated with a 365 nm UV lamp (8 W, 2 cm distance) for
+30 min at room temperature. Samples were then buffer-swapped (10k
+MWCO, Pierce) into fresh phosphate-based NP-40 lysis buffer and freshly
+premixed Click-iT Kit (Invitrogen) reaction buffer (1× reaction
+buffer, 50 μM PC biotin azide (Click Chemistry Tools), 70:30
+CuSO<sub>4</sub>/copper protectant, 1× reaction buffer additive)
+and incubated in the dark with constant shaking for 30 min at room
+temperature. Samples were then buffer-swapped (10k MWCO, Pierce) into
+fresh phosphate-based NP-40 lysis buffer and incubated with hydrophilic
+streptavidin magnetic beads (NEB) for 1 h at room temperature. The
+flow-through was removed, and the beads were washed twice with PBS.
+The protein was then eluted into PBS (150 mM NaCl, 20 mM phosphate,
+pH 8.0) by 365 nm irradiation (8 W, 2 cm distance) and submitted for
+LC-MS processing.</p></sec><sec id="sec4.13"><label>4.13</label><title>Sample Processing for Mass Spectrometry</title><p>Samples were reduced and alkylated by sequentially adding TCEP
+and iodoacetamide to final concentrations of 5 and 10 mM, respectively.
+The reaction was allowed to proceed in the dark for 25 min. Samples
+were digested with 125 ng of trypsin gold (Promega), overnight at
+37 °C. The following day, samples were acidified using trifluoroacetic
+acid (TFA, Sigma-Aldrich) to pH ≤ 3 and desalted using 2-core
+MCX stage tips (3M, 2241).<sup><xref ref-type="bibr" rid="ref77">77</xref></sup> The stage
+tips were activated with ACN followed by 3% ACN with 0.1% TFA. Next,
+samples were applied, followed by two washes with 3% ACN with 0.1%
+TFA and one wash with 65% ACN with 0.1% TFA. Peptides were eluted
+with 75 μL of 65% ACN with 5% NH<sub>4</sub>OH (Sigma-Aldrich)
+and dried.</p></sec><sec id="sec4.14"><label>4.14</label><title>LC/MS Methods</title><p>Samples were dissolved
+in 20 μL of water containing 2% acetonitrile and 0.5% formic
+acid, and 5 μL was diluted with 25 μL in a sample vial.
+Of this solution, 2 μL was injected onto a pulled tip nano-LC
+column with 75 μm inner diameter packed to 25 cm with 3 μm,
+120 Å, C18AQ particles (Dr. Maisch). The peptides were separated
+using a 60 min gradient from 3 to 28% acetonitrile, followed by a
+7 min ramp to 85% acetonitrile and a 3 min hold at 85% acetonitrile.
+The column was connected inline with an Orbitrap Lumos via a nanoelectrospray
+source operating at 2.2 kV. The mass spectrometer was operated in
+data-dependent top speed mode with a cycle time of 2.5 s. MS<sup>1</sup> scans were collected at a 120,000 resolution with a maximum injection
+time of 50 ms. Dynamic exclusion was applied for 15 s. HCD fragmentation
+was used followed by MS<sup>2</sup> scans in the ion trap with a 35
+ms maximum injection time.</p></sec><sec id="sec4.15"><label>4.15</label><title>Database Searching and Label-Free Quantification</title><p>The MS data was searched using SequestHT in Proteome Discoverer
+(version 2.4, Thermo Scientific) against a human protein database
+(Uniprot, containing 20392 reviewed entries, retrieved 5/27/2021)
+and a list of common laboratory contaminant proteins (Thermo Scientific,
+298 entries, 2015). Enzyme specificity for trypsin was set to semitryptic
+with up to two missed cleavages. Precursor and product ion mass tolerances
+were 10 ppm and 0.6 Da, respectively. Cysteine carbamidomethylation
+was set as a fixed modification. Methionine oxidation, protein N-terminal
+acetylation, and the mass of the appropriate photoaffinity tag, allowed
+on all 20 proteogenic amino acids, were set as variable modification.
+The output was filtered using the Percolator algorithm with a strict
+FDR set to 0.01.</p></sec></sec></body><back><notes id="notes-1" notes-type="si"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/10.1021/acschemneuro.2c00544?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acschemneuro.2c00544</ext-link>.<list id="silist" list-type="simple"><list-item><p>General chemistry procedures; Western blots; bioinformatic
+pathway lists and local network analyses; and NMR spectra (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_001.pdf">PDF</ext-link>)</p></list-item><list-item><p>Primary mass
+spec peak lists, peptide sequence, and
+protein ID and ID confidence for probe 5 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_002.xlsx">ELSX</ext-link>)</p></list-item><list-item><p>Primary mass spec peak lists, peptide
+sequence, and
+protein ID and ID confidence for probe 7 (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acschemneuro.2c00544/suppl_file/cn2c00544_si_003.xlsx">XLSX</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="cn2c00544_si_001.pdf" position="float" orientation="portrait"><caption><p>cn2c00544_si_001.pdf</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile2" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="cn2c00544_si_002.xlsx" position="float" orientation="portrait"><caption><p>cn2c00544_si_002.xlsx</p></caption></media></supplementary-material><supplementary-material content-type="local-data" id="sifile3" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="cn2c00544_si_003.xlsx" position="float" orientation="portrait"><caption><p>cn2c00544_si_003.xlsx</p></caption></media></supplementary-material></sec><notes notes-type="" id="notes-2"><title>Author Contributions</title><p>Experiments
+were carried out by S.T.K., E.J.D., R.G.F., D.J.G., and V.N.Z. The
+concept and experiments were designed by R.C.S. LC-MS and Proteome
+Explorer data analysis were performed by E.d.J. Data was analyzed
+by R.C.S., S.T.K., and E.J.D. The manuscript was written by R.C.S.
+with contributions from S.T.K. and E.J.D. All authors approved the
+final version of the article.</p></notes><notes notes-type="COI-statement" id="NOTES-d14e1831-autogenerated"><p>The authors declare no
+competing financial interest.</p></notes><ack><title>Acknowledgments</title><p>The authors thank
+and acknowledge Prof. Stephanie Cologna
+(University of Illinois, Chicago) for invaluable technical advice,
+Prof. Laura Sanchez (University of California, Santa Cruz) for connecting
+R.C.S. and Prof. Cologna, and the Blatt Bioimaging Center at Syracuse
+University for use of the LSM 980, funded by grant NIH S10 OD026946-01A1.
+The authors acknowledge BioRender for figure generation.</p></ack><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="book" id="cit1"><person-group person-group-type="allauthors"><name name-style="western"><surname>Stahl</surname><given-names>S. M.</given-names></name></person-group><source>Stahl’s Essential
+Psychopharmacology: Neuroscientific Basis and Practical Application</source>, <edition>4</edition>th ed.; <publisher-name>Cambridge University
+Press</publisher-name>: <publisher-loc>Cambridge; New York</publisher-loc>, <year>2013</year>.</mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Xin</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Fan</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Guo</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>J.</given-names></name>
+<article-title>Identification of Functional Divergence
+Sites in Dopamine Receptors of Vertebrates</article-title>. <source>Comput. Biol. Chem.</source>
+<year>2019</year>, <volume>83</volume>, <elocation-id>107140</elocation-id><pub-id pub-id-type="doi">10.1016/j.compbiolchem.2019.107140</pub-id>.<pub-id pub-id-type="pmid">31715491</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Martel</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Gatti McArthur</surname><given-names>S.</given-names></name>
+<article-title>Dopamine Receptor
+Subtypes, Physiology and Pharmacology:
+New Ligands and Concepts in Schizophrenia</article-title>. <source>Front.
+Pharmacol.</source>
+<year>2020</year>, <volume>11</volume>, <elocation-id>1003</elocation-id><pub-id pub-id-type="doi">10.3389/fphar.2020.01003</pub-id>.<pub-id pub-id-type="pmid">32765257</pub-id><pub-id pub-id-type="pmcid">PMC7379027</pub-id></mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Kebabian</surname><given-names>J. W.</given-names></name>; <name name-style="western"><surname>Calne</surname><given-names>D. B.</given-names></name>
+<article-title>Multiple Receptors
+for Dopamine</article-title>. <source>Nature</source>
+<year>1979</year>, <volume>277</volume>, <fpage>93</fpage>–<lpage>96</lpage>. <pub-id pub-id-type="doi">10.1038/277093a0</pub-id>.<pub-id pub-id-type="pmid">215920</pub-id></mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Ariano</surname><given-names>M. A.</given-names></name>; <name name-style="western"><surname>Monsma</surname><given-names>F. J.</given-names></name>; <name name-style="western"><surname>Barton</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Kang</surname><given-names>H. C.</given-names></name>; <name name-style="western"><surname>Haugland</surname><given-names>R. P.</given-names></name>; <name name-style="western"><surname>Sibley</surname><given-names>D. R.</given-names></name>
+<article-title>Direct Visualization and Cellular Localization of D1
+and D2 Dopamine Receptors in Rat Forebrain by Use of Fluorescent Ligands</article-title>. <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>1989</year>, <volume>86</volume>, <fpage>8570</fpage>–<lpage>8574</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.86.21.8570</pub-id>.<pub-id pub-id-type="pmid">2479025</pub-id><pub-id pub-id-type="pmcid">PMC298324</pub-id></mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="book" id="cit6"><person-group person-group-type="allauthors"><name name-style="western"><surname>Boyd</surname><given-names>K. N.</given-names></name>; <name name-style="western"><surname>Mailman</surname><given-names>R. B.</given-names></name></person-group><article-title>Dopamine Receptor
+Signaling and Current and Future Antipsychotic Drugs</article-title>. In <source>Current Antipsychotics</source>; <person-group person-group-type="editor"><name name-style="western"><surname>Gross</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Geyer</surname><given-names>M.
+A.</given-names></name></person-group>, Eds.; <publisher-name>Handbook
+of Experimental Pharmacology; Springer Berlin Heidelberg</publisher-name>: <publisher-loc>Berlin, Heidelberg</publisher-loc>, <year>2012</year>; Vol. <volume>212</volume>, pp <fpage>53</fpage>–<lpage>86</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/978-3-642-25761-2_3</pub-id><pub-id pub-id-type="pmcid">PMC4711768</pub-id><pub-id pub-id-type="pmid">23129328</pub-id></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Wang</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Mach</surname><given-names>R. H.</given-names></name>; <name name-style="western"><surname>Luedtke</surname><given-names>R. R.</given-names></name>; <name name-style="western"><surname>Reichert</surname><given-names>D. E.</given-names></name>
+<article-title>Subtype Selectivity
+of Dopamine Receptor Ligands: Insights from Structure and Ligand-Based
+Methods</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2010</year>, <volume>50</volume>, <fpage>1970</fpage>–<lpage>1985</lpage>. <pub-id pub-id-type="doi">10.1021/ci1002747</pub-id>.<pub-id pub-id-type="pmid">20936866</pub-id><pub-id pub-id-type="pmcid">PMC4022043</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Michino</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Beuming</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Donthamsetti</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Newman</surname><given-names>A. H.</given-names></name>; <name name-style="western"><surname>Javitch</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Shi</surname><given-names>L.</given-names></name>
+<article-title>What Can Crystal Structures of Aminergic Receptors Tell Us about
+Designing Subtype-Selective Ligands?</article-title>. <source>Pharmacol.
+Rev.</source>
+<year>2015</year>, <volume>67</volume>, <fpage>198</fpage>–<lpage>213</lpage>. <pub-id pub-id-type="doi">10.1124/pr.114.009944</pub-id>.<pub-id pub-id-type="pmid">25527701</pub-id><pub-id pub-id-type="pmcid">PMC4279073</pub-id></mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Moritz</surname><given-names>A. E.</given-names></name>; <name name-style="western"><surname>Free</surname><given-names>R. B.</given-names></name>; <name name-style="western"><surname>Sibley</surname><given-names>D. R.</given-names></name>
+<article-title>Advances
+and Challenges in the Search
+for D2 and D3 Dopamine Receptor-Selective Compounds</article-title>. <source>Cell. Signalling</source>
+<year>2018</year>, <volume>41</volume>, <fpage>75</fpage>–<lpage>81</lpage>. <pub-id pub-id-type="doi">10.1016/j.cellsig.2017.07.003</pub-id>.<pub-id pub-id-type="pmid">28716664</pub-id><pub-id pub-id-type="pmcid">PMC5722689</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Yin</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>K.-Y. M.</given-names></name>; <name name-style="western"><surname>Clark</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Hijazi</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kumari</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Bai</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Sunahara</surname><given-names>R. K.</given-names></name>; <name name-style="western"><surname>Barth</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Rosenbaum</surname><given-names>D. M.</given-names></name>
+<article-title>Structure
+of a D2 Dopamine Receptor–G-Protein Complex in a Lipid Membrane</article-title>. <source>Nature</source>
+<year>2020</year>, <volume>584</volume>, <fpage>125</fpage>–<lpage>129</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-020-2379-5</pub-id>.<pub-id pub-id-type="pmid">32528175</pub-id><pub-id pub-id-type="pmcid">PMC7415663</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Fan</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Tan</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Qi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Nie</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Luo</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>S.</given-names></name>
+<article-title>Haloperidol
+Bound D2 Dopamine Receptor
+Structure Inspired the Discovery of Subtype Selective Ligands</article-title>. <source>Nat. Commun.</source>
+<year>2020</year>, <volume>11</volume>, <elocation-id>1074</elocation-id><pub-id pub-id-type="doi">10.1038/s41467-020-14884-y</pub-id>.<pub-id pub-id-type="pmid">32103023</pub-id><pub-id pub-id-type="pmcid">PMC7044277</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Smith</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Collins</surname><given-names>I.</given-names></name>
+<article-title>Photoaffinity Labeling
+in Target- and Binding-Site
+Identification</article-title>. <source>Future Med. Chem.</source>
+<year>2015</year>, <volume>7</volume>, <fpage>159</fpage>–<lpage>183</lpage>. <pub-id pub-id-type="doi">10.4155/fmc.14.152</pub-id>.<pub-id pub-id-type="pmid">25686004</pub-id><pub-id pub-id-type="pmcid">PMC4413435</pub-id></mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Cravatt</surname><given-names>B. F.</given-names></name>; <name name-style="western"><surname>Wright</surname><given-names>A. T.</given-names></name>; <name name-style="western"><surname>Kozarich</surname><given-names>J. W.</given-names></name>
+<article-title>Activity-Based Protein Profiling:
+From Enzyme Chemistry to Proteomic Chemistry</article-title>. <source>Annu. Rev. Biochem.</source>
+<year>2008</year>, <volume>77</volume>, <fpage>383</fpage>–<lpage>414</lpage>. <pub-id pub-id-type="doi">10.1146/annurev.biochem.75.101304.124125</pub-id>.<pub-id pub-id-type="pmid">18366325</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Gao</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Mfuh</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Amako</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Woo</surname><given-names>C. M.</given-names></name>
+<article-title>Small Molecule Interactome
+Mapping by Photoaffinity Labeling Reveals Binding Site Hotspots for
+the NSAIDs</article-title>. <source>J. Am. Chem. Soc.</source>
+<year>2018</year>, <volume>140</volume>, <fpage>4259</fpage>–<lpage>4268</lpage>. <pub-id pub-id-type="doi">10.1021/jacs.7b11639</pub-id>.<pub-id pub-id-type="pmid">29543447</pub-id></mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Soethoudt</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Alachouzos</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>van Rooden</surname><given-names>E. J.</given-names></name>; <name name-style="western"><surname>Moya-Garzón</surname><given-names>M. D.</given-names></name>; <name name-style="western"><surname>van den Berg</surname><given-names>R. J. B. H. N.</given-names></name>; <name name-style="western"><surname>Heitman</surname><given-names>L. H.</given-names></name>; <name name-style="western"><surname>van der
+Stelt</surname><given-names>M.</given-names></name>
+<article-title>Development of a Cannabinoid-Based Photoaffinity Probe to Determine
+the Δ<sup>8/9</sup> -Tetrahydrocannabinol Protein Interaction
+Landscape in Neuroblastoma Cells</article-title>. <source>Cannabis Cannabinoid
+Res.</source>
+<year>2018</year>, <volume>3</volume>, <fpage>136</fpage>–<lpage>151</lpage>. <pub-id pub-id-type="doi">10.1089/can.2018.0003</pub-id>.<pub-id pub-id-type="pmid">29992186</pub-id><pub-id pub-id-type="pmcid">PMC6038054</pub-id></mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Tackie-Yarboi</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Wisner</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Horton</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Chau</surname><given-names>T. Q. T.</given-names></name>; <name name-style="western"><surname>Reigle</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Funk</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>McCullumsmith</surname><given-names>R. E.</given-names></name>; <name name-style="western"><surname>Hall</surname><given-names>F. S.</given-names></name>; <name name-style="western"><surname>Williams</surname><given-names>F. E.</given-names></name>; <name name-style="western"><surname>Schiefer</surname><given-names>I. T.</given-names></name>
+<article-title>Combining Neurobehavioral
+Analysis and <italic toggle="yes">In Vivo</italic> Photoaffinity Labeling to Understand
+Protein Targets of Methamphetamine
+in Casper Zebrafish</article-title>. <source>ACS Chem. Neurosci.</source>
+<year>2020</year>, <volume>11</volume>, <fpage>2761</fpage>–<lpage>2773</lpage>. <pub-id pub-id-type="doi">10.1021/acschemneuro.0c00416</pub-id>.<pub-id pub-id-type="pmid">32786314</pub-id><pub-id pub-id-type="pmcid">PMC8356474</pub-id></mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Jack</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Leuenberger</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ruepp</surname><given-names>M.-D.</given-names></name>; <name name-style="western"><surname>Vernekar</surname><given-names>S. K. V.</given-names></name>; <name name-style="western"><surname>Thompson</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Braga-Lagache</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Heller</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Lochner</surname><given-names>M.</given-names></name>
+<article-title>Mapping the Orthosteric
+Binding Site of the Human 5-HT <sub>3</sub> Receptor Using Photo-Cross-Linking
+Antagonists</article-title>. <source>ACS Chem. Neurosci.</source>
+<year>2019</year>, <volume>10</volume>, <fpage>438</fpage>–<lpage>450</lpage>. <pub-id pub-id-type="doi">10.1021/acschemneuro.8b00327</pub-id>.<pub-id pub-id-type="pmid">30149702</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Yang</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Bu</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Suma</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Carnevale</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Grasty</surname><given-names>K. C.</given-names></name>; <name name-style="western"><surname>Loll</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Woll</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Bhanu</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Garcia</surname><given-names>B. A.</given-names></name>; <name name-style="western"><surname>Eckenhoff</surname><given-names>R. G.</given-names></name>; <name name-style="western"><surname>Covarrubias</surname><given-names>M.</given-names></name>
+<article-title>Binding Sites
+and the Mechanism of Action of Propofol
+and a Photoreactive Analogue in Prokaryotic Voltage-Gated Sodium Channels</article-title>. <source>ACS Chem. Neurosci.</source>
+<year>2021</year>, <volume>12</volume>, <fpage>3898</fpage>–<lpage>3914</lpage>. <pub-id pub-id-type="doi">10.1021/acschemneuro.1c00495</pub-id>.<pub-id pub-id-type="pmid">34607428</pub-id><pub-id pub-id-type="pmcid">PMC13014524</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Gregory</surname><given-names>K. J.</given-names></name>; <name name-style="western"><surname>Velagaleti</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Thal</surname><given-names>D. M.</given-names></name>; <name name-style="western"><surname>Brady</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Christopoulos</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Conn</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Lapinsky</surname><given-names>D. J.</given-names></name>
+<article-title>Clickable Photoaffinity Ligands for
+Metabotropic Glutamate Receptor 5 Based on Select Acetylenic Negative
+Allosteric Modulators</article-title>. <source>ACS Chem. Biol.</source>
+<year>2016</year>, <volume>11</volume>, <fpage>1870</fpage>–<lpage>1879</lpage>. <pub-id pub-id-type="doi">10.1021/acschembio.6b00026</pub-id>.<pub-id pub-id-type="pmid">27115427</pub-id><pub-id pub-id-type="pmcid">PMC4981245</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Niznik</surname><given-names>H. B.</given-names></name>; <name name-style="western"><surname>Guan</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Neumeyer</surname><given-names>J. L.</given-names></name>; <name name-style="western"><surname>Seeman</surname><given-names>P.</given-names></name>
+<article-title>A Photoaffinity Ligand
+for Dopamine D2 Receptors: Azidoclebopride</article-title>. <source>Mol. Pharmacol.</source>
+<year>1985</year>, <volume>27</volume>, <fpage>193</fpage>–<lpage>199</lpage>.<pub-id pub-id-type="pmid">3969068</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Niznik</surname><given-names>H. B.</given-names></name>; <name name-style="western"><surname>Dumbrille-Ross</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Guan</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Neumeyer</surname><given-names>J. L.</given-names></name>; <name name-style="western"><surname>Seeman</surname><given-names>P.</given-names></name>
+<article-title>Dopamine D2
+Receptors Photolabeled by Iodo-Azido-Clebopride</article-title>. <source>Neurosci. Lett.</source>
+<year>1985</year>, <volume>55</volume>, <fpage>267</fpage>–<lpage>272</lpage>. <pub-id pub-id-type="doi">10.1016/0304-3940(85)90446-x</pub-id>.<pub-id pub-id-type="pmid">3159976</pub-id></mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Burton</surname><given-names>N. R.</given-names></name>; <name name-style="western"><surname>Kim</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Backus</surname><given-names>K. M.</given-names></name>
+<article-title>Photoaffinity
+Labelling Strategies for Mapping the
+Small Molecule–Protein Interactome</article-title>. <source>Org.
+Biomol. Chem.</source>
+<year>2021</year>, <volume>19</volume>, <fpage>7792</fpage>–<lpage>7809</lpage>. <pub-id pub-id-type="doi">10.1039/D1OB01353J</pub-id>.<pub-id pub-id-type="pmid">34549230</pub-id><pub-id pub-id-type="pmcid">PMC8489259</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>O’Brien</surname><given-names>J. G.
+K.</given-names></name>; <name name-style="western"><surname>Jemas</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Asare-Okai</surname><given-names>P. N.</given-names></name>; <name name-style="western"><surname>am Ende</surname><given-names>C. W.</given-names></name>; <name name-style="western"><surname>Fox</surname><given-names>J. M.</given-names></name>
+<article-title>Probing
+the Mechanism of Photoaffinity Labeling by Dialkyldiazirines through
+Bioorthogonal Capture of Diazoalkanes</article-title>. <source>Org.
+Lett.</source>
+<year>2020</year>, <volume>22</volume>, <fpage>9415</fpage>–<lpage>9420</lpage>. <pub-id pub-id-type="doi">10.1021/acs.orglett.0c02714</pub-id>.<pub-id pub-id-type="pmid">33259213</pub-id><pub-id pub-id-type="pmcid">PMC7802889</pub-id></mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Hill</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Robertson</surname><given-names>A. A. B.</given-names></name>
+<article-title>Fishing
+for Drug Targets: A Focus on Diazirine Photoaffinity
+Probe Synthesis</article-title>. <source>J. Med. Chem.</source>
+<year>2018</year>, <volume>61</volume>, <fpage>6945</fpage>–<lpage>6963</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jmedchem.7b01561</pub-id>.<pub-id pub-id-type="pmid">29683660</pub-id></mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>West</surname><given-names>A. V.</given-names></name>; <name name-style="western"><surname>Muncipinto</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>H.-Y.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>A. C.</given-names></name>; <name name-style="western"><surname>Labenski</surname><given-names>M. T.</given-names></name>; <name name-style="western"><surname>Jones</surname><given-names>L. H.</given-names></name>; <name name-style="western"><surname>Woo</surname><given-names>C. M.</given-names></name>
+<article-title>Labeling Preferences of Diazirines
+with Protein Biomolecules</article-title>. <source>J. Am. Chem. Soc.</source>
+<year>2021</year>, <volume>143</volume>, <fpage>6691</fpage>–<lpage>6700</lpage>. <pub-id pub-id-type="doi">10.1021/jacs.1c02509</pub-id>.<pub-id pub-id-type="pmid">33876925</pub-id><pub-id pub-id-type="pmcid">PMC11647638</pub-id></mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>Fuentes</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Pineda</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Venkata</surname><given-names>K.</given-names></name>
+<article-title>Comprehension of Top
+200 Prescribed
+Drugs in the US as a Resource for Pharmacy Teaching, Training and
+Practice</article-title>. <source>Pharmacy</source>
+<year>2018</year>, <volume>6</volume>, <fpage>43</fpage><pub-id pub-id-type="doi">10.3390/pharmacy6020043</pub-id>.<pub-id pub-id-type="pmcid">PMC6025009</pub-id><pub-id pub-id-type="pmid">29757930</pub-id></mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="weblink" id="cit27"><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.mayoclinic.org/drugs-supplements/ropinirole-oral-route/side-effects/drg-20066810">https://www.mayoclinic.org/drugs-supplements/ropinirole-oral-route/side-effects/drg-20066810</uri>.</mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="weblink" id="cit28"><uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.mayoclinic.org/drugs-supplements/pramipexole-oral-route/side-effects/drg-20065603">https://www.mayoclinic.org/drugs-supplements/pramipexole-oral-route/side-effects/drg-20065603</uri>.</mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>Lipford</surname><given-names>M. C.</given-names></name>; <name name-style="western"><surname>Silber</surname><given-names>M. H.</given-names></name>
+<article-title>Long-Term Use of
+Pramipexole in the Management of Restless
+Legs Syndrome</article-title>. <source>Sleep Med.</source>
+<year>2012</year>, <volume>13</volume>, <fpage>1280</fpage>–<lpage>1285</lpage>. <pub-id pub-id-type="doi">10.1016/j.sleep.2012.08.004</pub-id>.<pub-id pub-id-type="pmid">23036265</pub-id></mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Gallagher</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Lavanchy</surname><given-names>P. G.</given-names></name>; <name name-style="western"><surname>Wilson</surname><given-names>J. W.</given-names></name>; <name name-style="western"><surname>Hieble</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>DeMarinis</surname><given-names>R. M.</given-names></name>
+<article-title>4-[2-(Di-n-Propylamino)Ethyl]-2(3H)-Indolone:
+A Prejunctional Dopamine Receptor Agonist</article-title>. <source>J.
+Med. Chem.</source>
+<year>1985</year>, <volume>28</volume>, <fpage>1533</fpage>–<lpage>1536</lpage>. <pub-id pub-id-type="doi">10.1021/jm00148a028</pub-id>.<pub-id pub-id-type="pmid">4045928</pub-id></mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>DeMarinis</surname><given-names>R. M.</given-names></name>; <name name-style="western"><surname>Hall</surname><given-names>R. F.</given-names></name>; <name name-style="western"><surname>Franz</surname><given-names>R. G.</given-names></name>; <name name-style="western"><surname>Webster</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Huffman</surname><given-names>W. F.</given-names></name>; <name name-style="western"><surname>Schwartz</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>Kaiser</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Ross</surname><given-names>S. T.</given-names></name>; <name name-style="western"><surname>Gallagher</surname><given-names>G.</given-names></name>
+<article-title>Syntheses
+and in Vitro Evaluation of 4-(2-Aminoethyl)-2(3H)-Indolones and Related
+Compounds as Peripheral Prejunctional Dopamine Receptor Agonists</article-title>. <source>J. Med. Chem.</source>
+<year>1986</year>, <volume>29</volume>, <fpage>939</fpage>–<lpage>947</lpage>. <pub-id pub-id-type="doi">10.1021/jm00156a010</pub-id>.<pub-id pub-id-type="pmid">3712384</pub-id></mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Schneider</surname><given-names>C. S.</given-names></name>; <name name-style="western"><surname>Mierau</surname><given-names>J.</given-names></name>
+<article-title>Dopamine Autoreceptor
+Agonists: Resolution and Pharmacological
+Activity of 2,6-Diaminotetrahydrobenzothiazole and an Aminothiazole
+Analog of Apomorphine</article-title>. <source>J. Med. Chem.</source>
+<year>1987</year>, <volume>30</volume>, <fpage>494</fpage>–<lpage>498</lpage>. <pub-id pub-id-type="doi">10.1021/jm00386a009</pub-id>.<pub-id pub-id-type="pmid">3820220</pub-id></mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Jörg</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>May</surname><given-names>L. T.</given-names></name>; <name name-style="western"><surname>Mak</surname><given-names>F. S.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>K. C. K.</given-names></name>; <name name-style="western"><surname>Miller</surname><given-names>N. D.</given-names></name>; <name name-style="western"><surname>Scammells</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Capuano</surname><given-names>B.</given-names></name>
+<article-title>Synthesis and Pharmacological
+Evaluation
+of Dual Acting Ligands Targeting the Adenosine A <sub>2A</sub> and
+Dopamine D <sub>2</sub> Receptors for the Potential Treatment of Parkinson’s
+Disease</article-title>. <source>J. Med. Chem.</source>
+<year>2015</year>, <volume>58</volume>, <fpage>718</fpage>–<lpage>738</lpage>. <pub-id pub-id-type="doi">10.1021/jm501254d</pub-id>.<pub-id pub-id-type="pmid">25490054</pub-id></mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Das</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Vedachalam</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Luo</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Antonio</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Reith</surname><given-names>M. E. A.</given-names></name>; <name name-style="western"><surname>Dutta</surname><given-names>A. K.</given-names></name>
+<article-title>Development of a Highly Potent D <sub>2</sub> /D <sub>3</sub> Agonist and a Partial Agonist from Structure–Activity
+Relationship Study of <italic toggle="yes">N</italic><sup>6</sup> -(2-(4-(1 <italic toggle="yes">H</italic> -Indol-5-Yl)Piperazin-1-Yl)Ethyl)- <italic toggle="yes">N</italic><sup>6</sup> -Propyl-4,5,6,7-Tetrahydrobenzo[ <italic toggle="yes">d</italic>]Thiazole-2,6-Diamine
+Analogues: Implication in the Treatment of Parkinson’s Disease</article-title>. <source>J. Med. Chem.</source>
+<year>2015</year>, <volume>58</volume>, <fpage>9179</fpage>–<lpage>9195</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jmedchem.5b01031</pub-id>.<pub-id pub-id-type="pmid">26555041</pub-id><pub-id pub-id-type="pmcid">PMC6250127</pub-id></mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Jaen</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Caprathe</surname><given-names>B. W.</given-names></name>; <name name-style="western"><surname>Wise</surname><given-names>L. D.</given-names></name>; <name name-style="western"><surname>Smith</surname><given-names>S. J.</given-names></name>; <name name-style="western"><surname>Pugsley</surname><given-names>T. A.</given-names></name>; <name name-style="western"><surname>Heffner</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Meltzer</surname><given-names>L. T.</given-names></name>
+<article-title>Novel 4,5,6,7-Tetrahydrobenzothiazole
+Dopamine Agonists Display Very Low Stereoselectivity in Their Interaction
+with Dopamine Receptors</article-title>. <source>Bioorg. Med. Chem.
+Lett.</source>
+<year>1991</year>, <volume>1</volume>, <fpage>189</fpage>–<lpage>192</lpage>. <pub-id pub-id-type="doi">10.1016/S0960-894X(00)80249-8</pub-id>.</mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Sipos</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Mueller</surname><given-names>F. K. U.</given-names></name>; <name name-style="western"><surname>Lehmann</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Berényi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Antus</surname><given-names>S.</given-names></name>
+<article-title>Synthesis and Pharmacological Evaluation
+of Thiazole and Isothiazole
+Derived Apomorphines</article-title>. <source>Arch. Pharm. Chem. Life
+Sci.</source>
+<year>2009</year>, <volume>342</volume>, <fpage>557</fpage>–<lpage>568</lpage>. <pub-id pub-id-type="doi">10.1002/ardp.200900100</pub-id>.<pub-id pub-id-type="pmid">19714675</pub-id></mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>McRobb</surname><given-names>F. M.</given-names></name>; <name name-style="western"><surname>Crosby</surname><given-names>I. T.</given-names></name>; <name name-style="western"><surname>Yuriev</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Lane</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Capuano</surname><given-names>B.</given-names></name>
+<article-title>Homobivalent
+Ligands of the Atypical Antipsychotic Clozapine: Design, Synthesis,
+and Pharmacological Evaluation</article-title>. <source>J. Med. Chem.</source>
+<year>2012</year>, <volume>55</volume>, <fpage>1622</fpage>–<lpage>1634</lpage>. <pub-id pub-id-type="doi">10.1021/jm201420s</pub-id>.<pub-id pub-id-type="pmid">22243698</pub-id></mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>Jörg</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kaczor</surname><given-names>A. A.</given-names></name>; <name name-style="western"><surname>Mak</surname><given-names>F. S.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>K. C. K.</given-names></name>; <name name-style="western"><surname>Poso</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Miller</surname><given-names>N. D.</given-names></name>; <name name-style="western"><surname>Scammells</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Capuano</surname><given-names>B.</given-names></name>
+<article-title>Investigation of Novel
+Ropinirole Analogues: Synthesis, Pharmacological Evaluation and Computational
+Analysis of Dopamine D <sub>2</sub> Receptor Functionalized Congeners
+and Homobivalent Ligands</article-title>. <source>Med. Chem. Commun.</source>
+<year>2014</year>, <volume>5</volume>, <fpage>891</fpage>–<lpage>898</lpage>. <pub-id pub-id-type="doi">10.1039/C4MD00066H</pub-id>.</mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Hjerrild</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Tørring</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Poulsen</surname><given-names>T. B.</given-names></name>
+<article-title>Dehydration Reactions in Polyfunctional
+Natural Products</article-title>. <source>Nat. Prod. Rep.</source>
+<year>2020</year>, <volume>37</volume>, <fpage>1043</fpage>–<lpage>1064</lpage>. <pub-id pub-id-type="doi">10.1039/D0NP00009D</pub-id>.<pub-id pub-id-type="pmid">32319503</pub-id></mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="journal" id="cit40"><name name-style="western"><surname>Allen</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Roth</surname><given-names>B. L.</given-names></name>
+<article-title>Strategies to Discover Unexpected Targets for Drugs
+Active at G Protein–Coupled Receptors</article-title>. <source>Annu. Rev. Pharmacol. Toxicol.</source>
+<year>2011</year>, <volume>51</volume>, <fpage>117</fpage>–<lpage>144</lpage>. <pub-id pub-id-type="doi">10.1146/annurev-pharmtox-010510-100553</pub-id>.<pub-id pub-id-type="pmid">20868273</pub-id></mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="journal" id="cit41"><name name-style="western"><surname>Lefkowitz</surname><given-names>R. J.</given-names></name>; <name name-style="western"><surname>Shenoy</surname><given-names>S. K.</given-names></name>
+<article-title>Transduction of
+Receptor Signals by SS-Arrestins</article-title>. <source>Science</source>
+<year>2005</year>, <volume>308</volume>, <fpage>512</fpage>–<lpage>517</lpage>. <pub-id pub-id-type="doi">10.1126/science.1109237</pub-id>.<pub-id pub-id-type="pmid">15845844</pub-id></mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="journal" id="cit42"><name name-style="western"><surname>Usiello</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Baik</surname><given-names>J.-H.</given-names></name>; <name name-style="western"><surname>Rougé-Pont</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Picetti</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Dierich</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>LeMeur</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Piazza</surname><given-names>P. V.</given-names></name>; <name name-style="western"><surname>Borrelli</surname><given-names>E.</given-names></name>
+<article-title>Distinct Functions
+of the Two Isoforms of Dopamine D2 Receptors</article-title>. <source>Nature</source>
+<year>2000</year>, <volume>408</volume>, <fpage>199</fpage>–<lpage>203</lpage>. <pub-id pub-id-type="doi">10.1038/35041572</pub-id>.<pub-id pub-id-type="pmid">11089973</pub-id></mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Coward</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Chan</surname><given-names>S. D. H.</given-names></name>; <name name-style="western"><surname>Wada</surname><given-names>H. G.</given-names></name>; <name name-style="western"><surname>Humphries</surname><given-names>G. M.</given-names></name>; <name name-style="western"><surname>Conklin</surname><given-names>B. R.</given-names></name>
+<article-title>Chimeric G Proteins Allow a High-Throughput
+Signaling
+Assay of Gi-Coupled Receptors</article-title>. <source>Anal. Biochem.</source>
+<year>1999</year>, <volume>270</volume>, <fpage>242</fpage>–<lpage>248</lpage>. <pub-id pub-id-type="doi">10.1006/abio.1999.4061</pub-id>.<pub-id pub-id-type="pmid">10334841</pub-id></mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Kroeze</surname><given-names>W. K.</given-names></name>; <name name-style="western"><surname>Sassano</surname><given-names>M. F.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>X.-P.</given-names></name>; <name name-style="western"><surname>Lansu</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>McCorvy</surname><given-names>J. D.</given-names></name>; <name name-style="western"><surname>Giguère</surname><given-names>P. M.</given-names></name>; <name name-style="western"><surname>Sciaky</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Roth</surname><given-names>B. L.</given-names></name>
+<article-title>PRESTO-Tango
+as
+an Open-Source Resource for Interrogation of the Druggable Human GPCRome</article-title>. <source>Nat. Struct. Mol. Biol.</source>
+<year>2015</year>, <volume>22</volume>, <fpage>362</fpage>–<lpage>369</lpage>. <pub-id pub-id-type="doi">10.1038/nsmb.3014</pub-id>.<pub-id pub-id-type="pmid">25895059</pub-id><pub-id pub-id-type="pmcid">PMC4424118</pub-id></mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Barnea</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Strapps</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Herrada</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Berman</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Ong</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Kloss</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Axel</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>K. J.</given-names></name>
+<article-title>The Genetic Design
+of Signaling Cascades to Record Receptor Activation</article-title>. <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>2008</year>, <volume>105</volume>, <fpage>64</fpage>–<lpage>69</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.0710487105</pub-id>.<pub-id pub-id-type="pmid">18165312</pub-id><pub-id pub-id-type="pmcid">PMC2224232</pub-id></mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Yu</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>Y.-Z.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>Y.-B.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Y.-Y.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Yin</surname><given-names>D.-M.</given-names></name>
+<article-title>Genetic Labeling Reveals Temporal and Spatial Expression
+Pattern of D2 Dopamine Receptor in Rat Forebrain</article-title>. <source>Brain Struct. Funct.</source>
+<year>2019</year>, <volume>224</volume>, <fpage>1035</fpage>–<lpage>1049</lpage>. <pub-id pub-id-type="doi">10.1007/s00429-018-01824-2</pub-id>.<pub-id pub-id-type="pmid">30604007</pub-id><pub-id pub-id-type="pmcid">PMC6499762</pub-id></mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Zhou</surname><given-names>H.-Q.</given-names></name>; <name name-style="western"><surname>Zhuang</surname><given-names>L.-J.</given-names></name>; <name name-style="western"><surname>Bao</surname><given-names>H.-Q.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>S.-J.</given-names></name>; <name name-style="western"><surname>Dai</surname><given-names>F.-Y.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Yin</surname><given-names>D.-M.</given-names></name>
+<article-title>Olfactory Regulation
+by Dopamine and DRD2 Receptor in the Nose</article-title>. <source>Proc.
+Natl. Acad. Sci. U.S.A.</source>
+<year>2022</year>, <volume>119</volume>, <elocation-id>e2118570119</elocation-id><pub-id pub-id-type="doi">10.1073/pnas.2118570119</pub-id>.<pub-id pub-id-type="pmid">35263227</pub-id><pub-id pub-id-type="pmcid">PMC8931335</pub-id></mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Islam</surname><given-names>K. U. S.</given-names></name>; <name name-style="western"><surname>Meli</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Blaess</surname><given-names>S.</given-names></name>
+<article-title>The Development of the Mesoprefrontal
+Dopaminergic System in Health and Disease</article-title>. <source>Front.
+Neural Circuits</source>
+<year>2021</year>, <volume>15</volume>, <elocation-id>746582</elocation-id><pub-id pub-id-type="doi">10.3389/fncir.2021.746582</pub-id>.<pub-id pub-id-type="pmid">34712123</pub-id><pub-id pub-id-type="pmcid">PMC8546303</pub-id></mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="journal" id="cit49"><name name-style="western"><surname>Kash</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Jenkins</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Kelley</surname><given-names>J. C.</given-names></name>; <name name-style="western"><surname>Trudell</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Harrison</surname><given-names>N. L.</given-names></name>
+<article-title>Coupling
+of Agonist Binding to Channel Gating in the GABAA Receptor</article-title>. <source>Nature</source>
+<year>2003</year>, <volume>421</volume>, <fpage>272</fpage>–<lpage>275</lpage>. <pub-id pub-id-type="doi">10.1038/nature01280</pub-id>.<pub-id pub-id-type="pmid">12529644</pub-id></mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="journal" id="cit50"><name name-style="western"><surname>Jenkins</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Andreasen</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Trudell</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Harrison</surname><given-names>N. L.</given-names></name>
+<article-title>Tryptophan Scanning
+Mutagenesis in TM4 of the GABAA Receptor A1 Subunit: Implications
+for Modulation by Inhaled Anesthetics and Ion Channel Structure</article-title>. <source>Neuropharmacology</source>
+<year>2002</year>, <volume>43</volume>, <fpage>669</fpage>–<lpage>678</lpage>. <pub-id pub-id-type="doi">10.1016/S0028-3908(02)00175-2</pub-id>.<pub-id pub-id-type="pmid">12367612</pub-id></mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="journal" id="cit51"><name name-style="western"><surname>Sigel</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Ernst</surname><given-names>M.</given-names></name>
+<article-title>The Benzodiazepine
+Binding Sites of GABAA Receptors</article-title>. <source>Trends Pharmacol.
+Sci.</source>
+<year>2018</year>, <volume>39</volume>, <fpage>659</fpage>–<lpage>671</lpage>. <pub-id pub-id-type="doi">10.1016/j.tips.2018.03.006</pub-id>.<pub-id pub-id-type="pmid">29716746</pub-id></mixed-citation></ref><ref id="ref52"><mixed-citation publication-type="journal" id="cit52"><name name-style="western"><surname>Freudenberg</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Alttoa</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Reif</surname><given-names>A.</given-names></name>
+<article-title>Neuronal Nitric
+Oxide Synthase (<italic toggle="yes">NOS1</italic>) and Its Adaptor, <italic toggle="yes">NOS1AP</italic>, as a Genetic
+Risk Factors for Psychiatric Disorders: <italic toggle="yes">NOS1</italic> as a
+Risk Gene for Psychiatric Disorders</article-title>. <source>Genes,
+Brain Behav.</source>
+<year>2015</year>, <volume>14</volume>, <fpage>46</fpage>–<lpage>63</lpage>. <pub-id pub-id-type="doi">10.1111/gbb.12193</pub-id>.<pub-id pub-id-type="pmid">25612209</pub-id></mixed-citation></ref><ref id="ref53"><mixed-citation publication-type="journal" id="cit53"><name name-style="western"><surname>Hardingham</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Dachtler</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Fox</surname><given-names>K.</given-names></name>
+<article-title>The Role of
+Nitric Oxide in Pre-Synaptic
+Plasticity and Homeostasis</article-title>. <source>Front. Cell. Neurosci.</source>
+<year>2013</year>, <volume>7</volume>, <elocation-id>190</elocation-id><pub-id pub-id-type="doi">10.3389/fncel.2013.00190</pub-id>.<pub-id pub-id-type="pmid">24198758</pub-id><pub-id pub-id-type="pmcid">PMC3813972</pub-id></mixed-citation></ref><ref id="ref54"><mixed-citation publication-type="book" id="cit54"><person-group person-group-type="allauthors"><name name-style="western"><surname>Frohlich</surname><given-names>F.</given-names></name></person-group><source>Network Neuroscience</source>; <publisher-name>Elsevier</publisher-name>, <year>2016</year>.</mixed-citation></ref><ref id="ref55"><mixed-citation publication-type="journal" id="cit55"><name name-style="western"><surname>Turu</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Hunyady</surname><given-names>L.</given-names></name>
+<article-title>Signal Transduction of the CB1 Cannabinoid
+Receptor</article-title>. <source>J. Mol. Endocrinol.</source>
+<year>2010</year>, <volume>44</volume>, <fpage>75</fpage>–<lpage>85</lpage>. <pub-id pub-id-type="doi">10.1677/JME-08-0190</pub-id>.<pub-id pub-id-type="pmid">19620237</pub-id></mixed-citation></ref><ref id="ref56"><mixed-citation publication-type="journal" id="cit56"><name name-style="western"><surname>Blume</surname><given-names>L. C.</given-names></name>; <name name-style="western"><surname>Patten</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Eldeeb</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Leone-Kabler</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Ilyasov</surname><given-names>A. A.</given-names></name>; <name name-style="western"><surname>Keegan</surname><given-names>B. M.</given-names></name>; <name name-style="western"><surname>O’Neal</surname><given-names>J. E.</given-names></name>; <name name-style="western"><surname>Bass</surname><given-names>C. E.</given-names></name>; <name name-style="western"><surname>Hantgan</surname><given-names>R. R.</given-names></name>; <name name-style="western"><surname>Lowther</surname><given-names>W. T.</given-names></name>; <name name-style="western"><surname>Selley</surname><given-names>D. E.</given-names></name>; <name name-style="western"><surname>Howlett</surname><given-names>A. C.</given-names></name>
+<article-title>Cannabinoid Receptor Interacting Protein 1a Competition
+with <italic toggle="yes">β</italic> -Arrestin for CB <sub>1</sub> Receptor
+Binding Sites</article-title>. <source>Mol. Pharmacol.</source>
+<year>2017</year>, <volume>91</volume>, <fpage>75</fpage>–<lpage>86</lpage>. <pub-id pub-id-type="doi">10.1124/mol.116.104638</pub-id>.<pub-id pub-id-type="pmid">27895162</pub-id><pub-id pub-id-type="pmcid">PMC5267523</pub-id></mixed-citation></ref><ref id="ref57"><mixed-citation publication-type="journal" id="cit57"><name name-style="western"><surname>Szklarczyk</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Gable</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Nastou</surname><given-names>K. C.</given-names></name>; <name name-style="western"><surname>Lyon</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Kirsch</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Pyysalo</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Doncheva</surname><given-names>N. T.</given-names></name>; <name name-style="western"><surname>Legeay</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Fang</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Bork</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Jensen</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>von Mering</surname><given-names>C.</given-names></name>
+<article-title>The STRING
+Database in 2021: Customizable Protein–Protein Networks, and
+Functional Characterization of User-Uploaded Gene/Measurement Sets</article-title>. <source>Nucleic Acids Res.</source>
+<year>2021</year>, <volume>49</volume>, <fpage>D605</fpage>–<lpage>D612</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkaa1074</pub-id>.<pub-id pub-id-type="pmid">33237311</pub-id><pub-id pub-id-type="pmcid">PMC7779004</pub-id></mixed-citation></ref><ref id="ref58"><mixed-citation publication-type="journal" id="cit58"><name name-style="western"><surname>Szklarczyk</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Gable</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Lyon</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Junge</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Wyder</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Huerta-Cepas</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Simonovic</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Doncheva</surname><given-names>N. T.</given-names></name>; <name name-style="western"><surname>Morris</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Bork</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Jensen</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>von Mering</surname><given-names>C.</given-names></name>
+<article-title>STRING V11:
+Protein–Protein Association Networks with Increased Coverage,
+Supporting Functional Discovery in Genome-Wide Experimental Datasets</article-title>. <source>Nucleic Acids Res.</source>
+<year>2019</year>, <volume>47</volume>, <fpage>D607</fpage>–<lpage>D613</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gky1131</pub-id>.<pub-id pub-id-type="pmid">30476243</pub-id><pub-id pub-id-type="pmcid">PMC6323986</pub-id></mixed-citation></ref><ref id="ref59"><mixed-citation publication-type="journal" id="cit59"><name name-style="western"><surname>Szklarczyk</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Morris</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Cook</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Kuhn</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Wyder</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Simonovic</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Santos</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Doncheva</surname><given-names>N. T.</given-names></name>; <name name-style="western"><surname>Roth</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Bork</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Jensen</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>von Mering</surname><given-names>C.</given-names></name>
+<article-title>The STRING
+Database in 2017: Quality-Controlled Protein–Protein Association
+Networks, Made Broadly Accessible</article-title>. <source>Nucleic Acids
+Res.</source>
+<year>2017</year>, <volume>45</volume>, <fpage>D362</fpage>–<lpage>D368</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkw937</pub-id>.<pub-id pub-id-type="pmid">27924014</pub-id><pub-id pub-id-type="pmcid">PMC5210637</pub-id></mixed-citation></ref><ref id="ref60"><mixed-citation publication-type="journal" id="cit60"><name name-style="western"><surname>Franceschini</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Lin</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>von Mering</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Jensen</surname><given-names>L. J.</given-names></name>
+<article-title>SVD-Phy: Improved Prediction of Protein
+Functional Associations through Singular Value Decomposition of Phylogenetic
+Profiles</article-title>. <source>Bioinformatics</source>
+<year>2016</year>, <volume>32</volume>, <fpage>1085</fpage>–<lpage>1087</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btv696</pub-id>.<pub-id pub-id-type="pmid">26614125</pub-id><pub-id pub-id-type="pmcid">PMC4896368</pub-id></mixed-citation></ref><ref id="ref61"><mixed-citation publication-type="journal" id="cit61"><name name-style="western"><surname>Szklarczyk</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Franceschini</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Wyder</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Forslund</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Heller</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Huerta-Cepas</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Simonovic</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Roth</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Santos</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Tsafou</surname><given-names>K. P.</given-names></name>; <name name-style="western"><surname>Kuhn</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Bork</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Jensen</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>von Mering</surname><given-names>C.</given-names></name>
+<article-title>STRING V10:
+Protein–Protein Interaction Networks,
+Integrated over the Tree of Life</article-title>. <source>Nucleic Acids
+Res.</source>
+<year>2015</year>, <volume>43</volume>, <fpage>D447</fpage>–<lpage>D452</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gku1003</pub-id>.<pub-id pub-id-type="pmid">25352553</pub-id><pub-id pub-id-type="pmcid">PMC4383874</pub-id></mixed-citation></ref><ref id="ref62"><mixed-citation publication-type="journal" id="cit62"><name name-style="western"><surname>Snel</surname><given-names>B.</given-names></name>
+<article-title>STRING: A
+Web-Server to Retrieve and Display the Repeatedly Occurring Neighbourhood
+of a Gene</article-title>. <source>Nucleic Acids Res.</source>
+<year>2000</year>, <volume>28</volume>, <fpage>3442</fpage>–<lpage>3444</lpage>. <pub-id pub-id-type="doi">10.1093/nar/28.18.3442</pub-id>.<pub-id pub-id-type="pmid">10982861</pub-id><pub-id pub-id-type="pmcid">PMC110752</pub-id></mixed-citation></ref><ref id="ref63"><mixed-citation publication-type="journal" id="cit63"><name name-style="western"><surname>Mering</surname><given-names>C. v.</given-names></name>
+<article-title>STRING:
+A Database of Predicted Functional Associations between Proteins</article-title>. <source>Nucleic Acids Res.</source>
+<year>2003</year>, <volume>31</volume>, <fpage>258</fpage>–<lpage>261</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkg034</pub-id>.<pub-id pub-id-type="pmid">12519996</pub-id><pub-id pub-id-type="pmcid">PMC165481</pub-id></mixed-citation></ref><ref id="ref64"><mixed-citation publication-type="journal" id="cit64"><name name-style="western"><surname>von
+Mering</surname><given-names>C.</given-names></name>
+<article-title>STRING: Known and Predicted Protein-Protein Associations, Integrated
+and Transferred across Organisms</article-title>. <source>Nucleic Acids
+Res.</source>
+<year>2004</year>, <volume>33</volume>, <fpage>D433</fpage>–<lpage>D437</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gki005</pub-id>.<pub-id pub-id-type="pmcid">PMC539959</pub-id><pub-id pub-id-type="pmid">15608232</pub-id></mixed-citation></ref><ref id="ref65"><mixed-citation publication-type="journal" id="cit65"><name name-style="western"><surname>Arkinson</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Walden</surname><given-names>H.</given-names></name>
+<article-title>Parkin Function in
+Parkinson’s Disease</article-title>. <source>Science</source>
+<year>2018</year>, <volume>360</volume>, <fpage>267</fpage>–<lpage>268</lpage>. <pub-id pub-id-type="doi">10.1126/science.aar6606</pub-id>.<pub-id pub-id-type="pmid">29674580</pub-id></mixed-citation></ref><ref id="ref66"><mixed-citation publication-type="journal" id="cit66"><name name-style="western"><surname>Castillo</surname><given-names>P. E.</given-names></name>; <name name-style="western"><surname>Younts</surname><given-names>T. J.</given-names></name>; <name name-style="western"><surname>Chávez</surname><given-names>A. E.</given-names></name>; <name name-style="western"><surname>Hashimotodani</surname><given-names>Y.</given-names></name>
+<article-title>Endocannabinoid
+Signaling and Synaptic Function</article-title>. <source>Neuron</source>
+<year>2012</year>, <volume>76</volume>, <fpage>70</fpage>–<lpage>81</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2012.09.020</pub-id>.<pub-id pub-id-type="pmid">23040807</pub-id><pub-id pub-id-type="pmcid">PMC3517813</pub-id></mixed-citation></ref><ref id="ref67"><mixed-citation publication-type="journal" id="cit67"><name name-style="western"><surname>Asher</surname><given-names>W. B.</given-names></name>; <name name-style="western"><surname>Geggier</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Holsey</surname><given-names>M. D.</given-names></name>; <name name-style="western"><surname>Gilmore</surname><given-names>G. T.</given-names></name>; <name name-style="western"><surname>Pati</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Meszaros</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Terry</surname><given-names>D. S.</given-names></name>; <name name-style="western"><surname>Mathiasen</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kaliszewski</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>McCauley</surname><given-names>M. D.</given-names></name>; <name name-style="western"><surname>Govindaraju</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Harikumar</surname><given-names>K. G.</given-names></name>; <name name-style="western"><surname>Jaqaman</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Miller</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>Smith</surname><given-names>A. W.</given-names></name>; <name name-style="western"><surname>Blanchard</surname><given-names>S. C.</given-names></name>; <name name-style="western"><surname>Javitch</surname><given-names>J. A.</given-names></name>
+<article-title>Single-Molecule
+FRET Imaging of GPCR Dimers in Living Cells</article-title>. <source>Nat. Methods</source>
+<year>2021</year>, <volume>18</volume>, <fpage>397</fpage>–<lpage>405</lpage>. <pub-id pub-id-type="doi">10.1038/s41592-021-01081-y</pub-id>.<pub-id pub-id-type="pmid">33686301</pub-id><pub-id pub-id-type="pmcid">PMC8232828</pub-id></mixed-citation></ref><ref id="ref68"><mixed-citation publication-type="journal" id="cit68"><name name-style="western"><surname>Zhu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Mészáros</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Walle</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Fan</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Dwork</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Trifilieff</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Javitch</surname><given-names>J. A.</given-names></name>
+<article-title>Detecting G Protein-Coupled
+Receptor Complexes in Postmortem Human Brain with Proximity Ligation
+Assay and a Bayesian Classifier</article-title>. <source>BioTechniques</source>
+<year>2020</year>, <volume>68</volume>, <fpage>122</fpage>–<lpage>129</lpage>. <pub-id pub-id-type="doi">10.2144/btn-2019-0083</pub-id>.<pub-id pub-id-type="pmid">31859535</pub-id><pub-id pub-id-type="pmcid">PMC7092707</pub-id></mixed-citation></ref><ref id="ref69"><mixed-citation publication-type="journal" id="cit69"><name name-style="western"><surname>Kambe</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Correia</surname><given-names>B. E.</given-names></name>; <name name-style="western"><surname>Niphakis</surname><given-names>M. J.</given-names></name>; <name name-style="western"><surname>Cravatt</surname><given-names>B. F.</given-names></name>
+<article-title>Mapping
+the Protein
+Interaction Landscape for Fully Functionalized Small-Molecule Probes
+in Human Cells</article-title>. <source>J. Am. Chem. Soc.</source>
+<year>2014</year>, <volume>136</volume>, <fpage>10777</fpage>–<lpage>10782</lpage>. <pub-id pub-id-type="doi">10.1021/ja505517t</pub-id>.<pub-id pub-id-type="pmid">25045785</pub-id><pub-id pub-id-type="pmcid">PMC4120992</pub-id></mixed-citation></ref><ref id="ref70"><mixed-citation publication-type="journal" id="cit70"><name name-style="western"><surname>Spradlin</surname><given-names>J. N.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Nomura</surname><given-names>D. K.</given-names></name>
+<article-title>Reimagining Druggability Using Chemoproteomic
+Platforms</article-title>. <source>Acc. Chem. Res.</source>
+<year>2021</year>, <volume>54</volume>, <fpage>1801</fpage>–<lpage>1813</lpage>. <pub-id pub-id-type="doi">10.1021/acs.accounts.1c00065</pub-id>.<pub-id pub-id-type="pmid">33733731</pub-id></mixed-citation></ref><ref id="ref71"><mixed-citation publication-type="journal" id="cit71"><name name-style="western"><surname>Backus</surname><given-names>K. M.</given-names></name>; <name name-style="western"><surname>Correia</surname><given-names>B. E.</given-names></name>; <name name-style="western"><surname>Lum</surname><given-names>K. M.</given-names></name>; <name name-style="western"><surname>Forli</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Horning</surname><given-names>B. D.</given-names></name>; <name name-style="western"><surname>González-Páez</surname><given-names>G. E.</given-names></name>; <name name-style="western"><surname>Chatterjee</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Lanning</surname><given-names>B. R.</given-names></name>; <name name-style="western"><surname>Teijaro</surname><given-names>J. R.</given-names></name>; <name name-style="western"><surname>Olson</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Wolan</surname><given-names>D. W.</given-names></name>; <name name-style="western"><surname>Cravatt</surname><given-names>B. F.</given-names></name>
+<article-title>Proteome-Wide Covalent Ligand Discovery
+in Native Biological
+Systems</article-title>. <source>Nature</source>
+<year>2016</year>, <volume>534</volume>, <fpage>570</fpage>–<lpage>574</lpage>. <pub-id pub-id-type="doi">10.1038/nature18002</pub-id>.<pub-id pub-id-type="pmid">27309814</pub-id><pub-id pub-id-type="pmcid">PMC4919207</pub-id></mixed-citation></ref><ref id="ref72"><mixed-citation publication-type="journal" id="cit72"><name name-style="western"><surname>Walko</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Hewitt</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Radford</surname><given-names>S. E.</given-names></name>; <name name-style="western"><surname>Wilson</surname><given-names>A. J.</given-names></name>
+<article-title>Design and Synthesis
+of Cysteine-Specific Labels for Photo-Crosslinking Studies</article-title>. <source>RSC Adv.</source>
+<year>2019</year>, <volume>9</volume>, <fpage>7610</fpage>–<lpage>7614</lpage>. <pub-id pub-id-type="doi">10.1039/C8RA10436K</pub-id>.<pub-id pub-id-type="pmid">35521201</pub-id><pub-id pub-id-type="pmcid">PMC9061181</pub-id></mixed-citation></ref><ref id="ref73"><mixed-citation publication-type="journal" id="cit73"><name name-style="western"><surname>Yarravarapu</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Geffert</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Surratt</surname><given-names>C. K.</given-names></name>; <name name-style="western"><surname>Cascio</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Lapinsky</surname><given-names>D. J.</given-names></name>
+<article-title>Clickable
+Photoaffinity Ligands for the Human Serotonin Transporter Based on
+the Selective Serotonin Reuptake Inhibitor (S)-Citalopram</article-title>. <source>Bioorg. Med. Chem. Lett.</source>
+<year>2018</year>, <volume>28</volume>, <fpage>3431</fpage>–<lpage>3435</lpage>. <pub-id pub-id-type="doi">10.1016/j.bmcl.2018.09.029</pub-id>.<pub-id pub-id-type="pmid">30266542</pub-id><pub-id pub-id-type="pmcid">PMC6200329</pub-id></mixed-citation></ref><ref id="ref74"><mixed-citation publication-type="journal" id="cit74"><name name-style="western"><surname>Chen</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Collins</surname><given-names>G. T.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>C.-Y.</given-names></name>; <name name-style="western"><surname>Levant</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Woods</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>S.</given-names></name>
+<article-title>Design, Synthesis,
+and Evaluation
+of Potent and Selective Ligands for the Dopamine 3 (D <sub>3</sub>) Receptor with a Novel in Vivo Behavioral Profile</article-title>. <source>J. Med. Chem.</source>
+<year>2008</year>, <volume>51</volume>, <fpage>5905</fpage>–<lpage>5908</lpage>. <pub-id pub-id-type="doi">10.1021/jm800471h</pub-id>.<pub-id pub-id-type="pmid">18785726</pub-id><pub-id pub-id-type="pmcid">PMC2662387</pub-id></mixed-citation></ref><ref id="ref75"><mixed-citation publication-type="journal" id="cit75"><name name-style="western"><surname>Saghatelian</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Jessani</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Joseph</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Humphrey</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Cravatt</surname><given-names>B. F.</given-names></name>
+<article-title>Activity-Based
+Probes for the Proteomic Profiling of Metalloproteases</article-title>. <source>Proc. Natl. Acad. Sci. U.S.A.</source>
+<year>2004</year>, <volume>101</volume>, <fpage>10000</fpage>–<lpage>10005</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.0402784101</pub-id>.<pub-id pub-id-type="pmid">15220480</pub-id><pub-id pub-id-type="pmcid">PMC454150</pub-id></mixed-citation></ref><ref id="ref76"><mixed-citation publication-type="book" id="cit76"><person-group person-group-type="allauthors"><name name-style="western"><surname>Behiels</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Elegheert</surname><given-names>J.</given-names></name></person-group><article-title>High-Level Production
+of Recombinant Eukaryotic Proteins from Mammalian Cells Using Lentivirus</article-title>. In <source>Structural Proteomics</source>; <person-group person-group-type="editor"><name name-style="western"><surname>Owens</surname><given-names>R. J.</given-names></name></person-group>, Ed.; <series>Methods in Molecular
+Biology</series>; <publisher-name>Springer US</publisher-name>: <publisher-loc>New York, NY</publisher-loc>, <year>2021</year>; Vol. <volume>2305</volume>, pp <fpage>83</fpage>–<lpage>104</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/978-1-0716-1406-8_4</pub-id><pub-id pub-id-type="pmid">33950385</pub-id></mixed-citation></ref><ref id="ref77"><mixed-citation publication-type="journal" id="cit77"><name name-style="western"><surname>Rappsilber</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Ishihama</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Mann</surname><given-names>M.</given-names></name>
+<article-title>Stop and Go Extraction Tips for Matrix-Assisted
+Laser Desorption/Ionization, Nanoelectrospray, and LC/MS Sample Pretreatment
+in Proteomics</article-title>. <source>Anal. Chem.</source>
+<year>2003</year>, <volume>75</volume>, <fpage>663</fpage>–<lpage>670</lpage>. <pub-id pub-id-type="doi">10.1021/ac026117i</pub-id>.<pub-id pub-id-type="pmid">12585499</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

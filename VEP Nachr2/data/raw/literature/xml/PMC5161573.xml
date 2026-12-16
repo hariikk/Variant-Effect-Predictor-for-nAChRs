@@ -1,0 +1,749 @@
+<article xmlns:ns0="http://www.w3.org/1999/xlink" article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Nature</journal-id><journal-id journal-id-type="iso-abbrev">Nature</journal-id><journal-id journal-id-type="pmc-domain-id">319</journal-id><journal-id journal-id-type="pmc-domain">nihpa</journal-id><journal-id journal-id-type="nlm-id">0410462</journal-id><journal-title-group><journal-title>Nature</journal-title></journal-title-group><issn pub-type="ppub">0028-0836</issn><issn pub-type="epub">1476-4687</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>NIHPA Author Manuscripts</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC5161573</article-id><article-id pub-id-type="pmcid-ver">PMC5161573.1</article-id><article-id pub-id-type="pmcaid">5161573</article-id><article-id pub-id-type="pmcaiid">5161573</article-id><article-id pub-id-type="manuscript-id">NIHMS812379</article-id><article-id pub-id-type="pmid">27698419</article-id><article-id pub-id-type="doi">10.1038/nature19785</article-id><article-id pub-id-type="manuscript-id-alternative">NIHMS812379</article-id><article-id pub-id-type="manuscript-id-alternative">NIHPA812379</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>X-ray structure of the human α4β2 nicotinic
+receptor</article-title></title-group><contrib-group><contrib contrib-type="author"><name name-style="western"><surname>Morales-Perez</surname><given-names initials="CL">Claudio L.</given-names></name><xref ref-type="aff" rid="A1">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Noviello</surname><given-names initials="CM">Colleen M.</given-names></name><xref ref-type="aff" rid="A1">1</xref></contrib><contrib contrib-type="author"><name name-style="western"><surname>Hibbs</surname><given-names initials="RE">Ryan E.</given-names></name><xref ref-type="aff" rid="A1">1</xref><xref rid="FN1" ref-type="author-notes">*</xref></contrib></contrib-group><aff id="A1"><label>1</label>Departments of Neuroscience and Biophysics, University of Texas
+Southwestern Medical Center, Dallas, TX 75390, USA</aff><author-notes><corresp id="FN1"><label>*</label>Correspondence and requests for materials should be
+addressed to R.E.H (<email>ryan.hibbs@utsouthwestern.edu</email>)</corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>10</month><year>2016</year></pub-date><pub-date pub-type="ppub"><day>20</day><month>10</month><year>2016</year></pub-date><volume>538</volume><issue>7625</issue><issue-id pub-id-type="pmc-issue-id">281084</issue-id><fpage>411</fpage><lpage>415</lpage><pub-history><event event-type="nihms-submitted"><date><day>24</day><month>08</month><year>2016</year></date></event><event event-type="pmc-release"><date><day>03</day><month>04</month><year>2017</year></date></event><event event-type="pmc-live"><date><day>03</day><month>04</month><year>2017</year></date></event><event event-type="pmc-released-under-embargo"><date><day>20</day><month>12</month><year>2016</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-10-25 12:27:59.917"><day>25</day><month>10</month><year>2026</year></date></event></pub-history><permissions><license><license-p>Users may view, print, copy, and download text and data-mine the
+content in such documents, for the purposes of academic research, subject
+always to the full Conditions of use: <uri ns0:href="http://www.nature.com/authors/editorial_policies/license.html#terms">http://www.nature.com/authors/editorial_policies/license.html#terms</uri></license-p></license></permissions><self-uri content-type="pmc-pdf" ns0:href="nihms812379.pdf" /><abstract><p id="P1">Nicotinic acetylcholine receptors are ligand gated ion channels that
+mediate fast chemical neurotransmission at the neuromuscular junction and play
+diverse signaling roles in the central nervous system. The nicotinic receptor
+has been a model system for cell surface receptors, and specifically for
+ligand-gated ion channels, for well over a century<sup><xref rid="R1" ref-type="bibr">1</xref>,<xref rid="R2" ref-type="bibr">2</xref></sup>.
+In addition to the receptors’ prominent roles in the development of the
+fields of pharmacology and neurobiology, nicotinic receptors are important
+therapeutic targets for neuromuscular disease, addiction, epilepsy, and for
+neuromuscular blocking agents used during surgery<sup><xref rid="R2" ref-type="bibr">2</xref>–<xref rid="R4" ref-type="bibr">4</xref></sup>. The overall architecture of the receptor was described in
+landmark studies of the nicotinic receptor isolated from the electric organ of
+<italic toggle="yes">Torpedo marmorata</italic><sup><xref rid="R5" ref-type="bibr">5</xref></sup>. Structures of a soluble ligand binding domain have
+provided atomic-scale insights into receptor-ligand interactions<sup><xref rid="R6" ref-type="bibr">6</xref></sup>, while high-resolution
+structures of other members of the pentameric receptor superfamily provide
+touchstones for an emerging allosteric gating mechanism<sup><xref rid="R7" ref-type="bibr">7</xref></sup>. All available high-resolution structures
+are of homopentameric receptors. However, the vast majority of pentameric
+receptors (called Cys-loop receptors in eukaryotes) present physiologically are
+heteromeric. Here we present the X-ray crystallographic structure of the human
+α4β2 nicotinic receptor, the most abundant nicotinic subtype in
+the brain. This structure provides insights into the architectural principles
+governing ligand recognition, heteromer assembly, ion permeation and
+desensitization in this prototypical receptor class.</p></abstract><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-manuscript</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p id="P2">The α4β2 receptor is known to assemble in two functional subunit
+stoichiometries, 3α:2β and 2α:3β. The latter
+stoichiometry has an ~100-fold higher affinity for both acetylcholine and nicotine,
+lower single channel conductance and calcium permeability, and its expression is
+selectively upregulated by nicotine<sup><xref rid="R8" ref-type="bibr">8</xref>–<xref rid="R10" ref-type="bibr">10</xref></sup>. We used a
+small-scale fluorescence-based approach to optimize conditions for protein expression
+and purification that would yield the 2α:3β form<sup><xref rid="R11" ref-type="bibr">11</xref></sup>. Growth of well-diffracting crystals required
+deleting most of the intracellular domain between transmembrane spans M3 and M4 in both
+subunits (<xref rid="F6" ref-type="fig">Extended Data Figs. 1</xref>–<xref rid="F7" ref-type="fig">2</xref>). This crystallized receptor construct, referred to
+here as α4β2, retains function comparable to full-length protein, as
+discussed below. The best-diffracting crystals were obtained by co-crystallization with
+nicotine and a cholesterol analog, and allowed for collection of a complete dataset to
+3.9 Å resolution (see Methods and <xref rid="T1" ref-type="table">Extended Data
+Table 1</xref>).</p><p id="P3">The structure of the α4β2 receptor was solved by molecular
+replacement (see Methods). Subunit identities were initially assigned based on features
+in electron density maps from the vicinity of the neurotransmitter binding pocket (<xref rid="F8" ref-type="fig">Extended Data Figs. 3a, b</xref>). To further interrogate
+subunit identity, we co-crystallized the receptor with 5-Iodo-A-85380, a potent agonist
+that, like acetylcholine and nicotine, is expected to bind only at α-β
+interfaces<sup><xref rid="R12" ref-type="bibr">12</xref></sup>. From a
+low-resolution isomorphous dataset we observed iodine anomalous signal in only the two
+assigned α-β interfaces (<xref rid="F8" ref-type="fig">Extended Data
+Fig. 3c</xref>). After finalizing subunit assignment, electron density maps were of
+sufficient quality to build and refine nearly all of the extracellular and transmembrane
+domains, as well as a portion of the intracellular domain (<xref rid="F6" ref-type="fig">Extended Data Figs. 1</xref> and <xref rid="F8" ref-type="fig">3</xref>).</p><p id="P4">The α4β2 receptor resembles a cylinder formed from 5 subunits in
+a pseudo-symmetric arrangement about the channel axis. The crystal structure reveals a
+subunit ordering of α-β-β-α-β around the
+pentameric ring (<xref rid="F1" ref-type="fig">Figs. 1a, b</xref>), consistent with
+functional studies of concatameric receptors<sup><xref rid="R13" ref-type="bibr">13</xref></sup>. The α4 and β2 subunits share 59% amino
+acid sequence identity and adopt similar backbone conformations (<xref rid="F1" ref-type="fig">Fig. 1c</xref> and <xref rid="F9" ref-type="fig">Extended Data Figs.
+4a, b</xref>). Each subunit comprises a large extracellular domain with an
+amino-terminal α-helix and 10 β-strands that wrap inward to form a
+sandwich. The C-terminal bundle comprises 3 transmembrane α-helices
+(M1–M3), an amphipathic or intracellular MX helix, and a final transmembrane
+α-helix (M4). The overall architecture is similar to that found in the other
+Cys-loop receptor family members of known structure (<xref rid="F9" ref-type="fig">Extended Data Fig 4c</xref> and <xref rid="T2" ref-type="table">Extended Data Table
+2</xref>)<sup><xref rid="R7" ref-type="bibr">7</xref></sup>. The MX helix, about
+which comparatively little structural information is available, closely resembles the
+conformation observed in the 5-HT<sub>3</sub> receptor (5-HT<sub>3</sub>R) structure
+(<xref rid="F9" ref-type="fig">Extended Data Fig. 4c</xref>)<sup><xref rid="R14" ref-type="bibr">14</xref></sup>. The Cys-loop receptor superfamily takes its
+name from a conserved disulfide bond linking the β6 and β7 strands in
+the extracellular domain. A second disulfide bond is formed between adjacent cysteines
+at the tip of Loop C in the α4 subunits (<xref rid="F8" ref-type="fig">Extended
+Data Fig. 3a,b</xref> and 5g–i), a feature that defines nicotinic receptor
+α subunits and is absent in all other Cys-loop receptors<sup><xref rid="R15" ref-type="bibr">15</xref></sup>. Electron density was observed for nicotine at
+the two α-β interfaces in the extracellular domain and for a single
+N-acetylglucosamine residue linked to a conserved asparagine in the Cys-loop of each
+subunit (<xref rid="F8" ref-type="fig">Extended Data Figs. 3f, g</xref>). The interior
+surface of the receptor begins at a large extracellular vestibule that narrows into a
+funnel-shaped transmembrane channel defined by the pore-lining M2 α-helices;
+mutations in this region are linked to autosomal dominant nocturnal frontal lobe
+epilepsy (<xref rid="F6" ref-type="fig">Extended Data Fig. 1</xref>)<sup><xref rid="R4" ref-type="bibr">4</xref></sup>. A strong electron density peak in the pore was
+modeled speculatively as a combination of Na<sup>+</sup> ion and water in an
+arrangement similar to that seen in a prokaryotic pentameric receptor, GLIC<sup><xref rid="R16" ref-type="bibr">16</xref></sup> (see Methods and <xref rid="F8" ref-type="fig">Extended Data Figs. 3h, i</xref>). The channel is in a desensitized,
+non-conducting conformation most similar to that observed in the GABA<sub>A</sub>R
+structure<sup><xref rid="R17" ref-type="bibr">17</xref></sup>, however the
+overall receptor conformation is distinct.</p><p id="P5">Nicotine activity in the brain, including its reinforcing properties that lead to
+addiction, is mediated principally by α4β2 receptors<sup><xref rid="R18" ref-type="bibr">18</xref>,<xref rid="R19" ref-type="bibr">19</xref></sup>. To
+validate the receptor constructs used in crystallization, we quantified the binding
+affinities of a panel of ligands for the purified receptor (<xref rid="F2" ref-type="fig">Fig. 2a</xref> and <xref rid="F7" ref-type="fig">Extended Data Fig.
+2d</xref>). Among the three classes of subunit interfaces, we observed electron
+density for nicotine only at the α-β interfaces (<xref rid="F2" ref-type="fig">Fig. 2b</xref>). The ligand was positioned based on the strong omit
+electron density (6.8–8.0 σ, <xref rid="F8" ref-type="fig">Extended Data
+Figs. 3f, g</xref>) and comparison with the high resolution structure of the
+acetylcholine binding protein (AChBP) in complex with nicotine (<xref rid="F11" ref-type="fig">Extended Data Fig. 6</xref>)<sup><xref rid="R6" ref-type="bibr">6</xref></sup>. We first analyzed interactions of nicotine with the receptor
+and then compared the positions of corresponding residues at non α-β
+interfaces to understand principles of binding selectivity.</p><p id="P6">Nicotine binds in the classical neurotransmitter site at the α-β
+interface, almost fully buried from solvent. The α4 subunit forms the
+(+) side of the binding pocket and the β2 subunit forms the (−)
+side (<xref rid="F2" ref-type="fig">Figs. 2b, c</xref>). Three loops from each side of
+the interface contribute to binding of orthosteric ligands, A, B and C from the
+(+) side, and D, E and F from the (−) side. Residues from loops
+A–E form a tightly-packed aromatic box surrounding nicotine, with the floor
+formed by Y100 on Loop A and W57 on the β2 strand in Loop D. The back walls are
+defined by W156 in Loop B and L121 on the β6 strand in Loop E. The front wall of
+the pocket is formed by Loop C, which packs tightly onto the ligand, contributing
+interactions from the vicinal cysteines and from Y197 and Y204. The hydrophobic top of
+the pocket is formed by V111 and F119 in Loop E. In addition to the aromatic and
+hydrophobic interactions with these side chains, nicotine is poised to form a hydrogen
+bond between its electropositive pyrrolidine nitrogen and the backbone carbonyl oxygen
+of W156. The pyrrolidine nitrogen is also well-oriented to form a cation-π
+interaction with the indole ring of W156, a recurring ligand-receptor interaction in the
+superfamily, though not always to this tryptophan<sup><xref rid="R20" ref-type="bibr">20</xref></sup>. Residues in Loop F do not contribute directly to nicotine
+binding, however D170 on Loop F likely stabilizes loop C via a hydrogen bond to the
+backbone nitrogen of C199 (<xref rid="F10" ref-type="fig">Extended Data Figs. 5</xref>,
+<xref rid="F11" ref-type="fig">6</xref>).</p><p id="P7">To date all high resolution structural information for Cys-loop receptors has
+come from homopentameric assemblies, leaving many questions unanswered regarding
+architecture of the non-canonical interfaces. The α4β2 crystal structure
+reveals a surprising reorganization of the conserved aromatic residues in the
+β-β and β-α interfaces that precludes nicotine binding.
+The source of the reorganization appears to be the identity of the residue that precedes
+the Loop B tryptophan by two positions. In the α4 subunit, this residue is a
+glycine (G154); in β2, it is an arginine (R149). When the β2 subunit
+contributes to the (+) side of the interface (<xref rid="F2" ref-type="fig">Figs. 2d, e</xref>), this R149 orients longitudinally into the base of the binding
+pocket. The second tyrosine on Loop C is not present in the β2 subunit, which
+allows Y196 to change its rotameric position, orienting toward the membrane. A second
+tyrosine, Y95 in Loop A, rotates away from the membrane. The result of the switch in
+conformations of these two tyrosines is that the positively charged guanidinium group of
+R149 is sandwiched between their two aromatic rings, in a sense satisfying the
+electron-rich π system as the pyrrolidine nitrogen of nicotine does in the
+α-β interfaces. A consequence of the reorganization around the arginine
+is that W151 in Loop B must move; its side chain rotates out of the binding pocket
+completely. The conformations of these residues on the (+) side are similar
+between the β-β and β-α interfaces; the differences
+between them arise from the (−) side of the interface, where three hydrophobic
+groups on the (−) side of the β2 subunit are replaced by polar side
+chains on the (−) side of the α4 subunit (<xref rid="F2" ref-type="fig">Fig. 2e</xref>). This difference in chemical environment may affect nicotine
+binding to α4-α4 interfaces in the 3α:2β
+stoichiometry<sup><xref rid="R21" ref-type="bibr">21</xref></sup>. The polar
+environment on the (−) face of the α4 subunit may be less favorable for
+nicotine binding in the orientation we observe at the α-β interfaces,
+wherein the pyridine ring packs against the hydrophobic (−) face of the
+β subunit. By comparison, the homopentameric α7 nicotinic receptor
+preserves two of the three hydrophobic residues in Loop E (<xref rid="F11" ref-type="fig">Extended Data Fig. 6a</xref>) and maintains nicotine binding, albeit
+with lower affinity.</p><p id="P8">After prolonged exposure to agonist, nicotinic receptors desensitize, adopting a
+high-affinity and agonist-bound, non-conducting conformation<sup><xref rid="R7" ref-type="bibr">7</xref></sup>. We performed patch clamp electrophysiology
+experiments comparing responses of full-length and crystallized α4β2
+receptor constructs to acetylcholine and found them to behave similarly (<xref rid="F3" ref-type="fig">Fig. 3a</xref>). We next measured responses to 1 mM nicotine, as was
+used throughout purification and for crystallization, and observed that the receptor
+desensitized profoundly within a few milliseconds. This functional result predicts that
+we would observe a desensitized, non-conducting conformation in the structure. The
+receptor structure reveals the transmembrane channel tapering to a constriction point at
+the interface with the cytosol (<xref rid="F3" ref-type="fig">Fig. 3b</xref>). The
+narrowest point in the pore is defined by glutamate side chains at the
+−1′ position of the M2 α-helices, which give rise to a
+constriction of 3.8 Å in diameter (<xref rid="F3" ref-type="fig">Figs. 3b,
+c</xref>). The consensus on minimum pore diameter among cation-selective Cys-loop
+receptors is in the range of ~6–8 Å<sup><xref rid="R22" ref-type="bibr">22</xref>,<xref rid="R23" ref-type="bibr">23</xref></sup>, consistent with the
+permeant ion being at least partially hydrated. The α4β2 receptor is a
+non-selective cation channel, being permeable to Na<sup>+</sup>,
+K<sup>+</sup> and Ca<sup>2+</sup>. Na<sup>+</sup> is the
+smallest, with an ionic diameter of 1.90 Å. Adding a single equatorial water
+molecule (2.8 Å diameter) would put the diameter of the permeant species above
+the observed constriction size. We compared the α4β2 receptor pore
+conformation to those from recent structures that likely represent the three principal
+receptor states: resting-closed (glycine receptor + strychnine<sup><xref rid="R24" ref-type="bibr">24</xref></sup>; GlyR-closed), activated-open (glycine
+receptor + glycine<sup><xref rid="R24" ref-type="bibr">24</xref></sup>;
+GlyR-open) and desensitized-closed (GABA<sub>A</sub>R<sup>17</sup>) (<xref rid="F3" ref-type="fig">Fig. 3c</xref> and <xref rid="F12" ref-type="fig">Extended Data Fig.
+7</xref>). The pore conformation of the α4β2 receptor most closely
+resembles the desensitized GABA<sub>A</sub>R, where the gate is at the cytosolic end of
+the pore. Functional studies also suggest that the desensitization gate is located at
+the cytosolic side of the pore<sup><xref rid="R25" ref-type="bibr">25</xref></sup>.
+Thus, structural and functional analyses are consistent with the α4β2
+receptor structure representing a desensitized, non-conducting state.</p><p id="P9">To probe mechanisms of ion selectivity, we analyzed the electrostatic properties
+of the permeation pathway of the α4β2 receptor (<xref rid="F3" ref-type="fig">Fig. 3d</xref>). The surface of the extracellular vestibule is
+strongly electronegative, which likely serves to increase the local concentration of
+cations near the channel mouth. The electrostatic potential becomes more neutral at the
+extracellular end of the pore, where the 20′ glutamate side chains from the two
+α4 subunits are offset by the 20′ lysine side chains from the three
+β2 subunits. This 20′ position is the only site in the pore where the
+α4 and β2 subunits contribute opposing charges to the electrostatic
+surface, and thus is where alternate subunit stoichiometries would be expected to most
+strongly influence permeation properties. Indeed, the higher Ca<sup>2+</sup>
+permeability of the 3α:2β stoichiometry of this receptor has been shown
+to result from the swap of lysine to glutamate at the 20′ position in that
+assembly<sup><xref rid="R9" ref-type="bibr">9</xref></sup>. Approaching the
+constriction point in the pore, the surface becomes strongly electronegative, dominated
+by the five glutamate side chains that form the selectivity filter at the base of the
+pore. The side chains are folded toward the pore axis with their carboxylates likely
+stabilized through hydrogen bonding with the −2′ backbone carbonyl
+oxygens from adjacent subunits.</p><p id="P10">To move beyond the local conformation observed in the pore, and to place the
+α4β2 receptor structure in the context of the
+resting-activated-desensitized gating cycle, we next compared the overall conformation
+of the α4β2 receptor to the reference structures for distinct
+conformations. Structures of GluCl<sup><xref rid="R26" ref-type="bibr">26</xref></sup>
+and the glycine receptor<sup><xref rid="R24" ref-type="bibr">24</xref></sup>, each in
+multiple conformations, suggest that within an individual subunit, the extracellular
+(ECD) and transmembrane subdomains (TMD) behave in large part as rigid bodies during
+state transitions. Thus we initially compared the extracellular and transmembrane
+subdomains of an α4 subunit with the analogous subdomains from the open and
+desensitized structures described in the previous section (<xref rid="F13" ref-type="fig">Extended Data Figs. 8a–c</xref>). We found that the
+Cα backbones from these subdomains superimpose well (Cα r.m.s.d
+1.6–2.8 Å), with noteworthy differences in loops at the
+extracellular-transmembrane interface thought to be involved in signal transduction.
+These loops include the β1-β2, M2–M3 and Cys-loops from the
+(+) subunit and the β8-β9 loop and the β10-M1 helix
+junction in the (−) subunit. To understand how the reorganization of these
+interfacial loops relates to global conformational changes, we superimposed whole
+receptors based on alignment of their pentameric transmembrane domains, and examined
+corresponding differences in the extracellular domains. We were surprised to find that
+while the GABA<sub>A</sub>R pore is tightly closed, more so even than
+α4β2 (<xref rid="F3" ref-type="fig">Fig. 3c</xref>), the conformation of
+the GABA<sub>A</sub>R extracellular domain much more closely resembles the open GlyR
+structure than the α4β2 receptor structure (<xref rid="F13" ref-type="fig">Extended Data Figs. 8d, e</xref>).</p><p id="P11">Examination of the interactions between the extracellular and transmembrane
+domains further illustrates the differences between the open and the two desensitized
+conformations (<xref rid="F4" ref-type="fig">Figs. 4a–d</xref>). At the ECD-TMD
+interface, local loop conformations are similar between the GlyR-open and the
+GABA<sub>A</sub>R structures (<xref rid="F4" ref-type="fig">Fig. 4b</xref>).
+Comparison of α4β2 with both the GlyR-open (<xref rid="F4" ref-type="fig">Fig. 4c</xref>) and the GABA<sub>A</sub>R (<xref rid="F4" ref-type="fig">Fig. 4d</xref>) structures reveals concerted displacements in
+α4β2 of the β1-β2, M2–M3 and Cys-loops on the
+(+) subunit and the β8-β9 loop and the β10-M1 helix on
+the (−) subunit. These displacements are maximal at the Cys-loop, with
+differences between reference Cα atoms of 6.5 Å for α4β2
+<italic toggle="yes">vs</italic>. GABA<sub>A</sub>R and 7.4 Å for α4β2
+<italic toggle="yes">vs</italic>. GlyR-open. Analysis of the conformational differences at the
+subunit level between α4β2 and GlyR-open that generate these
+displacements suggests a 15° rotation around an axis passing through the
+Cys-loop (<xref rid="F13" ref-type="fig">Extended Data Fig. 8f</xref>). This rotation
+results in closure of the ion channel and necessitates reorganization of the ECD-TMD
+interface. In contrast, analysis of the conformational differences between
+α4β2 and GABA<sub>A</sub>R suggests a 13° tilting of the ECD
+(<xref rid="F13" ref-type="fig">Extended Data Fig. 8g</xref>). As a result, from
+α4β2 to the GABA<sub>A</sub>R, the pore remains similarly closed, but
+the ECD-TMD interface is different. In both cases, the resulting displacement of the
+Cys-loop at the pivot point coincides with a major alteration in the conformation of the
+M1 helix of α4β2 relative to GlyR-open and to GABA<sub>A</sub>R (<xref rid="F4" ref-type="fig">Figs. 4e–g</xref>).</p><p id="P12">Our structural analysis suggests that the α4β2 and
+GABA<sub>A</sub>R structures represent distinct desensitized states.
+Kinetically-distinct desensitized states are well described for both GABA<sub>A</sub>
+and nicotinic receptors<sup><xref rid="R27" ref-type="bibr">27</xref>,<xref rid="R28" ref-type="bibr">28</xref></sup>. The electrophysiology data for nicotine at the
+α4β2 receptor, and other studies of nicotine at the rat
+α4β2 receptor<sup><xref rid="R29" ref-type="bibr">29</xref></sup>, are
+consistent with a desensitized receptor; those presented with the GABA<sub>A</sub>R
+structure are potentially consistent with an intermediate or transitional state
+stabilized by the novel agonist benzamidine. We speculate that the extensive
+conformational rearrangements observed in the α4β2 receptor ECD-TMD
+interface further stabilize the receptor and thereby contribute to the increased
+affinity for agonist in the desensitized state<sup><xref rid="R7" ref-type="bibr">7</xref></sup>. This progression of quaternary rearrangements is illustrated in
+<xref rid="F5" ref-type="fig">Figure 5</xref>. These interpretations are tentative
+as both of these structures were determined in the presence of detergent, removed from
+the native membrane environment known to be important for pentameric receptor
+function<sup><xref rid="R30" ref-type="bibr">30</xref></sup>. Additional
+Cys-loop receptor structures in desensitized states, and of nicotinic receptors in
+additional states, will help elucidate the detailed structural changes underlying
+desensitization.</p><p id="P13">Here we describe the X-ray structure of a nicotinic acetylcholine receptor, the
+heteropentameric α4β2 receptor. This structure of a heteromeric Cys-loop
+receptor sheds light on the architecture of the neurotransmitter site with bound
+nicotine and illustrates why the two other classes of binding sites are unable to bind
+classical nicotinic agonists. The receptor is locked in a non-conducting, desensitized
+conformation by the agonist nicotine. The α4β2 receptor conformation is
+strikingly distinct from prior structural information on a desensitized GABA<sub>A</sub>
+receptor, and thereby provides an important addition toward mapping the structural basis
+of allosteric gating in Cys-loop receptors.</p><sec sec-type="methods" id="S1" specific-use="web-only"><title>Methods</title><sec id="S2"><title>Protein expression and purification</title><p id="P14">The human α4 and β2 nicotinic receptor genes were
+provided by Dr. Jon Lindstrom at the University of Pennsylvania. For the
+purposes of small-scale biochemical screening, a synthesized EGFP gene was
+spliced into the M3–M4 loop of each subunit and the genes were subcloned
+into the pEZT bacmam expression vector<sup><xref rid="R11" ref-type="bibr">11</xref></sup>. The EGFP fusion to one subunit was co-transfected into
+GnTI- HEK cells (ATCC CRL-3022) with a panel of deletion constructs for the
+partner subunit; a large number of constructs were screened in this manner for
+expression and pentameric monodispersity by Fluorescence-detection Size
+Exclusion Chromatography (FSEC)<sup><xref rid="R31" ref-type="bibr">31</xref></sup>. The final expression constructs for crystallization
+included the native signal peptides and residues 1–338 and
+556–601 in the α4 subunit and residues 1–330 and
+417–477 in the β2 subunit (residue numbering here is for the
+wild-type mature, signal-peptide-cleaved protein sequence). Deletion of the
+M3–M4 loop has been shown to not affect function in other Cys-loop
+receptor family members<sup><xref rid="R32" ref-type="bibr">32</xref></sup>. To
+promote crystallization a Glu-Arg linker was inserted in the MX-M4 junction,
+between Phe559-Ser560 in the α4 subunit and between Gln420-Ser421 in the
+β2 subunit. For purification purposes a Strep-tag was inserted at the
+C-terminus of the β2 subunit preceded by a Ser-Ala linker. Previously
+identified expression conditions resulted in a homogenous receptor subunit
+stoichiometry of two α4 and three β2 subunits<sup><xref rid="R11" ref-type="bibr">11</xref></sup>. For large-scale expression,
+1.6 L of suspension GnTI- cells were transduced with multiplicities of infection
+(MOIs) of 0.25:0.5 for the α4 and β2 subunits, respectively.
+Nicotine (Sigma-Aldrich) and sodium butyrate (Sigma-Aldrich) were added at the
+time of transduction to 0.1 mM and 3 mM, respectively. At the time of
+transduction, suspension cells were moved to 30 °C and 8%
+CO<sub>2</sub>. After 72 hours, cells were collected by centrifugation,
+resuspended in 20 mM Tris, pH 7.4, 150 mM NaCl (TBS buffer), 1 mM nicotine and 1
+mM phenylmethanesulfonyl fluoride (Sigma-Aldrich), and disrupted using an
+Avestin Emulsiflex. Lysed cells were centrifuged for 15 minutes at 10,000 g;
+supernatants containing membranes were centrifuged 2 hours at 186,000 g.
+Membrane pellets were mechanically homogenized and solubilized for 1 hour at 4
+°C, in a solution containing TBS, 40 mM
+<italic toggle="yes">n</italic>-dodecyl-β-D-maltopyranoside (DDM; Anatrace), 1 mM
+nicotine and 0.2 mM cholesteryl hemisuccinate (CHS; Anatrace). Solubilized
+membranes were centrifuged for 40 minutes at 186,000 g then passed over high
+capacity Strep-Tactin (IBA) affinity resin. The resin was washed with Size
+Exclusion Chromatography (SEC) buffer containing TBS, 1 mM DDM, 1 mM nicotine,
+0.2 mM CHS and 1 mM TCEP (Thermo Fisher Scientific) and eluted in the same
+buffer containing 5 mM desthiobiotin (Sigma-Aldrich). Peak elution fractions
+were concentrated and digested with Endoglycosidase H overnight in a 1:8 w:w
+ratio at 4 °C. This material was then injected over a Superose 6 10/300
+GL column equilibrated in SEC buffer wherein DDM was replaced with 2 mM
+<italic toggle="yes">n</italic>-undecyl-β-D-maltopyranoside (Anatrace). Peak
+fractions were assayed by FSEC, monitoring tryptophan fluorescence, before
+pooling and concentrating for crystallization.</p></sec><sec id="S3"><title>Crystallization, X-ray Data Collection and Structure Solution</title><p id="P15">Purified α4β2 was concentrated to 1.5–2.5 mg/mL
+in SEC buffer and crystallized by hanging drop vapor diffusion. The
+best-diffracting crystals of the nicotine-bound receptor were obtained after
+mixing protein with reservoir solution containing 0.05 M ADA pH 6.8,
+12.5% PEG 1500 and 10% PEG 1000 in a 1:1 ratio and incubating
+over sealed wells containing 0.5 mL reservoir, at 14 °C. The crystals
+were cryoprotected with additional PEG 1000, PEG 1500 and ethylene glycol before
+flash freezing in liquid nitrogen. Crystals of the 5-Iodo-A-85380 (IA)<sup><xref rid="R33" ref-type="bibr">33</xref></sup>-bound receptor were obtained
+using the same approach, however the protein was purified in the absence of
+ligand, with IA added after SEC to a concentration of 0.5 mM. The best
+diffracting crystals of the IA complex were obtained at 14 °C using a
+reservoir solution of 0.05 M ADA pH 6.5 and 24% PEG 400; crystals were
+cryoprotected with additional PEG 400 before flash freezing in liquid nitrogen.
+X-ray data were collected at the 24-ID-C beamline at the Advanced Photon Source
+(Argonne, IL). Both datasets were collected from single crystals. The dataset
+from the IA complex was collected at low energy (7300 eV) to maximize anomalous
+signal from iodine in the ligand.</p><p id="P16">Diffraction datasets were integrated and scaled using HKL2000<sup><xref rid="R34" ref-type="bibr">34</xref></sup>. The “Auto
+Corrections” option was used to assess anisotropic signal to noise,
+determine the resolution to use in refinement, and perform ellipsoidal
+truncation of the data as well as anisotropic B factor sharpening. The data from
+the nicotine complex were highly anisotropic, extending to ~3.6 Å in the
+best direction and ~4.5 Å in the worst. Electron density maps using the
+auto-corrected data contain far more features than the unmodified data and thus
+were used for all of the manual model building. However, truncated data from
+“auto corrections” suffer from low completeness in the high
+resolution shells. We thus used the UCLA diffraction anisotropy server<sup><xref rid="R35" ref-type="bibr">35</xref></sup> to perform more conservative
+truncation and sharpening of the data; the deposited model underwent a final
+round of refinement against this truncated dataset to generate the statistics
+shown in <xref rid="T1" ref-type="table">Extended Data Table 1</xref>. The
+deposited structure factors include both sets of these truncated, sharpened
+data.</p><p id="P17">The structure of the nicotine-bound α4β2 receptor was
+solved by molecular replacement using a pentameric homology model based on the
+desensitized GABA<sub>A</sub> β3 receptor structure (PDB:
+4COF)<sup><xref rid="R17" ref-type="bibr">17</xref></sup>, with models
+of the acetylcholine receptor α4 and β2 subunits generated using
+Swissmodel<sup><xref rid="R36" ref-type="bibr">36</xref></sup>. A panel
+of homology models was made comprising different orderings of subunits around
+the pentameric ring; the best molecular replacement search model had an ordering
+of α-β-β-α-β. Distinct electron density
+features, mainly in Loop C, provided the first convincing clues into subunit
+identity. Swapping positions of α4 and β2 subunits in the
+pentamer, followed by monitoring of R factors after refinement, supported the
+subunit assignment, however we sought additional validation. The potent agonist
+IA is expected to bind only in the canonical neurotransmitter site found at
+α-β interfaces. We exploited anomalous signal in a low
+resolution dataset of the α4β2-IA complex to independently
+validate subunit assignment. After rigid body refinement of the nicotine-bound
+model in this IA-complex dataset, strong anomalous difference peaks were
+observed: one in each of the two binding pockets that we had assigned as
+α4-β2 interfaces (4.5σ and 5.8σ) and similarly
+strong peaks near Cys-loop disulfides where four sulfur atoms are in close
+proximity. No anomalous difference signal was observed at the corresponding
+position in the β-α or β-β interfaces. Once the
+subunit arrangement was confirmed, iterative cycles of manual rebuilding in
+Coot<sup><xref rid="R37" ref-type="bibr">37</xref></sup>, jelly body
+refinement in Refmac<sup><xref rid="R38" ref-type="bibr">38</xref></sup> and
+further restrained refinement in Phenix<sup><xref rid="R39" ref-type="bibr">39</xref></sup> were performed. The Fitmunk server<sup><xref rid="R40" ref-type="bibr">40</xref></sup> was used to identify improved side chain
+rotamers. Torsion-angle non-crystallographic symmetry restraints (α4
+subunits and β2 subunits as separate groups), group B factors (one per
+residue) and TLS parameters (two groups per subunit) were used in refinement
+with Phenix.</p><p id="P18">The ECDs and TMDs were modeled with a high degree of confidence, with
+electron density visible for most side chains, one GlcNAc residue per subunit
+and two molecules of nicotine. One exception to the overall well-ordered ECD is
+the distal end of Loop C in the β2 subunits, which exhibited weak
+electron density in two of the three β subunits, and thus its modeling
+is tentative. A pancake-shaped difference electron density peak midway along the
+ion channel was modeled as a sodium ion coordinated by water molecules mediating
+H-bonds to the proximal threonine side chains. The sodium ion and water
+assignments are speculative; they were based on NaCl being the only salt present
+in purification and crystallization, the channel being selective for cations, B
+factors after refinement, and a similar arrangement of sodium and water in the
+high resolution structure of the bacterial pH-gated cation channel
+GLIC<sup><xref rid="R16" ref-type="bibr">16</xref></sup>. The register
+matches that of the AChBPs in the extracellular domain and the
+5-HT<sub>3</sub>R, GABA<sub>A</sub>R, GlyR and GluCl structures in the
+transmembrane domain. Comparisons were also made with the
+<italic toggle="yes">Torpedo</italic> ACh receptor structure and were found to be
+different in register throughout much of the TMD, as previously
+described<sup><xref rid="R17" ref-type="bibr">17</xref>,<xref rid="R41" ref-type="bibr">41</xref>–<xref rid="R43" ref-type="bibr">43</xref></sup>. There was no observable electron density for 7
+residues in the N-terminus of the α4 subunit, 11 and 15 residues linking
+the MX helix (following M3) to the M4 helix of the α4 and β2
+subunits and 5 and 30 residues from the C-termini of the α4 and
+β2 subunits. While there was clear electron density for the MX helix,
+the observable density between M3 and M4 was disordered relative to the rest of
+the receptor leading to some ambiguity in modeling, in particular in the linker
+between the M3 helix and the MX helix. In the final refined model the MX helix
+register matches that observed in the 5-HT<sub>3</sub>R structure<sup><xref rid="R14" ref-type="bibr">14</xref></sup>. The five glutamate residues
+that define the pore constriction were not all well resolved. We modeled all
+five side chains in the same rotameric conformation based on convincing electron
+density for a subset. In the open state these glutamates are likely highly
+dynamic with heterogeneous conformations affecting conductance<sup><xref rid="R44" ref-type="bibr">44</xref></sup>.</p><p id="P19">Sequence alignments were made using PROMALS3D<sup><xref rid="R45" ref-type="bibr">45</xref></sup>. Ligand-receptor interactions were
+analyzed with areaimol in the CCP4 suite<sup><xref rid="R46" ref-type="bibr">46</xref>,<xref rid="R47" ref-type="bibr">47</xref></sup> and the
+CaPTURE program<sup><xref rid="R48" ref-type="bibr">48</xref></sup>. Structural
+superpositions were made using Superpose<sup><xref rid="R49" ref-type="bibr">49</xref></sup> in the CCP4 suite. Subunit interfaces were analyzed
+using the PDBe-PISA server<sup><xref rid="R50" ref-type="bibr">50</xref></sup>.
+Pore diameters were calculated using HOLE<sup><xref rid="R51" ref-type="bibr">51</xref></sup>. Structural figures were made with PyMOL
+(Schrödinger, LLC) including the APBS electrostatics plugin<sup><xref rid="R52" ref-type="bibr">52</xref></sup>. Crystallographic software
+packages were compiled by SBGrid<sup><xref rid="R53" ref-type="bibr">53</xref></sup>. Domain movements were analyzed using DynDom, <ext-link ext-link-type="uri" ns0:href="http://fizz.cmp.uea.ac.uk/dyndom/">http://fizz.cmp.uea.ac.uk/dyndom/</ext-link>.</p></sec><sec id="S4"><title>Radioligand Binding</title><p id="P20">Experiments to measure binding of
+[<sup>3</sup>H]-epibatidine (PerkinElmer, 32.46 Ci/mmol) to the
+α4β2 receptor, as well as competition with other ligands, were
+performed with protein purified as for crystallization but in the absence of
+ligands. The concentration of binding sites was kept at 0.1 nM after a
+preliminary experiment to determine optimal receptor concentration. In addition
+to the protein, the binding assay conditions included 20 mM Tris pH 7.4, 150 mM
+NaCl, 1 mM DDM, and 1 mg/mL streptavidin-YiSi scintillation proximity assay
+beads (SPA; GE Healthcare Life Sciences). Non-specific signal was determined in
+the presence of 100 μM [<sup>1</sup>H]-nicotine; all
+data shown are from background-subtracted measurements. For competition assays
+[<sup>3</sup>H]-epibatidine concentration was fixed at 1 nM.
+All data were analyzed using Prism 6 software (GraphPad) with variable Hill
+slope. K<sub>i</sub> values were calculated based on the experimentally
+determined K<sub>d</sub> of 96 pM for
+[<sup>3</sup>H]-epibatidine.</p></sec><sec id="S5"><title>Electrophysiology</title><p id="P21">To test the α4β2 receptor channel function, adherent
+GnTI- HEK cells were transfected with 0.5 μg of plasmid DNA for each
+subunit and 0.2 μg of a GFP expression plasmid using Lipofectamine 2000
+(Thermo Fisher Scientific). The GFP expression plasmid was included to identify
+the cells for recording. After incubating for 72 hours at 30°C and
+5% CO<sub>2</sub> the cells were patched using the whole-cell
+configuration and clamped at a membrane potential of −90 mV. The
+recordings were made with an Axopatch 200B amplifier, low-pass filtered at 5 kHz
+and digitized at 10 kHz using the Digidata 1440A and pClamp 10 software
+(Molecular Devices). Borosilicate glass pipettes (King Precision Glass, Inc)
+were pulled and polished to 2–4 MΩ resistance. The bath solution
+contained (in mM): 140 NaCl, 2.4 KCl, 4 CaCl<sub>2</sub>, 4 MgCl<sub>2</sub>, 10
+Hepes pH 7.3 and 10 glucose. The pipette solution contained (in mM): 150 CsF, 10
+NaCl, 10 EGTA, 20 Hepes pH 7.3. The acetylcholine chloride (Sigma-Aldrich) and
+nicotine solutions were prepared in bath solution. Solution exchange was
+achieved using a gravity driven RSC-200 rapid solution changer (Bio-Logic).</p></sec></sec><sec id="S6"><title>Extended Data</title><fig id="F6" orientation="portrait" position="anchor"><label>Extended Data Figure 1</label><caption><title>Sequence alignment of α4β2 receptor with other Cys-loop
+receptors and AChBPs</title><p id="P23">Sequences are numbered starting with the first amino acid in the
+mature protein. NCBI GI accession numbers are provided for full-length proteins
+and PDB codes for sequences from crystal structures. Human α4 nAChR
+(29891586), human β2 nAChR (29891594), human α7 nAChR
+(29891592), <italic toggle="yes">Aplysia californica</italic> AChBP (2WN9)<sup><xref rid="R54" ref-type="bibr">54</xref></sup>, <italic toggle="yes">Lymnaea
+stagnalis</italic> AChBP (1UW6)<sup><xref rid="R55" ref-type="bibr">55</xref></sup>, human GABA<sub>A</sub> β3 (4COF)<sup><xref rid="R17" ref-type="bibr">17</xref></sup>, human glycine α3
+(5CFB)<sup><xref rid="R56" ref-type="bibr">56</xref></sup>,
+<italic toggle="yes">Mus musculus</italic> 5-HT<sub>3</sub> receptor (4PIR)<sup><xref rid="R14" ref-type="bibr">14</xref></sup> and <italic toggle="yes">Caenorhabditis
+elegans</italic> α (3RHW)<sup><xref rid="R41" ref-type="bibr">41</xref></sup>. Secondary structure, binding pocket loops and
+other selected structural elements are labeled. Disulfide bonds are
+highlighted in yellow and residues that lacked electron density and are not
+present in the model are highlighted in orange. Residues with mutations
+linked to autosomal dominant nocturnal frontal lobe epilepsy are highlighted
+in brown.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f6.jpg" /></fig><fig id="F7" orientation="portrait" position="anchor"><label>Extended Data Figure 2</label><caption><title>Biochemical analysis</title><p id="P24"><bold>a,</bold> FSEC trace of the α4β2 nicotinic
+receptor. The protein sample used for crystallization was tested by FSEC
+using an SRT SEC-500 column (0.35 mL/min) monitoring tryptophan
+fluorescence. The receptor exhibited time-dependent
+oligomerization/aggregation indicated by an asterisk. Pentamer indicates the
+elution peak of the heteropentameric assembly. <bold>b,</bold> SDS-PAGE
+stained with coomassie of the stages of receptor purification.
+<bold>c,</bold> Chemical structures of ligands used in crystallization,
+electrophysiology and binding assays. <bold>d</bold>, Saturation binding
+experiments with [<sup>3</sup>H]-epibatidine. Binding
+affinity (K<sub>d</sub>) was calculated using the one site binding with
+variable slope equation in Graphpad Prism. The published range for
+epibatidine K<sub>i</sub>, for reference, is 0.042–0.150 nM (all
+published values in paper are from a pharmacological review<sup><xref rid="R57" ref-type="bibr">57</xref></sup>). The experiment was
+performed in triplicate. Error bars are s.e.m. and n<sub>H</sub> is the Hill
+coefficient.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f7.jpg" /></fig><fig id="F8" orientation="portrait" position="anchor"><label>Extended Data Figure 3</label><caption><title>Electron density quality</title><p id="P25"><bold>a</bold> and <bold>b</bold>, 2F<sub>o</sub>-F<sub>c</sub>
+electron density maps of Loop C from an α4 and β2 subunit,
+respectively (contoured at 1 σ), with reference residues indicated.
+Perspective is from inside binding pocket looking toward receptor periphery.
+<bold>c,</bold> View down the channel axis toward the cyotosol.
+Anomalous difference peaks from co-crystallization with 5-Iodo-A-85380 are
+shown as red mesh and contoured at 3 σ. No detectable anomalous
+signal was present in other interfacial pockets. <bold>d</bold>, Stereo pair
+of 2F<sub>o</sub>–F<sub>c</sub> electron density maps (contoured at
+1.5 σ) from an interface of α4 and β2 subunits.
+<bold>e</bold>, 2F<sub>o</sub>–F<sub>c</sub> electron density
+map of an α4 subunit M2 α-helix (contoured at 1.5
+σ). Reference residues in the M2 helix are indicated.
+<bold>f</bold>, Stereo pair of F<sub>o</sub>–F<sub>c</sub> omit maps
+(contoured at 2 σ) of selected residues and nicotine in the
+neurotransmitter binding pocket. Residues and ligand omitted from map
+calculation are labeled. <bold>g,</bold> F<sub>o</sub>–F<sub>c</sub>
+omit map (contoured at 2 σ) for nicotine in the α-β
+interface. <bold>h–i,</bold> F<sub>o</sub>–F<sub>c</sub>
+omit map (contoured at 2 σ) of the ion and waters in the pore. The
+Na<sup>+</sup> ion (purple) and water (red) are represented as
+spheres. The nearest residues on the M2 α-helices are indicated.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f8.jpg" /></fig><fig id="F9" orientation="portrait" position="anchor"><label>Extended Data Figure 4</label><caption><title>Structural superimpositions</title><p id="P26"><bold>a</bold>, Cα atom r.m.s.d. from pairwise
+superimpositions of all α4 and β2 chains. <bold>b</bold>,
+Backbone comparison of the α4 (green) and β2 (blue)
+subunits. <bold>c</bold>, Superimpositions of subunits of representative
+pentameric ligand gated ion channel structures (magenta) on the chain A
+α4 subunit (green). PDB codes and Cα r.m.s.d. are listed.
+Asterisk indicates bulging caused by inserted leucine residue found in the
+M2–M3 loops of α4 and β2 subunits relative to other
+receptors shown here (this loop was unmodeled in the 5-HT<sub>3</sub>R
+structure, however that protein has the same loop length as α4 and
+β2). The most similar subunit structure overall to α4 is
+GLIC, which has been thought to represent an open state, however studies on
+its desensitization properties<sup><xref rid="R58" ref-type="bibr">58</xref>–<xref rid="R60" ref-type="bibr">60</xref></sup>
+and comparison to the α4β2 receptor structure here and in
+<xref rid="F13" ref-type="fig">Extended Data Fig. 8</xref> suggest it
+may rather represent a desensitized conformation. Conversely, the
+<italic toggle="yes">Torpedo</italic> nicotinic receptor structure, while clearly
+adopting the same overall fold, aligns less well structurally with
+α4 than does GLIC. This difference may relate to the
+<italic toggle="yes">Torpedo</italic> receptor being in a closed-resting state;
+notable differences in the backbone conformation of the
+<italic toggle="yes">Torpedo</italic> M2–M3 and Cys-loops (inset) compared to
+all other structures are less straightforward to interpret.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f9.jpg" /></fig><fig id="F10" orientation="portrait" position="anchor"><label>Extended Data Figure 5</label><caption><title>Detailed interface interactions</title><p id="P27"><bold>a–c,</bold> Views parallel and perpendicular to the
+plasma membrane coloring potential van der Waals (gray), H-bonds (orange)
+and electrostatic (pink) interactions in the subunits interface. Parallel
+views are from periphery of receptor. <bold>d–f,</bold> Close-up of
+the red boxes on the apical receptor surface. <bold>g–i,</bold>
+Close-up of the black boxes in the view parallel to the plasma membrane.
+<bold>j–l,</bold> Close-up of the yellow boxes in the view
+parallel to the plasma membrane. Panels <bold>j–l</bold> highlight
+the N-capping of the M1 helix by a serine in the M2–M3 loop, an
+interaction seen in GlyR-closed, but absent in GlyR-open and
+GABA<sub>A</sub>R<sup>17,24</sup>. For simplicity, only the residues
+likely to be involved in forming H-bonds and electrostatic interactions are
+shown. These potential interactions are shown as dashed lines
+(2.4–3.9 Å). The subunit interfaces are predominantly
+stabilized through van der Waals interactions, with interspersed hot spots
+of hydrogen bonding and electrostatic interactions of known functional
+importance. The N-terminal helix of the receptor is important in pentameric
+assembly and mutations in this region of other pentameric receptors results
+in disease<sup><xref rid="R17" ref-type="bibr">17</xref></sup>. Loop C is
+essential for orthosteric ligand binding, the M2–M3 loop is critical
+for allosteric signal transduction<sup><xref rid="R7" ref-type="bibr">7</xref></sup>, and residues at the apex of M1 and at the
+intracellular base of the pore are known to affect desensitization<sup><xref rid="R25" ref-type="bibr">25</xref>,<xref rid="R61" ref-type="bibr">61</xref></sup>.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f10.jpg" /></fig><fig id="F11" orientation="portrait" position="anchor"><label>Extended Data Figure 6</label><caption><title>Determinants of nicotine binding</title><p id="P28"><bold>a,</bold> Sequence alignment of loops implicated in nicotine
+binding. The human nicotinic α1 (NCBI GI accession number:87567783),
+β1 (41327726), γ (61743914), δ (4557461) and
+ε (4557463) subunits were added to the sequence alignment. Residues
+making contact with nicotine or stabilizing the binding pocket indirectly
+are highlighted in yellow and brown, respectively. Determinants indirectly
+affecting the receptor-nicotine cation-π interaction are highlighted
+in blue. <bold>b</bold>, Close-up of the α4β2 nicotinic
+receptor binding pocket. <bold>c</bold>, Close-up of the corresponding
+region in AChBP (PDB: 1UW6)<sup><xref rid="R55" ref-type="bibr">55</xref></sup>. The water in the AChBP pocket is represented as a red
+sphere and forms a hydrogen bond between the pyridine nitrogen on nicotine
+and the protein backbone. Potential hydrogen bonding and cation-π
+interactions are represented as dashed lines (2.7–5 Å).</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f11.jpg" /></fig><fig id="F12" orientation="portrait" position="anchor"><label>Extended Data Figure 7</label><caption><title>Cys-loop receptor ion channel conformations</title><p id="P29"><bold>a,</bold> Sequence alignment of the M2 α-helices.
+Residues lining the α4β2 receptor pore are highlighted in
+yellow and the residues lining the pores of GlyR (closed: 3JAD; open:
+3JAE)<sup><xref rid="R24" ref-type="bibr">24</xref></sup>, GLIC
+(4QH5)<sup><xref rid="R62" ref-type="bibr">62</xref></sup> and
+GABA<sub>A</sub>R (4COF)<sup><xref rid="R17" ref-type="bibr">17</xref></sup> are highlighted in blue. <bold>b–e,</bold> View
+of the M2 α-helices from opposing subunits with side chains shown
+for pore-lining residues. The blue and yellow spheres represent the internal
+surface of the transmembrane ion channel. Blue spheres are pore diameters
+&gt;5.6 Å; yellow are &gt;2.8 Å and &lt;5.6 Å and
+pink are &lt;2.8 Å.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f12.jpg" /></fig><fig id="F13" orientation="portrait" position="anchor"><label>Extended Data Figure 8</label><caption><title>Comparison of Cys-loop receptor conformational states</title><p id="P30"><bold>a,</bold> View parallel to the plasma membrane of a
+superposition of the α4 subunit (green) ECD with the
+GABA<sub>A</sub>R (magenta) and GlyR-open (orange) and GlyR-closed
+(cyan). <bold>b,</bold> View parallel to the plasma membrane of a
+superposition of the TMDs. Asterisk indicates an inserted leucine in the
+M2–M3 loop of α4β2, which is conserved in
+5-HT<sub>3</sub> receptors. In the high-resolution structure of the
+5-HT<sub>3</sub>R, the majority of the M2–M3 loop including the
+leucine of interest is not modeled, precluding comparison of the two
+structures for this analysis. <bold>c</bold>, Table of Cα r.m.s.d.
+values between isolated regions of one subunit per structure.
+<bold>d–e</bold>, View down the channel axis from the synaptic
+cleft toward the cyotosol of a superposition of the receptors based on
+alignments of the TMDs. <bold>f–g</bold>, Analysis of intrasubunit
+rotation angles between different conformational states. Rotation axes
+indicated by yellow bar. In <bold>f</bold>, the ECD of GlyR-open was
+superposed on the ECD of α4 and relative displacement of the TMD is
+shown. In <bold>g</bold>, the TMD of GABA<sub>A</sub>R was superposed on the
+TMD of α4 and relative displacement of the ECD is shown.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f13.jpg" /></fig><table-wrap id="T1" position="anchor" orientation="portrait"><label>Extended Data Table 1</label><caption><p id="P31">Data collection and refinement statistics.</p></caption><table frame="hsides" rules="groups"><thead><tr><th valign="middle" align="left" rowspan="1" colspan="1">Dataset</th><th valign="middle" align="center" rowspan="1" colspan="1">Nicotine</th><th valign="middle" align="center" rowspan="1" colspan="1">5-lodo-A-85380<xref rid="TFN1" ref-type="table-fn">#</xref></th></tr></thead><tbody><tr><td colspan="3" align="left" valign="bottom" rowspan="1"><bold>Data
+collection</bold></td></tr><tr><td colspan="3" valign="bottom" align="left" rowspan="1">
+<hr /></td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Space group</td><td align="center" valign="top" rowspan="1" colspan="1">P2<sub>1</sub>2<sub>1</sub>2<sub>1</sub></td><td align="center" valign="top" rowspan="1" colspan="1">P2<sub>1</sub>2<sub>1</sub>2<sub>1</sub></td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Resolution (Å)<sup><xref rid="TFN2" ref-type="table-fn">*</xref></sup></td><td align="center" valign="top" rowspan="1" colspan="1">40.00–3.94(4.01–3.94)</td><td align="center" valign="top" rowspan="1" colspan="1">30.00–6.50(6.61–6.50)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Wavelength (Å)</td><td align="center" valign="top" rowspan="1" colspan="1">0.9791</td><td align="center" valign="top" rowspan="1" colspan="1">1.6984</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Cell dimensions a, b ,c (Å)<xref rid="TFN3" ref-type="table-fn">¥</xref></td><td align="center" valign="top" rowspan="1" colspan="1">127.1, 132.6,202.4</td><td align="center" valign="top" rowspan="1" colspan="1">128.1, 133.6, 205.6</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Number of unique reflections</td><td align="center" valign="top" rowspan="1" colspan="1">30759</td><td align="center" valign="top" rowspan="1" colspan="1">7259</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Completeness (%)<sup><xref rid="TFN2" ref-type="table-fn">*</xref></sup></td><td align="center" valign="top" rowspan="1" colspan="1">99.5 (97.8)</td><td align="center" valign="top" rowspan="1" colspan="1">99.2 (100)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Redundancy<sup><xref rid="TFN2" ref-type="table-fn">*</xref></sup></td><td align="center" valign="top" rowspan="1" colspan="1">9.1 (7.5)</td><td align="center" valign="top" rowspan="1" colspan="1">6.3 (6.5)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">I/σ(I)<sup><xref rid="TFN2" ref-type="table-fn">*</xref></sup></td><td align="center" valign="top" rowspan="1" colspan="1">14.9(1.1)</td><td align="center" valign="top" rowspan="1" colspan="1">19.4(1.5)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">CC1/2 in the last shell</td><td align="center" valign="top" rowspan="1" colspan="1">0.547</td><td align="center" valign="top" rowspan="1" colspan="1">0.528</td></tr><tr><td colspan="3" valign="bottom" align="left" rowspan="1">
+<hr /></td></tr><tr><td colspan="3" align="left" valign="bottom" rowspan="1"><bold>Refinement</bold></td></tr><tr><td colspan="3" valign="bottom" align="left" rowspan="1">
+<hr /></td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Resolution (Å)<sup><xref rid="TFN2" ref-type="table-fn">*</xref></sup></td><td align="center" valign="top" rowspan="1" colspan="1">25.00–3.94
+(4.08–3.94)</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Number of reflections (test set)</td><td align="center" valign="top" rowspan="1" colspan="1">26,718(1,330)</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Completeness (%)<sup><xref rid="TFN2" ref-type="table-fn">*</xref></sup></td><td align="center" valign="top" rowspan="1" colspan="1">86.8 (33)</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">R<sub>work</sub>/R<sub>free</sub>
+(%)</td><td align="center" valign="top" rowspan="1" colspan="1">28.5/30.7</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Number of non-H atoms</td><td align="center" valign="top" rowspan="1" colspan="1">14,805</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td colspan="3" align="left" valign="top" rowspan="1">Mean B factors
+(Å<sup>2</sup>)</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"> Protein</td><td align="center" valign="top" rowspan="1" colspan="1">170</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"> Ligand/carbohydrate</td><td align="center" valign="top" rowspan="1" colspan="1">147</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"> Water/ion</td><td align="center" valign="top" rowspan="1" colspan="1">74</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td colspan="3" align="left" valign="top" rowspan="1">r.m.s.d. values</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"> Bond lengths (Å)</td><td align="center" valign="top" rowspan="1" colspan="1">0.003</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"> Bond angles (°)</td><td align="center" valign="top" rowspan="1" colspan="1">0.745</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td colspan="3" align="left" valign="top" rowspan="1">Ramachandran analysis</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"> Favored (%)</td><td align="center" valign="top" rowspan="1" colspan="1">93.8</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" rowspan="1" colspan="1"> Outliers (%)</td><td align="center" valign="top" rowspan="1" colspan="1">0</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Molprobity score</td><td align="center" valign="top" rowspan="1" colspan="1">2.47 (99<sup>th</sup> percentile)</td><td align="center" valign="top" rowspan="1" colspan="1" /></tr></tbody></table><table-wrap-foot><fn id="TFN1"><label>#</label><p id="P32">This dataset is of low resolution and was only used to generate
+anomalous difference maps.</p></fn><fn id="TFN2"><label>*</label><p id="P33">Values in parentheses are for the highest resolution shell.</p></fn><fn id="TFN3"><label>¥</label><p id="P34">All angles = 90°</p></fn></table-wrap-foot></table-wrap><table-wrap id="T2" position="anchor" orientation="portrait"><label>Extended Data Table 2</label><caption><p id="P35">Surface areas buried at subunit interfaces. a,Buried area at subunit
+interfaces in the α4β2 receptor and other pentameric
+receptors. The 5-HT<sub>3</sub>R structure contains an extra section of the
+intracellular domain (<xref rid="F9" ref-type="fig">Extended Data Fig.
+4c</xref>), which accounts for its larger subunit interface area.
+Glycine receptor structures include two from cryo-EM studies (3JAE and 3JAD
+in the open and resting states, respectively)<sup><xref rid="R24" ref-type="bibr">24</xref></sup> and one from X-ray crystallography
+in the resting state (5CFB)<sup><xref rid="R56" ref-type="bibr">56</xref></sup>. <bold>b,</bold> Surface areas buried by only Loop C.
+We analyzed inter-subunit interactions in the α4β2 receptor
+to investigate mechanisms underlying heteromeric receptor assembly. The
+crystal structure of the receptor reveals three classes of subunit
+interfaces: α-β, β-β and
+β-α. All three interface types in the receptor are
+comparable in terms of surface area buried to the most tightly packed
+Cys-loop receptor structures. Of the three interface classes in the
+α4β2 receptor, the α-β interface is the most
+extensive; the majority of this difference is provided by Loop C, which is
+significantly longer in the α subunit and forms extensive contacts
+with the neighboring β subunit (<xref rid="F10" ref-type="fig">Extended Data Fig. 5g–i</xref>). Among the pentameric receptors
+of known structure, the α4β2 nicotinic receptor is closest
+in sequence and function to the <italic toggle="yes">Torpedo</italic> nicotinic
+receptor<sup><xref rid="R5" ref-type="bibr">5</xref></sup>. We
+compared backbone conformations and inter-subunit interactions between these
+two structures (<xref rid="F9" ref-type="fig">Extended Data Figs.
+4c</xref>). We found that the α4β2 receptor conformation is
+more similar to other eukaryotic receptors and the bacterial receptor GLIC
+than to the <italic toggle="yes">Torpedo</italic> receptor. We additionally observed that
+subunit interfaces are much more loosely packed in the
+<italic toggle="yes">Torpedo</italic> receptor structure. Due to these differences
+and to a previously-described register inconsistency in its transmembrane
+domain<sup><xref rid="R17" ref-type="bibr">17</xref>,<xref rid="R24" ref-type="bibr">24</xref>,<xref rid="R41" ref-type="bibr">41</xref>–<xref rid="R43" ref-type="bibr">43</xref></sup>
+we limited our further structural comparisons with the
+<italic toggle="yes">Torpedo</italic> nicotinic receptor.</p></caption><table frame="box" rules="cols"><thead><tr><th colspan="3" valign="bottom" align="left" rowspan="1">a <hr /></th></tr><tr><th valign="middle" align="left" rowspan="1" colspan="1">Structure (PDB ID)</th><th colspan="2" valign="middle" align="center" rowspan="1">Interface; area
+(Å<sup>2</sup>)</th></tr><tr><th colspan="3" valign="bottom" align="left" rowspan="1">
+<hr /></th></tr><tr><th valign="middle" align="left" rowspan="1" colspan="1" /><th valign="middle" align="center" rowspan="1" colspan="1">(+) subunit</th><th valign="middle" align="center" rowspan="1" colspan="1">(−) subunit</th></tr><tr><th colspan="3" valign="bottom" align="left" rowspan="1">
+<hr /></th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="1" colspan="1">α4β2
+[α-β interface]</td><td align="center" valign="top" rowspan="1" colspan="1">2820</td><td align="center" valign="top" rowspan="1" colspan="1">2806</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">α4β2
+[β-β interface]</td><td align="center" valign="top" rowspan="1" colspan="1">2501</td><td align="center" valign="top" rowspan="1" colspan="1">2575</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">α4β2
+[β-α interface]</td><td align="center" valign="top" rowspan="1" colspan="1">2544</td><td align="center" valign="top" rowspan="1" colspan="1">2561</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">nAChR [α-γ
+interface] (2BG9)</td><td align="center" valign="top" rowspan="1" colspan="1">1665</td><td align="center" valign="top" rowspan="1" colspan="1">1658</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">nAChR [α-δ
+interface] (2BG9)</td><td align="center" valign="top" rowspan="1" colspan="1">1308</td><td align="center" valign="top" rowspan="1" colspan="1">1300</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">nAChR [β-α
+interface] (2BG9)</td><td align="center" valign="top" rowspan="1" colspan="1">1426</td><td align="center" valign="top" rowspan="1" colspan="1">1401</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">nAChR [γ-α
+interface] (2BG9)</td><td align="center" valign="top" rowspan="1" colspan="1">1684</td><td align="center" valign="top" rowspan="1" colspan="1">1714</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">nAChR [δ-β
+interface] (2BG9)</td><td align="center" valign="top" rowspan="1" colspan="1">1858</td><td align="center" valign="top" rowspan="1" colspan="1">1842</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">5-HT<sub>3</sub>R (4PIR)</td><td align="center" valign="top" rowspan="1" colspan="1">3125</td><td align="center" valign="top" rowspan="1" colspan="1">3012</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GABA<sub>A</sub>R (4COF)</td><td align="center" valign="top" rowspan="1" colspan="1">2560</td><td align="center" valign="top" rowspan="1" colspan="1">2621</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GlyR + gly (3JAE)</td><td align="center" valign="top" rowspan="1" colspan="1">1708</td><td align="center" valign="top" rowspan="1" colspan="1">1760</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GlyR + strychnine (3JAD)</td><td align="center" valign="top" rowspan="1" colspan="1">2155</td><td align="center" valign="top" rowspan="1" colspan="1">2137</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GlyR + strychnine (5CFB)</td><td align="center" valign="top" rowspan="1" colspan="1">2214</td><td align="center" valign="top" rowspan="1" colspan="1">2273</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GluCI (3RHW)</td><td align="center" valign="top" rowspan="1" colspan="1">2231</td><td align="center" valign="top" rowspan="1" colspan="1">2298</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">GLIC (4HFI)</td><td align="center" valign="top" rowspan="1" colspan="1">2215</td><td align="center" valign="top" rowspan="1" colspan="1">2121</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">ELIC (2VL0)</td><td align="center" valign="top" rowspan="1" colspan="1">2593</td><td align="center" valign="top" rowspan="1" colspan="1">2474</td></tr></tbody></table><table frame="box" rules="cols"><thead><tr><th colspan="3" valign="bottom" align="left" rowspan="1">b <hr /></th></tr><tr><th valign="middle" align="left" rowspan="1" colspan="1">Structure (PDB ID)</th><th colspan="2" valign="middle" align="center" rowspan="1">Loop C interface area
+(Å<sup>2</sup>)</th></tr><tr><th colspan="3" valign="bottom" align="left" rowspan="1">
+<hr /></th></tr><tr><th valign="middle" align="left" rowspan="1" colspan="1" /><th valign="middle" align="center" rowspan="1" colspan="1">(+) subunit</th><th valign="middle" align="center" rowspan="1" colspan="1">(−) subunit</th></tr><tr><th colspan="3" valign="bottom" align="left" rowspan="1">
+<hr /></th></tr></thead><tbody><tr><td align="left" valign="top" rowspan="1" colspan="1">α4β2
+[α-β interface]</td><td align="center" valign="top" rowspan="1" colspan="1">234</td><td align="center" valign="top" rowspan="1" colspan="1">249</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">α4β2
+[β-β interface]</td><td align="center" valign="top" rowspan="1" colspan="1">31</td><td align="center" valign="top" rowspan="1" colspan="1">34</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">α4β2
+[β-α interface]</td><td align="center" valign="top" rowspan="1" colspan="1">31</td><td align="center" valign="top" rowspan="1" colspan="1">34</td></tr></tbody></table></table-wrap></sec></body><back><ack id="S7"><p>We thank Jon Lindstrom at the University of Pennsylvania for providing the α4
+and β2 receptor genes, Dominika Borek and Zbyszek Otwinowski for guidance in
+structural analyses, José Cabrera for assistance with illustrations, and
+members of the Hibbs lab for comments on the manuscript. X-ray diffraction
+experiments at the Argonne National Laboratory’s Advanced Photon Source
+24-ID-C beamline were supported by the NIH (GM103403 and RR029205) and the DOE
+(DE-AC02-06CH11357). This research project was supported by an NIH training grant
+(T32 NS069562) and an HHMI Gilliam Fellowship to C.L.M.P.; R.E.H. is supported by a
+McKnight Scholar Award, a Klingenstein-Simons Fellowship Award in the Neurosciences,
+The Welch Foundation (I-1812), The Friends of the Alzheimer’s Disease Center
+and the NIH (DA037492, DA042072, and NS077983).</p></ack><fn-group><fn id="FN2"><p><bold>Supplementary Information</bold> is available in the online version of the
+paper.</p></fn><fn id="FN3" fn-type="con"><p><bold>Author Contributions:</bold> CLMP, CMN and REH contributed to all aspects
+of the project.</p></fn><fn id="FN4"><p>Atomic coordinates and structure factors are deposited with the Protein Data Bank
+under the code 5KXI for the α4β2 + nicotine
+structure.</p></fn><fn fn-type="COI-statement" id="FN5"><p>We declare no competing financial interests.</p></fn></fn-group><ref-list><ref id="R1"><label>1</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Langley</surname><given-names>JN</given-names></name></person-group><article-title>On the reaction of cells and of nerve-endings to certain poisons,
+chiefly as regards the reaction of striated muscle to nicotine and to
+curari</article-title><source>The Journal of physiology</source><volume>33</volume><fpage>374</fpage><lpage>413</lpage><year>1905</year><pub-id pub-id-type="pmid">16992819</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1905.sp001128</pub-id><pub-id pub-id-type="pmcid">PMC1465797</pub-id></element-citation></ref><ref id="R2"><label>2</label><element-citation publication-type="book"><person-group person-group-type="author"><name name-style="western"><surname>Changeux</surname><given-names>JP</given-names></name><name name-style="western"><surname>Edelstein</surname><given-names>SJ</given-names></name></person-group><source>Nicotinic Acetylcholine Receptors: From Molecular Biology to
+Cognition</source><publisher-name>Odile Jacob Publishing Corporation</publisher-name><year>2005</year></element-citation></ref><ref id="R3"><label>3</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Engel</surname><given-names>AG</given-names></name><name name-style="western"><surname>Shen</surname><given-names>XM</given-names></name><name name-style="western"><surname>Selcen</surname><given-names>D</given-names></name><name name-style="western"><surname>Sine</surname><given-names>SM</given-names></name></person-group><article-title>Congenital myasthenic syndromes: pathogenesis, diagnosis, and
+treatment</article-title><source>The Lancet. Neurology</source><volume>14</volume><fpage>420</fpage><lpage>434</lpage><year>2015</year><pub-id pub-id-type="pmid">25792100</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1474-4422(14)70201-7</pub-id><pub-id pub-id-type="pmcid">PMC4520251</pub-id></element-citation></ref><ref id="R4"><label>4</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Becchetti</surname><given-names>A</given-names></name><name name-style="western"><surname>Aracri</surname><given-names>P</given-names></name><name name-style="western"><surname>Meneghini</surname><given-names>S</given-names></name><name name-style="western"><surname>Brusco</surname><given-names>S</given-names></name><name name-style="western"><surname>Amadeo</surname><given-names>A</given-names></name></person-group><article-title>The role of nicotinic acetylcholine receptors in autosomal
+dominant nocturnal frontal lobe epilepsy</article-title><source>Frontiers in physiology</source><volume>6</volume><fpage>22</fpage><year>2015</year><pub-id pub-id-type="pmid">25717303</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphys.2015.00022</pub-id><pub-id pub-id-type="pmcid">PMC4324070</pub-id></element-citation></ref><ref id="R5"><label>5</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Unwin</surname><given-names>N</given-names></name></person-group><article-title>Refined structure of the nicotinic acetylcholine receptor at 4A
+resolution</article-title><source>Journal of molecular biology</source><volume>346</volume><fpage>967</fpage><lpage>989</lpage><year>2005</year><pub-id pub-id-type="pmid">15701510</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmb.2004.12.031</pub-id></element-citation></ref><ref id="R6"><label>6</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Rucktooa</surname><given-names>P</given-names></name><name name-style="western"><surname>Smit</surname><given-names>AB</given-names></name><name name-style="western"><surname>Sixma</surname><given-names>TK</given-names></name></person-group><article-title>Insight in nAChR subtype selectivity from AChBP crystal
+structures</article-title><source>Biochem Pharmacol</source><volume>78</volume><fpage>777</fpage><lpage>787</lpage><year>2009</year><pub-id pub-id-type="pmid">19576182</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bcp.2009.06.098</pub-id></element-citation></ref><ref id="R7"><label>7</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Nemecz</surname><given-names>A</given-names></name><name name-style="western"><surname>Prevost</surname><given-names>MS</given-names></name><name name-style="western"><surname>Menny</surname><given-names>A</given-names></name><name name-style="western"><surname>Corringer</surname><given-names>PJ</given-names></name></person-group><article-title>Emerging Molecular Mechanisms of Signal Transduction in
+Pentameric Ligand-Gated Ion Channels</article-title><source>Neuron</source><volume>90</volume><fpage>452</fpage><lpage>470</lpage><year>2016</year><pub-id pub-id-type="pmid">27151638</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.neuron.2016.03.032</pub-id></element-citation></ref><ref id="R8"><label>8</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Nelson</surname><given-names>ME</given-names></name><name name-style="western"><surname>Kuryatov</surname><given-names>A</given-names></name><name name-style="western"><surname>Choi</surname><given-names>CH</given-names></name><name name-style="western"><surname>Zhou</surname><given-names>Y</given-names></name><name name-style="western"><surname>Lindstrom</surname><given-names>J</given-names></name></person-group><article-title>Alternate stoichiometries of alpha4beta2 nicotinic acetylcholine
+receptors</article-title><source>Molecular pharmacology</source><volume>63</volume><fpage>332</fpage><lpage>341</lpage><year>2003</year><pub-id pub-id-type="pmid">12527804</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/mol.63.2.332</pub-id></element-citation></ref><ref id="R9"><label>9</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Tapia</surname><given-names>L</given-names></name><name name-style="western"><surname>Kuryatov</surname><given-names>A</given-names></name><name name-style="western"><surname>Lindstrom</surname><given-names>J</given-names></name></person-group><article-title>Ca2+ permeability of the (alpha4)3(beta2)2 stoichiometry
+greatly exceeds that of (alpha4)2(beta2)3 human acetylcholine
+receptors</article-title><source>Molecular pharmacology</source><volume>71</volume><fpage>769</fpage><lpage>776</lpage><year>2007</year><pub-id pub-id-type="pmid">17132685</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/mol.106.030445</pub-id></element-citation></ref><ref id="R10"><label>10</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Lester</surname><given-names>HA</given-names></name><etal /></person-group><article-title>Nicotine is a selective pharmacological chaperone of
+acetylcholine receptor number and stoichiometry. Implications for drug
+discovery</article-title><source>The AAPS journal</source><volume>11</volume><fpage>167</fpage><lpage>177</lpage><year>2009</year><pub-id pub-id-type="pmid">19280351</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1208/s12248-009-9090-7</pub-id><pub-id pub-id-type="pmcid">PMC2664890</pub-id></element-citation></ref><ref id="R11"><label>11</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Morales-Perez</surname><given-names>CL</given-names></name><name name-style="western"><surname>Noviello</surname><given-names>CM</given-names></name><name name-style="western"><surname>Hibbs</surname><given-names>RE</given-names></name></person-group><article-title>Manipulation of Subunit Stoichiometry in Heteromeric Membrane
+Proteins</article-title><source>Structure</source><year>2016</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.str.2016.03.004</pub-id><pub-id pub-id-type="pmcid">PMC4856541</pub-id><pub-id pub-id-type="pmid">27041595</pub-id></element-citation></ref><ref id="R12"><label>12</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Zwart</surname><given-names>R</given-names></name><etal /></person-group><article-title>5-I A-85380 and TC-2559 differentially activate heterologously
+expressed alpha4beta2 nicotinic receptors</article-title><source>European journal of pharmacology</source><volume>539</volume><fpage>10</fpage><lpage>17</lpage><year>2006</year><pub-id pub-id-type="pmid">16674940</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ejphar.2006.03.077</pub-id></element-citation></ref><ref id="R13"><label>13</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Zhou</surname><given-names>Y</given-names></name><etal /></person-group><article-title>Human alpha4beta2 acetylcholine receptors formed from linked
+subunits</article-title><source>The Journal of neuroscience: the official journal of the Society for
+Neuroscience</source><volume>23</volume><fpage>9004</fpage><lpage>9015</lpage><year>2003</year><pub-id pub-id-type="pmid">14534234</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.23-27-09004.2003</pub-id><pub-id pub-id-type="pmcid">PMC6740820</pub-id></element-citation></ref><ref id="R14"><label>14</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hassaine</surname><given-names>G</given-names></name><etal /></person-group><article-title>X-ray structure of the mouse serotonin 5-HT3
+receptor</article-title><source>Nature</source><volume>512</volume><fpage>276</fpage><lpage>281</lpage><year>2014</year><pub-id pub-id-type="pmid">25119048</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature13552</pub-id></element-citation></ref><ref id="R15"><label>15</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Karlin</surname><given-names>A</given-names></name></person-group><article-title>Emerging structure of the nicotinic acetylcholine
+receptors</article-title><source>Nature reviews. Neuroscience</source><volume>3</volume><fpage>102</fpage><lpage>114</lpage><year>2002</year><pub-id pub-id-type="pmid">11836518</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrn731</pub-id></element-citation></ref><ref id="R16"><label>16</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Sauguet</surname><given-names>L</given-names></name><etal /></person-group><article-title>Structural basis for ion permeation mechanism in pentameric
+ligand-gated ion channels</article-title><source>The EMBO journal</source><volume>32</volume><fpage>728</fpage><lpage>741</lpage><year>2013</year><pub-id pub-id-type="pmid">23403925</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/emboj.2013.17</pub-id><pub-id pub-id-type="pmcid">PMC3590989</pub-id></element-citation></ref><ref id="R17"><label>17</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Miller</surname><given-names>PS</given-names></name><name name-style="western"><surname>Aricescu</surname><given-names>AR</given-names></name></person-group><article-title>Crystal structure of a human GABAA receptor</article-title><source>Nature</source><volume>512</volume><fpage>270</fpage><lpage>275</lpage><year>2014</year><pub-id pub-id-type="pmid">24909990</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature13293</pub-id><pub-id pub-id-type="pmcid">PMC4167603</pub-id></element-citation></ref><ref id="R18"><label>18</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Picciotto</surname><given-names>MR</given-names></name><etal /></person-group><article-title>Acetylcholine receptors containing the beta2 subunit are involved
+in the reinforcing properties of nicotine</article-title><source>Nature</source><volume>391</volume><fpage>173</fpage><lpage>177</lpage><year>1998</year><pub-id pub-id-type="pmid">9428762</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/34413</pub-id></element-citation></ref><ref id="R19"><label>19</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Tapper</surname><given-names>AR</given-names></name><etal /></person-group><article-title>Nicotine activation of alpha4* receptors: sufficient for
+reward, tolerance, and sensitization</article-title><source>Science</source><volume>306</volume><fpage>1029</fpage><lpage>1032</lpage><year>2004</year><pub-id pub-id-type="pmid">15528443</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1099420</pub-id></element-citation></ref><ref id="R20"><label>20</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Dougherty</surname><given-names>DA</given-names></name></person-group><article-title>The cation-pi interaction</article-title><source>Accounts of chemical research</source><volume>46</volume><fpage>885</fpage><lpage>893</lpage><year>2013</year><pub-id pub-id-type="pmid">23214924</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/ar300265y</pub-id><pub-id pub-id-type="pmcid">PMC3957424</pub-id></element-citation></ref><ref id="R21"><label>21</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Mazzaferro</surname><given-names>S</given-names></name><etal /></person-group><article-title>Additional acetylcholine (ACh) binding site at alpha4/alpha4
+interface of (alpha4beta2)2alpha4 nicotinic receptor influences agonist
+sensitivity</article-title><source>The Journal of biological chemistry</source><volume>286</volume><fpage>31043</fpage><lpage>31054</lpage><year>2011</year><pub-id pub-id-type="pmid">21757735</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M111.262014</pub-id><pub-id pub-id-type="pmcid">PMC3162463</pub-id></element-citation></ref><ref id="R22"><label>22</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Yang</surname><given-names>J</given-names></name></person-group><article-title>Ion permeation through 5-hydroxytryptamine-gated channels in
+neuroblastoma N18 cells</article-title><source>The Journal of general physiology</source><volume>96</volume><fpage>1177</fpage><lpage>1198</lpage><year>1990</year><pub-id pub-id-type="pmid">2286832</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.96.6.1177</pub-id><pub-id pub-id-type="pmcid">PMC2229030</pub-id></element-citation></ref><ref id="R23"><label>23</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Dwyer</surname><given-names>TM</given-names></name><name name-style="western"><surname>Adams</surname><given-names>DJ</given-names></name><name name-style="western"><surname>Hille</surname><given-names>B</given-names></name></person-group><article-title>The permeability of the endplate channel to organic cations in
+frog muscle</article-title><source>The Journal of general physiology</source><volume>75</volume><fpage>469</fpage><lpage>492</lpage><year>1980</year><pub-id pub-id-type="pmid">6247422</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.75.5.469</pub-id><pub-id pub-id-type="pmcid">PMC2215262</pub-id></element-citation></ref><ref id="R24"><label>24</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Du</surname><given-names>J</given-names></name><name name-style="western"><surname>Lu</surname><given-names>W</given-names></name><name name-style="western"><surname>Wu</surname><given-names>S</given-names></name><name name-style="western"><surname>Cheng</surname><given-names>Y</given-names></name><name name-style="western"><surname>Gouaux</surname><given-names>E</given-names></name></person-group><article-title>Glycine receptor mechanism elucidated by electron
+cryo-microscopy</article-title><source>Nature</source><volume>526</volume><fpage>224</fpage><lpage>229</lpage><year>2015</year><pub-id pub-id-type="pmid">26344198</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature14853</pub-id><pub-id pub-id-type="pmcid">PMC4659708</pub-id></element-citation></ref><ref id="R25"><label>25</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Gielen</surname><given-names>M</given-names></name><name name-style="western"><surname>Thomas</surname><given-names>P</given-names></name><name name-style="western"><surname>Smart</surname><given-names>TG</given-names></name></person-group><article-title>The desensitization gate of inhibitory Cys-loop
+receptors</article-title><source>Nature communications</source><volume>6</volume><fpage>6829</fpage><year>2015</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/ncomms7829</pub-id><pub-id pub-id-type="pmcid">PMC4410641</pub-id><pub-id pub-id-type="pmid">25891813</pub-id></element-citation></ref><ref id="R26"><label>26</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Althoff</surname><given-names>T</given-names></name><name name-style="western"><surname>Hibbs</surname><given-names>RE</given-names></name><name name-style="western"><surname>Banerjee</surname><given-names>S</given-names></name><name name-style="western"><surname>Gouaux</surname><given-names>E</given-names></name></person-group><article-title>X-ray structures of GluCl in apo states reveal a gating mechanism
+of Cys-loop receptors</article-title><source>Nature</source><volume>512</volume><fpage>333</fpage><lpage>337</lpage><year>2014</year><pub-id pub-id-type="pmid">25143115</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature13669</pub-id><pub-id pub-id-type="pmcid">PMC4255919</pub-id></element-citation></ref><ref id="R27"><label>27</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Celentano</surname><given-names>JJ</given-names></name><name name-style="western"><surname>Wong</surname><given-names>RK</given-names></name></person-group><article-title>Multiphasic desensitization of the GABAA receptor in outside-out
+patches</article-title><source>Biophysical journal</source><volume>66</volume><fpage>1039</fpage><lpage>1050</lpage><year>1994</year><pub-id pub-id-type="pmid">8038376</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(94)80885-9</pub-id><pub-id pub-id-type="pmcid">PMC1275811</pub-id></element-citation></ref><ref id="R28"><label>28</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Lena</surname><given-names>C</given-names></name><name name-style="western"><surname>Changeux</surname><given-names>JP</given-names></name></person-group><article-title>Allosteric modulations of the nicotinic acetylcholine
+receptor</article-title><source>Trends Neurosci</source><volume>16</volume><fpage>181</fpage><lpage>186</lpage><year>1993</year><pub-id pub-id-type="pmid">7685943</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0166-2236(93)90150-k</pub-id></element-citation></ref><ref id="R29"><label>29</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Paradiso</surname><given-names>KG</given-names></name><name name-style="western"><surname>Steinbach</surname><given-names>JH</given-names></name></person-group><article-title>Nicotine is highly effective at producing desensitization of rat
+alpha4beta2 neuronal nicotinic receptors</article-title><source>The Journal of physiology</source><volume>553</volume><fpage>857</fpage><lpage>871</lpage><year>2003</year><pub-id pub-id-type="pmid">14555718</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.2003.053447</pub-id><pub-id pub-id-type="pmcid">PMC2343639</pub-id></element-citation></ref><ref id="R30"><label>30</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Labriola</surname><given-names>JM</given-names></name><etal /></person-group><article-title>Structural sensitivity of a prokaryotic pentameric ligand-gated
+ion channel to its membrane environment</article-title><source>The Journal of biological chemistry</source><volume>288</volume><fpage>11294</fpage><lpage>11303</lpage><year>2013</year><pub-id pub-id-type="pmid">23463505</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M113.458133</pub-id><pub-id pub-id-type="pmcid">PMC3630840</pub-id></element-citation></ref><ref id="R31"><label>31</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Kawate</surname><given-names>T</given-names></name><name name-style="western"><surname>Gouaux</surname><given-names>E</given-names></name></person-group><article-title>Fluorescence-detection size-exclusion chromatography for
+precrystallization screening of integral membrane proteins</article-title><source>Structure</source><volume>14</volume><fpage>673</fpage><lpage>681</lpage><year>2006</year><pub-id pub-id-type="pmid">16615909</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.str.2006.01.013</pub-id></element-citation></ref><ref id="R32"><label>32</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Jansen</surname><given-names>M</given-names></name><name name-style="western"><surname>Bali</surname><given-names>M</given-names></name><name name-style="western"><surname>Akabas</surname><given-names>MH</given-names></name></person-group><article-title>Modular design of Cys-loop ligand-gated ion channels: functional
+5-HT3 and GABA rho1 receptors lacking the large cytoplasmic M3M4
+loop</article-title><source>The Journal of general physiology</source><volume>131</volume><fpage>137</fpage><lpage>146</lpage><year>2008</year><pub-id pub-id-type="pmid">18227272</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.200709896</pub-id><pub-id pub-id-type="pmcid">PMC2213565</pub-id></element-citation></ref><ref id="R33"><label>33</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Mukhin</surname><given-names>AG</given-names></name><etal /></person-group><article-title>5-Iodo-A-85380, an alpha4beta2 subtype-selective ligand for
+nicotinic acetylcholine receptors</article-title><source>Molecular pharmacology</source><volume>57</volume><fpage>642</fpage><lpage>649</lpage><year>2000</year><pub-id pub-id-type="pmid">10692507</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1124/mol.57.3.642</pub-id></element-citation></ref><ref id="R34"><label>34</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Otwinowski</surname><given-names>Z</given-names></name><name name-style="western"><surname>Minor</surname><given-names>W</given-names></name></person-group><article-title>Processing of X-ray diffraction data collected in oscillation
+mode</article-title><source>Methods in enzymology</source><volume>276</volume><fpage>307</fpage><lpage>326</lpage><year>1997</year><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0076-6879(97)76066-X</pub-id><pub-id pub-id-type="pmid">27754618</pub-id></element-citation></ref><ref id="R35"><label>35</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Strong</surname><given-names>M</given-names></name><etal /></person-group><article-title>Toward the structural genomics of complexes: crystal structure of
+a PE/PPE protein complex from Mycobacterium tuberculosis</article-title><source>Proceedings of the National Academy of Sciences of the United States of
+America</source><volume>103</volume><fpage>8060</fpage><lpage>8065</lpage><year>2006</year><pub-id pub-id-type="pmid">16690741</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.0602606103</pub-id><pub-id pub-id-type="pmcid">PMC1472429</pub-id></element-citation></ref><ref id="R36"><label>36</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Biasini</surname><given-names>M</given-names></name><etal /></person-group><article-title>SWISS-MODEL: modelling protein tertiary and quaternary structure
+using evolutionary information</article-title><source>Nucleic acids research</source><volume>42</volume><fpage>W252</fpage><lpage>258</lpage><year>2014</year><pub-id pub-id-type="pmid">24782522</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gku340</pub-id><pub-id pub-id-type="pmcid">PMC4086089</pub-id></element-citation></ref><ref id="R37"><label>37</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Emsley</surname><given-names>P</given-names></name><name name-style="western"><surname>Cowtan</surname><given-names>K</given-names></name></person-group><article-title>Coot: model-building tools for molecular graphics</article-title><source>Acta crystallographica. Section D, Biological crystallography</source><volume>60</volume><fpage>2126</fpage><lpage>2132</lpage><year>2004</year><pub-id pub-id-type="pmid">15572765</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S0907444904019158</pub-id></element-citation></ref><ref id="R38"><label>38</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Murshudov</surname><given-names>GN</given-names></name><etal /></person-group><article-title>REFMAC5 for the refinement of macromolecular crystal
+structures</article-title><source>Acta crystallographica. Section D, Biological crystallography</source><volume>67</volume><fpage>355</fpage><lpage>367</lpage><year>2011</year><pub-id pub-id-type="pmid">21460454</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S0907444911001314</pub-id><pub-id pub-id-type="pmcid">PMC3069751</pub-id></element-citation></ref><ref id="R39"><label>39</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Adams</surname><given-names>PD</given-names></name><etal /></person-group><article-title>PHENIX: a comprehensive Python-based system for macromolecular
+structure solution</article-title><source>Acta crystallographica. Section D, Biological crystallography</source><volume>66</volume><fpage>213</fpage><lpage>221</lpage><year>2010</year><pub-id pub-id-type="pmid">20124702</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S0907444909052925</pub-id><pub-id pub-id-type="pmcid">PMC2815670</pub-id></element-citation></ref><ref id="R40"><label>40</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Porebski</surname><given-names>PJ</given-names></name><name name-style="western"><surname>Cymborowski</surname><given-names>M</given-names></name><name name-style="western"><surname>Pasenkiewicz-Gierula</surname><given-names>M</given-names></name><name name-style="western"><surname>Minor</surname><given-names>W</given-names></name></person-group><article-title>Fitmunk: improving protein structures by accurate, automatic
+modeling of side-chain conformations</article-title><source>Acta crystallographica. Section D, Structural biology</source><volume>72</volume><fpage>266</fpage><lpage>280</lpage><year>2016</year><pub-id pub-id-type="pmid">26894674</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S2059798315024730</pub-id><pub-id pub-id-type="pmcid">PMC4756610</pub-id></element-citation></ref><ref id="R41"><label>41</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hibbs</surname><given-names>RE</given-names></name><name name-style="western"><surname>Gouaux</surname><given-names>E</given-names></name></person-group><article-title>Principles of activation and permeation in an anion-selective
+Cys-loop receptor</article-title><source>Nature</source><volume>474</volume><fpage>54</fpage><lpage>60</lpage><year>2011</year><pub-id pub-id-type="pmid">21572436</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature10139</pub-id><pub-id pub-id-type="pmcid">PMC3160419</pub-id></element-citation></ref><ref id="R42"><label>42</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Mnatsakanyan</surname><given-names>N</given-names></name><name name-style="western"><surname>Jansen</surname><given-names>M</given-names></name></person-group><article-title>Experimental determination of the vertical alignment between the
+second and third transmembrane segments of muscle nicotinic acetylcholine
+receptors</article-title><source>Journal of neurochemistry</source><volume>125</volume><fpage>843</fpage><lpage>854</lpage><year>2013</year><pub-id pub-id-type="pmid">23565737</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/jnc.12260</pub-id><pub-id pub-id-type="pmcid">PMC3676432</pub-id></element-citation></ref><ref id="R43"><label>43</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Corringer</surname><given-names>PJ</given-names></name><etal /></person-group><article-title>Atomic structure and dynamics of pentameric ligand-gated ion
+channels: new insight from bacterial homologues</article-title><source>The Journal of physiology</source><volume>588</volume><fpage>565</fpage><lpage>572</lpage><year>2010</year><pub-id pub-id-type="pmid">19995852</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.2009.183160</pub-id><pub-id pub-id-type="pmcid">PMC2828131</pub-id></element-citation></ref><ref id="R44"><label>44</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Cymes</surname><given-names>GD</given-names></name><name name-style="western"><surname>Grosman</surname><given-names>C</given-names></name></person-group><article-title>The unanticipated complexity of the selectivity-filter glutamates
+of nicotinic receptors</article-title><source>Nature chemical biology</source><volume>8</volume><fpage>975</fpage><lpage>981</lpage><year>2012</year><pub-id pub-id-type="pmid">23064317</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nchembio.1092</pub-id><pub-id pub-id-type="pmcid">PMC3508336</pub-id></element-citation></ref><ref id="R45"><label>45</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Pei</surname><given-names>J</given-names></name><name name-style="western"><surname>Grishin</surname><given-names>NV</given-names></name></person-group><article-title>PROMALS3D: multiple protein sequence alignment enhanced with
+evolutionary and three-dimensional structural information</article-title><source>Methods in molecular biology</source><volume>1079</volume><fpage>263</fpage><lpage>271</lpage><year>2014</year><pub-id pub-id-type="pmid">24170408</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/978-1-62703-646-7_17</pub-id><pub-id pub-id-type="pmcid">PMC4506754</pub-id></element-citation></ref><ref id="R46"><label>46</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Lee</surname><given-names>B</given-names></name><name name-style="western"><surname>Richards</surname><given-names>FM</given-names></name></person-group><article-title>The interpretation of protein structures: estimation of static
+accessibility</article-title><source>Journal of molecular biology</source><volume>55</volume><fpage>379</fpage><lpage>400</lpage><year>1971</year><pub-id pub-id-type="pmid">5551392</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0022-2836(71)90324-x</pub-id></element-citation></ref><ref id="R47"><label>47</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Winn</surname><given-names>MD</given-names></name><etal /></person-group><article-title>Overview of the CCP4 suite and current
+developments</article-title><source>Acta crystallographica. Section D, Biological crystallography</source><volume>67</volume><fpage>235</fpage><lpage>242</lpage><year>2011</year><pub-id pub-id-type="pmid">21460441</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S0907444910045749</pub-id><pub-id pub-id-type="pmcid">PMC3069738</pub-id></element-citation></ref><ref id="R48"><label>48</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Gallivan</surname><given-names>JP</given-names></name><name name-style="western"><surname>Dougherty</surname><given-names>DA</given-names></name></person-group><article-title>Cation-pi interactions in structural biology</article-title><source>Proceedings of the National Academy of Sciences of the United States of
+America</source><volume>96</volume><fpage>9459</fpage><lpage>9464</lpage><year>1999</year><pub-id pub-id-type="pmid">10449714</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.96.17.9459</pub-id><pub-id pub-id-type="pmcid">PMC22230</pub-id></element-citation></ref><ref id="R49"><label>49</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Krissinel</surname><given-names>E</given-names></name><name name-style="western"><surname>Henrick</surname><given-names>K</given-names></name></person-group><article-title>Secondary-structure matching (SSM), a new tool for fast protein
+structure alignment in three dimensions</article-title><source>Acta crystallographica. Section D, Biological crystallography</source><volume>60</volume><fpage>2256</fpage><lpage>2268</lpage><year>2004</year><pub-id pub-id-type="pmid">15572779</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S0907444904026460</pub-id></element-citation></ref><ref id="R50"><label>50</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Krissinel</surname><given-names>E</given-names></name><name name-style="western"><surname>Henrick</surname><given-names>K</given-names></name></person-group><article-title>Inference of macromolecular assemblies from crystalline
+state</article-title><source>Journal of molecular biology</source><volume>372</volume><fpage>774</fpage><lpage>797</lpage><year>2007</year><pub-id pub-id-type="pmid">17681537</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmb.2007.05.022</pub-id></element-citation></ref><ref id="R51"><label>51</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Smart</surname><given-names>OS</given-names></name><name name-style="western"><surname>Neduvelil</surname><given-names>JG</given-names></name><name name-style="western"><surname>Wang</surname><given-names>X</given-names></name><name name-style="western"><surname>Wallace</surname><given-names>BA</given-names></name><name name-style="western"><surname>Sansom</surname><given-names>MS</given-names></name></person-group><article-title>HOLE: a program for the analysis of the pore dimensions of ion
+channel structural models</article-title><source>Journal of molecular graphics</source><volume>14</volume><fpage>354</fpage><lpage>360</lpage><fpage>376</fpage><year>1996</year><pub-id pub-id-type="pmid">9195488</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0263-7855(97)00009-x</pub-id></element-citation></ref><ref id="R52"><label>52</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Baker</surname><given-names>NA</given-names></name><name name-style="western"><surname>Sept</surname><given-names>D</given-names></name><name name-style="western"><surname>Joseph</surname><given-names>S</given-names></name><name name-style="western"><surname>Holst</surname><given-names>MJ</given-names></name><name name-style="western"><surname>McCammon</surname><given-names>JA</given-names></name></person-group><article-title>Electrostatics of nanosystems: application to microtubules and
+the ribosome</article-title><source>Proceedings of the National Academy of Sciences of the United States of
+America</source><volume>98</volume><fpage>10037</fpage><lpage>10041</lpage><year>2001</year><pub-id pub-id-type="pmid">11517324</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.181342398</pub-id><pub-id pub-id-type="pmcid">PMC56910</pub-id></element-citation></ref><ref id="R53"><label>53</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Morin</surname><given-names>A</given-names></name><etal /></person-group><article-title>Collaboration gets the most out of software</article-title><source>eLife</source><volume>2</volume><fpage>e01456</fpage><year>2013</year><pub-id pub-id-type="pmid">24040512</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.7554/eLife.01456</pub-id><pub-id pub-id-type="pmcid">PMC3771563</pub-id></element-citation></ref><ref id="R54"><label>54</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hibbs</surname><given-names>RE</given-names></name><etal /></person-group><article-title>Structural determinants for interaction of partial agonists with
+acetylcholine binding protein and neuronal alpha7 nicotinic acetylcholine
+receptor</article-title><source>The EMBO journal</source><volume>28</volume><fpage>3040</fpage><lpage>3051</lpage><year>2009</year><pub-id pub-id-type="pmid">19696737</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/emboj.2009.227</pub-id><pub-id pub-id-type="pmcid">PMC2760105</pub-id></element-citation></ref><ref id="R55"><label>55</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Celie</surname><given-names>PH</given-names></name><etal /></person-group><article-title>Nicotine and carbamylcholine binding to nicotinic acetylcholine
+receptors as studied in AChBP crystal structures</article-title><source>Neuron</source><volume>41</volume><fpage>907</fpage><lpage>914</lpage><year>2004</year><pub-id pub-id-type="pmid">15046723</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0896-6273(04)00115-1</pub-id></element-citation></ref><ref id="R56"><label>56</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Huang</surname><given-names>X</given-names></name><name name-style="western"><surname>Chen</surname><given-names>H</given-names></name><name name-style="western"><surname>Michelsen</surname><given-names>K</given-names></name><name name-style="western"><surname>Schneider</surname><given-names>S</given-names></name><name name-style="western"><surname>Shaffer</surname><given-names>PL</given-names></name></person-group><article-title>Crystal structure of human glycine receptor-alpha3 bound to
+antagonist strychnine</article-title><source>Nature</source><volume>526</volume><fpage>277</fpage><lpage>280</lpage><year>2015</year><pub-id pub-id-type="pmid">26416729</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature14972</pub-id></element-citation></ref><ref id="R57"><label>57</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Wonnacott</surname><given-names>S</given-names></name><name name-style="western"><surname>Barik</surname><given-names>J</given-names></name></person-group><article-title>Nicotinic ACh Receptors</article-title><source>Tocris Reviews</source><volume>28</volume><fpage>1</fpage><lpage>20</lpage><year>2007</year></element-citation></ref><ref id="R58"><label>58</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Gonzalez-Gutierrez</surname><given-names>G</given-names></name><name name-style="western"><surname>Grosman</surname><given-names>C</given-names></name></person-group><article-title>Bridging the gap between structural models of nicotinic receptor
+superfamily ion channels and their corresponding functional
+states</article-title><source>Journal of molecular biology</source><volume>403</volume><fpage>693</fpage><lpage>705</lpage><year>2010</year><pub-id pub-id-type="pmid">20863833</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmb.2010.09.026</pub-id><pub-id pub-id-type="pmcid">PMC2966540</pub-id></element-citation></ref><ref id="R59"><label>59</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Parikh</surname><given-names>RB</given-names></name><name name-style="western"><surname>Bali</surname><given-names>M</given-names></name><name name-style="western"><surname>Akabas</surname><given-names>MH</given-names></name></person-group><article-title>Structure of the M2 transmembrane segment of GLIC, a prokaryotic
+Cys loop receptor homologue from Gloeobacter violaceus, probed by
+substituted cysteine accessibility</article-title><source>The Journal of biological chemistry</source><volume>286</volume><fpage>14098</fpage><lpage>14109</lpage><year>2011</year><pub-id pub-id-type="pmid">21362624</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M111.221895</pub-id><pub-id pub-id-type="pmcid">PMC3077611</pub-id></element-citation></ref><ref id="R60"><label>60</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Laha</surname><given-names>KT</given-names></name><name name-style="western"><surname>Ghosh</surname><given-names>B</given-names></name><name name-style="western"><surname>Czajkowski</surname><given-names>C</given-names></name></person-group><article-title>Macroscopic kinetics of pentameric ligand gated ion channels:
+comparisons between two prokaryotic channels and one eukaryotic
+channel</article-title><source>PLoS One</source><volume>8</volume><fpage>e80322</fpage><year>2013</year><pub-id pub-id-type="pmid">24260369</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0080322</pub-id><pub-id pub-id-type="pmcid">PMC3833957</pub-id></element-citation></ref><ref id="R61"><label>61</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Bouzat</surname><given-names>C</given-names></name><name name-style="western"><surname>Bartos</surname><given-names>M</given-names></name><name name-style="western"><surname>Corradi</surname><given-names>J</given-names></name><name name-style="western"><surname>Sine</surname><given-names>SM</given-names></name></person-group><article-title>The interface between extracellular and transmembrane domains of
+homomeric Cys-loop receptors governs open-channel lifetime and rate of
+desensitization</article-title><source>The Journal of neuroscience: the official journal of the Society for
+Neuroscience</source><volume>28</volume><fpage>7808</fpage><lpage>7819</lpage><year>2008</year><pub-id pub-id-type="pmid">18667613</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.0448-08.2008</pub-id><pub-id pub-id-type="pmcid">PMC3844810</pub-id></element-citation></ref><ref id="R62"><label>62</label><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Fourati</surname><given-names>Z</given-names></name><name name-style="western"><surname>Sauguet</surname><given-names>L</given-names></name><name name-style="western"><surname>Delarue</surname><given-names>M</given-names></name></person-group><article-title>Genuine open form of the pentameric ligand-gated ion channel
+GLIC</article-title><source>Acta crystallographica. Section D, Biological crystallography</source><volume>71</volume><fpage>454</fpage><lpage>460</lpage><year>2015</year><pub-id pub-id-type="pmid">25760595</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1107/S1399004714026698</pub-id></element-citation></ref></ref-list></back><floats-group><fig id="F1" orientation="portrait" position="float"><label>Figure 1</label><caption><title>Architecture of the α4β2 nicotinic receptor</title><p><bold>a,</bold> View parallel to the plasma membrane. α4 subunits are in
+green and β2 in blue. Nicotine (red) and sodium (pink) are represented
+as spheres. The Cys-loop and Loop C disulfide bonds are shown as yellow spheres.
+N-linked glycans (brown) are shown as sticks. Dashed lines indicate approximate
+membrane position. <bold>b,</bold> View perpendicular to the plasma membrane
+looking from the extracellular side. <bold>c,</bold> Orientation as in
+<bold>a</bold> of the individual subunits. Unmodeled residues from the
+intracellular domain are represented as a dashed line.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f1.jpg" /></fig><fig id="F2" orientation="portrait" position="float"><label>Figure 2</label><caption><title>Neurotransmitter binding site</title><p><bold>a,</bold> Competition experiments against
+[<sup>3</sup>H]-epibatidine. Calculated inhibition constant
+(K<sub>i</sub>) values assume a K<sub>d</sub> for
+[<sup>3</sup>H]-epibatidine of 96 pM (<xref rid="F7" ref-type="fig">Extended Data Fig. 2d</xref>). n = 4 independent
+experiments. Error bars are s.e.m. and n<sub>H</sub> is the Hill coefficient.
+*Published range of the K<sub>i</sub> of the ligands against WT
+α4β2. <bold>b,</bold> Extracellular view, with colored boxes
+indicating the three different interface classes. <bold>c–e,</bold>
+Architectural details of interfaces boxed in <bold>b</bold>. The top row is from
+the same orientation as in <bold>b.</bold> Nicotine and interacting residues are
+shown as sticks. Potential hydrogen bonding and cation-π interactions
+are represented as dashed lines (2.7–5 Å). In the lower row, the
+loop C backbone is hidden to aid in clarity.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f2.jpg" /></fig><fig id="F3" orientation="portrait" position="float"><label>Figure 3</label><caption><title>Ion permeation pathway</title><p><bold>a,</bold> Patch-clamp recordings of the wild type (WT) and crystallized
+α4β2 receptor. ACh, acetylcholine. <bold>b,</bold> M2
+α-helices from opposing α4 and β2 subunits with side
+chains shown for pore-lining residues. Blue spheres indicate pore diameters
+&gt;5.6 Å; yellow are &gt;2.8 Å and &lt;5.6 Å.
+<bold>c</bold>, Pore diameter for the α4β2 receptor and
+representative Cys-loop receptors in distinct functional states:
+desensitized-closed (GABA<sub>A</sub>R + benzamidine; PDB:4COF),
+activated-open (GlyR + glycine; PDB:3JAE) and resting-closed (GlyR
++ strychnine; PDB:3JAD). Structures were aligned using the M2 helix
+9′ leucine, which occurs at y = ~15 Å. The zero value
+along the Y-axis in the plot is aligned with the α-carbon of the M2
+helix −1′ glutamate residue in α4β2.
+<bold>d,</bold> Cutaway of the receptor showing the permeation pathway
+colored by electrostatic potential.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f3.jpg" /></fig><fig id="F4" orientation="portrait" position="float"><label>Figure 4</label><caption><title>Rearrangements at the membrane interface underlie desensitization in the
+α4β2 receptor</title><p><bold>a,</bold> Reference orientation of the α4β2 receptor.
+<bold>b–d</bold>, Superimpositions of whole pentamers based on
+alignment of transmembrane domains, showing local structural differences at the
+membrane interface. <bold>e–g,</bold> Superimpositions of whole
+pentamers based on alignment of extracellular domains, showing global
+differences in transmembrane domains. <bold>b</bold>,<bold>e,</bold> GlyR-open
+(orange) <italic toggle="yes">vs</italic>. GABA<sub>A</sub>R (magenta).
+<bold>c</bold>,<bold>f</bold>, GlyR-open <italic toggle="yes">vs</italic>.
+α4β2 structure (green, blue). <bold>d,g</bold>
+α4β2 <italic toggle="yes">vs</italic>. GABA<sub>A</sub>R.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f4.jpg" /></fig><fig id="F5" orientation="portrait" position="float"><label>Figure 5</label><caption><title>Conformational changes underlying desensitization</title><p>Cartoon illustrates the relative positions of ECD and TMDs in the
+α4β2 receptor compared to the open conformation of the glycine
+receptor and the desensitized conformation of the GABA<sub>A</sub> receptor.</p></caption><graphic position="float" orientation="portrait" ns0:href="nihms812379f5.jpg" /></fig></floats-group></article>

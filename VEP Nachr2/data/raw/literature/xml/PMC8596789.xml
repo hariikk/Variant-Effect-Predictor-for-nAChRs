@@ -1,0 +1,1001 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" id="jnc15362" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">J Neurochem</journal-id><journal-id journal-id-type="iso-abbrev">J Neurochem</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">2985190R</journal-id><journal-id journal-id-type="publisher-id">JNC</journal-id><journal-title-group><journal-title>Journal of Neurochemistry</journal-title></journal-title-group><issn pub-type="ppub">0022-3042</issn><issn pub-type="epub">1471-4159</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8596789</article-id><article-id pub-id-type="pmcid-ver">PMC8596789.1</article-id><article-id pub-id-type="pmcaid">8596789</article-id><article-id pub-id-type="pmcaiid">8596789</article-id><article-id pub-id-type="pmid">33829502</article-id><article-id pub-id-type="doi">10.1111/jnc.15362</article-id><article-id pub-id-type="publisher-id">JNC15362</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>Sex‐specific alterations in NAD+ metabolism in 3xTg Alzheimer’s disease mouse brain assessed by quantitative targeted LC‐MS</article-title><alt-title alt-title-type="left-running-head">VAN DER VELPEN et al.</alt-title></title-group><contrib-group><contrib id="jnc15362-cr-0001" contrib-type="author"><name name-style="western"><surname>van der Velpen</surname><given-names initials="V">Vera</given-names></name><xref rid="jnc15362-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="jnc15362-curr-0001" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="jnc15362-cr-0002" contrib-type="author"><name name-style="western"><surname>Rosenberg</surname><given-names initials="N">Nadia</given-names></name><xref rid="jnc15362-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jnc15362-cr-0003" contrib-type="author"><name name-style="western"><surname>Maillard</surname><given-names initials="V">Vanille</given-names></name><xref rid="jnc15362-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jnc15362-cr-0004" contrib-type="author"><name name-style="western"><surname>Teav</surname><given-names initials="T">Tony</given-names></name><xref rid="jnc15362-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jnc15362-cr-0005" contrib-type="author"><name name-style="western"><surname>Chatton</surname><given-names initials="JY">Jean‐Yves</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-8911-0315</contrib-id><xref rid="jnc15362-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="jnc15362-cr-0006" contrib-type="author"><name name-style="western"><surname>Gallart‐Ayala</surname><given-names initials="H">Hector</given-names></name><xref rid="jnc15362-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="jnc15362-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Ivanisevic</surname><given-names initials="J">Julijana</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-8267-2705</contrib-id><xref rid="jnc15362-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>Julijana.Ivanisevic@unil.ch</email></address></contrib></contrib-group><aff id="jnc15362-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Metabolomics Platform</named-content>
+<named-content content-type="organisation-division">Faculty of Biology and Medicine</named-content>
+<institution>University of Lausanne</institution>
+<city>Lausanne</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="jnc15362-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<named-content content-type="organisation-division">Department of Fundamental Neurosciences</named-content>
+<named-content content-type="organisation-division">Faculty of Biology and Medicine</named-content>
+<institution>University of Lausanne</institution>
+<city>Lausanne</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="jnc15362-curr-0001"><label>
+<sup>3</sup>
+</label>Present address:
+<named-content content-type="organisation-division">Clinical Pharmacology and Toxicology</named-content>
+<named-content content-type="organisation-division">Department of General Internal Medicine, Inselspital</named-content>
+<institution>Bern University Hospital</institution>
+<city>Bern</city>
+<country country="CH">Switzerland</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break />
+Julijana Ivanisevic, Metabolomics Platform, Faculty of Biology and Medicine, University of Lausanne, Lausanne, Switzerland.<break />
+Email: <email>Julijana.Ivanisevic@unil.ch</email>
+<break />
+</corresp></author-notes><pub-date pub-type="epub"><day>28</day><month>4</month><year>2021</year></pub-date><pub-date pub-type="ppub"><month>10</month><year>2021</year></pub-date><volume>159</volume><issue seq="120">2</issue><issue-id pub-id-type="pmc-issue-id">393910</issue-id><issue-id pub-id-type="doi">10.1111/jnc.v159.2</issue-id><issue-title content-type="special-issue-title">Mass Spectrometry in Alzheimer Disease</issue-title><fpage>378</fpage><lpage>388</lpage><history><date date-type="rev-recd"><day>31</day><month>3</month><year>2021</year></date><date date-type="received"><day>11</day><month>12</month><year>2020</year></date><date date-type="accepted"><day>02</day><month>4</month><year>2021</year></date></history><pub-history><event event-type="pmc-release"><date><day>17</day><month>11</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>22</day><month>11</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-02-21 17:25:12.890"><day>21</day><month>02</month><year>2026</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2021 The Authors. <italic toggle="yes">Journal of Neurochemistry</italic> published by John Wiley &amp; Sons Ltd on behalf of International Society for Neurochemistry.</copyright-statement><license><ns0:license_ref specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ns0:license_ref><license-p>This is an open access article under the terms of the <ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="JNC-159-378.pdf" /><self-uri content-type="pdf" ns1:href="file:JNC-159-378.pdf" /><abstract id="jnc15362-abs-0001"><title>Abstract</title><p>Levels of nicotinamide adenine dinucleotide (NAD+) are known to decline with age and have been associated with impaired mitochondrial function leading to neurodegeneration, a key facet of Alzheimer's disease (AD). NAD+synthesis is sustained via tryptophan‐kynurenine (Trp‐Kyn) pathway as de novo synthesis route, and salvage pathways dependent on the availability of nicotinic acid and nicotinamide. While being currently investigated as a multifactorial disease with a strong metabolic component, AD remains without curative treatment and important sex differences were reported in relation to disease onset and progression. The aim of this study was to reveal the potential deregulation of NAD+metabolism in AD with the direct analysis of NAD+precursors in the mouse brain tissue (wild type (WT) versus triple transgenic (3xTg) AD), using a sex‐balanced design. To this end, we developed a quantitative liquid chromatography‐tandem mass spectrometry (LC‐MS/MS) method, which allowed for the measurement of the full spectrum of NAD+precursors and intermediates in all three pathways. In brain tissue of mice with developed AD symptoms, a decrease in kynurenine (Kyn) versus increase in kynurenic acid (KA) levels were observed in both sexes with a significantly higher increment of KA in males. These alterations in Trp‐Kyn pathway might be a consequence of neuroinflammation and a compensatory production of neuroprotective kynurenic acid. In the NAD+ salvage pathway, significantly lower levels of nicotinamide mononucleotide (NMN) were measured in the AD brain of males and females. Depletion of NMN implies the deregulation of salvage pathway critical for maintaining optimal NAD+ levels and mitochondrial and neuronal function.</p><sec id="jnc15362-sec-2001"><p>
+<boxed-text position="anchor" content-type="graphic" id="jnc15362-blkfxd-1001" orientation="portrait"><graphic position="anchor" id="jats-graphic-1" orientation="portrait" ns1:href="JNC-159-378-g001.jpg" /></boxed-text>
+</p></sec></abstract><abstract abstract-type="graphical" id="jnc15362-abs-0002"><p>Depletion of nicotinamide adenine dinucleotide (NAD+) pool was associated with impaired energy metabolism leading to neurodegeneration in Alzheimer's disease (AD), among others. However, the metabolic alterations related to the onset of this impairment remain poorly understood. We explored the changes in the NAD+ metabolism of the triple transgenic (3xTg) AD mouse brain compared to wild type, using a quantitative and highly specific liquid chromatography‐tandem mass spectrometry (LC‐MS/MS) approach. Significant sex‐specific changes in the concentrations of metabolites implicated in de novo NAD+ synthesis and NAD+ salvage pathways were observed in the brain tissue of mice with AD pathology.<boxed-text position="anchor" content-type="graphic" id="jnc15362-blkfxd-0001" orientation="portrait"><graphic position="anchor" id="jats-graphic-3" orientation="portrait" ns1:href="JNC-159-378-g005.jpg" /></boxed-text>
+</p></abstract><kwd-group><kwd id="jnc15362-kwd-0001">3xTg AD mouse model</kwd><kwd id="jnc15362-kwd-0002">Alzheimer's disease</kwd><kwd id="jnc15362-kwd-0003">brain</kwd><kwd id="jnc15362-kwd-0004">LC‐MS</kwd><kwd id="jnc15362-kwd-0005">NAD+ metabolism</kwd><kwd id="jnc15362-kwd-0006">targeted metabolomics</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Foundation Peirre‐Mercier pour la science</funding-source></award-group><award-group id="funding-0002"><funding-source><institution-wrap><institution>Stiftung Synapsis ‐ Alzheimer Forschung Schweiz AFS
+</institution><institution-id institution-id-type="doi">10.13039/501100008947</institution-id></institution-wrap></funding-source></award-group></funding-group><counts><fig-count count="6" /><table-count count="1" /><page-count count="11" /><word-count count="8273" /></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>October 2021</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.0.9 mode:remove_FC converted:17.11.2021</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="jnc15362-cit-1001">
+<string-name name-style="western">
+<surname>van der Velpen</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosenberg</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maillard</surname>
+<given-names>V</given-names>
+</string-name>, et al. <article-title>Sex‐specific alterations in NAD+ metabolism in 3xTg Alzheimer’s disease mouse brain assessed by quantitative targeted LC‐MS</article-title>. <source>J Neurochem</source>. <year>2021</year>;<volume>159</volume>:<fpage>378</fpage>–<lpage>388</lpage>. <pub-id pub-id-type="doi">10.1111/jnc.15362</pub-id>
+<pub-id pub-id-type="pmid">33829502</pub-id><pub-id pub-id-type="pmcid">PMC8596789</pub-id></mixed-citation>
+</p><fn-group id="jnc15362-ntgp-0001"><fn fn-type="equal" id="jnc15362-note-0001"><p>Hector Gallart‐Ayala and Julijana Ivanisevic, equally contributing senior authors.</p></fn><fn id="jnc15362-note-0002"><p>This article is part of the special issue “<ext-link ns1:href="https://onlinelibrary.wiley.com/doi/toc/10.1111/(ISSN)1471-4159.mass-spectrometry-alzheimer-disease" ext-link-type="uri">Mass Spectrometry in Alzheimer Disease</ext-link>”.</p></fn></fn-group></notes></front><body id="jnc15362-body-0001"><def-list list-content="abbreviations" id="jnc15362-lp-0001"><title>Abbreviations</title><def-item><term>3HAA</term><def><p>3‐hydroxyanthranilic acid</p></def></def-item><def-item><term>3HK</term><def><p>3‐hydroxy‐kynurenine</p></def></def-item><def-item><term>3xTg</term><def><p>triple transgenic</p></def></def-item><def-item><term>AA</term><def><p>anthranilic acid</p></def></def-item><def-item><term>AD</term><def><p>Alzheimer's Disease</p></def></def-item><def-item><term>ANOVA</term><def><p>analysis of variance</p></def></def-item><def-item><term>CD38</term><def><p>cyclic ADP ribose hydrolase</p></def></def-item><def-item><term>CE</term><def><p>collision energy</p></def></def-item><def-item><term>CNS</term><def><p>central nervous system</p></def></def-item><def-item><term>CSF</term><def><p>cerebrospinal fluid</p></def></def-item><def-item><term>CV</term><def><p>coefficient of variation</p></def></def-item><def-item><term>ESI</term><def><p>electrospray ionization</p></def></def-item><def-item><term>FDR</term><def><p>false discovery rate</p></def></def-item><def-item><term>HILIC</term><def><p>hydrophilic interaction chromatography</p></def></def-item><def-item><term>IS</term><def><p>internal standard</p></def></def-item><def-item><term>KA</term><def><p>kynurenic acid</p></def></def-item><def-item><term>KYN</term><def><p>kynurenine</p></def></def-item><def-item><term>LC‐MS</term><def><p>liquid chromatography‐mass spectrometry</p></def></def-item><def-item><term>LC‐MS/MS</term><def><p>liquid chromatography‐tandem mass spectrometry</p></def></def-item><def-item><term>LOQ</term><def><p>limit of quantification</p></def></def-item><def-item><term>MCI</term><def><p>mild cognitive impairment</p></def></def-item><def-item><term>MRM</term><def><p>multiple reaction monitoring</p></def></def-item><def-item><term>MS</term><def><p>mass spectrometry</p></def></def-item><def-item><term>NA</term><def><p>nicotinic acid</p></def></def-item><def-item><term>NaAD</term><def><p>nicotinic acid adenine dinucleotide</p></def></def-item><def-item><term>NAD+</term><def><p>nicotinamide adenine dinucleotide</p></def></def-item><def-item><term>NADH</term><def><p>reduced nicotinamide adenine dinucleotide</p></def></def-item><def-item><term>NaMN</term><def><p>nicotinic acid mononucleotide</p></def></def-item><def-item><term>NaR</term><def><p>nicotinic acid riboside</p></def></def-item><def-item><term>NMN</term><def><p>nicotinamide mononucleotide</p></def></def-item><def-item><term>NR</term><def><p>nicotinamide riboside</p></def></def-item><def-item><term>PA</term><def><p>picolinic acid</p></def></def-item><def-item><term>PARP</term><def><p>poly ADP ribose polymerase</p></def></def-item><def-item><term>QA</term><def><p>quinolinic acid</p></def></def-item><def-item><term>QQQ</term><def><p>triple quadrupole</p></def></def-item><def-item><term>RPLC</term><def><p>reversed phase liquid chromatography</p></def></def-item><def-item><term>RRID</term><def><p>Research Resource Identifier (see scicrunch.org)</p></def></def-item><def-item><term>RT</term><def><p>retention time</p></def></def-item><def-item><term>SIRT</term><def><p>sirtuins, a family of histone deacetylases</p></def></def-item><def-item><term>TCA cycle</term><def><p>tricarboxylic acid cycle</p></def></def-item><def-item><term>TRP</term><def><p>tryptophan</p></def></def-item><def-item><term>UHPLC</term><def><p>ultra‐high performance liquid chromatography</p></def></def-item><def-item><term>WT</term><def><p>wild type</p></def></def-item><def-item><term>XA</term><def><p>xanthurenic acid</p></def></def-item></def-list><sec id="jnc15362-sec-0001"><label>1</label><title>INTRODUCTION</title><p>In recent years, nicotinamide adenine dinucleotide (NAD+) has been recognized as a major player in biological processes (i.e., DNA repair, protein activity, signal transduction, gene silencing, aging, and cell death) essential for the maintenance of organismal health, beyond its role as the coenzyme in energy generating pathways, such as TCA cycle and oxidative phosphorylation (Canto et al., <xref rid="jnc15362-bib-0006" ref-type="bibr">2015</xref>; Houtkooper et al., <xref rid="jnc15362-bib-0023" ref-type="bibr">2010</xref>; Katsyuba &amp; Auwerx, <xref rid="jnc15362-bib-0029" ref-type="bibr">2017</xref>). Three interconnected pathways are known to sustain NAD+production: de novo synthesis (starting with tryptophan‐kynurenine pathway), the nicotinamide‐based salvage pathway (using nicotinamide – NAM and/or nicotinamide riboside – NR as substrates), and the nicotinic acid‐based salvage or Preiss‐Handler pathway (with nicotinic acid – NA and nicotinic acid riboside – NaR as main substrates).</p><p>Numerous studies have reported the decline in NAD+ levels with age, in blood plasma in humans (Clement et al., <xref rid="jnc15362-bib-0009" ref-type="bibr">2019</xref>; Imai &amp; Guarente, <xref rid="jnc15362-bib-0025" ref-type="bibr">2014</xref>; Massudi et al., <xref rid="jnc15362-bib-0036" ref-type="bibr">2012</xref>), and across different tissues such as liver, skeletal muscle and kidney in model organisms (Yaku et al., <xref rid="jnc15362-bib-0055" ref-type="bibr">2018a</xref>, <xref rid="jnc15362-bib-0056" ref-type="bibr">2018b</xref>). Reduced NAD+ levels were also found in the aging human brain (Zhu et al., <xref rid="jnc15362-bib-0058" ref-type="bibr">2015</xref>) and have been linked to neurodegenerative diseases, such as late‐onset Alzheimer's disease (AD), for which age is the main risk factor (Lautrup et al., <xref rid="jnc15362-bib-0032" ref-type="bibr">2019</xref>). Alzheimer's disease is a multifactorial disease with complex etiology and strong metabolic character for which a curative treatment is still lacking (Scheltens et al., <xref rid="jnc15362-bib-0048" ref-type="bibr">2016</xref>). Metabolic alterations are manifested at the central nervous system (CNS) as well as the systemic level (van der Velpen et al., <xref rid="jnc15362-bib-0051" ref-type="bibr">2019</xref>), and therefore it is important to further monitor and unravel affected biochemical pathways associated with AD phenotype. This is particularly relevant when taking into account sex differences, an often‐overlooked aspect in AD studies. For instance, considerable sex differences in AD prevalence were reported, that is, two‐thirds of the AD patients are women (<xref rid="jnc15362-bib-0001" ref-type="bibr">2020</xref>), and disease progression, for example, the rate of cognitive decline in women appears to be higher than in men (Ferretti et al., <xref rid="jnc15362-bib-0016" ref-type="bibr">2018</xref>) . However, no consensus to date exists on the underlying demographic and/or biological causes for these sex differences that are still not systematically studied in AD (Mielke, <xref rid="jnc15362-bib-0038" ref-type="bibr">2018</xref>). A few recent studies have suggested that sex differences also exist at the metabolite level (Arnold et al., <xref rid="jnc15362-bib-0001" ref-type="bibr">2020</xref>; Darst et al., <xref rid="jnc15362-bib-0011" ref-type="bibr">2019</xref>). In our previous work, we have also observed the female‐specific and AD pathology‐associated changes in the cerebrospinal fluid (CSF) levels of kynurenine metabolites.</p><p>NAD+ synthesis is targeted in multiple research studies with the aim of boosting the NAD+ production (Katsyuba et al., <xref rid="jnc15362-bib-0030" ref-type="bibr">2018</xref>; Rajman et al., <xref rid="jnc15362-bib-0042" ref-type="bibr">2018</xref>; Shi et al., <xref rid="jnc15362-bib-0049" ref-type="bibr">2017</xref>), considered as essential for the mitochondrial function and to improve the health outcome of age‐associated metabolic diseases, such as AD (Hikosaka et al., <xref rid="jnc15362-bib-0021" ref-type="bibr">2021</xref>; Mitchell et al., <xref rid="jnc15362-bib-0039" ref-type="bibr">2018</xref>; Mouchiroud et al., <xref rid="jnc15362-bib-0040" ref-type="bibr">2013</xref>). In this context, the accurate and highly specific measurement of multiple NAD+ precursors (tryptophan, NA, NaR, NAM, and NR) coming from diet and their intermediates (NaMN, NaAD, and NMN) in synthesis pathways is necessary to elucidate important mechanistic insights into potential routes of intervention.</p><p>The active small molecule complement of biofluids and tissues can be measured with high specificity, accuracy, and precision through the widely accepted methodological approach of targeted metabolite analysis using liquid chromatography coupled to tandem mass spectrometry (LC‐MS/MS) (Gallart‐Ayala et al., <xref rid="jnc15362-bib-0017" ref-type="bibr">2020</xref>; Lu et al., <xref rid="jnc15362-bib-0033" ref-type="bibr">2008</xref>; Roberts et al., <xref rid="jnc15362-bib-0044" ref-type="bibr">2012</xref>). For NAD+ metabolism, the robustness of LC‐MS methodology was demonstrated with the quantification of intermediates in tryptophan‐kynurenine pathway (route for de novo NAD+ synthesis), applied to large‐scale population studies (Sadok et al., <xref rid="jnc15362-bib-0046" ref-type="bibr">2019</xref>; Whiley et al., <xref rid="jnc15362-bib-0052" ref-type="bibr">2019</xref>; Yu et al., <xref rid="jnc15362-bib-0057" ref-type="bibr">2018</xref>). However, the robust method for the quantification of NAD+ and its direct precursors from the salvage pathways (including Preiss‐Handler pathway) is still lacking (Rubio et al., <xref rid="jnc15362-bib-0045" ref-type="bibr">2020</xref>). Particularly challenging is to achieve the sufficient chromatographic resolution required for the accurate quantification of metabolite pairs with 1 Da difference in these pathways, such as NAD/NaAD, NA/Nicotinamide, NR/NaR, and NMN/NaMN. Previously developed methods either do not cover all these metabolites (and omit to highlight the potential bias introduced by the presence of respective “pair” metabolites) or present long runs (Bustamante et al., <xref rid="jnc15362-bib-0005" ref-type="bibr">2017</xref>; Giroud‐Gerbetant et al., <xref rid="jnc15362-bib-0020" ref-type="bibr">2019</xref>; Martino Carpi et al., <xref rid="jnc15362-bib-0035" ref-type="bibr">2018</xref>; Ratajczak et al., <xref rid="jnc15362-bib-0043" ref-type="bibr">2016</xref>).</p><p>Here, we developed a quantitative LC‐MS/MS method to (1) comprehensively assess NAD+ metabolism by covering the entire panel of intermediates from the three different pathways (i.e., the tryptophan‐kynurenine pathway leading to NAD+ de novo synthesis, the Preiss‐Handler pathway, and the nicotinamide‐based salvage pathway) and (2) investigate the potential alterations in NAD+ metabolism associated with AD, while considering sex differences. To this end, we used the triple transgenic AD (3xTg AD) mouse model that recapitulates key features of AD in humans. Because of the gene mutations of human presenilin‐1 M146V (PS1M146V), human amyloid precursor protein Swedish mutation (APPSwe), and the P301L mutation of human tau (tauP301L), this model shows AD‐related accumulation of Aβ plaques, intraneuronal Tau Tangles, and cognitive impairment (Oddo et al., <xref rid="jnc15362-bib-0041" ref-type="bibr">2003</xref>). The exploration of potential deregulation in NAD+ balance in brain tissue of 8‐month‐old 3xTg AD mice exhibiting cognitive impairment, plaques, and gliosis was useful to determine the metabolic alterations in the disease stage preceding the accumulation of Tau tangles and neuronal death, equivalent to the stage for which the unambiguous clinical symptoms in humans remain scarce.</p></sec><sec sec-type="materials-and-methods" id="jnc15362-sec-0002"><label>2</label><title>MATERIALS AND METHODS</title><sec id="jnc15362-sec-0003"><label>2.1</label><title>Reagents and chemicals</title><p>LC‐MS grade water (cat. no. 232141) and organic solvent (methanol, cat. no. 136841) and formic acid (cat. no. 069141) were purchased from Biosolve Chimie (Dieuze, France), while ammonium formate was obtained from Merck (cat. no. 70221, Darmstadt, Germany). The analytical standards and isotopically labeled standards (Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S1</xref>, incl. cat. no's) were obtained from Merck, Cayman Chemical Company, Carbosynth (Compton, UK), Toronto Research Chemicals (North York, Ontario, Canada), and Cambridge Isotopes Laboratories.</p></sec><sec id="jnc15362-sec-0004"><label>2.2</label><title>Standard solutions and calibration curves</title><p>Individual stock solutions of each metabolite were prepared in water at concentrations ranging from 0.1 to 5 mM. These solutions were then mixed and completed with water to achieve the final metabolite concentration ranging from 5 µM to 1,000 µM depending on the metabolite and according to the concentration levels reported in the literature for human plasma and brain tissue (Wishart et al., <xref rid="jnc15362-bib-0054" ref-type="bibr">2018</xref>). Starting from this final (i.e., highest concentration) standard mixture, the calibrators were prepared by serial dilutions with water. These calibrators were used to determine the instrumental limits of quantification (LOQs) and the calibration range and coefficients of determination are provided in Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S2</xref>. In addition, internal standard (IS) mixture was prepared using 11 deuterium, <sup>13</sup>C‐, and <sup>15</sup>N‐labeled compounds. The IS mixture was prepared in water with IS concentrations ranging from 0.2 µM to 20 µM, depending on the metabolite.</p></sec><sec id="jnc15362-sec-0005"><label>2.3</label><title>Sample and calibration curve preparation</title><p>For absolute quantification of the intermediates implicated in NAD+ de novo synthesis and salvage pathway, samples were prepared by spiking 100 µl of tissue extract with 25 µl of internal standard solution and then sample extracts were evaporated to dryness using a centrivap centrifugal vacuum concentrator (Labconco). Dry extracts were subsequently reconstituted with 75 µl of water and injected into the LC‐MS/MS system.</p></sec><sec id="jnc15362-sec-0006"><label>2.4</label><title>LC‐MS/MS method optimization</title><p>An Agilent 1,290 Infinite (Agilent Technologies) ultra‐high performance liquid chromatography (UHPLC) system coupled to Agilent 6,495 triple quadrupole mass spectrometer equipped with an Agilent Jet Stream ESI source was used for the quantification of the intermediates implicated in NAD<sup>+</sup> de novo synthesis, salvage, and Preiss‐Handler pathway. To optimize the chromatographic conditions, several hydrophilic interaction liquid chromatography (HILIC, including ZIC‐pHILIC, Phenomenex Luna‐NH2, and BEH Amide) and reversed phase (RPLC) columns (HSS T3, BEH C18, and Scherzo SM‐C18) were evaluated, in acidic (pH = 3.75) and basic (pH = 9.3) conditions. The optimal LC separation of 16 different NAD+ metabolites was achieved using the hybrid Scherzo SM‐C18 (3 µm 2.0 mm × 150 mm) reversed phase column (Imtakt, Portland, USA) with simultaneous cation and anion exchange thus allowing for improved retention and selectivity of polar metabolites (Table <xref rid="jnc15362-tbl-0001" ref-type="table">1</xref>, Figure <xref rid="jnc15362-fig-0001" ref-type="fig">1b</xref>). The mobile phase was composed of A = 20 mM ammonium formate and 0.1% formic acid in H<sub>2</sub>O, and B = 20 mM ammonium formate and 0.1% formic acid (90:10, v/v) in acetonitrile. The gradient elution started at 100% A (0–2 min), reaching 100% B (at 12 min), then 100% B was held for 3 min and decreased to 100% A in 1 min following for an isocratic step at the initial conditions (16 min–22 min) for column re‐equilibration. The flow rate was 200 μL/min, column temperature 30°C, and the sample injection volume 2 μL. To avoid the potential sample carryover, in both analytical conditions, the injection path was cleaned after each injection using a strong (0.2% formic acid in methanol) and weak solvent (0.2% formic acid in water).</p><table-wrap position="float" id="jnc15362-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>List of NAD+metabolites (with their corresponding internal standards ‐ IS) that were quantified using reversed phase LC column with weak ionic exchange (Scherzo SM‐C18 column, Imtakt, Portland, USA)</p></caption><table frame="hsides" rules="groups"><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><col style="border-right:solid 1px #000000" span="1" /><thead valign="top"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="top" rowspan="1" colspan="1">Metabolite</th><th align="left" valign="top" rowspan="1" colspan="1">Pathway</th><th align="left" valign="top" rowspan="1" colspan="1">Precursor [M + H]+</th><th align="left" valign="top" rowspan="1" colspan="1">Quantifier product ion (CE)</th><th align="left" valign="top" rowspan="1" colspan="1">Qualifier product ion (CE)</th><th align="left" valign="top" rowspan="1" colspan="1">Retention time (min)</th><th align="left" valign="top" rowspan="1" colspan="1">Internal standard (IS)</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Tryptophan (Trp)</td><td align="left" rowspan="1" colspan="1">De novo synthesis</td><td align="char" char="." rowspan="1" colspan="1">205.1</td><td align="left" rowspan="1" colspan="1">188.0 (8 eV)</td><td align="left" rowspan="1" colspan="1">146.0 (20 eV)</td><td align="left" rowspan="1" colspan="1">6.8</td><td align="left" rowspan="1" colspan="1">Trp ‐ 15N2</td></tr><tr><td align="left" rowspan="1" colspan="1">Kynurenine (Kyn)</td><td align="left" rowspan="1" colspan="1">De novo synthesis</td><td align="char" char="." rowspan="1" colspan="1">209.1</td><td align="left" rowspan="1" colspan="1">192.0 (8 eV)</td><td align="left" rowspan="1" colspan="1">146.0 (20 eV)</td><td align="left" rowspan="1" colspan="1">6.2</td><td align="left" rowspan="1" colspan="1">Kyn‐d6</td></tr><tr><td align="left" rowspan="1" colspan="1">Kynurenic acid (KA)</td><td align="left" rowspan="1" colspan="1">De novo synthesis</td><td align="char" char="." rowspan="1" colspan="1">190.1</td><td align="left" rowspan="1" colspan="1">116.0 (36 eV)</td><td align="left" rowspan="1" colspan="1">144.0 (20 eV)</td><td align="left" rowspan="1" colspan="1">9.5</td><td align="left" rowspan="1" colspan="1">KA‐d5</td></tr><tr><td align="left" rowspan="1" colspan="1">Anthranilic acid (AA)</td><td align="left" rowspan="1" colspan="1">De novo synthesis</td><td align="char" char="." rowspan="1" colspan="1">138.1</td><td align="left" rowspan="1" colspan="1">120.0 (12 eV)</td><td align="left" rowspan="1" colspan="1">–</td><td align="left" rowspan="1" colspan="1">9</td><td align="left" rowspan="1" colspan="1">AA ‐ 13C6</td></tr><tr><td align="left" rowspan="1" colspan="1">3‐OH‐Kynurenine (3‐OH‐Kyn)</td><td align="left" rowspan="1" colspan="1">De novo synthesis</td><td align="char" char="." rowspan="1" colspan="1">225.1</td><td align="left" rowspan="1" colspan="1">162.0 (20 eV)</td><td align="left" rowspan="1" colspan="1">110.0 (10 eV)</td><td align="left" rowspan="1" colspan="1">5.6</td><td align="left" rowspan="1" colspan="1">3‐OH‐Kyn −13C3;15N</td></tr><tr><td align="left" rowspan="1" colspan="1">Xanthurenic acid (XA)</td><td align="left" rowspan="1" colspan="1">De novo synthesis</td><td align="char" char="." rowspan="1" colspan="1">206.0</td><td align="left" rowspan="1" colspan="1">160.0 (20 eV)</td><td align="left" rowspan="1" colspan="1">132.0 (32 eV)</td><td align="left" rowspan="1" colspan="1">9.3</td><td align="left" rowspan="1" colspan="1" /></tr><tr><td align="left" rowspan="1" colspan="1">3‐OH‐Anthranilic acid (3‐OH‐AA)</td><td align="left" rowspan="1" colspan="1">De novo synthesis</td><td align="char" char="." rowspan="1" colspan="1">154.1</td><td align="left" rowspan="1" colspan="1">136.0 (10 eV)</td><td align="left" rowspan="1" colspan="1">108.0 (20 eV)</td><td align="left" rowspan="1" colspan="1">7.5</td><td align="left" rowspan="1" colspan="1" /></tr><tr><td align="left" rowspan="1" colspan="1">Picolinic acid (PA)</td><td align="left" rowspan="1" colspan="1">De novo synthesis</td><td align="char" char="." rowspan="1" colspan="1">124.0</td><td align="left" rowspan="1" colspan="1">51.0 (40 eV)</td><td align="left" rowspan="1" colspan="1">106.0 (5 eV)</td><td align="left" rowspan="1" colspan="1">3.5</td><td align="left" rowspan="1" colspan="1">PA‐d3</td></tr><tr><td align="left" rowspan="1" colspan="1">Quinolinic acid (QA)</td><td align="left" rowspan="1" colspan="1">De novo synthesis</td><td align="char" char="." rowspan="1" colspan="1">168.0</td><td align="left" rowspan="1" colspan="1">78.0 (20 eV)</td><td align="left" rowspan="1" colspan="1">150.0 (5 eV)</td><td align="left" rowspan="1" colspan="1">7.5</td><td align="left" rowspan="1" colspan="1">QA ‐ 13C3;15N</td></tr><tr><td align="left" rowspan="1" colspan="1">Nicotinic acid mononucleotide (NaMN)</td><td align="left" rowspan="1" colspan="1">De novo synthesis<sup>#</sup>
+</td><td align="char" char="." rowspan="1" colspan="1">336.1</td><td align="left" rowspan="1" colspan="1">124.0 (12 eV)</td><td align="left" rowspan="1" colspan="1">96.9 (20 eV)</td><td align="left" rowspan="1" colspan="1">3.6</td><td align="left" rowspan="1" colspan="1">NaMN‐d4</td></tr><tr><td align="left" rowspan="1" colspan="1">Nicotinic acid adenine dinucleotide (NaAD)</td><td align="left" rowspan="1" colspan="1">De novo synthesis<sup>#</sup>
+</td><td align="char" char="." rowspan="1" colspan="1">665.1</td><td align="left" rowspan="1" colspan="1">524.1 (16 eV)</td><td align="left" rowspan="1" colspan="1">136.1 (40 eV)</td><td align="left" rowspan="1" colspan="1">7.4</td><td align="left" rowspan="1" colspan="1" /></tr><tr><td align="left" rowspan="1" colspan="1">Nicotinamide adenine dinucleotide (NAD+)</td><td align="left" rowspan="1" colspan="1">De novo synthesis<sup>#</sup>
+</td><td align="char" char="." rowspan="1" colspan="1">664.1</td><td align="left" rowspan="1" colspan="1">136.0 (40 eV)</td><td align="left" rowspan="1" colspan="1">428.0 (24 eV)</td><td align="left" rowspan="1" colspan="1">5.7</td><td align="left" rowspan="1" colspan="1">NAD ‐ 13C5</td></tr><tr><td align="left" rowspan="1" colspan="1">Nicotinamide (NAM)</td><td align="left" rowspan="1" colspan="1">Salvage</td><td align="char" char="." rowspan="1" colspan="1">123.1</td><td align="left" rowspan="1" colspan="1">80.0 (24 eV)</td><td align="left" rowspan="1" colspan="1">78.0 (36 eV)</td><td align="left" rowspan="1" colspan="1">5.8</td><td align="left" rowspan="1" colspan="1">NAM‐d4</td></tr><tr><td align="left" rowspan="1" colspan="1">Nicotinamide mononucleotide (NMN)</td><td align="left" rowspan="1" colspan="1">Salvage</td><td align="char" char="." rowspan="1" colspan="1">335.1</td><td align="left" rowspan="1" colspan="1">123.1 (12 eV)</td><td align="left" rowspan="1" colspan="1">96.9 (28 eV)</td><td align="left" rowspan="1" colspan="1">2.5</td><td align="left" rowspan="1" colspan="1" /></tr><tr><td align="left" rowspan="1" colspan="1">Nicotinamide Riboside (NR)</td><td align="left" rowspan="1" colspan="1">Salvage</td><td align="char" char="." rowspan="1" colspan="1">255.1</td><td align="left" rowspan="1" colspan="1">123.1 (24 eV)</td><td align="left" rowspan="1" colspan="1">57.1 (16 eV)</td><td align="left" rowspan="1" colspan="1">2.4</td><td align="left" rowspan="1" colspan="1" /></tr><tr><td align="left" rowspan="1" colspan="1">Nicotinic acid (NA)</td><td align="left" rowspan="1" colspan="1">Preiss‐Handler</td><td align="char" char="." rowspan="1" colspan="1">124.0</td><td align="left" rowspan="1" colspan="1">78.0 (20 eV)</td><td align="left" rowspan="1" colspan="1">80.5 (20 eV)</td><td align="left" rowspan="1" colspan="1">4.0</td><td align="left" rowspan="1" colspan="1">NA‐d4</td></tr><tr><td align="left" rowspan="1" colspan="1">Nicotinate Riboside (NaR)</td><td align="left" rowspan="1" colspan="1">Preiss‐Handler</td><td align="char" char="." rowspan="1" colspan="1">256.1</td><td align="left" rowspan="1" colspan="1">124.1(32 eV)</td><td align="left" rowspan="1" colspan="1">133.0 (8 eV)</td><td align="left" rowspan="1" colspan="1">3.9</td><td align="left" rowspan="1" colspan="1" /></tr><tr><td align="left" rowspan="1" colspan="1">Nicotinamide adenine dinucleotide (NADH)</td><td align="left" rowspan="1" colspan="1">Preiss‐Handler</td><td align="char" char="." rowspan="1" colspan="1">666.1</td><td align="left" rowspan="1" colspan="1">648.9 (20 eV)</td><td align="left" rowspan="1" colspan="1">514.1 (28 eV)</td><td align="left" rowspan="1" colspan="1">10.</td><td align="left" rowspan="1" colspan="1" /></tr></tbody></table><table-wrap-foot id="jnc15362-ntgp-0002"><fn id="jnc15362-note-0003"><p>To target and quantify these metabolites, the multiple reaction monitoring (MRM) parameters, including the quantifier and qualifier product ions, are provided together with respective collision energies (CEs) and retention times (RTs). Because of low sensitivity for the detection of quinolinic and picolinic acid, and a significant carryover of xanthurenic acid, the alternative method was optimized for these metabolites (including other intermediates in Trp ‐ Kyn pathway (Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S5</xref>) with the exception of NMN / NaMN and NR / NaR metabolite pairs for which no separation was achieved with this complementary method). <sup>#</sup>NaMN, NaAD, and NAD+ are the intermediates of both de novo synthesis and Preiss‐Handler pathway.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="jnc15362-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>NAD+metabolite analysis pipeline, from (a) sample preparation to (b) LC‐MS/MS analysis, including metabolite separation and targeted mass spectrometry‐assisted quantification and (c) data processing and analysis. For metabolite extraction, brain tissue was homogenized with the addition of internal standards (IS spike) in methanol:water (4:1, v/v) using tissue homogenizer with cold trap (Precellys Cryolys). The NAD+metabolites present in the pre‐concentrated tissue extract were injected into the LC‐MS/MS system for separation (using reversed phase column with weak ionic ligands ‐ Scherzo SM‐C18, Imtakt, USA) and MS/MS detection in multiple reaction monitoring (MRM) mode using specific precursor ➜product ion transitions. Presented ion chromatograms were extracted from the standard mixture analysis. Concentration was determined based on the IS response and the calibration curve. Statistical analysis was performed following the data quality assessment. NAD+ de novo <underline underline-style="single">synthesis – blue peaks</underline>: TRP tryptophan, KYN kynurenine, KA kynurenic acid, 3HK 3‐hydroxy‐kynurenine, AA anthranilic acid, 3HAA 3‐hydroxyanthranilic acid, XA xanthurenic acid, PA picolinic acid, QA quinolinic acid; <underline underline-style="single">‘NAD+ backbone’ – red peaks</underline>: NaMN nicotinic acid mononucleotide, NaAD nicotinic acid adenine dinucleotide, NAD+ nicotinamide adenine dinucleotide and NADH nicotinamide adenine dinucleotide +hydrogen; <underline underline-style="single">Preiss‐Handler pathway – yellow peaks</underline>: NaR nicotinic acid riboside, NA nicotinic acid; <underline underline-style="single">Salvage pathway – green peaks</underline>: NR nicotinamide riboside, nicotinamide, NMN nicotinamide mononucleotide</p></caption><graphic position="anchor" id="jats-graphic-5" orientation="portrait" ns1:href="JNC-159-378-g002.jpg" /></fig><p>Using the described method, the metabolite pairs with 1 Da difference, NA‐Nicotinamide, NMN/NaMN, NR/NaR, and NAD/NADH/NaAD, in addition to several intermediates in the tryptophan‐kynurenine pathway (a starting point of de novo NAD+ synthesis) were efficiently separated along the chromatographic gradient. The exception were the kynurenic (KA), picolinic (PA), and quinolinic acid (QA) for which the level of quantification was 17, 200, and 400 nM, respectively. Therefore, a complementary RPLC‐MS/MS method (based on previously described conditions (Whiley et al., <xref rid="jnc15362-bib-0052" ref-type="bibr">2019</xref>)) was used to quantify these specific metabolites (method details are provided in Supplementary Information, Tables <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S2 and S4</xref>) with enhanced sensitivity.</p><p>The AJS ESI source conditions operating in positive mode were set as follows: dry gas temperature 290°C, nebulizer 45 psi and flow 12 L/min, sheath gas temperature 350°C and flow 12L/min, nozzle voltage +500V, and capillary voltage +4000V. Dynamic Multiple Reaction Monitoring (DMRM) acquisition mode with a total cycle of 600 ms was used operating at the optimal collision energy for each metabolite transition (Table <xref rid="jnc15362-tbl-0001" ref-type="table">1</xref> and Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S4</xref>).</p></sec><sec id="jnc15362-sec-0007"><label>2.5</label><title>Targeted method performance</title><p>For all analytes, calibration curves were linear or fitted by linear regression with weighting, and coefficients of determination (<italic toggle="yes">r</italic>
+<sup>2</sup>) were greater than 0.98 except for anthranilic acid (<italic toggle="yes">r</italic>
+<sup>2</sup> = 0.946) and quinolinic acid (<italic toggle="yes">r</italic>
+<sup>2</sup> = 0.929, power fitted) (Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S2</xref>). Method precision was evaluated by determining intra‐ and inter‐day measurement reproducibility in independently prepared pool of human plasma and brain tissue lysates (nine replicates analyzed per matrix, per day and over three different days, Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S5</xref>). The evaluated analytical reproducibility comprised the variability of sample preparation and of the LC‐MS/MS analysis, and was matrix dependent. For the metabolites measured in the brain tissue matrix, the coefficient of variation (CV) was between 2% and 20% for intra‐ and inter‐day measurements, with the exception of the NaR (CV = 25% for intra‐ and 38% for inter‐day precision), which was detected at the concentration levels close to the limit of quantification (Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S5</xref>). For human plasma analysis, the measurement precision was also between 2% and 20% for all the intermediates with the exception of NMN (CV = 24% for intra‐ and 41% for inter‐day precision).</p></sec><sec id="jnc15362-sec-0008"><label>2.6</label><title>Experimental design and animal harvesting</title><p>All experimental procedures were approved by the Veterinary Affairs Office of the Canton of Vaud, Switzerland (authorization number VD3106.c) and were conducted in strict accordance with the animal care guidelines outlined in the Swiss Ordinance on Animal Experimentation to minimize the number and suffering of animals used in all experiments of this study. Animals were sacrificed by decapitation without anesthesia beforehand in accordance with the above specified legislation. The whole brain was snap‐frozen immediately to minimize the potential ischemia that could affect labile metabolites (Dienel, <xref rid="jnc15362-bib-0014" ref-type="bibr">2021</xref>). Whenever possible and specifically when brain dissection is performed, the Focused Beam Microwave Irradiation (FBMI) should be applied for instantaneous euthanasia and halting of enzymatic activity (Epstein et al., <xref rid="jnc15362-bib-0015" ref-type="bibr">2013</xref>). However, the effect of required anesthesia (according to animal care guidelines) prior to FBMI remains poorly understood (Ivanisevic et al., <xref rid="jnc15362-bib-0026" ref-type="bibr">2014</xref>). Animals were sacrificed in three different batches over three different days (at 2 p.m.), each time in an arbitrary fashion with respect to animal genotype and sex. Overall, 32 specimens of 3xTg AD mouse (RRID:MMRRC_034830‐JAX) and WT mouse (RRID:IMSR_JAX:101,045) were sacrificed in an arbitrary order, at the age of 29–32 weeks (depending on specimen), to reach 6–8 mice per group (see Figure <xref rid="jnc15362-fig-0002" ref-type="fig">2</xref>). All specimens belonging to one same group presented the same genotype (WT or 3xTg AD) and were grown in the same controlled conditions; therefore, the number of biological replicates required was estimated to six (minimum) to capture the interindividual variability inherent to metabolome (Blaise et al., <xref rid="jnc15362-bib-0003" ref-type="bibr">2016</xref>). No randomization was performed to allocate subjects in the study and no blinding, no sample size calculation, and no exclusion criteria were applied in the context of this exploratory study. The pre‐registration of this study was not necessary according to the Swiss legislation.</p><fig position="float" fig-type="FIGURE" id="jnc15362-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Sex‐stratified design of the NAD+metabolism study in 3xTg AD mice versus WT at 8 months. LTP, long‐term potentiation; LTD, long‐term depression; WT, wild‐type C7BL/6 mice; 3xTg AD mice, triple transgenic Alzheimer's disease mice</p></caption><graphic position="anchor" id="jats-graphic-7" orientation="portrait" ns1:href="JNC-159-378-g006.jpg" /></fig></sec><sec id="jnc15362-sec-0009"><label>2.7</label><title>Brain tissue collection and homogenization</title><p>Whole brain was collected and immediately frozen on dry ice after decapitation of 3xTg AD and C7BL/6 mice. Mice metadata, including the specimen's genotype, sex, tissue weight and total protein content are provided in the Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S3</xref>. Prior to metabolite extraction, brain tissue samples were mechanically homogenized under liquid nitrogen (using mortar and pestle), pre‐weighed (~50 mg) in the lysis tubes (soft tissue CK 14 tubes, Bertin Technologies, Rockville, MD, US), and pre‐extracted by the addition of ice‐cold MeOH:H<sub>2</sub>O (4:1; v:v) with 0.1% formic acid (150 μL of solvent/10 mg of tissue) and ceramic beads, in the Cryolys Precellys 24 sample Homogenizer (2 × 20 s at 10,000 rpm, Bertin Technologies). The bead beater was air‐cooled with a flow rate at 110 L/min at 6 bar. Homogenized extracts were centrifuged for 15 min at 21’000 g at 4°C. The supernatant (metabolite extract) was removed and used as described below in the sample preparation section. Total protein content of the extracted tissue samples was determined for sample amount normalization. Protein pellets were resuspended in the in‐house prepared lysis buffer (containing 20 mM Tris‐HCl (pH 7.5), 150 mM NaCl, 1 mM Na2EDTA, 1 mM EGTA, 1% Triton, 2.5 mM sodium pyrophosphate, 1 mM beta‐glycerophosphate, 1 mM Na3VO4, and 1 µg/ml leupeptin (Cell Lysis buffer, cat. no. 9,803, Cell Signaling Technology)) and 4 M guanidine hydrochloride (cat. no. G4505, Merck) using the Cryolys Precellys 24 sample Homogenizer (2 × 20 s at 10,000 rpm). The BCA Protein Assay Kit (cat. no. 23,227, Thermo Scientific) was used to measure total protein concentration on a microplate reader at 562 nm (Hidex, Turku, Finland).</p></sec><sec id="jnc15362-sec-0010"><label>2.8</label><title>Data processing</title><p>Data processing was performed using MassHunter Quantitative Analysis (for QqQ, version B.07.01/ Build 7.1.524.0, Agilent Technologies). Peak area integration was manually curated and concentrations were reported by selecting a 6‐point portion of the linear standard curves relevant for the observed concentration range. Concentration of each compound was calculated as the peak area ratio between analyte and its corresponding internal standard. For the analytes without matching IS , quantification was performed using the external calibration method.</p></sec><sec id="jnc15362-sec-0011"><label>2.9</label><title>Statistical data analysis</title><p>Group comparison was performed with the absolute concentration data, using a parametric two‐way ANOVA to test for the effect of disease, sex, and their interaction on differences in metabolite concentrations (the assumptions of data normality and homogeneity of variance were tested beforehand using Shapiro‐Wilk test and Levene's test, respectively). No tests for outliers were performed in this exploratory study. A <italic toggle="yes">p</italic>‐value significance cut‐off 0.05 (FDR &lt;0.20) was used. The analyses were performed using R <ext-link ns1:href="https://www.r-project.org/" ext-link-type="uri">https://www.r‐project.org/</ext-link>.</p></sec></sec><sec sec-type="results" id="jnc15362-sec-0012"><label>3</label><title>RESULTS</title><sec id="jnc15362-sec-0013"><label>3.1</label><title>Altered NAD+ metabolism in 3xTg AD mice brain quantified using LC‐MS/MS: Focus on sex differences</title><p>To gain insight into the potential alterations of NAD+ metabolism in the AD brain and evaluate the previously implied sex differences in AD manifestation, we performed the targeted metabolic phenotyping of 3xTg AD mice brain (<italic toggle="yes">n</italic> = 18) in a sex‐balanced design, using C57BL/6 WT mice as a control (<italic toggle="yes">n</italic> = 14). Triple transgenic AD mouse presented specific features of AD pathology (Aβ plaques and gliosis) including the potential cognitive deficits (Figure <xref rid="jnc15362-fig-0002" ref-type="fig">2</xref>) (Chiquita et al., <xref rid="jnc15362-bib-0008" ref-type="bibr">2019</xref>; Desai et al., <xref rid="jnc15362-bib-0013" ref-type="bibr">2009</xref>; Giménez‐Llort et al., <xref rid="jnc15362-bib-0019" ref-type="bibr">2007</xref>). Using the developed targeted LC‐MS/MS methods (see Materials and Methods for detailed description), the concentrations of nicotinate and nicotinamide intermediates in brain samples of 8‐month‐old AD and WT mice were successfully measured, including the Preiss‐Handler and NAD+ salvage pathway and the tryptophan‐kynurenine metabolites leading to de novo NAD+ synthesis.</p></sec><sec id="jnc15362-sec-0014"><label>3.2</label><title>Preiss‐Handler and NAD+ salvage pathway</title><p>In the mice brain lysates, eight NAD+ metabolites were quantified, including nicotinic acid (NA) and its dietary precursor NaR in the Preiss‐Handler pathway and NaAD further downstream. Nicotinamide and NMN were quantified from the NAD+ salvage pathway, as well as NR, the dietary precursor of this pathway (Figure <xref rid="jnc15362-fig-0003" ref-type="fig">3</xref>).</p><fig position="float" fig-type="FIGURE" id="jnc15362-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Levels of NAD+metabolites in the Preiss‐Handler and salvage pathway measured in brains of 8‐month‐old WT and 3xTg AD mice. All metabolites were quantified using RP chromatography with weak ionic exchange (Scherzo SM‐C18, Table <xref rid="jnc15362-tbl-0001" ref-type="table">1</xref>). Metabolite in gray was below the level of detection in AD and/or WT brain tissue. NA nicotinic acid, NaR nicotinic acid riboside, NaMN nicotinic acid mononucleotide, NaAD, nicotinic acid adenine dinucleotide, NAD+nicotinamide adenine dinucleotide, NR nicotinamide riboside, NMN nicotinamide mononucleotide. The P‐values P<sub>Sex</sub>, P<sub>genotype</sub>, and P<sub>interaction</sub> result from ANOVA analysis using the following model: metabolite concentration =Sex *Genotype; <italic toggle="yes">p</italic>‐values above graphs result from subsequent post‐hoc analysis. Metabolite concentrations were reported to total protein content which was correlated with tissue weight and was not different between genotypes (Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S3</xref>).</p></caption><graphic position="anchor" id="jats-graphic-9" orientation="portrait" ns1:href="JNC-159-378-g003.jpg" /></fig><p>Within these pathways, significantly higher concentrations of NA were observed in AD mice compared to WT mice, both in males and in females (P<sub>genotype</sub> = 0.043). Oppositely, in the NAD+ salvage pathway, significantly lower concentrations of NMN were observed in AD mice brain compared to WT mice brain, in both males and females (P<sub>genotype</sub> = 0.023).</p><p>Importantly, significant sex differences in both genotypes were observed, with higher concentrations of NaAD (P<sub>sex</sub> = 0.016) and NAD+ (P<sub>sex</sub> = 0.047) and lower concentrations of nicotinamide (P<sub>sex</sub> = 0.012) in males compared to females. Additionally, NaR concentrations (P<sub>sex</sub> = 0.029) were higher in males than in females overall, but could be mainly attributed to significantly higher concentrations in male AD mice compared to its female counterparts (P<sub>interaction</sub> = 0.018, Post‐hoc P<sub>maleADvs.femaleAD</sub> = 0.011). Similarly, significantly higher concentrations of NR were observed in male AD mice (P<sub>interaction</sub> = 0.00024, Post‐hoc P<sub>maleADvs.femaleAD</sub> = 0.0056), for which the concentrations in female AD mice were also significantly lower than in the female WT mice (<italic toggle="yes">p</italic> =.0022).</p></sec><sec id="jnc15362-sec-0015"><label>3.3</label><title>De novo NAD+ synthesis</title><p>Four metabolites of the de novo NAD+ synthesis pathway were detected and quantified in mice brain, that is, tryptophan (TRP) and kynurenine (KYN) as well as kynurenic acid (KA) and xanthurenic acid (XA, Figure <xref rid="jnc15362-fig-0004" ref-type="fig">4</xref>). KYN and KA concentrations were significantly different between the two genotypes with significantly higher concentrations in AD mice compared to WT mice. KYN concentrations were significantly lower in AD mice (P<sub>genotype</sub> = 0.0014), while KA concentrations were significantly higher in AD mice compared to WT mice (P<sub>genotype</sub> = 0.0035). For KA, this significant difference was mainly driven by males (i.e., attributable to significantly higher concentrations in male AD mice compared to male WT mice (P<sub>interaction</sub> = 0.0083, Post‐hoc P<sub>maleADvs</sub>.<sub>maleWT</sub> = 0.0012)). In addition, significantly higher KA concentrations were observed in male AD mice compared to female AD mice (Post‐hoc P<sub>maleADvs.femaleAD</sub> = 0.040). For kynurenine, the significant decrease was mainly driven by females (P<sub>femaleADvs.femaleWT</sub> = 0.02). Finally, for tryptophan, no difference was observed with respect to genotype, but the significant sex difference was measured with higher concentration in female mice compared to male mice, in both AD and WT genotypes (P<sub>sex</sub> = 0.0087).</p><fig position="float" fig-type="FIGURE" id="jnc15362-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Levels of NAD+metabolites in de novo synthesis measured in brains of 8‐month‐old WT and 3xTg AD mice. Tryptophan (TRP) and kynurenine (KYN) were quantified using RP chromatography with weak ionic exchange (Scherzo SM‐C18 column, Table <xref rid="jnc15362-tbl-0001" ref-type="table">1</xref>). Kynurenic acid (KA) and xanthurenic acid (XA) were quantified using standard RP chromatography (C18 HSS T3 column, Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S5</xref>); metabolites in gray were below the level of detection in AD and/or WT brain tissue. TRP tryptophan, KYN kynurenine, KA kynurenic acid, AA anthranilic acid, 3HK 3‐hydroxy‐kynurenine, 3HAA 3‐hydroxyanthranilic acid, XA xanthurenic acid, PA picolinic acid, QA quinolinic acid, NaMN nicotinic acid mononucleotide, NaAD nicotinic acid adenine dinucleotide, NAD+nicotinamide adenine dinucleotide. The <italic toggle="yes">p</italic>‐values P<sub>Sex</sub>, P<sub>genotype</sub>, and P<sub>interaction</sub> result from ANOVA analysis metabolite concentration =Sex * Genotype; <italic toggle="yes">p</italic>‐values above graphs result from subsequent post‐hoc analysis. Metabolite concentrations were reported to total protein content which was correlated with tissue weight and was not different between genotypes (Table <xref rid="jnc15362-sup-0001" ref-type="supplementary-material">S3</xref>).</p></caption><graphic position="anchor" id="jats-graphic-11" orientation="portrait" ns1:href="JNC-159-378-g004.jpg" /></fig></sec></sec><sec sec-type="discussion" id="jnc15362-sec-0016"><label>4</label><title>DISCUSSION</title><p>The potential sex‐specific alterations in NAD+ metabolism associated with AD pathology were investigated directly in the brain tissue of 3xTg AD mouse model compared to WT, in a sex‐balanced design (Figure <xref rid="jnc15362-fig-0002" ref-type="fig">2</xref>). In mice brains, we successfully quantified 12 intermediates from all three routes of NAD+ production and demonstrated that the developed method was sensitive and accurate enough to capture metabolite level differences between WT and transgenic AD mouse brains, as well as between males and females. The chromatographic resolution allowed for the distinction between the challenging metabolite pairs (with 1 Da mass difference), comprising nicotinamide and NA, their riboside sources (NR / NaR), and mononucleotide products (NMN / NaMN)—direct precursors of NaAD and NAD+. These metabolites are highly relevant for their role in boosting the NAD+ production and are currently actively explored in numerous supplementation studies, for their beneficial effect in human nutrition and most importantly the preservation of healthy organ function with aging (Bulluck &amp; Hausenloy, <xref rid="jnc15362-bib-0004" ref-type="bibr">2018</xref>; Giroud‐Gerbetant et al., <xref rid="jnc15362-bib-0020" ref-type="bibr">2019</xref>; Hou et al., <xref rid="jnc15362-bib-0022" ref-type="bibr">2018</xref>; Katsyuba et al., <xref rid="jnc15362-bib-0030" ref-type="bibr">2018</xref>; Martens et al., <xref rid="jnc15362-bib-0034" ref-type="bibr">2018</xref>).</p><p>In de novo NAD+ synthesis, we have observed a significant AD‐related decrease in kynurenine (34% lower than in WT) in both sexes and a significant AD‐related increase in the levels of kynurenic acid, specifically in males (43% higher than in WT). This result suggests that a considerable portion of kynurenine might be consumed for the production of neuroprotective kynurenic acid, which has documented anti‐inflammatory and immunosuppressive functions, as a compensatory response to the neuroinflammatory process known to be present in AD (Wirthgen et al., <xref rid="jnc15362-bib-0053" ref-type="bibr">2017</xref>). Our results also imply that this mechanism might be regulated in a sex‐specific manner (i.e., higher kynurenic acid concentrations in males). The hypothesis about the effect of circulating sex steroid hormones on the immune‐regulating kynurenine pathway was recently emitted. A significantly lower concentrations of kynurenic acid were reported in healthy females (compared to males) and are thought to be implicated in the pathogenesis of mood disorders (Meier et al., <xref rid="jnc15362-bib-0037" ref-type="bibr">2018</xref>). Next to the association of changes in the levels of kynurenine pathway metabolites with the neuroinflammation, several degradation products, including the anthranilic acid and quinolinic acid, are of interest for their potential immune‐ and neuromodulatory functions. In this context, an altered balance between the kynurenic and quinolinic acid was reported in CSF in several neurological disorders (Kindler et al., <xref rid="jnc15362-bib-0031" ref-type="bibr">2020</xref>; Savitz et al., <xref rid="jnc15362-bib-0047" ref-type="bibr">2015</xref>; Wirthgen et al., <xref rid="jnc15362-bib-0053" ref-type="bibr">2017</xref>). In our study, quinolinic acid as well as its precursors anthranilic and hydroxy‐anthranilic acid were below the level of detection in the analyzed brain tissue, thus hindering further insights into this balance in 3xTg AD model.</p><p>Changes in the NAD+ de novo synthesis, that is, the tryptophan/kynurenine pathway, related to AD were previously reported in several human case‐control studies comparing plasma and CSF concentrations in AD patients versus controls. The levels of several metabolites were found to be significantly increased or decreased in AD (Giil et al., <xref rid="jnc15362-bib-0018" ref-type="bibr">2017</xref>; Sorgdrager et al., <xref rid="jnc15362-bib-0050" ref-type="bibr">2019</xref>; van der Velpen et al., <xref rid="jnc15362-bib-0051" ref-type="bibr">2019</xref>), of which some were associated with core AD pathology or AD severity (Jacobs et al., <xref rid="jnc15362-bib-0028" ref-type="bibr">2021</xref>; Sorgdrager et al., <xref rid="jnc15362-bib-0050" ref-type="bibr">2019</xref>; van der Velpen et al., <xref rid="jnc15362-bib-0051" ref-type="bibr">2019</xref>). However, it is important to highlight that some changes in this pathway, specifically related to kynurenic acid levels, were also attributed to age (de Bie et al., <xref rid="jnc15362-bib-0012" ref-type="bibr">2016</xref>; Giil et al., <xref rid="jnc15362-bib-0018" ref-type="bibr">2017</xref>).</p><p>Finally, our results showed a significant decrease in the concentrations of nicotinamide mononucleotide (NMN) in the brain of 3xTg AD mice model compared to the WT mice. The decrease of this precursor of NAD+ in the salvage pathway was more pronounced in females than in males (27% vs. 12% lower than in WT, respectively). The depletion of NMN levels (due to impaired conversion from nicotinamide and/or NR) might significantly impact the replenishment of NAD+ also because the salvage pathways (including the Preiss‐Handler pathway) are assumed to be the main source of NAD+, requiring the uptake of its precursors from the diet (Houtkooper et al., <xref rid="jnc15362-bib-0024" ref-type="bibr">2010</xref>). In our study, significantly higher concentrations of NR and NaR were found in 3xTg males compared to females which might be because of the differences in the absorption and/or the consumption process, as well as the dietary intake. The discussion on the changes in these dietary metabolite concentrations (NR, NaR, and NA) is therefore challenging with respect to the lack of data on mice dietary regimen and habits. However, tracking the fate of these metabolites would be of utmost importance in the future supplementation studies.</p><p>Overall, we have observed a tendency of decline in NAD+ levels in 3xTg AD mouse model, which was not statistically significant. This might be related to the disease stage at the time of brain collection that preceded the accumulation of Tau tangles and neuronal death (Hou et al., <xref rid="jnc15362-bib-0022" ref-type="bibr">2018</xref>), although other behavioral and neuronal symptoms of AD were previously reported to be present in 8‐month‐old 3xTg mouse model (Desai et al., <xref rid="jnc15362-bib-0013" ref-type="bibr">2009</xref>; Giménez‐Llort et al., <xref rid="jnc15362-bib-0019" ref-type="bibr">2007</xref>). The compensatory mechanisms might still be functional at this stage of AD progression to prevent the loss of metabolic homeostasis, which leads to irreversible changes in energy metabolism (Ivanisevic et al., <xref rid="jnc15362-bib-0027" ref-type="bibr">2016</xref>).</p><p>Our results suggest that several routes of NAD+replenishment (including de novo synthesis and salvage pathway(s)) appear to be affected in the AD brain and that, therefore, the NAD+ decline might not be mainly related to the increased consumption of NAD+ by sirtuins, PARP, and CD38 (in the control of signaling and transcriptional events). This widens the opportunities for interventions to maintain the NAD+ levels (through supplementation or gene modulation), vital to preserve the functioning of mitochondria, ATP production, and neuronal function. Many hypothesize that efficient maintenance of NAD+ levels could prevent the decreased function of neurons and their death with age as well as the progression of AD. Supplementation of the NAD+ precursors nicotinamide (NAM), nicotinamide riboside (NR), and nicotinamide mononucleotide (NMN) have shown to boost the NAD+ levels in several mouse models, mainly through the regulation of its downstream degradation (SIRT and PARP). The decreased amyloid and tau burden in AD mouse models and related cell cultures were also reported (Lautrup et al., <xref rid="jnc15362-bib-0032" ref-type="bibr">2019</xref>). In humans, clinical trials to date have found that circulating NAD+ levels can indeed be increased, although effects on improved cognitive performance in AD and MCI remain inconsistent (Lautrup et al., <xref rid="jnc15362-bib-0032" ref-type="bibr">2019</xref>). Finally, our results confirm that the sex represents an important factor in AD pathology (Carroll et al., <xref rid="jnc15362-bib-0007" ref-type="bibr">2007</xref>; Clinton et al., <xref rid="jnc15362-bib-0010" ref-type="bibr">2007</xref>), thus warranting the careful use of male and female specimens in animal model studies and the consideration of sex effects in human studies.</p></sec><sec sec-type="COI-statement" id="jnc15362-sec-0018"><title>CONFLICT OF INTEREST</title><p>The authors declare no competing financial interest.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="jnc15362-sup-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>Supplementary Material</p></caption><media ns1:href="JNC-159-378-s001.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="jnc15362-sec-0017"><title>ACKNOWLEDGMENTS</title><p>The authors thank the Foundation Pierre Mercier pour la science for the financial support of Vera van der Velpen (research grant to JI), the Synapsis Foundation ‐ Alzheimer Research Switzerland ARS (research grant to JYC), and the Faculty of Biology and Medicine, University of Lausanne for regular annual funding.</p><p>All experiments were conducted in compliance with the ARRIVE guidelines.</p></ack><ref-list content-type="cited-references" id="jnc15362-bibl-0001"><title>References</title><ref id="jnc15362-bib-0001"><mixed-citation publication-type="journal" id="jnc15362-cit-0001">
+<string-name name-style="western">
+<surname>Arnold</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nho</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kueider‐Paisley</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Massaro</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huynh</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brauner</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MahmoudianDehkordi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Louie</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moseley</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>, <given-names>J. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>St John‐Williams</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tenenbaum</surname>, <given-names>J. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blach</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brinton</surname>, <given-names>R. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baillie</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Han</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trojanowski</surname>, <given-names>J. Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shaw</surname>, <given-names>L. M.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Kastenmüller</surname>, <given-names>G.</given-names>
+</string-name> (<year>2020</year>). <article-title>Sex and APOE epsilon4 genotype modify the Alzheimer's disease serum metabolome</article-title>. <source>Nature Communications</source>, <volume>11</volume>, <fpage>1148</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-020-14959-w</pub-id><pub-id pub-id-type="pmcid">PMC7052223</pub-id><pub-id pub-id-type="pmid">32123170</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0002"><mixed-citation publication-type="journal" id="jnc15362-cit-0002">
+<collab collab-type="authors">Association, A. S.</collab>
+(<year>2020</year>). <article-title>2020 Alzheimer's disease facts and figures</article-title>. <source>Alzheimer's &amp; Dementia: the Journal of the Alzheimer's Association</source>, <volume>16</volume>, <fpage>391</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/alz.12068</pub-id><pub-id pub-id-type="pmid">32157811</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0003"><mixed-citation publication-type="journal" id="jnc15362-cit-0003">
+<string-name name-style="western">
+<surname>Blaise</surname>, <given-names>B. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Correia</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tin</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Young</surname>, <given-names>J. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vergnaud</surname>, <given-names>A‐C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewis</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pearce</surname>, <given-names>J. T. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elliott</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicholson</surname>, <given-names>J. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holmes</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ebbels</surname>, <given-names>T. M. D.</given-names>
+</string-name> (<year>2016</year>). <article-title>Power analysis and sample size determination in metabolic phenotyping</article-title>. <source>Analytical Chemistry</source>, <volume>88</volume>, <fpage>5179</fpage>–<lpage>5188</lpage>.<pub-id pub-id-type="pmid">27116637</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1021/acs.analchem.6b00188</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0004"><mixed-citation publication-type="journal" id="jnc15362-cit-0004">
+<string-name name-style="western">
+<surname>Bulluck</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hausenloy</surname>, <given-names>D. J.</given-names>
+</string-name> (<year>2018</year>). <article-title>Modulating NAD+ metabolism to prevent acute kidney injury</article-title>. <source>Nature Medicine</source>, <volume>24</volume>, <fpage>1306</fpage>–<lpage>1307</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41591-018-0181-9</pub-id><pub-id pub-id-type="pmid">30177824</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0005"><mixed-citation publication-type="journal" id="jnc15362-cit-0005">
+<string-name name-style="western">
+<surname>Bustamante</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jayasena</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richani</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilchrist</surname>, <given-names>R. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>L. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sinclair</surname>, <given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sachdev</surname>, <given-names>P. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Braidy</surname>, <given-names>N.</given-names>
+</string-name> (<year>2017</year>). <article-title>Quantifying the cellular NAD+ metabolome using a tandem liquid chromatography mass spectrometry approach</article-title>. <source>Metabolomics</source>, <volume>14</volume>, <fpage>15</fpage>. <pub-id pub-id-type="doi">10.1007/s11306-017-1310-z</pub-id>
+<pub-id pub-id-type="pmid">30830318</pub-id><pub-id pub-id-type="pmcid">PMC6519110</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0006"><mixed-citation publication-type="journal" id="jnc15362-cit-0006">
+<string-name name-style="western">
+<surname>Canto</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Menzies</surname>, <given-names>K. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Auwerx</surname>, <given-names>J.</given-names>
+</string-name> (<year>2015</year>). <article-title>NAD(+) Metabolism and the control of energy homeostasis: A balancing act between mitochondria and the nucleus</article-title>. <source>Cell Metabolism</source>, <volume>22</volume>, <fpage>31</fpage>–<lpage>53</lpage>. <pub-id pub-id-type="doi">10.1016/j.cmet.2015.05.023</pub-id>
+<pub-id pub-id-type="pmid">26118927</pub-id><pub-id pub-id-type="pmcid">PMC4487780</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0007"><mixed-citation publication-type="journal" id="jnc15362-cit-0007">
+<string-name name-style="western">
+<surname>Carroll</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosario</surname>, <given-names>E. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chang</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stanczyk</surname>, <given-names>F. Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oddo</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LaFerla</surname>, <given-names>F. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Pike</surname>, <given-names>C. J.</given-names>
+</string-name> (<year>2007</year>). <article-title>Progesterone and estrogen regulate Alzheimer‐like neuropathology in female 3xTg‐AD mice</article-title>. <source>The Journal of Neuroscience: The Official Journal of the Society for Neuroscience</source>, <volume>27</volume>, <fpage>13357</fpage>–<lpage>13365</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.2718-07.2007</pub-id>
+<pub-id pub-id-type="pmid">18045930</pub-id><pub-id pub-id-type="pmcid">PMC6673397</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0008"><mixed-citation publication-type="journal" id="jnc15362-cit-0008">
+<string-name name-style="western">
+<surname>Chiquita</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ribeiro</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castelhano</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oliveira</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sereno</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Batista</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abrunhosa</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodrigues‐Neves</surname>, <given-names>A. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Carecho</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baptista</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gomes</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moreira</surname>, <given-names>P. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ambrósio</surname>, <given-names>A. F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Castelo‐Branco</surname>, <given-names>M.</given-names>
+</string-name> (<year>2019</year>). <article-title>A longitudinal multimodal in vivo molecular imaging study of the 3xTg‐AD mouse model shows progressive early hippocampal and taurine loss</article-title>. <source>Human Molecular Genetics</source>, <volume>28</volume>, <fpage>2174</fpage>–<lpage>2188</lpage>. <pub-id pub-id-type="doi">10.1093/hmg/ddz045</pub-id>
+<pub-id pub-id-type="pmid">30816415</pub-id><pub-id pub-id-type="pmcid">PMC6586150</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0009"><mixed-citation publication-type="journal" id="jnc15362-cit-0009">
+<string-name name-style="western">
+<surname>Clement</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wong</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poljak</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sachdev</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Braidy</surname>, <given-names>N.</given-names>
+</string-name> (<year>2019</year>). <article-title>The plasma NAD(+) metabolome is dysregulated in "Normal" aging</article-title>. <source>Rejuvenation Research</source>, <volume>22</volume>, <fpage>121</fpage>–<lpage>130</lpage>.<pub-id pub-id-type="pmid">30124109</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/rej.2018.2077</pub-id><pub-id pub-id-type="pmcid">PMC6482912</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0010"><mixed-citation publication-type="journal" id="jnc15362-cit-0010">
+<string-name name-style="western">
+<surname>Clinton</surname>, <given-names>L. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Billings</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>, <given-names>K. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caccamo</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ngo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oddo</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McGaugh</surname>, <given-names>J. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>LaFerla</surname>, <given-names>F. M.</given-names>
+</string-name> (<year>2007</year>). <article-title>Age‐dependent sexual dimorphism in cognition and stress response in the 3xTg‐AD mice</article-title>. <source>Neurobiology of Disease</source>, <volume>28</volume>, <fpage>76</fpage>–<lpage>82</lpage>. <pub-id pub-id-type="doi">10.1016/j.nbd.2007.06.013</pub-id>
+<pub-id pub-id-type="pmid">17659878</pub-id><pub-id pub-id-type="pmcid">PMC2756084</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0011"><mixed-citation publication-type="journal" id="jnc15362-cit-0011">
+<string-name name-style="western">
+<surname>Darst</surname>, <given-names>B. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koscik</surname>, <given-names>R. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hogan</surname>, <given-names>K. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johnson</surname>, <given-names>S. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Engelman</surname>, <given-names>C. D.</given-names>
+</string-name> (<year>2019</year>). <article-title>Longitudinal plasma metabolomics of aging and sex</article-title>. <source>Aging (Albany NY)</source>, <volume>11</volume>, <fpage>1262</fpage>–<lpage>1282</lpage>. <pub-id pub-id-type="doi">10.18632/aging.101837</pub-id>
+<pub-id pub-id-type="pmid">30799310</pub-id><pub-id pub-id-type="pmcid">PMC6402508</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0012"><mixed-citation publication-type="journal" id="jnc15362-cit-0012">
+<string-name name-style="western">
+<surname>de Bie</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guest</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guillemin</surname>, <given-names>G. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Grant</surname>, <given-names>R.</given-names>
+</string-name> (<year>2016</year>). <article-title>Central kynurenine pathway shift with age in women</article-title>. <source>Journal of Neurochemistry</source>, <volume>136</volume>, <fpage>995</fpage>–<lpage>1003</lpage>. <pub-id pub-id-type="doi">10.1111/jnc.13496</pub-id>
+<pub-id pub-id-type="pmid">26670548</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0013"><mixed-citation publication-type="journal" id="jnc15362-cit-0013">
+<string-name name-style="western">
+<surname>Desai</surname>, <given-names>M. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sudol</surname>, <given-names>K. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Janelsins</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mastrangelo</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frazer</surname>, <given-names>M. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bowers</surname>, <given-names>W. J.</given-names>
+</string-name> (<year>2009</year>). <article-title>Triple‐transgenic Alzheimer's disease mice exhibit region‐specific abnormalities in brain myelination patterns prior to appearance of amyloid and tau pathology</article-title>. <source>Glia</source>, <volume>57</volume>, <fpage>54</fpage>–<lpage>65</lpage>. <pub-id pub-id-type="doi">10.1002/glia.20734</pub-id>
+<pub-id pub-id-type="pmid">18661556</pub-id><pub-id pub-id-type="pmcid">PMC2584762</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0014"><mixed-citation publication-type="journal" id="jnc15362-cit-0014">
+<string-name name-style="western">
+<surname>Dienel</surname>, <given-names>G. A.</given-names>
+</string-name> (<year>2021</year>). <article-title>Stop the rot. Enzyme inactivation at brain harvest prevents artifacts: A guide for preservation of the in vivo concentrations of brain constituents</article-title>. <source>Journal of Neurochemistry</source>, <fpage>1</fpage>–<lpage>25</lpage>. <pub-id pub-id-type="doi">10.1111/jnc.15293</pub-id>
+<pub-id pub-id-type="pmid">33636013</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0015"><mixed-citation publication-type="journal" id="jnc15362-cit-0015">
+<string-name name-style="western">
+<surname>Epstein</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narayanasamy</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dash</surname>, <given-names>P. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>High</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bathena</surname>, <given-names>S. P. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gorantla</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poluektova</surname>, <given-names>L. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alnouti</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gendelman</surname>, <given-names>H. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Boska</surname>, <given-names>M. D.</given-names>
+</string-name> (<year>2013</year>). <article-title>Combinatorial assessments of brain tissue metabolomics and histopathology in rodent models of human immunodeficiency virus infection</article-title>. <source>Journal of Neuroimmune Pharmacology: the Official Journal of the Society on NeuroImmune Pharmacology</source>, <volume>8</volume>, <fpage>1224</fpage>–<lpage>1238</lpage>. <pub-id pub-id-type="doi">10.1007/s11481-013-9461-9</pub-id>
+<pub-id pub-id-type="pmid">23702663</pub-id><pub-id pub-id-type="pmcid">PMC3889226</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0016"><mixed-citation publication-type="journal" id="jnc15362-cit-0016">
+<string-name name-style="western">
+<surname>Ferretti</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iulita</surname>, <given-names>M. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cavedo</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chiesa</surname>, <given-names>P. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schumacher Dimech</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Santuccione Chadha</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baracchi</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Girouard</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Misoch</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giacobini</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Depypere</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Hampel</surname>, <given-names>H.</given-names>
+</string-name> (<year>2018</year>). <article-title>Sex differences in Alzheimer disease — the gateway to precision medicine</article-title>. <source>Nature Reviews Neurology</source>, <volume>14</volume>, <fpage>457</fpage>–<lpage>469</lpage>. <pub-id pub-id-type="doi">10.1038/s41582-018-0032-9</pub-id>
+<pub-id pub-id-type="pmid">29985474</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0017"><mixed-citation publication-type="journal" id="jnc15362-cit-0017">
+<string-name name-style="western">
+<surname>Gallart‐Ayala</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teav</surname>, <given-names>T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ivanisevic</surname>, <given-names>J.</given-names>
+</string-name> (<year>2020</year>). <article-title>Metabolomics meets lipidomics: Assessing the small molecule component of metabolism</article-title>. <source>BioEssays</source>, <volume>42</volume>, <elocation-id>e2000052</elocation-id>.<pub-id pub-id-type="pmid">33230910</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/bies.202000052</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0018"><mixed-citation publication-type="journal" id="jnc15362-cit-0018">
+<string-name name-style="western">
+<surname>Giil</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Midttun</surname>, <given-names>Ø.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Refsum</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ulvik</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Advani</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>, <given-names>A. D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ueland</surname>, <given-names>P. M.</given-names>
+</string-name> (<year>2017</year>). <article-title>Kynurenine pathway metabolites in Alzheimer's disease</article-title>. <source>Journal of Alzheimer's Disease</source>, <volume>60</volume>, <fpage>495</fpage>–<lpage>504</lpage>. <pub-id pub-id-type="doi">10.3233/JAD-170485</pub-id>
+<pub-id pub-id-type="pmid">28869479</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0019"><mixed-citation publication-type="journal" id="jnc15362-cit-0019">
+<string-name name-style="western">
+<surname>Giménez‐Llort</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blázquez</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cañete</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Johansson</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oddo</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tobeña</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>LaFerla</surname>, <given-names>F. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Fernández‐Teruel</surname>, <given-names>A.</given-names>
+</string-name> (<year>2007</year>). <article-title>Modeling behavioral and neuronal symptoms of Alzheimer's disease in mice: A role for intraneuronal amyloid</article-title>. <source>Neuroscience and Biobehavioral Reviews</source>, <volume>31</volume>, <fpage>125</fpage>–<lpage>147</lpage>. <pub-id pub-id-type="doi">10.1016/j.neubiorev.2006.07.007</pub-id>
+<pub-id pub-id-type="pmid">17055579</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0020"><mixed-citation publication-type="journal" id="jnc15362-cit-0020">
+<string-name name-style="western">
+<surname>Giroud‐Gerbetant</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joffraud</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giner</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cercillieux</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bartova</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Makarov</surname>, <given-names>M. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zapata‐Pérez</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sánchez‐García</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houtkooper</surname>, <given-names>R. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Migaud</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moco</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Canto</surname>, <given-names>C.</given-names>
+</string-name> (<year>2019</year>). <article-title>A reduced form of nicotinamide riboside defines a new path for NAD+ biosynthesis and acts as an orally bioavailable NAD+ precursor</article-title>. <source>Molecular Metabolism</source>, <volume>30</volume>, <fpage>192</fpage>–<lpage>202</lpage>. <pub-id pub-id-type="doi">10.1016/j.molmet.2019.09.013</pub-id>
+<pub-id pub-id-type="pmid">31767171</pub-id><pub-id pub-id-type="pmcid">PMC6807296</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0021"><mixed-citation publication-type="journal" id="jnc15362-cit-0021">
+<string-name name-style="western">
+<surname>Hikosaka</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yaku</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okabe</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nakagawa</surname>, <given-names>T.</given-names>
+</string-name> (<year>2021</year>). <article-title>Implications of NAD metabolism in pathophysiology and therapeutics for neurodegenerative diseases</article-title>. <source>Nutritional Neuroscience</source>, <volume>24</volume>(<issue>5</issue>), <fpage>371</fpage>–<lpage>383</lpage>. <pub-id pub-id-type="doi">10.1080/1028415X.2019.1637504</pub-id>
+<pub-id pub-id-type="pmid">31280708</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0022"><mixed-citation publication-type="journal" id="jnc15362-cit-0022">
+<string-name name-style="western">
+<surname>Hou</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lautrup</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cordonnier</surname>, <given-names>S.</given-names>
+</string-name> et al (<year>2018</year>). <article-title>NAD(+) supplementation normalizes key Alzheimer's features and DNA damage responses in a new AD mouse model with introduced DNA repair deficiency</article-title>. <source>Proceedings of the National Academy of Sciences of the United States of America</source>, <volume>115</volume>, <fpage>E1876</fpage>–<lpage>e1885</lpage>.<pub-id pub-id-type="pmid">29432159</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.1718819115</pub-id><pub-id pub-id-type="pmcid">PMC5828618</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0023"><mixed-citation publication-type="journal" id="jnc15362-cit-0023">
+<string-name name-style="western">
+<surname>Houtkooper</surname>, <given-names>R. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Canto</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wanders</surname>, <given-names>R. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Auwerx</surname>, <given-names>J.</given-names>
+</string-name> (<year>2010</year>). <article-title>The secret life of NAD+: An old metabolite controlling new metabolic signaling pathways</article-title>. <source>Endocrine Reviews</source>, <volume>31</volume>, <fpage>194</fpage>–<lpage>223</lpage>. <pub-id pub-id-type="doi">10.1210/er.2009-0026</pub-id>
+<pub-id pub-id-type="pmid">20007326</pub-id><pub-id pub-id-type="pmcid">PMC2852209</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0024"><mixed-citation publication-type="journal" id="jnc15362-cit-0024">
+<string-name name-style="western">
+<surname>Houtkooper</surname>, <given-names>R. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cantó</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wanders</surname>, <given-names>R. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Auwerx</surname>, <given-names>J.</given-names>
+</string-name> (<year>2010</year>). <article-title>The secret life of NAD+: An old metabolite controlling new metabolic signaling pathways</article-title>. <source>Endocrine Reviews</source>, <volume>31</volume>, <fpage>194</fpage>–<lpage>223</lpage>. <pub-id pub-id-type="doi">10.1210/er.2009-0026</pub-id>
+<pub-id pub-id-type="pmid">20007326</pub-id><pub-id pub-id-type="pmcid">PMC2852209</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0025"><mixed-citation publication-type="journal" id="jnc15362-cit-0025">
+<string-name name-style="western">
+<surname>Imai</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Guarente</surname>, <given-names>L.</given-names>
+</string-name> (<year>2014</year>). <article-title>NAD+ and sirtuins in aging and disease</article-title>. <source>Trends in Cell Biology</source>, <volume>24</volume>, <fpage>464</fpage>–<lpage>471</lpage>. <pub-id pub-id-type="doi">10.1016/j.tcb.2014.04.002</pub-id>
+<pub-id pub-id-type="pmid">24786309</pub-id><pub-id pub-id-type="pmcid">PMC4112140</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0026"><mixed-citation publication-type="journal" id="jnc15362-cit-0026">
+<string-name name-style="western">
+<surname>Ivanisevic</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epstein</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kurczy</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benton</surname>, <given-names>P. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uritboonthai</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fox</surname>, <given-names>H. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boska</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gendelman</surname>, <given-names>H. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Siuzdak</surname>, <given-names>G.</given-names>
+</string-name> (<year>2014</year>). <article-title>Brain region mapping using global metabolomics</article-title>. <source>Chemistry &amp; Biology</source>, <volume>21</volume>, <fpage>1575</fpage>–<lpage>1584</lpage>.<pub-id pub-id-type="pmid">25457182</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.chembiol.2014.09.016</pub-id><pub-id pub-id-type="pmcid">PMC4304924</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0027"><mixed-citation publication-type="journal" id="jnc15362-cit-0027">
+<string-name name-style="western">
+<surname>Ivanisevic</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stauch</surname>, <given-names>K. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Petrascheck</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Benton</surname>, <given-names>H. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epstein</surname>, <given-names>A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fang</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gorantla</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tran</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoang</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kurczy</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boska</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gendelman</surname>, <given-names>H. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fox</surname>, <given-names>H. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Siuzdak</surname>, <given-names>G.</given-names>
+</string-name> (<year>2016</year>). <article-title>Metabolic drift in the aging brain</article-title>. <source>Aging</source>, <volume>8</volume>, <fpage>1000</fpage>–<lpage>1020</lpage>. <pub-id pub-id-type="doi">10.18632/aging.100961</pub-id>
+<pub-id pub-id-type="pmid">27182841</pub-id><pub-id pub-id-type="pmcid">PMC4931850</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0028"><mixed-citation publication-type="journal" id="jnc15362-cit-0028">
+<string-name name-style="western">
+<surname>Jacobs</surname>, <given-names>H. I. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Riphagen</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramakers</surname>, <given-names>I. H. G. B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Verhey</surname>, <given-names>F. R. J.</given-names>
+</string-name> (<year>2021</year>). <article-title>Alzheimer’s disease pathology: Pathways between central norepinephrine activity, memory, and neuropsychiatric symptoms</article-title>. <source>Molecular Psychiatry</source>, <volume>26</volume>, <fpage>897</fpage>–<lpage>906</lpage>.<pub-id pub-id-type="pmid">31138892</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41380-019-0437-x</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0029"><mixed-citation publication-type="journal" id="jnc15362-cit-0029">
+<string-name name-style="western">
+<surname>Katsyuba</surname>, <given-names>E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Auwerx</surname>, <given-names>J.</given-names>
+</string-name> (<year>2017</year>). <article-title>Modulating NAD(+) metabolism, from bench to bedside</article-title>. <source>EMBO Journal</source>, <volume>36</volume>, <fpage>2670</fpage>–<lpage>2683</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.15252/embj.201797135</pub-id><pub-id pub-id-type="pmcid">PMC5599801</pub-id><pub-id pub-id-type="pmid">28784597</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0030"><mixed-citation publication-type="journal" id="jnc15362-cit-0030">
+<string-name name-style="western">
+<surname>Katsyuba</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mottis</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zietak</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Franco</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Velpen</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gariani</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ryu</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cialabrini</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matilainen</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liscio</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giacchè</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stokar‐Regenscheit</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Legouis</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Seigneux</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ivanisevic</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raffaelli</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schoonjans</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pellicciari</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Auwerx</surname>, <given-names>J.</given-names>
+</string-name> (<year>2018</year>). <article-title>De novo NAD(+) synthesis enhances mitochondrial function and improves health</article-title>. <source>Nature</source>, <volume>563</volume>, <fpage>354</fpage>–<lpage>359</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-018-0645-6</pub-id>
+<pub-id pub-id-type="pmid">30356218</pub-id><pub-id pub-id-type="pmcid">PMC6448761</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0031"><mixed-citation publication-type="journal" id="jnc15362-cit-0031">
+<string-name name-style="western">
+<surname>Kindler</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lim</surname>, <given-names>C. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weickert</surname>, <given-names>C. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boerrigter</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Galletly</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacobs</surname>, <given-names>K. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balzan</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bruggemann</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O’Donnell</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lenroot</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guillemin</surname>, <given-names>G. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Weickert</surname>, <given-names>T. W.</given-names>
+</string-name> (<year>2020</year>). <article-title>Dysregulation of kynurenine metabolism is related to proinflammatory cytokines, attention, and prefrontal cortex volume in schizophrenia</article-title>. <source>Molecular Psychiatry</source>, <volume>25</volume>, <fpage>2860</fpage>–<lpage>2872</lpage>. <pub-id pub-id-type="doi">10.1038/s41380-019-0401-9</pub-id>
+<pub-id pub-id-type="pmid">30940904</pub-id><pub-id pub-id-type="pmcid">PMC7577855</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0032"><mixed-citation publication-type="journal" id="jnc15362-cit-0032">
+<string-name name-style="western">
+<surname>Lautrup</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sinclair</surname>, <given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mattson</surname>, <given-names>M. P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Fang</surname>, <given-names>E. F.</given-names>
+</string-name> (<year>2019</year>). <article-title>NAD+ in brain aging and neurodegenerative disorders</article-title>. <source>Cell Metabolism</source>, <volume>30</volume>, <fpage>630</fpage>–<lpage>655</lpage>. <pub-id pub-id-type="doi">10.1016/j.cmet.2019.09.001</pub-id>
+<pub-id pub-id-type="pmid">31577933</pub-id><pub-id pub-id-type="pmcid">PMC6787556</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0033"><mixed-citation publication-type="journal" id="jnc15362-cit-0033">
+<string-name name-style="western">
+<surname>Lu</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bennett</surname>, <given-names>B. D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rabinowitz</surname>, <given-names>J. D.</given-names>
+</string-name> (<year>2008</year>). <article-title>Analytical strategies for LC‐MS‐based targeted metabolomics</article-title>. <source>Journal of chromatography. B, Analytical Technologies in the Biomedical and Life Sciences</source>, <volume>871</volume>, <fpage>236</fpage>–<lpage>242</lpage>. <pub-id pub-id-type="doi">10.1016/j.jchromb.2008.04.031</pub-id>
+<pub-id pub-id-type="pmid">18502704</pub-id><pub-id pub-id-type="pmcid">PMC2607197</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0034"><mixed-citation publication-type="journal" id="jnc15362-cit-0034">
+<string-name name-style="western">
+<surname>Martens</surname>, <given-names>C. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denman</surname>, <given-names>B. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazzo</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Armstrong</surname>, <given-names>M. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reisdorph</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McQueen</surname>, <given-names>M. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chonchol</surname>, <given-names>M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Seals</surname>, <given-names>D. R.</given-names>
+</string-name> (<year>2018</year>). <article-title>Chronic nicotinamide riboside supplementation is well‐tolerated and elevates NAD(+) in healthy middle‐aged and older adults</article-title>. <source>Nature Communications</source>, <volume>9</volume>, <fpage>1286</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41467-018-03421-7</pub-id><pub-id pub-id-type="pmcid">PMC5876407</pub-id><pub-id pub-id-type="pmid">29599478</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0035"><mixed-citation publication-type="journal" id="jnc15362-cit-0035">
+<string-name name-style="western">
+<surname>Martino Carpi</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cortese</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Orsomando</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Polzonetti</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vincenzetti</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moreschini</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coleman</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Magni</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Pucciarelli</surname>, <given-names>S.</given-names>
+</string-name> (<year>2018</year>). <article-title>Simultaneous quantification of nicotinamide mononucleotide and related pyridine compounds in mouse tissues by UHPLC–MS/MS</article-title>. <source>Separation Science plus</source>, <volume>1</volume>, <fpage>22</fpage>–<lpage>30</lpage>. <pub-id pub-id-type="doi">10.1002/sscp.201700024</pub-id>
+</mixed-citation></ref><ref id="jnc15362-bib-0036"><mixed-citation publication-type="journal" id="jnc15362-cit-0036">
+<string-name name-style="western">
+<surname>Massudi</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grant</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Braidy</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guest</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farnsworth</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Guillemin</surname>, <given-names>G. J.</given-names>
+</string-name> (<year>2012</year>). <article-title>Age‐associated changes in oxidative stress and NAD+ metabolism in human tissue</article-title>. <source>PLoS One</source>, <volume>7</volume>, <elocation-id>e42357</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0042357</pub-id>
+<pub-id pub-id-type="pmid">22848760</pub-id><pub-id pub-id-type="pmcid">PMC3407129</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0037"><mixed-citation publication-type="journal" id="jnc15362-cit-0037">
+<string-name name-style="western">
+<surname>Meier</surname>, <given-names>T. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Drevets</surname>, <given-names>W. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teague</surname>, <given-names>T. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wurfel</surname>, <given-names>B. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mueller</surname>, <given-names>S. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bodurka</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dantzer</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Savitz</surname>, <given-names>J.</given-names>
+</string-name> (<year>2018</year>). <article-title>Kynurenic acid is reduced in females and oral contraceptive users: Implications for depression</article-title>. <source>Brain, Behavior, and Immunity</source>, <volume>67</volume>, <fpage>59</fpage>–<lpage>64</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbi.2017.08.024</pub-id>
+<pub-id pub-id-type="pmcid">PMC5696064</pub-id><pub-id pub-id-type="pmid">28867283</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0038"><mixed-citation publication-type="journal" id="jnc15362-cit-0038">
+<string-name name-style="western">
+<surname>Mielke</surname>, <given-names>M. M.</given-names>
+</string-name> (<year>2018</year>). <article-title>Sex and gender differences in Alzheimer's disease dementia</article-title>. <source>Psychiatric Times</source>, <volume>35</volume>, <fpage>14</fpage>–<lpage>17</lpage>.<pub-id pub-id-type="pmcid">PMC6390276</pub-id><pub-id pub-id-type="pmid">30820070</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0039"><mixed-citation publication-type="journal" id="jnc15362-cit-0039">
+<string-name name-style="western">
+<surname>Mitchell</surname>, <given-names>S. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bernier</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aon</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cortassa</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kim</surname>, <given-names>E. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fang</surname>, <given-names>E. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palacios</surname>, <given-names>H. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ali</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Navas‐Enamorado</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Di Francesco</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaiser</surname>, <given-names>T. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Waltz</surname>, <given-names>T. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ellis</surname>, <given-names>J. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elliott</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frederick</surname>, <given-names>D. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bohr</surname>, <given-names>V. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schmidt</surname>, <given-names>M. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brenner</surname>, <given-names>C.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>de Cabo</surname>, <given-names>R.</given-names>
+</string-name> (<year>2018</year>). <article-title>Nicotinamide improves aspects of healthspan, but not lifespan, in mice</article-title>. <source>Cell Metabolism</source>, <volume>27</volume>, <fpage>667</fpage>–<lpage>676</lpage>.e664. <pub-id pub-id-type="doi">10.1016/j.cmet.2018.02.001</pub-id>
+<pub-id pub-id-type="pmid">29514072</pub-id><pub-id pub-id-type="pmcid">PMC5854409</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0040"><mixed-citation publication-type="journal" id="jnc15362-cit-0040">
+<string-name name-style="western">
+<surname>Mouchiroud</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Houtkooper</surname>, <given-names>R. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Auwerx</surname>, <given-names>J.</given-names>
+</string-name> (<year>2013</year>). <article-title>NAD⁺ metabolism: A therapeutic target for age‐related metabolic disease</article-title>. <source>Critical Reviews in Biochemistry and Molecular Biology</source>, <volume>48</volume>, <fpage>397</fpage>–<lpage>408</lpage>.<pub-id pub-id-type="pmid">23742622</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/10409238.2013.789479</pub-id><pub-id pub-id-type="pmcid">PMC3858599</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0041"><mixed-citation publication-type="journal" id="jnc15362-cit-0041">
+<string-name name-style="western">
+<surname>Oddo</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Caccamo</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shepherd</surname>, <given-names>J. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murphy</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Golde</surname>, <given-names>T. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kayed</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Metherate</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mattson</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akbari</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>LaFerla</surname>, <given-names>F. M.</given-names>
+</string-name> (<year>2003</year>). <article-title>Triple‐transgenic model of Alzheimer's disease with plaques and tangles: Intracellular Abeta and synaptic dysfunction</article-title>. <source>Neuron</source>, <volume>39</volume>, <fpage>409</fpage>–<lpage>421</lpage>. <pub-id pub-id-type="doi">10.1016/S0896-6273(03)00434-3</pub-id>
+<pub-id pub-id-type="pmid">12895417</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0042"><mixed-citation publication-type="journal" id="jnc15362-cit-0042">
+<string-name name-style="western">
+<surname>Rajman</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chwalek</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sinclair</surname>, <given-names>D. A.</given-names>
+</string-name> (<year>2018</year>). <article-title>Therapeutic potential of NAD‐boosting molecules: The in vivo evidence</article-title>. <source>Cell Metabolism</source>, <volume>27</volume>, <fpage>529</fpage>–<lpage>547</lpage>.<pub-id pub-id-type="pmid">29514064</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cmet.2018.02.011</pub-id><pub-id pub-id-type="pmcid">PMC6342515</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0043"><mixed-citation publication-type="journal" id="jnc15362-cit-0043">
+<string-name name-style="western">
+<surname>Ratajczak</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joffraud</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trammell</surname>, <given-names>S. A. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ras</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Canela</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boutant</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kulkarni</surname>, <given-names>S. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodrigues</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Redpath</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Migaud</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Auwerx</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yanes</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brenner</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cantó</surname>, <given-names>C.</given-names>
+</string-name> (<year>2016</year>). <article-title>NRK1 controls nicotinamide mononucleotide and nicotinamide riboside metabolism in mammalian cells</article-title>. <source>Nature Communications</source>, <volume>7</volume>, <fpage>13103</fpage>. <pub-id pub-id-type="doi">10.1038/ncomms13103</pub-id>
+<pub-id pub-id-type="pmcid">PMC5476803</pub-id><pub-id pub-id-type="pmid">27725675</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0044"><mixed-citation publication-type="journal" id="jnc15362-cit-0044">
+<string-name name-style="western">
+<surname>Roberts</surname>, <given-names>L. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Souza</surname>, <given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gerszten</surname>, <given-names>R. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Clish</surname>, <given-names>C. B.</given-names>
+</string-name> (<year>2012</year>). <article-title>Targeted metabolomics</article-title>. <source>Current Protocols in Molecular Biology</source>, <volume>98</volume>(<issue>1</issue>), <fpage>30.2.1</fpage>–<lpage>30.2.24</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/0471142727.mb3002s98</pub-id><pub-id pub-id-type="pmcid">PMC3334318</pub-id><pub-id pub-id-type="pmid">22470063</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0045"><mixed-citation publication-type="journal" id="jnc15362-cit-0045">
+<string-name name-style="western">
+<surname>Rubio</surname>, <given-names>V. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cagmat</surname>, <given-names>J. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>G. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yost</surname>, <given-names>R. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Garrett</surname>, <given-names>T. J.</given-names>
+</string-name> (<year>2020</year>). <article-title>Analysis of tryptophan metabolites in serum using wide‐isolation strategies for UHPLC–HRMS/MS</article-title>. <source>Analytical Chemistry</source>, <volume>92</volume>, <fpage>2550</fpage>–<lpage>2557</lpage>. <pub-id pub-id-type="doi">10.1021/acs.analchem.9b04210</pub-id>
+<pub-id pub-id-type="pmid">31927994</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0046"><mixed-citation publication-type="journal" id="jnc15362-cit-0046">
+<string-name name-style="western">
+<surname>Sadok</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rachwal</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Staniszewska</surname>, <given-names>M.</given-names>
+</string-name> (<year>2019</year>). <article-title>Application of the optimized and validated LC‐MS method for simultaneous quantification of tryptophan metabolites in culture medium from cancer cells</article-title>. <source>Journal of Pharmaceutical and Biomedical Analysis</source>, <volume>176</volume>, <fpage>112805</fpage>. <pub-id pub-id-type="doi">10.1016/j.jpba.2019.112805</pub-id>
+<pub-id pub-id-type="pmid">31415991</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0047"><mixed-citation publication-type="journal" id="jnc15362-cit-0047">
+<string-name name-style="western">
+<surname>Savitz</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dantzer</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wurfel</surname>, <given-names>B. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Victor</surname>, <given-names>T. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ford</surname>, <given-names>B. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bodurka</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bellgowan</surname>, <given-names>P. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teague</surname>, <given-names>T. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Drevets</surname>, <given-names>W. C.</given-names>
+</string-name> (<year>2015</year>). <article-title>Neuroprotective kynurenine metabolite indices are abnormally reduced and positively associated with hippocampal and amygdalar volume in bipolar disorder</article-title>. <source>Psychoneuroendocrinology</source>, <volume>52</volume>, <fpage>200</fpage>–<lpage>211</lpage>. <pub-id pub-id-type="doi">10.1016/j.psyneuen.2014.11.015</pub-id>
+<pub-id pub-id-type="pmid">25486577</pub-id><pub-id pub-id-type="pmcid">PMC4297593</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0048"><mixed-citation publication-type="journal" id="jnc15362-cit-0048">
+<string-name name-style="western">
+<surname>Scheltens</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Blennow</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Breteler</surname>, <given-names>M. M. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>de Strooper</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Frisoni</surname>, <given-names>G. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Salloway</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Van der Flier</surname>, <given-names>W. M.</given-names>
+</string-name> (<year>2016</year>). <article-title>Alzheimer's disease</article-title>. <source>The Lancet</source>, <volume>388</volume>, <fpage>505</fpage>–<lpage>517</lpage>. <pub-id pub-id-type="doi">10.1016/S0140-6736(15)01124-1</pub-id>
+<pub-id pub-id-type="pmid">26921134</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0049"><mixed-citation publication-type="journal" id="jnc15362-cit-0049">
+<string-name name-style="western">
+<surname>Shi</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Enriquez</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rapadas</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>, <given-names>E. M. M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moreau</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lim</surname>, <given-names>C. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Szot</surname>, <given-names>J. O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ip</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hughes</surname>, <given-names>J. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sugimoto</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Humphreys</surname>, <given-names>D. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McInerney‐Leo</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leo</surname>, <given-names>P. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maghzal</surname>, <given-names>G. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Halliday</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Colley</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mark</surname>, <given-names>P. R.</given-names>
+</string-name>, … <string-name name-style="western">
+<surname>Dunwoodie</surname>, <given-names>S. L.</given-names>
+</string-name> (<year>2017</year>). <article-title>NAD deficiency, congenital malformations, and niacin supplementation</article-title>. <source>New England Journal of Medicine</source>, <volume>377</volume>, <fpage>544</fpage>–<lpage>552</lpage>. <pub-id pub-id-type="doi">10.1056/NEJMoa1616361</pub-id>
+<pub-id pub-id-type="pmid">28792876</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0050"><mixed-citation publication-type="journal" id="jnc15362-cit-0050">
+<string-name name-style="western">
+<surname>Sorgdrager</surname>, <given-names>F. J. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vermeiren</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Faassen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van der Ley</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nollen</surname>, <given-names>E. A. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kema</surname>, <given-names>I. P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>De Deyn</surname>, <given-names>P. P.</given-names>
+</string-name> (<year>2019</year>). <article-title>Age‐ and disease‐specific changes of the kynurenine pathway in Parkinson's and Alzheimer's disease</article-title>. <source>Journal of Neurochemistry</source>, <volume>151</volume>, <fpage>656</fpage>–<lpage>668</lpage>. <pub-id pub-id-type="doi">10.1111/jnc.14843</pub-id>
+<pub-id pub-id-type="pmid">31376341</pub-id><pub-id pub-id-type="pmcid">PMC6899862</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0051"><mixed-citation publication-type="journal" id="jnc15362-cit-0051">
+<string-name name-style="western">
+<surname>van der Velpen</surname>, <given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teav</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gallart‐Ayala</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mehl</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Konz</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clark</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oikonomidi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peyratout</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Henry</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Delorenzi</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ivanisevic</surname>, <given-names>J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Popp</surname>, <given-names>J.</given-names>
+</string-name> (<year>2019</year>). <article-title>Systemic and central nervous system metabolic alterations in Alzheimer’s disease</article-title>. <source>Alzheimer's Research &amp; Therapy</source>, <volume>11</volume>, <fpage>93</fpage>. <pub-id pub-id-type="doi">10.1186/s13195-019-0551-7</pub-id>
+<pub-id pub-id-type="pmcid">PMC6883620</pub-id><pub-id pub-id-type="pmid">31779690</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0052"><mixed-citation publication-type="journal" id="jnc15362-cit-0052">
+<string-name name-style="western">
+<surname>Whiley</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nye</surname>, <given-names>L. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grant</surname>, <given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andreas</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chappell</surname>, <given-names>K. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sarafian</surname>, <given-names>M. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Misra</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Plumb</surname>, <given-names>R. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewis</surname>, <given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nicholson</surname>, <given-names>J. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holmes</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Swann</surname>, <given-names>J. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Wilson</surname>, <given-names>I. D.</given-names>
+</string-name> (<year>2019</year>). <article-title>Ultrahigh‐performance liquid chromatography tandem mass spectrometry with electrospray ionization quantification of tryptophan metabolites and markers of gut health in serum and plasma‐application to clinical and epidemiology cohorts</article-title>. <source>Analytical Chemistry</source>, <volume>91</volume>, <fpage>5207</fpage>–<lpage>5216</lpage>. <pub-id pub-id-type="doi">10.1021/acs.analchem.8b05884</pub-id>
+<pub-id pub-id-type="pmid">30848589</pub-id><pub-id pub-id-type="pmcid">PMC6503468</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0053"><mixed-citation publication-type="journal" id="jnc15362-cit-0053">
+<string-name name-style="western">
+<surname>Wirthgen</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hoeflich</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rebl</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Günther</surname>, <given-names>J.</given-names>
+</string-name> (<year>2017</year>). <article-title>Kynurenic acid: The Janus‐faced role of an immunomodulatory tryptophan metabolite and its link to pathological conditions</article-title>. <source>Frontiers in Immunology</source>, <volume>8</volume>, <fpage>1957</fpage>. <pub-id pub-id-type="doi">10.3389/fimmu.2017.01957</pub-id>
+<pub-id pub-id-type="pmid">29379504</pub-id><pub-id pub-id-type="pmcid">PMC5770815</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0054"><mixed-citation publication-type="journal" id="jnc15362-cit-0054">
+<string-name name-style="western">
+<surname>Wishart</surname>, <given-names>D. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Feunang</surname>, <given-names>Y. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marcu</surname>, <given-names>A.</given-names>
+</string-name> et al (<year>2018</year>). <article-title>HMDB 4.0: The human metabolome database for 2018</article-title>. <source>Nucleic Acids Research</source>, <volume>46</volume>, <fpage>D608</fpage>–<lpage>d617</lpage>.<pub-id pub-id-type="pmid">29140435</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkx1089</pub-id><pub-id pub-id-type="pmcid">PMC5753273</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0055"><mixed-citation publication-type="journal" id="jnc15362-cit-0055">
+<string-name name-style="western">
+<surname>Yaku</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okabe</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nakagawa</surname>, <given-names>T.</given-names>
+</string-name> (<year>2018a</year>). <article-title>NAD metabolism: Implications in aging and longevity</article-title>. <source>Ageing Research Reviews</source>, <volume>47</volume>, <fpage>1</fpage>–<lpage>17</lpage>. <pub-id pub-id-type="doi">10.1016/j.arr.2018.05.006</pub-id>
+<pub-id pub-id-type="pmid">29883761</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0056"><mixed-citation publication-type="journal" id="jnc15362-cit-0056">
+<string-name name-style="western">
+<surname>Yaku</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okabe</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nakagawa</surname>, <given-names>T.</given-names>
+</string-name> (<year>2018b</year>). <article-title>Simultaneous measurement of NAD metabolome in aged mice tissue using liquid chromatography tandem‐mass spectrometry</article-title>. <source>Biomedical Chromatography</source>, <volume>32</volume>, <elocation-id>e4205</elocation-id>. <pub-id pub-id-type="doi">10.1002/bmc.4205</pub-id>
+<pub-id pub-id-type="pmid">29424941</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0057"><mixed-citation publication-type="journal" id="jnc15362-cit-0057">
+<string-name name-style="western">
+<surname>Yu</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Papandreou</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ruiz‐Canela</surname>, <given-names>M.</given-names>
+</string-name> et al (<year>2018</year>). <article-title>Association of tryptophan metabolites with incident Type 2 diabetes in the PREDIMED trial: A case‐cohort study</article-title>. <source>Clinical Chemistry</source>, <volume>64</volume>, <fpage>1211</fpage>–<lpage>1220</lpage>.<pub-id pub-id-type="pmid">29884676</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1373/clinchem.2018.288720</pub-id><pub-id pub-id-type="pmcid">PMC6218929</pub-id></mixed-citation></ref><ref id="jnc15362-bib-0058"><mixed-citation publication-type="journal" id="jnc15362-cit-0058">
+<string-name name-style="western">
+<surname>Zhu</surname>, <given-names>X. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lu</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lee</surname>, <given-names>B. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ugurbil</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Chen</surname>, <given-names>W.</given-names>
+</string-name> (<year>2015</year>). <article-title>In vivo NAD assay reveals the intracellular NAD contents and redox state in healthy human brain and their age dependences</article-title>. <source>Proceedings of the National Academy of Sciences</source>, <volume>112</volume>, <fpage>2876</fpage>–<lpage>2881</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1417921112</pub-id>
+<pub-id pub-id-type="pmcid">PMC4352772</pub-id><pub-id pub-id-type="pmid">25730862</pub-id></mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,80 @@
+[
+  {
+    "row_id": 193,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "mixed_or_conflicting",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "W55A maximal ACh net-charge response ~2.5x wild type, but agonist potency reduced (EC50 values only in Table 1, not in text)",
+    "quote": "Calculated ACh maximal responses for α7W55A and α7W55G mutants were approximately 2.5 times larger than for wild type",
+    "reason": "Larger maximal net charge (GOF-like) but reduced ACh potency (LOF-like); authors note larger net charge may reflect slower decay. Directions conflict."
+  },
+  {
+    "row_id": 196,
+    "usable": "no",
+    "paper_effect": "unclear",
+    "db_supported": "unclear",
+    "why_unusable": "mixed_or_conflicting",
+    "recommend": "drop",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "W55G: ACh EC50 22-fold higher; maximal ACh response ~2.5-fold higher than wild type",
+    "quote": "Maximal ACh responses of α7W55G mutants were approximately 2.5-fold higher than maximal ACh responses in wild-type receptors.",
+    "reason": "22-fold loss of ACh potency (LOF-like) combined with 2.5-fold larger maximal net charge (GOF-like); no single defensible direction."
+  },
+  {
+    "row_id": 197,
+    "usable": "yes",
+    "paper_effect": "LOF",
+    "db_supported": "yes",
+    "why_unusable": "",
+    "recommend": "keep",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "W55V: maximal ACh response about equal to wild type; agonist potencies reduced, less than the 22-fold ACh EC50 rise of W55G (exact EC50 in Table 1 not in text)",
+    "quote": "Mutation of α7 Trp55 to Ala or Val likewise resulted in decreased agonist potencies, although not as greatly as with Gly",
+    "reason": "ACh potency reduced with no gain in maximal response, so net loss of sensitivity; magnitude not stated in text."
+  },
+  {
+    "row_id": 343,
+    "usable": "yes",
+    "paper_effect": "LOF",
+    "db_supported": "yes",
+    "why_unusable": "",
+    "recommend": "keep",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "Functional beta2 W57 mutants: maximal ACh peak current ~1/10 of wild type on average; ACh potency greater than wild type for W57F",
+    "quote": "The calculated maximal ACh responses of the functional mutants were on average approximately 1/10 of the wild-type calculated maximal ACh peak response",
+    "reason": "Peak ACh responses strongly reduced despite slightly better ACh potency; the paper summarises reduced ACh responses. Value is a group average."
+  },
+  {
+    "row_id": 344,
+    "usable": "yes",
+    "paper_effect": "LOF",
+    "db_supported": "yes",
+    "why_unusable": "",
+    "recommend": "keep",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "Functional beta2 W57 mutants: maximal ACh peak current ~1/10 of wild type on average; ACh potency increased for W57G (fold not in text)",
+    "quote": "The calculated maximal ACh responses of the functional mutants were on average approximately 1/10 of the wild-type calculated maximal ACh peak response",
+    "reason": "Peak ACh responses strongly reduced despite higher ACh potency; net lower function. Value is a group average, not W57G specific."
+  },
+  {
+    "row_id": 346,
+    "usable": "yes",
+    "paper_effect": "LOF",
+    "db_supported": "yes",
+    "why_unusable": "",
+    "recommend": "keep",
+    "suggested_label": "",
+    "confidence": "medium",
+    "numbers": "Functional beta2 W57 mutants: maximal ACh peak current ~1/10 of wild type on average; ACh twice as potent for W57Y as wild type",
+    "quote": "The calculated maximal ACh responses of the functional mutants were on average approximately 1/10 of the wild-type calculated maximal ACh peak response",
+    "reason": "Peak ACh responses strongly reduced; only a 2-fold potency gain. Value is a group average, not W57Y specific."
+  }
+]

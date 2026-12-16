@@ -1,0 +1,42 @@
+
+== splitter: plain ==  (human-only vs mixed human+mouse training, tested on the same human folds; macro/micro-F1)
+              model  n  human_macro  human_micro  mixed_macro  mixed_micro  delta     p
+logistic_regression 25        0.454        0.504        0.394        0.422 -0.060 0.034
+            svm_rbf 25        0.386        0.442        0.403        0.416  0.017 0.634
+         svm_linear 25        0.413        0.446        0.380        0.414 -0.033 0.252
+      random_forest 50        0.395        0.463        0.381        0.486 -0.014 0.459
+           lightgbm 25        0.392        0.436        0.393        0.434  0.001 0.711
+                knn 25        0.428        0.475        0.458        0.522  0.031 0.300
+                mlp 25        0.399        0.490        0.375        0.472 -0.025 0.411
+        gaussian_nb 25        0.423        0.468        0.393        0.427 -0.030 0.367
+            xgboost 25        0.418        0.462        0.439        0.535  0.021 0.511
+           catboost 25        0.436        0.470        0.467        0.510  0.031 0.353
+mean over models: human_only macro 0.414 micro 0.466 | mixed macro 0.408 micro 0.464 | mean delta -0.006; best human-only model logistic_regression 0.454; best mixed model catboost 0.467
+
+== splitter: position_ssp ==  (human-only vs mixed human+mouse training, tested on the same human folds; macro/micro-F1)
+              model  n  human_macro  human_micro  mixed_macro  mixed_micro  delta     p
+logistic_regression 25        0.397        0.472        0.362        0.391 -0.035 0.209
+            svm_rbf 25        0.303        0.390        0.403        0.428  0.100 0.039
+         svm_linear 25        0.321        0.371        0.337        0.376  0.016 0.672
+      random_forest 50        0.369        0.468        0.346        0.457 -0.023 0.302
+           lightgbm 25        0.378        0.432        0.344        0.397 -0.034 0.081
+                knn 25        0.409        0.473        0.467        0.519  0.058 0.037
+                mlp 25        0.374        0.463        0.372        0.472 -0.002 0.775
+        gaussian_nb 25        0.361        0.405        0.391        0.427  0.031 0.474
+            xgboost 25        0.406        0.464        0.357        0.431 -0.050 0.263
+           catboost 25        0.397        0.447        0.395        0.461 -0.002 0.874
+mean over models: human_only macro 0.371 micro 0.438 | mixed macro 0.377 micro 0.436 | mean delta +0.006; best human-only model knn 0.409; best mixed model knn 0.467
+
+== splitter: pmid ==  (human-only vs mixed human+mouse training, tested on the same human folds; macro/micro-F1)
+              model  n  human_macro  human_micro  mixed_macro  mixed_micro  delta     p
+logistic_regression 25        0.413        0.473        0.362        0.431 -0.051 0.010
+            svm_rbf 25        0.307        0.398        0.346        0.414  0.039 0.137
+         svm_linear 25        0.363        0.446        0.330        0.400 -0.032 0.325
+      random_forest 50        0.363        0.468        0.310        0.403 -0.053 0.003
+           lightgbm 25        0.320        0.393        0.308        0.388 -0.012 0.797
+                knn 25        0.376        0.462        0.461        0.521  0.085 0.063
+                mlp 25        0.356        0.437        0.275        0.413 -0.082 0.006
+        gaussian_nb 25        0.359        0.422        0.358        0.416 -0.001 0.798
+            xgboost 25        0.343        0.427        0.339        0.431 -0.004 0.958
+           catboost 25        0.349        0.422        0.369        0.426  0.021 0.895
+mean over models: human_only macro 0.355 micro 0.435 | mixed macro 0.346 micro 0.424 | mean delta -0.009; best human-only model logistic_regression 0.413; best mixed model knn 0.461

@@ -1,0 +1,1405 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="pro4718" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Protein Sci</journal-id><journal-id journal-id-type="iso-abbrev">Protein Sci</journal-id><journal-id journal-id-type="pmc-domain-id">507</journal-id><journal-id journal-id-type="pmc-domain">prosci</journal-id><journal-id journal-id-type="nlm-id">9211750</journal-id><journal-id journal-id-type="publisher-id">PRO</journal-id><journal-title-group><journal-title>Protein Science : A Publication of the Protein Society</journal-title></journal-title-group><issn pub-type="ppub">0961-8368</issn><issn pub-type="epub">1469-896X</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10443321</article-id><article-id pub-id-type="pmcid-ver">PMC10443321.1</article-id><article-id pub-id-type="pmcaid">10443321</article-id><article-id pub-id-type="pmcaiid">10443321</article-id><article-id pub-id-type="pmid">37417463</article-id><article-id pub-id-type="doi">10.1002/pro.4718</article-id><article-id pub-id-type="publisher-id">PRO4718</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Research Articles</subject></subj-group></article-categories><title-group><article-title>Two residues determine nicotinic acetylcholine receptor requirement for <styled-content style="fixed-case" toggle="no">RIC</styled-content>‐3</article-title><alt-title alt-title-type="left-running-head">Noonan and Beech</alt-title></title-group><contrib-group><contrib id="pro4718-cr-0001" contrib-type="author"><name name-style="western"><surname>Noonan</surname><given-names initials="JD">Jennifer D.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6677-2319</contrib-id><xref rid="pro4718-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="pro4718-cr-0002" contrib-type="author" corresp="yes"><name name-style="western"><surname>Beech</surname><given-names initials="RN">Robin N.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-9698-3678</contrib-id><xref rid="pro4718-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>robin.beech@mail.mcgill.ca</email></address></contrib></contrib-group><aff id="pro4718-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<institution>Institute of Parasitology, Macdonald Campus, McGill University</institution>
+<city>Montreal</city>
+<named-content content-type="country-part">Québec</named-content>
+<country country="CA">Canada</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Robin N. Beech, Institute of Parasitology, Macdonald Campus, McGill University, 21111 Lakeshore Road, Ste Anne de Bellevue, Montreal, QB H9X 3V9, Canada.<break/>
+Email: <email>robin.beech@mail.mcgill.ca</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="collection"><month>9</month><year>2023</year></pub-date><pub-date pub-type="epub"><day>01</day><month>9</month><year>2023</year></pub-date><volume>32</volume><issue seq="30">9</issue><issue-id pub-id-type="pmc-issue-id">443756</issue-id><issue-id pub-id-type="doi">10.1002/pro.v32.9</issue-id><elocation-id>e4718</elocation-id><history><date date-type="rev-recd"><day>11</day><month>6</month><year>2023</year></date><date date-type="received"><day>28</day><month>1</month><year>2023</year></date><date date-type="accepted"><day>26</day><month>6</month><year>2023</year></date></history><pub-history><event event-type="pmc-release"><date><day>01</day><month>09</month><year>2023</year></date></event><event event-type="pmc-live"><date><day>01</day><month>09</month><year>2023</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2023-09-01 00:25:09.613"><day>01</day><month>09</month><year>2023</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2023 The Authors. <italic toggle="yes">Protein Science</italic> published by Wiley Periodicals LLC on behalf of The Protein Society.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="PRO-32-e4718.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:PRO-32-e4718.pdf"/><abstract><title>Abstract</title><p>Nicotinic acetylcholine receptors (N‐AChRs) mediate fast synaptic signaling and are members of the pentameric ligand‐gated ion channel (pLGIC) family. They rely on a network of accessory proteins in vivo for correct formation and transport to the cell surface. Resistance to cholinesterase 3 (RIC‐3) is an endoplasmic reticulum protein that physically interacts with nascent pLGIC subunits and promotes their oligomerization. It is not known why some N‐AChRs require RIC‐3 in heterologous expression systems, whereas others do not. Previously we reported that the ACR‐16 N‐AChR from the parasitic nematode <italic toggle="no">Dracunculus medinensis</italic> does not require RIC‐3 in <italic toggle="no">Xenopus laevis</italic> oocytes. This is unusual because all other nematode ACR‐16, like the closely related <italic toggle="no">Ascaris suum</italic> ACR‐16, require RIC‐3. Their high sequence similarity limits the number of amino acids that may be responsible, and the goal of this study was to identify them. A series of chimeras and point mutations between <italic toggle="no">A</italic>. <italic toggle="no">suum and D</italic>. <italic toggle="no">medinensis</italic> ACR‐16, followed by functional characterization with electrophysiology, identified two residues that account for a majority of the receptor requirement for RIC‐3. ACR‐16 with R/K159 in the cys‐loop and I504 in the C‐terminal tail did not require RIC‐3 for functional expression. Mutating either of these to R/K159E or I504T, residues found in other nematode ACR‐16, conferred a RIC‐3 requirement. Our results agree with previous studies showing that these regions interact and are involved in receptor synthesis. Although it is currently unclear what precise mechanism they regulate, these residues may be critical during specific subunit folding and/or assembly cascades that RIC‐3 may promote.</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="pro4718-kwd-0001">ACR‐16</kwd><kwd id="pro4718-kwd-0002">electrophysiology</kwd><kwd id="pro4718-kwd-0003">ligand gated ion channels</kwd><kwd id="pro4718-kwd-0004">nematode channels</kwd><kwd id="pro4718-kwd-0005">nicotinic acetylcholine receptors</kwd><kwd id="pro4718-kwd-0006">RIC‐3</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>Canadian National Sciences and Engineering Research Council</funding-source><award-id>RGPIN/05320‐2020</award-id></award-group></funding-group><counts><fig-count count="5"/><table-count count="0"/><page-count count="19"/><word-count count="14242"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>September 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.3 mode:remove_FC converted:22.08.2023</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="pro4718-cit-9001">
+<string-name name-style="western">
+<surname>Noonan</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beech</surname>
+<given-names>RN</given-names>
+</string-name>. <article-title>Two residues determine nicotinic acetylcholine receptor requirement for <styled-content style="fixed-case" toggle="no">RIC</styled-content>‐3</article-title>. <source>Protein Science</source>. <year>2023</year>;<volume>32</volume>(<issue>9</issue>):<elocation-id>e4718</elocation-id>. <pub-id pub-id-type="doi">10.1002/pro.4718</pub-id>
+<pub-id pub-id-type="pmcid">PMC10443321</pub-id><pub-id pub-id-type="pmid">37417463</pub-id></mixed-citation>
+</p><fn-group id="pro4718-ntgp-0001"><fn id="pro4718-note-0001"><p>
+<bold>Review Editor:</bold> Zengyi Chang
+</p></fn></fn-group></notes></front><body id="pro4718-body-0001"><sec id="pro4718-sec-0001"><label>1</label><title>INTRODUCTION</title><p>The pentameric ligand‐gated ion channels (pLGICs) represent an ancient protein superfamily with functions ranging from neuronal communication in animals (Gotti &amp; Clementi, <xref rid="pro4718-bib-0045" ref-type="bibr">2004</xref>) to acid sensing in bacteria (Bocquet et al., <xref rid="pro4718-bib-0014" ref-type="bibr">2007</xref>). Despite an origin predating multicellularism, receptor structure shows remarkable conservation (Tasneem et al., <xref rid="pro4718-bib-0078" ref-type="bibr">2005</xref>). Receptors are composed of five structurally similar subunits that form an ion‐permeable pore, mediating fast and specific ion flux across membranes (Miyazawa et al., <xref rid="pro4718-bib-0067" ref-type="bibr">2003</xref>; Unwin, <xref rid="pro4718-bib-0081" ref-type="bibr">1995</xref>). A large extracellular domain (ECD) binds the activating ligand and the four transmembrane domains (TM1‐4) of each subunit anchor the receptor in the membrane and form the central ion pore (Corringer et al., <xref rid="pro4718-bib-0029" ref-type="bibr">2000</xref>; daCosta &amp; Baenziger, <xref rid="pro4718-bib-0032" ref-type="bibr">2013</xref>). Eukaryotic pLGICs are known as cys‐loop receptors because they contain a cys‐loop motif of 13 amino acids between two cysteines that form a disulfide bridge in the ECD that is critical for receptor gating (DaCosta &amp; Baenziger, <xref rid="pro4718-bib-0032" ref-type="bibr">2013</xref>; Tasneem et al., <xref rid="pro4718-bib-0078" ref-type="bibr">2005</xref>). A highly variable intracellular loop (ICL) in the eukaryotic receptors remains poorly characterized for structure and function (Langlhofer &amp; Villmann, <xref rid="pro4718-bib-0059" ref-type="bibr">2016</xref>; Tasneem et al., <xref rid="pro4718-bib-0078" ref-type="bibr">2005</xref>). Finally, a short C‐terminal tail protrudes into the extracellular space directly after the last transmembrane domain (TM4) that has been implicated in receptor gating (daCosta &amp; Baenziger, <xref rid="pro4718-bib-0031" ref-type="bibr">2009</xref>).</p><p>During receptor synthesis, subunits undergo large and specific structural changes ensuring appropriate folding and oligomerization as monomers combine into a mature pentamer (Green, <xref rid="pro4718-bib-0047" ref-type="bibr">1999</xref>; Green &amp; Wanamaker, <xref rid="pro4718-bib-0048" ref-type="bibr">1997</xref>). A majority of the expression signals are found within the receptor ECD and TM1 (Alves et al., <xref rid="pro4718-bib-0004" ref-type="bibr">2011</xref>; Boulin et al., <xref rid="pro4718-bib-0016" ref-type="bibr">2011</xref>; Green &amp; Wanamaker, <xref rid="pro4718-bib-0048" ref-type="bibr">1997</xref>; Sumikawa &amp; Nishizaki, <xref rid="pro4718-bib-0077" ref-type="bibr">1994</xref>; Wang et al., <xref rid="pro4718-bib-0087" ref-type="bibr">2002</xref>); however, the ICL and C‐terminal tail contribute as well (Baptista‐Hon et al., <xref rid="pro4718-bib-0007" ref-type="bibr">2013</xref>; Butler et al., <xref rid="pro4718-bib-0018" ref-type="bibr">2009</xref>; Castelán et al., <xref rid="pro4718-bib-0020" ref-type="bibr">2007</xref>; Kracun et al., <xref rid="pro4718-bib-0057" ref-type="bibr">2008</xref>; Lo et al., <xref rid="pro4718-bib-0062" ref-type="bibr">2008</xref>; McKinnon et al., <xref rid="pro4718-bib-0064" ref-type="bibr">2012</xref>; Ren et al., <xref rid="pro4718-bib-0074" ref-type="bibr">2005</xref>; Reyes‐Ruiz et al., <xref rid="pro4718-bib-0075" ref-type="bibr">2010</xref>). This process is tightly regulated by a variety of accessory proteins that function as chaperones, mediating subunit assembly (Gu et al., <xref rid="pro4718-bib-0049" ref-type="bibr">2016</xref>), thiol redox reactions (D'alessandro et al., <xref rid="pro4718-bib-0033" ref-type="bibr">2018</xref>), glycosylation (Chen et al., <xref rid="pro4718-bib-0023" ref-type="bibr">1998</xref>; Wanamaker &amp; Green, <xref rid="pro4718-bib-0086" ref-type="bibr">2005</xref>), and trafficking (Eimer et al., <xref rid="pro4718-bib-0039" ref-type="bibr">2007</xref>). Defects in these accessory proteins may be associated with genetic disease and altered behavior (Green, <xref rid="pro4718-bib-0047" ref-type="bibr">1999</xref>; Millar &amp; Harkness, <xref rid="pro4718-bib-0066" ref-type="bibr">2008</xref>). The receptor expression machinery itself is complex, with hundreds of proteins involved and where only a fraction has been characterized (Gottschalk et al., <xref rid="pro4718-bib-0046" ref-type="bibr">2005</xref>; Gu et al., <xref rid="pro4718-bib-0049" ref-type="bibr">2016</xref>). Additionally, even closely related receptor subunits can be differentially regulated by the same accessory protein (Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>; Walstab et al., <xref rid="pro4718-bib-0085" ref-type="bibr">2010</xref>). Although chaperones continue to be identified (D'alessandro et al., <xref rid="pro4718-bib-0033" ref-type="bibr">2018</xref>), it remains unclear why some receptors require specific accessory proteins to facilitate functional synthesis, whereas others do not.</p><p>Resistance to cholinesterase 3 (RIC‐3) is one of the most well‐known accessory proteins involved in production of the acetylcholine receptor (AChR) family (Halevi et al., <xref rid="pro4718-bib-0050" ref-type="bibr">2002</xref>). RIC‐3 also regulates serotonin receptor (5‐HT<sub>3</sub>R) expression (Castillo et al., <xref rid="pro4718-bib-0021" ref-type="bibr">2005</xref>); however, anionic glycine, glutamate, and γ‐aminobutyric acid receptor expression is not affected by it (Halevi et al., <xref rid="pro4718-bib-0050" ref-type="bibr">2002</xref>; Halevi et al., <xref rid="pro4718-bib-0051" ref-type="bibr">2003</xref>). RIC‐3 was first identified in the model nematode <italic toggle="yes">Caenorhabditis elegans</italic> and has since been found to have versatile effects on both vertebrate and invertebrate receptors alike (Millar, <xref rid="pro4718-bib-0065" ref-type="bibr">2008</xref>; Treinin, <xref rid="pro4718-bib-0080" ref-type="bibr">2008</xref>). In general, it promotes the expression of AChRs while inhibiting 5‐HT<sub>3</sub>Rs (Castillo et al., <xref rid="pro4718-bib-0021" ref-type="bibr">2005</xref>; Gee et al., <xref rid="pro4718-bib-0041" ref-type="bibr">2007</xref>; Lansdell et al., <xref rid="pro4718-bib-0061" ref-type="bibr">2005</xref>; Williams et al., <xref rid="pro4718-bib-0089" ref-type="bibr">2005</xref>). However, there are examples that deviate from this general trend (Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>, <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>; Cheng et al., <xref rid="pro4718-bib-0025" ref-type="bibr">2005</xref>). In fact, the expression of specific receptors from combinations with similar subunit compositions can be arrested during transport to enrich a specific receptor subtype at the cell surface (Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>). RIC‐3 functions in the endoplasmic reticulum (ER) by promoting subunit assembly, and in its absence subunits remain in the ER unassembled (Dau et al., <xref rid="pro4718-bib-0035" ref-type="bibr">2013</xref>; Wang et al., <xref rid="pro4718-bib-0088" ref-type="bibr">2009</xref>). Sequence analysis predicts it has 1 or 2 N‐terminal transmembrane domains with an intracellular coiled‐coil C‐terminal domain (Halevi et al., <xref rid="pro4718-bib-0051" ref-type="bibr">2003</xref>). Both of these regions physically interact with and are required for stabilizing immature nematode AChR subunits (Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>, <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>). Although functional regions within RIC‐3 have been identified (Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>, <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>; Castelán et al., <xref rid="pro4718-bib-0019" ref-type="bibr">2008</xref>; Castillo et al., <xref rid="pro4718-bib-0021" ref-type="bibr">2005</xref>; Wang et al., <xref rid="pro4718-bib-0088" ref-type="bibr">2009</xref>), few studies have investigated regions of the receptors that may interact with or confer a RIC‐3 requirement. The role of RIC‐3 in production of the mouse 5‐HT<sub>3</sub>R has been shown to depend on the presence of the 5‐HT<sub>3</sub>R ICL, and more specifically, interacts with the first 24 amino acids of the ICL (Nishtala et al., <xref rid="pro4718-bib-0069" ref-type="bibr">2016</xref>; Pirayesh et al., <xref rid="pro4718-bib-0072" ref-type="bibr">2020</xref>). RIC‐3 interacts with subunits, but it is not known what exact mechanism it regulates when promoting subunit folding/oligomerization.</p><p>The acetylcholine receptor subunit 16 (ACR‐16) subunit of nematodes produces a homomeric AChR that responds specifically to nicotine and regulates the contraction of body muscle (Ballivet et al., <xref rid="pro4718-bib-0005" ref-type="bibr">1996</xref>; Touroutine et al., <xref rid="pro4718-bib-0079" ref-type="bibr">2005</xref>). The ACR‐16 nicotinic acetylcholine receptors (N‐AChRs) of several different nematode species, including the human parasite, <italic toggle="yes">Ascaris suum</italic> (Asu‐ACR‐16), have been characterized ex vivo in the <italic toggle="yes">Xenopus laevis</italic> oocyte expression system where they require the coinjection of <italic toggle="yes">ric‐3</italic> (Abongwa et al., <xref rid="pro4718-bib-0001" ref-type="bibr">2016</xref>; Boulin et al., <xref rid="pro4718-bib-0017" ref-type="bibr">2008</xref>; Charvet et al., <xref rid="pro4718-bib-0022" ref-type="bibr">2018</xref>; Choudhary et al., <xref rid="pro4718-bib-0027" ref-type="bibr">2019</xref>; Hansen, Cirera, et al., <xref rid="pro4718-bib-0052" ref-type="bibr">2021</xref>; Hansen, Grencis, et al., <xref rid="pro4718-bib-0053" ref-type="bibr">2021</xref>; Kaji et al., <xref rid="pro4718-bib-0055" ref-type="bibr">2020</xref>). This expression system allows for transient and specific expression of injected complimentary RNA (cRNA) and characterization of receptors in a controlled environment (Dascal, <xref rid="pro4718-bib-0034" ref-type="bibr">1987</xref>). Previously, we reported that a robust N‐AChR from the human parasitic nematode <italic toggle="yes">Dracunculus medinensis</italic> (Dme‐ACR‐16), which is closely related to <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic>, can be expressed in <italic toggle="yes">X</italic>. <italic toggle="yes">laevis</italic> oocytes in the absence of <italic toggle="yes">ric‐3</italic> (Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>). Addition of <italic toggle="yes">ric‐3</italic> led to a higher Dme‐ACR‐16 response that was similar to that from Asu‐ACR‐16, suggesting that there is still an interaction that promotes receptor production but that the requirement is no longer indispensable for Dme‐ACR‐16.</p><p>The sequence identity between Asu‐ACR‐16 and Dme‐ACR‐16 is 84%, we thus hypothesized that relatively few positions determine the RIC‐3 requirement and that they can be identified using these phylogenetically related receptors with differing RIC‐3 dependencies. We therefore sought to identify the sequences responsible using a series of chimeras and point mutations between <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16, followed by functional measurements using electrophysiology. Knowing molecular determinants of accessory protein requirement may shed light on the specific functions that RIC‐3 regulates during subunit folding and assembly. We identified two residues that have removed the requirement for RIC‐3 in Dme‐ACR‐16. When the receptors had both the cys‐loop K/R159 and the C‐terminal tail I504, they no longer required RIC‐3 for function. Mutating either residue to amino acids found in other nematode ACR‐16 (K/R159E or I504T) abolished responses without RIC‐3. Their proximity to one another in the subunit structure suggests that they may participate in critical interactions during subunit production, obviating the need for RIC‐3. Molecular dynamic simulations confirmed the residues are close enough to interact but were unable to explain the difference in requirement for RIC‐3. This may be because our simulations were performed on models based on mature subunit structure templates that have already gone through the structural changes necessary for producing a functional receptor. Nevertheless, our results agree with previous work that found that the cys‐loop and C‐terminal tail directly interact (daCosta &amp; Baenziger, <xref rid="pro4718-bib-0031" ref-type="bibr">2009</xref>) and that they are involved in receptor expression (Pons et al., <xref rid="pro4718-bib-0073" ref-type="bibr">2004</xref>). Here, we identified two residues that are critical in regulating AChR functional synthesis and provide novel insight into a possible molecular mechanism that determines RIC‐3 requirement.</p></sec><sec sec-type="results" id="pro4718-sec-0002"><label>2</label><title>RESULTS</title><sec id="pro4718-sec-0003"><label>2.1</label><title>
+<italic toggle="no">Dracunculus medinensis</italic>
+<styled-content style="fixed-case" toggle="no">ACR</styled-content>‐16 does not require <styled-content style="fixed-case" toggle="no">RIC</styled-content>‐3 for heterologous function</title><p>We previously reported that <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 no longer required <italic toggle="yes">ric‐3</italic> coinjection for function in the oocyte expression system, whereas the closely related <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ACR‐16 did (Figure <xref rid="pro4718-fig-0001" ref-type="fig">1a</xref>; Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>) In the absence of RIC‐3, Dme‐ACR‐16‐REM produces current sizes of 52.6% ± 3% compared with sizes when RIC‐3 was included. In contrast, Asu‐ACR‐16‐REM response without RIC‐3 was only 0.6% compared with sizes when RIC‐3 is included (Figure <xref rid="pro4718-fig-0001" ref-type="fig">1b</xref>). Their high sequence identity (84%) provided an opportunity to identify the sequence responsible (Figure <xref rid="pro4718-supitem-0001" ref-type="supplementary-material">S1A</xref>). The coding sequences of <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 were modified to introduce complimentary restriction enzyme recognition sites to facilitate sequence exchange in a way that did not alter the amino acid sequence (referred to as ACR‐16‐REMs, Figures <xref rid="pro4718-fig-0001" ref-type="fig">1c–f</xref> and <xref rid="pro4718-supitem-0001" ref-type="supplementary-material">S1A</xref>). Nomenclature for the chimeras indicates the region that has been exchanged, for example, Asu‐dmeECD indicates the ECD has been removed from the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> receptor and replaced with the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ECD.</p><fig position="float" fig-type="FIGURE" id="pro4718-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>
+<italic toggle="yes">Dracunculus medinensis</italic> ACR‐16 does not require the resistance to cholinesterase 3 (RIC‐3) accessory protein for function in oocytes. <italic toggle="yes">Ascaris suum</italic> ACR‐16 (Asu‐ACR‐16) and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 (Dme‐ACR‐16) receptors have different requirements for the RIC‐3 accessory protein. Their high sequence similarity indicates that few regions determine this and that they can be identified using receptor chimeras. (a) Restriction enzyme modified sequences (labeled ACR‐16‐REM) produce responses indistinguishable from their original sequences. <italic toggle="yes">Ascaris suum</italic> ACR‐16‐REM and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16‐REM produce similar response with RIC‐3 (2197 ± 86 nA, <italic toggle="yes">p</italic> = 0.1798 for Asu‐ACR‐16 and 1989 ± 73 nA, <italic toggle="yes">p</italic> = 0.0732 for Dme‐ACR‐16) whereas current without RIC‐3 is minimal for Asu‐ACR‐16‐REM (14 ± 4 nA, <italic toggle="yes">p</italic> = 0.3265) and large for Dme‐ACR‐16‐REM (1127 ± 53 nA, <italic toggle="yes">p</italic> = 0.0891). Any change in chimera response without RIC‐3 would be due to the exchanged region. Error bars represent standard error. Responses of the restriction enzyme modified constructs are compared with those of native receptor sequence previously reported (Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>). (b) Current responses without RIC‐3 shown as a percent of response with RIC‐3 for Asu‐ACR‐16 (1.19% ± 0.49%) compared with Asu‐ACR‐16‐REM (0.62% ± 0.2%, <italic toggle="yes">p</italic> = 0.2627) and Dme‐ACR‐16 (56.7% ± 3%) compared with Dme‐ACR‐16‐REM (52.6% ± 3%, <italic toggle="yes">p</italic> = 0.3552). Error bars represent standard error. Example recordings of current responses are shown with and without RIC‐3 for Asu‐ACR‐16 (top) and Dme‐ACR‐16 (bottom). (c) Chimeras were made to identify the regions contributing to RIC‐3 requirement in ACR‐16. <italic toggle="yes">Ascaris suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> coding sequences were modified to introduce complementary restriction enzyme sites (ACR‐16‐REM) to generate the chimeras shown in (e–g). Asu‐ACR‐16 sequence in red, Dme‐ACR‐16 sequence in blue. (d) Chimeras exchanging the three main structural regions ECD, TM and ICL. (e) Chimeras exchanging each TM2 or TM4 along with the ICL. (f) Chimeras cutting the ICL in half with either <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> or <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> TM4.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="PRO-32-e4718-g004.jpg"/></fig><p>Receptor current in response to acetylcholine (ACh) and RIC‐3 requirement from these engineered sequences (ACR‐16‐REM) were indistinguishable from their unmodified counterparts (Figure <xref rid="pro4718-fig-0001" ref-type="fig">1a,b</xref>; Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>). Therefore, any changes observed in responses without RIC‐3 in the chimeras would be due to the exchanged region of interest. Compared with previous reports (Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>), responses for Asu‐ACR‐16‐REM with RIC‐3 were 2197 ± 84 nA (<italic toggle="yes">p</italic> = 0.1798) and without RIC‐3 were 14 ± 4 nA (<italic toggle="yes">p</italic> = 0.3265). While responses for Dme‐ACR‐16‐REM with RIC‐3 were 1989 ± 73 nA (<italic toggle="yes">p</italic> = 0.0732) and without RIC‐3 were 1127 ± 53 nA (<italic toggle="yes">p</italic> = 0.0891). We next wanted to identify the main structural regions mediating this.</p></sec><sec id="pro4718-sec-0004"><label>2.2</label><title>The <styled-content style="fixed-case" toggle="no">ICL</styled-content>, transmembrane domain regions, and C‐terminal tail determine <styled-content style="fixed-case" toggle="no">RIC</styled-content>‐3 requirement</title><p>Chimeras were first made by exchanging each one of the three main structural domains (ECD, TMs and ICL; Figure <xref rid="pro4718-fig-0001" ref-type="fig">1d</xref>) followed by smaller exchanges to narrow down the sequence of interest (Figure <xref rid="pro4718-fig-0001" ref-type="fig">1e,f</xref>). <italic toggle="yes">Ric‐3</italic> coinjection with each chimera served as a control to ensure the chimera in question was functional. All chimeras were functional however, some showed significantly higher or lower responses compared with their reference receptor even when including <italic toggle="yes">ric‐3</italic> (Figure <xref rid="pro4718-supitem-0002" ref-type="supplementary-material">S2A</xref>). Therefore, we show chimera response as a percent without RIC‐3 compared with with RIC‐3 to control for any differences in response due to the chimera construct. The ICL, TMs, and C‐terminal tail were found to contribute to RIC‐3 requirement. Percent responses for the reference receptors Asu‐ACR‐16‐REM and Dme‐ACR‐16‐REM were 0.6% ± 0.2% and 52.6% ± 3%, respectively (Figure <xref rid="pro4718-fig-0001" ref-type="fig">1b</xref>). The requirement for RIC‐3 was not affected by exchanging the ECD (Figure <xref rid="pro4718-fig-0002" ref-type="fig">2a</xref>). The Asu‐ACR‐16 with the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ECD chimera (Asu‐dmeECD) was unable to produce responses without RIC‐3 (0% ± 0%, <italic toggle="yes">p</italic> &lt; 0.01), while the Dme‐ACR‐16 with the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ECD chimera (Dme‐asuECD) produced large currents in the absence of RIC‐3 (69% ± 5%, <italic toggle="yes">p</italic> &lt; 0.01). Exchange of the ICL reversed some, but not all, of the RIC‐3 requirement. Both chimeras responded minimally without RIC‐3 (14.9% ± 2%, <italic toggle="yes">p</italic> &lt; 0.0001 for Asu‐dmeICL and 11.3% ± 5%, <italic toggle="yes">p</italic> &lt; 0.0001 for Dme‐asuICL). The TMs and C‐terminal exchanges nearly completely reversed the RIC‐3 requirement. The Asu‐ACR‐16 with the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> TMs chimera (and C‐terminal tail) had large responses (Asu‐dmeTM, 39% ± 3%, <italic toggle="yes">p</italic> &lt; 0.0001) compared with those of the Asu‐ACR‐16‐REM. The Dme‐ACR‐16 with the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> transmembrane domains chimera (and C‐terminal tail) now had reduced responses (Dme‐asuTM, 2.0% ± 0.4%, <italic toggle="yes">p</italic> &lt; 0.0001) compared with Dme‐ACR‐16‐REM. These chimeras indicate that the ICL, TMs, and C‐terminal tail determined AChR requirement for the RIC‐3 accessory protein, with the TMs and C‐terminal tail having the most effect.</p><fig position="float" fig-type="FIGURE" id="pro4718-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Main structural region chimeras show the intracellular loop, transmembrane domain 4 and C‐terminal tail determine resistance to cholinesterase 3 (RIC‐3) requirement. (A) Chimeras were made exchanging each of the three main structural regions (extracellular domain [ECD], intracellular loop [ICL], or transmembrane [TM]) to identify which regions mediate RIC‐3 requirement. Percent response of the chimeras with RIC‐3 compared with response without RIC‐3 is shown. Asu‐ACR‐16‐REM responses increased upon addition of the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ICL (Asu‐dmeICL, 14.98% ± 1.7%, <italic toggle="yes">p</italic> &lt; 0.0001) or the TM + C‐terminal tail (Asu‐dmeTM, 38.88 ± 3.4, <italic toggle="yes">p</italic> &lt; 0.0001) and decreased with the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ECD (Asu‐dmeECD, 0% ± 0%, <italic toggle="yes">p</italic> &lt; 0.01). Dme‐ACR‐16‐REM responses decreased upon addition of the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ICL (Dme‐asuICL, 11.25% ± 1.4%, <italic toggle="yes">p</italic> &lt; 0.0001) or the TM + C‐terminal tail (Dme‐asuTM, 2.05% ± 0.4%, <italic toggle="yes">p</italic> &lt; 0.0001) and increased with addition of <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ECD (Dme‐asuECD; 69.7% ± 4.7%, <italic toggle="yes">p</italic> &lt; 0.01). (B) Substitutions in the transmembrane domains are only found in TM2 and TM4, therefore chimeras were made exchanging individually TM2 or TM4 along with the ICL to identify if one or both of those transmembrane domains mediate RIC‐3 requirement. Percent response of the chimeras without RIC‐3 compared with responses with RIC‐3 is shown. Asu‐ACR‐16‐REM with the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ICL and TM2 (Asu‐dmeICL + TM2, 5.9%±0.7%, <italic toggle="yes">p</italic> &lt; 0.0001) and the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ICL and TM4 (Asu‐dmeICL + TM4, 94.56 ± 2.8%, <italic toggle="yes">p</italic> &lt; 0.0001) produced larger percent responses, with the Asu‐dmeICL + TM4 chimera having the highest response compared with Asu‐dmeICL + TM2 (<italic toggle="yes">p</italic> &lt; 0.0001). Asu‐ACR‐16 with the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ICL and TM2 did not affect percent response (Dme‐asuICL + TM2, 49.1% ± 3.3%, p = 0.4400) whereas addition of the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ICL and TM4 inhibited all percent responses (Dme‐asuICL + TM4, 0.0% ± 0%, <italic toggle="yes">p</italic> &lt; 0.0001). Therefore, the TM4 and C‐terminal, and not the TM2, determine RIC‐3 requirement. (C) Intracellular loop (ICL) chimeras in the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> receptor have responses lower than the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> receptor indicating both halves contribute to RIC‐3 requirement. Dme‐asuICLa (26.27%± 3.7%, <italic toggle="yes">p</italic> &lt; 0.0001) and Dme‐asuICLb (18.88% ± 2.2%, <italic toggle="yes">p</italic> &lt; 0.0001). (D) ICL chimeras in the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> receptor have no responses without RIC‐3 indicating both halves are needed together for RIC‐3 requirement. Asu‐dmeICLa (0% ± 0%, <italic toggle="yes">p</italic> &lt; 0.01) and Asu‐dmeICLb (0% ± 0%, <italic toggle="yes">p</italic> &lt; 0.01). Subunit structures show chimera sequences with red regions indicating <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> sequence and blue regions indicating <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> sequence. Error bars represent standard error. **<italic toggle="yes">p</italic> &lt; 0.01; ****<italic toggle="yes">p</italic> &lt; 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="PRO-32-e4718-g002.jpg"/></fig></sec><sec id="pro4718-sec-0005"><label>2.3</label><title>The fourth transmembrane domain and the <styled-content style="fixed-case" toggle="no">C</styled-content>‐terminal tail determine <styled-content style="fixed-case" toggle="no">RIC</styled-content>‐3 requirement</title><p>
+<italic toggle="yes">Ascaris suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 TM sequences are highly conserved, yet these regions accounted for the majority of the RIC‐3 requirement. Substitutions are only observed in the second (TM2) and fourth (TM4) transmembrane helices and only one in the C‐terminal tail (Figure <xref rid="pro4718-supitem-0001" ref-type="supplementary-material">S1B</xref>). Chimeras exchanging TM2 or TM4 were made to identify if one or both TMs contribute to the requirement for RIC‐3 (Figure <xref rid="pro4718-fig-0001" ref-type="fig">1e</xref>). Two pairs of these chimeras were made; with and without the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 ICL to measure the effect of each transmembrane domain individually, and in conjunction with the ICL since It was found to also contribute.</p><p>The TM2 did not contribute to RIC‐3 requirement based on the chimeras that had the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 TM2 (5.8% ± 0.7%, <italic toggle="yes">p</italic> &lt; 0.0001 for Asu‐dmeICL + TM2 and 0% ± 0% <italic toggle="yes">p</italic> &lt; 0.0001 for Dme‐asuICL + TM4; Figure <xref rid="pro4718-fig-0002" ref-type="fig">2b</xref>). In contrast, the TM4 and the C‐terminal‐mediated RIC‐3 requirement based on the chimeras that had these <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 regions (94% ± 3%, <italic toggle="yes">p</italic> &lt; 0.0001 for Asu‐dmeICL + TM4 and 49% ± 3%, <italic toggle="yes">p</italic> = 0.4400 for Dme‐asuICL + TM2; Figure <xref rid="pro4718-fig-0002" ref-type="fig">2b</xref>). These chimeras ruled out the possibility that TM2 is involved and indicate that it is entirely within the TM4 the C‐terminal tail sequences.</p></sec><sec id="pro4718-sec-0006"><label>2.4</label><title>The entire <styled-content style="fixed-case" toggle="no">ICL</styled-content> contributes to <styled-content style="fixed-case" toggle="no">RIC</styled-content>‐3 requirement</title><p>The ICL contributed minimally to receptor requirements for RIC‐3 (Figure <xref rid="pro4718-fig-0002" ref-type="fig">2a</xref>). Narrowing down the specific ICL sequence(s) that regulate RIC‐3 requirement would not be straightforward because the ICL sequence is highly variable and most of its structure remains undetermined (Langlhofer &amp; Villmann, <xref rid="pro4718-bib-0059" ref-type="bibr">2016</xref>). However, the first 24 amino acids of a mouse 5‐HT<sub>3</sub>R ICL have been found to interact with RIC‐3 (Pirayesh et al., <xref rid="pro4718-bib-0072" ref-type="bibr">2020</xref>). Due to the longer length of AChR ICLs, sequence alignment indicates that these 24 amino acids in a 5‐HT<sub>3</sub>R correspond to the first 50 amino acids in these AChRs and provided us with a reference with which to compare with. The design of our REM sequences allowed us to exchange the first 62 amino acids of the ICL, constructed under both <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 TM4 + C‐terminal tail (Figure <xref rid="pro4718-fig-0001" ref-type="fig">1f</xref>).</p><p>Neither half of the ICL contained the region that confers RIC‐3 requirement. Chimeras that split the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 ICL were compared with Dme‐ACR‐16 (Figure <xref rid="pro4718-fig-0002" ref-type="fig">2c</xref>). If the region was confined to only one of these halves, then it would be expected to have response equal to Dme‐ACR‐16. Both chimeras produced responses that were significantly smaller than Dme‐ACR‐16 (Dme‐asuICLa 26% ± 4%, <italic toggle="yes">p</italic> &lt; 0.0001 and Dme‐asuICLb 18% ± 2%, <italic toggle="yes">p</italic> &lt; 0.0001). This was further confirmed with the second pair of chimeras that split the ICL in half in the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ACR‐16 receptor (Figure <xref rid="pro4718-fig-0002" ref-type="fig">2d</xref>). The requirement for RIC‐3 could not be conferred by either segment of the ICL alone. Percent responses were smaller compared with Asu‐ACR‐16 (Asu‐dmeICLa 0% ± 0%, <italic toggle="yes">p</italic> &lt; 0.01, Asu‐dmeICLb 0% ± 0%, <italic toggle="yes">p</italic> &lt; 0.01), suggesting the requirement was distributed across both regions. Therefore, the sequence within the ICL that mediates an AChR requirement for RIC‐3 is not confined to the first half, unlike 5‐HT<sub>3</sub>Rs (Pirayesh et al., <xref rid="pro4718-bib-0072" ref-type="bibr">2020</xref>).</p></sec><sec id="pro4718-sec-0007"><label>2.5</label><title>The <styled-content style="fixed-case" toggle="no">C</styled-content>‐terminal tail determines <styled-content style="fixed-case" toggle="no">RIC</styled-content>‐3 requirement</title><p>The TM4 and C‐terminal tail were found to determine a majority of the RIC‐3 requirement (Figure <xref rid="pro4718-fig-0002" ref-type="fig">2b</xref>). There are three amino acid substitutions between the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 TM4 and one in the C‐terminal tail. These are residues 485, 488, and 491 in TM4 and 504 in the C‐terminal tail (as numbered in the alignment in Figure <xref rid="pro4718-supitem-0001" ref-type="supplementary-material">S1B</xref>). Dme‐ACR‐16 has isoleucine at all these positions, whereas Asu‐ACR‐16 has three valines in the TM4 and a threonine in the C‐terminal tail. To determine the combination of these substitutions that contribute to the effect, a series of point mutations were made mutating the sites in <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> to those in <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic>, and vice versa (Figure <xref rid="pro4718-fig-0003" ref-type="fig">3a,b</xref>). Point mutation nomenclature TM4‐1 refers to residue 485, TM4‐2 refers to residue 488, TM4‐3 refers to residue 491, and tail refers to residue 504. All TM4 and C‐terminal tail point mutations produced robust responses with RIC‐3 with some significant deviations from their reference receptor responses (Figure <xref rid="pro4718-supitem-0003" ref-type="supplementary-material">S3A,B</xref>).</p><fig position="float" fig-type="FIGURE" id="pro4718-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>A single amino acid in the C‐terminal tail determines resistance to cholinesterase 3 (RIC‐3) requirement in ACR‐16. Point mutations were made in Asu‐ACR‐16 and Dme‐ACR‐16 TM4 and the C‐terminal tail. Amino acid position 485 refers to TM4‐1, 488 refers to TM4‐2, 491 refers to TM4‐3, 504 refers to tail. (a) Point mutations in Asu‐ACR‐16 shown in bold. (b) Point mutations in Dme‐ACR‐16 shown in bold. (c) Percent response of Asu‐ACR‐16 point mutations of response without RIC‐3 compared with response with RIC‐3. The single, double, and triple TM4 point mutations marginally increased responses; Asu‐TM4‐1 (1.6% ± 0.4%, <italic toggle="yes">p</italic> &lt; 0.05), Asu‐TM4‐2 (1.2% ± 0.2%, <italic toggle="yes">p</italic> &lt; 0.05), Asu‐TM4‐3 (3.4% ± 0.7%, <italic toggle="yes">p</italic> &lt; 0.01), Asu‐TM4‐1 + 2 (2.6% ± 0.3%, <italic toggle="yes">p</italic> &lt; 0.0001), Asu‐TM4‐1 + 3 (4.3% ± 0.7%, <italic toggle="yes">p</italic> &lt; 0.0001), Asu‐TM4‐2 + 3 (1.4% ± 0.2%, <italic toggle="yes">p</italic> &lt; 0.01) and Asu‐TM4‐1 + 2 + 3 (6.7% ± 1.5%, <italic toggle="yes">p</italic> &lt; 0.01). The single point mutation to the tail alone was enough to produce large response without (Asu‐tail, 64.73% ± 3.2%, <italic toggle="yes">p</italic> &lt; 0.0001), and this was increased with the addition of the three TM4 mutations (Asu‐TM4‐1 + 2 + 3 + tail [94.9% ± 2.3%, <italic toggle="yes">p</italic> &lt; 0.0001]). (d) Percent response of Dme‐ACR‐16 point mutations of response without RIC‐3 compared with response with RIC‐3. Except for Dme‐TM4‐2 (47.8% ± 2.7%, <italic toggle="yes">p</italic> = 0.2551), all single, double, and triple point mutations lowered responses without RIC‐3, but did not abolish them; Dme‐TM4‐1 (27.3% ± 3.8%, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐3 (34.8% ± 3.6%, <italic toggle="yes">p</italic> &lt; 0.005), Dme‐TM4‐1 + 2 (29.4% ± 2.0%, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐1 + 3 (20.6% ± 2.1%, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐2 + 3 (31.7% ± 3.1%, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐1 + 2 + 3 (41.5% ± 2.8%, <italic toggle="yes">p</italic> &lt; 0.05). The single point mutation to the tail abolished response without RIC‐3 (Dme‐tail, 2.6% ± 0.3%, <italic toggle="yes">p</italic> &lt; 0.0001), and addition of the three TM4 mutations (Dme‐TM4‐1 + 2 + 3 + tail, 1.5% ± 0.5%, <italic toggle="yes">p</italic> &lt; 0.0001) produced similar response. These point mutation constructs indicate the single C‐terminal tail residue determines RIC‐3 requirement. Mutating T504I in Asu‐ACR‐16 no longer needed RIC‐3, while I504T mutation in Dme‐ACR‐16 needed RIC‐3, therefore the tail residue determines RIC‐3 requirement in the oocyte expression system. (E) All four residues are aligned on the outside of the subunit. Error bars represent standard error. *<italic toggle="yes">p</italic> &lt; 0.05; **<italic toggle="yes">p</italic> &lt; 0.01; ***<italic toggle="yes">p</italic> &lt; 0.0005; ****<italic toggle="yes">p</italic> &lt; 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="PRO-32-e4718-g003.jpg"/></fig><p>When comparing percent response, all single, double, and triple point mutations in the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> TM4 (V➔I) had small responses without RIC‐3; Asu‐TM4‐1 (1.6% ± 0.4%, <italic toggle="yes">p</italic> &lt; 0.05), Asu‐TM4‐2 (1.2% ± 0.2%, <italic toggle="yes">p</italic> &lt; 0.05), Asu‐TM4‐3 (3.4% ± 0.7%, <italic toggle="yes">p</italic> &lt; 0.01), Asu‐TM4‐1 + 2 (2.6% ± 0.3%, <italic toggle="yes">p</italic> &lt; 0.0001), Asu‐TM4‐1 + 3 (4.3 ± 0.7%, <italic toggle="yes">p</italic> &lt; 0.0001), Asu‐TM4‐2 + 3 (1.4% ± 0.2%, <italic toggle="yes">p</italic> &lt; 0.01), and Asu‐TM4‐1 + 2 + 3 (6.7% ± 1.5%, <italic toggle="yes">p</italic> &lt; 0.01; Figure <xref rid="pro4718-fig-0003" ref-type="fig">3c</xref>). The C‐terminal tail mutation on its own (T504I) produced large response without RIC‐3 (Asu‐tail; 64% ± 4%, <italic toggle="yes">p</italic> &lt; 0.0001). Interestingly, the C‐terminal tail mutation in combination with the three TM4 mutations produced even greater responses without RIC‐3 (Asu‐TM4‐1 + 2 + 3 + tail; 95% ± 3%, <italic toggle="yes">p</italic> &lt; 0.0001). Therefore, I504 determines RIC‐3 requirement and the three TM4 sites contribute as well.</p><p>These <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> point mutations would predict that all of the single, double, and triple point mutations of the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> TM4 region would function with responses slightly below those of the native sequence without RIC‐3, and that the two‐tail mutant conditions would induce the lowest responses. This was indeed observed (Figure <xref rid="pro4718-fig-0003" ref-type="fig">3d</xref>). The C‐terminal tail mutation on its own (I504T) nearly abolished all response without RIC‐3 (Dme‐tail; 2.6% ± 0.3%, <italic toggle="yes">p</italic> &lt; 0.0001), as did the tail in combination with the three TM4 mutations (Dme‐TM4‐1 + 2 + 3 + tail; 1.5% ± 0.5%, <italic toggle="yes">p</italic> &lt; 0.0001). Except for Dme‐ACR‐16‐TM2 (47.8% ± 2.7%, <italic toggle="yes">p</italic> = 0.2551) which did not produce any changes to relative percent response without RIC‐3, the TM4 point mutations (I➔V) produced responses that were significantly smaller than Dme‐ACR‐16 but not as small as the tail mutation conditions; Dme‐TM4‐1 (27.3% ± 3.8%, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐3 (34.8% ± 3.6%, <italic toggle="yes">p</italic> &lt; 0.005), Dme‐TM4‐1 + 2 (29.4% ± 2.0%, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐1 + 3 (20.6% ± 2.1%, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐2 + 3 (31.7% ± 3.1%, <italic toggle="yes">p</italic> &lt; 0.0001), and Dme‐TM4‐1 + 2 + 3 (41.5% ± 2.8%, <italic toggle="yes">p</italic> &lt; 0.05).</p></sec><sec id="pro4718-sec-0008"><label>2.6</label><title>A basic cys‐loop residue mediates <styled-content style="fixed-case" toggle="no">RIC</styled-content>‐3 requirement</title><p>Our results indicate that I504 alleviates the requirement for RIC‐3. Therefore, we would predict that other AChRs that also contain this isoleucine would not need RIC‐3. Curiously, ACR‐16 from related nematodes, that also have I504 still require <italic toggle="yes">ric‐3</italic> coinjection (Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>) which led us to believe that another region may interact with the tail, and together they determine RIC‐3 requirement. The C‐terminal tail directly follows the TM4 and protrudes into the extracellular space. It has been found to interact with residues within the cys‐loop motif in the ECD (Alcaino et al., <xref rid="pro4718-bib-0002" ref-type="bibr">2017</xref>; daCosta &amp; Baenziger, <xref rid="pro4718-bib-0031" ref-type="bibr">2009</xref>), and the cys‐loop has been found to undergo structural changes essential for subunit oligomerization (Green &amp; Wanamaker, <xref rid="pro4718-bib-0048" ref-type="bibr">1997</xref>). We therefore considered the idea that the C‐terminal tail and cys‐loop may participate in interactions that could promote subunit folding/assembly thus no longer requiring RIC‐3.</p><p>An alignment of nematode ACR‐16 that has been previously characterized in the oocyte system identified two positions in the cys‐loop motif with substitutions, positions 157 and 159 in Figure <xref rid="pro4718-fig-0004" ref-type="fig">4a</xref>. <italic toggle="yes">Gonglyonema pulchrum</italic> is a parasitic nematode phylogenetically related to both <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic>, and although its ACR‐16 sequence contains I504, it requires RIC‐3 for function (Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>). The <italic toggle="yes">G</italic>. <italic toggle="yes">pulchrum</italic> cys‐loop substitutions were therefore used to investigate a potential interaction between the cys‐loop and tail for RIC‐3 requirement. The two cys‐loop substitutions, together with the C‐terminal tail position 504, in <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ACR‐16 were D157‐K159‐T504, in <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 were D157‐R159‐I504 and in <italic toggle="yes">G</italic>. <italic toggle="yes">pulchrum</italic> ACR‐16 were N157‐E159‐I504 (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4a,b</xref>). We next mutated the two cys‐loop residues individually or together in the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 sequence to those found in <italic toggle="yes">G</italic>. <italic toggle="yes">pulchrum</italic> ACR‐16. All three mutation combinations produced lower responses without RIC‐3 (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4c</xref>). The Dme‐D157N substitution did reduce percent responses (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4d</xref>, 17.39% ± 1.9%, <italic toggle="yes">p</italic> &lt; 0.0001) but not as much as the Dme‐R159E substitution (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4d</xref>, 0.55% ± 0.16%, <italic toggle="yes">p</italic> &lt; 0.0001). Combining both cys‐loop substitutions together, Dme‐D157N + R159E, had minimal percent responses (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4d</xref>, 0.06% ± 0.03%, <italic toggle="yes">p</italic> &lt; 0.0001). These results identified both residues contribute to the RIC‐3 requirement; however, the R159 can completely determine it.</p><fig position="float" fig-type="FIGURE" id="pro4718-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Residues in the cys‐loop and C‐terminal tail determine resistance to cholinesterase 3 (RIC‐3) requirement. The observation that other ACR‐16 receptors not studied here require RIC‐3 even though they have the I504 residue indicates some other region, together with the tail, contributes to the effect. The extracellular domain cys‐loop is known to interact with the tail (Alcaino et al., <xref rid="pro4718-bib-0002" ref-type="bibr">2017</xref>; daCosta &amp; Baenziger, <xref rid="pro4718-bib-0031" ref-type="bibr">2009</xref>), and both regions are involved in receptor expression (Green &amp; Wanamaker, <xref rid="pro4718-bib-0048" ref-type="bibr">1997</xref>) therefore we hypothesized that residues within the cys‐loop may interact with I504 to mediate the RIC‐3 requirement. (a) Alignment of all characterized nematode ACR‐16 cys‐loop and tail sequences identified two substitutions of interest in the cys‐loop (157 and 159) and within proximity to I504 in the subunit structure (b). (c) Single and double cys‐loop point mutations were made in the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> sequence to the residues found in the other ACR‐16. All three cys‐loop mutation conditions produced responses indistinguishable from those of the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> receptor when RIC‐3 was included, Dme‐D157N (2131 ± 125 nA, <italic toggle="yes">p</italic> = 0.2983), Dme‐R159E (1930 ± 111 nA, <italic toggle="yes">p</italic> = 0.6507) and Dme‐D157N + R159E (2131 ± 99 nA, <italic toggle="yes">p</italic> = 0.2571). However, significantly lower responses were measured when RIC‐3 was omitted under all three conditions; Dme‐D157N produced lower, but measurable responses (370.5 ± 41.2 nA, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐R159E produced smaller currents (10.55 ± 13.3 nA, <italic toggle="yes">p</italic> &lt; 0.0001), and the double cys‐loop mutation Dme‐D157N + R159E produced minimal to no response (1.2 ± 0.7 nA, <italic toggle="yes">p</italic> &lt; 0.0001). (D) When shown as a percent response, all cys‐loop mutations produced severely inhibited responses; Dme‐D157N (17.39% ± 1.9%, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐R159E (0.54% ± 0.16%, <italic toggle="yes">p</italic> &lt; 0.0001) and Dme‐D157N + R159E (0.06 ± 0.03, <italic toggle="yes">p</italic> &lt; 0.0001). (e) Single and double cys‐loop point mutations were made in the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> + T504I mutation construct (<italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> with the T504I mutation, Figure <xref rid="pro4718-fig-0003" ref-type="fig">3a</xref>; Asu‐tail) to the residues found in the other nematode ACR‐16. All three mutation constructs produced functional receptors when RIC‐3 was included. Asu‐tail + D157N produced higher responses (2560 ± 80.38 nA, <italic toggle="yes">p</italic> &lt; 0.05) while Asu‐tail + R159E (2042 ± 120.4 nA, <italic toggle="yes">p</italic> = 0.3294) and the double cys‐loop mutations Asu‐tail + D157N + R159E (2374 ± 131 nA, <italic toggle="yes">p</italic> = 0.2773) produced currents indistinguishable from the Asu‐ACR‐16‐REM reference. When RIC‐3 was omitted; Asu‐tail + D157N produced current (647 ± 175 nA, <italic toggle="yes">p</italic> &lt; 0.0005) while both Asu‐tail + R159E (0.57 + 0.57 ± 3.13 nA, <italic toggle="yes">p</italic> &lt; 0.05), and the double point mutation Asu‐tail + D157N + R159E (0.88 ± 0.88 nA, <italic toggle="yes">p</italic> &lt; 0.05) produced lower responses compared with Asu‐ACR‐16‐REM. (f) When shown as a percent response, Asu‐tail + D157N (25.29% ± 6.8% <italic toggle="yes">p</italic> &lt; 0.0005) had higher responses and Asu‐tail + R159E (0.028% ± 0.028%, <italic toggle="yes">p</italic> &lt; 0.05) and Asu‐tail + D157N + R159E (0.037% ± 0.0337%, <italic toggle="yes">p</italic> &lt; 0.05) had lower responses compared with Asu‐ACR‐16‐REM. Error bars represent standard error. *<italic toggle="yes">p</italic> &lt; 0.05; **<italic toggle="yes">p</italic> &lt; 0.01; ***<italic toggle="yes">p</italic> &lt; 0.0005; ****<italic toggle="yes">p</italic> &lt; 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="PRO-32-e4718-g005.jpg"/></fig><p>To further validate our findings that these cys‐loop residues together with I504 determine RIC‐3 requirement, we wanted to test if we could introduce a RIC‐3 requirement after having removed it. To do so, we mutated the same cys‐loop residues in the Asu‐TM4‐tail construct from Figure <xref rid="pro4718-fig-0003" ref-type="fig">3a</xref>. This construct has the T504I mutation in the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> sequence which caused it to no longer require RIC‐3 (Figure <xref rid="pro4718-fig-0003" ref-type="fig">3c</xref>). All three cys‐loop mutation combinations produced lower responses without RIC‐3 (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4e</xref>). The Asu‐tail + D157N substitution did reduce percent responses (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4f</xref>, 25.25% ± 6.8%, <italic toggle="yes">p</italic> &lt; 0.0001) but not as much as the Asu‐tail + R159E substitution (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4f</xref>, 0.03 ± 0.03%, <italic toggle="yes">p</italic> &lt; 0.0001). Combining both cys‐loop substitutions together, Asu‐tail + D157N + R159E, again produced barely any responses (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4f</xref>, 0.04% ± 0.04%, <italic toggle="yes">p</italic> &lt; 0.0001). To summarize, we were able to remove the Asu‐ACR‐16 requirement for RIC‐3 by mutating T504I, and this phenotype was subsequently reverse by addition of a second mutation K/R159E. These results validate that the residues in the cys‐loop motif and C‐terminal tail can determine AChR requirement for RIC‐3.</p><p>Our point mutations suggest a possible interaction between the C‐terminal tail 504 and the cys‐loop residues 157, 159. We therefore wanted to see if any interactions between the C‐terminal tail and cys‐loop would account for the differences in RIC‐3 requirement using in silico simulations. Molecular dynamic simulations can provide a way to assess molecular interactions if the predicted molecular structures are sufficiently close to reality. Most available template structures for homomeric AChRs lack the tail beyond TM4 (Gharpure et al., <xref rid="pro4718-bib-0042" ref-type="bibr">2019</xref>; Zarkadas et al., <xref rid="pro4718-bib-0090" ref-type="bibr">2022</xref>) making a reasonable model of this region problematic. A recent structure for the alpha‐7 AChR (PDB: 7KOO) positions the tail as an alpha‐helix parallel to the membrane, away from the cys‐loop, precluding interaction with the residues in question (Noviello et al., <xref rid="pro4718-bib-0071" ref-type="bibr">2021</xref>). In order to evaluate any interaction between residues 157, 159, and 504 we carried out short simulations (~10 ns) for a single, membrane‐embedded subunit model under the different combinations of substitutions tested here for residues 157, 159, and 504 (Krieger &amp; Vriend, <xref rid="pro4718-bib-0058" ref-type="bibr">2014</xref>). We arbitrarily extended the tail to orient the 504 residue within 3 Å from residues 157 and 159 and minimized the energy of this structure configuration prior to beginning the simulations. Three different simulations, each starting from the same membrane‐embedded structures, resulted in simulations that were generally similar for each original ACR‐16, as well as for all the sequence combinations Asu‐ACR‐16 D157‐E159‐I504, D157‐K159‐I504, N157‐E159‐I504 and 157N‐K159‐I504 and Dme‐ACR‐16 D157‐E159‐I504, D157‐R159‐T504, N157‐E159‐I504, and N157‐R159‐I504. In no case did interactions between the cys‐loop and residue 504 persist for more than a few 25 fs frames of the simulations (File <xref rid="pro4718-supitem-0005" ref-type="supplementary-material">S1</xref>). The lack of any difference in tail and cys‐loop interaction and/or positioning may be because these structures are all mature receptors, whereas RIC‐3 is expected to interact with single subunits in the ER membrane when the tertiary structure undergoes significant rearrangement that includes an interaction between the tail and the cys‐loop. Regardless, our functional measurements using electrophysiology have identified that residues 159 and 504 can determine AChR requirement for the RIC‐3 accessory protein.</p></sec></sec><sec sec-type="discussion" id="pro4718-sec-0009"><label>3</label><title>DISCUSSION</title><p>Here, we identified two residues that determine N‐AChR requirement for the RIC‐3 accessory protein and by extension, residues that are critical in receptor oocyte expression. The oocyte expression system is an important tool for receptor identification and characterization. The injection of specific subunits and accessory proteins allows us to investigate functional significance in an isolated system. However, if essential components to the production of the channel are not included endogenously by the oocyte or exogenously in the injection mixture, then receptors fail to be expressed. The complex and largely uncharacterized assembly and trafficking of the pLGICs means that it is difficult to determine which component is missing. Many invertebrate AChRs require the coinjection of specific accessory proteins enabling their functional expression (Boulin et al., <xref rid="pro4718-bib-0017" ref-type="bibr">2008</xref>; Choudhary et al., <xref rid="pro4718-bib-0026" ref-type="bibr">2020</xref>). This is also true for the vertebrate alpha7 receptor (Gu et al., <xref rid="pro4718-bib-0049" ref-type="bibr">2016</xref>) and appears to be a characteristic of AChRs in general. RIC‐3 is one such accessory protein and functions by physically interacting with monomeric subunits, promoting their pentameric oligomerization (Wang et al., <xref rid="pro4718-bib-0088" ref-type="bibr">2009</xref>). <italic toggle="yes">Xenopus laevis</italic> RIC‐3 is expressed in oocytes (Bennett et al., <xref rid="pro4718-bib-0011" ref-type="bibr">2012</xref>); however, it might be expressed in too low amounts or be too divergent to promote the expression of some receptors (Boulin et al., <xref rid="pro4718-bib-0016" ref-type="bibr">2011</xref>). While many studies have identified the regions in RIC‐3 that are required for its function (Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>, <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>; Biala et al., <xref rid="pro4718-bib-0012" ref-type="bibr">2009</xref>), little is known about the regions in the receptors themselves that may interact with RIC‐3 or why some receptors require it but not others. Previously we reported that the expression of ACR‐16 from the human parasite <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> is possible in the absence of RIC‐3 (Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>). This is in contrast to the closely related pig parasite <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ACR‐16 which requires its coinjection for function (Abongwa et al., <xref rid="pro4718-bib-0001" ref-type="bibr">2016</xref>; Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>). <italic toggle="yes">Ascaris suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 receptors have similar pharmacology and identical maximal response, yet they have dramatically different requirements for the accessory protein (Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>). Since the coinjected <italic toggle="yes">ric‐3</italic> was constant, the cause must be encoded in their sequences, which differ by only 16%.</p><p>The goal of our study was to identify the regions that mediate ACR‐16 RIC‐3 requirement using a series of chimera and point mutations, a commonly used technique when identifying functionally significant regions in receptors (Cymes &amp; Grosman, <xref rid="pro4718-bib-0030" ref-type="bibr">2021</xref>; Duret et al., <xref rid="pro4718-bib-0037" ref-type="bibr">2011</xref>; Ghosh et al., <xref rid="pro4718-bib-0043" ref-type="bibr">2017</xref>; Martinez‐Torres, <xref rid="pro4718-bib-0063" ref-type="bibr">2000</xref>). Identifying the regions may help reveal how nascent subunits assemble in the absence of RIC‐3 and/or the mechanistic details of what RIC‐3 does when promoting subunit assembly (Wang et al., <xref rid="pro4718-bib-0088" ref-type="bibr">2009</xref>). The high sequence similarity between the two genes allowed us to modify the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis acr‐16</italic> coding sequences to introduce restriction enzyme‐recognized sites without changing the protein product. No significant difference was measured between native and restriction‐modified sequences or their requirements for RIC‐3, this was expected since RIC‐3 effects on nematode receptors are at the protein level. Therefore, any changes in RIC‐3 requirement would be due to the exchanged region. We identified multiple regions that affect the requirement for RIC‐3 in oocytes using chimeric exchanges between the two subunits. The ICL and TM4 regions contributed marginally, with the contribution of the ICL apparently not localized, but distributed over the ICL. Two residues; I504 in the C‐terminal tail and K/R159 in the cys‐loop, had a major effect, with a third residue in the cys‐loop, D157, also contributing to a lesser extent.</p><p>RIC‐3 was first identified in <italic toggle="yes">C</italic>. <italic toggle="yes">elegans</italic> and has since been extensively studied for its involvement for both vertebrate and invertebrate receptors (Halevi et al., <xref rid="pro4718-bib-0050" ref-type="bibr">2002</xref>; Millar, <xref rid="pro4718-bib-0065" ref-type="bibr">2008</xref>; Treinin, <xref rid="pro4718-bib-0080" ref-type="bibr">2008</xref>). It is predicted to have 1–2 transmembrane domains followed by an intracellular coiled‐coil region and a disordered region (Halevi et al., <xref rid="pro4718-bib-0050" ref-type="bibr">2002</xref>, <xref rid="pro4718-bib-0051" ref-type="bibr">2003</xref>). RIC‐3 functions in the ER by binding directly to nascent subunits in a one‐to‐one ratio (Cheng et al., <xref rid="pro4718-bib-0024" ref-type="bibr">2007</xref>; Wang et al., <xref rid="pro4718-bib-0088" ref-type="bibr">2009</xref>). Once bound, the intracellular coiled‐coil region of RIC‐3 participates in homotypic interactions that binds to another RIC‐3 coiled‐coil region (that is also bound to a subunit), promoting subunit dimerization. One RIC‐3 dissociates from this intermediate complex and the process continues until a pentamer is formed (Wang et al., <xref rid="pro4718-bib-0088" ref-type="bibr">2009</xref>). Thus, direct physical interactions to both the subunits and to other RIC‐3 proteins are critical for assembly to occur (Bao et al., <xref rid="pro4718-bib-0006" ref-type="bibr">2018</xref>; Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>, <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>; Biala et al., <xref rid="pro4718-bib-0012" ref-type="bibr">2009</xref>; Castelán et al., <xref rid="pro4718-bib-0019" ref-type="bibr">2008</xref>; Castillo et al., <xref rid="pro4718-bib-0021" ref-type="bibr">2005</xref>; Nishtala et al., <xref rid="pro4718-bib-0069" ref-type="bibr">2016</xref>). Other reports suggest RIC‐3 may also inhibit certain subunit types from exiting the ER thereby altering subunit composition in heteromeric receptors, and that this is caused by decreased RIC‐3 dissociation from the subunit (Bao et al., <xref rid="pro4718-bib-0006" ref-type="bibr">2018</xref>; Ben‐Ami et al., <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>; Castillo et al., <xref rid="pro4718-bib-0021" ref-type="bibr">2005</xref>; Cheng et al., <xref rid="pro4718-bib-0024" ref-type="bibr">2007</xref>). RIC‐3 is critical for receptor expression and coordinates associating subunits in the right stoichiometry. Interactions between RIC‐3 and the subunits are vital for this process yet not all receptors require RIC‐3, and it is not known what process it facilitates for assembly when it is required, or why some receptors require it.</p><p>The most notable finding presented here was that two amino acids mediated a RIC‐3 requirement for AChRs. If the subunit had both the I504 in the C‐terminal tail and K/R159 in the cys‐loop, then it no longer required any RIC‐3 for functional synthesis. Mutating either I504T or K/R159E conferred a RIC‐3 requirement. Mutating D157N also had an effect, but to a lesser extent. The terminal tail and cys‐loop are on the outside of the extracellular region of the receptor and previous reports found that these regions directly interact (Alcaino et al., <xref rid="pro4718-bib-0002" ref-type="bibr">2017</xref>; daCosta &amp; Baenziger, <xref rid="pro4718-bib-0031" ref-type="bibr">2009</xref>). In an alpha7‐5HT‐3 chimeric receptor, interactions between the C‐terminal tail and cys‐loop lock the cys‐loop in a mature conformation, masking ER retention signals, thus promoting cell‐surface expression (Pons et al., <xref rid="pro4718-bib-0073" ref-type="bibr">2004</xref>). Many heteromeric N‐AChR receptor subunits contain the TM1 ER retention signal (PL(Y/F)(Y/F)xxN; Wang et al., <xref rid="pro4718-bib-0087" ref-type="bibr">2002</xref>), whereas the ACR‐16 subunits studied here have the homomeric RRR motif located in the ECD directly before the first transmembrane domain (Alves et al., <xref rid="pro4718-bib-0004" ref-type="bibr">2011</xref>; Vicente‐Agullo et al., <xref rid="pro4718-bib-0083" ref-type="bibr">2001</xref>) which might be involved.</p><p>There is growing evidence for the involvement of the C‐terminal tail in receptor expression. Deletions of the tail residues resulted in nonfunctional cationic (Butler et al., <xref rid="pro4718-bib-0018" ref-type="bibr">2009</xref>) and anionic (Reyes‐Ruiz et al., <xref rid="pro4718-bib-0075" ref-type="bibr">2010</xref>) channels, and it has been proposed that the more hydrophobic the tail is, the more it will interact with the ECD (Alcaino et al., <xref rid="pro4718-bib-0002" ref-type="bibr">2017</xref>). In our case, the isoleucine allowed the receptor to no longer require RIC‐3, whereas mutation to threonine required RIC‐3. The cys‐loop motif is most known for its interactions with the TM2–TM3 linker during receptor gating (daCosta &amp; Baenziger, <xref rid="pro4718-bib-0032" ref-type="bibr">2013</xref>; Jha et al., <xref rid="pro4718-bib-0054" ref-type="bibr">2007</xref>), but it has been implicated in receptor synthesis (Blount &amp; Merlie, <xref rid="pro4718-bib-0013" ref-type="bibr">1990</xref>; Sumikawa &amp; Gehle, <xref rid="pro4718-bib-0076" ref-type="bibr">1992</xref>). It undergoes large structural changes during subunit folding that are required for assembly, and inhibiting them prevents the joining of subunits to the receptor complex, thus ablating assembly at intermediate steps (Green &amp; Wanamaker, <xref rid="pro4718-bib-0048" ref-type="bibr">1997</xref>). It is not known what the precise mechanism of action is of the two identified residues here. However, combining our results with what is currently known about these regions in receptor expression, we propose that it is possible that the hydrophobic isoleucine at position 504 of the C‐terminal tail allows the tail to readily interact with the cys‐loop. This interaction may orient the K/R159 cys‐loop residue in a conformation that makes key interactions with neighboring regions that either (1) mask ER retention signals or (2) promote the cys‐loop conformation required for receptor assembly and maturation. The D157 residue partially contributed to the RIC‐3 requirement. It is also conceivable that an electrostatic interaction between D157 and K/R159 stabilizes the cys‐loop structure necessary for the process. Mutating either of the residues prevents this interaction cascade from occurring, halting assembly and/or ER exit (Figure <xref rid="pro4718-fig-0005" ref-type="fig">5</xref>). To overcome this, RIC‐3 physically interacts with the nascent subunit in such a way to either orient the tail towards the ECD or directly promote the cys‐loop structural change itself. This would predict that RIC‐3 interacts with the outermost region of the subunit to promote critical structural changes during assembly and may explain why the isoleucines in TM4 also contributed to RIC‐3 requirement. It would also explain why the addition of RIC‐3 increased responses of <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 even if it was not absolutely required; their interaction might boost receptor folding that is already occurring.</p><fig position="float" fig-type="FIGURE" id="pro4718-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Proposed mechanism between C‐terminal tail and cys‐loop mediating resistance to cholinesterase 3 (RIC‐3) requirement in acetylcholine receptors. When receptors have both cys‐loop K/R159 and I504, function is possible in the absence of RIC‐3. The hydrophobic I504 may orient the C‐terminal tail towards the cys‐loop in the extracellular domain (ECD), this in turn orients the basic K/R159 cys‐loop residue in a conformation that makes key interactions with neighboring regions that either (1) mask endoplasmic reticulum (ER) retention signals or (2) promote the cys‐loop conformation required for receptor assembly and maturation. Mutating either K/R159E or I504T prevents this interaction cascade from occurring, halting assembly and/or ER exit without RIC‐3. To overcome this, RIC‐3 physically interacts with the nascent subunit in such a way to either orient the tail towards the ECD or directly promote the cys‐loop structural change itself.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="PRO-32-e4718-g001.jpg"/></fig><p>No clearly stable interaction between residues at positions 159 and 504 was seen in our molecular dynamic simulations, for either configurations that require RIC‐3, or those that do not. This may be because the subunit model was based on a resolved structure of a mature, pentameric channel, that is, a channel that has already gone through the structural changes that RIC‐3 may affect. This structure shows the C‐terminal tail as a helix projected away from the ECD (Noviello et al., <xref rid="pro4718-bib-0071" ref-type="bibr">2021</xref>). Now that these residues have been shown to influence the need for RIC‐3, it will be important to assess whether they mediate a direct interaction with RIC‐3, influence the ability of RIC‐3 to perform its role or be directly involved in receptor synthesis. Intracellular localization of subunits that fail to be expressed at the surface may indicate which step in synthesis is affected.</p><p>We also found that the ICL and TM4 contributed to RIC‐3 requirement. This agrees with some, but not all, of the current literature. For the nematode receptors, the TM of RIC‐3 was found to be required for the DEG/DES receptor (Ben‐Ami et al., <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>), whereas only the intracellular coiledX coils were required for ACR‐16 (Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>, <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>; Biala et al., <xref rid="pro4718-bib-0012" ref-type="bibr">2009</xref>). However, for the mouse alpha7 receptor, the RIC‐3 intracellular coiled‐coil is not required (Wang et al., <xref rid="pro4718-bib-0088" ref-type="bibr">2009</xref>). In a vertebrate chimeric receptor, a single residue near its TM1 was found to regulate RIC‐3s inhibitory effects (Castillo et al., <xref rid="pro4718-bib-0021" ref-type="bibr">2005</xref>), whereas others found that the first 24 amino acids of the 5‐HT<sub>3</sub>R ICL binds to RIC‐3 (Pirayesh et al., <xref rid="pro4718-bib-0072" ref-type="bibr">2020</xref>). In the vertebrate AChRs, one study reported that the ECD and TMs interact with RIC‐3 (Wang et al., <xref rid="pro4718-bib-0088" ref-type="bibr">2009</xref>). These discrepancies can be explained by the fact that RIC‐3 is highly versatile and its function depends on the receptor type (Dau et al., <xref rid="pro4718-bib-0035" ref-type="bibr">2013</xref>), the expression cell system (Lansdell et al., <xref rid="pro4718-bib-0061" ref-type="bibr">2005</xref>; Lansdell et al., <xref rid="pro4718-bib-0060" ref-type="bibr">2008</xref>), its concentration (Alexander et al., <xref rid="pro4718-bib-0003" ref-type="bibr">2010</xref>; Ben‐David et al., <xref rid="pro4718-bib-0010" ref-type="bibr">2016</xref>; Bennett et al., <xref rid="pro4718-bib-0011" ref-type="bibr">2012</xref>), and its isoform (Bao et al., <xref rid="pro4718-bib-0006" ref-type="bibr">2018</xref>; Cheng et al., <xref rid="pro4718-bib-0024" ref-type="bibr">2007</xref>; Walstab et al., <xref rid="pro4718-bib-0085" ref-type="bibr">2010</xref>). Additionally, the relative contribution of the different regions in RIC‐3 is also subunit‐dependent (Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>, <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>; Biala et al., <xref rid="pro4718-bib-0012" ref-type="bibr">2009</xref>). Therefore, when subunits belong to different classes, they could be interacting with RIC‐3 under different mechanisms that would explain RIC‐3s versatility (Ben‐Ami et al., <xref rid="pro4718-bib-0009" ref-type="bibr">2005</xref>; Ben‐Ami et al., <xref rid="pro4718-bib-0008" ref-type="bibr">2009</xref>). Some studies identify the regions for function, whereas others identify the regions of interaction, and these may not be the same.</p><p>In addition to identifying the regions that mediated RIC‐3 requirement, conclusions can be made on the observations that some chimeras had significantly different responses with RIC‐3. First, chimeras that contained the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ECD had higher responses compared with the same chimera that had the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ECD (ex. Dme‐ACR‐16 vs. Dme‐asuECD, Asu‐ACR‐16 vs. Asu‐dmeECD, Dme‐asuICL vs. Asu‐dmeTM; Dme‐asuTM vs. Asu‐dmeICL). The <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ECD sequence appears to enhance the level of expression of the receptor. This coincides with the fact that the ECD contains many of the expression signal sequences (Eertmoed &amp; Green, <xref rid="pro4718-bib-0038" ref-type="bibr">1999</xref>; Neveu et al., <xref rid="pro4718-bib-0068" ref-type="bibr">2010</xref>; Sumikawa &amp; Nishizaki, <xref rid="pro4718-bib-0077" ref-type="bibr">1994</xref>; Verrall &amp; Hall, <xref rid="pro4718-bib-0082" ref-type="bibr">1992</xref>). Second, chimeras that split the ICL had decreased responses with <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> TM4 (Asu‐dmeICLa and Asu‐dmeICLb). It is possible that sequences across the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> ICL and TM4 coevolved for efficient synthesis. However, the largely unknown structure and exact function of the ICL make interpreting these results challenging. Some of the point mutations as well differed from their reference receptor (Figure <xref rid="pro4718-supitem-0003" ref-type="supplementary-material">S3A</xref>, Dme‐TM4‐3, Asu‐TM4‐1, Asu‐TM4‐1 + 2, Asu‐TM4‐2 + 3, Asu‐tail, Asu‐TM4‐1 + 2 + 3 + tail). These residues, along with the ECD and ICL, may provide an opportunity for further site‐specific identification of regions critical for receptor expression.</p><p>Accessory proteins for pLGIC expression and regulation are becoming increasingly important. In order to understand the mechanisms by which this is determined, it is necessary to investigate residues of both accessory proteins and pLGIC subunits that affect this interaction. The observation that one species, out of 12 nematodes encoded an ACR‐16 that could be expressed in <italic toggle="yes">X</italic>. <italic toggle="yes">laevis</italic> oocytes without RIC‐3 suggested a discrete change within that species. This provided an opportunity to demonstrate that a single amino acid in the tail region was responsible for a majority of the effect. The fact that a substitution within the cys‐loop was able to prevent, or enhance the requirement suggested that a physical interaction between the tail and cys‐loop may be responsible. We have identified two residues that are critical in regulating AChR functional synthesis. Since they also determined receptor requirements for RIC‐3, their interactions and function during synthesis may provide insight into the molecular mechanism of action that RIC‐3 promotes. <italic toggle="yes">Ric‐3</italic> is encoded within the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> genome therefore, it is unclear why this change has occurred in ACR‐16 or what biological effect it has in the worm. Uncovering the precise mechanism of how these two residues contribute to receptor expression may provide insight into how subunits evolve requirements for accessory proteins and their biological significance.</p></sec><sec sec-type="materials-and-methods" id="pro4718-sec-0010"><label>4</label><title>MATERIALS AND METHODS</title><sec id="pro4718-sec-0011"><label>4.1</label><title>Ethics statement</title><p>All work involving animals was carried out under the McGill University Animal Use Protocol 2022‐7758 authorized by the Animal Care Committee of the Office of Research Ethics and Compliance, McGill University.</p></sec><sec id="pro4718-sec-0012"><label>4.2</label><title>Sequence alignments, restriction enzyme‐modified sequences, and phylogeny</title><p>
+<italic toggle="yes">Ascaris suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis acr‐16</italic> coding sequences were obtained from their respective genomes available at WormBase ParaSite (v. WBPS13; Bolt et al., <xref rid="pro4718-bib-0015" ref-type="bibr">2018</xref>; Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>). Sequences were aligned in Geneious (v. 9.0.5, Biomatters Ltd) using the MAFFT plugin (v1.5.0; Katoh et al., <xref rid="pro4718-bib-0056" ref-type="bibr">2002</xref>). This alignment was then used to modify both <italic toggle="yes">acr‐16</italic> nucleotide sequences to introduce corresponding restriction enzyme recognition sites that do not change the amino acid sequence (termed ACR‐16‐REM). Eleven restriction enzyme sites were introduced into each acr‐16 (Figure <xref rid="pro4718-supitem-0001" ref-type="supplementary-material">S1A</xref>), and these allowed for quick and efficient exchange of sequences between the two to generate chimera and point‐mutation sequences. For the TM4 and C‐terminal tail alignment (Figure <xref rid="pro4718-fig-0004" ref-type="fig">4a</xref>), <italic toggle="yes">acr‐16</italic> sequences were obtained from the genomes of the following nematode species; <italic toggle="yes">Ancylostoma caninum</italic>, <italic toggle="yes">Ancylostoma ceylanicum</italic>, <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic>, <italic toggle="yes">Brugia malayi</italic>, <italic toggle="yes">C</italic>. <italic toggle="yes">elegans</italic>, <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic>, <italic toggle="yes">G</italic>. <italic toggle="yes">pulchrum</italic>, <italic toggle="yes">Necator americanus</italic>, <italic toggle="yes">Parascaris equorum</italic>, <italic toggle="yes">Trichuris muris</italic>, <italic toggle="yes">Trichuris suis</italic>, and <italic toggle="yes">Thelazia callipaeda</italic> (Bolt et al., <xref rid="pro4718-bib-0015" ref-type="bibr">2018</xref>). Sequences were translated and aligned in Geneious (v. 9.0.5, Biomatters Ltd) using the MAFFT plugin (v1.5.0). For the tree in Figure <xref rid="pro4718-fig-0005" ref-type="fig">5</xref>, a cladogram of the nematode species was made based on established phylogeny (Coghlan et al., <xref rid="pro4718-bib-0028" ref-type="bibr">2019</xref>).</p></sec><sec id="pro4718-sec-0013"><label>4.3</label><title>Chimera and point mutation cloning</title><p>
+<italic toggle="yes">Brugia malayi ric‐3</italic> was cloned previously from adult female cDNA (Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>). Native <italic toggle="yes">acr‐16</italic> sequences were also obtained previously (Noonan &amp; Beech, <xref rid="pro4718-bib-0070" ref-type="bibr">2022</xref>) and REM <italic toggle="yes">acr‐16</italic> sequences were synthesized by Gene Universal (USA) in the pTD2 expression plasmid (Duguet et al., <xref rid="pro4718-bib-0036" ref-type="bibr">2016</xref>). Chimeras were made by digesting <italic toggle="yes">acr‐16‐REM</italic> plasmids with the appropriate restriction enzymes (ThermoFisher Scientific, USA; Table <xref rid="pro4718-supitem-0004" ref-type="supplementary-material">S1</xref>) at 37°C for 2 h followed by agarose gel purification (Zymo Research, USA) and overnight ligation at 4°C (T4 DNA ligase, Promega, USA). Ligated chimeras were transformed into DH5α (ThermoScientific, USA) and sequence verified (McLab, USA).</p><p>TM4 and C‐terminal tail point mutations were made by digesting <italic toggle="yes">asu‐acr‐16‐REM</italic> and <italic toggle="yes">dme‐acr‐16‐REM</italic> with Bsu15I and ApaI (ThermoScientific, USA) followed by gel purification (Zymo Research, USA). These were then ligated to oligo inserts containing the TM4 and C‐terminal tail point mutations (Table <xref rid="pro4718-supitem-0004" ref-type="supplementary-material">S2</xref>). Oligo inserts were made following the Sigma oligo anneal protocol. The primers were suspended in annealing buffer (10 mM Tris, pH 7.5–8.0, 50 mM NaCl, 1 mM EDTA) to a concentration of 100 μM. Equal volumes of complementary primers were combined and annealed by heating at 95°C for 3 min followed by a gradual decline to 25°C over 45 min. Oligos were then ligated at 4°C overnight to the appropriate digested ACR‐16‐REM sequence (T4 ligase, Promega, USA) and transformed into DH5α (ThermoScientific, USA) and sequence verified (McLab, USA).</p><p>The cys‐loop mutation constructs were made by digesting <italic toggle="yes">dme‐acr‐16‐REM</italic> and the <italic toggle="yes">asu‐tail</italic> chimera plasmids with FastDigest XhoI and HindIII (ThermoScientific, USA). Digests were gel purified (Zymo Research, USA) and ligated to inserts containing the cys‐loop point mutations (Table <xref rid="pro4718-supitem-0004" ref-type="supplementary-material">S2</xref>), synthesized from Gene Universal (USA) at 4°C overnight (T4 DNA ligase, Promega, USA). Cys‐loop mutation ligation products were transformed into DH5α (ThermoScientific, USA) and sequence verified (McLab, USA). All sequences were cloned in the pTD2 oocyte expression vector which contains the gene of interest flanked by 3′‐ and 5′‐ <italic toggle="yes">X</italic>. <italic toggle="yes">laevis</italic> beta‐globin UTRs and a 3′ poly‐A tail (Duguet et al., <xref rid="pro4718-bib-0036" ref-type="bibr">2016</xref>).</p></sec><sec id="pro4718-sec-0014"><label>4.4</label><title>In vitro <styled-content style="fixed-case" toggle="no">RNA</styled-content> transcription</title><p>A polymerase chain reaction (PCR) of all constructs using forward primer pTD2F (5′‐TTGGCACCAAAATCAACGGG–3′) and reverse primer SP6 was carried out with SuperFi DNA Polymerase (ThermoFischer Scientific, USA) and agarose gel purified (Zymo Research, USA). These primers amplify the gene insert, the 3′ and 5′ <italic toggle="yes">X</italic>. <italic toggle="yes">laevis</italic> beta‐globin UTRs and a 3′ poly‐A tail. In vitro transcription of the PCR products using the mMESSAGE mMACHINE T7 kit (Ambion, USA) was performed following manufacturers' protocol. cRNA was precipitated with lithium chloride and dissolved in RNase‐free water and the concentration was determined using a Nanodrop spectrophotometer. The desired subunit and <italic toggle="yes">ric‐3</italic> combinations were mixed and diluted with nuclease‐free water to final injection concentrations of 250 ng/μL each.</p></sec><sec id="pro4718-sec-0015"><label>4.5</label><title>
+<italic toggle="no">Xenopus laevis</italic> oocyte extraction and injection</title><p>
+<italic toggle="yes">Xenopus laevis</italic> were used in this study in accordance with the McGill University Animal Use Protocol 2022‐7758. Adult female frogs (Xenopus1, USA) were housed in the Xenoplus Housing System (Technoplast, Italy). Frogs were anesthetized in 0.15% MS‐222, pH7.3 (Sigma‐Aldrich, USA) and an incision was made on the side of the abdomen and oocytes extracted. Incisions were sutured and the frogs placed in an isolation tank where they were regularly monitored for 1 week until return to the colony tank. Extracted oocytes were prepared according to standard protocol (Goldin, <xref rid="pro4718-bib-0044" ref-type="bibr">1991</xref>). Lobes were placed in a Ca<sup>2+</sup>‐free OR2 solution (82 mM NaCl, 2 mM KCl, 1 mM MgCl<sub>2</sub>, 5 mM HEPES buffer, pH 7.3) and separated into clusters of &lt;10 oocytes using fine tweezers. Oocytes were then incubated for 90 minutes at room temperature in Ca<sup>2</sup>‐free OR2 supplemented with 10 mg/mL collagenase type II (Sigma‐Aldrich, USA) and washed in Ca<sup>2</sup>‐free OR2. Defolliculated oocytes were transferred to ND96 solution (NaCl 96 mM, KCl 2 mM, CaCl<sub>2</sub> 1.8 mM, MgCl2 1 mM, and HEPES 5 mM, pH 7.3) supplemented with 2.5 mM sodium pyruvate (Sigma‐Aldrich, USA; Forrester et al., <xref rid="pro4718-bib-0040" ref-type="bibr">2003</xref>). For injection, glass capillaries were pulled into injection needles (World Precision Instruments, USA) and the tips clipped with tweezers. Needles were first back filled with oil followed by the cRNA injection mixture. Oocytes were injected with 50 nL (12.5 ng per injected gene) of cRNA mixture using a Nanoject injector (Drummond Scientific, USA). After injection, oocytes were incubated at 18°C in ND96 solution for 2 days until electrophysiology.</p></sec><sec id="pro4718-sec-0016"><label>4.6</label><title>Two‐electrode voltage‐clamp electrophysiology</title><p>Responses were measured after 2 days following cRNA injection. Oocytes were individually submerged in Ringer recording solution (NaCl 100 mM, KCl 2.5 mM, CaCl2 1 mM, HEPES 5 mM, pH 7.3) in an RC3Z chamber (Harvard Apparatus, USA) that was connected to a perfusion system containing Ringer recording solution and ligand solution. Pulled glass capillaries (World Precision Instruments, USA) were filled with 3 M KCl and the tips clipped with tweezers and checked for appropriate resistance between 0.5 and 5 MΩ. A 3 M KCl agar bridge was used to ground the oocyte bath chamber. Measurements were made using a Geneclamp 500B amplifier with Digidata1322M (Axon instruments, USA). Oocytes were voltage‐clamped at −60 mV and any that had holding currents less than 400 nA or that had currents that did not stabilize were discarded due to poor oocyte condition. Current was measured in response to 100 μM ACh (Sigma‐Aldrich, USA) dissolved in recording solution, pH 7.3. ACh ligand was applied with an approximate flow rate of 1.2 m/s and oocyte current responses measured. Oocytes were exposed to the ligand solution until a distinct current peak was observed followed by a wash with the recording solution until current returned to baseline. For examples of oocyte responses, recordings were filtered in Clampfit using the lowband pass at 40 Hz cutoff. Data were analyzed using Clampex 9.2 (Axon Instruments, USA) and graphs made in Prism (version 9.0) with significance determined using t‐tests and error bars representing standard error.</p></sec><sec id="pro4718-sec-0017"><label>4.7</label><title>Molecular dynamics</title><p>Homology models of Asu‐ACR‐16 and Dme‐ACR‐16 were prepared using the default hm_build.mcr macro of YASARA (v.16.3.8, YASARA Biosciences; Krieger &amp; Vriend, <xref rid="pro4718-bib-0058" ref-type="bibr">2014</xref>) based on the human a modified alpha4 subunit template (PDB: 6CNK‐A; Walsh et al., <xref rid="pro4718-bib-0084" ref-type="bibr">2018</xref>) after removing the signal peptide and ICL. Details are given in the File S1. A terminal sequence YIIA was added to the template and the tail energy minimized so that the residue equivalent to I504 was 5 Å from the cys‐loop residues equivalent to R/K159. Each model was the starting point for a membrane‐embedded molecular dynamics simulation for 10 ns, using the default md_runmembranefast.mcr macro. Simulations were enabled by support provided by CalculQuebec (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.calculquebec.ca/en/" ext-link-type="uri">https://www.calculquebec.ca/en/</ext-link>) and Compute Canada (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.computecanada.ca" ext-link-type="uri">www.computecanada.ca</ext-link>).</p></sec></sec><sec id="pro4718-sec-0018"><title>AUTHOR CONTRIBUTIONS</title><p>
+<bold>Jennifer D. Noonan:</bold> Conceptualization; methodology; data curation; investigation; validation; formal analysis; visualization; resources; writing—original draft; writing—review and editing. <bold>Robin N. Beech:</bold> Conceptualization; software; investigation; formal analysis; supervision; funding acquisition; visualization; project administration; resources; writing—review and editing.</p></sec><sec sec-type="COI-statement" id="pro4718-sec-0020"><title>CONFLICT OF INTEREST STATEMENT</title><p>The authors declare no competing interests exist.</p></sec><sec sec-type="supplementary-material"><title>Supporting information</title><supplementary-material id="pro4718-supitem-0001" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>FIGURE S1.</bold>
+<italic toggle="yes">Ascaris suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> acr‐16 sequence alignment. (A) Nucleotide alignment of genome‐predicted Asu‐ACR‐16 (WormBase ParaSite Gene ID: GS_23665 + GS_03796) and Dme‐acr‐16 (WormBase ParaSite Gene ID: DME_0000017801‐mRNA‐1) along with the restriction enzyme modified (REM) sequences. (B) Protein sequence alignments for <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 show widespread conservation with majority of substitutions observed in the intracellular loop. Three substitutions are observed in the TM4, one in the C‐terminal tail, and one in the cys‐loop. Cys‐loop shown in red, transmembrane domains shown in green.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PRO-32-e4718-s003.tiff" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="pro4718-supitem-0002" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>FIGURE S2.</bold> Responses of <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 chimeras with and without RIC‐3. Chimeras were made exchanging regions between <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 to identify the residues determining RIC‐3 requirement. Responses to 100 μM ACh are shown. (A) Chimera response with RIC‐3 coinjection. Comparing responses with RIC‐3 to Asu‐ACR‐16‐REM (2197 ± 85 nA), Asu‐dmeICL (1418 ± 87 nA, <italic toggle="yes">p</italic> &lt; 0.0001), and Asu‐dmeECD (1779 ± 69 nA, <italic toggle="yes">p</italic> &lt; 0.01), had significantly smaller responses whereas Asu‐dmeTM (2415 ± 111 nA, <italic toggle="yes">p</italic> = 0.1269), was not statistically different. For the TM2/4 chimeras, Asu‐dmeICL + TM2 (1528 ± 59 nA, <italic toggle="yes">p</italic> &lt; 0.0001) had lower responses and Asu‐dmeICL‐TM4 (2592 ± 60 nA, <italic toggle="yes">p</italic> &lt; 0.01) had higher responses. Both chimeras that split the ICL in half produced lower responses; Asu‐dmeICLa (1104 ± 72 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Asu + dmeICLb (908 ± 130 nA, <italic toggle="yes">p</italic> &lt; 0.0001). For the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> chimeras, compared with Dme‐ACR‐16‐REM (1989 ± 73 nA), Dme‐asuECD (2242 ± 62 nA, <italic toggle="yes">p</italic> &lt; 0.05) had significantly larger responses, whereas Dme‐asuICL (2233 ± 106 nA, <italic toggle="yes">p</italic> = 0.0576) and Dme‐asuTM (1979 ± 104 nA, <italic toggle="yes">p</italic> = 0.9421) were not different. Therefore, the ECD may enhance the functional expression of receptors even in the presence of RIC‐3. For the TM2/4 chimeras, Dme‐asuICL + TM4 (2123 ± 107 nA, <italic toggle="yes">p</italic> = 0.2939) had comparable responses whereas Dme‐asuICL + TM2 (3110 ± 85 nA, <italic toggle="yes">p</italic> &lt; 0.0001) had higher responses. The chimeras that split the ICL in half produce responses that did not differ from Dme‐ACR‐16, Dme‐asuICLa (2183 ± 66 nA, <italic toggle="yes">p</italic> = 0.0601) and Dme‐asuICLb (2036 ± 82 nA, <italic toggle="yes">p</italic> = 0.6727). (B) Chimera responses without RIC‐3 coinjection. For the <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> chimeras, comparing responses to Asu‐ACR‐16‐REM (13.92 ± 4.3nA), Asu‐dmeICL (211.2 ± 24.16 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Asu‐dmeTM (1064 ± 93.6 nA <italic toggle="yes">p</italic> &lt; 0.0001) had significantly larger responses whereas Asu‐dmeECD (0.0 ± 0 nA, <italic toggle="yes">p</italic> = 0.01), was lower. For the TM2/4 chimeras, Asu‐dmeICL + TM2 (89.5 ± 11 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Asu‐dmeICL + TM4 (2454 ± 72 nA, <italic toggle="yes">p</italic> &lt; 0.0001) had larger responses. Both chimeras that split the ICL in half produced no response; Asu‐dmeICLa (0 ± 0 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Asu + dmeICLb (0 ± 0 nA, <italic toggle="yes">p</italic> &lt; 0.0001). For the <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> chimeras, compared with Dme‐ACR‐16‐REM (1047 ± 60.6 nA), Dme‐asuECD (1563 ± 102 nA, <italic toggle="yes">p</italic> &lt; 0.0005) had significantly larger responses whereas Dme‐asuICL (251.3 ± 30.5 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Dme‐asuTM (43.55 ± 8.81 nA, <italic toggle="yes">p</italic> &lt; 0.0001) were lower. For the TM2/4 chimeras, Dme‐asuICL + TM2 (1527 ± 103 nA, <italic toggle="yes">p</italic> &lt; 0.0005) was larger whereas Dme‐asuICL + TM4 (0 ± 0 nA, <italic toggle="yes">p</italic> &lt; 0.0001) had no response. The chimeras that split the ICL in half produced lower responses, Dme‐asuICLa (575 ± 81 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Dme‐asuICLb (383 ± 45 nA, <italic toggle="yes">p</italic> &lt; 0.0001). Error represents standard error. *<italic toggle="yes">p</italic> &lt; 0.05; **<italic toggle="yes">p</italic> &lt; 0.01; ***<italic toggle="yes">p</italic> &lt; 0.0005; ****<italic toggle="yes">p</italic> &lt; 0.0001.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PRO-32-e4718-s001.tiff" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="pro4718-supitem-0003" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>FIGURE S3.</bold> Responses of <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 TM4 and C‐terminal tail point mutation mutants with and without RIC‐3. Point mutations were made in <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16 in the fourth transmembrane domain and/or C‐terminal tail. Current responses to 100 μM ACh are shown. All TM4 and C‐terminal tail point mutation produced robust responses with RIC‐3 with some significant deviations from their reference receptors' responses. (A) For the mutations within Asu‐ACR‐16 when including RIC‐3, three conditions produced statistically smaller responses Asu‐TM4‐1 (1952 ± 74 nA, <italic toggle="yes">p</italic> &lt; 0.05), Asu‐TM4‐1 + 2 (1851 ± 139 nA, <italic toggle="yes">p</italic> &lt; 0.05) and Asu‐TM4‐2 + 3 (1666 ± 76 nA, <italic toggle="yes">p</italic> &lt; 0.0001), and both tail mutation conditions produced statistically larger responses; Asu‐TM4‐1 + 2 +3 +tail (3070 ± 106 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Asu‐tail (2560 ± 60 nA, <italic toggle="yes">p</italic> &lt; 0.01). Whereas mutations to Asu‐TM4‐2 (1923 ± 109 nA, <italic toggle="yes">p</italic> = 0.0542), Asu‐TM4‐3 (2309 ± 60 nA, <italic toggle="yes">p</italic> = 0.3373), Asu‐TM4‐1 + 3 (2338 ± 73 nA, <italic toggle="yes">p</italic> = 0.2566) and Asu‐TM4‐1 + 2 + 3 (1977 ± 95 nA, <italic toggle="yes">p</italic> = 0.1035) were not different. (B) Only one of the point mutations within Dme‐ACR‐16 produced significantly different responses when including RIC‐3. The single point mutation to the Dme‐TM4‐3 had lower responses (1710 ± 72 nA, <italic toggle="yes">p</italic> &lt; 0.05) while all others produced responses indistinguishable from Dme‐ACR‐16‐REM; Dme‐TM4‐1 (2100 ± 77 nA, <italic toggle="yes">p</italic> = 0.3102), Dme‐TM4‐2 (1776 ± 101 nA, <italic toggle="yes">p</italic>=0.0889), Dme‐TM4‐1 + 2 (1987 ± 106 nA, <italic toggle="yes">p</italic> = 0.9911), Dme‐TM4‐1 + 3 (2033 ± 86 nA, <italic toggle="yes">p</italic> = 0.6971), Dme‐TM4‐2 + 3 (2074 ± 124 nA, <italic toggle="yes">p</italic> = 0.5382), Dme‐TM4‐1 + 2 + 3 (1925 ± 47 nA, <italic toggle="yes">p</italic> = 0.4840), Dme‐TM4‐1 + 2 + 3 + tail (2169 ± 111 nA, <italic toggle="yes">p</italic> = 0.5539), Dme‐tail (1920 ± 90 nA, <italic toggle="yes">p</italic> = 0.1657). (C) For the mutations within Asu‐ACR‐16 without RIC‐3, three conditions were not statistically different from Asu‐ACR‐16; ASU‐TM4‐1 (31 ± 7 nA, <italic toggle="yes">p</italic> = 0.0556), ASU‐TM4‐2 (23 ± 4 nA, <italic toggle="yes">p</italic> = 0.1250), and Asu‐TM4‐2 + 3 (24 ± 3 nA, <italic toggle="yes">p</italic> = 0.0627). All other mutation conditions produced significantly higher responses without RIC‐3 that were still minimal; Asu‐TM4‐3 (81 ± 18 nA, <italic toggle="yes">p</italic> &lt; 0.01), Asu‐TM4‐1 + 2 (49 ± 7 nA, <italic toggle="yes">p</italic> &lt; 0.0005), Asu‐TM4‐1 + 3 (102 ± 16 nA, <italic toggle="yes">p</italic> &lt; 0.0001), and Asu‐TM4‐1 + 2 + 3 (134 ± 29 nA, <italic toggle="yes">p</italic> &lt; 0.0005). Asu‐tail (1659 ± 84 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Asu‐TM4‐1 + 2 + 3 + tail (2914 ± 70 nA, <italic toggle="yes">p</italic> &lt; 0.0001) produced the largest responses. (D) For the mutations within Dme‐ACR‐16 without RIC‐3, all conditions were statistically smaller from Dme‐ACR‐16‐REM. Dme‐TM4‐1 (573 ± 59 nA, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐2 (843 ± 40 nA, <italic toggle="yes">p</italic> &lt; 0.05), Dme‐TM4‐3 (591 ± 65 nA, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐1 + 2 (616 ± 43 nA, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐1 + 3 (420 ± 43 nA, <italic toggle="yes">p</italic> &lt; 0.0001), Dme‐TM4‐2 + 3 (607 ± 49 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Dme‐TM4‐1 + 2 + 3 (799 ± 54 nA, <italic toggle="yes">p</italic> &lt; 0.01) produced slightly smaller responses whereas Dme‐tail (51 ± 7 nA, <italic toggle="yes">p</italic> &lt; 0.0001) and Dme‐TM4‐1 + 2 + 3 + tail (33 ± 10 nA, <italic toggle="yes">p</italic> &lt; 0.0001) has the most inhibited responses.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PRO-32-e4718-s005.tiff" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="pro4718-supitem-0004" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>TABLE S1.</bold> Restriction enzymes used to generate the chimeras. ACR‐16 chimeras (Figure 1) were made by digesting the ACR‐16‐REM sequences (Figure S1) using the designated restriction enzymes.</p><p>
+<bold>TABLE S2.</bold>
+<italic toggle="yes">
+<monospace>Ascaris</monospace> suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> TM4 point mutation primers and cys‐loop insert sequences. For the TM4 and C‐terminal tail point mutations, point mutations were introduced into the fourth transmembrane domain and C‐terminal tail of <italic toggle="yes">A</italic>. <italic toggle="yes">suum</italic> and <italic toggle="yes">D</italic>. <italic toggle="yes">medinensis</italic> ACR‐16. Desired point mutations are shown with the mutated residues in bold. For the cys‐loop point mutations, Dme‐ACR‐16‐REM and Asu‐tail were digested with HindIII and XhoI followed by ligation to inserts containing the point mutations. The nucleotide sequence of the cys‐loop point mutation inserts are shown with the mutations in bold.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PRO-32-e4718-s002.docx" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material><supplementary-material id="pro4718-supitem-0005" position="float" content-type="local-data" orientation="portrait"><caption><p>
+<bold>FILE S1.</bold> YASARA macro files to prepare the modeling template based on the A subunit of PDB: 6CNK. This script was used to prepare a template structure to model the tail region of Asu‐ACR‐16 and Dme‐ACR‐16.</p></caption><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="PRO-32-e4718-s004.zip" position="float" orientation="portrait"><caption><p>Click here for additional data file.</p></caption></media></supplementary-material></sec></body><back><ack id="pro4718-sec-0019"><title>ACKNOWLEDGMENTS</title><p>The funding for this research was a Discovery Research Grant (RGPIN/05320‐2020) from the Canadian National Sciences and Engineering Research Council to Robin N. Beech. Jennifer D. Noonan was the recipient of an NSERC PGSD Scholarship.</p></ack><ref-list id="pro4718-bibl-0001" content-type="cited-references"><title>REFERENCES</title><ref id="pro4718-bib-0001"><mixed-citation publication-type="journal" id="pro4718-cit-0001">
+<string-name name-style="western">
+<surname>Abongwa</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buxton</surname>
+<given-names>SK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Courtot</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charvet</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neveu</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCoy</surname>
+<given-names>CJ</given-names>
+</string-name>, et al. <article-title>Pharmacological profile of <italic toggle="yes">Ascaris suum</italic> ACR‐16, a new homomeric nicotinic acetylcholine receptor widely distributed in Ascaris tissues</article-title>. <source>Br J Pharmacol</source>. <year>2016</year>;<volume>173</volume>:<fpage>2463</fpage>–<lpage>2477</lpage>. <pub-id pub-id-type="doi">10.1111/bph.13524</pub-id>
+<pub-id pub-id-type="pmid">27238203</pub-id><pub-id pub-id-type="pmcid">PMC4959957</pub-id></mixed-citation></ref><ref id="pro4718-bib-0002"><mixed-citation publication-type="journal" id="pro4718-cit-0002">
+<string-name name-style="western">
+<surname>Alcaino</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Musgaard</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minguez</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mazzaferro</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faundez</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iturriaga‐Vasquez</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Role of the cys loop and transmembrane domain in the allosteric modulation of α4β2 nicotinic acetylcholine receptors</article-title>. <source>J Biol Chem</source>. <year>2017</year>;<volume>292</volume>(<issue>2</issue>):<fpage>551</fpage>–<lpage>562</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M116.751206</pub-id>
+<pub-id pub-id-type="pmid">27864368</pub-id><pub-id pub-id-type="pmcid">PMC5241731</pub-id></mixed-citation></ref><ref id="pro4718-bib-0003"><mixed-citation publication-type="journal" id="pro4718-cit-0003">
+<string-name name-style="western">
+<surname>Alexander</surname>
+<given-names>JK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sagher</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krivoshein</surname>
+<given-names>AV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Criado</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jefford</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>WN</given-names>
+</string-name>. <article-title>Ric‐3 promotes α7 nicotinic receptor assembly and trafficking through the ER subcompartment of dendrites</article-title>. <source>J Neurosci</source>. <year>2010</year>;<volume>30</volume>(<issue>30</issue>):<fpage>10112</fpage>–<lpage>10126</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.6344-09.2010</pub-id>
+<pub-id pub-id-type="pmid">20668195</pub-id><pub-id pub-id-type="pmcid">PMC2945888</pub-id></mixed-citation></ref><ref id="pro4718-bib-0004"><mixed-citation publication-type="journal" id="pro4718-cit-0004">
+<string-name name-style="western">
+<surname>Alves</surname>
+<given-names>DS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castello‐Banyuls</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Faura</surname>
+<given-names>CC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ballesta</surname>
+<given-names>JJ</given-names>
+</string-name>. <article-title>An extracellular RRR motif flanking the M1 transmembrane domain governs the biogenesis of homomeric neuronal nicotinic acetylcholine receptors</article-title>. <source>FEBS Lett</source>. <year>2011</year>;<volume>585</volume>(<issue>8</issue>):<fpage>1169</fpage>–<lpage>1174</lpage>. <pub-id pub-id-type="doi">10.1016/j.febslet.2011.03.028</pub-id>
+<pub-id pub-id-type="pmid">21420959</pub-id></mixed-citation></ref><ref id="pro4718-bib-0005"><mixed-citation publication-type="journal" id="pro4718-cit-0005">
+<string-name name-style="western">
+<surname>Ballivet</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alliod</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bertrand</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bertrand</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Nicotinic acetylcholine receptors in the nematode <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>J Mol Biol</source>. <year>1996</year>;<volume>258</volume>(<issue>2</issue>):<fpage>261</fpage>–<lpage>269</lpage>. <pub-id pub-id-type="doi">10.1006/jmbi.1996.0248</pub-id>
+<pub-id pub-id-type="pmid">8627624</pub-id></mixed-citation></ref><ref id="pro4718-bib-0006"><mixed-citation publication-type="journal" id="pro4718-cit-0006">
+<string-name name-style="western">
+<surname>Bao</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>Z</given-names>
+</string-name>. <article-title>Dual effects of insect nAChR chaperone RIC‐3 on hybrid receptor: promoting assembly on endoplasmic reticulum but suppressing transport to plasma membrane on Xenopus oocytes</article-title>. <source>Neurochem Int</source>. <year>2018</year>;<volume>115</volume>:<fpage>24</fpage>–<lpage>30</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuint.2017.10.007</pub-id>
+<pub-id pub-id-type="pmid">29032010</pub-id></mixed-citation></ref><ref id="pro4718-bib-0007"><mixed-citation publication-type="journal" id="pro4718-cit-0007">
+<string-name name-style="western">
+<surname>Baptista‐Hon</surname>
+<given-names>DT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Deeb</surname>
+<given-names>TZ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lambert</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peters</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hales</surname>
+<given-names>TG</given-names>
+</string-name>. <article-title>The minimum M3‐M4 loop length of neurotransmitteractivated pentameric receptors is critical for the structural integrity of cytoplasmic portals</article-title>. <source>J Biol Chem</source>. <year>2013</year>;<volume>288</volume>(<issue>30</issue>):<fpage>21558</fpage>–<lpage>21568</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M113.481689</pub-id>
+<pub-id pub-id-type="pmid">23740249</pub-id><pub-id pub-id-type="pmcid">PMC3724616</pub-id></mixed-citation></ref><ref id="pro4718-bib-0008"><mixed-citation publication-type="journal" id="pro4718-cit-0008">
+<string-name name-style="western">
+<surname>Ben‐Ami</surname>
+<given-names>HC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Biala</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farah</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Elishevitz</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Battat</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Treinin</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Receptor and subunit specific interactions of RIC‐3 with nicotinic acetylcholine receptors</article-title>. <source>Biochemistry</source>. <year>2009</year>;<volume>48</volume>(<issue>51</issue>):<fpage>12329</fpage>–<lpage>12336</lpage>. <pub-id pub-id-type="doi">10.1021/bi901234a</pub-id>
+<pub-id pub-id-type="pmid">19899809</pub-id></mixed-citation></ref><ref id="pro4718-bib-0009"><mixed-citation publication-type="journal" id="pro4718-cit-0009">
+<string-name name-style="western">
+<surname>Ben‐Ami</surname>
+<given-names>HC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yassin</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farah</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Michaeli</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eshel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Treinin</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>RIC‐3 affects properties and quantity of nicotinic acetylcholine receptors via a mechanism that does not require the coiled‐coil domains</article-title>. <source>J Biol Chem</source>. <year>2005</year>;<volume>280</volume>(<issue>30</issue>):<fpage>28053</fpage>–<lpage>28060</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M504369200</pub-id>
+<pub-id pub-id-type="pmid">15932871</pub-id></mixed-citation></ref><ref id="pro4718-bib-0010"><mixed-citation publication-type="journal" id="pro4718-cit-0010">
+<string-name name-style="western">
+<surname>Ben‐David</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mizrachi</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kagan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krisher</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brenner</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>RIC‐3 expression and splicing regulate nAChR functional expression</article-title>. <source>Mol Brain</source>. <year>2016</year>;<volume>9</volume>(<issue>1</issue>):<fpage>47</fpage>. <pub-id pub-id-type="doi">10.1186/s13041-016-0231-5</pub-id>
+<pub-id pub-id-type="pmid">27129882</pub-id><pub-id pub-id-type="pmcid">PMC4850696</pub-id></mixed-citation></ref><ref id="pro4718-bib-0011"><mixed-citation publication-type="journal" id="pro4718-cit-0011">
+<string-name name-style="western">
+<surname>Bennett</surname>
+<given-names>HM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lees</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harper</surname>
+<given-names>KM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sattelle</surname>
+<given-names>DB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wonnacott</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>
+<italic toggle="yes">Xenopus laevis</italic> RIC‐3 enhances the functional expression of the <italic toggle="yes">C</italic>. <italic toggle="yes">elegans</italic> homomeric nicotinic receptor, ACR‐16, in Xenopus oocytes</article-title>. <source>J Neurochem</source>. <year>2012</year>;<volume>123</volume>(<issue>6</issue>):<fpage>911</fpage>–<lpage>918</lpage>. <pub-id pub-id-type="doi">10.1111/jnc.12013</pub-id>
+<pub-id pub-id-type="pmid">22970690</pub-id><pub-id pub-id-type="pmcid">PMC3549563</pub-id></mixed-citation></ref><ref id="pro4718-bib-0012"><mixed-citation publication-type="journal" id="pro4718-cit-0012">
+<string-name name-style="western">
+<surname>Biala</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liewald</surname>
+<given-names>JF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ben‐Ami</surname>
+<given-names>HC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gottschalk</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Treinin</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>The conserved RIC‐3 coiled‐coil domain mediates receptor‐specific interactions with nicotinic acetylcholine receptors</article-title>. <source>Mol Biol Cell</source>. <year>2009</year>;<volume>20</volume>:<fpage>2673</fpage>–<lpage>2683</lpage>. <pub-id pub-id-type="doi">10.1091/mbc.E08</pub-id>
+<pub-id pub-id-type="pmid">19116311</pub-id><pub-id pub-id-type="pmcid">PMC2649256</pub-id></mixed-citation></ref><ref id="pro4718-bib-0013"><mixed-citation publication-type="journal" id="pro4718-cit-0013">
+<string-name name-style="western">
+<surname>Blount</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Merlie</surname>
+<given-names>JP</given-names>
+</string-name>. <article-title>Mutational analysis of muscle nicotinic acetylcholine receptor subunit assembly</article-title>. <source>J Cell Biol</source>. <year>1990</year>;<volume>111</volume>(<issue>6I</issue>):<fpage>2613</fpage>–<lpage>2622</lpage>. <pub-id pub-id-type="doi">10.1083/jcb.111.6.2613</pub-id>
+<pub-id pub-id-type="pmid">2277075</pub-id><pub-id pub-id-type="pmcid">PMC2116424</pub-id></mixed-citation></ref><ref id="pro4718-bib-0014"><mixed-citation publication-type="journal" id="pro4718-cit-0014">
+<string-name name-style="western">
+<surname>Bocquet</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prado De Carvalho</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cartaud</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neyton</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Le Poupon</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taly</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>A prokaryotic proton‐gated ion channel from the nicotinic acetylcholine receptor family</article-title>. <source>Nature</source>. <year>2007</year>;<volume>445</volume>(<issue>7123</issue>):<fpage>116</fpage>–<lpage>119</lpage>. <pub-id pub-id-type="doi">10.1038/nature05371</pub-id>
+<pub-id pub-id-type="pmid">17167423</pub-id></mixed-citation></ref><ref id="pro4718-bib-0015"><mixed-citation publication-type="journal" id="pro4718-cit-0015">
+<string-name name-style="western">
+<surname>Bolt</surname>
+<given-names>BJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodgers</surname>
+<given-names>FH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shafie</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kersey</surname>
+<given-names>PJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Berriman</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Howe</surname>
+<given-names>KL</given-names>
+</string-name>. <article-title>Using WormBase ParaSite: an integrated platform for exploring helminth genomic data</article-title>. <source>Methods Mol Biol</source>. <year>2018</year>;<volume>1757</volume>:<fpage>471</fpage>–<lpage>491</lpage>. <pub-id pub-id-type="doi">10.1007/978-1-4939-7737-6_15</pub-id>
+<pub-id pub-id-type="pmid">29761467</pub-id></mixed-citation></ref><ref id="pro4718-bib-0016"><mixed-citation publication-type="journal" id="pro4718-cit-0016">
+<string-name name-style="western">
+<surname>Boulin</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fauvin</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charvet</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cortet</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cabaret</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bessereau</surname>
+<given-names>JL</given-names>
+</string-name>, et al. <article-title>Functional reconstitution of <italic toggle="yes">Haemonchus contortus</italic> acetylcholine receptors in Xenopus oocytes provides mechanistic insights into levamisole resistance</article-title>. <source>Br J Pharmacol</source>. <year>2011</year>;<volume>164</volume>(<issue>5</issue>):<fpage>1421</fpage>–<lpage>1432</lpage>. <pub-id pub-id-type="doi">10.1111/j.1476-5381.2011.01420.x</pub-id>
+<pub-id pub-id-type="pmid">21486278</pub-id><pub-id pub-id-type="pmcid">PMC3221097</pub-id></mixed-citation></ref><ref id="pro4718-bib-0017"><mixed-citation publication-type="journal" id="pro4718-cit-0017">
+<string-name name-style="western">
+<surname>Boulin</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gielen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richmond</surname>
+<given-names>JE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paoletti</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bessereau</surname>
+<given-names>JL</given-names>
+</string-name>. <article-title>Eight genes are required for functional reconstitution of the <italic toggle="yes">Caenorhabditis elegans</italic> levamisole‐sensitive acetylcholine receptor</article-title>. <source>Proc Natl Acad Sci U S A</source>. <year>2008</year>;<volume>105</volume>(<issue>47</issue>):<fpage>18590</fpage>–<lpage>18595</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.0806933105</pub-id>
+<pub-id pub-id-type="pmid">19020092</pub-id><pub-id pub-id-type="pmcid">PMC2587545</pub-id></mixed-citation></ref><ref id="pro4718-bib-0018"><mixed-citation publication-type="journal" id="pro4718-cit-0018">
+<string-name name-style="western">
+<surname>Butler</surname>
+<given-names>AS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lindesay</surname>
+<given-names>SA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dover</surname>
+<given-names>TJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kennedy</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patchell</surname>
+<given-names>VB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Levine</surname>
+<given-names>BA</given-names>
+</string-name>, et al. <article-title>Importance of the C‐terminus of the human 5‐HT3A receptor subunit</article-title>. <source>Neuropharmacology</source>. <year>2009</year>;<volume>56</volume>(<issue>1</issue>):<fpage>292</fpage>–<lpage>302</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuropharm.2008.08.017</pub-id>
+<pub-id pub-id-type="pmid">18786552</pub-id></mixed-citation></ref><ref id="pro4718-bib-0019"><mixed-citation publication-type="journal" id="pro4718-cit-0019">
+<string-name name-style="western">
+<surname>Castelán</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castillo</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mulet</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sala</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sala</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Domínguez Del Toro</surname>
+<given-names>E</given-names>
+</string-name>, et al. <article-title>Molecular characterization and localization of the RIC‐3 protein, an effector of nicotinic acetylcholine receptor expression</article-title>. <source>J Neurochem</source>. <year>2008</year>;<volume>105</volume>(<issue>3</issue>):<fpage>617</fpage>–<lpage>627</lpage>. <pub-id pub-id-type="doi">10.1111/j.1471-4159.2007.05169.x</pub-id>
+<pub-id pub-id-type="pmid">18179477</pub-id></mixed-citation></ref><ref id="pro4718-bib-0020"><mixed-citation publication-type="journal" id="pro4718-cit-0020">
+<string-name name-style="western">
+<surname>Castelán</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mulet</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aldea</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sala</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sala</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Criado</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Cytoplasmic regions adjacent to the M3 and M4 transmembrane segments influence expression and function of α7 nicotinic acetylcholine receptors. A study with single amino acid mutants</article-title>. <source>J Neurochem</source>. <year>2007</year>;<volume>100</volume>(<issue>2</issue>):<fpage>406</fpage>–<lpage>415</lpage>. <pub-id pub-id-type="doi">10.1111/j.1471-4159.2006.04202.x</pub-id>
+<pub-id pub-id-type="pmid">17076762</pub-id></mixed-citation></ref><ref id="pro4718-bib-0021"><mixed-citation publication-type="journal" id="pro4718-cit-0021">
+<string-name name-style="western">
+<surname>Castillo</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mulet</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gutiérrez</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ortiz</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Castelán</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gerber</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Dual role of the RIC‐3 protein in trafficking of serotonin and nicotinic acetylcholine receptors</article-title>. <source>J Biol Chem</source>. <year>2005</year>;<volume>280</volume>(<issue>29</issue>):<fpage>27062</fpage>–<lpage>27068</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M503746200</pub-id>
+<pub-id pub-id-type="pmid">15927954</pub-id></mixed-citation></ref><ref id="pro4718-bib-0022"><mixed-citation publication-type="journal" id="pro4718-cit-0022">
+<string-name name-style="western">
+<surname>Charvet</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guégnard</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Courtot</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cortet</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neveu</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Nicotine‐sensitive acetylcholine receptors are relevant pharmacological targets for the control of multidrug resistant parasitic nematodes</article-title>. <source>Int J Parasitol Drugs Drug Resist</source>. <year>2018</year>;<volume>8</volume>(<issue>3</issue>):<fpage>540</fpage>–<lpage>549</lpage>. <pub-id pub-id-type="doi">10.1016/j.ijpddr.2018.11.003</pub-id>
+<pub-id pub-id-type="pmid">30502120</pub-id><pub-id pub-id-type="pmcid">PMC6287576</pub-id></mixed-citation></ref><ref id="pro4718-bib-0023"><mixed-citation publication-type="journal" id="pro4718-cit-0023">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>DN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dang</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patrick</surname>
+<given-names>JW</given-names>
+</string-name>. <article-title>Contributions of N‐linked glycosylation to the expression of a functional α7‐nicotinic receptor in Xenopus oocytes</article-title>. <source>J Neurochem</source>. <year>1998</year>;<volume>70</volume>(<issue>1</issue>):<fpage>349</fpage>–<lpage>357</lpage>. <pub-id pub-id-type="doi">10.1046/j.1471-4159.1998.70010349.x</pub-id>
+<pub-id pub-id-type="pmid">9422381</pub-id></mixed-citation></ref><ref id="pro4718-bib-0024"><mixed-citation publication-type="journal" id="pro4718-cit-0024">
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bollan</surname>
+<given-names>KA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Greenwood</surname>
+<given-names>SM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Irving</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Connolly</surname>
+<given-names>CN</given-names>
+</string-name>. <article-title>Differential subcellular localization of RIC‐3 isoforms and their role in determining 5‐HT3 receptor composition</article-title>. <source>J Biol Chem</source>. <year>2007</year>;<volume>282</volume>(<issue>36</issue>):<fpage>26158</fpage>–<lpage>26166</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M703899200</pub-id>
+<pub-id pub-id-type="pmid">17609200</pub-id></mixed-citation></ref><ref id="pro4718-bib-0025"><mixed-citation publication-type="journal" id="pro4718-cit-0025">
+<string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McDonald</surname>
+<given-names>NA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Connolly</surname>
+<given-names>CN</given-names>
+</string-name>. <article-title>Cell surface expression of 5‐hydroxytryptamine type 3 receptors is promoted by RIC‐3</article-title>. <source>J Biol Chem</source>. <year>2005</year>;<volume>280</volume>(<issue>23</issue>):<fpage>22502</fpage>–<lpage>22507</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M414341200</pub-id>
+<pub-id pub-id-type="pmid">15809299</pub-id></mixed-citation></ref><ref id="pro4718-bib-0026"><mixed-citation publication-type="journal" id="pro4718-cit-0026">
+<string-name name-style="western">
+<surname>Choudhary</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Buxton</surname>
+<given-names>SK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Puttachary</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Verma</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mair</surname>
+<given-names>GR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCoy</surname>
+<given-names>CJ</given-names>
+</string-name>, et al. <article-title>EAT‐18 is an essential auxiliary protein interacting with the non‐alpha nAChR subunit EAT‐2 to form a functional receptor</article-title>. <source>PLoS Pathog</source>. <year>2020</year>;<volume>16</volume>(<issue>4</issue>):<fpage>1</fpage>–<lpage>23</lpage>. <pub-id pub-id-type="doi">10.1371/journal.ppat.1008396</pub-id>
+<pub-id pub-id-type="pmcid">PMC7173930</pub-id><pub-id pub-id-type="pmid">32243475</pub-id></mixed-citation></ref><ref id="pro4718-bib-0027"><mixed-citation publication-type="journal" id="pro4718-cit-0027">
+<string-name name-style="western">
+<surname>Choudhary</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tipton</surname>
+<given-names>JG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abongwa</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brewer</surname>
+<given-names>MT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chelladurai</surname>
+<given-names>JJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Musselman</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Pharmacological characterization of a homomeric nicotinic acetylcholine receptor formed by <italic toggle="yes">Ancylostoma caninum</italic> ACR‐16</article-title>. <source>Invert Neurosci</source>. <year>2019</year>;<volume>19</volume>(<issue>4</issue>):<fpage>1</fpage>–<lpage>10</lpage>. <pub-id pub-id-type="doi">10.1007/s10158-019-0231-0</pub-id>
+<pub-id pub-id-type="pmcid">PMC7869652</pub-id><pub-id pub-id-type="pmid">31486912</pub-id></mixed-citation></ref><ref id="pro4718-bib-0028"><mixed-citation publication-type="journal" id="pro4718-cit-0028">
+<string-name name-style="western">
+<surname>Coghlan</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tyagi</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cotton</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holroyd</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosa</surname>
+<given-names>BA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsai</surname>
+<given-names>IJ</given-names>
+</string-name>, et al. <article-title>Comparative genomics of the major parasitic worms</article-title>. <source>Nat Genet</source>. <year>2019</year>;<volume>51</volume>(<issue>1</issue>):<fpage>163</fpage>–<lpage>174</lpage>. <pub-id pub-id-type="doi">10.1038/s41588-018-0262-1</pub-id>
+<pub-id pub-id-type="pmid">30397333</pub-id><pub-id pub-id-type="pmcid">PMC6349046</pub-id></mixed-citation></ref><ref id="pro4718-bib-0029"><mixed-citation publication-type="journal" id="pro4718-cit-0029">
+<string-name name-style="western">
+<surname>Corringer</surname>
+<given-names>P‐J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Le Novere</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Changeux</surname>
+<given-names>J‐P</given-names>
+</string-name>. <article-title>Nicotinic receptors at the amino acid level</article-title>. <source>Annu Rev Pharmacol Toxicol</source>. <year>2000</year>;<volume>40</volume>:<fpage>431</fpage>–<lpage>458</lpage>.<pub-id pub-id-type="pmid">10836143</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev.pharmtox.40.1.431</pub-id></mixed-citation></ref><ref id="pro4718-bib-0030"><mixed-citation publication-type="journal" id="pro4718-cit-0030">
+<string-name name-style="western">
+<surname>Cymes</surname>
+<given-names>GD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grosman</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>Signal transduction through Cys‐loop receptors is mediated by the nonspecific bumping of closely apposed domains</article-title>. <source>Proc Natl Acad Sci U S A</source>. <year>2021</year>;<volume>118</volume>(<issue>14</issue>):<fpage>1</fpage>–<lpage>11</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.2021016118</pub-id>
+<pub-id pub-id-type="pmcid">PMC8040799</pub-id><pub-id pub-id-type="pmid">33785596</pub-id></mixed-citation></ref><ref id="pro4718-bib-0031"><mixed-citation publication-type="journal" id="pro4718-cit-0031">
+<string-name name-style="western">
+<surname>daCosta</surname>
+<given-names>CJB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baenziger</surname>
+<given-names>JE</given-names>
+</string-name>. <article-title>A lipid‐dependent uncoupled conformation of the acetylcholine receptor</article-title>. <source>J Biol Chem</source>. <year>2009</year>;<volume>284</volume>(<issue>26</issue>):<fpage>17819</fpage>–<lpage>17825</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M900030200</pub-id>
+<pub-id pub-id-type="pmid">19357079</pub-id><pub-id pub-id-type="pmcid">PMC2719420</pub-id></mixed-citation></ref><ref id="pro4718-bib-0032"><mixed-citation publication-type="journal" id="pro4718-cit-0032">
+<string-name name-style="western">
+<surname>daCosta</surname>
+<given-names>CJB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baenziger</surname>
+<given-names>JE</given-names>
+</string-name>. <article-title>Gating of pentameric ligand‐gated ion channels: structural insights and ambiguities</article-title>. <source>Structure</source>. <year>2013</year>;<volume>21</volume>(<issue>8</issue>):<fpage>1271</fpage>–<lpage>1283</lpage>. <pub-id pub-id-type="doi">10.1016/j.str.2013.06.019</pub-id>
+<pub-id pub-id-type="pmid">23931140</pub-id></mixed-citation></ref><ref id="pro4718-bib-0033"><mixed-citation publication-type="journal" id="pro4718-cit-0033">
+<string-name name-style="western">
+<surname>D'alessandro</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richard</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stigloher</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gache</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boulin</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richmond</surname>
+<given-names>JE</given-names>
+</string-name>, et al. <article-title>CRELD1 is an evolutionarily‐conserved maturational enhancer of ionotropic acetylcholine receptors</article-title>. <source>Elife</source>. <year>2018</year>;<volume>7</volume>:<fpage>1</fpage>–<lpage>29</lpage>. <pub-id pub-id-type="doi">10.7554/eLife.39649</pub-id>
+<pub-id pub-id-type="pmcid">PMC6245729</pub-id><pub-id pub-id-type="pmid">30407909</pub-id></mixed-citation></ref><ref id="pro4718-bib-0034"><mixed-citation publication-type="journal" id="pro4718-cit-0034">
+<string-name name-style="western">
+<surname>Dascal</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>The use of Xenopus oocytes for the study of ion channel</article-title>. <source>CRC Crit Rev Biochem</source>. <year>1987</year>;<volume>22</volume>:<fpage>4</fpage>–<lpage>387</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/10409238709086960</pub-id><pub-id pub-id-type="pmid">2449311</pub-id></mixed-citation></ref><ref id="pro4718-bib-0035"><mixed-citation publication-type="journal" id="pro4718-cit-0035">
+<string-name name-style="western">
+<surname>Dau</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Komal</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Truong</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morris</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Evans</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nashmi</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>RIC‐3 differentially modulates α4β2 and α7 nicotinic receptor assembly, expression, and nicotine‐induced receptor upregulation</article-title>. <source>BMC Neurosci</source>. <year>2013</year>;<volume>14</volume>:<fpage>1</fpage>–<lpage>18</lpage>. <pub-id pub-id-type="doi">10.1186/1471-2202-14-47</pub-id>
+<pub-id pub-id-type="pmid">23586521</pub-id><pub-id pub-id-type="pmcid">PMC3637639</pub-id></mixed-citation></ref><ref id="pro4718-bib-0036"><mixed-citation publication-type="journal" id="pro4718-cit-0036">
+<string-name name-style="western">
+<surname>Duguet</surname>
+<given-names>TB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charvet</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Forrester</surname>
+<given-names>SG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wever</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dent</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neveu</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Recent duplication and functional divergence in parasitic nematode levamisole‐sensitive acetylcholine receptors</article-title>. <source>PLoS Negl Trop Dis</source>. <year>2016</year>;<volume>10</volume>(<issue>7</issue>):<elocation-id>e0004826</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pntd.0004826</pub-id>
+<pub-id pub-id-type="pmid">27415016</pub-id><pub-id pub-id-type="pmcid">PMC4945070</pub-id></mixed-citation></ref><ref id="pro4718-bib-0037"><mixed-citation publication-type="journal" id="pro4718-cit-0037">
+<string-name name-style="western">
+<surname>Duret</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Renterghem</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Weng</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prevost</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moraga‐Cid</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huon</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Functional prokaryotic‐eukaryotic chimera from the pentameric ligand‐gated ion channel family</article-title>. <source>Proc Natl Acad Sci U S A</source>. <year>2011</year>;<volume>108</volume>(<issue>29</issue>):<fpage>12143</fpage>–<lpage>12148</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.1104494108</pub-id>
+<pub-id pub-id-type="pmid">21730130</pub-id><pub-id pub-id-type="pmcid">PMC3141993</pub-id></mixed-citation></ref><ref id="pro4718-bib-0038"><mixed-citation publication-type="journal" id="pro4718-cit-0038">
+<string-name name-style="western">
+<surname>Eertmoed</surname>
+<given-names>AL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>WN</given-names>
+</string-name>. <article-title>Nicotinic receptor assembly requires multiple regions throughout the γ subunit</article-title>. <source>J Neurosci</source>. <year>1999</year>;<volume>19</volume>(<issue>15</issue>):<fpage>6298</fpage>–<lpage>6308</lpage>. <pub-id pub-id-type="doi">10.1523/jneurosci.19-15-06298.1999</pub-id>
+<pub-id pub-id-type="pmid">10414959</pub-id><pub-id pub-id-type="pmcid">PMC6782796</pub-id></mixed-citation></ref><ref id="pro4718-bib-0039"><mixed-citation publication-type="journal" id="pro4718-cit-0039">
+<string-name name-style="western">
+<surname>Eimer</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gottschalk</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hengartner</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Horvitz</surname>
+<given-names>HR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richmond</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schafer</surname>
+<given-names>WR</given-names>
+</string-name>, et al. <article-title>Regulation of nicotinic receptor trafficking by the transmembrane Golgi protein UNC‐50</article-title>. <source>EMBO J</source>. <year>2007</year>;<volume>26</volume>(<issue>20</issue>):<fpage>4313</fpage>–<lpage>4323</lpage>. <pub-id pub-id-type="doi">10.1038/sj.emboj.7601858</pub-id>
+<pub-id pub-id-type="pmid">17853888</pub-id><pub-id pub-id-type="pmcid">PMC2034668</pub-id></mixed-citation></ref><ref id="pro4718-bib-0040"><mixed-citation publication-type="journal" id="pro4718-cit-0040">
+<string-name name-style="western">
+<surname>Forrester</surname>
+<given-names>SG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prichard</surname>
+<given-names>RK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dent</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beech</surname>
+<given-names>RN</given-names>
+</string-name>. <article-title>
+<italic toggle="yes">Haemonchus contortus</italic>: HcGluCla expressed in Xenopus oocytes forms a glutamate‐gated ion channel that is activated by ibotenate and the antiparasitic drug ivermectin</article-title>. <source>Mol Biochem Parasitol</source>. <year>2003</year>;<volume>129</volume>(<issue>1</issue>):<fpage>115</fpage>–<lpage>121</lpage>. <pub-id pub-id-type="doi">10.1016/S0166-6851(03)00102-6</pub-id>
+<pub-id pub-id-type="pmid">12798512</pub-id></mixed-citation></ref><ref id="pro4718-bib-0041"><mixed-citation publication-type="journal" id="pro4718-cit-0041">
+<string-name name-style="western">
+<surname>Gee</surname>
+<given-names>VJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kracun</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cooper</surname>
+<given-names>ST</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gibb</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Millar</surname>
+<given-names>NS</given-names>
+</string-name>. <article-title>Identification of domains influencing assembly and ion channel properties in α7 nicotinic receptor and 5‐HT 3 receptor subunit chimaeras</article-title>. <source>Br J Pharmacol</source>. <year>2007</year>;<volume>152</volume>(<issue>4</issue>):<fpage>501</fpage>–<lpage>512</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0707429</pub-id>
+<pub-id pub-id-type="pmid">17721553</pub-id><pub-id pub-id-type="pmcid">PMC2050819</pub-id></mixed-citation></ref><ref id="pro4718-bib-0042"><mixed-citation publication-type="journal" id="pro4718-cit-0042">
+<string-name name-style="western">
+<surname>Gharpure</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teng</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhuang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Noviello</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walsh</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cabuco</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Agonist selectivity and ion permeation in the α3β4 ganglionic nicotinic receptor</article-title>. <source>Neuron</source>. <year>2019</year>;<volume>104</volume>(<issue>3</issue>):<fpage>501</fpage>–<lpage>511.e6</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2019.07.030</pub-id>
+<pub-id pub-id-type="pmid">31488329</pub-id><pub-id pub-id-type="pmcid">PMC6842111</pub-id></mixed-citation></ref><ref id="pro4718-bib-0043"><mixed-citation publication-type="journal" id="pro4718-cit-0043">
+<string-name name-style="western">
+<surname>Ghosh</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsao</surname>
+<given-names>TW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Czajkowski</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>A chimeric prokaryotic‐eukaryotic pentameric ligand gated ion channel reveals interactions between the extracellular and transmembrane domains shape neurosteroid modulation</article-title>. <source>Neuropharmacology</source>. <year>2017</year>;<volume>125</volume>:<fpage>343</fpage>–<lpage>352</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuropharm.2017.08.007</pub-id>
+<pub-id pub-id-type="pmid">28803966</pub-id><pub-id pub-id-type="pmcid">PMC5600277</pub-id></mixed-citation></ref><ref id="pro4718-bib-0044"><mixed-citation publication-type="journal" id="pro4718-cit-0044">
+<string-name name-style="western">
+<surname>Goldin</surname>
+<given-names>AL</given-names>
+</string-name>. <article-title>Expression of ion channels by injection of mRNA into Xenopus oocytes</article-title>. <source>Methods Biol Cell</source>. <year>1991</year>;<volume>36</volume>:<fpage>487</fpage>–<lpage>509</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0091-679x(08)60293-9</pub-id><pub-id pub-id-type="pmid">1725803</pub-id></mixed-citation></ref><ref id="pro4718-bib-0045"><mixed-citation publication-type="journal" id="pro4718-cit-0045">
+<string-name name-style="western">
+<surname>Gotti</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Clementi</surname>
+<given-names>F</given-names>
+</string-name>. <article-title>Neuronal nicotinic receptors: from structure to pathology</article-title>. <source>Prog Neurobiol</source>. <year>2004</year>;<volume>74</volume>(<issue>6</issue>):<fpage>363</fpage>–<lpage>396</lpage>. <pub-id pub-id-type="doi">10.1016/j.pneurobio.2004.09.006</pub-id>
+<pub-id pub-id-type="pmid">15649582</pub-id></mixed-citation></ref><ref id="pro4718-bib-0046"><mixed-citation publication-type="journal" id="pro4718-cit-0046">
+<string-name name-style="western">
+<surname>Gottschalk</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Almedom</surname>
+<given-names>RB</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schedletzky</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Anderson</surname>
+<given-names>SD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yates</surname>
+<given-names>JR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schafer</surname>
+<given-names>WR</given-names>
+</string-name>. <article-title>Identification and characterization of novel nicotinic receptor‐associated proteins in <italic toggle="yes">Caenorhabditis elegans</italic>
+</article-title>. <source>EMBO J</source>. <year>2005</year>;<volume>24</volume>(<issue>14</issue>):<fpage>2566</fpage>–<lpage>2578</lpage>. <pub-id pub-id-type="doi">10.1038/sj.emboj.7600741</pub-id>
+<pub-id pub-id-type="pmid">15990870</pub-id><pub-id pub-id-type="pmcid">PMC1176467</pub-id></mixed-citation></ref><ref id="pro4718-bib-0047"><mixed-citation publication-type="journal" id="pro4718-cit-0047">
+<string-name name-style="western">
+<surname>Green</surname>
+<given-names>WN</given-names>
+</string-name>. <article-title>Perspective: ion channel assembly: creating structures that function</article-title>. <source>J Gen Physiol</source>. <year>1999</year>;<volume>113</volume>(<issue>2</issue>):<fpage>163</fpage>–<lpage>169</lpage>. <pub-id pub-id-type="doi">10.1085/jgp.113.2.163</pub-id>
+<pub-id pub-id-type="pmid">9925815</pub-id><pub-id pub-id-type="pmcid">PMC2223360</pub-id></mixed-citation></ref><ref id="pro4718-bib-0048"><mixed-citation publication-type="journal" id="pro4718-cit-0048">
+<string-name name-style="western">
+<surname>Green</surname>
+<given-names>WN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wanamaker</surname>
+<given-names>CP</given-names>
+</string-name>. <article-title>The role of the cystine loop in acetylcholine receptor assembly</article-title>. <source>J Biol Chem</source>. <year>1997</year>;<volume>272</volume>(<issue>33</issue>):<fpage>20945</fpage>–<lpage>20953</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.272.33.20945</pub-id>
+<pub-id pub-id-type="pmid">9252423</pub-id></mixed-citation></ref><ref id="pro4718-bib-0049"><mixed-citation publication-type="journal" id="pro4718-cit-0049">
+<string-name name-style="western">
+<surname>Gu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Matta</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lord</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harrington</surname>
+<given-names>AW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sutton</surname>
+<given-names>SW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davini</surname>
+<given-names>WB</given-names>
+</string-name>, et al. <article-title>Brain α7 nicotinic acetylcholine receptor assembly requires NACHO</article-title>. <source>Neuron</source>. <year>2016</year>;<volume>89</volume>(<issue>5</issue>):<fpage>948</fpage>–<lpage>955</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2016.01.018</pub-id>
+<pub-id pub-id-type="pmid">26875622</pub-id></mixed-citation></ref><ref id="pro4718-bib-0050"><mixed-citation publication-type="journal" id="pro4718-cit-0050">
+<string-name name-style="western">
+<surname>Halevi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKay</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palfreyman</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>The <italic toggle="yes">C</italic>. <italic toggle="yes">elegans</italic> ric‐3 gene is required for maturation of nicotinic acetylcholine receptors</article-title>. <source>EMBO J</source>. <year>2002</year>;<volume>21</volume>(<issue>5</issue>):<fpage>1012</fpage>–<lpage>1020</lpage>. <pub-id pub-id-type="doi">10.1093/emboj/21.5.1012</pub-id>
+<pub-id pub-id-type="pmid">11867529</pub-id><pub-id pub-id-type="pmcid">PMC125878</pub-id></mixed-citation></ref><ref id="pro4718-bib-0051"><mixed-citation publication-type="journal" id="pro4718-cit-0051">
+<string-name name-style="western">
+<surname>Halevi</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yassin</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Eshel</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sala</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sala</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Criado</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Conservation within the RIC‐3 gene family: effectors of mammalian nicotinic acetylcholine receptor expression</article-title>. <source>J Biol Chem</source>. <year>2003</year>;<volume>278</volume>(<issue>36</issue>):<fpage>34411</fpage>–<lpage>34417</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M300170200</pub-id>
+<pub-id pub-id-type="pmid">12821669</pub-id></mixed-citation></ref><ref id="pro4718-bib-0052"><mixed-citation publication-type="journal" id="pro4718-cit-0052">
+<string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>TVA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cirera</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neveu</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Courtot</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charvet</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Calloe</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>The narrow‐spectrum anthelmintic oxantel is a potent agonist of a novel acetylcholine receptor subtype in whipworms</article-title>. <source>PLoS Pathog</source>. <year>2021</year>;<volume>17</volume>(<issue>2</issue>):<fpage>1</fpage>–<lpage>26</lpage>. <pub-id pub-id-type="doi">10.1371/JOURNAL.PPAT.1008982</pub-id>
+<pub-id pub-id-type="pmcid">PMC7891710</pub-id><pub-id pub-id-type="pmid">33544769</pub-id></mixed-citation></ref><ref id="pro4718-bib-0053"><mixed-citation publication-type="journal" id="pro4718-cit-0053">
+<string-name name-style="western">
+<surname>Hansen</surname>
+<given-names>TVA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grencis</surname>
+<given-names>RK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Issouf</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neveu</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charvet</surname>
+<given-names>CL</given-names>
+</string-name>. <article-title>Functional characterization of the oxantel‐sensitive acetylcholine receptor from <italic toggle="yes">Trichuris muris</italic>
+</article-title>. <source>Pharmaceuticals</source>. <year>2021</year>;<volume>14</volume>(<issue>7</issue>):<fpage>1</fpage>–<lpage>15</lpage>. <pub-id pub-id-type="doi">10.3390/ph14070698</pub-id>
+<pub-id pub-id-type="pmcid">PMC8308736</pub-id><pub-id pub-id-type="pmid">34358124</pub-id></mixed-citation></ref><ref id="pro4718-bib-0054"><mixed-citation publication-type="journal" id="pro4718-cit-0054">
+<string-name name-style="western">
+<surname>Jha</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cadugan</surname>
+<given-names>DJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Purohit</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Auerbach</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Acetylcholine receptor gating at extracellular transmembrane domain interface: the Cys‐loop and M2‐M3 linker</article-title>. <source>J Gen Physiol</source>. <year>2007</year>;<volume>130</volume>(<issue>6</issue>):<fpage>547</fpage>–<lpage>558</lpage>. <pub-id pub-id-type="doi">10.1085/jgp.200709856</pub-id>
+<pub-id pub-id-type="pmid">18040057</pub-id><pub-id pub-id-type="pmcid">PMC2151658</pub-id></mixed-citation></ref><ref id="pro4718-bib-0055"><mixed-citation publication-type="journal" id="pro4718-cit-0055">
+<string-name name-style="western">
+<surname>Kaji</surname>
+<given-names>MD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Geary</surname>
+<given-names>TG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beech</surname>
+<given-names>RN</given-names>
+</string-name>. <article-title>A functional comparison of Homopentameric nicotinic acetylcholine receptors (ACR‐16) receptors from <italic toggle="yes">Necator americanus</italic> and <italic toggle="yes">Ancylostoma ceylanicum</italic>
+</article-title>. <source>Front Mol Neurosci</source>. <year>2020</year>;<volume>13</volume>(<issue>November</issue>):<fpage>1</fpage>–<lpage>19</lpage>. <pub-id pub-id-type="doi">10.3389/fnmol.2020.601102</pub-id>
+<pub-id pub-id-type="pmid">33324163</pub-id><pub-id pub-id-type="pmcid">PMC7725692</pub-id></mixed-citation></ref><ref id="pro4718-bib-0056"><mixed-citation publication-type="journal" id="pro4718-cit-0056">
+<string-name name-style="western">
+<surname>Katoh</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Misawa</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kuma</surname>
+<given-names>KI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miyata</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>MAFFT: a novel method for rapid multiple sequence alignment based on fast Fourier transform</article-title>. <source>Nucleic Acids Res</source>. <year>2002</year>;<volume>30</volume>(<issue>14</issue>):<fpage>3059</fpage>–<lpage>3066</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkf436</pub-id>
+<pub-id pub-id-type="pmid">12136088</pub-id><pub-id pub-id-type="pmcid">PMC135756</pub-id></mixed-citation></ref><ref id="pro4718-bib-0057"><mixed-citation publication-type="journal" id="pro4718-cit-0057">
+<string-name name-style="western">
+<surname>Kracun</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harkness</surname>
+<given-names>PC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gibb</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Millar</surname>
+<given-names>NS</given-names>
+</string-name>. <article-title>Influence of the M3‐M4 intracellular domain upon nicotinic acetylcholine receptor assembly, targeting and function</article-title>. <source>Br J Pharmacol</source>. <year>2008</year>;<volume>153</volume>(<issue>7</issue>):<fpage>1474</fpage>–<lpage>1484</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0707676</pub-id>
+<pub-id pub-id-type="pmid">18204482</pub-id><pub-id pub-id-type="pmcid">PMC2437914</pub-id></mixed-citation></ref><ref id="pro4718-bib-0058"><mixed-citation publication-type="journal" id="pro4718-cit-0058">
+<string-name name-style="western">
+<surname>Krieger</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vriend</surname>
+<given-names>G</given-names>
+</string-name>. <article-title>YASARA view – molecular graphics for all devices – from smartphones to workstations</article-title>. <source>Bioinformatics (Oxford, England)</source>. <year>2014</year>;<volume>30</volume>(<issue>20</issue>):<fpage>2981</fpage>–<lpage>2982</lpage>. <pub-id pub-id-type="doi">10.1093/bioinformatics/btu426</pub-id>
+<pub-id pub-id-type="pmid">24996895</pub-id><pub-id pub-id-type="pmcid">PMC4184264</pub-id></mixed-citation></ref><ref id="pro4718-bib-0059"><mixed-citation publication-type="journal" id="pro4718-cit-0059">
+<string-name name-style="western">
+<surname>Langlhofer</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Villmann</surname>
+<given-names>C</given-names>
+</string-name>. <article-title>The intracellular loop of the glycine receptor: It's not all about the size</article-title>. <source>Front Mol Neurosci</source>. <year>2016</year>;<volume>9</volume>(<issue>June</issue>):<fpage>1</fpage>–<lpage>14</lpage>. <pub-id pub-id-type="doi">10.3389/fnmol.2016.00041</pub-id>
+<pub-id pub-id-type="pmid">27330534</pub-id><pub-id pub-id-type="pmcid">PMC4891346</pub-id></mixed-citation></ref><ref id="pro4718-bib-0060"><mixed-citation publication-type="journal" id="pro4718-cit-0060">
+<string-name name-style="western">
+<surname>Lansdell</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Collins</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yabe</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gee</surname>
+<given-names>VJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gibb</surname>
+<given-names>AJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Millar</surname>
+<given-names>NS</given-names>
+</string-name>. <article-title>Host‐cell specific effects of the nicotinic acetylcholine receptor chaperone RIC‐3 revealed by a comparison of human and <italic toggle="yes">Drosophila</italic> RIC‐3 homologues</article-title>. <source>J Neurochem</source>. <year>2008</year>;<volume>105</volume>(<issue>5</issue>):<fpage>1573</fpage>–<lpage>1581</lpage>. <pub-id pub-id-type="doi">10.1111/j.1471-4159.2008.05235.x</pub-id>
+<pub-id pub-id-type="pmid">18208544</pub-id></mixed-citation></ref><ref id="pro4718-bib-0061"><mixed-citation publication-type="journal" id="pro4718-cit-0061">
+<string-name name-style="western">
+<surname>Lansdell</surname>
+<given-names>SJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gee</surname>
+<given-names>VJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harkness</surname>
+<given-names>PC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doward</surname>
+<given-names>AI</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baker</surname>
+<given-names>ER</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gibb</surname>
+<given-names>AJ</given-names>
+</string-name>, et al. <article-title>RIC‐3 enhances functional expression of multiple nicotinic acetylcholine receptor subtypes in mammalian cells</article-title>. <source>Mol Pharmacol</source>. <year>2005</year>;<volume>68</volume>(<issue>5</issue>):<fpage>1431</fpage>–<lpage>1438</lpage>. <pub-id pub-id-type="doi">10.1124/mol.105.017459</pub-id>
+<pub-id pub-id-type="pmid">16120769</pub-id></mixed-citation></ref><ref id="pro4718-bib-0062"><mixed-citation publication-type="journal" id="pro4718-cit-0062">
+<string-name name-style="western">
+<surname>Lo</surname>
+<given-names>WY</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Botzolakis</surname>
+<given-names>EJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Macdonald</surname>
+<given-names>RL</given-names>
+</string-name>. <article-title>A conserved Cys‐loop receptor aspartate residue in the M3‐M4 cytoplasmic loop is required for GABAA receptor assembly</article-title>. <source>J Biol Chem</source>. <year>2008</year>;<volume>283</volume>(<issue>44</issue>):<fpage>29740</fpage>–<lpage>29752</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M802856200</pub-id>
+<pub-id pub-id-type="pmid">18723504</pub-id><pub-id pub-id-type="pmcid">PMC2573071</pub-id></mixed-citation></ref><ref id="pro4718-bib-0063"><mixed-citation publication-type="journal" id="pro4718-cit-0063">
+<string-name name-style="western">
+<surname>Martinez‐Torres</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>GABArho 1/GABAAalpha 1 receptor chimeras to study receptor desensitization</article-title>. <source>Proc Natl Acad Sci U S A</source>. <year>2000</year>;<volume>97</volume>(<issue>7</issue>):<fpage>3562</fpage>–<lpage>3566</lpage>. <pub-id pub-id-type="doi">10.1073/pnas.050582397</pub-id>
+<pub-id pub-id-type="pmid">10725369</pub-id><pub-id pub-id-type="pmcid">PMC16279</pub-id></mixed-citation></ref><ref id="pro4718-bib-0064"><mixed-citation publication-type="journal" id="pro4718-cit-0064">
+<string-name name-style="western">
+<surname>McKinnon</surname>
+<given-names>NK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bali</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Akabas</surname>
+<given-names>MH</given-names>
+</string-name>. <article-title>Length and amino acid sequence of peptides substituted for the 5‐HT3a receptor M3M4 loop may affect channel expression and desensitization</article-title>. <source>PLoS One</source>. <year>2012</year>;<volume>7</volume>(<issue>4</issue>):<elocation-id>e35563</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.pone.0035563</pub-id>
+<pub-id pub-id-type="pmid">22539982</pub-id><pub-id pub-id-type="pmcid">PMC3335078</pub-id></mixed-citation></ref><ref id="pro4718-bib-0065"><mixed-citation publication-type="journal" id="pro4718-cit-0065">
+<string-name name-style="western">
+<surname>Millar</surname>
+<given-names>NS</given-names>
+</string-name>. <article-title>RIC‐3: a nicotinic acetylcholine receptor chaperone</article-title>. <source>Br J Pharmacol</source>. <year>2008</year>;<volume>153</volume>(<issue>Suppl. 1</issue>):<fpage>177</fpage>–<lpage>183</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0707661</pub-id>
+<pub-id pub-id-type="pmcid">PMC2268041</pub-id><pub-id pub-id-type="pmid">18246096</pub-id></mixed-citation></ref><ref id="pro4718-bib-0066"><mixed-citation publication-type="journal" id="pro4718-cit-0066">
+<string-name name-style="western">
+<surname>Millar</surname>
+<given-names>NS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harkness</surname>
+<given-names>PC</given-names>
+</string-name>. <article-title>Assembly and trafficking of nicotinic acetylcholine receptors (review)</article-title>. <source>Mol Membr Biol</source>. <year>2008</year>;<volume>25</volume>(<issue>4</issue>):<fpage>279</fpage>–<lpage>292</lpage>. <pub-id pub-id-type="doi">10.1080/09687680802035675</pub-id>
+<pub-id pub-id-type="pmid">18446614</pub-id></mixed-citation></ref><ref id="pro4718-bib-0067"><mixed-citation publication-type="journal" id="pro4718-cit-0067">
+<string-name name-style="western">
+<surname>Miyazawa</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fujiyoshi</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Unwin</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Structure and gating mechanism of the acetylcholine receptor pore</article-title>. <source>Nature</source>. <year>2003</year>;<volume>423</volume>(<issue>6943</issue>):<fpage>949</fpage>–<lpage>955</lpage>. <pub-id pub-id-type="doi">10.1038/nature01748</pub-id>
+<pub-id pub-id-type="pmid">12827192</pub-id></mixed-citation></ref><ref id="pro4718-bib-0068"><mixed-citation publication-type="journal" id="pro4718-cit-0068">
+<string-name name-style="western">
+<surname>Neveu</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Charvet</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fauvin</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cortet</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beech</surname>
+<given-names>RN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cabaret</surname>
+<given-names>J</given-names>
+</string-name>. <article-title>Genetic diversity of levamisole receptor subunits in parasitic nematode species and abbreviated transcripts associated with resistance</article-title>. <source>Pharmacogenet Genomics</source>. <year>2010</year>;<volume>20</volume>(<issue>7</issue>):<fpage>414</fpage>–<lpage>425</lpage>. <pub-id pub-id-type="doi">10.1097/FPC.0b013e328338ac8c</pub-id>
+<pub-id pub-id-type="pmid">20531256</pub-id></mixed-citation></ref><ref id="pro4718-bib-0069"><mixed-citation publication-type="journal" id="pro4718-cit-0069">
+<string-name name-style="western">
+<surname>Nishtala</surname>
+<given-names>SN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mnatsakanyan</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pandhare</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leung</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jansen</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Direct interaction of the resistance to inhibitors of cholinesterase type 3 protein with the serotonin receptor type 3A intracellular domain</article-title>. <source>J Neurochem</source>. <year>2016</year>;<volume>137</volume>(<issue>4</issue>):<fpage>528</fpage>–<lpage>538</lpage>. <pub-id pub-id-type="doi">10.1111/jnc.13578</pub-id>
+<pub-id pub-id-type="pmid">26875553</pub-id><pub-id pub-id-type="pmcid">PMC4860158</pub-id></mixed-citation></ref><ref id="pro4718-bib-0070"><mixed-citation publication-type="journal" id="pro4718-cit-0070">
+<string-name name-style="western">
+<surname>Noonan</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beech</surname>
+<given-names>RN</given-names>
+</string-name>. <article-title>Reconstitution of an N‐AChR from <italic toggle="yes">Brugia malayi</italic> an evolved change in acetylcholine receptor accessory protein requirements in filarial parasites</article-title>. <source>PLoS Pathog</source>. <year>2022</year>;<volume>18</volume>(<issue>11</issue>):<elocation-id>e1010962</elocation-id>. <pub-id pub-id-type="doi">10.1371/journal.ppat.1010962</pub-id>
+<pub-id pub-id-type="pmid">36374934</pub-id><pub-id pub-id-type="pmcid">PMC9714921</pub-id></mixed-citation></ref><ref id="pro4718-bib-0071"><mixed-citation publication-type="journal" id="pro4718-cit-0071">
+<string-name name-style="western">
+<surname>Noviello</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gharpure</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mukhtasimova</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cabuco</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baxter</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Borek</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Structure and gating mechanism of the α7 nicotinic acetylcholine receptor</article-title>. <source>Cell</source>. <year>2021</year>;<volume>184</volume>(<issue>8</issue>):<fpage>2121</fpage>–<lpage>2134.e13</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2021.02.049</pub-id>
+<pub-id pub-id-type="pmid">33735609</pub-id><pub-id pub-id-type="pmcid">PMC8135066</pub-id></mixed-citation></ref><ref id="pro4718-bib-0072"><mixed-citation publication-type="journal" id="pro4718-cit-0072">
+<string-name name-style="western">
+<surname>Pirayesh</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stuebler</surname>
+<given-names>AG</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pandhare</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jansen</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Delineating the site of interaction of the 5‐HT3A receptor with the chaperone protein RIC‐3</article-title>. <source>Biophys J</source>. <year>2020</year>;<volume>118</volume>(<issue>4</issue>):<fpage>934</fpage>–<lpage>943</lpage>. <pub-id pub-id-type="doi">10.1016/j.bpj.2019.11.3380</pub-id>
+<pub-id pub-id-type="pmid">31870537</pub-id><pub-id pub-id-type="pmcid">PMC7036741</pub-id></mixed-citation></ref><ref id="pro4718-bib-0073"><mixed-citation publication-type="journal" id="pro4718-cit-0073">
+<string-name name-style="western">
+<surname>Pons</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sallette</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bourgeois</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taly</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Changeux</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Devillers‐Thiéry</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Critical role of the C‐terminal segment in the maturation and export to the cell surface of the homopentameric α7‐5HT3A receptor</article-title>. <source>Eur J Neurosci</source>. <year>2004</year>;<volume>20</volume>(<issue>8</issue>):<fpage>2022</fpage>–<lpage>2030</lpage>. <pub-id pub-id-type="doi">10.1111/j.1460-9568.2004.03673.x</pub-id>
+<pub-id pub-id-type="pmid">15450081</pub-id></mixed-citation></ref><ref id="pro4718-bib-0074"><mixed-citation publication-type="journal" id="pro4718-cit-0074">
+<string-name name-style="western">
+<surname>Ren</surname>
+<given-names>XQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bin</surname>
+<given-names>CS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Treuil</surname>
+<given-names>MW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mukherjee</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rao</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Braunewell</surname>
+<given-names>KH</given-names>
+</string-name>, et al. <article-title>Structural determinants of α4β2 nicotinic acetylcholine receptor trafficking</article-title>. <source>J Neurosci</source>. <year>2005</year>;<volume>25</volume>(<issue>28</issue>):<fpage>6676</fpage>–<lpage>6686</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.1079-05.2005</pub-id>
+<pub-id pub-id-type="pmid">16014729</pub-id><pub-id pub-id-type="pmcid">PMC6725434</pub-id></mixed-citation></ref><ref id="pro4718-bib-0075"><mixed-citation publication-type="journal" id="pro4718-cit-0075">
+<string-name name-style="western">
+<surname>Reyes‐Ruiz</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ochoa‐de la Paz</surname>
+<given-names>LD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martínez‐Torres</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miledi</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Functional impact of serial deletions at the C‐terminus of the human GABAρ1 receptor</article-title>. <source>Biochim Biophys Acta Biomembr</source>. <year>2010</year>;<volume>1798</volume>(<issue>5</issue>):<fpage>1002</fpage>–<lpage>1007</lpage>. <pub-id pub-id-type="doi">10.1016/j.bbamem.2009.12.021</pub-id>
+<pub-id pub-id-type="pmid">20056107</pub-id></mixed-citation></ref><ref id="pro4718-bib-0076"><mixed-citation publication-type="journal" id="pro4718-cit-0076">
+<string-name name-style="western">
+<surname>Sumikawa</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gehle</surname>
+<given-names>VM</given-names>
+</string-name>. <article-title>Assembly of mutant subunits of the nicotinic acetylcholine receptor lacking the conserved disulfide loop structure</article-title>. <source>J Biol Chem</source>. <year>1992</year>;<volume>267</volume>(<issue>9</issue>):<fpage>6286</fpage>–<lpage>6290</lpage>. <pub-id pub-id-type="doi">10.1016/s0021-9258(18)42693-2</pub-id>
+<pub-id pub-id-type="pmid">1556136</pub-id></mixed-citation></ref><ref id="pro4718-bib-0077"><mixed-citation publication-type="journal" id="pro4718-cit-0077">
+<string-name name-style="western">
+<surname>Sumikawa</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nishizaki</surname>
+<given-names>T</given-names>
+</string-name>. <article-title>The amino acid residues 1‐128 in the α subunit of the nicotinic acetylcholine receptor contain assembly signals</article-title>. <source>Mol Brain Res</source>. <year>1994</year>;<volume>25</volume>(<issue>3–4</issue>):<fpage>257</fpage>–<lpage>264</lpage>. <pub-id pub-id-type="doi">10.1016/0169-328X(94)90161-9</pub-id>
+<pub-id pub-id-type="pmid">7808225</pub-id></mixed-citation></ref><ref id="pro4718-bib-0078"><mixed-citation publication-type="journal" id="pro4718-cit-0078">
+<string-name name-style="western">
+<surname>Tasneem</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Iyer</surname>
+<given-names>LM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jakobsson</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Aravind</surname>
+<given-names>L</given-names>
+</string-name>. <article-title>Identification of the prokaryotic ligand‐gated ion channels and their implications for the mechanisms and origins of animal Cys‐loop ion channels</article-title>. <source>Genome Biol</source>. <year>2005</year>;<volume>6</volume>(<issue>1</issue>):<fpage>1</fpage>–<lpage>12</lpage>. <pub-id pub-id-type="doi">10.1186/gb-2004-6-1-r4</pub-id>
+<pub-id pub-id-type="pmcid">PMC549065</pub-id><pub-id pub-id-type="pmid">15642096</pub-id></mixed-citation></ref><ref id="pro4718-bib-0079"><mixed-citation publication-type="journal" id="pro4718-cit-0079">
+<string-name name-style="western">
+<surname>Touroutine</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fox</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Von Stetina</surname>
+<given-names>SE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burdina</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>
+<given-names>DM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Richmond</surname>
+<given-names>JE</given-names>
+</string-name>. <article-title>Acr‐16 encodes an essential subunit of the levamisole‐resistant nicotinic receptor at the <italic toggle="yes">Caenorhabditis elegans</italic> neuromuscular junction</article-title>. <source>J Biol Chem</source>. <year>2005</year>;<volume>280</volume>(<issue>29</issue>):<fpage>27013</fpage>–<lpage>27021</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M502818200</pub-id>
+<pub-id pub-id-type="pmid">15917232</pub-id></mixed-citation></ref><ref id="pro4718-bib-0080"><mixed-citation publication-type="journal" id="pro4718-cit-0080">
+<string-name name-style="western">
+<surname>Treinin</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>RIC‐3 and nicotinic acetylcholine receptors: biogenesis, properties, and diversity</article-title>. <source>Biotechnol J</source>. <year>2008</year>;<volume>3</volume>(<issue>12</issue>):<fpage>1539</fpage>–<lpage>1547</lpage>. <pub-id pub-id-type="doi">10.1002/biot.200800179</pub-id>
+<pub-id pub-id-type="pmid">18956371</pub-id></mixed-citation></ref><ref id="pro4718-bib-0081"><mixed-citation publication-type="journal" id="pro4718-cit-0081">
+<string-name name-style="western">
+<surname>Unwin</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Acetylcholine receptor channel imaged in the open state</article-title>. <source>Nature</source>. <year>1995</year>;<volume>373</volume>(<issue>6509</issue>):<fpage>37</fpage>–<lpage>43</lpage>. <pub-id pub-id-type="doi">10.1038/373037a0</pub-id>
+<pub-id pub-id-type="pmid">7800037</pub-id></mixed-citation></ref><ref id="pro4718-bib-0082"><mixed-citation publication-type="journal" id="pro4718-cit-0082">
+<string-name name-style="western">
+<surname>Verrall</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hall</surname>
+<given-names>ZW</given-names>
+</string-name>. <article-title>The N‐terminal domains of acetylcholine receptor subunits contain recognition signals for the initial steps of receptor assembly</article-title>. <source>Cell</source>. <year>1992</year>;<volume>68</volume>(<issue>1</issue>):<fpage>23</fpage>–<lpage>31</lpage>. <pub-id pub-id-type="doi">10.1016/0092-8674(92)90203-O</pub-id>
+<pub-id pub-id-type="pmid">1370654</pub-id></mixed-citation></ref><ref id="pro4718-bib-0083"><mixed-citation publication-type="journal" id="pro4718-cit-0083">
+<string-name name-style="western">
+<surname>Vicente‐Agullo</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rovira</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sala</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sala</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rodriguez‐Ferrer</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Campos‐Caro</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>Multiple roles of the conserved key residue arginine 209 in neuronal nicotinic receptors</article-title>. <source>Biochemistry</source>. <year>2001</year>;<volume>40</volume>(<issue>28</issue>):<fpage>8300</fpage>–<lpage>8306</lpage>. <pub-id pub-id-type="doi">10.1021/bi010087g</pub-id>
+<pub-id pub-id-type="pmid">11444976</pub-id></mixed-citation></ref><ref id="pro4718-bib-0084"><mixed-citation publication-type="journal" id="pro4718-cit-0084">
+<string-name name-style="western">
+<surname>Walsh</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roh</surname>
+<given-names>SH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gharpure</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morales‐Perez</surname>
+<given-names>CL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Teng</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hibbs</surname>
+<given-names>RE</given-names>
+</string-name>. <article-title>Structural principles of distinct assemblies of the human α4β2 nicotinic receptor</article-title>. <source>Nature</source>. <year>2018</year>;<volume>557</volume>(<issue>7704</issue>):<fpage>261</fpage>–<lpage>265</lpage>. <pub-id pub-id-type="doi">10.1038/s41586-018-0081-7</pub-id>
+<pub-id pub-id-type="pmid">29720657</pub-id><pub-id pub-id-type="pmcid">PMC6132059</pub-id></mixed-citation></ref><ref id="pro4718-bib-0085"><mixed-citation publication-type="journal" id="pro4718-cit-0085">
+<string-name name-style="western">
+<surname>Walstab</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hammer</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lasitschka</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Möller</surname>
+<given-names>D</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Connolly</surname>
+<given-names>CN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rappold</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>RIC‐3 exclusively enhances the surface expression of human homomeric 5‐hydroxytryptamine type 3A (5‐HT3A) receptors despite direct interactions with 5‐HT3A, ‐C, ‐D, and ‐E subunits</article-title>. <source>J Biol Chem</source>. <year>2010</year>;<volume>285</volume>(<issue>35</issue>):<fpage>26956</fpage>–<lpage>26965</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M110.122838</pub-id>
+<pub-id pub-id-type="pmid">20522555</pub-id><pub-id pub-id-type="pmcid">PMC2930695</pub-id></mixed-citation></ref><ref id="pro4718-bib-0086"><mixed-citation publication-type="journal" id="pro4718-cit-0086">
+<string-name name-style="western">
+<surname>Wanamaker</surname>
+<given-names>CP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>WN</given-names>
+</string-name>. <article-title>N‐linked glycosylation is required for nicotinic receptor assembly but not for subunit associations with calnexin</article-title>. <source>J Biol Chem</source>. <year>2005</year>;<volume>280</volume>(<issue>40</issue>):<fpage>33800</fpage>–<lpage>33810</lpage>.<pub-id pub-id-type="pmid">16091366</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1074/jbc.M501813200</pub-id><pub-id pub-id-type="pmcid">PMC2373277</pub-id></mixed-citation></ref><ref id="pro4718-bib-0087"><mixed-citation publication-type="journal" id="pro4718-cit-0087">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>JM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yao</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Viroonchatapan</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rothe</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>ZZ</given-names>
+</string-name>. <article-title>A transmembrane motif governs the surface trafficking of nicotinic acetylcholine receptors</article-title>. <source>Nat Neurosci</source>. <year>2002</year>;<volume>5</volume>(<issue>10</issue>):<fpage>963</fpage>–<lpage>970</lpage>. <pub-id pub-id-type="doi">10.1038/nn918</pub-id>
+<pub-id pub-id-type="pmid">12219096</pub-id></mixed-citation></ref><ref id="pro4718-bib-0088"><mixed-citation publication-type="journal" id="pro4718-cit-0088">
+<string-name name-style="western">
+<surname>Wang</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yao</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tang</surname>
+<given-names>XQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>ZZ</given-names>
+</string-name>. <article-title>Mouse RIC‐3, an endoplasmic reticulum chaperone, promotes assembly of the α7 acetylcholine receptor through a cytoplasmic coiled‐coil domain</article-title>. <source>J Neurosci</source>. <year>2009</year>;<volume>29</volume>(<issue>40</issue>):<fpage>12625</fpage>–<lpage>12635</lpage>. <pub-id pub-id-type="doi">10.1523/JNEUROSCI.1776-09.2009</pub-id>
+<pub-id pub-id-type="pmid">19812337</pub-id><pub-id pub-id-type="pmcid">PMC3849731</pub-id></mixed-citation></ref><ref id="pro4718-bib-0089"><mixed-citation publication-type="journal" id="pro4718-cit-0089">
+<string-name name-style="western">
+<surname>Williams</surname>
+<given-names>ME</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burton</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Urrutia</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shcherbatko</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chavez‐Noriega</surname>
+<given-names>LE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen</surname>
+<given-names>CJ</given-names>
+</string-name>, et al. <article-title>Ric‐3 promotes functional expression of the nicotinic acetylcholine receptor α7 subunit in mammalian cells</article-title>. <source>J Biol Chem</source>. <year>2005</year>;<volume>280</volume>(<issue>2</issue>):<fpage>1257</fpage>–<lpage>1263</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M410039200</pub-id>
+<pub-id pub-id-type="pmid">15504725</pub-id></mixed-citation></ref><ref id="pro4718-bib-0090"><mixed-citation publication-type="journal" id="pro4718-cit-0090">
+<string-name name-style="western">
+<surname>Zarkadas</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pebay‐Peyroula</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>MJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schoehn</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uchański</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steyaert</surname>
+<given-names>J</given-names>
+</string-name>, et al. <article-title>Conformational transitions and ligand‐binding to a muscle‐type nicotinic acetylcholine receptor</article-title>. <source>Neuron</source>. <year>2022</year>;<volume>110</volume>(<issue>8</issue>):<fpage>1358</fpage>–<lpage>1370.e5</lpage>. <pub-id pub-id-type="doi">10.1016/j.neuron.2022.01.013</pub-id>
+<pub-id pub-id-type="pmid">35139364</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

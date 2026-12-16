@@ -1,0 +1,1067 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article id="eph70440" xml:lang="en" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Exp Physiol</journal-id><journal-id journal-id-type="iso-abbrev">Exp Physiol</journal-id><journal-id journal-id-type="pmc-domain-id">4417</journal-id><journal-id journal-id-type="pmc-domain">expphys</journal-id><journal-id journal-id-type="nlm-id">9002940</journal-id><journal-id journal-id-type="publisher-id">EPH</journal-id><journal-title-group><journal-title>Experimental Physiology</journal-title></journal-title-group><issn pub-type="ppub">0958-0670</issn><issn pub-type="epub">1469-445X</issn><publisher><publisher-name>Wiley</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC13502958</article-id><article-id pub-id-type="pmcid-ver">PMC13502958.2</article-id><article-id pub-id-type="pmcaid">13502958</article-id><article-id pub-id-type="pmcaiid">13630179</article-id><article-id pub-id-type="pmid">42636425</article-id><article-id pub-id-type="doi">10.1113/EP093999</article-id><article-id pub-id-type="publisher-id">EPH70440</article-id><article-version article-version-type="pmc-version">2</article-version><article-categories><subj-group subj-group-type="overline"><subject>Research Article</subject></subj-group><subj-group subj-group-type="heading"><subject>RESEARCH ARTICLE</subject><subj-group subj-group-type="heading"><subject>MUSCLE</subject><subj-group subj-group-type="heading"><subject>Editor's Pick</subject></subj-group></subj-group></subj-group></article-categories><title-group><article-title>Multi‐omics identifies promoter methylation and gene expression changes associated with human skeletal muscle atrophy</article-title><alt-title alt-title-type="left-running-head">THOMPSON <sc>et al.</sc>
+</alt-title></title-group><contrib-group><contrib id="eph70440-cr-0001" contrib-type="author"><name name-style="western"><surname>Thompson</surname><given-names initials="JLM">Jamie‐Lee M.</given-names></name><xref rid="eph70440-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="eph70440-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><xref rid="eph70440-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="eph70440-cr-0002" contrib-type="author"><name name-style="western"><surname>Doering</surname><given-names initials="TM">Thomas M.</given-names></name><xref rid="eph70440-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref></contrib><contrib id="eph70440-cr-0003" contrib-type="author"><name name-style="western"><surname>Budiono</surname><given-names initials="BP">Boris P.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-1189-739X</contrib-id><xref rid="eph70440-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="eph70440-cr-0004" contrib-type="author"><name name-style="western"><surname>Mackenzie‐Shalders</surname><given-names initials="KL">Kristen L.</given-names></name><xref rid="eph70440-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="eph70440-cr-0005" contrib-type="author"><name name-style="western"><surname>Ashton</surname><given-names initials="KJ">Kevin J.</given-names></name><xref rid="eph70440-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="eph70440-cr-0006" contrib-type="author"><name name-style="western"><surname>Dunn</surname><given-names initials="PJ">Paul J.</given-names></name><xref rid="eph70440-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref></contrib><contrib id="eph70440-cr-0007" contrib-type="author" corresp="yes"><name name-style="western"><surname>Coffey</surname><given-names initials="VG">Vernon G.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0001-6837-1906</contrib-id><xref rid="eph70440-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><address><email>vcoffey@bond.edu.au</email></address></contrib></contrib-group><aff id="eph70440-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Bond Institute of Health and Sport and Faculty of Health Sciences and Medicine</named-content>
+<institution>Bond University</institution>
+<city>Gold Coast</city>
+<named-content content-type="country-part">Queensland</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="eph70440-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Victor Chang Cardiac Research Institute, Darlinghurst</institution>
+<city>Sydney</city>
+<country country="AU">Australia</country>
+</aff><aff id="eph70440-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>University of New South Wales</institution>
+<city>Sydney</city>
+<named-content content-type="country-part">New South Wales</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="eph70440-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">School of Health</named-content>
+<named-content content-type="organisation-division">Medical and Applied Sciences</named-content>
+<institution>Central Queensland University</institution>
+<city>Rockhampton</city>
+<named-content content-type="country-part">Queensland</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="eph70440-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<named-content content-type="organisation-division">College of Health and Enablement</named-content>
+<institution>Flinders University</institution>
+<city>Adelaide</city>
+<named-content content-type="country-part">South Australia</named-content>
+<country country="AU">Australia</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>Vernon Coffey, Bond Institute of Health and Sport, Bond University, 2 Promethean Way, Robina, QLD, Australia 4226.<break/> Email: <email>vcoffey@bond.edu.au</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>24</day><month>8</month><year>2026</year></pub-date><pub-date pub-type="collection"><month>10</month><year>2026</year></pub-date><volume>111</volume><issue seq="380">10</issue><issue-id pub-id-type="pmc-issue-id">522654</issue-id><issue-id pub-id-type="doi">10.1113/eph.v111.10</issue-id><fpage>4763</fpage><lpage>4780</lpage><history><date date-type="received"><day>11</day><month>5</month><year>2026</year></date><date date-type="accepted"><day>06</day><month>8</month><year>2026</year></date></history><pub-history><event event-type="pmc-release"><date><day>24</day><month>08</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>02</day><month>10</month><year>2026</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-11-19 10:37:50.057"><day>19</day><month>11</month><year>2026</year></date></event><event event-type="pmc-version" specific-use="live"><article-id pub-id-type="pmcaiid">13502958</article-id><article-id pub-id-type="doi">10.1113/EP093999</article-id><article-version>1</article-version><pub-date><day>24</day><month>08</month><year>2026</year></pub-date></event><event event-type="pmc-version" specific-use="live"><article-id pub-id-type="pmcaiid">13630179</article-id><article-id pub-id-type="doi">10.1113/EP093999</article-id><article-version>2</article-version><pub-date><day>24</day><month>08</month><year>2026</year></pub-date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2026 The Author(s). <italic toggle="yes">Experimental Physiology</italic> published by John Wiley &amp; Sons Ltd on behalf of The Physiological Society.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">http://creativecommons.org/licenses/by/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="EPH-111-4763.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:EPH-111-4763.pdf"/><abstract><title>Abstract</title><p>Skeletal muscle atrophy is a secondary complication in the aetiology of injury and chronic disease. Identifying mechanisms that control muscle mass is necessary to characterise atrophy and develop prevention strategies. We aimed to integrate transcriptomic and epigenomic data to identify key regulatory pathways controlled by promoter DNA methylation during muscle unloading. Twenty‐one healthy men (20–40 years) completed a 4‐week standardised exercise programme prior to a 14‐day knee brace immobilisation with dietary control. Skeletal muscle mass and strength were assessed before and after immobilisation and biopsies were collected (m. vastus lateralis) before, at 3 days, and at completion at 14 days. RNA and DNA were isolated and analysed using Illumina RNA sequencing and DNA methylation 850K EPIC BeadChips. The 14‐day immobilisation decreased muscle mass (∼9%; <italic toggle="yes">P </italic>&lt; 0.0001) and strength (∼16%; <italic toggle="yes">P </italic>&lt; 0.0001). At 3 days, most biological processes (BPs) were upregulated/hypomethylated (157 gene sets); upregulated BPs included cell signalling and protein ubiquitination and downregulated BPs included metabolism. After 14 days, BPs were predominantly downregulated/hypermethylated, including translation and ribosome biogenesis. Across both time points, <italic toggle="yes">HDAC4</italic>, <italic toggle="yes">GADD45A</italic> and <italic toggle="yes">CHRNA1</italic> emerged as methylation‐regulated candidate mediators of atrophy. <italic toggle="yes">HDAC4</italic> and <italic toggle="yes">GADD45A</italic> showed strong correlations primarily at day 3, and <italic toggle="yes">CHRNA1</italic> remained significant at both time points, extending prior observations in animals to human skeletal muscle. We have characterised changes in gene expression related to hypo‐ and hyper‐methylation during muscle unloading in humans. These data extend our understanding of the regulatory processes that occur during skeletal muscle atrophy that, at the individual gene level, may be useful in developing strategies for reducing muscle wasting.</p></abstract><abstract id="eph70440-abs-0001" abstract-type="highlights"><p>
+<list list-type="bullet" id="eph70440-list-0001"><list-item><p>
+<bold>What is the central question of this study?</bold>
+</p><p>What are the characteristics of global gene expression in skeletal muscle in response to limb immobilisation in young men?</p></list-item><list-item><p>
+<bold>What is the main finding and its importance?</bold>
+</p><p>Data obtained support the role of DNA methylation as a regulator of transcription and that methylation appears to impair gene expression for protein synthesis early and later amplify protein breakdown over 14 days of immobilisation. There are associations between methylation and transcription within biological processes as putative molecular targets to mitigate the debilitating impacts of muscle wasting.</p></list-item></list>
+</p></abstract><kwd-group kwd-group-type="author-generated"><kwd id="eph70440-kwd-0001">genetics</kwd><kwd id="eph70440-kwd-0002">unloading</kwd><kwd id="eph70440-kwd-0003">wasting</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source>
+<institution-wrap><institution>Collaborative Research Network for Advancing Exercise and Sport Science</institution></institution-wrap>
+</funding-source><award-id>CRNAESS201202</award-id></award-group></funding-group><counts><fig-count count="7"/><table-count count="3"/><page-count count="18"/><word-count count="9998"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>1 October 2026</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.8.8 mode:remove_FC converted:01.10.2026</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="eph70440-cite-0001">
+<string-name name-style="western">
+<surname>Thompson</surname>, <given-names>J.‐L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Doering</surname>, <given-names>T. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Budiono</surname>, <given-names>B. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mackenzie‐Shalders</surname>, <given-names>K. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ashton</surname>, <given-names>K. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dunn</surname>, <given-names>P. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Coffey</surname>, <given-names>V. G.</given-names>
+</string-name> (<year>2026</year>). <article-title>Multi‐omics identifies promoter methylation and gene expression changes associated with human skeletal muscle atrophy</article-title>. <source>Experimental Physiology</source>, <volume>111</volume>, <fpage>4763</fpage>–<lpage>4780</lpage>. <pub-id pub-id-type="doi">10.1113/EP093999</pub-id>
+<pub-id pub-id-type="pmcid">PMC13502958</pub-id><pub-id pub-id-type="pmid">42636425</pub-id></mixed-citation>
+</p><fn-group><fn id="eph70440-note-0001"><p>Handling Editor: Colleen Deane</p></fn><fn id="eph70440-note-0002"><p>
+<bold>Funding information</bold>
+</p><p>This study was funded by the Collaborative Research Network for Advancing Exercise and Sport Science (CRN‐AESS‐201202) scheme awarded to VGC and KJA by the Department of Education and Training Australia. The funding body played no role in the study design, data collection and analysis, decision to publish, or preparation of the manuscript.</p></fn></fn-group></notes></front><body><sec id="eph70440-sec-0010"><label>1</label><title>INTRODUCTION</title><p>Skeletal muscle atrophy occurs in many different contexts such as bed rest (disuse), ageing (sarcopenia), malnutrition, cachexia and denervation (Cohen et al., <xref rid="eph70440-bib-0013" ref-type="bibr">2015</xref>). Injury is also a common reason for limb immobilisation, and the associated non‐weight‐bearing and extended periods of recovery required during treatment will often result in a loss of 5–8% of muscle mass during short‐term limb immobilisation (Wall &amp; Van Loon, <xref rid="eph70440-bib-0058" ref-type="bibr">2013</xref>). Muscle mass is tightly regulated by interactions between genetic, environmental and behavioural factors. Previous studies have focused on characterising the molecular responses during protein degradation and regulation of the ubiquitin–proteasome system (UPS), and altered protein synthesis through processes regulating the mechanistic target of rapamycin (mTOR)/Akt pathway (Yoon, <xref rid="eph70440-bib-0060" ref-type="bibr">2017</xref>). Together, these pathways are the most well‐characterised mechanisms associated with control of muscle mass, but the precise mechanisms regulating skeletal muscle atrophy remain unclear.</p><p>Most molecular and cellular candidates associated with skeletal muscle atrophy appear to be related to downregulation of mitochondrial and other metabolic pathways in skeletal muscle, including carbohydrate metabolism, fat oxidation, the citric acid cycle, electron transport chain, oxidative phosphorylation, and mitochondrial biogenesis (Abadi et al., <xref rid="eph70440-bib-0001" ref-type="bibr">2009</xref>; Doering et al., <xref rid="eph70440-bib-0017" ref-type="bibr">2022</xref>; Koopman et al., <xref rid="eph70440-bib-0031" ref-type="bibr">2014</xref>; Powers &amp; Jackson, <xref rid="eph70440-bib-0044" ref-type="bibr">2008</xref>). Other notable downregulated biological processes associated with loss of muscle mass in humans include cell cycle regulation, cell growth and stress response (Chen et al., <xref rid="eph70440-bib-0011" ref-type="bibr">2007</xref>). The role of DNA methylation as an epigenetic regulator of muscle atrophy has received less attention, but hypomethylated candidate genes <italic toggle="yes">Ubr5</italic>, <italic toggle="yes">Trim63</italic>, <italic toggle="yes">Fbxo32</italic> and <italic toggle="yes">Chrna1</italic> have been identified after 3 days and 14 days of atrophy in rats (Fisher et al., <xref rid="eph70440-bib-0022" ref-type="bibr">2017</xref>; Seaborne et al., <xref rid="eph70440-bib-0050" ref-type="bibr">2019</xref>). In humans, increased <italic toggle="yes">PPARGC1A</italic> DNA methylation has been observed following 10 days of bed rest, and methylation levels did not return to baseline after 4 weeks of aerobic exercise training (Alibegovic et al., <xref rid="eph70440-bib-0002" ref-type="bibr">2010</xref>). In addition, a sarcopenia study in women aged 65–80 employing EPIC methylation arrays identified methylation changes in pathways such as muscle function, actin cytoskeleton organisation and energy metabolism (He et al., <xref rid="eph70440-bib-0027" ref-type="bibr">2019</xref>). Accordingly, it seems plausible that DNA methylation is an important regulator of muscle atrophy.</p><p>Individual omic datasets from the transcriptome and methylome provide novel data, but the advent of multi‐omic tools now provides the ability to integrate these datasets to provide new information on the interactions between different regulatory systems. Therefore, integrative analysis of multi‐omics data can provide new understanding of the relationship between promoter methylation and mRNA expression at the omic scale. While prior work has begun to examine concurrent methylome and transcriptome changes in human skeletal muscle (Blocquiaux et al., <xref rid="eph70440-bib-0006" ref-type="bibr">2021</xref>), these studies have been constrained by small sample sizes (<italic toggle="yes">n</italic> = 5–6) and were not specifically designed to characterise the early time course of immobilisation‐induced atrophy. The present study is, to our knowledge, the first to perform a fully integrated, paired analysis of the promoter methylome and transcriptome at defined time points during progressive limb immobilisation in humans, with a highly controlled study design and sample size (<italic toggle="yes">n</italic> = 21) that affords a worthwhile characterisation of the regulatory landscape of muscle atrophy. Accordingly, the aim of this study was to utilise multi‐omic interrogation of transcriptome and methylation data to identify key regulatory pathways associated with human skeletal muscle atrophy during unloading.</p></sec><sec id="eph70440-sec-0020"><label>2</label><title>METHODS</title><sec id="eph70440-sec-0030"><label>2.1</label><title>Ethical approval</title><p>Prior to commencing the study each participant underwent an initial assessment with a member of the research team to determine their suitability for the study and to provide their written informed consent. Ethical approval for the study was obtained from the Bond University Human Research Ethics Committee (HREC reference: 0000015478) and conformed to the standards set by the <italic toggle="yes">Declaration of Helsinki</italic>. The study was prospectively registered as a clinical trial with the Australian New Zealand Clinical Trials Registry (ACTRN12616001399482).</p></sec><sec id="eph70440-sec-0040"><label>2.2</label><title>Participants</title><p>Twenty‐one healthy men aged 20–40 years volunteered to participate in this study (mean age 26.0 ± 5.7 years, body mass 81.0 ± 11.6 kg, height 179.5 ± 6.8 cm, peak oxygen uptake (<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-1" display="inline"><mml:mrow><mml:msub><mml:mover accent="true"><mml:mi>V</mml:mi><mml:mo>˙</mml:mo></mml:mover><mml:mrow><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi>peak</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>) 42.8 ± 6.9 mL kg min<sup>−1</sup>, unilateral leg press 3 repetition maximum (3RM) strength 130.4 ± 26.0 kg). The inclusion criteria were that the participants were between 20 and 40 years old and had been regularly exercising (3–5 times per week) for at least 6 months leading up to their commencement in the study.</p></sec><sec id="eph70440-sec-0050"><label>2.3</label><title>Study design</title><p>The study was undertaken over an ∼8 week period and included (i) preliminary testing for exercise prescription, (ii) a 28 day standardised exercise training period, (iii) a 21 day dietary control period beginning 7 days before knee brace immobilisation, (iv) pre‐immobilisation testing of anthropometry and muscular strength, (v) 14 days’ knee‐brace leg immobilisation with skeletal muscle biopsies obtained on day 0, 3 and 14, and (vi) post‐immobilisation testing of anthropometry, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-2" display="inline"><mml:mrow><mml:msub><mml:mover accent="true"><mml:mi>V</mml:mi><mml:mo>˙</mml:mo></mml:mover><mml:mrow><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi>peak</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> and muscular strength.</p><p>The study was undertaken with men to minimise biological variability in epigenomic and transcriptomic outcomes. Emerging evidence from animal models suggests that transcriptomic profiles during the onset of disuse‐induced atrophy may diverge substantially between sexes, with distinct patterns of proteasomal, mitochondrial and myogenic gene regulation observed in male and female mice (Tsitkanou et al., <xref rid="eph70440-bib-0057" ref-type="bibr">2023</xref>). Given that sex‐based differences in baseline DNA methylation have been shown in skeletal muscle and may modulate the epigenetic response to unloading, restricting this initial characterisation to male participants was considered necessary to establish a controlled reference dataset (Landen et al., <xref rid="eph70440-bib-0033" ref-type="bibr">2021</xref>).</p></sec><sec id="eph70440-sec-0060"><label>2.4</label><title>Standardisation of exercise training and dietary control</title><p>The 4‐week standardised exercise period prior to knee brace immobilisation was employed to normalise the relative training stimulus for all participants before inducing muscle atrophy. Baseline testing for the exercise prescription included unilateral three repetition maximum (3RM) testing of muscular strength, and a bilateral incremental cycling test to volitional fatigue to establish an estimate of peak oxygen uptake (<mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-3" display="inline"><mml:mrow><mml:msub><mml:mover accent="true"><mml:mi>V</mml:mi><mml:mo>˙</mml:mo></mml:mover><mml:mrow><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi>peak</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math>). There was no difference in 3RM leg strength, which was closely matched between limbs (group mean: right 130.7 ± 25.6 kg versus left 130.4 ± 26.0 kg). Diet control was for 3 weeks’ duration, commencing 1 week before immobilisation and continuing until the last day of immobilisation. A commercial meal delivery system (direct to home) was contracted (24% protein; Light n’ Easy, Brisbane, Australia). Details of the physiological testing, 4‐week standardised training programme and dietary control have been previously described (Doering et al., <xref rid="eph70440-bib-0017" ref-type="bibr">2022</xref>).</p></sec><sec id="eph70440-sec-0070"><label>2.5</label><title>Limb immobilisation, MRI and DXA scans</title><p>A commercial leg brace (X‐ACT DonJoy Orthopedics, Lewisville, TX, USA) was fitted to the left leg and fully locked (60° knee flexion) preventing movement over the 2‐week immobilisation period. Unique cable ties were also fitted to ensure the brace could not be removed without being detected. Forearm crutches were provided to enable participant ambulation during the immobilisation period without weight‐bearing on the immobilised leg.</p><p>The knee brace immobilisation model employed in this study closely approximates the period of restricted limb loading that commonly follows musculoskeletal injury (including ligament reconstruction, fracture management, and orthopaedic surgery) where enforced non‐weight‐bearing and immobilisation for several weeks is standard clinical practice (Wall &amp; Van Loon, <xref rid="eph70440-bib-0058" ref-type="bibr">2013</xref>). Understanding the molecular mechanisms underpinning atrophy in this context is therefore directly translatable to improving recovery strategies in clinical and sports medicine settings.</p><p>Briefly, participants underwent DXA scanning (Lunar Prodigy, GE Medical Systems Lunar, Madison, WI, USA) and MRI (3T Magnetom Skyra, Siemens Healthineers, Forchheim, Germany) following an overnight fast. Vastus muscle group and quadriceps femoris cross‐sectional area (CSA; cm<sup>2</sup>) was measured on the middle scan by manual tracing (OsiriX Lite 8.0, Pixmeo, Bernex, Switzerland) (Rosset et al., <xref rid="eph70440-bib-0046" ref-type="bibr">2004</xref>). Additional details on scanning methodology for the present study have been published previously (Doering et al., <xref rid="eph70440-bib-0017" ref-type="bibr">2022</xref>).</p></sec><sec id="eph70440-sec-0080"><label>2.6</label><title>Sample collection and RNA extraction</title><p>Muscle biopsies were taken in the early morning after an overnight fast from the left leg vastus lateralis with the biopsy site located midway between the superior border of the patella and the inguinal fold on the lateral aspect of the leg. Biopsies were taken via a separate incision from distal to proximal. Immediately after removal, the muscle tissue was separated from any visible connective tissue and fat and rinsed with 60% ice‐cold NaCl solution to remove excess blood. The sample was then snap‐frozen in liquid nitrogen and placed into long‐term storage at −80°C. The initial (day 0) biopsy was taken immediately before the participant was fitted with the leg brace; the day 3 biopsy was obtained supine on a plinth with the brace removed and then immediately refitted; the final (day 14) biopsy was taken immediately after the leg brace was removed.</p></sec><sec id="eph70440-sec-0090"><label>2.7</label><title>RNA extraction and sequencing</title><p>Total RNA was isolated from 63 muscle biopsies (21 individuals, 3 time points; 0, 3 and 14 days) using the AllPrep DNA/RNA/miRNA Universal kit (Qiagen, Hilden, Germany) according to manufacturer's instructions. RNA sequencing was performed by the Australian Translational Genomics Centre located at Queensland University of Technology/Translational Research Institute. The TruSeq Stranded Total RNA Library kit with Ribo‐Zero Gold rRNA depletion (Illumina, San Diego, CA, USA) was used for library construction. Samples were pooled and sequenced on a NextSeq 500 system (Illumina) across eight flow cells, generating approximately 62 million paired‐end 2 × 75 bp reads per sample.</p></sec><sec id="eph70440-sec-0100"><label>2.8</label><title>Differential gene expression analysis</title><p>Quality control of the raw FASTQ files was performed using the FastQC software package version 0.11.7. Transcript quantification was performed by quasi‐mapping to the human reference transcriptome (cDNA and ncRNA; Ensembl GRCh38 release 91) using Salmon version 0.9.1 (Patro et al., <xref rid="eph70440-bib-0042" ref-type="bibr">2017</xref>). Transcript level estimates were imported into R/Bioconductor and summarised at the gene level using the tximport package version 1.18.0 (Soneson et al., <xref rid="eph70440-bib-0054" ref-type="bibr">2016</xref>). Genes with a median count per million of &lt;0.5 across all 63 samples were excluded from the analysis. Trimmed mean of <italic toggle="yes">M</italic>‐values (TMM) normalisation was used to correct for composition bias and library size before voom transformation and descriptive statistics. Differential expression analysis using linear modelling and empirical Bayes methods was performed in limma version 3.46.0 (Conesa &amp; Nueda, <xref rid="eph70440-bib-0014" ref-type="bibr">2017</xref>; Ritchie et al., <xref rid="eph70440-bib-0045" ref-type="bibr">2015</xref>). Paired sample comparisons were employed using participant ID as a blocking factor in the design matrix, to compare immobilised (day 3 or day 14) and baseline (day 0) states within participants. The linear model also incorporated RIN as a covariate (mean RIN: 8.2; range: 7.1–9.3). A false discovery rate (FDR; Benjamini–Hochberg) was applied to correct for multiple testing, with statistical significance accepted at FDR &lt; 0.05.</p></sec><sec id="eph70440-sec-0110"><label>2.9</label><title>DNA extraction and methylation arrays</title><p>Genomic DNA was co‐extracted with total RNA. The DNA methylation investigation was performed by the Australian Translational Genomics Centre located at Queensland University of Technology/Translational Research Institute. Each DNA sample underwent bisulfite conversion using the EZ DNA Methylation Kit (Zymo Research, Irvine, CA, USA). Genome‐wide DNA methylation patterns in skeletal muscle were assessed using Infinium Methylation EPIC BeadChips (Illumina).</p></sec><sec id="eph70440-sec-0120"><label>2.10</label><title>Differential methylation analysis</title><p>Channel intensities in IDAT files were analysed using minfi 1.28.0. The distribution of methylation values was assessed using a beta density plot to check for probe type bias. Filtering was performed based on <italic toggle="yes">P</italic>‐value detection (&gt;0.01), beadcount (&lt;3 in at least 5% samples), non‐CpG probes, cross‐reactive probes (McCartney et al., <xref rid="eph70440-bib-0040" ref-type="bibr">2016</xref>; Pidsley et al., <xref rid="eph70440-bib-0043" ref-type="bibr">2016</xref>), and probes containing single nucleotide polymorphisms (SNPs; Zhou et al., <xref rid="eph70440-bib-0066" ref-type="bibr">2017</xref>). The beta‐mixture quantile (BMIQ) method was used to normalise the data (Teschendorff et al., <xref rid="eph70440-bib-0055" ref-type="bibr">2013</xref>). Principal component analysis (PCA) was employed to assess covariates driving variation in the methylation data using the PCAtools package (Blighe, K. &amp; Lun, A., <xref rid="eph70440-bib-0005" ref-type="bibr">2021</xref>). The RUVm (Removing Unwanted Variation for differential methylation) approach in the missMethyl package was used to adjust data for bias, including batch and slide effects (Maksimovic et al., <xref rid="eph70440-bib-0038" ref-type="bibr">2015</xref>). Probes were annotated with Illumina methylation EPIC annotation (Hansen, <xref rid="eph70440-bib-0025" ref-type="bibr">2016</xref>). Promoter methylation of a differentially methylated gene (DMG) was defined by mCSEA as a minimum of five differentially methylated probes within or in close proximity (1500 bp upstream of the transcriptional start site (TSS1500) down to and including the first exon) to a gene promoter (Martorell‐Marugán et al., <xref rid="eph70440-bib-0039" ref-type="bibr">2019</xref>).</p></sec><sec id="eph70440-sec-0130"><label>2.11</label><title>Multi‐omic analysis and data integration</title><p>The mCSEA package (Martorell‐Marugán et al., <xref rid="eph70440-bib-0039" ref-type="bibr">2019</xref>) was used to integrate RNA sequencing and DNA methylation data. This method is used to detect moderate, consistent and coordinated changes in DNA methylation patterns to identify promoter DMGs. Genes present in both the RNA‐seq and DNA methylation datasets were first identified and then integrated using the mCSEAIntegrate function. Pearson's correlation coefficient was then calculated between the paired methylation value and gene expression for any genes located 1500 bp up‐ or downstream of the methylation region. Negative correlations were considered significant at FDR &lt; 0.1 for genes showing promoter hypomethylation and increased gene expression, or vice versa. Gene Ontology (GO) over‐representation analysis (ORA) was used to identify enriched GO biological processes (BPs) for the significant (FDR &lt; 0.1) hypomethylated/upregulated genes and hypermethylated/downregulated genes separately, from each time point comparison (day 3 vs. day 0 and day 14 vs. day 0). These specified lists of genes were assessed for over‐representation against GO‐BP gene sets using clusterProfiler (Yu et al., <xref rid="eph70440-bib-0063" ref-type="bibr">2012</xref>). A moderately permissive threshold (FDR &lt; 0.1, nominal <italic toggle="yes">P</italic> &lt; 0.01), with the gene set size range set to 25–500, was used at the correlation step to accommodate the greater heterogeneity of paired multi‐omic data with false positives controlled downstream by requiring a consistent negative correlation direction and pathway‐level convergence.</p><p>Significant pathways for each time point comparison were imported into Cytoscape using the EnrichmentMap package (Shannon et al., <xref rid="eph70440-bib-0052" ref-type="bibr">2003</xref>). Pathways were clustered using the AutoAnnotate package (Kucera et al., <xref rid="eph70440-bib-0032" ref-type="bibr">2016</xref>). Genes within clusters of interest were further visualised in Cytoscape using the geneMANIA package (Warde‐Farley et al., <xref rid="eph70440-bib-0059" ref-type="bibr">2010</xref>). Interactions were based on co‐expression and the top 20 genes with the highest co‐expression outside of the cluster of interest were included. In addition, genes not expressed within our RNA‐seq dataset were excluded.</p></sec><sec id="eph70440-sec-0140"><label>2.12</label><title>Statistical analysis</title><p>Pre‐ and post‐immobilisation data for 3RM strength, <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-4" display="inline"><mml:mrow><mml:msub><mml:mover accent="true"><mml:mi>V</mml:mi><mml:mo>˙</mml:mo></mml:mover><mml:mrow><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi>peak</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> and skeletal muscle CSA were analysed using a two‐tailed paired Student's <italic toggle="yes">t</italic>‐test. All physiological and genomic data are expressed as means ± standard deviation (SD) and significance was accepted when <italic toggle="yes">P </italic>&lt; 0.05 unless stated otherwise (GraphPad Prism 10, GraphPad Software, Boston, MA, USA). Given emerging studies on the effects of unloading on neuromuscular junction transmission in skeletal muscle (Sarto et al., <xref rid="eph70440-bib-0048" ref-type="bibr">2025</xref>, <xref rid="eph70440-bib-0049" ref-type="bibr">2022</xref>), Pearson correlations were undertaken in R to determine associations between prominent individual expression of genes implicated in formation, maintenance or transmission at the neuromuscular junction and loss of muscle strength (Li et al., <xref rid="eph70440-bib-0035" ref-type="bibr">2018</xref>; Tintignac et al., <xref rid="eph70440-bib-0056" ref-type="bibr">2015</xref>). A whole‐transcriptome screen and leave‐one‐out checks confirmed the main results were not attributable to any single participant.</p></sec></sec><sec id="eph70440-sec-0150"><label>3</label><title>RESULTS</title><sec id="eph70440-sec-0160"><label>3.1</label><title>Phenotype characteristics</title><p>There was a significant decrease in vastus group and quadriceps femoris CSA, and total leg lean mass, after 14 days immobilisation (Doering et al., <xref rid="eph70440-bib-0017" ref-type="bibr">2022</xref>). Specifically, the combined vastus medialis oblique, intermedius and lateralis CSA decreased from 77.63 ± 10.6 to 70.67 ± 10.03 cm<sup>2</sup> (<italic toggle="yes">P </italic>&lt; 0.0001; Figure <xref rid="eph70440-fig-0001" ref-type="fig">1</xref>), quadriceps femoris decreased from 87.02 ± 11.50 to 80.13 ± 10.92 cm<sup>2</sup> (<italic toggle="yes">P </italic>&lt; 0.0001), and the loss of total leg lean mass was 314 ± 370 g (<italic toggle="yes">P</italic> = 0.001 Doering et al., <xref rid="eph70440-bib-0017" ref-type="bibr">2022</xref>). Leg press strength decreased ∼16% following the 14‐day immobilisation (−21.5 ± 11.9 kg; <italic toggle="yes">P </italic>&lt; 0.0001; Figure <xref rid="eph70440-fig-0001" ref-type="fig">1</xref>) and <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML" id="jats-math-5" display="inline"><mml:mrow><mml:msub><mml:mover accent="true"><mml:mi>V</mml:mi><mml:mo>˙</mml:mo></mml:mover><mml:mrow><mml:msub><mml:mi mathvariant="normal">O</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:mi>peak</mml:mi></mml:mrow></mml:msub></mml:mrow></mml:math> was reduced ∼3% (−1.3 ± 2.3 mL kg min<sup>−1</sup>; <italic toggle="yes">P</italic> = 0.0173).</p><fig position="float" fig-type="FIGURE" id="eph70440-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Vastus muscle group cross sectional area (CSA) (a) and leg press three repetition maximum (3RM) (b). Data are the delta change from day 0 to day 14 of knee brace limb immobilisation including mean ± standard deviation and individual response data in the young men (<italic toggle="yes">n</italic>  = 21 participants). *Data were significantly different pre‐to‐post immobilisation at <italic toggle="yes">P</italic> &lt; 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="EPH-111-4763-g003.webp"/></fig></sec><sec id="eph70440-sec-0170"><label>3.2</label><title>Gene expression and promoter methylation integration</title><p>The initial RNA‐seq dataset detected 14,571 genes, of which 79.0% had a matching promoter methylation signal. Genes not present in the methylation dataset (3061; 21.0%) were absent or poorly represented (&lt;5 probes) on the EPIC (850K) array. Conversely, genes with a methylation signal (4923) but absent in the RNA‐seq dataset were either not expressed in skeletal muscle or not robustly detected at the sequencing depth used. Only genes with a corresponding ENTREZID were included in the methylation dataset (16,433 genes). This resulted in a list of 11,510 mutually identified genes. These paired datasets underwent mCSEA integration analysis, which identified negatively correlated relationships between gene expression and promoter methylation at the sample level.</p><p>Following 3 days of limb immobilisation, 308 negatively correlated genes were identified (FDR &lt; 0.1), while at 14 days post‐immobilisation, 380 negatively correlated genes were identified. All correlation coefficients indicated at least a moderate negative correlation (<italic toggle="yes">r</italic> ≤ −0.4). Of these negatively correlated genes, 71 genes were shared between these two time points. At day 3 the distribution of correlated genes was skewed more towards upregulated/hypomethylated genes (191 genes; 62.0%) compared with downregulated/hypermethylated genes (117 genes; 38.0%). By day 14 the distribution of genes was essentially uniform, 194 upregulated/hypomethylated genes and 186 downregulated/hypermethylated genes.</p><p>The top 10 genes at day 3 and day 14 showed a moderate (&gt;−0.6) negative correlation (Tables <xref rid="eph70440-tbl-0001" ref-type="table">1</xref> and <xref rid="eph70440-tbl-0002" ref-type="table">2</xref>) and several were genes associated with skeletal muscle atrophy (<italic toggle="yes">HDAC4</italic>, <italic toggle="yes">GADD45A</italic> and <italic toggle="yes">CHRNA1</italic>). These three key atrogenes (<italic toggle="yes">HDAC4</italic>, <italic toggle="yes">GADD45A</italic> and <italic toggle="yes">CHRNA1</italic>) appear to be regulated by DNA methylation, specifically hypomethylation, leading to upregulation of gene expression at day 3 (Figure <xref rid="eph70440-fig-0002" ref-type="fig">2</xref>). However, further interrogation employing an expanded list of putative atrogenes showed most did not have a negative correlation between promoter methylation and gene expression (Table <xref rid="eph70440-tbl-0003" ref-type="table">3</xref>), but five were negatively correlated at day 3 and nine at day 14 (Table <xref rid="eph70440-tbl-0002" ref-type="table">2</xref>). At day 3 these included <italic toggle="yes">CHRNA1</italic>, <italic toggle="yes">GADD45A</italic> and <italic toggle="yes">HDAC4</italic>, as well as <italic toggle="yes">AKT1</italic> (translation; Figure <xref rid="eph70440-fig-0002" ref-type="fig">2</xref>) and <italic toggle="yes">TRIM55</italic> (proteolysis). At day 14 significantly correlated genes were primarily implicated in translation (<italic toggle="yes">AKT1</italic>, <italic toggle="yes">EIF3F</italic>, <italic toggle="yes">EIF3K</italic>, <italic toggle="yes">EIF4EBP2</italic>) and proteolysis (<italic toggle="yes">FBXO30</italic>, <italic toggle="yes">FBXO31</italic>, <italic toggle="yes">MSTN</italic>, <italic toggle="yes">TRIM45</italic>), while <italic toggle="yes">CHRNA1</italic> also remained significantly correlated at day 14.  Day 14 correlations showed a positive association between only <italic toggle="yes">MUSK</italic> (<italic toggle="yes">r</italic> = 0.47, <italic toggle="yes">P</italic> = 0.0322), <italic toggle="yes">AGRN</italic> (<italic toggle="yes">r</italic> = 0.45, <italic toggle="yes">P</italic> = 0.0408) and <italic toggle="yes">COL13A1</italic> (<italic toggle="yes">r</italic> = 0.56, <italic toggle="yes">P</italic> = 0.00761) with neuromuscular strength (Figure <xref rid="eph70440-fig-0003" ref-type="fig">3</xref>).</p><table-wrap position="float" id="eph70440-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Top 10 up‐ and downregulated, negatively correlated genes at day 3 between transcriptomic and epigenetic datasets.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">
+<p>Gene</p>
+<p>symbol</p>
+</th><th align="left" rowspan="1" colspan="1">Correlation coefficient </th><th align="left" rowspan="1" colspan="1">FDR </th><th align="left" rowspan="1" colspan="1">
+<p>Gene expression</p>
+<p>(logFC)</p>
+</th><th align="left" rowspan="1" colspan="1">Methylation (NES) </th><th align="left" rowspan="1" colspan="1">No. of leading edge probes </th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Up </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">RAB30</italic> </td><td align="left" rowspan="1" colspan="1">−0.710 </td><td align="left" rowspan="1" colspan="1">0.000189 </td><td align="left" rowspan="1" colspan="1">0.554 </td><td align="left" rowspan="1" colspan="1">−1.573 </td><td align="left" rowspan="1" colspan="1">14/53 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">MAP3K14</italic> </td><td align="left" rowspan="1" colspan="1">−0.709 </td><td align="left" rowspan="1" colspan="1">0.000189 </td><td align="left" rowspan="1" colspan="1">0.694 </td><td align="left" rowspan="1" colspan="1">−1.938 </td><td align="left" rowspan="1" colspan="1">9/28 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">HDAC4</italic> </td><td align="left" rowspan="1" colspan="1">−0.708 </td><td align="left" rowspan="1" colspan="1">0.000189 </td><td align="left" rowspan="1" colspan="1">0.977 </td><td align="left" rowspan="1" colspan="1">−0.750 </td><td align="left" rowspan="1" colspan="1">18/73 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">GADD45A</italic> </td><td align="left" rowspan="1" colspan="1">−0.705 </td><td align="left" rowspan="1" colspan="1">0.000193 </td><td align="left" rowspan="1" colspan="1">1.428 </td><td align="left" rowspan="1" colspan="1">−1.493 </td><td align="left" rowspan="1" colspan="1">7/10 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FAM219A</italic> </td><td align="left" rowspan="1" colspan="1">−0.700 </td><td align="left" rowspan="1" colspan="1">0.000220 </td><td align="left" rowspan="1" colspan="1">0.356 </td><td align="left" rowspan="1" colspan="1">−1.006 </td><td align="left" rowspan="1" colspan="1">2/6 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">DVL3</italic> </td><td align="left" rowspan="1" colspan="1">−0.696 </td><td align="left" rowspan="1" colspan="1">0.000224 </td><td align="left" rowspan="1" colspan="1">0.254 </td><td align="left" rowspan="1" colspan="1">−1.443 </td><td align="left" rowspan="1" colspan="1">2/6 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">MAP4</italic> </td><td align="left" rowspan="1" colspan="1">−0.681 </td><td align="left" rowspan="1" colspan="1">0.000400 </td><td align="left" rowspan="1" colspan="1">0.404 </td><td align="left" rowspan="1" colspan="1">−1.737 </td><td align="left" rowspan="1" colspan="1">7/28 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">NNAT</italic> </td><td align="left" rowspan="1" colspan="1">−0.680 </td><td align="left" rowspan="1" colspan="1">0.000400 </td><td align="left" rowspan="1" colspan="1">0.935 </td><td align="left" rowspan="1" colspan="1">−1.903 </td><td align="left" rowspan="1" colspan="1">24/105 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CHRNA1</italic> </td><td align="left" rowspan="1" colspan="1">−0.675 </td><td align="left" rowspan="1" colspan="1">0.000442 </td><td align="left" rowspan="1" colspan="1">1.505 </td><td align="left" rowspan="1" colspan="1">−1.547 </td><td align="left" rowspan="1" colspan="1">3/7 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ARNT</italic> </td><td align="left" rowspan="1" colspan="1">−0.674 </td><td align="left" rowspan="1" colspan="1">0.000442 </td><td align="left" rowspan="1" colspan="1">0.246 </td><td align="left" rowspan="1" colspan="1">−1.466 </td><td align="left" rowspan="1" colspan="1">4/13 </td></tr><tr><td align="left" rowspan="1" colspan="1">Down </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ZNF256</italic> </td><td align="left" rowspan="1" colspan="1">−0.437 </td><td align="left" rowspan="1" colspan="1">0.0875 </td><td align="left" rowspan="1" colspan="1">−0.251 </td><td align="left" rowspan="1" colspan="1">0.926 </td><td align="left" rowspan="1" colspan="1">7/13 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIB1</italic> </td><td align="left" rowspan="1" colspan="1">−0.452 </td><td align="left" rowspan="1" colspan="1">0.0718 </td><td align="left" rowspan="1" colspan="1">−0.687 </td><td align="left" rowspan="1" colspan="1">0.885 </td><td align="left" rowspan="1" colspan="1">5/19 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SLC30A9</italic> </td><td align="left" rowspan="1" colspan="1">−0.535 </td><td align="left" rowspan="1" colspan="1">0.0172 </td><td align="left" rowspan="1" colspan="1">−0.227 </td><td align="left" rowspan="1" colspan="1">0.880 </td><td align="left" rowspan="1" colspan="1">7/12 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PRSS23</italic> </td><td align="left" rowspan="1" colspan="1">−0.551 </td><td align="left" rowspan="1" colspan="1">0.0127 </td><td align="left" rowspan="1" colspan="1">−0.496 </td><td align="left" rowspan="1" colspan="1">1.270 </td><td align="left" rowspan="1" colspan="1">3/15 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">LOC728024</italic> </td><td align="left" rowspan="1" colspan="1">−0.458 </td><td align="left" rowspan="1" colspan="1">0.0665 </td><td align="left" rowspan="1" colspan="1">−0.153 </td><td align="left" rowspan="1" colspan="1">0.834 </td><td align="left" rowspan="1" colspan="1">3/6 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FLYWCH2</italic> </td><td align="left" rowspan="1" colspan="1">−0.592 </td><td align="left" rowspan="1" colspan="1">0.00586 </td><td align="left" rowspan="1" colspan="1">−0.500 </td><td align="left" rowspan="1" colspan="1">0.717 </td><td align="left" rowspan="1" colspan="1">8/19 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">COMTD1</italic> </td><td align="left" rowspan="1" colspan="1">−0.481 </td><td align="left" rowspan="1" colspan="1">0.0464 </td><td align="left" rowspan="1" colspan="1">−0.522 </td><td align="left" rowspan="1" colspan="1">1.753 </td><td align="left" rowspan="1" colspan="1">7/9 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FAM43A</italic> </td><td align="left" rowspan="1" colspan="1">−0.486 </td><td align="left" rowspan="1" colspan="1">0.0429 </td><td align="left" rowspan="1" colspan="1">−0.395 </td><td align="left" rowspan="1" colspan="1">1.346 </td><td align="left" rowspan="1" colspan="1">12/20 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ZNF337‐AS1</italic> </td><td align="left" rowspan="1" colspan="1">−0.472 </td><td align="left" rowspan="1" colspan="1">0.0531 </td><td align="left" rowspan="1" colspan="1">−0.180 </td><td align="left" rowspan="1" colspan="1">1.016 </td><td align="left" rowspan="1" colspan="1">3/5 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">NANP</italic> </td><td align="left" rowspan="1" colspan="1">−0.518 </td><td align="left" rowspan="1" colspan="1">0.0234 </td><td align="left" rowspan="1" colspan="1">−0.180 </td><td align="left" rowspan="1" colspan="1">1.204 </td><td align="left" rowspan="1" colspan="1">6/17 </td></tr></tbody></table><table-wrap-foot><fn id="eph70440-tbl1-note-0001"><p>Abbreviations: FC, fold change; FDR, false discovery rate; NES, normalised enrichment score.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><table-wrap position="float" id="eph70440-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Pearson's correlation for atrogenes of interest at day 3 and day 14 transcriptomic and epigenetic datasets.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr><th rowspan="2" align="left" colspan="1">Gene symbol</th><th colspan="2" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Day 3</th><th colspan="2" style="border-bottom:solid 1px #000000" align="left" rowspan="1">Day 14</th><th rowspan="2" align="left" colspan="1">No. of leading edge probes</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Correlation</th><th align="left" rowspan="1" colspan="1">FDR</th><th align="left" rowspan="1" colspan="1">Correlation</th><th align="left" rowspan="1" colspan="1">FDR</th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">AKT1</italic> </td><td align="left" rowspan="1" colspan="1">−<bold>0.475</bold> </td><td align="left" rowspan="1" colspan="1">0.050 </td><td align="left" rowspan="1" colspan="1">−<bold>0.423</bold> </td><td align="left" rowspan="1" colspan="1">0.093 </td><td align="left" rowspan="1" colspan="1">11/19 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CHRNA1</italic> </td><td align="left" rowspan="1" colspan="1">−<bold>0.675</bold> </td><td align="left" rowspan="1" colspan="1">0.0004 </td><td align="left" rowspan="1" colspan="1">−<bold>0.639</bold> </td><td align="left" rowspan="1" colspan="1">0.003 </td><td align="left" rowspan="1" colspan="1">3/7 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">EIF3F</italic> </td><td align="left" rowspan="1" colspan="1">−0.094 </td><td align="left" rowspan="1" colspan="1">0.870 </td><td align="left" rowspan="1" colspan="1">−<bold>0.437</bold> </td><td align="left" rowspan="1" colspan="1">0.080 </td><td align="left" rowspan="1" colspan="1">6/14 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">EIF3K</italic> </td><td align="left" rowspan="1" colspan="1">−0.308 </td><td align="left" rowspan="1" colspan="1">0.326 </td><td align="left" rowspan="1" colspan="1">
+<bold>0.513</bold> </td><td align="left" rowspan="1" colspan="1">0.019 </td><td align="left" rowspan="1" colspan="1">11/14 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">EIF4A2</italic> </td><td align="left" rowspan="1" colspan="1">−0.119 </td><td align="left" rowspan="1" colspan="1">0.827 </td><td align="left" rowspan="1" colspan="1">0.018 </td><td align="left" rowspan="1" colspan="1">0.968 </td><td align="left" rowspan="1" colspan="1">4/9 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">EIF4EBP1</italic> </td><td align="left" rowspan="1" colspan="1">0.199 </td><td align="left" rowspan="1" colspan="1">0.622 </td><td align="left" rowspan="1" colspan="1">−0.386 </td><td align="left" rowspan="1" colspan="1">0.136 </td><td align="left" rowspan="1" colspan="1">5/10 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">EIF4EBP2</italic> </td><td align="left" rowspan="1" colspan="1">0.121 </td><td align="left" rowspan="1" colspan="1">0.810 </td><td align="left" rowspan="1" colspan="1">−<bold>0.436</bold> </td><td align="left" rowspan="1" colspan="1">0.080 </td><td align="left" rowspan="1" colspan="1">3/9 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FBXO21</italic> </td><td align="left" rowspan="1" colspan="1">−0.047 </td><td align="left" rowspan="1" colspan="1">0.945 </td><td align="left" rowspan="1" colspan="1">0.047 </td><td align="left" rowspan="1" colspan="1">0.908 </td><td align="left" rowspan="1" colspan="1">6/11 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FBXO30</italic> </td><td align="left" rowspan="1" colspan="1">−0.406 </td><td align="left" rowspan="1" colspan="1">0.125 </td><td align="left" rowspan="1" colspan="1">
+<bold>0.538</bold> </td><td align="left" rowspan="1" colspan="1">0.013 </td><td align="left" rowspan="1" colspan="1">8/17 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FBXO31</italic> </td><td align="left" rowspan="1" colspan="1">−0.422 </td><td align="left" rowspan="1" colspan="1">0.104 </td><td align="left" rowspan="1" colspan="1">
+<bold>0.531</bold> </td><td align="left" rowspan="1" colspan="1">0.014 </td><td align="left" rowspan="1" colspan="1">9/43 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FBXO32</italic> </td><td align="left" rowspan="1" colspan="1">−0.355 </td><td align="left" rowspan="1" colspan="1">0.214 </td><td align="left" rowspan="1" colspan="1">−0.042 </td><td align="left" rowspan="1" colspan="1">0.915 </td><td align="left" rowspan="1" colspan="1">4/24 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">FBXO36</italic> </td><td align="left" rowspan="1" colspan="1">−0.175 </td><td align="left" rowspan="1" colspan="1">0.708 </td><td align="left" rowspan="1" colspan="1">−0.064 </td><td align="left" rowspan="1" colspan="1">0.866 </td><td align="left" rowspan="1" colspan="1">3/11 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">GADD45A</italic> </td><td align="left" rowspan="1" colspan="1">−<bold>0.705</bold> </td><td align="left" rowspan="1" colspan="1">0.0002 </td><td align="left" rowspan="1" colspan="1">−0.396 </td><td align="left" rowspan="1" colspan="1">0.121 </td><td align="left" rowspan="1" colspan="1">7/10 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">HDAC4</italic> </td><td align="left" rowspan="1" colspan="1">−<bold>0.708</bold> </td><td align="left" rowspan="1" colspan="1">0.0002 </td><td align="left" rowspan="1" colspan="1">−0.241 </td><td align="left" rowspan="1" colspan="1">0.425 </td><td align="left" rowspan="1" colspan="1">18/73 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">MSTN</italic> </td><td align="left" rowspan="1" colspan="1">0.249 </td><td align="left" rowspan="1" colspan="1">0.478 </td><td align="left" rowspan="1" colspan="1">−<bold>0.464</bold> </td><td align="left" rowspan="1" colspan="1">0.057 </td><td align="left" rowspan="1" colspan="1">3/5 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">MYOG</italic> </td><td align="left" rowspan="1" colspan="1">−0.035 </td><td align="left" rowspan="1" colspan="1">0.957 </td><td align="left" rowspan="1" colspan="1">−0.112 </td><td align="left" rowspan="1" colspan="1">0.746 </td><td align="left" rowspan="1" colspan="1">11/13 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIM28</italic> </td><td align="left" rowspan="1" colspan="1">−0.170 </td><td align="left" rowspan="1" colspan="1">0.719 </td><td align="left" rowspan="1" colspan="1">0.043 </td><td align="left" rowspan="1" colspan="1">0.917 </td><td align="left" rowspan="1" colspan="1">9/9 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIM41</italic> </td><td align="left" rowspan="1" colspan="1">−0.301 </td><td align="left" rowspan="1" colspan="1">0.343 </td><td align="left" rowspan="1" colspan="1">−0.005 </td><td align="left" rowspan="1" colspan="1">0.990 </td><td align="left" rowspan="1" colspan="1">3/17 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIM44</italic> </td><td align="left" rowspan="1" colspan="1">−0.231 </td><td align="left" rowspan="1" colspan="1">0.556 </td><td align="left" rowspan="1" colspan="1">0.122 </td><td align="left" rowspan="1" colspan="1">0.713 </td><td align="left" rowspan="1" colspan="1">6/10 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIM45</italic> </td><td align="left" rowspan="1" colspan="1">−0.380 </td><td align="left" rowspan="1" colspan="1">0.173 </td><td align="left" rowspan="1" colspan="1">−<bold>0.448</bold> </td><td align="left" rowspan="1" colspan="1">0.068 </td><td align="left" rowspan="1" colspan="1">4/16 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIM55</italic> </td><td align="left" rowspan="1" colspan="1">−<bold>0.477</bold> </td><td align="left" rowspan="1" colspan="1">0.049 </td><td align="left" rowspan="1" colspan="1">0.004 </td><td align="left" rowspan="1" colspan="1">0.993 </td><td align="left" rowspan="1" colspan="1">7/10 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIM63</italic> </td><td align="left" rowspan="1" colspan="1">−0.294 </td><td align="left" rowspan="1" colspan="1">0.362 </td><td align="left" rowspan="1" colspan="1">0.156 </td><td align="left" rowspan="1" colspan="1">0.610 </td><td align="left" rowspan="1" colspan="1">5/6 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIM68</italic> </td><td align="left" rowspan="1" colspan="1">−0.331 </td><td align="left" rowspan="1" colspan="1">0.269 </td><td align="left" rowspan="1" colspan="1">−0.076 </td><td align="left" rowspan="1" colspan="1">0.839 </td><td align="left" rowspan="1" colspan="1">5/16 </td></tr><tr><td align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TRIM9</italic> </td><td align="left" rowspan="1" colspan="1">0.366 </td><td align="left" rowspan="1" colspan="1">0.184 </td><td align="left" rowspan="1" colspan="1">−0.410 </td><td align="left" rowspan="1" colspan="1">0.108 </td><td align="left" rowspan="1" colspan="1">12/22 </td></tr></tbody></table><table-wrap-foot><fn id="eph70440-tbl2-note-0001"><p>
+<italic toggle="yes">Note</italic>: Bold text shows correlation value for significantly correlated genes.</p></fn><fn id="eph70440-tbl2-note-0002"><p>Abbreviation: FDR, false discovery rate.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="eph70440-fig-0002" orientation="portrait"><label>FIGURE 2</label><caption><p>Line plot of gene expression and DNA methylation for genes of interest. Data show day 3 and day 14 of limb immobilisation normalised to day 0 for: (a) <italic toggle="yes">AKT1</italic>, (b) <italic toggle="yes">CHRNA1</italic>, (c) <italic toggle="yes">HDAC4</italic>, and (d) <italic toggle="yes">GADD45A</italic>. Green line represents gene expression, purple line represents methylation. Data shown as means ± standard deviation (<italic toggle="yes">n</italic>  = 21 participants). *<italic toggle="yes">P</italic> &lt; 0.0001.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-3" orientation="portrait" xlink:href="EPH-111-4763-g001.webp"/></fig><table-wrap position="float" id="eph70440-tbl-0003" content-type="TABLE" orientation="portrait"><label>TABLE 3</label><caption><p>Top 10 up‐ and downregulated, negatively correlated genes at day 14 between transcriptomic and epigenetic datasets.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="1" colspan="1">Gene symbol </th><th align="left" rowspan="1" colspan="1">Correlation coefficient </th><th align="left" rowspan="1" colspan="1">FDR </th><th align="left" rowspan="1" colspan="1">Gene expression (logFC) </th><th align="left" rowspan="1" colspan="1">Methylation (NES) </th><th align="left" rowspan="1" colspan="1">No. of leading edge probes </th></tr></thead><tbody><tr><td align="left" rowspan="1" colspan="1">Up </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">TXNDC6</italic> </td><td align="left" rowspan="1" colspan="1">−0.702 </td><td align="left" rowspan="1" colspan="1">0.000807 </td><td align="left" rowspan="1" colspan="1">1.689 </td><td align="left" rowspan="1" colspan="1">−0.856 </td><td align="left" rowspan="1" colspan="1">3/14 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PDE11A</italic> </td><td align="left" rowspan="1" colspan="1">−0.702 </td><td align="left" rowspan="1" colspan="1">0.000807 </td><td align="left" rowspan="1" colspan="1">1.490 </td><td align="left" rowspan="1" colspan="1">−1.134 </td><td align="left" rowspan="1" colspan="1">12/33 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SESN3</italic> </td><td align="left" rowspan="1" colspan="1">−0.686 </td><td align="left" rowspan="1" colspan="1">0.000842 </td><td align="left" rowspan="1" colspan="1">1.010 </td><td align="left" rowspan="1" colspan="1">−0.885 </td><td align="left" rowspan="1" colspan="1">4/27 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">SLC43A2</italic> </td><td align="left" rowspan="1" colspan="1">−0.671 </td><td align="left" rowspan="1" colspan="1">0.00137 </td><td align="left" rowspan="1" colspan="1">1.623 </td><td align="left" rowspan="1" colspan="1">−1.910 </td><td align="left" rowspan="1" colspan="1">8/24 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CUGBP2</italic> </td><td align="left" rowspan="1" colspan="1">−0.659 </td><td align="left" rowspan="1" colspan="1">0.00178 </td><td align="left" rowspan="1" colspan="1">0.539 </td><td align="left" rowspan="1" colspan="1">−1.896 </td><td align="left" rowspan="1" colspan="1">17/26 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CHRNA1</italic> </td><td align="left" rowspan="1" colspan="1">−0.639 </td><td align="left" rowspan="1" colspan="1">0.00293 </td><td align="left" rowspan="1" colspan="1">2.357 </td><td align="left" rowspan="1" colspan="1">−1.106 </td><td align="left" rowspan="1" colspan="1">3/7 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PSAP</italic> </td><td align="left" rowspan="1" colspan="1">−0.627 </td><td align="left" rowspan="1" colspan="1">0.00393 </td><td align="left" rowspan="1" colspan="1">0.493 </td><td align="left" rowspan="1" colspan="1">−1.236 </td><td align="left" rowspan="1" colspan="1">4/11 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ENOX1</italic> </td><td align="left" rowspan="1" colspan="1">−0.620 </td><td align="left" rowspan="1" colspan="1">0.00469 </td><td align="left" rowspan="1" colspan="1">0.812 </td><td align="left" rowspan="1" colspan="1">−0.847 </td><td align="left" rowspan="1" colspan="1">12/60 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">RAB11FIP3</italic> </td><td align="left" rowspan="1" colspan="1">−0.615 </td><td align="left" rowspan="1" colspan="1">0.00526 </td><td align="left" rowspan="1" colspan="1">0.479 </td><td align="left" rowspan="1" colspan="1">−1.354 </td><td align="left" rowspan="1" colspan="1">9/21 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">ARNT</italic> </td><td align="left" rowspan="1" colspan="1">−0.611 </td><td align="left" rowspan="1" colspan="1">0.00571 </td><td align="left" rowspan="1" colspan="1">0.264 </td><td align="left" rowspan="1" colspan="1">−0.836 </td><td align="left" rowspan="1" colspan="1">4/13 </td></tr><tr><td align="left" rowspan="1" colspan="1">Down </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td><td align="left" rowspan="1" colspan="1"> </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">GOLPH3</italic> </td><td align="left" rowspan="1" colspan="1">−0.687 </td><td align="left" rowspan="1" colspan="1">0.000842 </td><td align="left" rowspan="1" colspan="1">−0.445 </td><td align="left" rowspan="1" colspan="1">1.632 </td><td align="left" rowspan="1" colspan="1">4/9 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">MLEC</italic> </td><td align="left" rowspan="1" colspan="1">−0.684 </td><td align="left" rowspan="1" colspan="1">0.000842 </td><td align="left" rowspan="1" colspan="1">−0.645 </td><td align="left" rowspan="1" colspan="1">0.960 </td><td align="left" rowspan="1" colspan="1">5/15 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">CHMP5</italic> </td><td align="left" rowspan="1" colspan="1">−0.667 </td><td align="left" rowspan="1" colspan="1">0.00145 </td><td align="left" rowspan="1" colspan="1">−0.677 </td><td align="left" rowspan="1" colspan="1">1.526 </td><td align="left" rowspan="1" colspan="1">4/14 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">KIF9</italic> </td><td align="left" rowspan="1" colspan="1">−0.658 </td><td align="left" rowspan="1" colspan="1">0.00178 </td><td align="left" rowspan="1" colspan="1">−0.533 </td><td align="left" rowspan="1" colspan="1">0.839 </td><td align="left" rowspan="1" colspan="1">9/28 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">MIR24‐1</italic> </td><td align="left" rowspan="1" colspan="1">−0.654 </td><td align="left" rowspan="1" colspan="1">0.00191 </td><td align="left" rowspan="1" colspan="1">−0.467 </td><td align="left" rowspan="1" colspan="1">0.783 </td><td align="left" rowspan="1" colspan="1">5/7 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">BAG1</italic> </td><td align="left" rowspan="1" colspan="1">−0.647 </td><td align="left" rowspan="1" colspan="1">0.00238 </td><td align="left" rowspan="1" colspan="1">−0.677 </td><td align="left" rowspan="1" colspan="1">1.518 </td><td align="left" rowspan="1" colspan="1">4/12 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">C12orf34</italic> </td><td align="left" rowspan="1" colspan="1">−0.640 </td><td align="left" rowspan="1" colspan="1">0.00293 </td><td align="left" rowspan="1" colspan="1">−0.706 </td><td align="left" rowspan="1" colspan="1">1.387 </td><td align="left" rowspan="1" colspan="1">10/21 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">MRPL41</italic> </td><td align="left" rowspan="1" colspan="1">−0.630 </td><td align="left" rowspan="1" colspan="1">0.00379 </td><td align="left" rowspan="1" colspan="1">−0.828 </td><td align="left" rowspan="1" colspan="1">1.645 </td><td align="left" rowspan="1" colspan="1">3/14 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">PNPLA7</italic> </td><td align="left" rowspan="1" colspan="1">−0.630 </td><td align="left" rowspan="1" colspan="1">0.00379 </td><td align="left" rowspan="1" colspan="1">−0.828 </td><td align="left" rowspan="1" colspan="1">1.645 </td><td align="left" rowspan="1" colspan="1">3/14 </td></tr><tr><td style="padding-left:10%" align="left" rowspan="1" colspan="1">
+<italic toggle="yes">IQCH‐AS1</italic> </td><td align="left" rowspan="1" colspan="1">−0.620 </td><td align="left" rowspan="1" colspan="1">0.00469 </td><td align="left" rowspan="1" colspan="1">−0.543 </td><td align="left" rowspan="1" colspan="1">1.228 </td><td align="left" rowspan="1" colspan="1">2/10 </td></tr></tbody></table><table-wrap-foot><fn id="eph70440-tbl3-note-0001"><p>Abbreviations: FC, fold change; FDR, false discovery rate; NES, normalised enrichment score.</p></fn></table-wrap-foot><permissions><copyright-holder>John Wiley &amp; Sons, Ltd.</copyright-holder></permissions></table-wrap><fig position="float" fig-type="FIGURE" id="eph70440-fig-0003" orientation="portrait"><label>FIGURE 3</label><caption><p>Pearson correlation coefficients between a panel of individual genes implicated in formation, maintenance or transmission at the neuromuscular junction and change in neuromuscular strength. Strength data were the delta of three repetition maximum (3RM) determined before and after 14 days of unilateral knee brace immobilisation in young men (<italic toggle="yes">n</italic> = 21 participants).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-5" orientation="portrait" xlink:href="EPH-111-4763-g004.webp"/></fig></sec><sec id="eph70440-sec-0180"><label>3.3</label><title>Over‐representation analysis</title><p>An ORA enrichment map identified 308 negatively correlated genes at day 3 (FDR &lt; 0.1; 191 upregulated/hypomethylated and 117 downregulated/hypermethylated) and 380 negatively correlated genes at day 14 (194 upregulated/hypomethylated and 186 downregulated/hypermethylated) (Figure <xref rid="eph70440-fig-0004" ref-type="fig">4</xref>). In total there were 198 and 195 gene sets enriched (FDR &lt; 0.1; <italic toggle="yes">P</italic> &lt; 0.01) in the day 3 to day 0, and day 14 to day 0 comparisons, respectively. While correlated genes at day 14 were roughly evenly split between upregulation and downregulation, enriched biological process gene sets were predominantly downregulated (38 upregulated vs. 157 downregulated gene sets).</p><fig position="float" fig-type="FIGURE" id="eph70440-fig-0004" orientation="portrait"><label>FIGURE 4</label><caption><p>Enrichment map of GO biological processes for day 3–day 0 (left) and day 14–day 0 (right; <italic toggle="yes">n</italic> = 21 participants). Enrichment results from over‐representation analysis of GO‐BP were mapped as a network of gene sets (nodes) related by mutual overlap (edges), where red identifies upregulated/hypomethylated genes, blue identifies downregulated/hypermethylated genes, and grey identifies non‐significant gene sets following the limb immobilisation period (left: 3 days; right: 14 days). Clusters of functionally related nodes were manually labelled to summarise the included BPs. FDR &lt; 0.1, <italic toggle="yes">P</italic> &lt; 0.01.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-7" orientation="portrait" xlink:href="EPH-111-4763-g006.webp"/></fig><p>To overcome gene set redundancy, BPs were grouped into larger clusters. The majority of BPs at day 3 were upregulated/hypomethylated (157 gene sets) and corresponded to cell signalling/mitogen‐activated protein kinase (MAPK) (34 gene sets), positive regulation of transcription (9 gene sets), positive regulation of microtubule polymerisation (8 gene sets), cell migration (7 upregulated gene sets, 2 downregulated gene sets), haematopoietic stem cell differentiation (7 gene sets), protein ubiquitination (4 gene sets) and the cell cycle (4 gene sets). The remainder of the 41 downregulated BPs at day 3 included nucleotide metabolism (9 gene sets), carbohydrate metabolism (10 gene sets) and carboxylic acid metabolism (5 gene sets). Upregulated BPs at day 14 corresponded to positive regulation of transcription (5 gene sets) and cell signalling/MAPK (10 gene sets).</p><p>Most GO‐BPs at day 14 were downregulated/hypermethylated and related to translation (15 gene sets), mRNA metabolism (11 gene sets), intracellular protein transport (15 gene sets), ribosome biogenesis (7 gene sets), mitochondrial respiratory chain (9 gene sets), nucleotide metabolism (33 gene sets), carboxylic acid metabolism (7 gene sets) and carbohydrate metabolism (6 gene sets). The most notable differences between RNAseq and methylation data were the exclusion of immune processes, chromatin remodelling, mRNA and rRNA processing, and angiogenesis indicating these processes may not be regulated by DNA methylation.</p></sec><sec id="eph70440-sec-0190"><label>3.4</label><title>Clusters of interest</title><p>Due to the large amount of biological data generated in the present study (Figure <xref rid="eph70440-fig-0004" ref-type="fig">4</xref>), three clusters of interest were selected for further investigation using geneMANIA plots. These were chosen for their purported involvement in muscle atrophy or prominence on the enrichment map. Specifically, the clusters characterised in more detail are (i) protein ubiquitination, (ii) cell signalling, and (iii) translation.</p></sec><sec id="eph70440-sec-0200"><label>3.5</label><title>Protein ubiquitination</title><p>The protein ubiquitination cluster contained four upregulated gene sets, specifically ‘protein ubiquitination’, ‘protein polyubiquitination’, ‘protein modification by small protein conjugation’ and ‘protein modification by small protein conjugation or removal’ (Figure <xref rid="eph70440-fig-0005" ref-type="fig">5</xref>). This cluster was significantly upregulated after 3 days of immobilisation and contained 27 negatively correlated genes (22 upregulated, 5 downregulated). Seven of these genes were also negatively correlated at day 14. Gene promoter hypomethylation was correlated with upregulation of two atrogenes, <italic toggle="yes">HDAC4</italic> and <italic toggle="yes">TRIM55</italic>, while hypermethylation was correlated with the downregulation in the AKT1 atrogene (Figure <xref rid="eph70440-fig-0001" ref-type="fig">1</xref>). In addition, there was upregulation/hypomethylation of proteasomal genes (<italic toggle="yes">PSMD2</italic>, <italic toggle="yes">PSMD4</italic>, <italic toggle="yes">PSMC2</italic>, <italic toggle="yes">PSMC4</italic>, <italic toggle="yes">PSMC6</italic>), which are components of the 26S proteasome involved in the degradation of ubiquitinated proteins. At day 14 this cluster was not statistically significant, which can be further evidenced by most of the methylation regulated changes in gene expression subsiding at this later time point.</p><fig position="float" fig-type="FIGURE" id="eph70440-fig-0005" orientation="portrait"><label>FIGURE 5</label><caption><p>Co‐expression network of genes involved in the protein ubiquitination cluster from the enrichment map. Data shown for day 3 (a) and day 14 (b) genes involved in the corresponding cluster, as well as the top 20 co‐expressed genes (<italic toggle="yes">n</italic> = 21 participants). Node fill colour represents gene expression (log2 fold‐change; red, upregulated; blue, downregulated). The node ring represents promoter methylation that is significantly correlated with expression (purple, hypomethylation; orange, hypermethylation); nodes without a coloured ring had no significant methylation correlation. Node size is proportional to connectivity; edges represent co‐expression relationships.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-9" orientation="portrait" xlink:href="EPH-111-4763-g005.webp"/></fig></sec><sec id="eph70440-sec-0210"><label>3.6</label><title>Cell signalling/MAPK</title><p>Cell signalling was the largest cluster (36 gene sets) from the enrichment map, involving BPs such as ‘positive regulation of signalling’, ‘regulation of phosphorylation’, ‘positive regulation of intracellular signal transduction’, ‘MAPK cascade’ and ‘regulation of kinase activity’. Most BPs within this cluster were upregulated after 3 days’ immobilisation (34 gene sets), yet some continued to be upregulated after 14 days (10 gene sets), while two BPs were only upregulated after 14 days. The gene sets that were sustained at day 14 were largely related to positive regulation of phosphorylation. Three central atrogenes, <italic toggle="yes">GADD45A</italic>, <italic toggle="yes">MYC</italic> and <italic toggle="yes">HDAC4</italic>, were highlighted in this pathway as key regulators at day 3 of immobilisation (Figure <xref rid="eph70440-fig-0006" ref-type="fig">6</xref>).</p><fig position="float" fig-type="FIGURE" id="eph70440-fig-0006" orientation="portrait"><label>FIGURE 6</label><caption><p>Co‐expression network of genes involved in the cell signalling/MAPK cluster from the enrichment map. Data shown for day 3 (a) and day 14 (b) genes involved in the corresponding cluster, as well as the top 20 co‐expressed genes (<italic toggle="yes">n</italic> = 21 participants). Node fill colour represents gene expression (log2 fold‐change; red, upregulated; blue, downregulated). The node ring represents promoter methylation that is significantly correlated with expression (purple, hypomethylation; orange, hypermethylation); nodes without a coloured ring had no significant methylation correlation. Node size is proportional to connectivity; edges represent co‐expression relationships.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-11" orientation="portrait" xlink:href="EPH-111-4763-g007.webp"/></fig></sec><sec id="eph70440-sec-0220"><label>3.7</label><title>Translation</title><p>Downregulation/hypermethylation of translation related gene sets was identified at day 14 (15 gene sets). There were no statistically significant BPs in this cluster at day 3, indicating changes in gene expression associated with translation as a later response to muscle unloading. Examples of BPs within this cluster include ‘translation’, ‘peptide metabolic process’, ‘mitochondrial translation’ and ‘cytoplasmic translation’. The downregulation/hypermethylation of the <italic toggle="yes">AKT1</italic> atrogene was negatively correlated at both time points (Figure <xref rid="eph70440-fig-0007" ref-type="fig">7</xref>). Translation is linked with ribosome biogenesis (7 gene sets) and mRNA metabolism (11 gene sets), which were downregulated at day 14 only. The processes in the ribosome biogenesis cluster included ‘ribosome biogenesis’, ‘ribonucleoprotein complex subunit organisation’ and ‘ribosome assembly’. Overlapping genes between translation and ribosome biogenesis included <italic toggle="yes">EIF3F</italic>, <italic toggle="yes">MRPL11</italic>, <italic toggle="yes">RPL11</italic>, <italic toggle="yes">RPLP0</italic>, <italic toggle="yes">RPS19</italic> and <italic toggle="yes">RPSA</italic>. The processes in the mRNA metabolism cluster included ‘mRNA metabolic process’, ‘nuclear‐transcribed mRNA catabolic process’ and ‘cellular nitrogen compound catabolic process’. Like ribosome biogenesis, mRNA metabolism and translation shared several ribosomal protein genes (<italic toggle="yes">RPL11</italic>, <italic toggle="yes">RPL17</italic>, <italic toggle="yes">RPL18A</italic>, <italic toggle="yes">RPL39</italic>, <italic toggle="yes">RPL8</italic>, <italic toggle="yes">RPLP0</italic>, <italic toggle="yes">RPS13</italic>, <italic toggle="yes">RPS19</italic>, <italic toggle="yes">RPS3</italic> and <italic toggle="yes">RPSA</italic>). These data show that downregulation/hypermethylation of genes associated with translation appears central to the decrease in muscle mass observed during intermediate (14 day) periods of unloading.</p><fig position="float" fig-type="FIGURE" id="eph70440-fig-0007" orientation="portrait"><label>FIGURE 7</label><caption><p>Co‐expression network of genes involved in the translation cluster from the enrichment map. Data shown for day 3 (a) and day 14 (b) genes involved in the corresponding cluster, as well as the top 20 co‐expressed genes (<italic toggle="yes">n</italic> = 21 participants). Node fill colour represents gene expression (log2 fold‐change; red, upregulated; blue, downregulated). The node ring represents promoter methylation that is significantly correlated with expression (purple, hypomethylation; orange, hypermethylation); nodes without a coloured ring had no significant methylation correlation. Node size is proportional to connectivity; edges represent co‐expression relationships.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-13" orientation="portrait" xlink:href="EPH-111-4763-g002.webp"/></fig></sec></sec><sec id="eph70440-sec-0230"><label>4</label><title>DISCUSSION</title><p>Our multi‐omic analysis identified 71 genes with concordant methylation‐expression signatures at both day 3 and day 14 of limb immobilisation, alongside 308 and 380 genes, respectively, with significant inverse relationships between promoter methylation and gene expression. Our over‐representation analysis of these genes highlighted many important biological processes that were differentially regulated during the muscle atrophy response to unloading. These processes included translation, cell signalling within several well‐characterised pathways including MAPK, and protein ubiquitination. These novel data support the role of DNA methylation as a regulator of transcription in response to unloading and the associated decrease in muscle mass in humans.</p><p>Over‐representation analysis of enriched genes identified five key biological processes that had statistically significant corresponding upregulated/hypomethylated or downregulated/hypermethylated events at day 3 and day 14. Interestingly, at day 3 most biological processes identified were related to upregulated/hypomethylated genes (157 gene sets), compared to an increased proportion of downregulated/hypermethylated states at day 14. This biphasic response may indicate that the early upregulation of gene expression when the knee brace was first applied (0–3 days) may represent an attempt to counteract the abrupt cessation of contractile activity and maintain normal cell functions. In contrast, with prolonged unloading (day 14) widespread downregulation may reflect metabolic adaptation and a protective response to sustained net protein loss.</p><p>While there were a number of potential upregulated/hypomethylated drivers of muscle atrophy within the data, the decrease in total protein content and muscle mass of the participants could also be attributed to a decrease in the cell machinery regulating protein synthesis and translation (De Boer et al., <xref rid="eph70440-bib-0015" ref-type="bibr">2007</xref>; Glover et al., <xref rid="eph70440-bib-0024" ref-type="bibr">2008</xref>). Specifically, downregulation/hypermethylation of <italic toggle="yes">AKT1</italic> was negatively correlated at both time points, as well as downregulation of other notable gene families with roles in protein synthesis, that is, Ribosomal Protein S (RPS; <italic toggle="yes">RPS13</italic>, <italic toggle="yes">RPS19</italic>, <italic toggle="yes">RPS3</italic> and <italic toggle="yes">RPSA</italic>), Ribosomal Protein L (RPL; <italic toggle="yes">RPL11</italic>, <italic toggle="yes">RPL17</italic>, <italic toggle="yes">RPL18A</italic>, <italic toggle="yes">RPL39</italic> and <italic toggle="yes">RPLP0</italic>) and Eukaryotic Translation Initiation Factors (EIF; <italic toggle="yes">EIF3F</italic> and <italic toggle="yes">EIF4EBP2</italic>). These gene families are essential for the assembly of ribosomal units in preparation for translation (Yoshihama et al., <xref rid="eph70440-bib-0061" ref-type="bibr">2002</xref>). Akt is a critical node in metabolic and anabolic signalling, notable for its interactions with mTOR complex 1 (mTORC1) and regulation of translation initiation (Jaiswal et al., <xref rid="eph70440-bib-0029" ref-type="bibr">2022</xref>). Equally, the EIFs and ribosomal proteins represent essential cogs in the protein synthetic machinery for the assembly of new functional proteins. Consequently, the downregulation of translation initiation, translation initiation factors, and the abundance and function of ribosomes shows hypermethylation has the potential to impact multiple steps that control the protein synthesis response during muscle atrophy.</p><p>The hypermethylation of anabolic genes in our study supports previous work showing that 7–14 days after the onset of disuse, a dominant mechanism responsible for a decrease in total RNA concentration is downregulated ribosome biogenesis, characterised by a decrease in ribosomal RNA synthesis and an increase in RNA breakdown (Baehr et al., <xref rid="eph70440-bib-0003" ref-type="bibr">2016</xref>; Figueir et al., <xref rid="eph70440-bib-0021" ref-type="bibr">2021</xref>). Furthermore, mRNA metabolism and translation‐related biological processes in the present study shared several ribosomal protein genes (<italic toggle="yes">RPL11</italic>, <italic toggle="yes">RPL17</italic>, <italic toggle="yes">RPL18A</italic>, <italic toggle="yes">RPL39</italic> and <italic toggle="yes">RPLP0</italic>) that were part of the downregulated/hypermethylated cluster. Together, this indicates that hypermethylation of genes associated with translation may be central to the decrease in muscle mass observed during medium‐to‐long periods of unloading‐induced atrophy.</p><p>While cell signalling is heavily involved early in the response to muscle unloading, these same processes can remain active as the period of unloading or disuse is extended (Bonaldo &amp; Sandri, <xref rid="eph70440-bib-0008" ref-type="bibr">2013</xref>). Despite differences in the number of biological processes, there were a similar total number of correlated genes at each time point (83 genes at day 3, 79 genes at day 14). While this supports that many genes within signalling pathways are regulated by DNA methylation, there were more coordinated gene sets at day 3, while the patterns were more disjointed at day 14. Signalling cascades are an integral part of controlling cellular responses to changes in homeostasis, so it is unsurprising that these processes are upregulated in response to muscle unloading. The largest cluster of genes and a central part of the upregulated/hypomethylated cell signalling response was related to MAPK signalling. MAPK is involved in many cellular processes including differentiation, senescence and proliferation, and is a pathway that has previously been associated with muscle atrophy in rat models of denervation (Yuasa et al., <xref rid="eph70440-bib-0064" ref-type="bibr">2018</xref>). MAPK may also upregulate <italic toggle="yes">FBXO32</italic>, one of the earliest E3 ubiquitin ligases characterised as responsive to unloading and disuse with increased mRNA expression associated with muscle atrophy (Hughes et al., <xref rid="eph70440-bib-0028" ref-type="bibr">2023</xref>). The hypomethylation of MAPK signalling in response to unloading could have far‐reaching consequences for the muscle cell including its potential role in promoting muscle atrophy (Zhang &amp; Li, <xref rid="eph70440-bib-0065" ref-type="bibr">2012</xref>). Moreover, inhibition of MAPK signalling has been shown to slow muscle wasting during the early stages of atrophy in rodent unloading models (Belova et al., <xref rid="eph70440-bib-0004" ref-type="bibr">2020</xref>). The substantial changes in MAPK signalling in response to a rapid halt in daily contractile overload are not unexpected given the ubiquitous expression in cells and the regulation of a multitude of cell processes by this pathway. However, it also represents a focal point for mediating appropriate anabolic versus catabolic responses to cell stress. As such, our integrated data indicate that methylation status may be an important regulatory step for the expression of signalling proteins that control muscle atrophy.</p><p>The role of protein ubiquitination in various biological processes continues to be elucidated, although the capacity of so‐called atrogenes and other E3 ligases to act as a marker of protein degradation remains contentious (Hughes et al., <xref rid="eph70440-bib-0028" ref-type="bibr">2023</xref>). Key genes identified as statistically significant within the ubiquitination biological process included <italic toggle="yes">HDAC4</italic>, <italic toggle="yes">TRIM55</italic> and <italic toggle="yes">AKT1</italic>. Upregulation of <italic toggle="yes">HDAC4</italic> activates atrophy‐associated signalling pathways (Bongers et al., <xref rid="eph70440-bib-0009" ref-type="bibr">2013</xref>; Choi et al., <xref rid="eph70440-bib-0012" ref-type="bibr">2012</xref>), whilst <italic toggle="yes">TRIM55</italic> upregulation likely promotes protein breakdown via the ubiquitin–proteasome system (Centner et al., <xref rid="eph70440-bib-0010" ref-type="bibr">2001</xref>). Downregulation of <italic toggle="yes">AKT1</italic> is associated with proteolytic activation (Sandri et al., <xref rid="eph70440-bib-0047" ref-type="bibr">2004</xref>), and additional atrogenes <italic toggle="yes">GADD45A</italic> and <italic toggle="yes">CHRNA1</italic> were also implicated in the atrophy response.</p><p>The integration of the two time points allowed us to distinguish relationships that were transient from those that emerged later or persisted throughout unloading. Of the negatively correlated genes, 71 were shared between day 3 and day 14, while the remainder were time point‐specific (237 at day 3 only; 309 at day 14 only). The protein ubiquitination cluster exemplified an acute response; it was significantly enriched at day 3, but was no longer significant by day 14, with only seven of an original 27 genes retaining a significant negative correlation. This indicates that methylation‐association regulation of the early degradative response is largely transient. In contrast, translation (15 gene sets), ribosome biogenesis (7 gene sets) and mRNA metabolism (11 gene sets) reached significance only at day 14, consistent with suppression of the protein‐synthetic machinery as a later, intermediate response to unloading. <italic toggle="yes">AKT1</italic> represented a persistent relationship, being negatively correlated at both time points and linking the early signalling response to the later decline in translational capacity. Together, this temporal partitioning suggests that DNA methylation contributes to a coordinated shift from early degradation toward a later suppression of protein synthesis as immobilisation progresses.</p><p>Our data for <italic toggle="yes">CHRNA1</italic> and <italic toggle="yes">HDAC4</italic> in human muscle are consistent with findings reported by Fisher and co‐workers using denervation‐induced atrophy in rats (Fisher et al., <xref rid="eph70440-bib-0022" ref-type="bibr">2017</xref>). The <italic toggle="yes">CHRNA1</italic> gene encodes a subunit of acetylcholine regulated channel gating and due to its role in propagating muscle action potentials a change in expression might have been expected with nerve silencing. We extend this finding by demonstrating a comparable response for <italic toggle="yes">CHRNA1</italic> hypomethylation and increased gene expression at day 3 and 14 of limb immobilisation. Data for <italic toggle="yes">HDAC4</italic> were also consistent with Fisher et al. (<xref rid="eph70440-bib-0022" ref-type="bibr">2017</xref>) given the decreased methylation and upregulated expression in our human study. <italic toggle="yes">HDAC4</italic> regulates three non‐histone protein targets (myosin heavy chain, peroxisome proliferator‐activated receptor γ coactivator 1‐α (PGC‐1α), and heat shock cognate 71 kDa protein (HSC70)) and is involved in chromatin remodelling (Drazic et al., <xref rid="eph70440-bib-0018" ref-type="bibr">2016</xref>; Luo et al., <xref rid="eph70440-bib-0036" ref-type="bibr">2019</xref>). Moreover, <italic toggle="yes">HDAC4</italic> has been purported to control skeletal muscle homeostasis through regulation of myosin heavy chains and the master regulator of the mitochondria, PGC‐1α (Luo et al., <xref rid="eph70440-bib-0036" ref-type="bibr">2019</xref>; Olesen et al., <xref rid="eph70440-bib-0041" ref-type="bibr">2010</xref>). Notably, human models of atrophy where the time course of sampling is limited can make it difficult to ascertain whether molecular changes in the cell are responsible for net protein degradation or are merely a response to muscle unloading. However, our <italic toggle="yes">GADD45A</italic> data support previous work of Bongers et al. (<xref rid="eph70440-bib-0009" ref-type="bibr">2013</xref>) identifying <italic toggle="yes">GADD45A</italic> as a downstream mediator of <italic toggle="yes">HDAC4</italic> that is required for <italic toggle="yes">HDAC4</italic>‐induced muscle atrophy in response to denervation in mice. Therefore, the dual <italic toggle="yes">HDAC4</italic>–<italic toggle="yes">GADD45A</italic> upregulation in the present study directly implicates this pathway in promoting unloading‐mediated loss of muscle mass and demonstrates that these genes are subject to methylation‐based regulation in human skeletal muscle. Given the agreement between these previous small animal studies and our human work, several candidate genes emerge that may be important mediators of net muscle protein degradation, and the effects were apparent across denervation and immobilisation atrophy‐inducing stimuli. Importantly, the findings of the present study provide evidence to support hypomethylation as a key regulatory process in the control of gene expression of ‘atrogenes’ in human skeletal muscle.</p><p>Previous studies have also considered the impact of unloading on skeletal muscle motor unit properties and function, not merely muscle mass (Sarto et al., <xref rid="eph70440-bib-0048" ref-type="bibr">2025</xref>, <xref rid="eph70440-bib-0049" ref-type="bibr">2022</xref>). Consequently, we undertook correlation analysis between the expression of primary candidate genes linked with regulation of the neuromuscular junction and the loss of leg strength that identified <italic toggle="yes">COL13A1</italic>, <italic toggle="yes">AGRN</italic> and <italic toggle="yes">MUSK</italic> genes were associated with decreased muscle function. There is a paucity of data on <italic toggle="yes">COL13A1</italic>, which is expressed in skeletal muscle near the neuromuscular junction (Latvanlehto et al., <xref rid="eph70440-bib-0034" ref-type="bibr">2010</xref>), while recent findings on agrin (AGRN) indicate it is an upstream regulator of muscle‐specific kinase (MUSK) signalling that may mediate acetylcholine receptor clustering (Makanae et al., <xref rid="eph70440-bib-0037" ref-type="bibr">2025</xref>). Moreover, <italic toggle="yes">AGRN</italic> and <italic toggle="yes">MUSK</italic> gene and protein expression are responsive to the type of muscle contraction undertaken during resistance training (Makanae et al., <xref rid="eph70440-bib-0037" ref-type="bibr">2025</xref>). Our correlation data provide further characterisation of AGRN–MUSK showing a potential role in regulating neuromuscular junction integrity and functional strength. Together with <italic toggle="yes">CHRNA1</italic>, <italic toggle="yes">HDAC4</italic> and <italic toggle="yes">GADD45A</italic>, these emerging genes implicated in regulating neuromuscular junction integrity and function may be an important area of future enquiry in the aetiology of muscle atrophy.</p><p>Overall, our integration of promoter DNA methylation and gene expression data further supports the standalone RNAseq findings. Although somewhat expected, the data provide strong evidence for a regulatory role of promoter methylation on key genes that are involved in cell signalling (MAPK), regulating protein degradation (protein ubiquitination) and protein synthesis (translation) in human skeletal muscle. The data highlight the limitations of assessing DNA methylation changes in isolation, without supporting gene expression analysis, due to the minimal overlap in GO‐BPs in the present study. However, there were also genes that did not appear to be regulated by methylation. Accordingly, it seems logical that other regulatory mechanisms (e.g., miRNA, alternative splicing) would also regulate the atrophy response for genes not controlled by DNA methylation. Further work to elucidate these alternative processes may be useful in identifying novel regulators of muscle atrophy. In addition, we cannot rule out some aspects of heterogeneity in the atrophy response generated by a preceding exercise‐induced methylation programme in the present study. This has been termed an ‘epigenetic memory’ in skeletal muscle where hypomethylation to previous exercise stimuli may be retained during detraining and subsequently promotes an enhanced response with return to exercise (Seaborne et al., <xref rid="eph70440-bib-0051" ref-type="bibr">2018</xref>; Sharples et al., <xref rid="eph70440-bib-0053" ref-type="bibr">2016</xref>). Any impact of prior exercise may also be complicated by the training mode and history where resistance and endurance training, and training status, demonstrate different methylation signatures in skeletal muscle (Geiger et al., <xref rid="eph70440-bib-0023" ref-type="bibr">2024</xref>); hence, our highly controlled study design that included endurance‐ and resistance‐type training and matched exercise prescription that was undertaken at the same relative load for all participants to equalise the stimulus prior to immobilisation. Whether sedentary versus exercise trained muscle promotes more or less heterogeneity in methylation response and gene expression is an interesting question for future work (Etayo‐Urtasun et al., <xref rid="eph70440-bib-0020" ref-type="bibr">2024</xref>). Nonetheless, prior exercise training could have a potential therapeutic effect, at least on the methylome, that might promote recovery after immobilisation. Accordingly, our findings may be a reference data set from optimal pre‐atrophy adapted muscle with which to compare future studies of unloading, disuse or pathological muscle wasting responses.</p><sec id="eph70440-sec-0240"><label>4.1</label><title>Conclusion</title><p>This study undertook the integration of transcriptome and methylome data and identified key genes and regulatory pathways associated with knee‐brace immobilisation induced skeletal muscle atrophy in humans similar to the immobilisation following injury. A clear understanding of the regulatory role of DNA methylation in many adaptive and maladaptive responses in skeletal muscle remains elusive, due to the complex nature of methylation patterns in promoter regions, gene bodies and CpG islands, and the variable number of methylation sites per gene region. Nonetheless, we were able to characterise changes in gene expression related to hypo‐ and hyper‐methylation during muscle unloading. Determining whether attenuated synthesis or exacerbated degradation is primarily driving atrophy may be a continuing scientific debate but is arguably less important than identifying key molecular targets for interventions to mitigate the debilitating impacts of muscle wasting. Importantly, our data provide support for a role of methylation in control of gene expression that downregulates processes for protein synthesis and upregulates those that promote protein degradation in skeletal muscle. Consequently, this integrated analysis offers novel insight into biological processes controlling muscle atrophy and into associations at the individual gene level that may be useful in developing strategies for reducing loss of muscle mass with injury or as a secondary complication in chronic disease.</p></sec></sec><sec id="eph70440-sec-0250"><title>AUTHOR CONTRIBUTIONS</title><p>Conception and design: Vernon G. Coffey, Kevin J. Ashton. Acquisition, analysis or interpretation of data: Jamie‐Lee M. Thompson, Thomas M. Doering, Kristen L. Mackenzie‐Shalders, Boris P. Budiono, Kevin J. Ashton, Paul J. Dunn, Vernon G. Coffey. Drafting the work or revising it critically: Jamie‐Lee M. Thompson, Thomas M. Doering, Kristen L. Mackenzie‐Shalders, Boris P. Budiono, Kevin J. Ashton, Paul J. Dunn, Vernon G. Coffey. All authors have read and approved the final version of this manuscript and agree to be accountable for all aspects of the work in ensuring that questions related to the accuracy or integrity of any part of the work are appropriately investigated and resolved. All persons designated as authors qualify for authorship, and all those who qualify for authorship are listed.</p></sec><sec sec-type="COI-statement" id="eph70440-sec-0270"><title>CONFLICT OF INTEREST</title><p>None declared.</p></sec><sec id="eph70440-sec-0300"><title>GENERATIVE AI STATEMENT</title><p>There was no use of GAI in the present study.</p></sec></body><back><ack id="eph70440-sec-0260"><title>ACKNOWLEDGEMENTS</title><p>We would like to thank our participants for volunteering for this prolonged study, Dr Robert Fassett (M.D.) for undertaking the muscle biopsy procedures, Dr Damon Arezzolo and Katsu Shike who assisted with data collection, and Queensland Diagnostic Imaging for undertaking the MRI procedures.</p><p>Open access publishing facilitated by Bond University, as part of the Wiley ‐ Bond University agreement via the Council of Australasian University Librarians</p></ack><sec sec-type="data-availability" id="eph70440-sec-0290"><title>DATA AVAILABILITY STATEMENT</title><p>All sequencing data that support the findings of this study have been deposited in the NIH NCBI Sequence Read Archive (SRA) under the accession number PRJNA1462955 available via PRJNA1462955 – SRA—NCBI. The methylation array dataset has been submitted to the NCBI Gene expression omnibus (GEO) database under the tracking number <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE330512">GSE330512</ext-link> and can be accessed via the NCBI databases (GEO Accession viewer—<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmc:entrez-geo" xlink:href="GSE330512">GSE330512</ext-link>).</p></sec><ref-list id="eph70440-bibl-0001"><title>REFERENCES</title><ref id="eph70440-bib-0001"><mixed-citation publication-type="journal" id="eph70440-cite-0002">
+<string-name name-style="western">
+<surname>Abadi</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glover</surname>, <given-names>E. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Isfort</surname>, <given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Raha</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Safdar</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yasuda</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kaczor</surname>, <given-names>J. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Melov</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hubbard</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Qu</surname>, <given-names>X.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillips</surname>, <given-names>S. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Tarnopolsky</surname>, <given-names>M.</given-names>
+</string-name> (<year>2009</year>). <article-title>Limb immobilisation induces a coordinate down‐regulation of mitochondrial and other metabolic pathways in men and women</article-title>. <source>PLOS ONE</source>, <volume>4</volume>, <elocation-id>e6518</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0006518</pub-id><pub-id pub-id-type="pmcid">PMC2716517</pub-id><pub-id pub-id-type="pmid">19654872</pub-id></mixed-citation></ref><ref id="eph70440-bib-0002"><mixed-citation publication-type="journal" id="eph70440-cite-0003">
+<string-name name-style="western">
+<surname>Alibegovic</surname>, <given-names>A. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sonne</surname>, <given-names>M. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Højbjerre</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bork‐Jensen</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacobsen</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nilsson</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Færch</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hiscock</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mortensen</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Friedrichsen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stallknecht</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dela</surname>, <given-names>F.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Vaag</surname>, <given-names>A.</given-names>
+</string-name> (<year>2010</year>). <article-title>Insulin resistance induced by physical inactivity is associated with multiple transcriptional changes in skeletal muscle in young men</article-title>. <source>American Journal of Physiology ‐ Endocrinology and Metabolism</source>, <volume>299</volume>, <fpage>E752</fpage>–<lpage>E763</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajpendo.00590.2009</pub-id><pub-id pub-id-type="pmid">20739510</pub-id></mixed-citation></ref><ref id="eph70440-bib-0003"><mixed-citation publication-type="journal" id="eph70440-cite-0004">
+<string-name name-style="western">
+<surname>Baehr</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>West</surname>, <given-names>D. W. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marcotte</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marshall</surname>, <given-names>A. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Sousa</surname>, <given-names>L. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baar</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bodine</surname>, <given-names>S. C</given-names>
+</string-name> (<year>2016</year>). <article-title>Age‐related deficits in skeletal muscle recovery following disuse are associated with neuromuscular junction instability and ER stress, not impaired protein synthesis</article-title>. <source>Aging</source>, <volume>8</volume>, <fpage>127</fpage>–<lpage>146</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.18632/aging.100879</pub-id><pub-id pub-id-type="pmcid">PMC4761718</pub-id><pub-id pub-id-type="pmid">26826670</pub-id></mixed-citation></ref><ref id="eph70440-bib-0004"><mixed-citation publication-type="journal" id="eph70440-cite-0005">
+<string-name name-style="western">
+<surname>Belova</surname>, <given-names>S. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mochalova</surname>, <given-names>E. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kostrominova</surname>, <given-names>T. Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shenkman</surname>, <given-names>B. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nemirovskaya</surname>, <given-names>T. L</given-names>
+</string-name> (<year>2020</year>). <article-title>P38α‐MAPK signalling inhibition attenuates soleus atrophy during early stages of muscle unloading</article-title>. <source>IJMS</source>, <volume>21</volume>, <fpage>2756</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/ijms21082756</pub-id><pub-id pub-id-type="pmcid">PMC7215762</pub-id><pub-id pub-id-type="pmid">32326654</pub-id></mixed-citation></ref><ref id="eph70440-bib-0005"><mixed-citation publication-type="miscellaneous" id="eph70440-cite-0006">
+<string-name name-style="western">
+<surname>Blighe</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lun</surname>, <given-names>A.</given-names>
+</string-name> (<year>2021</year>). <article-title>PCAtools: PCAtools: Everything principal components analysis</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/kevinblighe/PCAtools" ext-link-type="uri">https://github.com/kevinblighe/PCAtools</ext-link>
+</mixed-citation></ref><ref id="eph70440-bib-0006"><mixed-citation publication-type="journal" id="eph70440-cite-0007">
+<string-name name-style="western">
+<surname>Blocquiaux</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramaekers</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Thienen</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nielens</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Delecluse</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Bock</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Thomis</surname>, <given-names>M.</given-names>
+</string-name> (<year>2021</year>). <article-title>Recurrent training rejuvenates and enhances transcriptome and methylome responses in young and older human muscle</article-title>. <source>Journal of Cachexia, Sarcopenia and Muscle Rapid Communications</source>, <volume>5</volume>, <fpage>10</fpage>–<lpage>32</lpage>.</mixed-citation></ref><ref id="eph70440-bib-0008"><mixed-citation publication-type="journal" id="eph70440-cite-0009">
+<string-name name-style="western">
+<surname>Bonaldo</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sandri</surname>, <given-names>M.</given-names>
+</string-name> (<year>2013</year>). <article-title>Cellular and molecular mechanisms of muscle atrophy</article-title>. <source>Disease Models &amp; Mechanisms</source>, <volume>6</volume>, <fpage>25</fpage>–<lpage>39</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1242/dmm.010389</pub-id><pub-id pub-id-type="pmcid">PMC3529336</pub-id><pub-id pub-id-type="pmid">23268536</pub-id></mixed-citation></ref><ref id="eph70440-bib-0009"><mixed-citation publication-type="journal" id="eph70440-cite-0010">
+<string-name name-style="western">
+<surname>Bongers</surname>, <given-names>K. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fox</surname>, <given-names>D. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebert</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kunkel</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dyle</surname>, <given-names>M. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bullard</surname>, <given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dierdorff</surname>, <given-names>J. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Adams</surname>, <given-names>C. M</given-names>
+</string-name> (<year>2013</year>). <article-title>Skeletal muscle denervation causes skeletal muscle atrophy through a pathway that involves both Gadd45a and HDAC4</article-title>. <source>American Journal of Physiology‐Endocrinology and Metabolism</source>, <volume>305</volume>, <fpage>E907</fpage>–<lpage>E915</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajpendo.00380.2013</pub-id><pub-id pub-id-type="pmcid">PMC3798708</pub-id><pub-id pub-id-type="pmid">23941879</pub-id></mixed-citation></ref><ref id="eph70440-bib-0010"><mixed-citation publication-type="journal" id="eph70440-cite-0011">
+<string-name name-style="western">
+<surname>Centner</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yano</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kimura</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McElhinny</surname>, <given-names>A. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pelin</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Witt</surname>, <given-names>C. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bang</surname>, <given-names>M.‐L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trombitas</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Granzier</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gregorio</surname>, <given-names>C. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sorimachi</surname>, <given-names>H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Labeit</surname>, <given-names>S.</given-names>
+</string-name> (<year>2001</year>). <article-title>Identification of muscle specific ring finger proteins as potential regulators of the titin kinase domain</article-title>. <source>Journal of Molecular Biology</source>, <volume>306</volume>, <fpage>717</fpage>–<lpage>726</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1006/jmbi.2001.4448</pub-id><pub-id pub-id-type="pmid">11243782</pub-id></mixed-citation></ref><ref id="eph70440-bib-0011"><mixed-citation publication-type="journal" id="eph70440-cite-0012">
+<string-name name-style="western">
+<surname>Chen</surname>, <given-names>Y.‐W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gregory</surname>, <given-names>C. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Scarborough</surname>, <given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walter</surname>, <given-names>G. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Vandenborne</surname>, <given-names>K.</given-names>
+</string-name> (<year>2007</year>). <article-title>Transcriptional pathways associated with skeletal muscle disuse atrophy in humans</article-title>. <source>Physiological Genomics</source>, <volume>31</volume>, <fpage>510</fpage>–<lpage>520</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physiolgenomics.00115.2006</pub-id><pub-id pub-id-type="pmid">17804603</pub-id></mixed-citation></ref><ref id="eph70440-bib-0012"><mixed-citation publication-type="journal" id="eph70440-cite-0013">
+<string-name name-style="western">
+<surname>Choi</surname>, <given-names>M.‐C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cohen</surname>, <given-names>T. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Barrientos</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simmons</surname>, <given-names>B. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yang</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cox</surname>, <given-names>G. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhao</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Yao</surname>, <given-names>T.‐P.</given-names>
+</string-name> (<year>2012</year>). <article-title>A direct HDAC4‐MAP kinase crosstalk activates muscle atrophy program</article-title>. <source>Molecular Cell</source>, <volume>47</volume>, <fpage>122</fpage>–<lpage>132</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.molcel.2012.04.025</pub-id><pub-id pub-id-type="pmcid">PMC3398192</pub-id><pub-id pub-id-type="pmid">22658415</pub-id></mixed-citation></ref><ref id="eph70440-bib-0013"><mixed-citation publication-type="journal" id="eph70440-cite-0014">
+<string-name name-style="western">
+<surname>Cohen</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nathan</surname>, <given-names>J. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Goldberg</surname>, <given-names>A. L</given-names>
+</string-name> (<year>2015</year>). <article-title>Muscle wasting in disease: Molecular mechanisms and promising therapies</article-title>. <source>Nature Reviews Drug Discovery</source>, <volume>14</volume>, <fpage>58</fpage>–<lpage>74</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrd4467</pub-id><pub-id pub-id-type="pmid">25549588</pub-id></mixed-citation></ref><ref id="eph70440-bib-0014"><mixed-citation publication-type="miscellaneous" id="eph70440-cite-0015">
+<string-name name-style="western">
+<surname>Conesa</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nueda</surname>, <given-names>M. J.</given-names>
+</string-name> (<year>2017</year>). <article-title>maSigPro: Significant gene expression profile differences in time course gene expression data. R package version 1.50.0</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://bioinfo.cipf.es/" ext-link-type="uri">http://bioinfo.cipf.es/</ext-link>
+</mixed-citation></ref><ref id="eph70440-bib-0015"><mixed-citation publication-type="journal" id="eph70440-cite-0016">
+<string-name name-style="western">
+<surname>De Boer</surname>, <given-names>M. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Selby</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Atherton</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seynnes</surname>, <given-names>O. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maganaris</surname>, <given-names>C. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maffulli</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Movin</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Narici</surname>, <given-names>M. V.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rennie</surname>, <given-names>M. J</given-names>
+</string-name> (<year>2007</year>). <article-title>The temporal responses of protein synthesis, gene expression and cell signalling in human quadriceps muscle and patellar tendon to disuse</article-title>. <source>The Journal of Physiology</source>, <volume>585</volume>(<issue>1</issue>), <fpage>241</fpage>–<lpage>251</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.2007.142828</pub-id><pub-id pub-id-type="pmcid">PMC2375459</pub-id><pub-id pub-id-type="pmid">17901116</pub-id></mixed-citation></ref><ref id="eph70440-bib-0017"><mixed-citation publication-type="journal" id="eph70440-cite-0018">
+<string-name name-style="western">
+<surname>Doering</surname>, <given-names>T. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>, <given-names>J.‐L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Budiono</surname>, <given-names>B. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>MacKenzie‐Shalders</surname>, <given-names>K. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zaw</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ashton</surname>, <given-names>K. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Coffey</surname>, <given-names>V. G.</given-names>
+</string-name> (<year>2022</year>). <article-title>The muscle proteome reflects changes in mitochondrial function, cellular stress and proteolysis after 14 days of unilateral lower limb immobilisation in active young men</article-title>. <source>PLOS ONE</source>, <volume>17</volume>, <elocation-id>e0273925</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0273925</pub-id><pub-id pub-id-type="pmcid">PMC9436066</pub-id><pub-id pub-id-type="pmid">36048851</pub-id></mixed-citation></ref><ref id="eph70440-bib-0018"><mixed-citation publication-type="journal" id="eph70440-cite-0019">
+<string-name name-style="western">
+<surname>Drazic</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Myklebust</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ree</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Arnesen</surname>, <given-names>T.</given-names>
+</string-name> (<year>2016</year>). <article-title>The world of protein acetylation</article-title>. <source>Biochimica et Biophysica Acta (BBA)—Proteins and Proteomics</source>, <volume>1864</volume>, <fpage>1372</fpage>–<lpage>1401</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.bbapap.2016.06.007</pub-id><pub-id pub-id-type="pmid">27296530</pub-id></mixed-citation></ref><ref id="eph70440-bib-0020"><mixed-citation publication-type="journal" id="eph70440-cite-0021">
+<string-name name-style="western">
+<surname>Etayo‐Urtasun</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sáez de Asteasu</surname>, <given-names>M. L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Izquierdo</surname>, <given-names>M.</given-names>
+</string-name> (<year>2024</year>). <article-title>Effects of exercise on DNA methylation: A systematic review of randomized controlled trials</article-title>. <source>Sports Medicine</source>, <volume>54</volume>(<issue>8</issue>), <fpage>2059</fpage>–<lpage>2069</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s40279-024-02033-0</pub-id><pub-id pub-id-type="pmcid">PMC11329527</pub-id><pub-id pub-id-type="pmid">38839665</pub-id></mixed-citation></ref><ref id="eph70440-bib-0021"><mixed-citation publication-type="journal" id="eph70440-cite-0022">
+<string-name name-style="western">
+<surname>Figueiredo</surname>, <given-names>V. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>D'Souza</surname>, <given-names>R. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Pelt</surname>, <given-names>D. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lawrence</surname>, <given-names>M. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeng</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Markworth</surname>, <given-names>J. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Poppitt</surname>, <given-names>S. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miller</surname>, <given-names>B. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitchell</surname>, <given-names>C. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCarthy</surname>, <given-names>J. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dupont‐Versteegden</surname>, <given-names>E. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Cameron‐Smith</surname>, <given-names>D.</given-names>
+</string-name> (<year>2021</year>). <article-title>Ribosome biogenesis and degradation regulate translational capacity during muscle disuse and reloading</article-title>. <source>Journal of Cachexia, Sarcopenia and Muscle</source>, <volume>12</volume>, <fpage>130</fpage>–<lpage>143</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jcsm.12636</pub-id><pub-id pub-id-type="pmcid">PMC7890271</pub-id><pub-id pub-id-type="pmid">33231914</pub-id></mixed-citation></ref><ref id="eph70440-bib-0022"><mixed-citation publication-type="journal" id="eph70440-cite-0023">
+<string-name name-style="western">
+<surname>Fisher</surname>, <given-names>A. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Seaborne</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hughes</surname>, <given-names>T. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gutteridge</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stewart</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Coulson</surname>, <given-names>J. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sharples</surname>, <given-names>A. P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jarvis</surname>, <given-names>J. C</given-names>
+</string-name> (<year>2017</year>). <article-title>Transcriptomic and epigenetic regulation of disuse atrophy and the return to activity in skeletal muscle</article-title>. <source>Federation of American Societies for Experimental Biology Journal</source>, <volume>31</volume>, <fpage>5268</fpage>–<lpage>5282</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1096/fj.201700089RR</pub-id><pub-id pub-id-type="pmid">28821632</pub-id></mixed-citation></ref><ref id="eph70440-bib-0023"><mixed-citation publication-type="journal" id="eph70440-cite-0024">
+<string-name name-style="western">
+<surname>Geiger</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Needhamsen</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Emanuelsson</surname>, <given-names>E. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Norrbom</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steindorf</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sundberg</surname>, <given-names>C. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reitzner</surname>, <given-names>S. M.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Lindholm</surname>, <given-names>M. E.</given-names>
+</string-name> (<year>2024</year>). <article-title>DNA methylation of exercise‐responsive genes differs between trained and untrained men</article-title>. <source>BioMed Central Biology</source>, <volume>22</volume>(<issue>1</issue>), <fpage>147</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12915-024-01938-6</pub-id><pub-id pub-id-type="pmcid">PMC11225400</pub-id><pub-id pub-id-type="pmid">38965555</pub-id></mixed-citation></ref><ref id="eph70440-bib-0024"><mixed-citation publication-type="journal" id="eph70440-cite-0025">
+<string-name name-style="western">
+<surname>Glover</surname>, <given-names>E. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillips</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oates</surname>, <given-names>B. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tang</surname>, <given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tarnopolsky</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Selby</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rennie</surname>, <given-names>M. J</given-names>
+</string-name> (<year>2008</year>). <article-title>Immobilisation induces anabolic resistance in human myofibrillar protein synthesis with low and high dose amino acid infusion</article-title>. <source>The Journal of Physiology</source>, <volume>586</volume>(<issue>24</issue>), <fpage>6049</fpage>–<lpage>6061</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.2008.160333</pub-id><pub-id pub-id-type="pmcid">PMC2655417</pub-id><pub-id pub-id-type="pmid">18955382</pub-id></mixed-citation></ref><ref id="eph70440-bib-0025"><mixed-citation publication-type="miscellaneous" id="eph70440-cite-0026">
+<string-name name-style="western">
+<surname>Hansen</surname>, <given-names>K. D.</given-names>
+</string-name> (<year>2016</year>). <article-title>IlluminaHumanMethylationEPICanno.ilm10b2.hg19: Annotation for Illumina's EPIC methylation arrays</article-title>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://bitbucket.com/kasperdanielhansen/Illumina_EPIC" ext-link-type="uri">https://bitbucket.com/kasperdanielhansen/Illumina_EPIC</ext-link>
+</mixed-citation></ref><ref id="eph70440-bib-0027"><mixed-citation publication-type="journal" id="eph70440-cite-0028">
+<string-name name-style="western">
+<surname>He</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khanal</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morse</surname>, <given-names>C. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Thomis</surname>, <given-names>M.</given-names>
+</string-name> (<year>2019</year>). <article-title>Differentially methylated gene patterns between age‐matched sarcopenic and non‐sarcopenic women</article-title>. <source>Journal of Cachexia, Sarcopenia and Muscle</source>, <volume>10</volume>, <fpage>1295</fpage>–<lpage>1306</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jcsm.12478</pub-id><pub-id pub-id-type="pmcid">PMC6903450</pub-id><pub-id pub-id-type="pmid">31508907</pub-id></mixed-citation></ref><ref id="eph70440-bib-0028"><mixed-citation publication-type="journal" id="eph70440-cite-0029">
+<string-name name-style="western">
+<surname>Hughes</surname>, <given-names>D. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goodman</surname>, <given-names>C. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baehr</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gregorevic</surname>, <given-names>P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bodine</surname>, <given-names>S. C</given-names>
+</string-name> (<year>2023</year>). <article-title>A critical discussion on the relationship between E3 ubiquitin ligases, protein degradation, and skeletal muscle wasting: It's not that simple</article-title>. <source>American Journal of Physiology‐Cell Physiology</source>, <volume>325</volume>, <fpage>C1567</fpage>–<lpage>C1582</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajpcell.00457.2023</pub-id><pub-id pub-id-type="pmcid">PMC10861180</pub-id><pub-id pub-id-type="pmid">37955121</pub-id></mixed-citation></ref><ref id="eph70440-bib-0029"><mixed-citation publication-type="journal" id="eph70440-cite-0030">
+<string-name name-style="western">
+<surname>Jaiswal</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gavin</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Loro</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sostre‐Colón</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Roberson</surname>, <given-names>P. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uehara</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rivera‐Fuentes</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Neinast</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arany</surname>, <given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kimball</surname>, <given-names>S. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khurana</surname>, <given-names>T. S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Titchenell</surname>, <given-names>P. M.</given-names>
+</string-name> (<year>2022</year>). <article-title>AKT controls protein synthesis and oxidative metabolism via combined mTORC1 and FOXO1 signalling to govern muscle physiology</article-title>. <source>Journal of Cachexia, Sarcopenia and Muscle</source>, <volume>13</volume>, <fpage>495</fpage>–<lpage>514</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/jcsm.12846</pub-id><pub-id pub-id-type="pmcid">PMC8818654</pub-id><pub-id pub-id-type="pmid">34751006</pub-id></mixed-citation></ref><ref id="eph70440-bib-0031"><mixed-citation publication-type="journal" id="eph70440-cite-0032">
+<string-name name-style="western">
+<surname>Koopman</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ly</surname>, <given-names>C. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ryall</surname>, <given-names>J. G</given-names>
+</string-name> (<year>2014</year>). <article-title>A metabolic link to skeletal muscle wasting and regeneration</article-title>. <source>Frontiers in Physiology</source>, <volume>5</volume>, <elocation-id>32</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphys.2014.00032</pub-id><pub-id pub-id-type="pmcid">PMC3909830</pub-id><pub-id pub-id-type="pmid">24567722</pub-id></mixed-citation></ref><ref id="eph70440-bib-0032"><mixed-citation publication-type="journal" id="eph70440-cite-0033">
+<string-name name-style="western">
+<surname>Kucera</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Isserlin</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Arkhangorodsky</surname>, <given-names>A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Bader</surname>, <given-names>G. D</given-names>
+</string-name> (<year>2016</year>). <article-title>AutoAnnotate: A Cytoscape app for summarizing networks with semantic annotations</article-title>. <source>F1000Research</source>, <volume>5</volume>, <fpage>1717</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.12688/f1000research.9090.1</pub-id><pub-id pub-id-type="pmcid">PMC5082607</pub-id><pub-id pub-id-type="pmid">27830058</pub-id></mixed-citation></ref><ref id="eph70440-bib-0033"><mixed-citation publication-type="journal" id="eph70440-cite-0034">
+<string-name name-style="western">
+<surname>Landen</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jacques</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hiam</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Alvarez‐Romero</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harvey</surname>, <given-names>N. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haupt</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Griffiths</surname>, <given-names>L. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ashton</surname>, <given-names>K. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lamon</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Voisin</surname>, <given-names>S.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Eynon</surname>, <given-names>N.</given-names>
+</string-name> (<year>2021</year>). <article-title>Skeletal muscle methylome and transcriptome integration reveals profound sex differences related to muscle function and substrate metabolism</article-title>. <source>Clinical Epigenetics</source>, <volume>13</volume>(<issue>1</issue>), <fpage>202</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13148-021-01188-1</pub-id><pub-id pub-id-type="pmcid">PMC8567658</pub-id><pub-id pub-id-type="pmid">34732242</pub-id></mixed-citation></ref><ref id="eph70440-bib-0034"><mixed-citation publication-type="journal" id="eph70440-cite-0035">
+<string-name name-style="western">
+<surname>Latvanlehto</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fox</surname>, <given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sormunen</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tu</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oikarainen</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Koski</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Naumenko</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shakirzyanova</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kallio</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ilves</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Giniatullin</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sanes</surname>, <given-names>J. R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Pihlajaniemi</surname>, <given-names>T.</given-names>
+</string-name> (<year>2010</year>). <article-title>Muscle‐derived collagen XIII regulates maturation of the skeletal neuromuscular junction</article-title>. <source>Journal of Neuroscience</source>, <volume>30</volume>(<issue>37</issue>), <fpage>12230</fpage>–<lpage>12241</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.5518-09.2010</pub-id><pub-id pub-id-type="pmcid">PMC2955218</pub-id><pub-id pub-id-type="pmid">20844119</pub-id></mixed-citation></ref><ref id="eph70440-bib-0035"><mixed-citation publication-type="journal" id="eph70440-cite-0036">
+<string-name name-style="western">
+<surname>Li</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Xiong</surname>, <given-names>W. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Mei</surname>, <given-names>L.</given-names>
+</string-name> (<year>2018</year>). <article-title>Neuromuscular Junction formation, aging, and disorders</article-title>. <source>Annual Review of Physiology</source>, <volume>80</volume>, <fpage>159</fpage>–<lpage>188</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-physiol-022516-034255</pub-id><pub-id pub-id-type="pmid">29195055</pub-id></mixed-citation></ref><ref id="eph70440-bib-0036"><mixed-citation publication-type="journal" id="eph70440-cite-0037">
+<string-name name-style="western">
+<surname>Luo</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martin</surname>, <given-names>S. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Parkington</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cadena</surname>, <given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhu</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ibebunjo</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Summermatter</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Londraville</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Patora‐Komisarska</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Widler</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhai</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Trendelenburg</surname>, <given-names>A.‐U.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Glass</surname>, <given-names>D. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Shi</surname>, <given-names>J.</given-names>
+</string-name> (<year>2019</year>). <article-title>HDAC4 controls muscle homeostasis through deacetylation of myosin heavy chain, PGC‐1α, and Hsc70</article-title>. <source>Cell Reports</source>, <volume>29</volume>, <fpage>749</fpage>–<lpage>763.e12</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.celrep.2019.09.023</pub-id><pub-id pub-id-type="pmid">31618641</pub-id></mixed-citation></ref><ref id="eph70440-bib-0037"><mixed-citation publication-type="journal" id="eph70440-cite-0038">
+<string-name name-style="western">
+<surname>Makanae</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ato</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kouzaki</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tamura</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Nakazato</surname>, <given-names>K.</given-names>
+</string-name> (<year>2025</year>). <article-title>Acute high‐intensity muscle contraction moderates AChR gene expression independent of rapamycin‐sensitive mTORC1 pathway in rat skeletal muscle</article-title>. <source>Experimental Physiology</source>, <volume>110</volume>(<issue>1</issue>), <fpage>127</fpage>–<lpage>146</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/EP091006</pub-id><pub-id pub-id-type="pmcid">PMC11689120</pub-id><pub-id pub-id-type="pmid">39501426</pub-id></mixed-citation></ref><ref id="eph70440-bib-0038"><mixed-citation publication-type="journal" id="eph70440-cite-0039">
+<string-name name-style="western">
+<surname>Maksimovic</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gagnon‐Bartsch</surname>, <given-names>J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Speed</surname>, <given-names>T. P.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Oshlack</surname>, <given-names>A.</given-names>
+</string-name> (<year>2015</year>). <article-title>Removing unwanted variation in a differential methylation analysis of Illumina HumanMethylation450 array data</article-title>. <source>Nucleic Acids Research</source>, <volume>43</volume>, <fpage>e106</fpage>–<lpage>e106</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkv526</pub-id><pub-id pub-id-type="pmcid">PMC4652745</pub-id><pub-id pub-id-type="pmid">25990733</pub-id></mixed-citation></ref><ref id="eph70440-bib-0039"><mixed-citation publication-type="journal" id="eph70440-cite-0040">
+<string-name name-style="western">
+<surname>Martorell‐Marugán</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>González‐Rumayor</surname>, <given-names>V.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Carmona‐Sáez</surname>, <given-names>P.</given-names>
+</string-name> (<year>2019</year>). <article-title>mCSEA: Detecting subtle differentially methylated regions ed. Valencia A</article-title>. <source>Bioinformatics</source>, <volume>35</volume>, <fpage>3257</fpage>–<lpage>3262</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/btz096</pub-id><pub-id pub-id-type="pmid">30753302</pub-id></mixed-citation></ref><ref id="eph70440-bib-0040"><mixed-citation publication-type="journal" id="eph70440-cite-0041">
+<string-name name-style="western">
+<surname>McCartney</surname>, <given-names>D. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walker</surname>, <given-names>R. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morris</surname>, <given-names>S. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McIntosh</surname>, <given-names>A. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Porteous</surname>, <given-names>D. J.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Evans</surname>, <given-names>K. L.</given-names>
+</string-name> (<year>2016</year>). <article-title>Identification of polymorphic and off‐target probe binding sites on the Illumina Infinium MethylationEPIC BeadChip</article-title>. <source>Genomics Data</source>, <volume>9</volume>, <fpage>22</fpage>–<lpage>24</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.gdata.2016.05.012</pub-id><pub-id pub-id-type="pmcid">PMC4909830</pub-id><pub-id pub-id-type="pmid">27330998</pub-id></mixed-citation></ref><ref id="eph70440-bib-0041"><mixed-citation publication-type="journal" id="eph70440-cite-0042">
+<string-name name-style="western">
+<surname>Olesen</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kiilerich</surname>, <given-names>K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Pilegaard</surname>, <given-names>H.</given-names>
+</string-name> (<year>2010</year>). <article-title>PGC‐1alpha‐mediated adaptations in skeletal muscle</article-title>. <source>Pflugers Archiv: European Journal of Physiology</source>, <volume>460</volume>, <fpage>153</fpage>–<lpage>162</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00424-010-0834-0</pub-id><pub-id pub-id-type="pmid">20401754</pub-id></mixed-citation></ref><ref id="eph70440-bib-0042"><mixed-citation publication-type="journal" id="eph70440-cite-0043">
+<string-name name-style="western">
+<surname>Patro</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Duggal</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Love</surname>, <given-names>M. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Irizarry</surname>, <given-names>R. A.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kingsford</surname>, <given-names>C.</given-names>
+</string-name> (<year>2017</year>). <article-title>Salmon provides fast and bias‐aware quantification of transcript expression</article-title>. <source>Nature Methods</source>, <volume>14</volume>, <fpage>417</fpage>–<lpage>419</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nmeth.4197</pub-id><pub-id pub-id-type="pmcid">PMC5600148</pub-id><pub-id pub-id-type="pmid">28263959</pub-id></mixed-citation></ref><ref id="eph70440-bib-0043"><mixed-citation publication-type="journal" id="eph70440-cite-0044">
+<string-name name-style="western">
+<surname>Pidsley</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zotenko</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Peters</surname>, <given-names>T. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lawrence</surname>, <given-names>M. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Risbridger</surname>, <given-names>G. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Molloy</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Djik</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Muhlhausler</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stirzaker</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Clark</surname>, <given-names>S. J.</given-names>
+</string-name> (<year>2016</year>). <article-title>Critical evaluation of the Illumina MethylationEPIC BeadChip microarray for whole‐genome DNA methylation profiling</article-title>. <source>Genome Biology</source>, <volume>17</volume>(<issue>1</issue>), <fpage>208</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13059-016-1066-1</pub-id><pub-id pub-id-type="pmcid">PMC5055731</pub-id><pub-id pub-id-type="pmid">27717381</pub-id></mixed-citation></ref><ref id="eph70440-bib-0044"><mixed-citation publication-type="journal" id="eph70440-cite-0045">
+<string-name name-style="western">
+<surname>Powers</surname>, <given-names>S. K.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Jackson</surname>, <given-names>M. J</given-names>
+</string-name> (<year>2008</year>). <article-title>Exercise‐induced oxidative stress: Cellular mechanisms and impact on muscle force production</article-title>. <source>Physiological Reviews</source>, <volume>88</volume>, <fpage>1243</fpage>–<lpage>1276</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physrev.00031.2007</pub-id><pub-id pub-id-type="pmcid">PMC2909187</pub-id><pub-id pub-id-type="pmid">18923182</pub-id></mixed-citation></ref><ref id="eph70440-bib-0045"><mixed-citation publication-type="journal" id="eph70440-cite-0046">
+<string-name name-style="western">
+<surname>Ritchie</surname>, <given-names>M. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phipson</surname>, <given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hu</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Law</surname>, <given-names>C. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>, <given-names>W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Smyth</surname>, <given-names>G. K</given-names>
+</string-name> (<year>2015</year>). <article-title>limma powers differential expression analyses for RNA‐sequencing and microarray studies</article-title>. <source>Nucleic Acids Research</source>, <volume>43</volume>, <fpage>e47</fpage>–<lpage>e47</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkv007</pub-id><pub-id pub-id-type="pmcid">PMC4402510</pub-id><pub-id pub-id-type="pmid">25605792</pub-id></mixed-citation></ref><ref id="eph70440-bib-0046"><mixed-citation publication-type="journal" id="eph70440-cite-0047">
+<string-name name-style="western">
+<surname>Rosset</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Spadola</surname>, <given-names>L.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ratib</surname>, <given-names>O.</given-names>
+</string-name> (<year>2004</year>). <article-title>OsiriX: An open‐source software for navigating in multidimensional DICOM images</article-title>. <source>Journal of Digital Imaging</source>, <volume>17</volume>, <fpage>205</fpage>–<lpage>216</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10278-004-1014-6</pub-id><pub-id pub-id-type="pmcid">PMC3046608</pub-id><pub-id pub-id-type="pmid">15534753</pub-id></mixed-citation></ref><ref id="eph70440-bib-0047"><mixed-citation publication-type="journal" id="eph70440-cite-0048">
+<string-name name-style="western">
+<surname>Sandri</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sandri</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gilbert</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Skurk</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Calabria</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Picard</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Walsh</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schiaffino</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lecker</surname>, <given-names>S. H.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Goldberg</surname>, <given-names>A. L</given-names>
+</string-name> (<year>2004</year>). <article-title>Foxo transcription factors induce the atrophy‐related ubiquitin ligase atrogin‐1 and cause skeletal muscle atrophy</article-title>. <source>Cell</source>, <volume>117</volume>, <fpage>399</fpage>–<lpage>412</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0092-8674(04)00400-3</pub-id><pub-id pub-id-type="pmcid">PMC3619734</pub-id><pub-id pub-id-type="pmid">15109499</pub-id></mixed-citation></ref><ref id="eph70440-bib-0048"><mixed-citation publication-type="journal" id="eph70440-cite-0049">
+<string-name name-style="western">
+<surname>Sarto</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kalc</surname>, <given-names>M. š.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Motanova</surname>, <given-names>E. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Franchi</surname>, <given-names>M. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stashuk</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murks</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valli</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Negro</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Prašnikar</surname>, <given-names>T. ž.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gasparini</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Martino</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Vito</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Holobar</surname>, <given-names>A. š.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Simunič</surname>, <given-names>B. O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pišot</surname>, <given-names>R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Narici</surname>, <given-names>M. V.</given-names>
+</string-name> (<year>2025</year>). <article-title>Twenty‐one days of bed rest alter motor unit properties and neuromuscular junction transmission in young adults</article-title>. <source>Journal of Applied Physiology</source>, <volume>138</volume>(<issue>6</issue>), <fpage>1411</fpage>–<lpage>1424</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/japplphysiol.00178.2025</pub-id><pub-id pub-id-type="pmid">40353798</pub-id></mixed-citation></ref><ref id="eph70440-bib-0049"><mixed-citation publication-type="journal" id="eph70440-cite-0050">
+<string-name name-style="western">
+<surname>Sarto</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stashuk</surname>, <given-names>D. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Franchi</surname>, <given-names>M. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Monti</surname>, <given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zampieri</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Valli</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sirago</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Candia</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartnell</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Paganini</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McPhee</surname>, <given-names>J. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>De Vito</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ferrucci</surname>, <given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reggiani</surname>, <given-names>C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Narici</surname>, <given-names>M. V.</given-names>
+</string-name> (<year>2022</year>). <article-title>Effects of short‐term unloading and active recovery on human motor unit properties, neuromuscular junction transmission and transcriptomic profile</article-title>. <source>The Journal of Physiology</source>, <volume>600</volume>(<issue>21</issue>), <fpage>4731</fpage>–<lpage>4751</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/JP283381</pub-id><pub-id pub-id-type="pmcid">PMC9828768</pub-id><pub-id pub-id-type="pmid">36071599</pub-id></mixed-citation></ref><ref id="eph70440-bib-0050"><mixed-citation publication-type="journal" id="eph70440-cite-0051">
+<string-name name-style="western">
+<surname>Seaborne</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hughes</surname>, <given-names>D. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Turner</surname>, <given-names>D. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Owens</surname>, <given-names>D. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baehr</surname>, <given-names>L. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gorski</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Semenova</surname>, <given-names>E. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Borisov</surname>, <given-names>O. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larin</surname>, <given-names>A. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Popov</surname>, <given-names>D. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Generozov</surname>, <given-names>E. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sutherland</surname>, <given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahmetov</surname>, <given-names>I. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jarvis</surname>, <given-names>J. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bodine</surname>, <given-names>S. C.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sharples</surname>, <given-names>A. P</given-names>
+</string-name> (<year>2019</year>). <article-title>UBR5 is a novel E3 ubiquitin ligase involved in skeletal muscle hypertrophy and recovery from atrophy</article-title>. <source>The Journal of Physiology</source>, <volume>597</volume>(<issue>14</issue>), <fpage>3727</fpage>–<lpage>3749</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/JP278073</pub-id><pub-id pub-id-type="pmid">31093990</pub-id></mixed-citation></ref><ref id="eph70440-bib-0051"><mixed-citation publication-type="journal" id="eph70440-cite-0052">
+<string-name name-style="western">
+<surname>Seaborne</surname>, <given-names>R. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Strauss</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cocks</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shepherd</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>O'Brien</surname>, <given-names>T. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Someren</surname>, <given-names>K. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bell</surname>, <given-names>P. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murgatroyd</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morton</surname>, <given-names>J. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stewart</surname>, <given-names>C. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Sharples</surname>, <given-names>A. P.</given-names>
+</string-name> (<year>2018</year>). <article-title>Human skeletal muscle possesses an epigenetic memory of hypertrophy</article-title>. <source>Scientific Reports</source>, <volume>8</volume>(<issue>1</issue>), <fpage>1898</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-018-20287-3</pub-id><pub-id pub-id-type="pmcid">PMC5789890</pub-id><pub-id pub-id-type="pmid">29382913</pub-id></mixed-citation></ref><ref id="eph70440-bib-0052"><mixed-citation publication-type="journal" id="eph70440-cite-0053">
+<string-name name-style="western">
+<surname>Shannon</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Markiel</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ozier</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baliga</surname>, <given-names>N. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>J. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ramage</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Amin</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schwikowski</surname>, <given-names>B.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Ideker</surname>, <given-names>T.</given-names>
+</string-name> (<year>2003</year>). <article-title>Cytoscape: A software environment for integrated models of biomolecular interaction networks</article-title>. <source>Genome Research</source>, <volume>13</volume>, <fpage>2498</fpage>–<lpage>2504</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gr.1239303</pub-id><pub-id pub-id-type="pmcid">PMC403769</pub-id><pub-id pub-id-type="pmid">14597658</pub-id></mixed-citation></ref><ref id="eph70440-bib-0053"><mixed-citation publication-type="journal" id="eph70440-cite-0054">
+<string-name name-style="western">
+<surname>Sharples</surname>, <given-names>A. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Stewart</surname>, <given-names>C. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Seaborne</surname>, <given-names>R. A.</given-names>
+</string-name> (<year>2016</year>). <article-title>Does skeletal muscle have an ‘epi’‐memory? The role of epigenetics in nutritional programming, metabolic disease, aging and exercise</article-title>. <source>Aging Cell</source>, <volume>15</volume>(<issue>4</issue>), <fpage>603</fpage>–<lpage>616</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/acel.12486</pub-id><pub-id pub-id-type="pmcid">PMC4933662</pub-id><pub-id pub-id-type="pmid">27102569</pub-id></mixed-citation></ref><ref id="eph70440-bib-0054"><mixed-citation publication-type="journal" id="eph70440-cite-0055">
+<string-name name-style="western">
+<surname>Soneson</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Love</surname>, <given-names>M. I.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Robinson</surname>, <given-names>M. D</given-names>
+</string-name> (<year>2016</year>). <article-title>Differential analyses for RNA‐seq: Transcript‐level estimates improve gene‐level inferences</article-title>. <source>F1000Research</source>, <volume>4</volume>, <fpage>1521</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.12688/f1000research.7563.1</pub-id><pub-id pub-id-type="pmcid">PMC4712774</pub-id><pub-id pub-id-type="pmid">26925227</pub-id></mixed-citation></ref><ref id="eph70440-bib-0055"><mixed-citation publication-type="journal" id="eph70440-cite-0056">
+<string-name name-style="western">
+<surname>Teschendorff</surname>, <given-names>A. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marabita</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lechner</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bartlett</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tegner</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gomez‐Cabrero</surname>, <given-names>D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Beck</surname>, <given-names>S.</given-names>
+</string-name> (<year>2013</year>). <article-title>A beta‐mixture quantile normalisation method for correcting probe design bias in Illumina Infinium 450 k DNA methylation data</article-title>. <source>Bioinformatics</source>, <volume>29</volume>, <fpage>189</fpage>–<lpage>196</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/bioinformatics/bts680</pub-id><pub-id pub-id-type="pmcid">PMC3546795</pub-id><pub-id pub-id-type="pmid">23175756</pub-id></mixed-citation></ref><ref id="eph70440-bib-0056"><mixed-citation publication-type="journal" id="eph70440-cite-0057">
+<string-name name-style="western">
+<surname>Tintignac</surname>, <given-names>L. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Brenner</surname>, <given-names>H.‐R.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Rüegg</surname>, <given-names>M. A.</given-names>
+</string-name> (<year>2015</year>). <article-title>Mechanisms regulating neuromuscular junction development and function and causes of muscle wasting</article-title>. <source>Physiological Reviews</source>, <volume>95</volume>(<issue>3</issue>), <fpage>809</fpage>–<lpage>852</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physrev.00033.2014</pub-id><pub-id pub-id-type="pmid">26109340</pub-id></mixed-citation></ref><ref id="eph70440-bib-0057"><mixed-citation publication-type="journal" id="eph70440-cite-0058">
+<string-name name-style="western">
+<surname>Tsitkanou</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morena da Silva</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cabrera</surname>, <given-names>A. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schrems</surname>, <given-names>E. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Murach</surname>, <given-names>K. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Washington</surname>, <given-names>T. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rosa‐Caldwell</surname>, <given-names>M. E.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Greene</surname>, <given-names>N. P.</given-names>
+</string-name> (<year>2023</year>). <article-title>Biological sex divergence in transcriptomic profiles during the onset of hindlimb unloading‐induced atrophy</article-title>. <source>American Journal of Physiology‐Cell Physiology</source>, <volume>325</volume>, <fpage>C1276</fpage>–<lpage>C1293</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/ajpcell.00352.2023</pub-id><pub-id pub-id-type="pmcid">PMC10861149</pub-id><pub-id pub-id-type="pmid">37746697</pub-id></mixed-citation></ref><ref id="eph70440-bib-0058"><mixed-citation publication-type="journal" id="eph70440-cite-0059">
+<string-name name-style="western">
+<surname>Wall</surname>, <given-names>B. T.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Van Loon</surname>, <given-names>L. J</given-names>
+</string-name> (<year>2013</year>). <article-title>Nutritional strategies to attenuate muscle disuse atrophy</article-title>. <source>Nutrition Reviews</source>, <volume>71</volume>, <fpage>195</fpage>–<lpage>208</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/nure.12019</pub-id><pub-id pub-id-type="pmid">23550781</pub-id></mixed-citation></ref><ref id="eph70440-bib-0059"><mixed-citation publication-type="journal" id="eph70440-cite-0060">
+<string-name name-style="western">
+<surname>Warde‐Farley</surname>, <given-names>D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Donaldson</surname>, <given-names>S. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Comes</surname>, <given-names>O.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zuberi</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Badrawi</surname>, <given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chao</surname>, <given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Franz</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Grouios</surname>, <given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kazi</surname>, <given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lopes</surname>, <given-names>C. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maitland</surname>, <given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mostafavi</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Montojo</surname>, <given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shao</surname>, <given-names>Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wright</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bader</surname>, <given-names>G. D.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Morris</surname>, <given-names>Q.</given-names>
+</string-name> (<year>2010</year>). <article-title>The GeneMANIA prediction server: Biological network integration for gene prioritization and predicting gene function</article-title>. <source>Nucleic Acids Research</source>, <volume>38</volume>, <fpage>W214</fpage>–<lpage>W220</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkq537</pub-id><pub-id pub-id-type="pmcid">PMC2896186</pub-id><pub-id pub-id-type="pmid">20576703</pub-id></mixed-citation></ref><ref id="eph70440-bib-0060"><mixed-citation publication-type="journal" id="eph70440-cite-0061">
+<string-name name-style="western">
+<surname>Yoon</surname>, <given-names>M.‐S.</given-names>
+</string-name> (<year>2017</year>). <article-title>mTOR as a key regulator in maintaining skeletal muscle mass</article-title>. <source>Frontiers in Physiology</source>, <volume>8</volume>, <fpage>788</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3389/fphys.2017.00788</pub-id><pub-id pub-id-type="pmcid">PMC5650960</pub-id><pub-id pub-id-type="pmid">29089899</pub-id></mixed-citation></ref><ref id="eph70440-bib-0061"><mixed-citation publication-type="journal" id="eph70440-cite-0062">
+<string-name name-style="western">
+<surname>Yoshihama</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Uechi</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Asakawa</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kawasaki</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kato</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Higa</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Maeda</surname>, <given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minoshima</surname>, <given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tanaka</surname>, <given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shimizu</surname>, <given-names>N.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Kenmochi</surname>, <given-names>N.</given-names>
+</string-name> (<year>2002</year>). <article-title>The human ribosomal protein genes: Sequencing and comparative analysis of 73 genes</article-title>. <source>Genome Research</source>, <volume>12</volume>, <fpage>379</fpage>–<lpage>390</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1101/gr.214202</pub-id><pub-id pub-id-type="pmcid">PMC155282</pub-id><pub-id pub-id-type="pmid">11875025</pub-id></mixed-citation></ref><ref id="eph70440-bib-0063"><mixed-citation publication-type="journal" id="eph70440-cite-0064">
+<string-name name-style="western">
+<surname>Yu</surname>, <given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>, <given-names>L.‐G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Han</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>He</surname>, <given-names>Q.‐Y.</given-names>
+</string-name> (<year>2012</year>). <article-title>clusterProfiler: An R package for comparing biological themes among gene clusters</article-title>. <source>OMICS</source>, <volume>16</volume>, <fpage>284</fpage>–<lpage>287</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1089/omi.2011.0118</pub-id><pub-id pub-id-type="pmcid">PMC3339379</pub-id><pub-id pub-id-type="pmid">22455463</pub-id></mixed-citation></ref><ref id="eph70440-bib-0064"><mixed-citation publication-type="journal" id="eph70440-cite-0065">
+<string-name name-style="western">
+<surname>Yuasa</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Okubo</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yoda</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Otsu</surname>, <given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ishii</surname>, <given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nakamura</surname>, <given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Itoh</surname>, <given-names>Y.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Horiuchi</surname>, <given-names>K.</given-names>
+</string-name> (<year>2018</year>). <article-title>Targeted ablation of p38α MAPK suppresses denervation‐induced muscle atrophy</article-title>. <source>Scientific Reports</source>, <volume>8</volume>, <fpage>9037</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41598-018-26632-w</pub-id><pub-id pub-id-type="pmcid">PMC5998077</pub-id><pub-id pub-id-type="pmid">29899565</pub-id></mixed-citation></ref><ref id="eph70440-bib-0065"><mixed-citation publication-type="journal" id="eph70440-cite-0066">
+<string-name name-style="western">
+<surname>Zhang</surname>, <given-names>G.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Li</surname>, <given-names>Y.‐P.</given-names>
+</string-name> (<year>2012</year>). <article-title>p38β MAPK upregulates atrogin1/MAFbx by specific phosphorylation of C/EBPβ</article-title>. <source>Skeletal Muscle</source>, <volume>2</volume>, <fpage>20</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/2044-5040-2-20</pub-id><pub-id pub-id-type="pmcid">PMC3534568</pub-id><pub-id pub-id-type="pmid">23046544</pub-id></mixed-citation></ref><ref id="eph70440-bib-0066"><mixed-citation publication-type="journal" id="eph70440-cite-0067">
+<string-name name-style="western">
+<surname>Zhou</surname>, <given-names>W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Laird</surname>, <given-names>P. W.</given-names>
+</string-name>, &amp; <string-name name-style="western">
+<surname>Shen</surname>, <given-names>H.</given-names>
+</string-name> (<year>2017</year>). <article-title>Comprehensive characterisation, annotation and innovative use of Infinium DNA methylation BeadChip probes</article-title>. <source>Nucleic Acids Research</source>, <volume>45</volume>, <elocation-id>e22</elocation-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/nar/gkw967</pub-id><pub-id pub-id-type="pmcid">PMC5389466</pub-id><pub-id pub-id-type="pmid">27924034</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

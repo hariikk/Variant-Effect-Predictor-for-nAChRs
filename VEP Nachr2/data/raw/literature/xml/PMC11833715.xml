@@ -1,0 +1,875 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Pharmacol Transl Sci</journal-id><journal-id journal-id-type="iso-abbrev">ACS Pharmacol Transl Sci</journal-id><journal-id journal-id-type="pmc-domain-id">3799</journal-id><journal-id journal-id-type="pmc-domain">acspts</journal-id><journal-id journal-id-type="nlm-id">101721411</journal-id><journal-id journal-id-type="publisher-id">pt</journal-id><journal-title-group><journal-title>ACS Pharmacology &amp; Translational Science</journal-title></journal-title-group><issn pub-type="epub">2575-9108</issn><publisher><publisher-name>American Chemical Society</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11833715</article-id><article-id pub-id-type="pmcid-ver">PMC11833715.1</article-id><article-id pub-id-type="pmcaid">11833715</article-id><article-id pub-id-type="pmcaiid">11833715</article-id><article-id pub-id-type="pmid">39974643</article-id><article-id pub-id-type="doi">10.1021/acsptsci.4c00547</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Article</subject></subj-group></article-categories><title-group><article-title>Identification
+of a Cannabinoid Receptor 2 Allosteric
+Site Using Computational Modeling and Pharmacological Analysis</article-title></title-group><contrib-group><contrib contrib-type="author" id="ath1"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-9925-9797</contrib-id><name name-style="western"><surname>Farooq</surname><given-names initials="Z">Zara</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" id="ath2"><name name-style="western"><surname>Delre</surname><given-names initials="P">Pietro</given-names></name><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath3"><name name-style="western"><surname>Iliadis</surname><given-names initials="S">Stylianos</given-names></name><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" id="ath4"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-4042-2841</contrib-id><name name-style="western"><surname>Mangiatordi</surname><given-names initials="GF">Giuseppe Felice</given-names></name><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath5"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-0713-3151</contrib-id><name name-style="western"><surname>Contino</surname><given-names initials="M">Marialessandra</given-names></name><xref rid="aff3" ref-type="aff">§</xref></contrib><contrib contrib-type="author" id="ath6"><name name-style="western"><surname>Howell</surname><given-names initials="LA">Lesley A.</given-names></name><xref rid="aff4" ref-type="aff">∥</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath7"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-2225-5181</contrib-id><name name-style="western"><surname>McCormick</surname><given-names initials="PJ">Peter J.</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff5" ref-type="aff">⊥</xref><xref rid="aff6" ref-type="aff">#</xref></contrib><aff id="aff1"><label>†</label>Centre
+for Endocrinology, William Harvey Research Institute, Bart’s
+and The London School of Medicine and Dentistry, <institution>Queen Mary University of London</institution>, Charterhouse Square, London EC1M 6BQ, <country>U.K.</country></aff><aff id="aff2"><label>‡</label><institution>CNR-Institute
+of Crystallography</institution>, Via Amendola 122/o, Bari 70126, <country>Italy</country></aff><aff id="aff3"><label>§</label>Department
+of Pharmacy-Drug Sciences, <institution>University of
+Bari Aldo Moro</institution>, Via Orabona
+4, Bari 70125, <country>Italy</country></aff><aff id="aff4"><label>∥</label>School
+of Physical and Chemical Sciences, <institution>Queen
+Mary University of London</institution>, Mile End Road, London E1 4NS, <country>U.K.</country></aff><aff id="aff5"><label>⊥</label>Department
+of Pharmacology and Therapeutics, Institute of Systems Integrative
+and Molecular Biology, <institution>University of Liverpool</institution>, Liverpool L69 7BE, <country>U.K.</country></aff><aff id="aff6"><label>#</label><institution>XJTLU-University
+of Liverpool Joint Centre for Pharmacology and Therapeutics</institution>, Liverpool L69 7ZX, <country>U.K.</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>peter.mccormick@liverpool.ac.uk</email>.</corresp></author-notes><pub-date pub-type="epub"><day>28</day><month>01</month><year>2025</year></pub-date><pub-date pub-type="collection"><day>14</day><month>02</month><year>2025</year></pub-date><volume>8</volume><issue>2</issue><issue-id pub-id-type="pmc-issue-id">482421</issue-id><fpage>423</fpage><lpage>434</lpage><history><date date-type="received"><day>10</day><month>09</month><year>2024</year></date><date date-type="accepted"><day>18</day><month>12</month><year>2024</year></date><date date-type="rev-recd"><day>07</day><month>12</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>28</day><month>01</month><year>2026</year></date></event><event event-type="pmc-live"><date><day>28</day><month>01</month><year>2026</year></date></event><event event-type="pmc-released-under-embargo"><date><day>19</day><month>02</month><year>2025</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2026-01-28 00:25:12.607"><day>28</day><month>01</month><year>2026</year></date></event></pub-history><permissions><copyright-statement>© 2025 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2025</copyright-year><copyright-holder>The Authors</copyright-holder><license><ns0:license_ref specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ns0:license_ref><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link ext-link-type="uri" ns1:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="pt4c00547.pdf" /><abstract><p content-type="toc-graphic"><graphic id="ab-tgr1" position="float" orientation="portrait" ns1:href="pt4c00547_0008.jpg" /></p><p>Emerging evidence has demonstrated that cannabinoid receptor
+2
+(CB<sub>2</sub>) is involved in a number of diseases, such as neurodegenerative
+disorders and various types of cancer, making it an attractive pharmacological
+target. Classically, a protein active site or an orthosteric binding
+site, where the endogenous ligand binds to, is used as a target for
+the design of most small-molecule drugs. This can present challenges
+when it comes to phylogenetically related proteins that have similar
+orthosteric binding sites, such as the cannabinoid receptors. An alternative
+approach is to target sites that are unique to these receptors yet
+still impact receptor function, known as allosteric binding sites.
+Using an inactive-state human cannabinoid receptor 2 crystal structure
+(PDB ID:<ext-link ext-link-type="PDB" ns1:href="5ZTY">5ZTY</ext-link>), we identified a putative CB<sub>2</sub> allosteric site using
+computational approaches. In vitro signaling assays using known allosteric
+modulators and CB<sub>2</sub> agonists have been used to verify the
+in silico results. This identification opens promising avenues for
+the development of selective and specific CB<sub>2</sub> ligands for
+therapeutic purposes.</p></abstract><kwd-group><kwd>cannabinoid receptor 2 (CB<sub>2</sub>)</kwd><kwd>G protein-coupled
+receptor (GPCR)</kwd><kwd>allosteric</kwd><kwd>computational</kwd><kwd>signaling</kwd></kwd-group><funding-group><award-group><funding-source><institution-wrap><institution>Research Councils UK</institution><institution-id institution-id-type="doi">10.13039/501100000268</institution-id></institution-wrap></funding-source><award-id>BB/R006946/1</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>Onassis Foundation</institution><institution-id institution-id-type="doi">NA</institution-id></institution-wrap></funding-source><award-id>F ZP 014-2/2023/2024</award-id></award-group></funding-group><funding-group><award-group><funding-source><institution-wrap><institution>Research Councils UK</institution><institution-id institution-id-type="doi">10.13039/501100000690</institution-id></institution-wrap></funding-source><award-id>BB/X51178X/1</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>pt4c00547</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>pt4c00547</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value /></custom-meta></custom-meta-group></article-meta></front><body><p id="sec1">G protein-coupled receptors (GPCRs) make up the largest class of
+membrane proteins consisting of around 800 members.<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> Also termed the 7-transmembrane (TM) receptors, GPCRs are
+located on the cell membrane and transduce extracellular signals into
+important physiological effects such as regulation of immune system
+activity, behavioral management, as well as being involved in growth
+and metastasis, making GPCRs attractive pharmacological targets.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> Class A GPCRs, also known as rhodopsin-like receptors,
+are the largest class of the GPCR superfamily, and given their wide
+range of physiological functions, they are also the most therapeutically
+targeted among other classes.<sup><xref ref-type="bibr" rid="ref3">3</xref></sup> Cannabinoid
+receptor 1 (CB<sub>1</sub>) and cannabinoid receptor 2 (CB<sub>2</sub>) are two important class A GPCRs and part of the endocannabinoid
+system which is responsible for the regulation of many biological
+processes in the body.<sup><xref ref-type="bibr" rid="ref4">4</xref></sup> The cannabinoid
+receptors (CBs) are located throughout the body with CB<sub>1</sub> mainly expressed in the central nervous system and CB<sub>2</sub> mostly found in the peripheral nervous system and immune system
+except in pathological settings.<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref6">6</xref></sup> The CBs are linked to
+many diseases, with CB<sub>2</sub> associated with neurodegenerative
+diseases, inflammation, and various cancer types such as colon, brain,
+liver, lung, blood, and breast, making CB<sub>2</sub> an appealing
+drug target.<sup><xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref8">8</xref></sup></p><p>Classically, a protein active
+site or orthosteric binding site
+of a GPCR is where the endogenous ligand binds and is generally used
+as a target for the design of most small-molecule drugs.<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> Although this approach has shown to be effective
+in many cases, achieving selectivity among phylogenetically related
+GPCRs via targeting their orthosteric binding site can be a complex
+task.<sup><xref ref-type="bibr" rid="ref10">10</xref>,<xref ref-type="bibr" rid="ref11">11</xref></sup> For example, CB<sub>1</sub> and CB<sub>2</sub> share 44% sequence identity, which increases to 68% when considering
+the transmembrane residues alone.<sup><xref ref-type="bibr" rid="ref12">12</xref></sup> Allosteric
+sites are situated at topographically distinct locations to that of
+the orthosteric binding sites; therefore, targeting these alternative
+sites can offer a solution to develop selective and specific therapeutics
+for structurally similar proteins.<sup><xref ref-type="bibr" rid="ref13">13</xref></sup> Upon
+binding, allosteric ligands, also known as allosteric modulators (AMs),
+are able to regulate signal transduction pathways as well as conformational
+changes, providing novel strategies for developing therapeutics for
+GPCRs.<sup><xref ref-type="bibr" rid="ref2">2</xref>,<xref ref-type="bibr" rid="ref14">14</xref></sup> Moreover, allosteric sites tend to be structurally
+less conserved due to low evolutionary selection pressure, even between
+receptor subfamily members with high homology such as CB<sub>1</sub> and CB<sub>2</sub>, allowing for the opportunity for selective receptor
+binding.<sup><xref ref-type="bibr" rid="ref15">15</xref></sup> AMs can enhance or inhibit the
+agonist affinity, efficacy, and binding of orthosteric ligands; these
+are known as positive allosteric modulators (PAMs) and negative allosteric
+modulators (NAMs).<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> AMs usually lack intrinsic
+activity and therefore are less likely to produce side effects due
+to their dependency on orthosteric ligands.<sup><xref ref-type="bibr" rid="ref17">17</xref></sup> When it comes to the CBs, this becomes useful as targeting allosteric
+sites can aid in reducing notorious off-target side effects that orthosteric
+ligands exhibit, such as depressant and psychomimetic effects.<sup><xref ref-type="bibr" rid="ref18">18</xref>,<xref ref-type="bibr" rid="ref19">19</xref></sup> Due to the increase in interest and potential significance, there
+has been a number of allosteric sites identified among class A GPCRs
+located in areas such as interior and lipid-facing exterior of the
+TM helix bundles as well as intracellular and extracellular regions,
+including that of muscarinic acetylcholine receptor 2 (M<sub>2</sub>), beta-2 adrenergic receptor (β<sub>2</sub>AR), chemokine
+receptor 5 (CCR5), and adenosine A<sub>2A</sub> receptor (A<sub>2A</sub>R), all of which have cocrystallized structures with allosteric ligands
+bound.<sup><xref ref-type="bibr" rid="ref20">20</xref></sup> The allosteric sites located at
+the lipid interface embedded in the cell membrane are the most unusual,
+which was demonstrated when the X-ray crystal structure of the human
+CB<sub>1</sub> receptor in complex with NAM, <ext-link ext-link-type="pmc:entrez-protein" ns1:href="ORG27569">ORG27569</ext-link>, and agonist
+CP 55,940 was established (PDB ID: <ext-link ext-link-type="PDB" ns1:href="6KQI">6KQI</ext-link>).<sup><xref ref-type="bibr" rid="ref21">21</xref></sup> This structure
+showed that the CB<sub>1</sub> allosteric site is located at the extrahelical
+site in the inner leaflet of the membrane, also known as LOW34.<sup><xref ref-type="bibr" rid="ref22">22</xref></sup> UP34, UP12, LOW67, and LOW345, which are the
+four locations identified by crystal structures demonstrating unusual
+locations, where UP refers to the extracellular end (i.e., the upper
+part) and LOW refers to the cytoplasmic end (i.e., the lower part)
+and the numbers refer to the main interacting TM helices.<sup><xref ref-type="bibr" rid="ref22">22</xref></sup></p><p>Ec2la is the first reported synthetic
+small-molecule AM of CB<sub>2</sub>, which is one of the few reported
+CB<sub>2</sub> AMs.<sup><xref ref-type="bibr" rid="ref16">16</xref>,<xref ref-type="bibr" rid="ref23">23</xref></sup> In the literature, Ec2la was
+mentioned to be a PAM for CB<sub>1</sub> and CB<sub>2</sub> receptors
+in [<sup>3</sup>H]CP 55,940 binding
+studies in Chinese hamster ovary cells.<sup><xref ref-type="bibr" rid="ref23">23</xref></sup> The capability of the two agonists, CP 55,940 and 2-arachidonoylglycerol
+(2-AG), to stimulate [<sup>35</sup>S]GTPγS binding was greatly
+enhanced by Ec2la for CB<sub>2</sub>, once more supporting its PAM
+modality in these experiments.<sup><xref ref-type="bibr" rid="ref23">23</xref></sup> As a result,
+Ec2la was chosen to be tested in subsequent experiments in order to
+aid the identification of an CB<sub>2</sub> allosteric site. Cannabidiol
+(CBD) has been reported to act as an antagonist, agonist, partial
+agonist, and NAM for the CB<sub>2</sub> receptor,<sup><xref ref-type="bibr" rid="ref24">24</xref>−<xref ref-type="bibr" rid="ref27">27</xref></sup> as well as an antagonist, agonist,
+and NAM for the CB<sub>1</sub> receptor.<sup><xref ref-type="bibr" rid="ref9">9</xref>,<xref ref-type="bibr" rid="ref27">27</xref>−<xref ref-type="bibr" rid="ref29">29</xref></sup> In the literature, the actual CBD modality is controversial when
+it comes to its interactions with CB<sub>1</sub> and CB<sub>2</sub>.<sup><xref ref-type="bibr" rid="ref30">30</xref></sup> Consequently, CBD was included in
+our cell signaling experiments to examine its potential role as an
+AM for CB<sub>2</sub>. The structural determination of human CB<sub>2</sub> via X-ray crystallography (PDB ID: <ext-link ext-link-type="PDB" ns1:href="5ZTY">5ZTY</ext-link>)<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> has enabled the prospective discovery of a CB<sub>2</sub> allosteric site using in silico methods. The generated results were
+verified using in vitro signaling assays using the known allosteric
+modulator, Ec2la, and CB<sub>2</sub> agonists. The present identification
+and validation of a putative CB<sub>2</sub> allosteric binding site
+provides promising opportunities for the development of selective
+CB<sub>2</sub> ligands targeting many diseases.</p><sec id="sec2"><title>Results and Discussion</title><sec id="sec2.1"><title>Computational Identification of a Putative CB<sub>2</sub> Allosteric
+Site</title><p>For the prediction of putative allosteric binding sites
+on CB<sub>2</sub>, the SiteMap cavity finding algorithm<sup><xref ref-type="bibr" rid="ref32">32</xref>−<xref ref-type="bibr" rid="ref34">34</xref></sup> was implemented on the inactive-state human CB<sub>2</sub> crystal
+structure (PDB ID: <ext-link ext-link-type="PDB" ns1:href="5ZTY">5ZTY</ext-link>).<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> SiteMap<sup><xref ref-type="bibr" rid="ref32">32</xref>−<xref ref-type="bibr" rid="ref34">34</xref></sup> identified
+five cavities, three of which had values below the indicated SiteScore
+and Dscore thresholds and are not discussed and investigated further.
+The top two identified SiteMaps based on SiteScore are listed in (<xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>), along with their
+SiteScore and Dscore values. The former serves to identify protein
+cavities that would be suitable as drug-binding sites, while the latter
+is used for evaluating their druggability. The orthosteric binding
+site with the cocrystallized ligand, AM10257, was correctly identified
+and scored with the highest SiteScore, as it overlapped with SiteMap1
+(SM1). The second identified binding site, SiteMap2 (SM2), was detected
+at an extrahelical location and predicted to have a SiteScore value
+above 1, which sets it as a promising binding site. Druggability assessment
+of the two sites, as evaluated from SiteMap’s Dscore metric,
+suggested that both of them are druggable, since they possess values
+greater than or very close to 0.98.<sup><xref ref-type="bibr" rid="ref34">34</xref></sup></p><table-wrap id="tbl1" position="float" orientation="portrait"><label>Table 1</label><caption><title>SiteScore and Dscore Values for the
+Two Identified Druggable Cavities from SiteMap<xref rid="t1fn1" ref-type="table-fn">a</xref></title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1" /><col align="char" char="." span="1" /><col align="char" char="." span="1" /></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">CB<sub>2</sub> SiteMap cavities</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">SiteScore</th><th style="border:none;" align="center" char="." colspan="1" rowspan="1">Dscore</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">SiteMap1 (SM1)</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.258</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.329</td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">SiteMap2 (SM2)</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.110</td><td style="border:none;" align="char" char="." colspan="1" rowspan="1">1.216</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>SiteScore and Dscore values for
+the top two identified cavities returned from SiteMap based on SiteScore
+are listed in descending order. SiteScore indicates the potential
+of an identified cavity as a drug-binding site and serves as binding
+site identification. Predicted cavities with SiteScore &gt; 1 are
+likely
+to be drug-binding sites, whereas values less than 0.80 are considered
+“undruggable” sites.<sup><xref ref-type="bibr" rid="ref34">34</xref></sup> SiteScore
+does not account for binding site druggability evaluation, for which
+the Dscore metric is used. Sites with Dscore &gt; 0.98 are considered
+as druggable.<sup><xref ref-type="bibr" rid="ref34">34</xref></sup> Given these definitions,
+both identified cavities are potential druggable binding sites. SM1
+overlaps with the orthosteric binding site where the cocrystallized
+ligand, AM10257, was bound, whereas SM2 is a potential CB<sub>2</sub> allosteric site at an extrahelical location predominantly between
+TM3, TM4, and TM5.</p></fn></table-wrap-foot></table-wrap><p>The two predicted binding sites had different locations
+in the
+GPCR transmembrane domain, which gives rise to their distinct properties.
+While SM1 was found in the orthosteric binding site at the extracellular-facing
+TM cavity, SM2 was found to be located mainly across TM3, TM4, and
+TM5 as an extrahelical binding site. As SM2 is positioned at the membrane–protein
+interface, it is highly hydrophobic in nature indicated by the yellow
+hydrophobic site map in this region (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>). In contrast, SM1’s properties are
+more balanced, with hydrophobic, hydrogen-bond donor (blue surface),
+and hydrogen-bond acceptor binding properties (red surface) present.
+The absence of the latter two properties in SM2 highlights the different
+qualities of the two identified sites, and therefore, the potential
+differences between ligands that could bind to them. Based on these
+results, SM2 was carried forward for further analysis as a putative
+allosteric pocket on the CB<sub>2</sub> receptor.</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Visual surface of the
+putative CB<sub>2</sub> allosteric site.
+SiteMap1 overlaps with the orthosteric binding site where the co-crystalized
+ligand, AM10257, was bound (PDB ID:<ext-link ext-link-type="PDB" ns1:href="5ZTY">5ZTY</ext-link>).<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> SiteMap2
+is a putative extrahelical allosteric pocket on the CB<sub>2</sub> receptor with predominant hydrophobic properties, as demonstrated
+by the yellow surface. The figure was generated in Maestro.<sup><xref ref-type="bibr" rid="ref35">35</xref></sup></p></caption><graphic id="gr1" position="float" orientation="portrait" ns1:href="pt4c00547_0001.jpg" /></fig><p>Importantly, SiteMap was also run on the active-state
+X-ray crystal
+structure of the human CB<sub>2</sub> receptor in complex with agonist,
+AM12033, (PDB ID: <ext-link ext-link-type="PDB" ns1:href="6KPC">6KPC</ext-link>),<sup><xref ref-type="bibr" rid="ref36">36</xref></sup> in order to further verify our initial
+findings. The software identified exactly the same allosteric cavity
+(SM2), with Dscore and SiteScore values comparable to those obtained
+using the inactive-state X-ray crystal structure (PDB ID: <ext-link ext-link-type="PDB" ns1:href="5ZTY">5ZTY</ext-link>)<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> (Dscore: 1.020 vs 1.216 and SiteScore: 0.951 vs 1.110).
+This finding is consistent with the high degree of similarity between
+the two structures, as evidenced by the low root-mean-square deviation
+(RMSD) value obtained after alignment (0.997 Å). It is also worth
+noting that an even lower value is obtained when the RMSD is calculated
+for the identified allosteric cavity alone (0.440 Å), demonstrating
+that the two structures (within the scope of this study) do not appear
+significantly different. These results suggest that SiteMap is a
+useful and reliable tool to identify allosteric sites within receptors,
+whether the structure used is an active- or inactive-state model.</p></sec><sec id="sec2.2"><title>Comparison of CB<sub>1</sub> and CB<sub>2</sub> Allosteric Sites</title><p>Shao and colleagues identified an allosteric site within the CB<sub>1</sub> receptor by solving the structure of <ext-link ext-link-type="pmc:entrez-protein" ns1:href="ORG27569">ORG27569</ext-link>, a NAM bound
+to an extrahelical site that is situated within the inner leaflet
+of the membrane.<sup><xref ref-type="bibr" rid="ref21">21</xref></sup> Due to the structural
+similarities between CB<sub>1</sub> and CB<sub>2</sub>, this inactive-state
+crystal structure (PDB ID: <ext-link ext-link-type="PDB" ns1:href="6KQI">6KQI</ext-link>) was imported and aligned with the CB<sub>2</sub> inactive-state
+crystal structure to detect whether the possible allosteric binding
+sites for each protein were in the same protein portion. It was found
+that the two binding sites (for CB<sub>1</sub> demonstrated by Shao
+et al., for CB<sub>2</sub> predicted by SiteMap, SM2) are close to
+each other (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>). Although in close proximity, the two sites do not overlap; therefore,
+the sites are distinct. Moreover, none of the other sites predicted
+by SiteMap were located in the same region as the CB<sub>1</sub> allosteric
+site; SM2 is the closest among the predicted sites to the CB<sub>1</sub> allosteric site. Recent studies demonstrated by Shen and colleagues
+further confirms that the CB<sub>1</sub> and CB<sub>2</sub> allosteric
+sites are different by a CB<sub>1</sub> allosteric ligand, CB-05,
+elucidating selectivity toward the CB<sub>1</sub> receptor over the
+CB<sub>2</sub> receptor.<sup><xref ref-type="bibr" rid="ref37">37</xref></sup> These conclusions,
+coupled with recent studies, strengthen not only the findings that
+SM2 is a good prediction for a CB<sub>2</sub> allosteric site but
+also that the CB<sub>1</sub> and CB<sub>2</sub> allosteric sites are
+in different locations, increasing chances of specificity.</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Comparison
+between the CB<sub>1</sub> allosteric binding site (PDB
+ID: <ext-link ext-link-type="PDB" ns1:href="6KQI">6KQI</ext-link>)<sup><xref ref-type="bibr" rid="ref21">21</xref></sup> and the putative CB<sub>2</sub> allosteric site
+(PDB ID: <ext-link ext-link-type="PDB" ns1:href="5ZTY">5ZTY</ext-link>).<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> Structural alignment of CB<sub>1</sub><sup><xref ref-type="bibr" rid="ref21">21</xref></sup> (lilac) with allosteric modulator,
+<ext-link ext-link-type="pmc:entrez-protein" ns1:href="ORG27569">ORG27569</ext-link> (red), bound and CB<sub>2</sub> (salmon-pink) with allosteric
+modulator, Ec2la (blue), bound. (a) View of Ec2la (blue) in CB<sub>2</sub> (salmon-pink) binding pocket. (b) View of <ext-link ext-link-type="pmc:entrez-protein" ns1:href="ORG27569">ORG27569</ext-link> (red)
+in CB<sub>1</sub><sup><xref ref-type="bibr" rid="ref21">21</xref></sup> (lilac) binding pocket.
+(c) Side view of both allosteric modulators, Ec2la (blue) and <ext-link ext-link-type="pmc:entrez-protein" ns1:href="ORG27569">ORG27569</ext-link>
+(red), in their corresponding allosteric sites CB<sub>1</sub><sup><xref ref-type="bibr" rid="ref21">21</xref></sup> (lilac) and CB<sub>2</sub> (salmon-pink), respectively.
+(d) Structures of Ec2la and <ext-link ext-link-type="pmc:entrez-protein" ns1:href="ORG27569">ORG27569</ext-link>. Alignment demonstrates that
+both allosteric sites are found in similar protein portions of each
+receptor. Although they are in similar positions, they are not overlapping;
+therefore, the sites are significantly different, increasing the chances
+of designing specific CB<sub>2</sub> allosteric modulators. The CB<sub>1</sub><sup><xref ref-type="bibr" rid="ref21">21</xref></sup> complex is an experimental structure
+solved with the allosteric modulator, <ext-link ext-link-type="pmc:entrez-protein" ns1:href="ORG27569">ORG27569</ext-link>, bound and the CB<sub>2</sub> structure bound to allosteric modulator, Ec2la, is from docking
+studies. The experimental structure for CB<sub>2</sub> used is from
+the inactive-state human X-ray crystal structure.<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> Images were generated using UCSF ChimeraX.<sup><xref ref-type="bibr" rid="ref38">38</xref></sup></p></caption><graphic id="gr2" position="float" orientation="portrait" ns1:href="pt4c00547_0002.jpg" /></fig></sec><sec id="sec2.3"><title>Molecular Docking of CB<sub>2</sub> Allosteric Ligands in SM2
+to Identify Ligand Binding Residues</title><p>Following the prediction
+of SM2 as a potential CB<sub>2</sub> allosteric binding site, molecular
+docking was performed to identify the ligand-binding residues involved
+in this putative site. Known small-molecule CB<sub>2</sub> allosteric
+ligands, Ec2la and CBD,<sup><xref ref-type="bibr" rid="ref16">16</xref></sup> (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>) were then prepared and docked
+onto SM2. After the docking calculations were completed, the generated
+poses for each ligand were reviewed based on docking scores (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Table S1</ext-link>) and visual inspection, and all interactions
+between the top-scored pose of each ligand and the receptor (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Figure S1</ext-link>) were established (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Table S2</ext-link>). Not surprisingly, due to the nature of the pocket,
+hydrophobic interactions were the predominant observed interaction
+type. Ec2la is the first published synthetic small-molecule allosteric
+modulator for CB<sub>2</sub>, therefore the interactions between Ec2la
+and CB<sub>2</sub> were studied for subsequent experimental analysis.<sup><xref ref-type="bibr" rid="ref23">23</xref></sup> The ligand–receptor contacts of the
+top-scored pose of Ec2la indicated 11 amino acids, located predominantly
+at TM3, TM4, and TM5 (<xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>) to form the proposed allosteric pocket. Guided by this,
+the following residues were chosen to be studied experimentally: F72<sup>2.42</sup>, L125<sup>3.44</sup>, L126<sup>3.45</sup>, I129<sup>3.48</sup>, L133<sup>3.52</sup>, T153<sup>4.45</sup>, I156<sup>4.48</sup>,
+M157<sup>4.49</sup>, L160<sup>4.52</sup>, F197<sup>5.46</sup>, and
+L201<sup>5.50</sup> (the Ballesteros–Weinstein generic residues
+numbering scheme is used).<sup><xref ref-type="bibr" rid="ref39">39</xref></sup> As a result,
+these 11 amino acids were individually mutated to alanine during site-directed
+mutagenesis studies to assess their importance within this proposed
+binding pocket.</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>Chemical structures of reported small-molecule CB<sub>2</sub> allosteric
+modulators, Ec2la and CBD.</p></caption><graphic id="gr3" position="float" orientation="portrait" ns1:href="pt4c00547_0003.jpg" /></fig><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>Amino acids residues within the putative allosteric pocket
+showing
+interactions between the small-molecule ligand, Ec2la, and the CB<sub>2</sub> receptor. (a) Snake-plot of CB<sub>2</sub> demonstrating
+the location of the 11 residues constituting the mutation set interacting
+with Ec2la, generated using GPCRdb tools.<sup><xref ref-type="bibr" rid="ref42">42</xref></sup> (b) Top-scored docking pose of Ec2la (in ball-and-stick representation
+in beige) in SM2 with the ligand-binding residues shown in olive.
+CB<sub>2</sub> is shown in cyan. Image was generated by UCSF ChimeraX.<sup><xref ref-type="bibr" rid="ref38">38</xref></sup></p></caption><graphic id="gr4" position="float" orientation="portrait" ns1:href="pt4c00547_0004.jpg" /></fig><p>Yuan et al. published in silico predicted allosteric
+binding sites
+within the CB<sub>2</sub> receptor with sites in similar locations
+to SM2.<sup><xref ref-type="bibr" rid="ref46">46</xref></sup> Among these sites, sites B and
+K overlap with SM2. Moreover, Gado et al. also recently published
+bitopic ligands binding to the orthosteric and a proposed allosteric
+binding site on the CB<sub>2</sub> receptor.<sup><xref ref-type="bibr" rid="ref41">41</xref></sup> The allosteric part of the bitopic ligand was predicted to bind
+to an allosteric site in a location similar to that of SM2. These
+results further solidify our findings that SM2 is a good prediction
+for a putative allosteric binding site within the CB<sub>2</sub> receptor.</p></sec><sec id="sec2.4"><title>Verification of the Putative Allosteric Binding Site through
+Signaling Experiments</title><p>CB<sub>2</sub> couples to Gα<sub><italic toggle="yes">i</italic></sub> and therefore leads to a downstream effect
+of inhibition of cyclic adenosine monophosphate (cAMP) production
+via adenylate cyclase. CB<sub>2</sub> was transiently transfected
+into human embryonic kidney 293 (HEK293) cells and treated with Ec2la
+to confirm its allosteric activity, while titrating in a dose–response
+of JWH133 (<italic toggle="yes">K</italic><sub><italic toggle="yes">i</italic></sub> = 3.4 nM)<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> in a cAMP signaling assay, using the GloSensor
+biosensor. JWH133 was used as the primary agonist in subsequent studies
+due to its high selectivity and potency toward CB<sub>2</sub>. Ec2la
+was tested at three different concentrations (0.1, 1, 10 μM)
+on WT CB<sub>2</sub> in the presence of JWH133, with 10 μM showing
+the most significant allosteric shift. It was shown that Ec2la acts
+like a NAM for CB<sub>2</sub> in the presence of JWH133 due to the
+inhibition of cAMP signaling; the potency and efficacy are decreased
+which can be observed by the shift in EC<sub>50</sub> and the <italic toggle="yes">E</italic><sub>MAX</sub> compared to that of the vehicle control,
+and the curve being shifted rightward (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>a). Following, we tested the ubiquity of
+Ec2la’s allosteric activity by testing it in the presence of
+the CB<sub>2</sub>-selective agonist HU308, the nonselective cannabinoid
+receptor agonist CP 55,940, endogenous cannabinoid ligand 2-AG, as
+well as CBD. In the presence of CP 55,940 and 2-AG, Ec2la showed
+a negative allosteric shift at 10 μM, whereas at nanomolar concentrations,
+Ec2la had no allosteric effect (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Figures S2</ext-link> and <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">S3</ext-link>). Interestingly, in the presence
+of agonist HU308, Ec2la acts as a PAM, demonstrating the significance
+of probe dependence in relation to allosteric modulation and the importance
+of the interaction and cooperativity between the orthosteric and allosteric
+ligands. This phenomenon of biased modulation is also seen with the
+structurally similar CB<sub>1</sub> receptor and its allosteric ligand,
+<ext-link ext-link-type="pmc:entrez-protein" ns1:href="ORG27569">ORG27569</ext-link>, where its distinctive function can be demonstrated through
+its positive allosteric effect in ERK 1/2 signaling experiments yet
+a negative allosteric effect with radioligand binding in the presence
+of orthosteric ligand CP 55,940.<sup><xref ref-type="bibr" rid="ref44">44</xref></sup> Its
+interesting function and PAM-antagonistic effect on CB<sub>1</sub> has sparked interest in the functional behavior of AMs linked to
+probe dependence and biased agonism or modulation.<sup><xref ref-type="bibr" rid="ref45">45</xref></sup> This research is important in relation to the CBs as it
+is apparent that from our results, Ec2la could also have a similar
+distinctive profile, demonstrating its probe dependence with specific
+agonists, but also its positive allosteric effect in binding assays,
+as previous studies have suggested.<sup><xref ref-type="bibr" rid="ref23">23</xref></sup></p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Effect
+of Ec2la on WT CB<sub>2</sub> and CB<sub>2</sub> mutants
+in the presence of CB<sub>2</sub> agonist JWH133 in cAMP accumulation
+assays. FK-induced (7.5 μM) cAMP accumulation dose–response
+curves monitoring the effect of Ec2la on WT CB<sub>2</sub> and CB<sub>2</sub> mutants using a CB<sub>2</sub> selective agonist, JWH133.
+(a) WT CB<sub>2</sub>, (b) M157<sup>4.49</sup>A, (c) I129<sup>3.48</sup>A, (d) L126<sup>3.45</sup>A, (e) F197<sup>5.46</sup>A, (f) F72<sup>2.42</sup>A, (g) L160<sup>4.52</sup>A, (h) L133<sup>3.52</sup>A,
+(i) I156<sup>4.48</sup>A, (j) T153<sup>4.45</sup>A, (k) L201<sup>5.50</sup>A, and (l) L125<sup>3.44</sup>A. <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>b–h shows cAMP signaling curves of
+CB<sub>2</sub> mutants demonstrating a loss and/or alteration in allosteric
+signal in the presence of CB<sub>2</sub> allosteric modulator, Ec2la,
+and CB<sub>2</sub> selective agonist, JWH133. <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>i–l shows cAMP signaling curves of
+CB<sub>2</sub> mutants still demonstrating an allosteric effect in
+the presence of CB<sub>2</sub> allosteric modulator, Ec2la, and CB<sub>2</sub> selective agonist, JWH133. Although these mutants still remain
+to have an allosteric effect, there is still an alteration of the
+signal demonstrating that these amino acids could be involved in the
+proposed site, but it is less likely. [Black = vehicle control (no
+Ec2la), pink = 0.1 μM Ec2la, green = 1 μM Ec2la, purple
+= 10 μM Ec2la, light blue = Ec2la alone]. FK alone represents
+100%. Data are represented as mean ± SEM as percentage of accumulation
+normalized to the vehicle control from three independent experiments
+done in triplicate. [See <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Table S4</ext-link> for pEC<sub>50</sub>/pIC<sub>50</sub> values where statistical tests were performed
+to compare the pIC<sub>50</sub>/pEC<sub>50</sub> values of each condition
+of Ec2la (0.1, 1, 10 μM) vs vehicle control (no Ec2la) in GraphPad
+Prism using a repeated measures one-way ANOVA with Dunnett’s
+multiple comparisons test (* &lt; 0.05)].</p></caption><graphic id="gr5" position="float" orientation="portrait" ns1:href="pt4c00547_0005.jpg" /></fig><p>All 11 mutants were then tested under the same
+conditions as WT
+CB<sub>2</sub>, resulting in M157<sup>4.49</sup>A, I129<sup>3.48</sup>A, L126<sup>3.45</sup>A, F197<sup>5.46</sup>A, F72<sup>2.42</sup> A, L160<sup>4.52</sup>A, and L133<sup>3.52</sup>A, demonstrating
+a loss or alteration in allosteric signal (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>b–h), suggesting their involvement
+in the proposed binding site. Mutants I156<sup>4.48</sup>A and T153<sup>4.45</sup>A still demonstrate a shift in EC<sub>50</sub> and the <italic toggle="yes">E</italic><sub>MAX</sub>, similar to that of WT CB<sub>2</sub> (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>i,j). Although mutants
+L201<sup>5.50</sup>A and L125<sup>3.44</sup>A still demonstrate a
+shift in EC<sub>50</sub>, they do not exhibit a change in <italic toggle="yes">E</italic><sub>MAX</sub> shown by WT CB<sub>2</sub> (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>k,l). Due to the signal being
+altered, it could suggest that they may be involved in the putative
+site, but it is not as likely as the other amino acids that have a
+definite change or loss in the allosteric signal. As a result, these
+data show that 7 out of the 11 possible amino acids altered allosteric
+activity, demonstrating that they are likely to be involved in this
+putative allosteric pocket.</p><p>Our data suggest that Ec2la inhibits
+cAMP production and therefore
+acts as a NAM. These findings contrast with studies that suggest that
+Ec2la acts as a PAM in binding studies<sup><xref ref-type="bibr" rid="ref23">23</xref></sup> and inspired the investigation of alternative pathways such as its
+downstream signaling of phosphorylated-extracellular signal-related
+kinase <italic toggle="yes">p</italic>-ERK 1/2. Ec2la reduced the amount of <italic toggle="yes">p</italic>-ERK 1/2 when in the presence of JWH133 with WT CB<sub>2</sub>, demonstrating that Ec2la also acts as a NAM in <italic toggle="yes">p</italic>-ERK 1/2 signaling (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>a). Interestingly, Ec2la did not show a negative allosteric
+effect for the CB<sub>2</sub> mutants; instead, there was either no
+effect or an increase in the <italic toggle="yes">p</italic>-ERK 1/2 signal. Double
+mutations were then made to further validate these findings; I129<sup>3.48</sup>A + I156<sup>4.48</sup>A, F72<sup>2.42</sup>A + L125<sup>3.44</sup>A, L133<sup>3.52</sup>A + M157<sup>4.49</sup>A, L160<sup>4.52</sup>A + F197<sup>5.46</sup>A, and F72<sup>2.42</sup>A + L201<sup>5.50</sup>A. These mutants were specifically designed as each single
+mutation in every double mutation pair could be found on different
+transmembrane regions on the receptor. It was found that when the
+CB<sub>2</sub> receptor had a double mutation, there was either no
+effect to the allosteric modulator-induced changes on the signal or
+a slight decrease in the signal, while the receptor still retained
+activity (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>b).
+These results suggest that with the double mutants, Ec2la does not
+possess the same negative allosteric properties compared with WT.
+These findings do not directly correspond to that of the cAMP data;
+however, considering <italic toggle="yes">p</italic>-ERK 1/2 activation may be
+arrestin-dependent or occurring at a later time point than cAMP, it
+is possible to observe different effects of the ligand towards the
+receptor. However, we can see for both single and double mutants that
+the effect that Ec2la has in the presence of JWH133 compared to that
+of WT is conclusively distinct, implicating the proposed site as the
+allosteric site for Ec2la.</p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>Effect of Ec2la on CB<sub>2</sub> in the presence
+of CB<sub>2</sub> agonist JWH133 on WT CB<sub>2</sub> and CB<sub>2</sub> mutants in <italic toggle="yes">p</italic>-ERK 1/2 signaling assay. (a) <italic toggle="yes">p</italic>-ERK 1/2
+signaling of WT CB<sub>2</sub> and CB<sub>2</sub> single mutants in
+the presence of 1 μM JWH133 + 10 μM Ec2la (black), 1 μM
+JWH133 alone (pink), and 10 μM Ec2la alone (green); (b) <italic toggle="yes">p</italic>-ERK 1/2 signaling of WT CB<sub>2</sub> and CB<sub>2</sub> double mutants in the presence of 1 μM JWH133 + 10 μM
+Ec2la (black), 1 μM JWH133 alone (pink), and 10 μM Ec2la
+alone (green). For WT CB<sub>2</sub>, Ec2la acted as a NAM in <italic toggle="yes">p</italic>-ERK 1/2 signaling. For the CB<sub>2</sub> mutants, there
+was either no effect or an increase in the <italic toggle="yes">p</italic>-ERK
+1/2 signal. When the CB<sub>2</sub> receptor had a double mutation,
+allosteric effects were lost with some double mutants, while the receptor
+still retained activity. Data are represented ± SEM from three
+independent experiments done in duplicate.</p></caption><graphic id="gr6" position="float" orientation="portrait" ns1:href="pt4c00547_0006.jpg" /></fig><p>Protein expression levels of WT CB<sub>2</sub> and
+CB<sub>2</sub> mutants (F72<sup>2.42</sup>A, L125<sup>3.44</sup>A,
+L126<sup>3.45</sup>A, I129<sup>3.48</sup>A, L133<sup>3.52</sup>A,
+T153<sup>4.45</sup>A, I156<sup>4.48</sup>A, M157<sup>4.49</sup>A,
+L160<sup>4.52</sup>A, F197<sup>5.46</sup>A, and L201<sup>5.50</sup>A) were initially
+tested using western blot, demonstrating that all 12 CB<sub>2</sub> variants had appropriate protein expression levels. L201<sup>5.50</sup>A and I156<sup>4.48</sup>A showed a reduced expression by western
+blot (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Figure S4a</ext-link>), and they also remained
+to have allosteric activity in the presence of Ec2la in cAMP experiments.
+An in-cell western was also performed to further confirm these findings
+that protein expression is similar throughout all of the mutants.
+The results demonstrated that there was no significant difference
+between the WT-permeabilized cells compared to the mutant permeabilized
+cells and mutant nonpermeabilized cells, apart from M157<sup>4.49</sup>A, I156<sup>4.48</sup>A, and L133<sup>3.52</sup>A permeabilized cells
+(<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Figure S4b</ext-link>). However, there was no significant
+difference when the cells were not permeabilized, which indicates
+there is not a problem with trafficking or translation.</p><p>cAMP
+data demonstrate that our in silico binding site is verified;
+all but 4 of the mutated residues were shown to be involved in the
+allosteric binding pocket. It was found that Ec2la acted as a NAM
+at 1 and 10 μM with WT CB<sub>2</sub> in the presence of the
+CB<sub>2</sub>-selective agonist, JWH133 (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>a). Consequently, with the CB<sub>2</sub> mutants, we expected to observe a shift in this negative allosteric
+signal compared with WT. In fact, mutations M157<sup>4.49</sup>A,
+I129<sup>3.48</sup>A, L126<sup>3.45</sup>A, F197<sup>5.46</sup>A,
+F72<sup>2.42</sup> A, L160<sup>4.52</sup>A, and L133<sup>3.52</sup>A showed a loss in the cAMP signal under the same conditions as WT.
+These data confirm our in silico findings and the location of the
+putative allosteric binding site. Our site was also recently found
+to be located in a similar location demonstrated by Yuan et al. with
+their in silico prediction of CB<sub>2</sub> allosteric binding sites.<sup><xref ref-type="bibr" rid="ref46">46</xref></sup> Sites B and K are shown to have some of the
+same amino acid residues that were found during our in silico analysis
+with SiteMap. These findings further strengthen our discovery of this
+CB<sub>2</sub> allosteric site. Conversely, their findings suggest
+that site H, located very close to the orthosteric binding site, is
+their reported most promising site; interestingly, the location of
+this site was not detected during our search for putative sites using
+SiteMap. Upon performing <italic toggle="yes">p</italic>-ERK 1/2 assays to investigate
+an alternative pathway involved in the signaling of the CB<sub>2</sub> receptor, it was found that Ec2la also had a negative allosteric
+effect on WT CB<sub>2</sub> (<xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>a). Ec2la reduces the <italic toggle="yes">p</italic>-ERK 1/2 signal
+in the presence of JWH133, similarly to cAMP experiments. However,
+the data are not comparable with the single mutants; Ec2la does not
+seem to have the same effect as WT CB<sub>2</sub> and in some cases
+even had an opposing effect. Double mutations were then prepared to
+examine whether the effects on these mutants with the <italic toggle="yes">p</italic>-ERK 1/2 signal were different. The double mutations did not show
+the same large reduction in the signal as WT CB<sub>2</sub> did in
+the presence of Ec2la and JWH133, as well as having different effects
+than the single mutants. These findings, particularly from the double
+mutants, were able to further support the validity of our putative
+allosteric binding site.</p></sec><sec id="sec2.5"><title>Cannabidiol Behaves as a NAM</title><p>During molecular docking
+studies, it was found that the reported AM, CBD, made hydrophobic
+interactions with the following residues: L125<sup>3.44</sup>, L126<sup>3.45</sup>, I129<sup>3.48</sup>A, T153<sup>4.45</sup>, I156<sup>4.48</sup>, M157<sup>4.49</sup>, L160<sup>4.52</sup>, F197<sup>5.46</sup>,
+and L201<sup>5.50</sup> (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Table S2</ext-link>). Not
+surprisingly, some of these same amino acids were also involved in
+making interactions with Ec2la. CBD was subsequently tested as an
+allosteric modulator in the presence of JWH133 as the agonist for
+the following mutations: L125<sup>3.44</sup>A, L126<sup>3.45</sup>A, I129<sup>3.48</sup>A, T153<sup>4.45</sup>A, I156<sup>4.48</sup>A, M157<sup>4.49</sup>A, L160<sup>4.52</sup>A, F197<sup>5.46</sup>A, and L201<sup>5.50</sup>A. The same mutants that had a loss of
+allosteric effect with Ec2la also demonstrated this change with CBD
+(<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>); this correlates
+with the in silico data and further validates our computational findings.
+In line with the literature stating CBD as an orthosteric and allosteric
+ligand, we see CBD acts as a NAM with WT CB<sub>2</sub> (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>a), decreasing the
+EC<sub>50</sub> and shifting the curve rightward and upward, while
+also acting as an agonist in the presence of allosteric modulator,
+Ec2la (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Figure S2d</ext-link>).<sup><xref ref-type="bibr" rid="ref30">30</xref></sup></p><fig id="fig7" position="float" orientation="portrait"><label>Figure 7</label><caption><p>Effect of CBD on CB<sub>2</sub> in the presence of CB<sub>2</sub> agonist JWH133 in cAMP accumulation assays. FK-induced (7.5 μM)
+cAMP accumulation inhibition dose–response curves monitoring
+the effect of CBD on WT CB<sub>2</sub> and CB<sub>2</sub> mutants
+using a CB<sub>2</sub> selective agonist, JWH133. (a) WT CB<sub>2</sub>, (b) M157<sup>4.49</sup>A, (c) I129<sup>3.48</sup>A, (d) L126<sup>3.45</sup>A, (e) F197<sup>5.46</sup>A, (f) L125<sup>3.44</sup>A,
+(g) L201<sup>5.50</sup>A, (h) T153<sup>4.45</sup>A, (i) I156<sup>4.48</sup>A, and (j) L160<sup>4.52</sup>A. <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>b–g shows cAMP signaling curves of
+CB<sub>2</sub> mutants demonstrating a loss and/or alteration in the
+allosteric signal in the presence of CB<sub>2</sub> allosteric modulator,
+CBD, and CB<sub>2</sub> selective agonist, JWH133. <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>h–j shows cAMP signaling
+curves of CB<sub>2</sub> mutants still demonstrating an allosteric
+effect in the presence of CB<sub>2</sub> allosteric modulator, CBD,
+and CB<sub>2</sub> selective agonist, JWH133. Although these mutants
+still remain to have an allosteric effect, there is still an alteration
+of the signal demonstrating that these amino acids could be involved
+in the proposed site, but it is less likely. [Black = vehicle control
+(no CBD), pink = 0.1 μM CBD, green = 1 μM CBD, purple
+= 10 μM CBD, and light blue = CBD alone]. FK alone represents
+100%. Data are represented as mean ± SEM as percentage of accumulation
+normalized to the vehicle control from three independent experiments
+done in triplicate. [See <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Table S5</ext-link> for pEC<sub>50</sub>/pIC<sub>50</sub> values, where statistical tests were performed
+to compare the pIC<sub>50</sub>/pEC<sub>50</sub> values of each condition
+of Ec2la (0.1, 1, 10 μM) vs vehicle control (no Ec2la) in GraphPad
+Prism using a repeated measures one-way ANOVA with Dunnett’s
+multiple comparisons test (* &lt; 0.05)].</p></caption><graphic id="gr7" position="float" orientation="portrait" ns1:href="pt4c00547_0007.jpg" /></fig><p>Computational studies demonstrated that most of
+the residues that
+were shown to interact with Ec2la also interacted with CBD. CBD demonstrated
+negative allosteric activity with the CB<sub>2</sub> receptor in the
+presence of JWH133 (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>a). Navarro et al. have demonstrated at nanomolar concentrations,
+CBD possesses allosteric ability for the CB<sub>2</sub> receptor,
+prompting their design of PAMs and NAMs for CB<sub>2</sub> derived
+from CBD.<sup><xref ref-type="bibr" rid="ref25">25</xref>,<xref ref-type="bibr" rid="ref30">30</xref></sup> Together with our findings and current research,
+CBD was then tested with the 9 mutations to explore if our in silico
+predictions could be verified. It was found that mutated residues
+that demonstrated a loss or change of the allosteric signal for Ec2la
+overlapped with those for CBD, further verifying our computational
+analysis.</p></sec></sec><sec id="sec3"><title>Conclusions</title><p>The development of novel AMs for the CB<sub>2</sub> receptor could
+hugely impact this field of GPCR drug discovery, as it would serve
+as an excellent demonstration that structurally similar proteins can
+be targeted selectively, not only reducing off-target side effects
+but also benefiting particular disease states that are specific to
+that receptor. The first step in achieving this is to identify a CB<sub>2</sub> allosteric site. Here, we identify a CB<sub>2</sub> allosteric
+site using SiteMap and functionally validate this computational discovery
+using mutagenesis studies and signaling experiments. Although the
+site situated at the lipid interface embedded in the membrane has
+not been reported for many other class A GPCRs, the X-ray crystal
+structure of the human CB<sub>1</sub> receptor bound to AM, <ext-link ext-link-type="pmc:entrez-protein" ns1:href="ORG27569">ORG27569</ext-link>,
+does reveal similar characteristics. The comparison of the two allosteric
+sites demonstrated that the sites do not overlap suggesting they are
+significantly different and provide promise in designing specific
+ligands for each receptor. Mutagenesis and signaling experiments verified
+our in silico findings with 7 out of the 11 mutated amino acids (M157<sup>4.49</sup>A, I129<sup>3.48</sup>A, L126<sup>3.45</sup>A, F197<sup>5.46</sup>A, F72<sup>2.42</sup>A, L160<sup>4.52</sup>A, and L133<sup>3.52</sup>A) that were shown to be interacting with Ec2la in the
+binding site demonstrated a loss or change in signal, and 6 out of
+9 mutated amino acids (L125<sup>3.44</sup>A, L126<sup>3.45</sup>A,
+I129<sup>3.48</sup>A, I156<sup>4.48</sup>A, M157<sup>4.49</sup>A,
+and F197<sup>5.46</sup>A) that were shown to be interacting with CBD
+in the binding site demonstrated a loss or change in signal. These
+results confirmed the location of the computationally predicted putative
+CB<sub>2</sub> allosteric binding site. To further verify these results,
+the mutants were tested in <italic toggle="yes">p</italic>-ERK 1/2 activation experiments.
+It was found that although Ec2la demonstrated a reduction in <italic toggle="yes">p</italic>-ERK 1/2 signaling at the WT CB<sub>2</sub> receptor, the
+single mutants demonstrated either an increase or no change in the
+signal. Double mutants were then tested showing that in some cases,
+the allosteric effect was lost in <italic toggle="yes">p</italic>-ERK 1/2 signaling,
+suggesting the involvement of these amino acids in the proposed binding
+site. In addition, these results revealed the complexity of allostery.
+On the one hand, we observed a reduction in one signaling pathway
+and yet an increase in the other. This complicated activity and effect
+of Ec2la on differing signaling pathways highlight that allosteric
+effects are not always consistent with every pathway. Part of this
+complexity may lie with the communication between orthosteric and
+allosteric sites as can be presented through probe dependency, which
+is observed with Ec2la. Our results demonstrate that in the presence
+of varying orthosteric ligands, Ec2la exhibits differing allosteric
+effects in cAMP experiments; in the presence of JWH133, 2-AG and CP,
+55940 we see a negative allosteric effect, yet, with HU308 we see
+a positive allosteric effect. The observed effects of Ec2la seems
+to be influenced by the specific orthosteric agonist used to study
+the interaction. Different probes may achieve different binding modes
+within an orthosteric site which would then communicate differently
+with an allosteric bound molecule. The intricate pharmacology of Ec2la
+has been recently studied,<sup><xref ref-type="bibr" rid="ref47">47</xref></sup> with results
+suggesting that its effects differ depending on the assay used with
+both the CB<sub>1</sub> and CB<sub>2</sub> receptors. These results
+further solidify our findings that Ec2la may alter signaling pathways
+asymmetrically depending on the orthosteric agonist used and the signaling
+pathway being studied. Our studies provide crucial mutagenesis and
+functional data to verify the identified site and in turn provide
+important knowledge for the subsequent discovery of selective CB<sub>2</sub> AMs.</p></sec><sec id="sec4"><title>Methods</title><sec id="sec4.1"><title>Identification of a Putative CB<sub>2</sub> Allosteric Site
+and Molecular Docking</title><p>All computational studies were performed
+on the inactive-state human CB<sub>2</sub> crystal structure (PDB
+ID:<ext-link ext-link-type="PDB" ns1:href="5ZTY">5ZTY</ext-link>)<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> within the Schrödinger Suite (version
+2022-4).<sup><xref ref-type="bibr" rid="ref35">35</xref></sup> Prior to any computational studies
+performed, the protein was prepared using the Protein Preparation
+Workflow<sup><xref ref-type="bibr" rid="ref48">48</xref></sup> tool with the default settings.
+All mutated residues were mutated back to their WT ones (L153<sup>4.45</sup> to T, L78<sup>2.48</sup> to G, A127<sup>3.46</sup> to
+T, E242<sup>6.32</sup> to R and E304<sup>8.48</sup> to G), and all
+ligands and solvents were deleted. The prepared protein was then used
+for the prediction of putative allosteric binding sites by using SiteMap.<sup><xref ref-type="bibr" rid="ref32">32</xref>,<xref ref-type="bibr" rid="ref34">34</xref></sup> For the molecular docking studies, all ligands were imported via
+SMILES or drawn using the 2D Sketcher and prepared using the ligand
+preparation workflow, LigPrep,<sup><xref ref-type="bibr" rid="ref49">49</xref></sup> with default
+settings. All of the specified chiralities were retained. The receptor
+grid was generated based on SM2 by using the Receptor Grid Generation
+tool with default settings.<sup><xref ref-type="bibr" rid="ref50">50</xref></sup> After generating
+the receptor grid, GLIDE<sup><xref ref-type="bibr" rid="ref51">51</xref></sup> in extra-precision
+(XP) mode was used for the docking calculations given the small docking
+library size. Evaluation of the generated top-scored ligands was based
+on the docking score (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Table S1</ext-link>) and visual
+inspection (binding pocket complementarity, projection of lipophilic
+groups toward the membrane bilayer, and non minimized-resolved intramolecular
+clashes).</p></sec><sec id="sec4.2"><title>Site-Directed Mutagenesis of Crucial Amino Acid Residues</title><p>Primers were designed for the following mutations: F72<sup>2.42</sup>A, L125<sup>3.44</sup>A, L126<sup>3.45</sup>A, I129<sup>3.48</sup>A, L133<sup>3.52</sup>A, T153<sup>4.45</sup>A, I156<sup>4.48</sup>A, M157<sup>4.49</sup>A, L160<sup>4.52</sup>A, F197<sup>5.46</sup>A, and L201<sup>5.50</sup>A (<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">Table S3</ext-link>).
+Polymerase chain reactions (PCR) using the Bio-Rad T100TM Thermal
+Cycler and Applied Biosystems Veriti 96 Well Thermal Cycler to introduce
+the desired mutations within 3× HA-CB<sub>2</sub> (cDNA). A reaction
+mix (25 μL) contained 25 ng DNA template, 1× Phusion HF
+Buffer (Thermo Fisher Scientific), 200 μM dNTP Mix (Fisher Scientific,
+0.5 μM primer pairs and 0.02 U/μL Phusion High-Fidelity
+DNA Polymerase (2 U/μL). A 3-step protocol for each PCR was
+performed using conditions suggested by the manufacturer of Phusion
+DNA polymerase. Restriction enzyme DpnI (2%) (New England Biolab)
+was added to tubes containing the amplified PCR product. These tubes
+were placed in a stationary incubator (37 °C, 12–16 h).
+Bacterial transformation using <italic toggle="yes">E. coli</italic> DH5α competent cells was performed, and the DNA was amplified
+using the manufacturer’s instructions (Invitrogen PureLink
+HiPure Plasmid Maxiprep Kit, Fisher Scientific).</p></sec><sec id="sec4.3"><title>Transient Transfection of CB<sub>2</sub> Plasmids</title><p>HEK293
+(ATCC CRL-1573) adherent cells were passaged using Dulbecco’s
+Modified Eagle’s Medium (DMEM)-high glucose (Sigma-Aldrich).
+This DMEM was supplemented with penicillin (100 U/mL), streptomycin
+(100 μg/mL), and heat inactivated fetal bovine serum (FBS, 10%)
+(PAN-Biotech). Once the HEK293 cells had reached approximately 80%
+confluency, they were transiently transfected following the reverse
+transfection method using Lipofectamine 3000 (Thermo Fisher) and the
+receptor (100 ng/well). Diluted DNA mix was added dropwise to the
+Lipofectamine mix and incubated for 15 min. The transfection mix (50
+μL/well) was added to a white clear bottom 96-well plate (Greiner
+Bio-One) coated with poly-<sc>d</sc>-lysine (Sigma-Aldrich) followed
+by HEK293 cell suspension (7.5 × 10<sup>4</sup> cells/100 μL).
+The plate was then incubated (5% CO<sub>2</sub> atmosphere, 37 °C,
+24 h) prior to performing cell signaling assays.</p></sec><sec id="sec4.4"><title>pGlo-Sensor-22F Biosensor Intracellular cAMP Accumulation Assay</title><p>After 24 h of incubation, the transfected HEK293 cells were then
+subject to starvation (2 h) with serum-free DMEM (100 μL/well).
+The 96-well plate was then incubated (5% CO<sub>2</sub> atmosphere,
+37 °C, 2 h). Cells were equilibrated in cAMP Buffer (1×
+HBSS, 24 mM HEPES, 0.1% (w/v) BSA, 3.96 mM NaHCO<sub>3</sub>, 1 mM
+MgSO<sub>4</sub>, and 1.3 mM CaCl<sub>2</sub>·2H<sub>2</sub>O),
+supplemented with firefly <sc>d</sc>-luciferin free acid (0.45 mg/mL)
+(NanoLight Technology). 80 μL of cAMP buffer was used where
+both allosteric modulator and agonist were added to the wells, and
+90 μL of cAMP buffer was used where just agonist was added to
+the wells. The 96-well plate was then incubated (28 °C, 1 h).
+Allosteric modulator was incubated for 20 min prior to measurement.
+Bioluminescence was then measured using the CLARIOstar Plus Plate
+Reader (BMG LabTech, Germany). Prior to injecting the treatment ligands,
+approximately 5–10 basal readings were performed until stabilization
+was reached. Bioluminescence was measured for a total of 45 cycles
+(1 min per cycle, 1 s integration time, without filter, a fixed gain
+of 3000 and autofocus).</p></sec><sec id="sec4.5"><title>AlphaLISA SureFire Ultra <italic toggle="yes">p</italic>-ERK 1/2 (Thr202/Thr204)
+Assay</title><p>After 24 h of incubation, the transfected HEK293 cells
+were then subject to starvation (2 h) with serum-free DMEM (200 μL/well).
+The 96-well plate was then incubated (5% CO<sub>2</sub> atmosphere,
+37 °C, 3 h). Culture media were removed and replaced with allosteric
+modulator (45 μL/well) prepared in serum-free DMEM and incubated
+(RT, 30 min). The cells were then stimulated with agonist (5 μL/well)
+prepared in serum-free DMEM and incubated (RT, 10 min). All subsequent
+reagents were used from the AlphaLISA SureFire Ultra <italic toggle="yes">p</italic>-ERK 1/2 (Thr202/Tyr204) Assay Kit (PerkinElmer). The medium was
+removed, freshly prepared 1× lysis buffer (50 μL/well)
+was added, and the plate was agitated on a plate shaker (RT, 10 min,
+350 rpm). The lysates (10 μL) were transferred to a 384-well
+OptiPlate (PerkinElmer), and the acceptor mix (5 μL) was added
+to each well under subdued light. The plate was sealed, covered with
+foil, and incubated (RT, 1 h). Donor mix (5 μL) was added to
+each well under subdued light. The plate was sealed, covered with
+foil, and incubated in the dark (RT, 1 h). The plate was read using
+CLARIOstar Plus Plate Reader (BMG LabTech, Germany) using standard
+AlphaLISA settings with an emission filter (680–640 nm) and
+excitation filter (615–618 nm).</p></sec><sec id="sec4.6"><title>Western Blotting</title><p>HEK293 cells were seeded (1,000,000/well)
+on a 6 well plate coated with poly-<sc>d</sc>-lysine and incubated
+(5% CO<sub>2</sub> atmosphere, 37 °C, 24 h). After incubation,
+CB<sub>2</sub> plasmids were transfected into the HEK293 cells using
+the forward transfection method using polyethyleneimine (Polysciences)
+and incubated (5% CO<sub>2</sub> atmosphere, 37 °C, 24 h). After
+incubation, lysates were collected from the supernatants and quantified
+using the Bradford assay. The lysate samples (60 μg) were then
+prepared for the western blot using 6× Laemmli SDS sample buffer
+(Alfa Aesar) and RIPA buffer. The samples were dispensed into a 15-well
+Mini Protein Gel (Invitrogen, 4–12%, Bis-Tris, 1.0 mm) and
+run at 120 V for 90 min. The gel was transferred to a semidry transfer
+machine (15 V, 1 h). The membrane was added to a 50 mL falcon with
+blocking buffer (5% skimmed milk powder in TBS-Tween, 5 mL, 1 h, RT).
+The blocking buffer was then removed, and 1:1000 dilution of primary
+antibody (HA-tag Rabbit mAb, Cell Signaling Technology, C29F4) and
+loading dye (mouse β-actin antibody, Abcam, ab8226) were added
+to blocking buffer and added to the membrane and placed on a roller
+(4 °C, overnight). The primary antibody was then removed from
+the tube and washed with TBS-Tween (3 times, 5 min, RT). 1:1000 dilution
+of secondary antibodies (IRDye 800CW Goat anti-Mouse, C50113-06; Li-COR;
+IRDye 680RD Goat anti-Rabbit, Li-COR, C50317-02) were added to blocking
+buffer and then added to the membrane for 1 h, RT. The antibody was
+removed and washed with TBS-Tween (3 times, 5 min, RT). The membrane
+was observed using the Li-Cor Odyssey Imaging System.</p></sec><sec id="sec4.7"><title>In-Cell Western</title><p>HEK293 cells were transfected using
+the reverse transfection methods (described above). Formalin (10%,
+150 μL/well) was added for 10 min and incubated at RT and again
+for 5 min at RT. Wells were washed with phosphate buffered saline
+(PBS) (3× ∼ 100 μL/well). PBS (100 μL/well)
+was added to all wells that are nonpermeabilized, and permeabilization
+buffer (PBS + 1% TWEEN 20, 100 μL/well) was added to the appropriate
+wells and incubated for 10 min at RT. The contents of all wells were
+removed, and blocking buffer (1.5 g BSA in 50 mL PBS, 100 μL/well)
+was added to all wells and incubated for 1 h at RT. The contents of
+all wells were removed, and the primary antibody (Anti-HA Rabbit,
+Sigma-Aldrich, H6908) (1:1000, 50 μL/well) was added to appropriate
+wells and incubated for 1 h at RT. The secondary antibody (Alexa Fluor
+488 Goat Anti-Rabbit, Invitrogen, A-11008) (1:1000, 50 μL/well)
+was added to appropriate wells and incubated for 1 h at RT. The contents
+of all wells were removed and washed with PBS (3× 100 μL/well).
+DAPI (1:1000, 50 μL/well) was added to all wells. The contents
+of all wells were removed and washed with PBS (3× 100 μL/well).
+PBS (100 μL/well) was then added, and the fluorescence was then
+measured using the CLARIOstar Plus Plate Reader (BMG LabTech, Germany).</p></sec><sec id="sec4.8"><title>Data Analyses</title><p>Data from signaling experiments were
+analyzed using GraphPad Prism, version 9.4.1 software (GraphPad Software,
+Inc.). Western blot quantification analysis was performed using ImageJ.
+Compounds were drawn using ChemDraw. All computational modeling was
+performed using tools available within the Schrödinger Suite
+(2022-4). Sigmoidal concentration response curves were generated by
+performing AUC analysis. The curves were fit using three-parameter
+nonlinear regression curves. Statistical analyses were performed on
+the three independent biological replicates using repeated measures
+one-way ANOVA with Dunnett’s multiple comparisons tests (*
+&lt; 0.05) to elucidate the significance of the pIC<sub>50</sub>/pEC<sub>50</sub> values.</p></sec></sec></body><back><notes id="notes1" notes-type="si"><title>Supporting Information Available</title><p>The Supporting Information
+is
+available free of charge at <ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/10.1021/acsptsci.4c00547?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acsptsci.4c00547</ext-link>.<list id="silist" list-type="simple"><list-item><p>Top docking scores computed for known CB<sub>2</sub> allosteric modulators, CBD and Ec2la; top-scored ligands from docking
+in the putative CB<sub>2</sub> allosteric binding site; ligand-binding
+residues between CB<sub>2</sub> allosteric modulators, CBD and Ec2la,
+and CB<sub>2</sub> allosteric site; effect of Ec2la on CB<sub>2</sub> in the presence of different CB<sub>2</sub> agonists in cAMP accumulation
+assays; effect of Ec2la at nanomolar concentrations on CB<sub>2</sub> in the presence of different CB<sub>2</sub> agonists in cAMP accumulation
+assays; forward and reverse primers for CB<sub>2</sub> mutants; pEC<sub>50</sub>/pIC<sub>50</sub> values showing the effects of Ec2la on
+CB<sub>2</sub> mutants in the presence of CB<sub>2</sub> agonist JWH133
+in cAMP accumulation assays; protein quantification of WT CB<sub>2</sub> and CB<sub>2</sub> mutants; and pEC<sub>50</sub>/pIC<sub>50</sub> values showing the effects of CBD on CB<sub>2</sub> mutants in the
+presence of CB<sub>2</sub> agonist JWH133 in cAMP accumulation assays
+(<ext-link ext-link-type="uri" ns1:href="https://pubs.acs.org/doi/suppl/10.1021/acsptsci.4c00547/suppl_file/pt4c00547_si_001.pdf">PDF</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media ns1:href="pt4c00547_si_001.pdf" position="float" orientation="portrait"><caption><p>pt4c00547_si_001.pdf</p></caption></media></supplementary-material></sec><notes notes-type="" id="notes4"><title>Author Contributions</title><p>Z.F. performed
+experimental procedures, analysis, and preparation of the manuscript.
+G.F.M. and M.C. provided the facilities, expertise, and software to
+perform all computational studies. P.D. and S.I. provided help and
+expertise with the computational studies. P.J.M and L.A.H. supervised
+the project. All authors contributed to the manuscript revision.</p></notes><notes notes-type="funding-statement" id="notes2"><p>This work was
+funded by the BBSRC response mode award (project BB/R006946/1). SI
+was supported by a UKRI BBSRC studentship via the AI for Drug Discovery
+Collaborative Training Partnership (BB/X51178X/1) and funds from an
+Onassis Foundation Scholarship (F ZP 014-2/2023-2024).</p></notes><notes notes-type="COI-statement" id="notes3"><p>The authors
+declare no competing financial interest.</p></notes><glossary id="dl1"><def-list><title>Abbreviations</title><def-item><term>GPCR</term><def><p>G protein-coupled
+receptor</p></def></def-item><def-item><term>TM</term><def><p>transmembrane</p></def></def-item><def-item><term>CB<sub>1</sub></term><def><p>cannabinoid
+receptor 1</p></def></def-item><def-item><term>CB<sub>2</sub></term><def><p>cannabinoid receptor 2</p></def></def-item><def-item><term>CBs</term><def><p>cannabinoid receptors</p></def></def-item><def-item><term>AM</term><def><p>allosteric modulators</p></def></def-item><def-item><term>PAM</term><def><p>positive allosteric modulator</p></def></def-item><def-item><term>NAM</term><def><p>negative allosteric
+modulator</p></def></def-item><def-item><term>2-AG</term><def><p>2-arachidonoylglycerol</p></def></def-item><def-item><term>CBD</term><def><p>cannabidiol</p></def></def-item><def-item><term>SM1</term><def><p>SiteMap1</p></def></def-item><def-item><term>SM2</term><def><p>SiteMap2</p></def></def-item><def-item><term>RMSD</term><def><p>root mean standard deviation</p></def></def-item><def-item><term>cAMP</term><def><p>cyclic adenosine
+monophosphate</p></def></def-item><def-item><term>HEK293</term><def><p>human embryonic kidney cells</p></def></def-item><def-item><term><italic toggle="yes">p</italic>-ERK</term><def><p>phosphorylated-extracellular
+signal-related kinase</p></def></def-item><def-item><term>PBS</term><def><p>phosphate buffered saline</p></def></def-item><def-item><term>PCR</term><def><p>polymerase chain reaction</p></def></def-item></def-list></glossary><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="journal" id="cit1"><name name-style="western"><surname>Furness</surname><given-names>S. G. B.</given-names></name>; <name name-style="western"><surname>Sexton</surname><given-names>P. M.</given-names></name>
+<article-title>Coding GPCR-G Protein Specificity</article-title>. <source>Cell Res.</source>
+<year>2017</year>, <volume>27</volume>, <fpage>1193</fpage>–<lpage>1194</lpage>. <pub-id pub-id-type="doi">10.1038/cr.2017.92</pub-id>.<pub-id pub-id-type="pmid">28695889</pub-id>
+<pub-id pub-id-type="pmcid">PMC5630685</pub-id></mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="journal" id="cit2"><name name-style="western"><surname>Hauser</surname><given-names>A. S.</given-names></name>; <name name-style="western"><surname>Attwood</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Rask-Andersen</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Schiöth</surname><given-names>H. B.</given-names></name>; <name name-style="western"><surname>Gloriam</surname><given-names>D. E.</given-names></name>
+<article-title>Trends in GPCR Drug Discovery: New
+Agents, Targets
+and Indications</article-title>. <source>Nat. Rev. Drug Discov.</source>
+<year>2017</year>, <volume>16</volume>, <fpage>829</fpage><pub-id pub-id-type="doi">10.1038/nrd.2017.178</pub-id>.<pub-id pub-id-type="pmid">29075003</pub-id>
+<pub-id pub-id-type="pmcid">PMC6882681</pub-id></mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="journal" id="cit3"><name name-style="western"><surname>Alexander</surname><given-names>S. P. H.</given-names></name>; <name name-style="western"><surname>Christopoulos</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Davenport</surname><given-names>A. P.</given-names></name>; <name name-style="western"><surname>Kelly</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Mathie</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Peters</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Veale</surname><given-names>E. L.</given-names></name>; <name name-style="western"><surname>Armstrong</surname><given-names>J. F.</given-names></name>; <name name-style="western"><surname>Faccenda</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Harding</surname><given-names>S. D.</given-names></name>; <name name-style="western"><surname>Pawson</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Southan</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Davies</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Abbracchio</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Alexander</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Al-hosaini</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Bäck</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Barnes</surname><given-names>N. M.</given-names></name>; <name name-style="western"><surname>Bathgate</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Beaulieu</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Bernstein</surname><given-names>K. E.</given-names></name>; <name name-style="western"><surname>Bettler</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Birdsall</surname><given-names>N. J. M.</given-names></name>; <name name-style="western"><surname>Blaho</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Boulay</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Bousquet</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Bräuner-Osborne</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Burnstock</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Caló</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Castaño</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Catt</surname><given-names>K. J.</given-names></name>; <name name-style="western"><surname>Ceruti</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Chazot</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Chiang</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Chini</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Chun</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Cianciulli</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Civelli</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Clapp</surname><given-names>L. H.</given-names></name>; <name name-style="western"><surname>Couture</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Csaba</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Dahlgren</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Dent</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Singh</surname><given-names>K. D.</given-names></name>; <name name-style="western"><surname>Douglas</surname><given-names>S. D.</given-names></name>; <name name-style="western"><surname>Dournaud</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Eguchi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Escher</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Filardo</surname><given-names>E. J.</given-names></name>; <name name-style="western"><surname>Fong</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Fumagalli</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Gainetdinov</surname><given-names>R. R.</given-names></name>; <name name-style="western"><surname>Gasparo</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Gerard</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gershengorn</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Gobeil</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Goodfriend</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Goudet</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gregory</surname><given-names>K. J.</given-names></name>; <name name-style="western"><surname>Gundlach</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Hamann</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Hanson</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Hauger</surname><given-names>R. L.</given-names></name>; <name name-style="western"><surname>Hay</surname><given-names>D. L.</given-names></name>; <name name-style="western"><surname>Heinemann</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Hollenberg</surname><given-names>M. D.</given-names></name>; <name name-style="western"><surname>Holliday</surname><given-names>N. D.</given-names></name>; <name name-style="western"><surname>Horiuchi</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Hoyer</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Hunyady</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Husain</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Ijzerman</surname><given-names>A. P.</given-names></name>; <name name-style="western"><surname>Inagami</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Jacobson</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Jensen</surname><given-names>R. T.</given-names></name>; <name name-style="western"><surname>Jockers</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Jonnalagadda</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Karnik</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kaupmann</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Kemp</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Kennedy</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Kihara</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Kitazawa</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Kozielewicz</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Kreienkamp</surname><given-names>H. J.</given-names></name>; <name name-style="western"><surname>Kukkonen</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Langenhan</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Leach</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Lecca</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Lee</surname><given-names>J. D.</given-names></name>; <name name-style="western"><surname>Leeman</surname><given-names>S. E.</given-names></name>; <name name-style="western"><surname>Leprince</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>X. X.</given-names></name>; <name name-style="western"><surname>Williams</surname><given-names>T. L.</given-names></name>; <name name-style="western"><surname>Lolait</surname><given-names>S. J.</given-names></name>; <name name-style="western"><surname>Lupp</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Macrae</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Maguire</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Mazella</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>McArdle</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Melmed</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Michel</surname><given-names>M. C.</given-names></name>; <name name-style="western"><surname>Miller</surname><given-names>L. J.</given-names></name>; <name name-style="western"><surname>Mitolo</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Mouillac</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Müller</surname><given-names>C. E.</given-names></name>; <name name-style="western"><surname>Murphy</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Nahon</surname><given-names>J. L.</given-names></name>; <name name-style="western"><surname>Ngo</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Norel</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Nyimanu</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>O’Carroll</surname><given-names>A. M.</given-names></name>; <name name-style="western"><surname>Offermanns</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Panaro</surname><given-names>M. A.</given-names></name>; <name name-style="western"><surname>Parmentier</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Pertwee</surname><given-names>R. G.</given-names></name>; <name name-style="western"><surname>Pin</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Prossnitz</surname><given-names>E. R.</given-names></name>; <name name-style="western"><surname>Quinn</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ramachandran</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Ray</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Reinscheid</surname><given-names>R. K.</given-names></name>; <name name-style="western"><surname>Rondard</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Rovati</surname><given-names>G. E.</given-names></name>; <name name-style="western"><surname>Ruzza</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Sanger</surname><given-names>G. J.</given-names></name>; <name name-style="western"><surname>Schöneberg</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Schulte</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Schulz</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Segaloff</surname><given-names>D. L.</given-names></name>; <name name-style="western"><surname>Serhan</surname><given-names>C. N.</given-names></name>; <name name-style="western"><surname>Stoddart</surname><given-names>L. A.</given-names></name>; <name name-style="western"><surname>Sugimoto</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Summers</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Tan</surname><given-names>V. P.</given-names></name>; <name name-style="western"><surname>Thal</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Thomas</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Timmermans</surname><given-names>P. B. M. W. M.</given-names></name>; <name name-style="western"><surname>Tirupula</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Tulipano</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Unal</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Unger</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Valant</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Vanderheyden</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Vaudry</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Vaudry</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Vilardaga</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Walker</surname><given-names>C. S.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Ward</surname><given-names>D. T.</given-names></name>; <name name-style="western"><surname>Wester</surname><given-names>H. J.</given-names></name>; <name name-style="western"><surname>Willars</surname><given-names>G. B.</given-names></name>; <name name-style="western"><surname>Woodruff</surname><given-names>T. M.</given-names></name>; <name name-style="western"><surname>Yao</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Ye</surname><given-names>R. D.</given-names></name>
+<article-title>THE CONCISE GUIDE TO PHARMACOLOGY 2021/22: G Protein-Coupled Receptors</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2021</year>, <volume>178</volume> (<issue>S1</issue>), <fpage>S27</fpage>–<lpage>S156</lpage>. <pub-id pub-id-type="doi">10.1111/bph.15538</pub-id>.<pub-id pub-id-type="pmid">34529832</pub-id>
+</mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="journal" id="cit4"><name name-style="western"><surname>Mackie</surname><given-names>K.</given-names></name>
+<article-title>Cannabinoid
+Receptors: Where They Are and What They Do</article-title>. <source>J. Neuroendocrinol.</source>
+<year>2008</year>, <volume>20</volume>, <fpage>10</fpage>–<lpage>14</lpage>. <pub-id pub-id-type="doi">10.1111/j.1365-2826.2008.01671.x</pub-id>.<pub-id pub-id-type="pmid">18426493</pub-id>
+</mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Freund</surname><given-names>T. F.</given-names></name>; <name name-style="western"><surname>Katona</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Piomelli</surname><given-names>D.</given-names></name>
+<article-title>Role of Endogenous
+Cannabinoids in
+Synaptic Signaling</article-title>. <source>Physiol. Rev.</source>
+<year>2003</year>, <volume>83</volume>, <fpage>1017</fpage>–<lpage>1066</lpage>. <pub-id pub-id-type="doi">10.1152/physrev.00004.2003</pub-id>.<pub-id pub-id-type="pmid">12843414</pub-id>
+</mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Botta</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Bibic</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Killoran</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>McCormick</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Howell</surname><given-names>L. A.</given-names></name>
+<article-title>Design and Development of Stapled
+Transmembrane Peptides
+That Disrupt the Activity of G-Protein-Coupled Receptor Oligomers</article-title>. <source>J. Biol. Chem.</source>
+<year>2019</year>, <volume>294</volume>, <fpage>16587</fpage><pub-id pub-id-type="doi">10.1074/jbc.RA119.009160</pub-id>.<pub-id pub-id-type="pmid">31467080</pub-id>
+<pub-id pub-id-type="pmcid">PMC6851324</pub-id></mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Laezza</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Pagano</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Navarra</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Pastorino</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Proto</surname><given-names>M. C.</given-names></name>; <name name-style="western"><surname>Fiore</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Piscopo</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Gazzerro</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Bifulco</surname><given-names>M.</given-names></name>
+<article-title>The Endocannabinoid System: A Target
+for Cancer Treatment</article-title>. <source>Int. J. Mol. Sci.</source>
+<year>2020</year>, <volume>21</volume>, <fpage>747</fpage><pub-id pub-id-type="doi">10.3390/ijms21030747</pub-id>.<pub-id pub-id-type="pmid">31979368</pub-id>
+<pub-id pub-id-type="pmcid">PMC7037210</pub-id></mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Mangiatordi</surname><given-names>G. F.</given-names></name>; <name name-style="western"><surname>Intranuovo</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Delre</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Abatematteo</surname><given-names>F. S.</given-names></name>; <name name-style="western"><surname>Abate</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Niso</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Creanza</surname><given-names>T. M.</given-names></name>; <name name-style="western"><surname>Ancona</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Stefanachi</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Contino</surname><given-names>M.</given-names></name>
+<article-title>Cannabinoid Receptor Subtype 2 (CB2R)
+in a Multitarget Approach: Perspective of an Innovative Strategy in
+Cancer and Neurodegeneration</article-title>. <source>J. Med. Chem.</source>
+<year>2020</year>, <volume>63</volume>, <fpage>14448</fpage>–<lpage>14469</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jmedchem.0c01357</pub-id>.<pub-id pub-id-type="pmid">33094613</pub-id>
+</mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Tham</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Yilmaz</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Alaverdashvili</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kelly</surname><given-names>M. E. M.</given-names></name>; <name name-style="western"><surname>Denovan-Wright</surname><given-names>E. M.</given-names></name>; <name name-style="western"><surname>Laprairie</surname><given-names>R. B.</given-names></name>
+<article-title>Allosteric
+and Orthosteric Pharmacology of Cannabidiol
+and Cannabidiol-Dimethylheptyl at the Type 1 and Type 2 Cannabinoid
+Receptors</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2019</year>, <volume>176</volume> (<issue>10</issue>), <fpage>1455</fpage>–<lpage>1469</lpage>. <pub-id pub-id-type="doi">10.1111/bph.14440</pub-id>.<pub-id pub-id-type="pmid">29981240</pub-id>
+<pub-id pub-id-type="pmcid">PMC6487556</pub-id></mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Console-Bram</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Marcu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Abood</surname><given-names>M. E.</given-names></name>
+<article-title>Cannabinoid Receptors: Nomenclature
+and Pharmacological Principles</article-title>. <source>Prog. Neuro
+Psychopharmacol. Biol. Psychiatr.</source>
+<year>2012</year>, <volume>38</volume>, <fpage>4</fpage><pub-id pub-id-type="doi">10.1016/j.pnpbp.2012.02.009</pub-id>.<pub-id pub-id-type="pmcid">PMC3378782</pub-id><pub-id pub-id-type="pmid">22421596</pub-id></mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Basu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Ray</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Dittel</surname><given-names>B. N.</given-names></name>
+<article-title>Cannabinoid
+Receptor 2 Is Critical for the Homing and
+Retention of Marginal Zone B Lineage Cells and for Efficient T-Independent
+Immune Responses</article-title>. <source>J. Immunol.</source>
+<year>2011</year>, <volume>187</volume>, <fpage>5720</fpage><pub-id pub-id-type="doi">10.4049/jimmunol.1102195</pub-id>.<pub-id pub-id-type="pmid">22048769</pub-id>
+<pub-id pub-id-type="pmcid">PMC3226756</pub-id></mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Munro</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Thomas</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Abu-Shaar</surname><given-names>M.</given-names></name>
+<article-title>Molecular
+Characterization of a Peripheral
+Receptor for Cannabinoids</article-title>. <source>Nature</source>
+<year>1993</year>, <volume>365</volume> (<issue>6441</issue>), <fpage>61</fpage>–<lpage>65</lpage>. <pub-id pub-id-type="doi">10.1038/365061a0</pub-id>.<pub-id pub-id-type="pmid">7689702</pub-id>
+</mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Shen</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Yan</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Shao</surname><given-names>Z.</given-names></name>
+<article-title>Allosteric Modulation
+of G Protein-Coupled Receptor
+Signaling</article-title>. <source>Front. Endocrinol.</source>
+<year>2023</year>, <volume>14</volume>, <fpage>1137604</fpage><pub-id pub-id-type="doi">10.3389/fendo.2023.1137604</pub-id>.<pub-id pub-id-type="pmcid">PMC9978769</pub-id><pub-id pub-id-type="pmid">36875468</pub-id></mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Leach</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Sexton</surname><given-names>P. M.</given-names></name>; <name name-style="western"><surname>Christopoulos</surname><given-names>A.</given-names></name>
+<article-title>Allosteric
+GPCR Modulators: Taking
+Advantage of Permissive Receptor Pharmacology</article-title>. <source>Trends Pharmacol. Sci.</source>
+<year>2007</year>, <volume>28</volume> (<issue>8</issue>), <fpage>382</fpage>–<lpage>389</lpage>. <pub-id pub-id-type="doi">10.1016/j.tips.2007.06.004</pub-id>.<pub-id pub-id-type="pmid">17629965</pub-id>
+</mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Wootten</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Christopoulos</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Sexton</surname><given-names>P. M.</given-names></name>
+<article-title>Emerging Paradigms
+in GPCR Allostery:
+Implications for Drug Discovery</article-title>. <source>Nat. Rev. Drug
+Discovery</source>
+<year>2013</year>, <volume>12</volume>, <fpage>630</fpage>–<lpage>644</lpage>. <pub-id pub-id-type="doi">10.1038/nrd4052</pub-id>.<pub-id pub-id-type="pmid">23903222</pub-id>
+</mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Gado</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Meini</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bertini</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Digiacomo</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Macchia</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Manera</surname><given-names>C.</given-names></name>
+<article-title>Allosteric Modulators
+Targeting Cannabinoid
+Cb1 and Cb2 Receptors: Implications for Drug Discovery</article-title>. <source>Future Med. Chem.</source>
+<year>2019</year>, <volume>11</volume>, <fpage>2019</fpage><pub-id pub-id-type="doi">10.4155/fmc-2019-0005</pub-id>.<pub-id pub-id-type="pmid">31517528</pub-id>
+</mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Jakowiecki</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Abel</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Orzeł</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Pasznik</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Preissner</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Filipek</surname><given-names>S.</given-names></name>
+<article-title>Allosteric Modulation
+of the Cb1 Cannabinoid Receptor
+by Cannabidiol—a Molecular Modeling Study of the n-Terminal
+Domain and the Allosteric-Orthosteric Coupling</article-title>. <source>Molecules</source>
+<year>2021</year>, <volume>26</volume> (<issue>9</issue>), <fpage>2456</fpage><pub-id pub-id-type="doi">10.3390/molecules26092456</pub-id>.<pub-id pub-id-type="pmid">33922473</pub-id>
+<pub-id pub-id-type="pmcid">PMC8122825</pub-id></mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Slivicki</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Kulkarni</surname><given-names>P. M.</given-names></name>; <name name-style="western"><surname>Pertwee</surname><given-names>R. G.</given-names></name>; <name name-style="western"><surname>Mackie</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Thakur</surname><given-names>G. A.</given-names></name>; <name name-style="western"><surname>Hohmann</surname><given-names>A. G.</given-names></name>
+<article-title>Positive
+Allosteric Modulation of Cannabinoid Receptor
+Type 1 Suppresses Pathological Pain Without Producing Tolerance or
+Dependence</article-title>. <source>Biol. Psychiatr.</source>
+<year>2018</year>, <volume>84</volume> (<issue>10</issue>), <fpage>722</fpage>–<lpage>733</lpage>. <pub-id pub-id-type="doi">10.1016/j.biopsych.2017.06.032</pub-id>.<pub-id pub-id-type="pmcid">PMC5758437</pub-id><pub-id pub-id-type="pmid">28823711</pub-id></mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Ignatowska-Jankowska</surname><given-names>B. M.</given-names></name>; <name name-style="western"><surname>Baillie</surname><given-names>G. L.</given-names></name>; <name name-style="western"><surname>Kinsey</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Crowe</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Ghosh</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Owens</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Damaj</surname><given-names>I. M.</given-names></name>; <name name-style="western"><surname>Poklis</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wiley</surname><given-names>J. L.</given-names></name>; <name name-style="western"><surname>Zanda</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Zanato</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Greig</surname><given-names>I. R.</given-names></name>; <name name-style="western"><surname>Lichtman</surname><given-names>A. H.</given-names></name>; <name name-style="western"><surname>Ross</surname><given-names>R. A.</given-names></name>
+<article-title>A Cannabinoid
+CB1 Receptor-Positive Allosteric Modulator
+Reduces Neuropathic Pain in the Mouse with No Psychoactive Effects</article-title>. <source>Neuropsychopharmacology</source>
+<year>2015</year>, <volume>40</volume> (<issue>13</issue>), <fpage>2948</fpage>–<lpage>2959</lpage>. <pub-id pub-id-type="doi">10.1038/npp.2015.148</pub-id>.<pub-id pub-id-type="pmid">26052038</pub-id>
+<pub-id pub-id-type="pmcid">PMC4864630</pub-id></mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Wold</surname><given-names>E. A.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Cunningham</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>J.</given-names></name>
+<article-title>Allosteric Modulation
+of Class A GPCRs: Targets, Agents, and Emerging Concepts</article-title>. <source>J. Med. Chem.</source>
+<year>2019</year>, <volume>62</volume> (<issue>1</issue>), <fpage>88</fpage>–<lpage>127</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jmedchem.8b00875</pub-id>.<pub-id pub-id-type="pmid">30106578</pub-id>
+<pub-id pub-id-type="pmcid">PMC6556150</pub-id></mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="journal" id="cit21"><name name-style="western"><surname>Shao</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Yan</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Chapman</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Ramesh</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Ferrell</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Yin</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Xu</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Rosenbaum</surname><given-names>D. M.</given-names></name>
+<article-title>Structure
+of an Allosteric Modulator Bound to the CB1 Cannabinoid Receptor</article-title>. <source>Nat. Chem. Biol.</source>
+<year>2019</year>, <volume>15</volume>, <fpage>1199</fpage><pub-id pub-id-type="doi">10.1038/s41589-019-0387-2</pub-id>.<pub-id pub-id-type="pmid">31659318</pub-id>
+</mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="book" id="cit22"><person-group person-group-type="allauthors"><name name-style="western"><surname>Yang</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Labroska</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Qin</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Darbalaei</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Yuliantie</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Xie</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Tao</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Cheng</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Shui</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Jiang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>M. W.</given-names></name></person-group><article-title>G Protein-Coupled Receptors:
+Structure- and Function-Based
+Drug Discovery</article-title>. <source>Signal Transduction and Targeted
+Therapy</source>; <publisher-name>Nature Publishing Group</publisher-name>, <year>2021</year>; pp <fpage>1</fpage>–<lpage>27</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/s41392-020-00435-w</pub-id><pub-id pub-id-type="pmcid">PMC7790836</pub-id><pub-id pub-id-type="pmid">33414387</pub-id></mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Gado</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Di Cesare Mannelli</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Lucarini</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Bertini</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Cappelli</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Digiacomo</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Stevenson</surname><given-names>L. A.</given-names></name>; <name name-style="western"><surname>Macchia</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Tuccinardi</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Ghelardini</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Pertwee</surname><given-names>R. G.</given-names></name>; <name name-style="western"><surname>Manera</surname><given-names>C.</given-names></name>
+<article-title>Identification of the
+First Synthetic Allosteric Modulator of the CB 2 Receptors and Evidence
+of Its Efficacy for Neuropathic Pain Relief</article-title>. <source>J. Med. Chem.</source>
+<year>2019</year>, <volume>62</volume>, <fpage>276</fpage><pub-id pub-id-type="doi">10.1021/acs.jmedchem.8b00368</pub-id>.<pub-id pub-id-type="pmid">29990428</pub-id>
+</mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>McPartland</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Glass</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Pertwee</surname><given-names>R. G.</given-names></name>
+<article-title>Meta-Analysis
+of Cannabinoid Ligand
+Binding Affinity and Receptor Distribution: Interspecies Differences</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2007</year>, <volume>152</volume>, <fpage>583</fpage>–<lpage>593</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0707399</pub-id>.<pub-id pub-id-type="pmid">17641667</pub-id>
+<pub-id pub-id-type="pmcid">PMC2190026</pub-id></mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Navarro</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Reyes-Resina</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Rivas-Santisteban</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Sánchez de Medina</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Morales</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Casano</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Ferreiro-Vera</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Lillo</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Aguinaga</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Jagerovic</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Nadal</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Franco</surname><given-names>R.</given-names></name>
+<article-title>Cannabidiol Skews Biased
+Agonism
+at Cannabinoid CB1 and CB2 Receptors with Smaller Effect in CB1-CB2
+Heteroreceptor Complexes</article-title>. <source>Biochem. Pharmacol.</source>
+<year>2018</year>, <volume>157</volume>, <fpage>148</fpage>–<lpage>158</lpage>. <pub-id pub-id-type="doi">10.1016/j.bcp.2018.08.046</pub-id>.<pub-id pub-id-type="pmid">30194918</pub-id>
+</mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="book" id="cit26"><person-group person-group-type="allauthors"><name name-style="western"><surname>Mechoulam</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Peters</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Murillo-Rodriguez</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Hanuš</surname><given-names>L. O.</given-names></name></person-group><article-title>Cannabidiol-Recent
+Advances</article-title>. <source>Chemistry and Biodiversity</source>; <publisher-name>John Wiley &amp; Sons, Ltd</publisher-name>, <year>2007</year>; pp <fpage>1678</fpage>–<lpage>1692</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cbdv.200790147</pub-id><pub-id pub-id-type="pmid">17712814</pub-id></mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="journal" id="cit27"><name name-style="western"><surname>Thomas</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Baillie</surname><given-names>G. L.</given-names></name>; <name name-style="western"><surname>Phillips</surname><given-names>A. M.</given-names></name>; <name name-style="western"><surname>Razdan</surname><given-names>R. K.</given-names></name>; <name name-style="western"><surname>Ross</surname><given-names>R. A.</given-names></name>; <name name-style="western"><surname>Pertwee</surname><given-names>R. G.</given-names></name>
+<article-title>Cannabidiol Displays Unexpectedly
+High Potency as an
+Antagonist of CB 1 and CB 2 Receptor Agonists in Vitro</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2007</year>, <volume>150</volume> (<issue>5</issue>), <fpage>613</fpage>–<lpage>623</lpage>. <pub-id pub-id-type="doi">10.1038/sj.bjp.0707133</pub-id>.<pub-id pub-id-type="pmid">17245363</pub-id>
+<pub-id pub-id-type="pmcid">PMC2189767</pub-id></mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Chung</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Fierro</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Pessoa-Mahana</surname><given-names>C. D.</given-names></name>
+<article-title>Cannabidiol Binding and Negative
+Allosteric Modulation at the Cannabinoid Type 1 Receptor in the Presence
+of Delta-9tetrahydrocannabinol: An in Silico Study</article-title>. <source>PLoS One</source>
+<year>2019</year>, <volume>14</volume> (<issue>7</issue>), <elocation-id>e0220025</elocation-id><pub-id pub-id-type="doi">10.1371/journal.pone.0220025</pub-id>.<pub-id pub-id-type="pmid">31335889</pub-id>
+<pub-id pub-id-type="pmcid">PMC6650144</pub-id></mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>McPartland</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Duncan</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Di Marzo</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Pertwee</surname><given-names>R. G.</given-names></name>
+<article-title>Are Cannabidiol
+and Δ9-Tetrahydrocannabivarin Negative Modulators of the Endocannabinoid
+System? A Systematic Review</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2015</year>, <volume>172</volume>, <fpage>737</fpage>–<lpage>753</lpage>. <pub-id pub-id-type="doi">10.1111/bph.12944</pub-id>.<pub-id pub-id-type="pmid">25257544</pub-id>
+<pub-id pub-id-type="pmcid">PMC4301686</pub-id></mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Navarro</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Gonzalez</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Sánchez-Morales</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Casajuana-Martin</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Gómez-Ventura</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Cordomí</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Busqué</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Alibés</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Pardo</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Franco</surname><given-names>R.</given-names></name>
+<article-title>Design of Negative
+and Positive Allosteric Modulators of the Cannabinoid CB2Receptor
+Derived from the Natural Product Cannabidiol</article-title>. <source>J. Med. Chem.</source>
+<year>2021</year>, <volume>64</volume> (<issue>13</issue>), <fpage>9354</fpage>–<lpage>9364</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jmedchem.1c00561</pub-id>.<pub-id pub-id-type="pmid">34161090</pub-id>
+</mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Li</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Hua</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Vemuri</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Ho</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Popov</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Benchama</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Zvonok</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Locke</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Qu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Han</surname><given-names>G. W.</given-names></name>; <name name-style="western"><surname>Iyer</surname><given-names>M. R.</given-names></name>; <name name-style="western"><surname>Cinar</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Coffey</surname><given-names>N. J.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Katritch</surname><given-names>V.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kunos</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Bohn</surname><given-names>L. M.</given-names></name>; <name name-style="western"><surname>Makriyannis</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Stevens</surname><given-names>R. C.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>Z. J.</given-names></name>
+<article-title>Crystal Structure of the Human Cannabinoid
+Receptor CB2</article-title>. <source>Cell</source>
+<year>2019</year>, <volume>176</volume>, <fpage>459</fpage>–<lpage>467.e13</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2018.12.011</pub-id>.<pub-id pub-id-type="pmid">30639103</pub-id>
+<pub-id pub-id-type="pmcid">PMC6713262</pub-id></mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="computer-program" id="cit32"><person-group person-group-type="allauthors"><collab>Schrödinger</collab></person-group>. <source>Schrödinger Release 2022-4: SiteMap</source>; <publisher-name>LLC</publisher-name>: <publisher-loc>New York</publisher-loc>, <year>2022</year>.</mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Halgren</surname><given-names>T.</given-names></name>
+<article-title>New Method
+for Fast and Accurate Binding-Site Identification and Analysis</article-title>. <source>Chem. Biol. Drug Des.</source>
+<year>2007</year>, <volume>69</volume> (<issue>2</issue>), <fpage>146</fpage>–<lpage>148</lpage>. <pub-id pub-id-type="doi">10.1111/j.1747-0285.2007.00483.x</pub-id>.<pub-id pub-id-type="pmid">17381729</pub-id>
+</mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Halgren</surname><given-names>T. A.</given-names></name>
+<article-title>Identifying
+and Characterizing Binding Sites and Assessing Druggability</article-title>. <source>J. Chem. Inf. Model.</source>
+<year>2009</year>, <volume>49</volume> (<issue>2</issue>), <fpage>377</fpage>–<lpage>389</lpage>. <pub-id pub-id-type="doi">10.1021/ci800324m</pub-id>.<pub-id pub-id-type="pmid">19434839</pub-id>
+</mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="computer-program" id="cit35"><person-group person-group-type="allauthors"><collab>Schrödinger</collab></person-group>. <source>Maestro Schrödinger Release 2022-4</source>, <year>2022</year>.</mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Hua</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Iliopoulos-Tsoutsouvas</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Shen</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Brust</surname><given-names>C. A.</given-names></name>; <name name-style="western"><surname>Nikas</surname><given-names>S. P.</given-names></name>; <name name-style="western"><surname>Song</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Song</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Yuan</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Sun</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Jiang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Grim</surname><given-names>T. W.</given-names></name>; <name name-style="western"><surname>Benchama</surname><given-names>O.</given-names></name>; <name name-style="western"><surname>Stahl</surname><given-names>E. L.</given-names></name>; <name name-style="western"><surname>Zvonok</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Bohn</surname><given-names>L. M.</given-names></name>; <name name-style="western"><surname>Makriyannis</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>Z. J.</given-names></name>
+<article-title>Activation and Signaling Mechanism Revealed by Cannabinoid
+Receptor-Gi Complex Structures</article-title>. <source>Cell</source>
+<year>2020</year>, <volume>180</volume> (<issue>4</issue>), <fpage>655</fpage>–<lpage>665.e18</lpage>. <pub-id pub-id-type="doi">10.1016/j.cell.2020.01.008</pub-id>.<pub-id pub-id-type="pmid">32004463</pub-id>
+<pub-id pub-id-type="pmcid">PMC7898353</pub-id></mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>Shen</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Lin</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Miao</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Tian</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Wang</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Guo</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Xia</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Yan</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Ke</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Shao</surname><given-names>Z.</given-names></name>
+<article-title>Structure-Based
+Identification of a G Protein-Biased Allosteric Modulator of Cannabinoid
+Receptor CB1</article-title>. <source>Proc. Natl. Acad. Sci. U. S. A</source>
+<year>2024</year>, <volume>121</volume> (<issue>24</issue>), <elocation-id>e2321532121</elocation-id><pub-id pub-id-type="doi">10.1073/pnas.2321532121</pub-id>.<pub-id pub-id-type="pmid">38830102</pub-id>
+<pub-id pub-id-type="pmcid">PMC11181136</pub-id></mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>Pettersen</surname><given-names>E. F.</given-names></name>; <name name-style="western"><surname>Goddard</surname><given-names>T. D.</given-names></name>; <name name-style="western"><surname>Huang</surname><given-names>C. C.</given-names></name>; <name name-style="western"><surname>Meng</surname><given-names>E. C.</given-names></name>; <name name-style="western"><surname>Couch</surname><given-names>G. S.</given-names></name>; <name name-style="western"><surname>Croll</surname><given-names>T. I.</given-names></name>; <name name-style="western"><surname>Morris</surname><given-names>J. H.</given-names></name>; <name name-style="western"><surname>Ferrin</surname><given-names>T. E.</given-names></name>; <name name-style="western"><surname>Thomas
+Ferrin</surname><given-names>C. E.</given-names></name>
+<article-title>UCSF ChimeraX: Structure Visualization for Researchers,
+Educators, and Developers</article-title>. <source>Protein Sci.</source>
+<year>2020</year>, <volume>30</volume>, <fpage>70</fpage>–<lpage>82</lpage>. <pub-id pub-id-type="doi">10.1002/pro.3943</pub-id>.<pub-id pub-id-type="pmid">32881101</pub-id>
+<pub-id pub-id-type="pmcid">PMC7737788</pub-id></mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Ballesteros</surname><given-names>J. A.</given-names></name>; <name name-style="western"><surname>Weinstein</surname><given-names>H.</given-names></name>
+<article-title>Integrated Methods for the Construction of Three-Dimensional
+Models and Computational Probing of Structure-Function Relations in
+G Protein-Coupled Receptors</article-title>. <source>Methods Neurosci.</source>
+<year>1995</year>, <volume>25</volume> (<issue>C</issue>), <fpage>366</fpage>–<lpage>428</lpage>. <pub-id pub-id-type="doi">10.1016/S1043-9471(05)80049-7</pub-id>.</mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Yuan</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Jiang</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Xie</surname><given-names>X. Q.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>C. J.</given-names></name>; <name name-style="western"><surname>Hao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Yuan</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Jiang</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Chen</surname><given-names>C.-J.</given-names></name>; <name name-style="western"><surname>Feng</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Feng</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Xie</surname><given-names>X.-Q.</given-names></name>
+<article-title>In Silico
+Prediction and Validation of CB2 Allosteric Binding Sites to Aid the
+Design of Allosteric Modulators</article-title>. <source>Molecules</source>
+<year>2022</year>, <volume>27</volume>, <fpage>453</fpage><pub-id pub-id-type="doi">10.3390/molecules27020453</pub-id>.<pub-id pub-id-type="pmid">35056767</pub-id>
+<pub-id pub-id-type="pmcid">PMC8781014</pub-id></mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="journal" id="cit41"><name name-style="western"><surname>Gado</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Ferrisi</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Polini</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Mohamed</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Ricardi</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Lucarini</surname><given-names>E.</given-names></name>; <name name-style="western"><surname>Carpi</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Domenichini</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Stevenson</surname><given-names>L. A.</given-names></name>; <name name-style="western"><surname>Rapposelli</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Saccomanni</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Nieri</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Ortore</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Pertwee</surname><given-names>R. G.</given-names></name>; <name name-style="western"><surname>Ghelardini</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Di Cesare Mannelli</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Chiellini</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Laprairie</surname><given-names>R. B.</given-names></name>; <name name-style="western"><surname>Manera</surname><given-names>C.</given-names></name>
+<article-title>Design, Synthesis, and Biological Activity of New CB2
+Receptor Ligands: From Orthosteric and Allosteric Modulators to Dualsteric/Bitopic
+Ligands</article-title>. <source>J. Med. Chem.</source>
+<year>2022</year>, <volume>65</volume> (<issue>14</issue>), <fpage>9918</fpage>–<lpage>9938</lpage>. <pub-id pub-id-type="doi">10.1021/acs.jmedchem.2c00582</pub-id>.<pub-id pub-id-type="pmid">35849804</pub-id>
+<pub-id pub-id-type="pmcid">PMC10168668</pub-id></mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="journal" id="cit42"><name name-style="western"><surname>Kooistra</surname><given-names>A. J.</given-names></name>; <name name-style="western"><surname>Mordalski</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Pándy-Szekeres</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Esguerra</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Mamyrbekov</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Munk</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Keser</surname><given-names>G. M.</given-names></name>; <name name-style="western"><surname>Gloriam</surname><given-names>D. E.</given-names></name>
+<article-title>GPCRdb
+in 2021: Integrating GPCR Sequence, Structure and Function</article-title>. <source>Nucleic Acids Res.</source>
+<year>2021</year>, <volume>49</volume> (<issue>D1</issue>), <fpage>D335</fpage>–<lpage>D343</lpage>. <pub-id pub-id-type="doi">10.1093/nar/gkaa1080</pub-id>.<pub-id pub-id-type="pmid">33270898</pub-id>
+<pub-id pub-id-type="pmcid">PMC7778909</pub-id></mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Wojcieszak</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Krzemień</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Zawilska</surname><given-names>J. B.</given-names></name>
+<article-title>JWH-133, a Selective Cannabinoid
+CB2 Receptor Agonist, Exerts Toxic Effects on Neuroblastoma SH-SY5Y
+Cells</article-title>. <source>J. Mol. Neurosci.</source>
+<year>2016</year>, <volume>58</volume> (<issue>4</issue>), <fpage>441</fpage>–<lpage>445</lpage>. <pub-id pub-id-type="doi">10.1007/S12031-016-0726-7</pub-id>.<pub-id pub-id-type="pmid">26842917</pub-id>
+</mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Ahn</surname><given-names>K. H.</given-names></name>; <name name-style="western"><surname>Mahmoud</surname><given-names>M. M.</given-names></name>; <name name-style="western"><surname>Kendall</surname><given-names>D. A.</given-names></name>
+<article-title>Allosteric
+Modulator ORG27569 Induces
+CB1 Cannabinoid Receptor High Affinity Agonist Binding State, Receptor
+Internalization, and Gi Protein-Independent ERK1/2 Kinase Activation</article-title>. <source>J. Biol. Chem.</source>
+<year>2012</year>, <volume>287</volume> (<issue>15</issue>), <fpage>12070</fpage>–<lpage>12082</lpage>. <pub-id pub-id-type="doi">10.1074/jbc.M111.316463</pub-id>.<pub-id pub-id-type="pmid">22343625</pub-id>
+<pub-id pub-id-type="pmcid">PMC3320953</pub-id></mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="journal" id="cit45"><name name-style="western"><surname>Yang</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Finlay</surname><given-names>D. B.</given-names></name>; <name name-style="western"><surname>Green</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Glass</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Duffull</surname><given-names>S. B.</given-names></name>
+<article-title>A Kinetic
+Model for Positive Allosteric Modulator (PAM)-Antagonists for the
+Type 1 Cannabinoid (CB1) Receptor</article-title>. <source>Br. J. Pharmacol.</source>
+<year>2023</year>, <volume>180</volume> (<issue>20</issue>), <fpage>2661</fpage>–<lpage>2676</lpage>. <pub-id pub-id-type="doi">10.1111/bph.16158</pub-id>.<pub-id pub-id-type="pmid">37277184</pub-id>
+</mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Qi</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Han</surname><given-names>X.</given-names></name>; <name name-style="western"><surname>Quitalig</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Wu</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Christov</surname><given-names>P. P.</given-names></name>; <name name-style="western"><surname>Jeon</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Jana</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kim</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Engers</surname><given-names>D. W.</given-names></name>; <name name-style="western"><surname>Lindsley</surname><given-names>C. W.</given-names></name>; <name name-style="western"><surname>Rodriguez</surname><given-names>A. L.</given-names></name>; <name name-style="western"><surname>Niswender</surname><given-names>C. M.</given-names></name>
+<article-title>The Cannabinoid CB2 Receptor Positive
+Allosteric Modulator EC21a Exhibits Complicated Pharmacology in Vitro</article-title>. <source>J. Recept. Signal Transduct.</source>
+<year>2024</year>, <volume>44</volume>, <fpage>151</fpage>–<lpage>159</lpage>. <pub-id pub-id-type="doi">10.1080/10799893.2024.2431986</pub-id>.<pub-id pub-id-type="pmcid">PMC11636628</pub-id><pub-id pub-id-type="pmid">39575892</pub-id></mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="computer-program" id="cit48"><person-group person-group-type="allauthors"><collab>Schrödinger</collab></person-group>. <source>Schrödinger Release 2022-4: Protein
+Preparation</source>: <publisher-loc>New York</publisher-loc>, <year>2022</year>.</mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="computer-program" id="cit49"><person-group person-group-type="allauthors"><collab>Schrödinger</collab></person-group>. <source>Schrödinger Release 2022-4: LigPrep</source>; <publisher-name>LLC</publisher-name>: <publisher-loc>New York</publisher-loc>, <year>2022</year>.</mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="book" id="cit50"><person-group person-group-type="allauthors"><name name-style="western"><surname>Sherman</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Beard</surname><given-names>H.
+S.</given-names></name>; <name name-style="western"><surname>Farid</surname><given-names>R.</given-names></name></person-group><article-title>Use of an Induced Fit Receptor
+Structure in Virtual Screening</article-title>. In <source>Chemical
+Biology and Drug Design</source>; <publisher-name>John Wiley &amp;
+Sons, Ltd</publisher-name>, <year>2006</year>; pp <fpage>83</fpage>–<lpage>84</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1747-0285.2005.00327.x</pub-id><pub-id pub-id-type="pmid">16492153</pub-id></mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="computer-program" id="cit51"><person-group person-group-type="allauthors"><collab>Schrödinger</collab></person-group>. <source>Schrödinger Release 2022-4: Glide</source>, <year>2022</year>.</mixed-citation></ref></ref-list></back></article>

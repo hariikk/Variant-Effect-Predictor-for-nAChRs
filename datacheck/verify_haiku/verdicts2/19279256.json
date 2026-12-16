@@ -1,0 +1,50 @@
+[
+ {
+  "row_id": 422,
+  "found": "series_statement",
+  "paper_name": "delta residue equivalent to alpha Phe135 (variant name not given in text; Table 2 not shown)",
+  "paper_effect": "LOF",
+  "numbers": "Mutations of residues in epsilon and delta equivalent to alphaPhe135 decrease channel gating free energy up to 1.5 kcal/mol (alpha F135L: gating equilibrium constant down about 30-fold, 1.9 kcal/mol)",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "medium",
+  "quote": "Mutations of residues in the ε- and δ-subunits equivalent to αPhe 135 decrease channel gating free energy up to 1.5 kcal/mol",
+  "reason": "Only a group statement covers the delta equivalent of alphaF135; it reports reduced gating, consistent with LOF. Exact F139L value is in an unseen table."
+ },
+ {
+  "row_id": 907,
+  "found": "series_statement",
+  "paper_name": "beta-subunit residue equivalent to alpha Leu210 (variant name not given in text; Table 2 not shown)",
+  "paper_effect": "NNE",
+  "numbers": "Mutations of equivalent residues in the beta-subunit 'only minor effects on channel gating free energy'; no number in text",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "low",
+  "quote": "Mutations of equivalent residues in the β-subunit have only minor effects on channel gating free energy ( Table 2 )",
+  "reason": "Group statement says minor effect on gating for beta-subunit equivalents, in line with no net effect. No size given, and the equivalence to K221 is assumed."
+ },
+ {
+  "row_id": 908,
+  "found": "series_statement",
+  "paper_name": "epsilon residue equivalent to alpha Leu210 (variant name not given in text; Table 2 not shown)",
+  "paper_effect": "NNE",
+  "numbers": "Residues equivalent to alphaLeu210 or alphaLeu273 in epsilon/delta alter gating free energy by 0.4 kcal/mol or less (about 2-fold at most in gating constant)",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "low",
+  "quote": "mutations of residues equivalent to αLeu 210 or αLeu 273 alter gating free energy by 0.4 kcal/mol or less ( Table 2 )",
+  "reason": "Group statement gives at most 0.4 kcal/mol change, a small effect that fits no net effect. Direction and exact K219Q value not given in text."
+ },
+ {
+  "row_id": 909,
+  "found": "series_statement",
+  "paper_name": "epsilon residue equivalent to alpha Leu273 (variant name not given in text; Table 2 not shown)",
+  "paper_effect": "NNE",
+  "numbers": "Residues equivalent to alphaLeu210 or alphaLeu273 in epsilon/delta alter gating free energy by 0.4 kcal/mol or less (about 2-fold at most in gating constant)",
+  "verdict": "db_label_supported",
+  "suggested_label": "keep",
+  "confidence": "low",
+  "quote": "mutations of residues equivalent to αLeu 210 or αLeu 273 alter gating free energy by 0.4 kcal/mol or less ( Table 2 )",
+  "reason": "Group statement gives at most 0.4 kcal/mol change for the alphaL273 equivalent, small and consistent with no net effect. Exact L283F value not in text."
+ }
+]

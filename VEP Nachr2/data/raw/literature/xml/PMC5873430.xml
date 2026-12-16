@@ -1,0 +1,1019 @@
+<?xml version="1.0"  ?><!DOCTYPE pmc-articleset PUBLIC "-//NLM//DTD ARTICLE SET 2.0//EN" "https://dtd.nlm.nih.gov/ncbi/pmc/articleset/nlm-articleset-2.0.dtd"><pmc-articleset><article article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">Addiction</journal-id><journal-id journal-id-type="iso-abbrev">Addiction</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">9304118</journal-id><journal-id journal-id-type="publisher-id">ADD</journal-id><journal-title-group><journal-title>Addiction (Abingdon, England)</journal-title></journal-title-group><issn pub-type="ppub">0965-2140</issn><issn pub-type="epub">1360-0443</issn><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC5873430</article-id><article-id pub-id-type="pmcid-ver">PMC5873430.1</article-id><article-id pub-id-type="pmcaid">5873430</article-id><article-id pub-id-type="pmcaiid">5873430</article-id><article-id pub-id-type="pmid">28921935</article-id><article-id pub-id-type="doi">10.1111/add.14038</article-id><article-id pub-id-type="publisher-id">ADD14038</article-id><article-id pub-id-type="other">ADD-17-0217.R1</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Methods and Techniques</subject></subj-group><subj-group subj-group-type="heading"><subject>Methods and Techniques</subject></subj-group></article-categories><title-group><article-title>Assessing causal relationships using genetic proxies for exposures: an introduction to Mendelian randomization</article-title><alt-title alt-title-type="right-running-head">Mendelian randomization in addiction research</alt-title><alt-title alt-title-type="left-running-head">Srinivasa Vittal Katikireddi <italic toggle="yes">et al</italic>.</alt-title></title-group><contrib-group><contrib id="add14038-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Katikireddi</surname><given-names initials="SV">Srinivasa Vittal</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0001-6593-9092</contrib-id><address><email>vittal.katikireddi@glasgow.ac.uk</email></address><xref ref-type="aff" rid="add14038-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="add14038-cr-0002" contrib-type="author"><name name-style="western"><surname>Green</surname><given-names initials="MJ">Michael J.</given-names></name><xref ref-type="aff" rid="add14038-aff-0001">
+<sup>1</sup>
+</xref></contrib><contrib id="add14038-cr-0003" contrib-type="author"><name name-style="western"><surname>Taylor</surname><given-names initials="AE">Amy E.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">http://orcid.org/0000-0003-1853-0563</contrib-id><xref ref-type="aff" rid="add14038-aff-0002">
+<sup>2</sup>
+</xref><xref ref-type="aff" rid="add14038-aff-0003">
+<sup>3</sup>
+</xref></contrib><contrib id="add14038-cr-0004" contrib-type="author"><name name-style="western"><surname>Davey Smith</surname><given-names initials="G">George</given-names></name><xref ref-type="aff" rid="add14038-aff-0002">
+<sup>2</sup>
+</xref></contrib><contrib id="add14038-cr-0005" contrib-type="author"><name name-style="western"><surname>Munafò</surname><given-names initials="MR">Marcus R.</given-names></name><xref ref-type="aff" rid="add14038-aff-0002">
+<sup>2</sup>
+</xref><xref ref-type="aff" rid="add14038-aff-0003">
+<sup>3</sup>
+</xref></contrib></contrib-group><aff id="add14038-aff-0001">
+<label><sup>1</sup></label>
+<named-content content-type="organisation-division">MRC/CSO Social and Public Health Sciences Unit</named-content>
+<institution>University of Glasgow</institution>
+<named-content content-type="city">Glasgow</named-content>
+<country country="GB">UK</country>
+</aff><aff id="add14038-aff-0002">
+<label><sup>2</sup></label>
+<named-content content-type="organisation-division">MRC Integrative Epidemiology Unit</named-content>
+<institution>University of Bristol</institution>
+<named-content content-type="city">Bristol</named-content>
+<country country="GB">UK</country>
+</aff><aff id="add14038-aff-0003">
+<label><sup>3</sup></label>
+<named-content content-type="organisation-division">UK Centre for Tobacco and Alcohol Studies, School of Experimental Psychology</named-content>
+<institution>University of Bristol</institution>
+<named-content content-type="city">Bristol</named-content>
+<country country="GB">UK</country>
+</aff><author-notes><corresp id="correspondenceTo"><label>*</label><italic toggle="yes">Correspondence to:</italic> Srinivasa Vittal Katikireddi, MRC/CSO Social and Public Health Sciences Unit, University of Glasgow, Top floor, 200 Renfield Street, Glasgow G2 3 QB, UK. E‐mail: <email>vittal.katikireddi@glasgow.ac.uk</email></corresp></author-notes><pub-date pub-type="epub"><day>03</day><month>11</month><year>2017</year></pub-date><pub-date pub-type="ppub"><month>4</month><year>2018</year></pub-date><volume>113</volume><issue>4</issue><issue-id pub-id-type="pmc-issue-id">309343</issue-id><issue-id pub-id-type="doi">10.1111/add.v113.4</issue-id><fpage>764</fpage><lpage>774</lpage><history><date date-type="received"><day>11</day><month>3</month><year>2017</year></date><date date-type="rev-recd"><day>12</day><month>4</month><year>2017</year></date><date date-type="accepted"><day>11</day><month>9</month><year>2017</year></date></history><pub-history><event event-type="pmc-release"><date><day>28</day><month>03</month><year>2018</year></date></event><event event-type="pmc-live"><date><day>31</day><month>03</month><year>2018</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-09-05 18:25:52.340"><day>05</day><month>09</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2017 The Authors. <italic toggle="yes">Addiction</italic> published by John Wiley &amp; Sons Ltd on behalf of Society for the Study of Addiction.</copyright-statement><license license-type="creativeCommonsBy"><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ADD-113-764.pdf"/><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:ADD-113-764.pdf"/><abstract><title>Abstract</title><sec id="add14038-sec-0001"><title>Background and aims</title><p>Studying the consequences of addictive behaviours is challenging, with understanding causal relationships from observational data being particularly difficult. For example, people who smoke or drink excessively are often systematically different from those who do not, are less likely to participate in research and may misreport their behaviours when they do. Furthermore, the direction of causation between an addictive behaviour and outcome may be unclear. Mendelian randomization (MR) offers potential solutions to these problems.</p></sec><sec id="add14038-sec-0002"><title>Methods</title><p>We describe MR's principles and the criteria under which it is valid. We identify challenges and potential solutions in its application (illustrated using two applied examples) and describe methodological extensions in its application.</p></sec><sec id="add14038-sec-0003"><title>Results</title><p>MR is subject to certain assumptions, and requires the availability of appropriate genetic data, large sample sizes and careful design and conduct. However, it has already been applied successfully to the addiction literature. The relationship between alcohol consumption (proxied by a variant in the <italic toggle="yes">ADH1B</italic> gene) and cardiovascular risk has been investigated, finding that alcohol consumption increases risk, with no evidence of a cardioprotective effect at moderate consumption levels. In addition, heaviness of smoking (proxied by a variant in the <italic toggle="yes">CHRNA5‐A3‐B4</italic> gene cluster) and risk of depression and schizophrenia have been investigated, with no evidence of a causal effect of smoking on depression but some evidence of a causal effect on schizophrenia.</p></sec><sec id="add14038-sec-0004"><title>Conclusions</title><p>Mendelian randomization analyses are already producing robust evidence for addiction‐related practice and policy. As genetic variants associated with addictive behaviours are identified, the potential for Mendelian randomization analyses will grow. Methodological developments are also increasing its applicability.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="add14038-kwd-0001">Addictive behaviour</kwd><kwd id="add14038-kwd-0007">causality</kwd><kwd id="add14038-kwd-0003">econometric models</kwd><kwd id="add14038-kwd-0004">epidemiological methods</kwd><kwd id="add14038-kwd-0005">genetic epidemiology</kwd><kwd id="add14038-kwd-0006">Mendelian randomization analysis</kwd></kwd-group><funding-group><award-group><funding-source>NRS Scottish Senior Clinical Fellowship</funding-source><award-id>SCAF/15/02</award-id></award-group><award-group><funding-source>Medical Research Council</funding-source><award-id>MC_UU_12013/1</award-id><award-id>MC_UU_12013/6</award-id><award-id>MC_UU_12017/13</award-id><award-id>MC_UU_12017/15</award-id></award-group><award-group><funding-source>Scottish Government Chief Scientist Office</funding-source><award-id>SPHSU13</award-id><award-id>SPHSU15</award-id></award-group></funding-group><counts><fig-count count="3"/><table-count count="0"/><page-count count="11"/><word-count count="5898"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>component-id</meta-name><meta-value>add14038</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>April 2018</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_NLMPMC version:version=5.3.3 mode:remove_FC converted:28.03.2018</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="add14038-cit-0000">
+<string-name name-style="western">
+<surname>Katikireddi</surname>, <given-names>S. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>, <given-names>M. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>, <given-names>A. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>, <given-names>G.</given-names>
+</string-name>, and <string-name name-style="western">
+<surname>Munafò</surname>, <given-names>M. R.</given-names>
+</string-name> (<year>2018</year>) <article-title>Assessing causal relationships using genetic proxies for exposures: an introduction to Mendelian randomization</article-title>. <source>Addiction</source>, <volume>113</volume>: <fpage>764</fpage>–<lpage>774</lpage>. doi: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1111/add.14038">10.1111/add.14038</ext-link>.<pub-id pub-id-type="pmid">28921935</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/add.14038</pub-id><pub-id pub-id-type="pmcid">PMC5873430</pub-id></mixed-citation>
+</p></notes></front><body><sec id="add14038-sec-0005"><title>Introduction</title><p>Determining whether associations are causal is central to much addiction research but is challenging, with many observational associations unlikely to reflect causal relationships <xref rid="add14038-bib-0001" ref-type="ref">1</xref>. Randomized controlled trials (RCTs), which support stronger causal inference, are not suited to all research questions—particularly as their external validity may be limited <xref rid="add14038-bib-0002" ref-type="ref">2</xref>, <xref rid="add14038-bib-0003" ref-type="ref">3</xref>, <xref rid="add14038-bib-0004" ref-type="ref">4</xref>. Randomizing long‐term behaviours or environmental exposures in humans is unethical and impractical. Many causal questions, such as the long‐term consequences of consuming potentially harmful, addictive substances, cannot be answered with RCTs.</p><p>Mendelian randomization (MR) provides a tool for assessing the causal effects of behaviours on outcomes, although only when genetic variants associated with behaviours are known <xref rid="add14038-bib-0005" ref-type="ref">5</xref>, <xref rid="add14038-bib-0006" ref-type="ref">6</xref>, <xref rid="add14038-bib-0007" ref-type="ref">7</xref>, <xref rid="add14038-bib-0008" ref-type="ref">8</xref>. While previous reviews of MR exist <xref rid="add14038-bib-0009" ref-type="ref">9</xref>, here we provide an up‐to‐date general introduction targeted specifically at addiction researchers. We note that other approaches to causal inference using observational data exist (including natural experiment approaches and statistical techniques such as propensity score‐matching, time–series analysis and structural equation modelling) <xref rid="add14038-bib-0010" ref-type="ref">10</xref>, <xref rid="add14038-bib-0011" ref-type="ref">11</xref>. We start by revisiting challenges to causal inference in traditional observational studies, explain how MR studies potentially overcome them and outline challenges and possible solutions when applying MR. Throughout, we illustrate MR's principles with two case studies: tobacco smoking as a possible cause of mental health problems (Box 2) and alcohol consumption as a possible cause of cardiovascular disease (Box 3). We conclude with some emerging methodological developments.</p></sec><sec id="add14038-sec-0006"><title>Challenges to causal inference</title><p>Traditional observational studies face three major threats to establishing whether or not an association is causal <xref rid="add14038-bib-0012" ref-type="ref">12</xref>.</p><p>First, characteristics of people with addictive behaviours (e.g. those who smoke or drink excessively) may differ systematically from other people. In naive comparisons of exposed and unexposed groups, these confounding factors are often responsible for observed differences in outcomes. Theoretically, if all confounding factors were measured and accounted for perfectly, an observational study could establish the effect of a behaviour accurately (provided other biases did not exist) <xref rid="add14038-bib-0013" ref-type="ref">13</xref>. However, in practice it is difficult or impossible to identify all potential confounders. Furthermore, adequate control of confounding during statistical analysis requires accurate measurement of confounders, with even modest measurement error resulting in bias <xref rid="add14038-bib-0014" ref-type="ref">14</xref>.</p><p>Secondly, it can be difficult to establish the direction of causation (i.e. whether reverse causation exists). While longitudinal studies may help (and are therefore more useful in causal inference), this is not always the case; the timing of the outcome in relation to behaviour may be uncertain. For example, when examining alcohol consumption and heart disease (Box 2) it is possible that behaviour change occurred before the early stages of disease were detected and diagnosed.</p><p>Thirdly, collider bias may occur, whereby stratification on a common effect can result in a spurious correlation between otherwise independent variables <xref rid="add14038-bib-0012" ref-type="ref">12</xref>. Figure <xref rid="add14038-fig-0001" ref-type="fig">1</xref>a illustrates this principle (Fig. <xref rid="add14038-fig-0001" ref-type="fig">1</xref>b–<xref rid="add14038-fig-0001" ref-type="fig">1</xref>d illustrates collider bias in the context of MR, and is discussed later). This threat to causal inference is perhaps less intuitive than either of the above, but can impact upon the strength and direction of associations observed <xref rid="add14038-bib-0012" ref-type="ref">12</xref>, <xref rid="add14038-bib-0015" ref-type="ref">15</xref>, <xref rid="add14038-bib-0016" ref-type="ref">16</xref>. For example, moderate alcohol drinkers are more likely to participate in research <xref rid="add14038-bib-0017" ref-type="ref">17</xref>, <xref rid="add14038-bib-0018" ref-type="ref">18</xref>, <xref rid="add14038-bib-0019" ref-type="ref">19</xref>. If those without cardiovascular disease (CVD) are also more likely to participate, estimates of association between alcohol consumption and CVD in observed populations will be biased. Figure <xref rid="add14038-fig-0002" ref-type="fig">2</xref> demonstrates this with simple, hypothetical data. Limiting the analysis to those who participate constitutes conditioning on a common effect and may induce bias <xref rid="add14038-bib-0020" ref-type="ref">20</xref>: if an individual in the study sample is a heavy drinker, then they will be less likely to have CVD. Conditioning on other variables (e.g. as a result of stratification or statistical adjustment) can, similarly, result in bias.</p><fig fig-type="Figure" xml:lang="en" id="add14038-fig-0001" orientation="portrait" position="float"><label>Figure 1</label><caption><p>Directed acyclic graphs illustrating collider bias. (a) Collider bias within a traditional observational study arising from sample selection. The box around study participation indicates stratification on this variable. As study participation is influenced by both alcohol consumption and cardiovascular disease (CVD), stratification induces an association between these variables, indicated by the dashed line. (b) Mendelian randomization study which is still subject to collider bias. (c) Abstention is influenced by the genetic variant and the health outcome, inducing collider bias when stratifying by abstention. (d) The genetic variant is not associated with whether someone ever becomes a smoker, so there is no collider bias when stratifying on smoking status</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-1" position="float" orientation="portrait" xlink:href="ADD-113-764-g001.jpg"/></fig><fig fig-type="Figure" xml:lang="en" id="add14038-fig-0002" orientation="portrait" position="float"><label>Figure 2</label><caption><p>An illustration of collider bias arising from sample selection in a hypothetical study investigating the effect of alcohol consumption on cardiovascular disease (CVD). The left‐hand side of the figure demonstrates the relationship between a binary measure of drinking status and cardiovascular disease (based on fictitious data). Numbers in brackets indicate the probability of being recruited into the observed study population on the right‐hand side. Differences between the relative risks and odds ratios illustrate the collider bias arising from the selection process</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-3" position="float" orientation="portrait" xlink:href="ADD-113-764-g002.jpg"/></fig></sec><sec id="add14038-sec-0007"><title>Principles of Mendelian randomization</title><p>In MR, genetic variants are used as proxies for the exposure of interest, which helps to avoid some of the problems described above. MR is an example of instrumental variable (IV) analysis that has long been used by economists to study causal effects <xref rid="add14038-bib-0021" ref-type="ref">21</xref>. Randomization in an experimental study might be considered the purest form of instrumental variable <xref rid="add14038-bib-0022" ref-type="ref">22</xref>. An instrumental variable is a proxy for the exposure of interest. While the correlation between instrument and proxy does not need to be strong, a poor correlation can be problematic and is referred to as a weak instrument (discussed later). The instrument should be unrelated to confounders and should impact the outcome only through its effect on the exposure. In an unbiased RCT, allocation by randomization is associated with the exposure group and is independent of confounders, so that the only pathway between allocation group and the outcome is through the exposure (treatment). An example of instrumental variable analysis using observational data from the economics literature is the use of minimum legal drinking age within US states as an instrument to study the effect of youth drinking on health and social outcomes <xref rid="add14038-bib-0023" ref-type="ref">23</xref>. Assumptions underpinning this approach include observed and unobserved state characteristics that influence youth drinking being uncorrelated with their minimum legal drinking age policy, and that associations between the policy and outcomes operate only via youth drinking. Both these assumptions can be questioned (e.g. the assumption of the instrument being independent of confounders may be invalid if states that reduced legal drinking ages earlier experienced greater alcohol‐related harm previously).</p><p>In MR, genetic variants can be used as IVs to either assess whether a causal effect between exposure and outcome exists at all, or to measure the magnitude of the causal effect of the exposure on the outcome. Box 1 provides an overview of the principles for conducting a MR analysis. For a genetic variant to be a valid IV, it must satisfy three conditions:
+<list list-type="order" id="add14038-list-0001"><list-item id="add14038-li-0001"><p>The genetic variant must be associated with the exposure of interest (i.e. the behaviour being studied),</p></list-item><list-item id="add14038-li-0002"><p>The genetic variant must be independent of any confounders of the exposure–outcome relationship being studied; and</p></list-item><list-item id="add14038-li-0003"><p>The genetic variant should only affect the outcome through the exposure of interest.</p></list-item></list>
+</p><boxed-text position="float" content-type="box" id="add14038-blk-0001" orientation="portrait"><caption><title>
+<bold>Box 1: Conducting a Mendelian randomization analysis</bold>
+</title></caption><p>The following is intended as a general guide to the principal stages of an MR analysis, acknowledging that this (and particularly step 7) may evolve as newer techniques emerge. Interested readers may wish to consider three other reviews <xref rid="add14038-bib-0024" ref-type="ref">24</xref>, <xref rid="add14038-bib-0025" ref-type="ref">25</xref>, <xref rid="add14038-bib-0026" ref-type="ref">26</xref>. We present the examples in Boxes 2 and 3 structured around these steps so that the reader can see how the techniques are applied in practice.
+<list list-type="order" id="add14038-list-0002"><list-item id="add14038-li-0004"><p>
+<italic toggle="yes">Define the research question, objectives and protocol</italic>: define exposure(s) and outcome(s), data analysis methods, variables to be used, statistical power calculations <xref rid="add14038-bib-0027" ref-type="ref">27</xref>, etc. This would typically include identification of a genetic variant that is known to be robustly associated with the exposure (or behaviour) of interest.</p></list-item><list-item id="add14038-li-0005"><p>
+<italic toggle="yes">Identify data source(s)</italic>: identify potential data sources [e.g. published reports, summary results from genome‐wide association study (GWAS) consortia or individual‐level data] for the association between the genetic variant and the exposure, and for the association between the genetic variant and outcome. Two‐sample MR (see below) requires data for both associations to come from the different sources (see <xref rid="add14038-bib-0068" ref-type="ref">68</xref> for more details). In one sample MR, the gene exposure and gene outcome associations are estimated within the same sample.</p></list-item><list-item id="add14038-li-0006"><p>
+<italic toggle="yes">Estimate the gene–exposure association</italic>: (i.e. test condition 1) for example, by regression of the exposure variable on the effect allele (or genetic risk score if multiple genetic variants are in use). If possible, calculate a partial <italic toggle="yes">F</italic>‐statistic, which provides an indication of the strength of the genetic instrument <xref rid="add14038-bib-0028" ref-type="ref">28</xref>.</p></list-item><list-item id="add14038-li-0007"><p>
+<italic toggle="yes">Estimate associations between the genetic variant and measured confounders</italic>: (i.e. a falsification test of condition 2) again, this might take the form of regression of measured confounders on the effect allele or genetic risk score. If multiple study populations are in use, do this for all populations where data on measured confounders are available.</p></list-item><list-item id="add14038-li-0008"><p>
+<italic toggle="yes">Estimate the gene–outcome association</italic>: for example, by regression of the outcome on the effect allele or genetic risk score, this is often referred to as the ‘reduced form’ <xref rid="add14038-bib-0029" ref-type="ref">29</xref>, <xref rid="add14038-bib-0030" ref-type="ref">30</xref>.</p></list-item><list-item id="add14038-li-0009"><p>
+<italic toggle="yes">Estimate the magnitude of the causal effect</italic>: this step is not necessary if the researcher is interested only in whether a causal effect exists, but if there is interest in the magnitude of effect this can be estimated as the ratio of the gene–outcome (reduced form) to the association between the exposure (or behaviour) and the genetic variant. Alternatively, one can first estimate the relationship between the genetic variant and the behaviour—for example, using conventional regression methods—and then estimate the relationship between the predicted behaviour from the first regression model and the outcome. In practice, rather than estimating two separate models, a jointly estimated two‐stage regression model may be used to take account of uncertainty in the predicted values from the first stage. It is worth noting that the magnitude of the causal effect should not be calculated for certain genetic instruments (e.g. <italic toggle="yes">CHRNA5‐A3‐B4</italic> which is used in Box 2 cannot be used to assess the magnitude of the causal effect for cigarettes per day on lung cancer) <xref rid="add14038-bib-0031" ref-type="ref">31</xref>.</p></list-item><list-item id="add14038-li-0010"><p>
+<italic toggle="yes">Assess the plausibility of assumptions</italic>: consider whether in the study setting the results could have been affected by pleiotropy, canalization, population stratification or unmeasured confounding (see section on challenges with MR and strategies to overcome them). These issues should at least be discussed in reporting results or where possible, formally tested.</p></list-item></list>
+</p></boxed-text><p>These conditions are illustrated graphically in Fig. <xref rid="add14038-fig-0003" ref-type="fig">3</xref>. Figure <xref rid="add14038-fig-0003" ref-type="fig">3</xref>a illustrates a scenario where all conditions have been met. Figure <xref rid="add14038-fig-0003" ref-type="fig">3</xref>b–d shows violations of the three conditions.</p><fig fig-type="Figure" xml:lang="en" id="add14038-fig-0003" orientation="portrait" position="float"><label>Figure 3</label><caption><p>Directed acyclic graphs illustrating the assumptions underpinning valid Mendelian randomization (MR) studies. (a) All three assumptions for valid analysis are met. (b) No relationship between genetic variant and exposure, therefore assumption 1 is not met. (c) The genetic variant is not independent of confounders, therefore assumption 2 is not met. (d) The genetic variant does not exert its effect on the outcome only through the behaviour of interest, therefore assumption 3 (the ‘exclusion restriction’) is not met. (e) Mediated (or vertical) pleiotropy, where the behaviour of interest exerts its impact on the outcome via other intermediate factors. MR remains valid in this situation. (f) Biological (or horizontal) pleiotropy, where the genetic variant exerts effects on the outcome via both the behaviour of interest and via another pleiotropic factor. Note that this is an example of assumption 3 not being met. [Colour figure can be viewed at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="http://wileyonlinelibrary.com">wileyonlinelibrary.com</ext-link>]</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="nlm-graphic-5" position="float" orientation="portrait" xlink:href="ADD-113-764-g003.jpg"/></fig><p>Figure <xref rid="add14038-fig-0003" ref-type="fig">3</xref>b shows violation of the first condition, that the genetic variant is associated with the behaviour of interest. Genetic variants often do not act as direct proxies. For example, the rs1051730 variant in the <italic toggle="yes">CHRNA5‐A3‐B4</italic> nicotinic receptor subunit gene cluster is associated with the heaviness of smoking in smokers, rather than smoking uptake per se (see Box 2 for an example using this variant for MR). It is therefore important to consider what specific aspect of behaviour the genetic variant reflects when interpreting MR results.</p><boxed-text position="float" content-type="box" id="add14038-blk-0002" orientation="portrait"><caption><title>
+<bold>Box 2: Cigarette smoking and mental health</bold>
+</title></caption><p>
+<list list-type="simple" id="add14038-list-0003"><list-item id="add14038-li-0011"><p>
+<italic toggle="yes">Define the research question, objectives and protocol</italic>: prevalence of smoking is higher among individuals with psychiatric disease (e.g. depression, schizophrenia) than in the general population, and individuals with these conditions tend to smoke more heavily <xref rid="add14038-bib-0032" ref-type="ref">32</xref>. However, it is unclear whether the relationship between smoking and mental health is causal and, if so, what the direction of causality is. Individuals may smoke in order to relieve the symptoms of psychiatric disease, but it is also possible that smoking could increase risk of psychiatric disease. Smoking heaviness was the exposure of interest and two mental health outcomes were considered: depression and schizophrenia, measured both as diagnoses and by medication use. The rs1051730 variant in the <italic toggle="yes">CHRNA5‐A3‐B4</italic> cluster of nicotinic receptor subunit genes is associated with increased smoking heaviness (number of cigarettes smoked per day) among smokers, so was considered a potential instrumental variable. Associations were estimated using traditional regression.</p></list-item><list-item id="add14038-li-0012"><p>
+<italic toggle="yes">Identify data source</italic>: individual‐level data from 63 296 participants in the Copenhagen General Population Study (CPGS).</p></list-item><list-item id="add14038-li-0013"><p>
+<italic toggle="yes">Estimate the gene–exposure association</italic>: in the CPGS study, ever smokers with 0.1 and 2 risk (T) alleles smoked an average of 13.6, 14.5 and 15.6 cigarettes per day, respectively (<italic toggle="yes">P</italic>‐value = 1 × 10<sup>−47</sup>).</p></list-item><list-item id="add14038-li-0014"><p>
+<italic toggle="yes">Estimate associations between the genetic variant and measured confounders</italic>: there was no clear evidence that the rs1051730 risk variant was associated with age, sex, education, marital status, income, alcohol consumption or physical activity.</p></list-item><list-item id="add14038-li-0015"><p>
+<italic toggle="yes">Estimate the gene–outcome association</italic>: among ever smokers, the smoking heaviness increasing (T) allele of rs1051730 was associated with increased odds of antipsychotic medication use [odds ratio (OR) for TT homozygote compared to CC homozygote: 1.16 (95% confidence interval (CI) = 1.02–1.31]. Due to the nature of the allele used for the MR analysis, it is not possible to estimate a useful causal effect estimate for the number of cigarettes per day on the outcome. A similar trend was observed for schizophrenia diagnoses, although statistical evidence for this association was weak. There was little evidence that this variant was associated with depression or antidepressant medication use among ever smokers.</p></list-item><list-item id="add14038-li-0016"><p>
+<italic toggle="yes">Assess the plausibility of assumptions</italic>: the rs1051730 variant is associated closely with the <italic toggle="yes">CHRNA5</italic> nicotinic receptor subunit gene, which has been shown to alter response to nicotine and subsequently affects how much tobacco is consumed among smokers. Therefore, there is a plausible biological mechanism linking this variant with smoking behaviour. It is believed not to influence the likelihood of someone becoming a smoker in the first place (i.e. Fig. <xref rid="add14038-fig-0001" ref-type="fig">1</xref>d), so there is little risk of collider bias when stratifying by smoking status. Analyses stratified by smoking status showed that among never smokers the rs1051730 T allele was not associated with antipsychotic medication use (OR for TT homozygote compared to CC homozygote: 1.07 (95% CI = 0.87–1.31), which provides some evidence against pleiotropy because rs1051730 cannot be associated with heaviness of smoking in never smoking individuals. However, this effect estimate was also not clearly different from the effect estimate among smokers, so the results should be treated with some caution.</p></list-item></list>
+</p></boxed-text><p>The second condition ensures that the genetic variant is not related to confounders (violated in Fig. <xref rid="add14038-fig-0003" ref-type="fig">3</xref>c). While condition 1 can be tested empirically, condition 2 can, at best, only be tested partially. Researchers may demonstrate statistical independence of the genetic variant from measured confounders (for example in Box 2 the rs1051730 variant was not associated with several measured confounders). However, a theoretically informed argument for why an instrument should be independent of other unmeasured confounders is also needed <xref rid="add14038-bib-0033" ref-type="ref">33</xref>. There are good reasons to expect this with genetic variants. According to Mendel's first law, each of the parent's two copies of a given section of DNA has an equal chance of being inherited, with the environment not influencing which copy produces a viable fertilized egg <xref rid="add14038-bib-0034" ref-type="ref">34</xref>. The second law states that the two copies of a gene are inherited approximately independently from each other and from other genetic variants. The most common version of a specific genetic variant is referred to as the major allele and the least common is called the minor allele. These two laws in combination imply that any specific allele should be distributed randomly across the population, provided it has been transmitted stably across several generations and people's choice of partner is not influenced by the allele (i.e. there is no assortative mating).</p><p>Within econometrics, condition 3 is referred to as the ‘exclusion restriction’. This means that the causal pathway between the genetic instrument and the outcome occurs only through the behaviour of interest. It would be violated if the genetic variant had an impact upon the outcome through factors other than the exposure of interest—i.e. the genetic variant was acting as a proxy for other factors as well as the behaviour being studied (see Fig. <xref rid="add14038-fig-0003" ref-type="fig">3</xref>d). Condition 3 also cannot be tested directly, but indirect supportive evidence can help in its evaluation (discussed later).</p><p>When a genetic variant is a valid IV <xref rid="add14038-bib-0035" ref-type="ref">35</xref>, MR can overcome the first two of the three threats to causal inference outlined above. First, with regard to confounding, genetic variants are expected to be distributed approximately randomly across the population, and should therefore be independent of confounders of exposure–outcome relationships <xref rid="add14038-bib-0001" ref-type="ref">1</xref>. Secondly, genotype is determined at conception and germline DNA is not modified thereafter, precluding reverse causation. With respect to the third threat, it has been suggested that selection bias may be less problematic in MR studies than in observational studies; for example, the distribution of genetic variants was found to be similar in blood donors (a highly selected group) compared with the UK general population <xref rid="add14038-bib-0036" ref-type="ref">36</xref>, <xref rid="add14038-bib-0037" ref-type="ref">37</xref>. However, collider bias may still be induced if both the behaviour and outcome of interest are related to study participation (see Fig. <xref rid="add14038-fig-0001" ref-type="fig">1</xref>b). Even weak selection biases may influence outcomes of MR studies <xref rid="add14038-bib-0020" ref-type="ref">20</xref>, as small biases in estimated gene–outcome associations can result in large changes to the causal behavioural–outcome estimates <xref rid="add14038-bib-0038" ref-type="ref">38</xref>, <xref rid="add14038-bib-0039" ref-type="ref">39</xref>. Thus, compared to conventional observational research, MR overcomes challenges of confounding and reverse causation, but selection bias may remain problematic. MR approaches can also be used to investigate whether behaviours impact upon prognosis after disease diagnosis—for example, while smoking causes lung cancer it is not clear whether it also influences prognosis <xref rid="add14038-bib-0040" ref-type="ref">40</xref>. MR can therefore be used to understand the effects of addictive behaviours on disease prognosis, which may differ from their effects on aetiology, in turn informing clinical advice given to patients who have received a diagnosis. However, data sources for MR of progression are currently more limited than for studying aetiology.</p></sec><sec id="add14038-sec-0009"><title>Challenges with Mendelian randomization and strategies to overcome them</title><p>We now describe some of the most important challenges with MR and commonly used strategies for addressing them. At the outset, we note that the need to have genetic data available is an important potential limitation—if DNA has not already been collected it may not be feasible to do so.</p><p>First, the genetic variant should be distributed randomly across the sample being analysed. However, the variant's distribution may differ between historically separate human populations, even though it is distributed randomly within each population <xref rid="add14038-bib-0041" ref-type="ref">41</xref>. If outcome risks also differ between such populations, then the effect estimate may be confounded—a phenomenon referred to as ‘population stratification’. Restricting analysis to a single ethnic group (e.g. analysis of European ancestry individuals only) or statistical adjustment for ancestral information can reduce this risk.</p><p>Secondly, a crucial challenge is finding an appropriate genetic instrument, typically from a GWAS of the exposure of interest <xref rid="add14038-bib-0042" ref-type="ref">42</xref>. These studies compare the frequency of genetic variants throughout the human genome in people who exhibit a behaviour with those who do not <xref rid="add14038-bib-0043" ref-type="ref">43</xref>, <xref rid="add14038-bib-0044" ref-type="ref">44</xref>. GWAS, which typically combine large sample size, statistical stringency (to account for the large number of statistical tests) and replication in an independent sample, have a good track record in identifying genetic variants reliably (i.e. alleles) associated with behaviours. The genetic variant need not be related causally to the behaviour, as long as they are associated reliably, so MR does not require knowledge about the function of the genetic variant. Nevertheless, causal inference is strengthened with understanding of the biological process. Without understanding how a gene exerts its function, we can be less certain that any effects are caused genuinely by the behaviour (i.e. assumption 3; see discussion of pleiotropy below).</p><p>A third challenge is that very large sample sizes are needed in MR because individual genetic variants typically exert small influences on behaviour and exposure measurement is often poor <xref rid="add14038-bib-0045" ref-type="ref">45</xref>. Thus, studies may have low statistical power, especially for estimating the magnitude of causal effects, which requires estimation of two associations. Without large sample sizes, weakly associated genetic variants may yield estimates biased towards the naive observational association <xref rid="add14038-bib-0046" ref-type="ref">46</xref>, <xref rid="add14038-bib-0047" ref-type="ref">47</xref>, <xref rid="add14038-bib-0048" ref-type="ref">48</xref>. To counter this, several genetic variants that are all associated with a behaviour may be combined to create a polygenic risk score <xref rid="add14038-bib-0049" ref-type="ref">49</xref>. This could simply be a count of genetic variants that increase the behaviour, but more refined approaches weight the score so that more predictive genetic variants are weighted more strongly <xref rid="add14038-bib-0050" ref-type="ref">50</xref>. While polygenic risk scores help address the weak instrument problem, the score must satisfy the three conditions for a valid instrument and may not do so if individual components do not themselves satisfy the three conditions <xref rid="add14038-bib-0032" ref-type="ref">32</xref>.</p><p>An additional approach that makes achieving large sample sizes easier is two‐sample MR <xref rid="add14038-bib-0051" ref-type="ref">51</xref>. As noted earlier, two associations are estimated typically when assessing the magnitude of a causal effect in MR: the association between genetic variant and behaviour and the association between genetic variant and outcome. In two‐sample MR these two associations are estimated from different samples, which is unproblematic provided that the underlying population from which the samples are drawn are the same. This reduces the need to access individual participant data.</p><p>A fourth challenge is especially problematic when assessing the magnitude (rather than presence) of a causal effect. As noted earlier, condition 3 (the exclusion restriction) requires no causal pathway between the genetic variant and the outcome, except through the exposure of interest. In MR studies, pleiotropy can violate this assumption <xref rid="add14038-bib-0052" ref-type="ref">52</xref>. Two forms of pleiotropy can be distinguished <xref rid="add14038-bib-0053" ref-type="ref">53</xref>, <xref rid="add14038-bib-0054" ref-type="ref">54</xref>. Mediated (or vertical) pleiotropy occurs when the genetic variant is associated with a factor on the pathway between the behaviour and outcome, but only because of its effect on the behaviour (see Fig. <xref rid="add14038-fig-0003" ref-type="fig">3</xref>e). This does not violate the exclusion restriction, as it is part of the pathway through which the behaviour exerts an effect. In contrast, biological (or horizontal) pleiotropy occurs when the genetic variant impacts upon a different biological pathway unrelated to the behaviour of interest, and therefore violates condition 3 (Fig. <xref rid="add14038-fig-0003" ref-type="fig">3</xref>f). Methods to investigate, and to some extent relax, this assumption are described later.</p><p>Finally, cautious interpretation is necessary, bearing in mind the nature of the causal effect being estimated. For example, the study in Box 3 provides an estimate of the effect of the rs1229984 genetic variant on heart disease, indicating a causal effect of alcohol consumption. However, this genetic variant was associated both with units of alcohol consumed per week and with binge drinking. Attempts to estimate the magnitude of causal effects for specific drinking behaviour patterns, such as units per week, or binge drinking would be biased due to violation of condition 3 (as the genetic variant affects both behaviour patterns). Even when a genetic variant meets the three conditions to be a valid instrument, it may not provide an unbiased estimate of the effect of the specific aspect of behaviour that is of interest or has been measured <xref rid="add14038-bib-0055" ref-type="ref">55</xref>. Also, as genetic variants are established at conception, the estimated causal effect is of a life‐long tendency towards a certain behaviour (or susceptibility to its impact) <xref rid="add14038-bib-0056" ref-type="ref">56</xref>, <xref rid="add14038-bib-0057" ref-type="ref">57</xref>. Furthermore, physiological adaptations may reduce a gene's effects (referred to as canalization) <xref rid="add14038-bib-0058" ref-type="ref">58</xref>, while a gene's effects may be observed only under specific environments or exert impacts only at specific points during the life course (i.e. critical periods).</p><boxed-text position="float" content-type="box" id="add14038-blk-0003" orientation="portrait"><caption><title>
+<bold>Box 3: Alcohol consumption and coronary heart disease</bold>
+</title></caption><p>
+<list list-type="simple" id="add14038-list-1003"><list-item id="add14038-li-0125"><p>
+<italic toggle="yes">Define the research question, objectives and protocol</italic>: observational studies often report a J‐shaped association between alcohol and cardiovascular outcomes such as coronary heart disease <xref rid="add14038-bib-0059" ref-type="ref">59</xref>. Risk is lowest for light to moderate drinkers, but increases for non‐drinkers and for heavier or more hazardous drinkers. Increased risk among heavy drinkers and abstainers may be due to reverse causation (e.g. abstainers may not drink because they have poorer health), selection bias or confounding from other social, life‐style or health factors. Alcohol consumption, measured in weekly units (where 1 unit = 4 g ethanol), was the main exposure of interest. The primary outcome considered was coronary heart disease. The minor allele at rs1229984 of the alcohol dehydrogenase 1b gene (<italic toggle="yes">ADH1B</italic>) has been identified in previous research as being associated with lower alcohol consumption and so was identified as a potential genetic instrument. Associations were estimated with standard regression techniques in multiple studies and then pooled using meta‐analysis.</p></list-item><list-item id="add14038-li-0027"><p>
+<italic toggle="yes">Identify data sources</italic>: individual participant data on 261 991 participants of European ancestry were gathered from across 56 genetic studies.</p></list-item><list-item id="add14038-li-0029"><p>
+<italic toggle="yes">Estimate the gene–exposure association</italic>: carriers of the risk allele at rs1229984 consumed fewer units of alcohol per week (17.2% fewer on average; 95% CI = 18.9–15.6%), had lower odds of heavy drinking (OR = 0.70; 95% CI = 0.68–0.73) or binge drinking (OR = 0.78; 95% CI = 0.73–0.84) and higher odds of abstention (OR = 1.27; 95% CI = 1.21–1.34) compared to non‐carriers.</p></list-item><list-item id="add14038-li-0031"><p>
+<italic toggle="yes">Estimate associations between the genetic variant and measured confounders</italic>: the rs1229984 risk variant was not associated with physical activity or with most measures of smoking, although it was associated with slightly higher odds of ever smoking (OR = 1.06; 95% CI = 1.02–1.09), which is in the opposite direction to observational studies, and with slightly more years of education (0.04 standard deviations; 95% CI = 0.01–0.08).</p></list-item><list-item id="add14038-li-0033"><p>
+<italic toggle="yes">Estimate the gene–outcome association</italic>: the rs1229984 risk variant was associated with reduced odds of heart disease among the whole sample (OR = 0.90; 95% CI = 0.84–0.96) and among drinkers (OR = 0.86; 95% CI = 0.78–0.94), suggesting that lower consumption is protective. Associations of the risk allele with heart disease did not differ further across light, moderate and heavy drinkers. This is contrary to the increased risk that would have been expected among light/moderate drinkers if moderate alcohol consumption had a true, causal protective effect relative to very low consumption. This suggests a linear, rather than a J‐shaped relationship between alcohol consumption and heart disease.</p></list-item><list-item id="add14038-li-0035"><p>
+<italic toggle="yes">Assess the plausibility of assumptions</italic>: the <italic toggle="yes">ADH1B</italic> gene is involved in metabolizing alcohol, with the rs1229984 risk variant increasing the likelihood of unpleasant symptoms after consumption. Thus, there is a plausible biological mechanism connecting the genetic variant to alcohol consumption. The weak associations between the genetic variant and measured confounders are unlikely to explain any association between the genetic variant and heart disease, but it is possible that unmeasured confounders could be biasing results if transmission of the genetic variant across generations is related to alcohol consumption (i.e. assortative mating is occurring). Among non‐drinkers the rs1229984 risk variant was not associated with heart disease (OR = 0.98; 95% CI = 0.88–1.10), suggesting that it has no effect other than via reductions in alcohol consumption. This estimate may have been affected by collider bias because the genetic variant is associated with both abstention and heaviness of drinking among drinkers (see Fig. <xref rid="add14038-fig-0001" ref-type="fig">1</xref>c), but there were no associations with measured confounders in stratified analyses, suggesting that these factors were unlikely to be biasing results.</p></list-item><list-item id="add14038-li-0037"><p>
+<italic toggle="yes">Implications for policy and practice</italic>: light alcohol consumption does not protect from ischaemic heart disease, therefore efforts to reduce alcohol consumption are not likely to have any adverse impact on cardiovascular risk prevention.</p></list-item></list>
+</p></boxed-text></sec><sec id="add14038-sec-0010"><title>Assessing the robustness of Mendelian randomization studies</title><p>As noted above, biological pleiotrophic effects (violating assumption 3) threaten the validity of MR. While there remain no definitive ways of addressing this, several approaches now exist to explore potential bias. A theory‐informed approach is to make potentially informative comparisons to check the plausibility of assumption 3. For example, looking throughout countries with differing cultural norms for alcohol consumption can help to establish whether biological pleiotropy exists. In East Asian countries women tend not to consume alcohol, so genetic variants related to alcohol consumption would be expected to be associated with alcohol‐related disease outcomes in men but not in women <xref rid="add14038-bib-0060" ref-type="ref">60</xref>. Cho and colleagues confirmed this by fitting a statistical interaction between the genetic variant and sex when carrying out a MR analysis using a South Korean sample, thereby providing further evidence that alcohol is related causally to an adverse cardiovascular risk profile <xref rid="add14038-bib-0061" ref-type="ref">61</xref>. Similarly, in Box 3 a lack of an association between the genetic variant and heart disease among non‐drinkers increases confidence that the association among drinkers is due to drinking. Knowledge about the biological function by which the genetic variant exerts an effect is very helpful, as it provides greater confidence that the effect is via the behaviour rather than another mechanism <xref rid="add14038-bib-0062" ref-type="ref">62</xref>. Box 2 illustrates how biological understanding can inform assessments of whether condition 3 is met in the case of a genetic variant associated with smoking.</p><p>Newly developed methods allow empirical investigation of MR assumptions. The funnel plot is used to identify small study bias in systematic reviews by looking for an association between study precision and effect size <xref rid="add14038-bib-0063" ref-type="ref">63</xref>. In RCTs, increasing sample size should result in less variation in observed effect sizes (producing a symmetrical funnel‐shaped plot). The same principle has been applied to MR studies that make use of multiple genetic variants with differing strengths of association with the behaviour of interest <xref rid="add14038-bib-0064" ref-type="ref">64</xref>. Stronger associations between genetic variants and the exposure should result in less variation and a symmetrical funnel plot. Asymmetry in the funnel plot indicates that the MR assumptions are not met (see Fig. <xref rid="add14038-fig-0003" ref-type="fig">3</xref>). MR Egger regression builds on this to allow for overall biological (horizontal) pleiotropy across multiple genetic instruments to be estimated and the causal effect to be appropriately adjusted for. It can be applied when conducting two‐sample MR <xref rid="add14038-bib-0065" ref-type="ref">65</xref>. An additional sensitivity analysis is to use a weighted median estimator, as the median estimate across several genetic instruments should be less prone to bias from confounders (i.e. violations of assumption 2), provided that a majority of the weighted analysis is based on valid instruments <xref rid="add14038-bib-0066" ref-type="ref">66</xref>. The assumptions underpinning each of these techniques differ—therefore a consistent pattern of findings strengthens causal inference. However, these techniques require multiple genetic instruments acting as proxies for the same behaviour.</p></sec><sec id="add14038-sec-0011"><title>Extensions to Mendelian randomization</title><p>Analytical tools for MR research are developing and being refined rapidly. Bidirectional MR is an extension of the traditional design utilizing genetic markers for different but inter‐related outcomes to investigate the direction and magnitude of the causal effects. For example, the causal relationship between cannabis use and schizophrenia remains controversial. Gage and colleagues studied two sets of genetic variants, one related to cannabis initiation and one related to schizophrenia risk, to understand more clearly the direction of causation <xref rid="add14038-bib-0067" ref-type="ref">67</xref>. They found that schizophrenia‐related genetic variants were related strongly to cannabis initiation while genetic variants linked to cannabis initiation were associated weakly with schizophrenia. The authors therefore concluded that ‘cannabis initiation increases the risk of schizophrenia, but the size of the causal effect is small’ and there is ‘stronger evidence that schizophrenia risk predicts cannabis initiation’. The use of multiple genetic instruments to investigate the direction of causality can be extended to investigate multiple mediating factors <xref rid="add14038-bib-0068" ref-type="ref">68</xref>. In such ‘network’ MR, genetic instruments for each mediating factor to be investigated are required, and the genetic instruments must be independent of each other <xref rid="add14038-bib-0069" ref-type="ref">69</xref>.</p><p>Finally, factorial MR allows combinations of multiple behaviours to be investigated. Factorial MR is akin to a factorial RCT where the population is in effect allocated randomly to receive any combination of the behaviours under consideration <xref rid="add14038-bib-0070" ref-type="ref">70</xref>. For example, the combination of excess alcohol consumption and obesity are known to result in far greater risk of liver cirrhosis than would be expected based on their additive effects (i.e. they show evidence of effect modification) <xref rid="add14038-bib-0071" ref-type="ref">71</xref>, <xref rid="add14038-bib-0072" ref-type="ref">72</xref>. However, observational studies of effect modification face threats to causal inference. Factorial MR therefore has similar advantages to a factorial RCT—allowing multiple behaviours to be investigated and compared against each other, singly or in combination. Again, availability of genetic instruments for the different behaviours and their biological independence are important considerations.</p></sec><sec id="add14038-sec-0012"><title>Conclusions</title><p>MR adds to the range of study designs available to understand the causal effects of behaviours on outcomes of interest. It helps address key limitations of traditional observational studies, including confounding and reverse causation, but selection bias could remain problematic. MR studies potentially allow researchers to produce more robust evidence on questions of immense relevance to policy and practice. They can provide strong evidence of causation, subject to necessary assumptions which benefit from an understanding of the underpinning biological processes. However, two of the three assumptions underpinning MR cannot be tested definitively. Furthermore, genetic variants known to be associated with behaviours of interest are required and genetic data from a large number of people, including those exhibiting the behaviour of interest, are needed. A range of other causal approaches to observational research are available, with differing underpinning assumptions; their use in combination can be particularly powerful <xref rid="add14038-bib-0010" ref-type="ref">10</xref>, <xref rid="add14038-bib-0073" ref-type="ref">73</xref>. We have provided a broad overview of the topic so that interested readers are able to read critically and interpret findings from MR studies. The use of genetic instruments for gaining causal understanding is already yielding important insights into addiction research and will probably advance the field substantially in the future.</p></sec><sec id="add14038-sec-0014"><title>Declaration of interests</title><p>None.</p></sec></body><back><ack id="add14038-sec-0013"><title>Acknowledgements</title><p>S.V.K. is funded by a NRS Scottish Senior Clinical Fellowship (SCAF/15/02). M.G. and S.V.K. receive funding from the Medical Research Council (MC_UU_12017/13 and MC_UU_12017/15) and the Scottish Government Chief Scientist Office (SPHSU13 and SPHSU15). A.E.T., G.D.S. and M.R.M. receive funding from the Medical Research Council (MC_UU_12013/1, MC_UU_12013/6). A.E.T. and M.R.M. are members of the UK Centre for Tobacco and Alcohol Studies, a UKCRC Public Health Research: Centre of Excellence. Funding from British Heart Foundation, Cancer Research UK, Economic and Social Research Council, Medical Research Council, and the National Institute for Health Research, under the auspices of the UK Clinical Research Collaboration, is gratefully acknowledged.</p></ack><ref-list id="add14038-bibl-0001" content-type="cited-references"><title>References</title><ref id="add14038-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="add14038-cit-0002">
+<string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lawlor</surname>
+<given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Harbord</surname>
+<given-names>R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Timpson</surname>
+<given-names>N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Day</surname>
+<given-names>I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebrahim</surname>
+<given-names>S.</given-names>
+</string-name>
+<article-title>Clustered environments and randomized genes: a fundamental distinction between conventional and genetic epidemiology</article-title>. <source>PLOS Med</source>
+<year>2007</year>; <volume>4</volume>: e352.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pmed.0040352</pub-id><pub-id pub-id-type="pmcid">PMC2121108</pub-id><pub-id pub-id-type="pmid">18076282</pub-id></mixed-citation></ref><ref id="add14038-bib-0002"><label>2</label><mixed-citation publication-type="book" id="add14038-cit-0003">
+<string-name name-style="western">
+<surname>Torgerson</surname>
+<given-names>D. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Torgerson</surname>
+<given-names>C. J.</given-names>
+</string-name>
+<source>Designing Randomised Trials in Health, Education and the Social Sciences: an Introduction</source>. <publisher-loc>Houndmills, Basingstoke, Hampshire</publisher-loc>: <publisher-name>Palgrave Macmillan</publisher-name>; <year>2008</year>.</mixed-citation></ref><ref id="add14038-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="add14038-cit-0004">
+<string-name name-style="western">
+<surname>Petticrew</surname>
+<given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McKee</surname>
+<given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lock</surname>
+<given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Green</surname>
+<given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Phillips</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>In search of social equipoise</article-title>. <source>BMJ</source>
+<year>2013</year>; <volume>347</volume>: f4016. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://doi.org/10.1136/bmj.f4016">https://doi.org/10.1136/bmj.f4016</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.f4016</pub-id><pub-id pub-id-type="pmid">23828896</pub-id></mixed-citation></ref><ref id="add14038-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="add14038-cit-0005">
+<string-name name-style="western">
+<surname>Victora</surname>
+<given-names>C. G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Habicht</surname>
+<given-names>J.‐P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bryce</surname>
+<given-names>J.</given-names>
+</string-name>
+<article-title>Evidence‐based public health: moving beyond randomized trials</article-title>. <source>Am J Public Health</source>
+<year>2004</year>; <volume>94</volume>: <fpage>400</fpage>–<lpage>405</lpage>.<pub-id pub-id-type="pmid">14998803</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.2105/ajph.94.3.400</pub-id><pub-id pub-id-type="pmcid">PMC1448265</pub-id></mixed-citation></ref><ref id="add14038-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="add14038-cit-0006">
+<string-name name-style="western">
+<surname>Sheehan</surname>
+<given-names>N. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Didelez</surname>
+<given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burton</surname>
+<given-names>P. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tobin</surname>
+<given-names>M. D.</given-names>
+</string-name>
+<article-title>Mendelian randomisation and causal inference in observational epidemiology</article-title>. <source>PLOS Med</source>
+<year>2008</year>; <volume>5</volume>: e177.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pmed.0050177</pub-id><pub-id pub-id-type="pmcid">PMC2522255</pub-id><pub-id pub-id-type="pmid">18752343</pub-id></mixed-citation></ref><ref id="add14038-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="add14038-cit-0007">
+<string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebrahim</surname>
+<given-names>S.</given-names>
+</string-name>
+<article-title>What can Mendelian randomisation tell us about modifiable behavioural and environmental exposures?</article-title>
+<source>BMJ</source>
+<year>2005</year>; <volume>330</volume>: <fpage>1076</fpage>–<lpage>1079</lpage>.<pub-id pub-id-type="pmid">15879400</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.330.7499.1076</pub-id><pub-id pub-id-type="pmcid">PMC557238</pub-id></mixed-citation></ref><ref id="add14038-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="add14038-cit-0008">
+<string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>A. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ware</surname>
+<given-names>J. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gage</surname>
+<given-names>S. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>G. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munafò</surname>
+<given-names>M. R.</given-names>
+</string-name>
+<article-title>Using molecular genetic information to infer causality in observational data: Mendelian randomisation</article-title>. <source>Curr Opin Behav Sci</source>
+<year>2015</year>; <volume>2</volume>: <fpage>39</fpage>–<lpage>45</lpage>.</mixed-citation></ref><ref id="add14038-bib-0008"><label>8</label><mixed-citation publication-type="journal" id="add14038-cit-0009">
+<string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebrahim</surname>
+<given-names>S.</given-names>
+</string-name>
+<article-title>‘Mendelian randomization’: can genetic epidemiology contribute to understanding environmental determinants of disease?</article-title>
+<source>Int J Epidemiol</source>
+<year>2003</year>; <volume>32</volume>: <fpage>1</fpage>–<lpage>22</lpage>.<pub-id pub-id-type="pmid">12689998</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyg070</pub-id></mixed-citation></ref><ref id="add14038-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="add14038-cit-0010">
+<string-name name-style="western">
+<surname>Didelez</surname>
+<given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sheehan</surname>
+<given-names>N.</given-names>
+</string-name>
+<article-title>Mendelian randomization as an instrumental variable approach to causal inference</article-title>. <source>Stat Methods Med Res</source>
+<year>2007</year>; <volume>16</volume>: <fpage>309</fpage>–<lpage>330</lpage>.<pub-id pub-id-type="pmid">17715159</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0962280206077743</pub-id></mixed-citation></ref><ref id="add14038-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="add14038-cit-0011">
+<string-name name-style="western">
+<surname>Craig</surname>
+<given-names>P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katikireddi</surname>
+<given-names>S. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leyland</surname>
+<given-names>A. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Popham</surname>
+<given-names>F.</given-names>
+</string-name>
+<article-title>Natural experiments: an overview of methods, approaches and contribution to public health intervention research</article-title>. <source>Annu Rev Public Health</source>
+<year>2017</year>; <volume>38</volume>: <fpage>39</fpage>–<lpage>56</lpage>.<pub-id pub-id-type="pmid">28125392</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-publhealth-031816-044327</pub-id><pub-id pub-id-type="pmcid">PMC6485604</pub-id></mixed-citation></ref><ref id="add14038-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="add14038-cit-0012">
+<string-name name-style="western">
+<surname>Basu</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Meghani</surname>
+<given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Siddiqi</surname>
+<given-names>A.</given-names>
+</string-name>
+<article-title>Evaluating the health impact of large‐scale public policy changes: classical and novel approaches</article-title>. <source>Annu Rev Public Health</source>
+<year>2017</year>; <volume>38</volume>: <fpage>351</fpage>–<lpage>370</lpage>.<pub-id pub-id-type="pmid">28384086</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-publhealth-031816-044208</pub-id><pub-id pub-id-type="pmcid">PMC5815378</pub-id></mixed-citation></ref><ref id="add14038-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="add14038-cit-0013">
+<string-name name-style="western">
+<surname>Hernán</surname>
+<given-names>M. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hernández‐Díaz</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Robins</surname>
+<given-names>J. M.</given-names>
+</string-name>
+<article-title>A structural approach to selection bias</article-title>. <source>Epidemiology</source>
+<year>2004</year>; <volume>15</volume>: <fpage>615</fpage>–<lpage>625</lpage>.<pub-id pub-id-type="pmid">15308962</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/01.ede.0000135174.63482.43</pub-id></mixed-citation></ref><ref id="add14038-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="add14038-cit-0014">
+<string-name name-style="western">
+<surname>Greenland</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morgenstern</surname>
+<given-names>H.</given-names>
+</string-name>
+<article-title>Confounding in health research</article-title>. <source>Annu Rev Public Health</source>
+<year>2001</year>; <volume>22</volume>: <fpage>189</fpage>–<lpage>212</lpage>.<pub-id pub-id-type="pmid">11274518</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev.publhealth.22.1.189</pub-id></mixed-citation></ref><ref id="add14038-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="add14038-cit-0015">
+<string-name name-style="western">
+<surname>Fewell</surname>
+<given-names>Z.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sterne</surname>
+<given-names>J. A. C.</given-names>
+</string-name>
+<article-title>The impact of residual and unmeasured confounding in epidemiologic studies: a simulation study</article-title>. <source>Am J Epidemiol</source>
+<year>2007</year>; <volume>166</volume>: <fpage>646</fpage>–<lpage>655</lpage>.<pub-id pub-id-type="pmid">17615092</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/aje/kwm165</pub-id></mixed-citation></ref><ref id="add14038-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="add14038-cit-0016">
+<string-name name-style="western">
+<surname>Elwert</surname>
+<given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Winship</surname>
+<given-names>C.</given-names>
+</string-name>
+<article-title>Endogenous selection bias: the problem of conditioning on a collider variable</article-title>. <source>Annu Rev Sociol</source>
+<year>2014</year>; <volume>40</volume>: <fpage>31</fpage>–<lpage>53</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-soc-071913-043455</pub-id><pub-id pub-id-type="pmcid">PMC6089543</pub-id><pub-id pub-id-type="pmid">30111904</pub-id></mixed-citation></ref><ref id="add14038-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="add14038-cit-0017">
+<string-name name-style="western">
+<surname>Greenland</surname>
+<given-names>S.</given-names>
+</string-name>
+<article-title>Quantifying biases in causal models: classical confounding vs collider‐stratification bias</article-title>. <source>Epidemiology</source>
+<year>2003</year>; <volume>14</volume>: <fpage>300</fpage>–<lpage>306</lpage>.<pub-id pub-id-type="pmid">12859030</pub-id></mixed-citation></ref><ref id="add14038-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="add14038-cit-0018">
+<string-name name-style="western">
+<surname>Gorman</surname>
+<given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leyland</surname>
+<given-names>A. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCartney</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>White</surname>
+<given-names>I. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katikireddi</surname>
+<given-names>S. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutherford</surname>
+<given-names>L.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>
+<article-title>Assessing the representativeness of population‐sampled health surveys through linkage to administrative data on alcohol‐related outcomes</article-title>. <source>Am J Epidemiol</source>
+<year>2014</year>; <volume>180</volume>: <fpage>941</fpage>–<lpage>948</lpage>.<pub-id pub-id-type="pmid">25227767</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/aje/kwu207</pub-id><pub-id pub-id-type="pmcid">PMC4207717</pub-id></mixed-citation></ref><ref id="add14038-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="add14038-cit-0019">
+<string-name name-style="western">
+<surname>Gray</surname>
+<given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCartney</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>White</surname>
+<given-names>I. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katikireddi</surname>
+<given-names>S. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutherford</surname>
+<given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gorman</surname>
+<given-names>E.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>
+<article-title>Use of record‐linkage to handle non‐response and improve alcohol consumption estimates in health survey data: a study protocol</article-title>. <source>BMJ Open</source>
+<year>2013</year>; <volume>3</volume>: e002647.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmjopen-2013-002647</pub-id><pub-id pub-id-type="pmcid">PMC3612815</pub-id><pub-id pub-id-type="pmid">23457333</pub-id></mixed-citation></ref><ref id="add14038-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="add14038-cit-0020">
+<string-name name-style="western">
+<surname>Gorman</surname>
+<given-names>E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leyland</surname>
+<given-names>A. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>McCartney</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Katikireddi</surname>
+<given-names>S. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rutherford</surname>
+<given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Graham</surname>
+<given-names>L.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>
+<article-title>Adjustment for survey non‐representativeness using record‐linkage: refined estimates of alcohol consumption by deprivation in Scotland</article-title>. <source>Addiction</source>
+<year>2017</year>; <volume>112</volume>: <fpage>1270</fpage>–<lpage>1280</lpage>.<pub-id pub-id-type="pmid">28276110</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/add.13797</pub-id><pub-id pub-id-type="pmcid">PMC5467727</pub-id></mixed-citation></ref><ref id="add14038-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="add14038-cit-0021">
+<string-name name-style="western">
+<surname>Munafo</surname>
+<given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tilling</surname>
+<given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>A. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Evans</surname>
+<given-names>D. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Collider scope: how selection bias can induce spurious associations</article-title>. <source>Int J Epidemiol</source>
+<year>2017</year>; <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://doi.org/10.1093/ije/dyx206">https://doi.org/10.1093/ije/dyx206</ext-link>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyx206</pub-id><pub-id pub-id-type="pmcid">PMC5837306</pub-id><pub-id pub-id-type="pmid">29040562</pub-id></mixed-citation></ref><ref id="add14038-bib-0021"><label>21</label><mixed-citation publication-type="book" id="add14038-cit-0022">
+<string-name name-style="western">
+<surname>Wooldridge</surname>
+<given-names>J.</given-names>
+</string-name>
+<source>Introductory Econometrics: A Modern Approach</source>. <publisher-loc>New Delhi</publisher-loc>: <publisher-name>Nelson Education</publisher-name>; <year>2015</year>.</mixed-citation></ref><ref id="add14038-bib-0022"><label>22</label><mixed-citation publication-type="journal" id="add14038-cit-0023">
+<string-name name-style="western">
+<surname>Heckman</surname>
+<given-names>J. J.</given-names>
+</string-name>
+<article-title>Randomization as an instrumental variable</article-title>. <source>Rev Econ Stat</source>
+<year>1995</year>; <volume>78</volume>: <fpage>336</fpage>–<lpage>341</lpage>.</mixed-citation></ref><ref id="add14038-bib-0023"><label>23</label><mixed-citation publication-type="journal" id="add14038-cit-0024">
+<string-name name-style="western">
+<surname>French</surname>
+<given-names>M. T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Popovici</surname>
+<given-names>I.</given-names>
+</string-name>
+<article-title>That instrument is lousy! In search of agreement when using instrumental variables estimation in substance use research</article-title>. <source>Health Econ</source>
+<year>2011</year>; <volume>20</volume>: <fpage>127</fpage>–<lpage>146</lpage>.<pub-id pub-id-type="pmid">20029936</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/hec.1572</pub-id><pub-id pub-id-type="pmcid">PMC2888657</pub-id></mixed-citation></ref><ref id="add14038-bib-0024"><label>24</label><mixed-citation publication-type="journal" id="add14038-cit-0025">
+<string-name name-style="western">
+<surname>Hartwig</surname>
+<given-names>F. P.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>
+<given-names>N. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hemani</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Two‐sample Mendelian randomization: avoiding the downsides of a powerful, widely applicable but potentially fallible technique</article-title>. <source>Int J Epidemiol</source>
+<year>2016</year>; <volume>45</volume>: <fpage>1717</fpage>–<lpage>1726</lpage>.<pub-id pub-id-type="pmid">28338968</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyx028</pub-id><pub-id pub-id-type="pmcid">PMC5722032</pub-id></mixed-citation></ref><ref id="add14038-bib-0025"><label>25</label><mixed-citation publication-type="journal" id="add14038-cit-0026">
+<string-name name-style="western">
+<surname>Boef</surname>
+<given-names>A. G. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dekkers</surname>
+<given-names>O. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>le Cessie</surname>
+<given-names>S.</given-names>
+</string-name>
+<article-title>Mendelian randomization studies: A review of the approaches used and the quality of reporting</article-title>. <source>Int J Epidemiol</source>
+<year>2015</year>; <volume>44</volume>: <fpage>496</fpage>–<lpage>511</lpage>.<pub-id pub-id-type="pmid">25953784</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyv071</pub-id></mixed-citation></ref><ref id="add14038-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="add14038-cit-0027">
+<string-name name-style="western">
+<surname>Haycock</surname>
+<given-names>P. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wade</surname>
+<given-names>K. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bowden</surname>
+<given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Relton</surname>
+<given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Best (but oft‐forgotten) practices: the design, analysis, and interpretation of Mendelian randomization studies</article-title>. <source>Am J Clin Nutr</source>
+<year>2016</year>; <volume>103</volume>: <fpage>965</fpage>–<lpage>978</lpage>.<pub-id pub-id-type="pmid">26961927</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.3945/ajcn.115.118216</pub-id><pub-id pub-id-type="pmcid">PMC4807699</pub-id></mixed-citation></ref><ref id="add14038-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="add14038-cit-0028">
+<string-name name-style="western">
+<surname>Brion</surname>
+<given-names>M.‐J. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shakhbazov</surname>
+<given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Visscher</surname>
+<given-names>P. M.</given-names>
+</string-name>
+<article-title>Calculating statistical power in Mendelian randomization studies</article-title>. <source>Int J Epidemiol</source>
+<year>2013</year>; <volume>42</volume>: <fpage>1497</fpage>–<lpage>1501</lpage>.<pub-id pub-id-type="pmid">24159078</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyt179</pub-id><pub-id pub-id-type="pmcid">PMC3807619</pub-id></mixed-citation></ref><ref id="add14038-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="add14038-cit-0029">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Small</surname>
+<given-names>D. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>S. G.</given-names>
+</string-name>
+<article-title>A review of instrumental variable estimators for Mendelian randomization</article-title>. <source>Stat Methods Med Res</source>
+<year>2015</year>; pii: 0962280215597579.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/0962280215597579</pub-id><pub-id pub-id-type="pmcid">PMC5642006</pub-id><pub-id pub-id-type="pmid">26282889</pub-id></mixed-citation></ref><ref id="add14038-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="add14038-cit-0030">
+<string-name name-style="western">
+<surname>Katan</surname>
+<given-names>M. B.</given-names>
+</string-name>
+<article-title>Apolipoprotein E isoforms, serum cholesterol, and cancer</article-title>. <source>Lancet</source>
+<year>1986</year>; <volume>327</volume>: <fpage>507</fpage>–<lpage>508</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0140-6736(86)92972-7</pub-id><pub-id pub-id-type="pmid">2869248</pub-id></mixed-citation></ref><ref id="add14038-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="add14038-cit-0031">
+<string-name name-style="western">
+<surname>Angrist</surname>
+<given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Krueger</surname>
+<given-names>A. B.</given-names>
+</string-name>
+<article-title>Instrumental variables and the search for identification: from supply and demand to natural experiments</article-title>. <source>J Econ Perspect</source>
+<year>2001</year>; <volume>15</volume>: <fpage>69</fpage>–<lpage>85</lpage>.</mixed-citation></ref><ref id="add14038-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="add14038-cit-0032">
+<string-name name-style="western">
+<surname>Holmes</surname>
+<given-names>M. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ala‐Korpela</surname>
+<given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Mendelian randomization in cardiometabolic disease: challenges in evaluating causality</article-title>. <source>Nat Rev Cardiol</source>
+<year>2017</year>; <volume>14</volume>: <fpage>577</fpage>–<lpage>590</lpage>.<pub-id pub-id-type="pmid">28569269</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrcardio.2017.78</pub-id><pub-id pub-id-type="pmcid">PMC5600813</pub-id></mixed-citation></ref><ref id="add14038-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="add14038-cit-0033">
+<string-name name-style="western">
+<surname>Wium‐Andersen</surname>
+<given-names>M. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ørsted</surname>
+<given-names>D. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nordestgaard</surname>
+<given-names>B. G.</given-names>
+</string-name>
+<article-title>Tobacco smoking is causally associated with antipsychotic medication use and schizophrenia, but not with antidepressant medication use or depression</article-title>. <source>Int J Epidemiol</source>
+<year>2015</year>; <volume>44</volume>: <fpage>566</fpage>–<lpage>577</lpage>.<pub-id pub-id-type="pmid">26054357</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyv090</pub-id></mixed-citation></ref><ref id="add14038-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="add14038-cit-0034">
+<string-name name-style="western">
+<surname>Swanson</surname>
+<given-names>S. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hernan</surname>
+<given-names>M. A.</given-names>
+</string-name>
+<article-title>Commentary: How to report instrumental variable analyses (suggestions welcome)</article-title>. <source>Epidemiology</source>
+<year>2013</year>; <volume>24</volume>: <fpage>370</fpage>–<lpage>374</lpage>.<pub-id pub-id-type="pmid">23549180</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/EDE.0b013e31828d0590</pub-id></mixed-citation></ref><ref id="add14038-bib-0034"><label>34</label><mixed-citation publication-type="book" id="add14038-cit-0035">
+<string-name name-style="western">
+<surname>Laird</surname>
+<given-names>N. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lange</surname>
+<given-names>C.</given-names>
+</string-name>
+<chapter-title>Principles of Inheritance: Mendel's Laws and Genetic Models</chapter-title> In: <source>The Fundamentals of Modern Statistical Genetics</source>. <publisher-loc>New York</publisher-loc>: <publisher-name>Springer</publisher-name>; <year>2011</year>, pp. <fpage>15</fpage>–<lpage>30</lpage>.</mixed-citation></ref><ref id="add14038-bib-0035"><label>35</label><mixed-citation publication-type="journal" id="add14038-cit-0036">
+<string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Mendelian randomization for strengthening causal inference in observational studies: application to gene × environment interactions</article-title>. <source>Perspect Psychol Sci</source>
+<year>2010</year>; <volume>5</volume>: <fpage>527</fpage>–<lpage>545</lpage>.<pub-id pub-id-type="pmid">26162196</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1177/1745691610383505</pub-id></mixed-citation></ref><ref id="add14038-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="add14038-cit-0037">
+<collab collab-type="authors">The Wellcome Trust Case Control Consortium</collab>
+<article-title>Genome‐wide association study of 14,000 cases of seven common diseases and 3,000 shared controls</article-title>. <source>Nature</source>
+<year>2007</year>; <volume>447</volume>: <fpage>661</fpage>–<lpage>678</lpage>.<pub-id pub-id-type="pmid">17554300</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nature05911</pub-id><pub-id pub-id-type="pmcid">PMC2719288</pub-id></mixed-citation></ref><ref id="add14038-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="add14038-cit-0038">
+<string-name name-style="western">
+<surname>Ebrahim</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Mendelian randomization: can genetic epidemiology help redress the failures of observational epidemiology?</article-title>
+<source>Hum Genet</source>
+<year>2008</year>; <volume>123</volume>: <fpage>15</fpage>–<lpage>33</lpage>.<pub-id pub-id-type="pmid">18038153</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s00439-007-0448-6</pub-id></mixed-citation></ref><ref id="add14038-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="add14038-cit-0039">
+<string-name name-style="western">
+<surname>Jackson</surname>
+<given-names>J. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Swanson</surname>
+<given-names>S. A.</given-names>
+</string-name>
+<article-title>Toward a clearer portrayal of confounding bias in instrumental variable applications</article-title>. <source>Epidemiology</source>
+<year>2015</year>; <volume>26</volume>: <fpage>498</fpage>–<lpage>504</lpage>.<pub-id pub-id-type="pmid">25978796</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/EDE.0000000000000287</pub-id><pub-id pub-id-type="pmcid">PMC4673662</pub-id></mixed-citation></ref><ref id="add14038-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="add14038-cit-0040">
+<string-name name-style="western">
+<surname>Davies</surname>
+<given-names>N. M.</given-names>
+</string-name>
+<article-title>Commentary: An even clearer portrait of bias in observational studies?</article-title>
+<source>Epidimiology</source>
+<year>2015</year>; <volume>26</volume>: <fpage>505</fpage>–<lpage>508</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/EDE.0000000000000302</pub-id><pub-id pub-id-type="pmcid">PMC4454476</pub-id><pub-id pub-id-type="pmid">25978797</pub-id></mixed-citation></ref><ref id="add14038-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="add14038-cit-0041">
+<string-name name-style="western">
+<surname>Paternoster</surname>
+<given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tilling</surname>
+<given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Genetic epidemiology and Mendelian randomization for informing disease therapeutics: conceptual and methodological challenges</article-title>. <source>PLoS Genet</source>
+<year>2017</year>; <volume>13</volume>: <elocation-id>e1006944</elocation-id>.<pub-id pub-id-type="pmid">28981501</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pgen.1006944</pub-id><pub-id pub-id-type="pmcid">PMC5628782</pub-id></mixed-citation></ref><ref id="add14038-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="add14038-cit-0042">
+<string-name name-style="western">
+<surname>Cardon</surname>
+<given-names>L. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Palmer</surname>
+<given-names>L. J.</given-names>
+</string-name>
+<article-title>Population stratification and spurious allelic association</article-title>. <source>Lancet</source>
+<year>2003</year>; <volume>361</volume>: <fpage>598</fpage>–<lpage>604</lpage>.<pub-id pub-id-type="pmid">12598158</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0140-6736(03)12520-2</pub-id></mixed-citation></ref><ref id="add14038-bib-0042"><label>42</label><mixed-citation publication-type="journal" id="add14038-cit-0043">
+<string-name name-style="western">
+<surname>McCarthy</surname>
+<given-names>M. I.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Abecasis</surname>
+<given-names>G. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cardon</surname>
+<given-names>L. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldstein</surname>
+<given-names>D. B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Little</surname>
+<given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ioannidis</surname>
+<given-names>J. P. A.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>
+<article-title>Genome‐wide association studies for complex traits: consensus, uncertainty and challenges</article-title>. <source>Nat Rev Genet</source>
+<year>2008</year>; <volume>9</volume>: <fpage>356</fpage>–<lpage>369</lpage>.<pub-id pub-id-type="pmid">18398418</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrg2344</pub-id></mixed-citation></ref><ref id="add14038-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="add14038-cit-0044">
+<string-name name-style="western">
+<surname>Hirschhorn</surname>
+<given-names>J. N.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daly</surname>
+<given-names>M. J.</given-names>
+</string-name>
+<article-title>Genome‐wide association studies for common diseases and complex traits</article-title>. <source>Nat Rev Genet</source>
+<year>2005</year>; <volume>6</volume>: <fpage>95</fpage>–<lpage>108</lpage>.<pub-id pub-id-type="pmid">15716906</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/nrg1521</pub-id></mixed-citation></ref><ref id="add14038-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="add14038-cit-0045">
+<string-name name-style="western">
+<surname>Bush</surname>
+<given-names>W. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>J. H.</given-names>
+</string-name>
+<article-title>Chapter 11: Genome‐wide association studies</article-title>. <source>PLOS Comput Biol</source>
+<year>2012</year>; <volume>8</volume>: e1002822.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pcbi.1002822</pub-id><pub-id pub-id-type="pmcid">PMC3531285</pub-id><pub-id pub-id-type="pmid">23300413</pub-id></mixed-citation></ref><ref id="add14038-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="add14038-cit-0046">
+<string-name name-style="western">
+<surname>Freeman</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cowling</surname>
+<given-names>B. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schooling</surname>
+<given-names>C. M.</given-names>
+</string-name>
+<article-title>Power and sample size calculations for Mendelian randomization studies using one genetic instrument</article-title>. <source>Int J Epidemiol</source>
+<year>2013</year>; <volume>42</volume>: <fpage>1157</fpage>–<lpage>1163</lpage>.<pub-id pub-id-type="pmid">23934314</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyt110</pub-id></mixed-citation></ref><ref id="add14038-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="add14038-cit-0047">
+<string-name name-style="western">
+<surname>Bound</surname>
+<given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jaeger</surname>
+<given-names>D. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baker</surname>
+<given-names>R. M.</given-names>
+</string-name>
+<article-title>Problems with instrumental variables estimation when the correlation between the instruments and the endogenous explanatory variable is weak</article-title>. <source>J Am Stat Assoc</source>
+<year>1995</year>; <volume>90</volume>: <fpage>443</fpage>–<lpage>450</lpage>.</mixed-citation></ref><ref id="add14038-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="add14038-cit-0048">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>S. G.</given-names>
+</string-name>
+<article-title>Bias in causal estimates from Mendelian randomization studies with weak instruments</article-title>. <source>Stat Med</source>
+<year>2011</year>; <volume>30</volume>: <fpage>1312</fpage>–<lpage>1323</lpage>.<pub-id pub-id-type="pmid">21432888</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/sim.4197</pub-id></mixed-citation></ref><ref id="add14038-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="add14038-cit-0049">
+<string-name name-style="western">
+<surname>Davies</surname>
+<given-names>N. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>von Hinke Kessler Scholder</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Farbmacher</surname>
+<given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Windmeijer</surname>
+<given-names>F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>The many weak instruments problem and Mendelian randomization</article-title>. <source>Stat Med</source>
+<year>2015</year>; <volume>34</volume>: <fpage>454</fpage>–<lpage>468</lpage>.<pub-id pub-id-type="pmid">25382280</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/sim.6358</pub-id><pub-id pub-id-type="pmcid">PMC4305205</pub-id></mixed-citation></ref><ref id="add14038-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="add14038-cit-0050">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>S. G.</given-names>
+</string-name>
+<article-title>Use of allele scores as instrumental variables for Mendelian randomization</article-title>. <source>Int J Epidemiol</source>
+<year>2013</year>; <volume>42</volume>: <fpage>1134</fpage>–<lpage>1144</lpage>.<pub-id pub-id-type="pmid">24062299</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyt093</pub-id><pub-id pub-id-type="pmcid">PMC3780999</pub-id></mixed-citation></ref><ref id="add14038-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="add14038-cit-0051">
+<string-name name-style="western">
+<surname>Pierce</surname>
+<given-names>B. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ahsan</surname>
+<given-names>H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>VanderWeele</surname>
+<given-names>T. J.</given-names>
+</string-name>
+<article-title>Power and instrument strength requirements for Mendelian randomization studies using multiple genetic variants</article-title>. <source>Int J Epidemiol</source>
+<year>2011</year>; <volume>40</volume>: <fpage>740</fpage>–<lpage>752</lpage>.<pub-id pub-id-type="pmid">20813862</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyq151</pub-id><pub-id pub-id-type="pmcid">PMC3147064</pub-id></mixed-citation></ref><ref id="add14038-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="add14038-cit-0052">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Timpson</surname>
+<given-names>N. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebrahim</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Mendelian randomization: where are we now and where are we going?</article-title>
+<source>Int J Epidemiol</source>
+<year>2015</year>; <volume>44</volume>: <fpage>379</fpage>–<lpage>388</lpage>.<pub-id pub-id-type="pmid">26085674</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyv108</pub-id></mixed-citation></ref><ref id="add14038-bib-0052"><label>52</label><mixed-citation publication-type="book" id="add14038-cit-0053">
+<string-name name-style="western">
+<surname>Krebs</surname>
+<given-names>J. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lewin</surname>
+<given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Goldstein</surname>
+<given-names>E. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kilpatrick</surname>
+<given-names>S. T.</given-names>
+</string-name>
+<source>Lewin's genes XI</source>. <publisher-loc>Burlington, MA</publisher-loc>: <publisher-name>Jones &amp; Bartlett Publishers</publisher-name>; <year>2014</year>.</mixed-citation></ref><ref id="add14038-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="add14038-cit-0054">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>S. G.</given-names>
+</string-name>
+<article-title>Multivariable Mendelian randomization: the use of pleiotropic genetic variants to estimate causal effects</article-title>. <source>Am J Epidemiol</source>
+<year>2015</year>; <volume>181</volume>: <fpage>251</fpage>–<lpage>260</lpage>.<pub-id pub-id-type="pmid">25632051</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/aje/kwu283</pub-id><pub-id pub-id-type="pmcid">PMC4325677</pub-id></mixed-citation></ref><ref id="add14038-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="add14038-cit-0055">
+<string-name name-style="western">
+<surname>Tyler</surname>
+<given-names>A. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Asselbergs</surname>
+<given-names>F. W.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Williams</surname>
+<given-names>S. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moore</surname>
+<given-names>J. H.</given-names>
+</string-name>
+<article-title>Shadows of complexity: what biological networks reveal about epistasis and pleiotropy</article-title>. <source>Bioessays</source>
+<year>2009</year>; <volume>31</volume>: <fpage>220</fpage>–<lpage>227</lpage>.<pub-id pub-id-type="pmid">19204994</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/bies.200800022</pub-id><pub-id pub-id-type="pmcid">PMC3159922</pub-id></mixed-citation></ref><ref id="add14038-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="add14038-cit-0056">
+<string-name name-style="western">
+<surname>Taylor</surname>
+<given-names>A. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davies</surname>
+<given-names>N. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ware</surname>
+<given-names>J. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>VanderWeele</surname>
+<given-names>T.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munafò</surname>
+<given-names>M. R.</given-names>
+</string-name>
+<article-title>Mendelian randomization in health research: using appropriate genetic variants and avoiding biased estimates</article-title>. <source>Econ Hum Biol</source>
+<year>2014</year>; <volume>13</volume>: <fpage>99</fpage>–<lpage>106</lpage>.<pub-id pub-id-type="pmid">24388127</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ehb.2013.12.002</pub-id><pub-id pub-id-type="pmcid">PMC3989031</pub-id></mixed-citation></ref><ref id="add14038-bib-0056"><label>56</label><mixed-citation publication-type="book" id="add14038-cit-0057">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>S. G.</given-names>
+</string-name>
+<source>Mendelian randomization: methods for using genetic variants in causal estimation</source>. <publisher-loc>Boca Raton, Florida</publisher-loc>: <publisher-name>CRC Press</publisher-name>; <year>2015</year>.</mixed-citation></ref><ref id="add14038-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="add14038-cit-0058">
+<string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ebrahim</surname>
+<given-names>S.</given-names>
+</string-name>
+<article-title>Mendelian randomization: prospects, potentials, and limitations</article-title>. <source>Int J Epidemiol</source>
+<year>2004</year>; <volume>33</volume>: <fpage>30</fpage>–<lpage>42</lpage>.<pub-id pub-id-type="pmid">15075143</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyh132</pub-id></mixed-citation></ref><ref id="add14038-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="add14038-cit-0059">
+<string-name name-style="western">
+<surname>Debat</surname>
+<given-names>V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>David</surname>
+<given-names>P.</given-names>
+</string-name>
+<article-title>Mapping phenotypes: Canalization, plasticity and developmental stability</article-title>. <source>Trends Ecol Evol</source>
+<year>2001</year>; <volume>16</volume>: <fpage>555</fpage>–<lpage>561</lpage>.</mixed-citation></ref><ref id="add14038-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="add14038-cit-0060">
+<string-name name-style="western">
+<surname>Holmes</surname>
+<given-names>M. V.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dale</surname>
+<given-names>C. E.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zuccolo</surname>
+<given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Silverwood</surname>
+<given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Guo</surname>
+<given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ye</surname>
+<given-names>Z.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>
+<article-title>Association between alcohol and cardiovascular disease: Mendelian randomisation analysis based on individual participant data</article-title>. <source>BMJ</source>
+<year>2014</year>; <volume>349</volume>: <fpage>g4164</fpage>.<pub-id pub-id-type="pmid">25011450</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.g4164</pub-id><pub-id pub-id-type="pmcid">PMC4091648</pub-id></mixed-citation></ref><ref id="add14038-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="add14038-cit-0061">
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>C. Q.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cheng</surname>
+<given-names>K. K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Au Yeung</surname>
+<given-names>S. L. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>W. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lam</surname>
+<given-names>T. H.</given-names>
+</string-name>
+<italic toggle="yes">et al</italic>
+<article-title>Alcohol use and gamma‐glutamyltransferase using a Mendelian randomization design in the Guangzhou Biobank Cohort Study</article-title>. <source>PLOS ONE</source>
+<year>2015</year>; <volume>10</volume>: e0137790.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0137790</pub-id><pub-id pub-id-type="pmcid">PMC4565586</pub-id><pub-id pub-id-type="pmid">26356841</pub-id></mixed-citation></ref><ref id="add14038-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="add14038-cit-0062">
+<string-name name-style="western">
+<surname>Cho</surname>
+<given-names>Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shin</surname>
+<given-names>S.‐Y.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Won</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Relton</surname>
+<given-names>C. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shin</surname>
+<given-names>M.‐J.</given-names>
+</string-name>
+<article-title>Alcohol intake and cardiovascular risk factors: a Mendelian randomisation study</article-title>. <source>Sci Rep</source>
+<year>2015</year>; <volume>5</volume>: <fpage>18422</fpage>.<pub-id pub-id-type="pmid">26687910</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/srep18422</pub-id><pub-id pub-id-type="pmcid">PMC4685310</pub-id></mixed-citation></ref><ref id="add14038-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="add14038-cit-0063">
+<string-name name-style="western">
+<surname>Evans</surname>
+<given-names>D. M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Mendelian randomization: new applications in the coming age of hypothesis‐free causality</article-title>. <source>Annu Rev Genomics Hum Genet</source>
+<year>2015</year>; <volume>16</volume>: <fpage>327</fpage>–<lpage>350</lpage>.<pub-id pub-id-type="pmid">25939054</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-genom-090314-050016</pub-id></mixed-citation></ref><ref id="add14038-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="add14038-cit-0064">
+<string-name name-style="western">
+<surname>Egger</surname>
+<given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schneider</surname>
+<given-names>M.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minder</surname>
+<given-names>C.</given-names>
+</string-name>
+<article-title>Bias in meta‐analysis detected by a simple, graphical test</article-title>. <source>BMJ</source>
+<year>1997</year>; <volume>315</volume>: <fpage>629</fpage>–<lpage>634</lpage>.<pub-id pub-id-type="pmid">9310563</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.315.7109.629</pub-id><pub-id pub-id-type="pmcid">PMC2127453</pub-id></mixed-citation></ref><ref id="add14038-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="add14038-cit-0065">
+<string-name name-style="western">
+<surname>Bowden</surname>
+<given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>
+<article-title>Mendelian randomization with invalid instruments: effect estimation and bias detection through egger regression</article-title>. <source>Int J Epidemiol</source>
+<year>2015</year>; <volume>44</volume>: <fpage>512</fpage>–<lpage>525</lpage>.<pub-id pub-id-type="pmid">26050253</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyv080</pub-id><pub-id pub-id-type="pmcid">PMC4469799</pub-id></mixed-citation></ref><ref id="add14038-bib-0065"><label>65</label><mixed-citation publication-type="journal" id="add14038-cit-0066">
+<string-name name-style="western">
+<surname>Bowden</surname>
+<given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Del Greco</surname>
+<given-names>M. F.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minelli</surname>
+<given-names>C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sheehan</surname>
+<given-names>N. A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thompson</surname>
+<given-names>J. R.</given-names>
+</string-name>
+<article-title>Assessing the suitability of summary data for two‐sample Mendelian randomization analyses using MR‐egger regression: the role of the I2 statistic</article-title>. <source>Int J Epidemiol</source>
+<year>2016</year>; <volume>45</volume>: <fpage>1961</fpage>–<lpage>1974</lpage>.<pub-id pub-id-type="pmid">27616674</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyw220</pub-id><pub-id pub-id-type="pmcid">PMC5446088</pub-id></mixed-citation></ref><ref id="add14038-bib-0066"><label>66</label><mixed-citation publication-type="journal" id="add14038-cit-0067">
+<string-name name-style="western">
+<surname>Bowden</surname>
+<given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Haycock</surname>
+<given-names>P. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>
+<article-title>Consistent estimation in Mendelian randomization with some invalid instruments using a weighted median estimator</article-title>. <source>Genet Epidemiol</source>
+<year>2016</year>; <volume>40</volume>: <fpage>304</fpage>–<lpage>314</lpage>.<pub-id pub-id-type="pmid">27061298</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/gepi.21965</pub-id><pub-id pub-id-type="pmcid">PMC4849733</pub-id></mixed-citation></ref><ref id="add14038-bib-0067"><label>67</label><mixed-citation publication-type="journal" id="add14038-cit-0068">
+<string-name name-style="western">
+<surname>Gage</surname>
+<given-names>S. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jones</surname>
+<given-names>H. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bowden</surname>
+<given-names>J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zammit</surname>
+<given-names>S.</given-names>
+</string-name>, <italic toggle="yes">et al</italic>
+<article-title>Assessing causality in associations between cannabis use and schizophrenia risk: a two‐sample Mendelian randomization study</article-title>. <source>Psychol Med</source>
+<year>2016</year>; <volume>47</volume>: <fpage>971</fpage>–<lpage>980</lpage>.<pub-id pub-id-type="pmid">27928975</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1017/S0033291716003172</pub-id><pub-id pub-id-type="pmcid">PMC5341491</pub-id></mixed-citation></ref><ref id="add14038-bib-0068"><label>68</label><mixed-citation publication-type="journal" id="add14038-cit-0069">
+<string-name name-style="western">
+<surname>Burgess</surname>
+<given-names>S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Daniel</surname>
+<given-names>R.</given-names>
+</string-name>
+<article-title>M., Butterworth a. S., Thompson S. G. and the EPIC‐InterAct Consortium Network Mendelian randomization: using genetic variants as instrumental variables to investigate mediation in causal pathways</article-title>. <source>Int J Epidemiol</source>
+<year>2015</year>; <volume>44</volume>: <fpage>484</fpage>–<lpage>495</lpage>.<pub-id pub-id-type="pmid">25150977</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/ije/dyu176</pub-id><pub-id pub-id-type="pmcid">PMC4469795</pub-id></mixed-citation></ref><ref id="add14038-bib-0069"><label>69</label><mixed-citation publication-type="journal" id="add14038-cit-0070">
+<string-name name-style="western">
+<surname>Richmond</surname>
+<given-names>R. C.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hemani</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tilling</surname>
+<given-names>K.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Relton</surname>
+<given-names>C. L.</given-names>
+</string-name>
+<article-title>Challenges and novel approaches for investigating molecular mediation</article-title>. <source>Hum Mol Genet</source>
+<year>2016</year>; <volume>25</volume>: <fpage>R149</fpage>–<lpage>56</lpage>.<pub-id pub-id-type="pmid">27439390</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddw197</pub-id><pub-id pub-id-type="pmcid">PMC5036871</pub-id></mixed-citation></ref><ref id="add14038-bib-0070"><label>70</label><mixed-citation publication-type="journal" id="add14038-cit-0071">
+<string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hemani</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Mendelian randomization: genetic anchors for causal inference in epidemiological studies</article-title>. <source>Hum Mol Genet</source>
+<year>2014</year>; <volume>23</volume>: <fpage>R89</fpage>–<lpage>R98</lpage>.<pub-id pub-id-type="pmid">25064373</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/hmg/ddu328</pub-id><pub-id pub-id-type="pmcid">PMC4170722</pub-id></mixed-citation></ref><ref id="add14038-bib-0071"><label>71</label><mixed-citation publication-type="journal" id="add14038-cit-0072">
+<string-name name-style="western">
+<surname>Liu</surname>
+<given-names>B.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Balkwill</surname>
+<given-names>A.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Reeves</surname>
+<given-names>G.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beral</surname>
+<given-names>V.</given-names>
+</string-name>
+<article-title>Body mass index and risk of liver cirrhosis in middle aged UK women: prospective study</article-title>. <source>BMJ</source>
+<year>2010</year>; <volume>340</volume>: <fpage>c912</fpage>.<pub-id pub-id-type="pmid">20223875</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.c912</pub-id><pub-id pub-id-type="pmcid">PMC2837146</pub-id></mixed-citation></ref><ref id="add14038-bib-0072"><label>72</label><mixed-citation publication-type="journal" id="add14038-cit-0073">
+<string-name name-style="western">
+<surname>Hart</surname>
+<given-names>C. L.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Morrison</surname>
+<given-names>D. S.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Batty</surname>
+<given-names>G. D.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mitchell</surname>
+<given-names>R. J.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Effect of body mass index and alcohol consumption on liver disease: analysis of data from two prospective cohort studies</article-title>. <source>BMJ</source>
+<year>2010</year>; <volume>340</volume>: <fpage>c1240</fpage>.<pub-id pub-id-type="pmid">20223873</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/bmj.c1240</pub-id><pub-id pub-id-type="pmcid">PMC2837144</pub-id></mixed-citation></ref><ref id="add14038-bib-0073"><label>73</label><mixed-citation publication-type="journal" id="add14038-cit-0074">
+<string-name name-style="western">
+<surname>Gage</surname>
+<given-names>S. H.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Munafò</surname>
+<given-names>M. R.</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Davey Smith</surname>
+<given-names>G.</given-names>
+</string-name>
+<article-title>Causal inference in developmental origins of health and disease (DOHaD) research</article-title>. <source>Annu Rev Psychol</source>
+<year>2016</year>; <volume>67</volume>: <fpage>567</fpage>–<lpage>585</lpage>.<pub-id pub-id-type="pmid">26442667</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1146/annurev-psych-122414-033352</pub-id></mixed-citation></ref></ref-list></back></article></pmc-articleset>

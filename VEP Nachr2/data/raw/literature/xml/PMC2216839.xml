@@ -1,0 +1,1991 @@
+<article xmlns:ns0="http://www.niso.org/schemas/ali/1.0/" xmlns:ns1="http://www.w3.org/1999/xlink" article-type="research-article" xml:lang="en" dtd-version="1.4"><front><journal-meta><journal-id journal-id-type="nlm-ta">J Gen Physiol</journal-id><journal-id journal-id-type="iso-abbrev">J. Gen. Physiol</journal-id><journal-id journal-id-type="pmc-domain-id">484</journal-id><journal-id journal-id-type="pmc-domain">jgenphysiol</journal-id><journal-id journal-id-type="nlm-id">2985110R</journal-id><journal-title-group><journal-title>The Journal of General Physiology</journal-title></journal-title-group><issn pub-type="ppub">0022-1295</issn><issn pub-type="epub">1540-7748</issn><publisher><publisher-name>The Rockefeller University Press</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC2216839</article-id><article-id pub-id-type="pmcid-ver">PMC2216839.1</article-id><article-id pub-id-type="pmcaid">2216839</article-id><article-id pub-id-type="pmcaiid">2216839</article-id><article-id pub-id-type="pmid">8189208</article-id><article-id pub-id-type="doi">10.1085/jgp.103.2.321</article-id><article-id pub-id-type="publisher-id">94246368</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Articles</subject></subj-group></article-categories><title-group><article-title>Shaker potassium channel gating. III: Evaluation of kinetic models for activation</article-title></title-group><pub-date pub-type="ppub"><day>1</day><month>2</month><year>1994</year></pub-date><volume>103</volume><issue>2</issue><issue-id pub-id-type="pmc-issue-id">159947</issue-id><fpage>321</fpage><lpage>362</lpage><pub-history><event event-type="pmc-release"><date><day>01</day><month>08</month><year>1994</year></date></event><event event-type="pmc-live"><date><day>23</day><month>04</month><year>2008</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2019-11-04 14:56:15.670"><day>04</day><month>11</month><year>2019</year></date></event></pub-history><permissions><license license-type="openaccess"><ns0:license_ref specific-use="textmining" content-type="ccbyncsalicense">https://creativecommons.org/licenses/by-nc-sa/4.0/</ns0:license_ref><license-p>This article is distributed under the terms of an Attribution–Noncommercial–Share Alike–No Mirror Sites license for the first six months after the publication date (see <ext-link ext-link-type="uri" ns1:href="http://www.rupress.org/terms">http://www.rupress.org/terms</ext-link>). After six months it is available under a Creative Commons License (Attribution–Noncommercial–Share Alike 4.0 Unported license, as described at <ext-link ext-link-type="uri" ns1:href="http://creativecommons.org/licenses/by-nc-sa/4.0/">http://creativecommons.org/licenses/by-nc-sa/4.0/</ext-link>).</license-p></license></permissions><self-uri content-type="pmc-pdf" ns1:href="jg1032321.pdf" /><abstract><p>Predictions of different classes of gating models involving identical conformational changes in each of four subunits were compared to the gating behavior of Shaker potassium channels without N-type inactivation. Each model was tested to see if it could simulate the voltage dependence of the steady state open probability, and the kinetics of the single-channel currents, macroscopic ionic currents and macroscopic gating currents using a single set of parameters. Activation schemes based upon four identical single-step activation processes were found to be incompatible with the experimental results, as were those involving a concerted, opening transition. A model where the opening of the channel requires two conformational changes in each of the four subunits can adequately account for the steady state and kinetic behavior of the channel. In this model, the gating in each subunit is independent except for a stabilization of the open state when all four subunits are activated, and an unstable closed conformation that the channel enters after opening. A small amount of negative cooperativity between the subunits must be added to account quantitatively for the dependence of the activation time course on holding voltage.</p></abstract><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-SA</meta-value></custom-meta></custom-meta-group></article-meta></front><body><preformat preformat-type="pmc-pdf-text" xml:space="preserve" position="float" orientation="portrait">
+					Shaker Potassium Channel Gating
+Evaluation of Kinetic Models
+for Activation
+III:
+WILLIAM N. ZAGOTTA, TOSHINORI HOSHI, and RICHARD W. ALDRICH
+From the Department of Molecular and Cellular Physiology, Howard Hughes Medical
+Institute, Stanford University School of Medicine, Stanford, California 94305
+AaSTgACT Predictions of different classes of gating models involving identical
+conformational changes in each of four subunits were compared to the gating
+behavior of Shaker potassium channels without N-type inactivation. Each model was
+tested to see if it could simulate the voltage dependence of the steady state open
+probability, and the kinetics of the single-channel currents, macroscopic ionic
+currents and macroscopic gating currents using a single set of parameters. Activa-
+tion schemes based upon four identical single-step activation processes were found
+to be incompatible with the experimental results, as were those involving a
+concerted, opening transition. A model where the opening of the channel requires
+two conformational changes in each of the four subunits can adequately account for
+the steady state and kinetic behavior of the channel. In this model, the gating in
+each subunit is independent except for a stabilization of the open state when all four
+subunits are activated, and an unstable closed conformation that the channel enters
+after opening. A small amount of negative cooperativity between the subunits must
+be added to account quantitatively for the dependence of the activation time course
+on holding voltage.
+INTRODUCTION
+In the preceding two papers (Hoshi, Zagotta, and Aldrich, 1994; Zagotta, Hoshi,
+Dittman, and Aldrich, 1994) we have identified a number of general properties of the
+activation gating mechanism in Shaker potassium channels. These include the
+following: (a) The activation conformational changes are associated with the move-
+ment of charge equivalent to 12 to 16 electronic charges through the membrane
+electric field. (b) Opening of the channel from hyperpolarized voltages requires more
+Address correspondence to Richard W. Aldrich, Department of Molecular and Cellular Physiology,
+Stanford University School of Medicine, Stanford, CA 94305-5426.
+Dr. Zagotta's present address is Department of Physiology and Biophysics, SJ-40, University of
+Washington, Seattle, WA 98195.
+Dr. Hoshi's present address is Department of Physiology and Biophysics, University of Iowa, Iowa
+City, IA 52242-1109.
+J. GEN.PHVSIOL(c) The RockefellerUniversityPress *0022-1295/94/02/0321/42 $2.00 32 i
+Volume 103 February1994 321-362
+322 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+than five sequential conformational changes. (c) The total charge movement is spread
+out among many or all of these conformational changes and resides more in the
+reverse transitions than in the forward transitions. (d) Once open, the channel can
+enter closed states that are not directly in the activation pathway. (e) The first closing
+transition is slower than expected for a model involving a number of independent
+and identical transitions.
+In this paper we extend our analysis of the kinetics of ShBA6-46 channels to
+consider a number of specific kinetic schemes to account for the phenomena
+discussed in the previous two papers (Hoshi et al., 1994; Zagotta et al., 1994). The
+development of a quantitative model to describe the activation gating mechanism is
+important for several reasons. It provides a quantitative test of whether the proposed
+mechanism can simultaneously account for all of the observations. In addition, a
+model provides a framework for the interpretation of the results of structural
+alterations that alter the channel's gating behavior. This framework provides insights
+into the molecular mechanisms of the conformational changes involved in gating.
+Because it is likely that Shakerchannels exist as homotetramers in Xenopusoocytes
+(MacKinnon, 1991), we have restricted our analysis to kinetic schemes that can be
+interpreted in terms of four identical subunits. This restriction on the types of models
+considered was important for several reasons. It greatly reduced the number of
+potential kinetic schemes to a more manageable number. Furthermore, it makes use
+of the knowledge of the subunit composition that provides valuable clues about the
+physical mechanism underlying the kinetic behavior. If a model is developed with the
+subunit composition in mind, its kinetic transitions are also more easily interpreted in
+terms of physical conformational changes in the channel protein. In addition, the
+model can provide a possible physical explanation for the effects of mutations in the
+protein structure on the kinetic behavior.
+The models considered in this paper all contain identical conformadonal changes,
+or sets of conformational changes, occurring in each of four subunits. Identical
+conformational changes, in this context, means that the same physical rearrange-
+ments are occurring within each subunit, so the charge movement and associated
+voltage dependence of the transitions are identical. It does not mean that the
+transitions are independent, or that they are occurring with the same rate. Models
+are considered with nonindependent transitions between subunits, such as coopera-
+tive transitions, concerted conformational changes, and slowed first closing transi-
+tions. The conformational states and conformational transitions are modeled as
+time-homogeneous Markov processes with rate constants for the voltage-dependent
+transitions that are exponentially dependent on voltage. These commonly used
+assumptions are reasonable for the modeling of gating conformational changes
+(McManus and Magleby, 1989; McManus, Spivak, Blatz, Weiss, and Magleby, 1989;
+Stevens, 1978).
+MATERIALS AND METHODS
+Experiments, data analysis and simulation were carried out as described in the two proceeding
+papers (Hoshi et al., 1994; Zagotta et al., 1994). The values of the parameters in the models in
+Fig. 7 and 17 were first estimated from the chi-squared fits to the data presented in the two
+preceding papers and this paper. These values were then adjusted to optimize the overall fits.
+ZAGOTrAETAL. Shaker Potassium Channel Gating IH 323
+RESULTS
+Several classes of kinetic models are shown in Fig. 1. In each case where it is practical,
+the model is shown in an extended format showing all of the kinetic states and in an
+abbreviated format that emphasizes the conformational transitions occurring within
+each subunit. These models show only the transitions in the activation pathway. In
+general, the channel may also undergo transitions to other states not directly in the
+activation pathway, as discussed in the first paper (Hoshi et al., 1994). For class A
+Abbreviated Complete
+R- "A]
+R - A O C;- ~ C2 - " C3 -- " C4 - ~ O
+Class A g - - A
+R - AJ
+Class B
+R - ~ A] C1- ~ C2- ~ C3- ~ C4 - ~ C5
+R - " A J -0 I~
+R - ~ A O
+Class C
+C 1 ~ C 2 ~ C 3 ~ C 4 ~ C 5
+1' I
+O] ~ 02 ~ 03 ~ 04 ~ 05
+Class D
+Cl~ C2 - ~ C3 -
+II II
+R]- " R2- " A I q- " c7-
+R;- " R2 - A 6
+R1- 'b R2- " A | 1~
+R1~ R2 - A J Clo-
+" C 4 - " C5
+1l 1l
+*. Cs -------~C9
+$ 11
+all ~ ~ C12
+C13.
+-------~ C14
+O
+Class E
+/~1\ /R,\ /R,\ /R,\
+R2 R3 R2 R3 R2 R3 R2 R3
+NA/ NA/ NA/ NA/
+t .O i
+FIGURE 1. Five classes of the models considered in the paper. See the main text for details.
+324 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+models, the opening of the channel requires only a single conformational change in
+each subunit. This class is typified by the scheme of Hodgkin and Huxley (1952)
+involving four independent and identical transitions to explain the activation gating
+of a voltage-dependent potassium channel from squid axons. In general, however,
+the transitions would not have to be independent (Armstrong, 1981; Gilly and
+Armstrong, 1982; Hill and Chen, 1971a, b; Vandenberg and Bezanilla, 1991). Class B
+postulates that, after undergoing a single conformation change in each subunit, the
+channel must undergo a final, concerted conformational change to open. The voltage
+dependence and kinetics of the concerted conformational change would, in general,
+be different from that of the conformational change in each subunit. This model is
+typified by the schemes proposed for activation of voltage-dependent potassium
+channels by Zagotta and Aldrich (1990b) and Koren, Liman, Logothetis, Nadal, and
+Hess (1990). Class C represents a more general version of class B. In this class of
+models the concerted opening conformational change does not absolutely require the
+conformational changes in each subunit, but is simply promoted by them. This model
+is reminiscent of the mechanism of allosteric interactions in hemoglobin proposed by
+Monod, Wyman, and Changeux (1965) and has also been suggested as a model for
+activation of voltage-dependent calcium and potassium channels (Greene and Jones,
+1993; Marks and Jones, 1992). Class D postulates that the opening of the channel
+requires not one, but two conformational changes within each subunit. These two
+different conformational changes are absolutely coupled, so that the second transi-
+tion in each subunit cannot occur until the first one has occurred. Finally, class E
+represents a more general version of class D. In this class of models the two
+conformational changes occurring within each subunit are considered to be only
+partially coupled. This allows for the channel to undergo the second conformational
+change before the first. However, similar to class C models, the second conforma-
+tional change might be promoted by the first.
+This list of potential models in no way exhausts the possible gating schemes for
+activation. We have chosen to analyze these models because they provide reasonable
+hypotheses for the gating mechanism and because many of them have been proposed
+previously for other ion channels and allosteric enzymes. Their predictions will be
+compared with the data, with a particular emphasis on those predictions that differ
+among the models. Then, a model will be presented that can account for a large
+number of the phenomena described in the previous two papers (Hoshi et al., 1994;
+Zagotta et al., 1994).
+Steady State Po Versu~ Voltage Relations
+The voltage dependence of the steady state P0 was calculated from the models as the
+equilibrium probability of being in the open state as a function of voltage. As
+indicated below, this solution may be different from what is actually measured
+experimentally. These equilibrium solutions depend only on the equilibrium con-
+stants for the transitions and not on the absolute magnitude of the rate constants. For
+any sequential model containing N sequentially numbered states, with states num-
+bered 1 to n- 1 closed and from n to N open, the equilibrium probability of being in
+ZAGO'ITAETAL. Shaker Potassium Channel Gating III 325
+the open state is given by the following equation:
+: 'fl
+where Kj indicates the equilibrium constant between states j-1 and j, and K1 = 1. This
+equation can be generalized to nonsequential models if the term II}=l Kj is defined as
+the product of the equilibrium constants for any pathway from state 1 to state j. Note
+that for a two state scheme where the equilibrium constant is exponentially depen-
+dent on voltage, Eq. 1 reduces to the following:
+K 1 1
+Po(V)- 1 + K- 1 + K -1 - 1 + Ko 1e -zpV/nr (2)
+where K0 is the value of the equilibrium constant at 0 mV, z is the equivalent charge
+movement for the transition, F is Faraday's constant, R is the universal gas constant,
+and T is the absolute temperature. Eq. 2 is simply a Boltzmann distribution with a
+midpoint at Vl/2 = -RT/zF In(K0).
+A class A model with four independent and identical transitions can be summarized
+as follows:
+4K 3/2K 2AK 1/4K
+C I t ) C 2 &lt; ) C 3 ~ &gt; C 4 ~ ~ 0
+SCHEME I
+where C1 to C4 represent closed conformations after 0 to 3 independent transitions
+respectively, O represents an open conformation, and K represents the equilibrium
+constant for each independent transition. If K is exponentially dependent on voltage,
+the equilibrium P0 for Scheme I is given by a power of a Boltzmann distribution:
+( 1 )~
+Po(V) = 1 + K~-~e -z~mr (3)
+where n is the number of independent and identical transitions.
+In general, models with many states, like those in Fig. 1, exhibit a more complex
+equilibrium voltage dependence than a Boltzmann distribution or power of a
+Boltzmann distribution. However, many of these more complex voltage-dependen-
+cies can be well approximated by a power of a Boltzmann distribution. Fig. 2 A shows
+the P0 predictions of class B models with four independent and identical voltage-
+dependent transitions and a final, concerted voltage-independent transition, similar
+to the models of Zagotta and Aldrich (1990b) and Koren et al. (1990). This model can
+be summarized as follows:
+4K 3/'aK Z~K V4K L
+C 1 ~ &gt; C 2 ~ &gt; C 3 ~ ) C 4 * ) C 5 ~ &gt; 0
+SCHEME iI
+326 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 - 1994
+where L represents the equilibrium constant for the concerted voltage-independent
+transition and the other symbols were defined previously. The equilibrium constant
+of the final transition, L, was varied between 0.1 and 1,000, and the maximum P0 was
+normalized to 1. As L was increased, the voltage dependence of the P0 became
+steeper. However, as expected, the rate of the exponential rise at very low P0 is
+unaffected by varying the equilibrium constant of the final voltage-independent
+transition. As pointed out by Almers (1978) (see also Andersen and Koeppe, 1992)
+and analyzed in the previous paper (Zagotta et al., 1994), this limiting exponential
+A
+1.0-
+O.8-
+a .6-
+~'0.4 -
+0.2-
+0.0
+B
+1.0-
+0.8-
+0.6-
+0.4-
+0.2-
+1000 0.0
+i I t I
+-6o 40 -3o -3o
+Voltage(mY) Voltage(mY)
+FIGURE 2. (A) Voltage dependence of the normalized steady state probability of the channel
+being open in Scheme II, a class B model with four independent and identical transitions and a
+final concerted transition. The open probabilitywas calculated as described in the text with K =
+Ko e(sSv/~551where Vis the membrane voltage in mV, using L = 1,000, 100, l 0, 1, and 0.1 (from
+left to right). The resulting curves were scaled to 1. For the L = 0.1 trace, K0 = 1,700. For all
+the traces where L &gt; 0.1, the equilibrium constants at 0 mV (K0)were adjusted so that the
+limiting probabilities at low Po were the same as those for L = 0.1. Powers of Boltzmann fits
+(see Eq. 3) are also shown superimposed as dashed lines. The total charge movement for the
+Bohzmann curves was held constant at z = 14. The values of the n's for the fits were (from left
+to right) 1.35, 1.72, 2.53, 3.55, and 3.94. (B) Voltage dependence of the normalized probability
+that the channel is open according to Scheme Ill, a class A model with cooperative interactions.
+The cooperativity was introduced as described in the text. The curves were calculated using 4, =
+5, 4, 3, 2 and 1 (from left to right). When 4, = 1, the model is an independent model and K =
+K0 eI~.svns-5)where K0 = 1,200. For all the traces where 4' &gt; 1, the equilibrium constants at 0
+mV (K0)were adjusted so that the limiting probability slopes at low Po were the same as the
+those for 4, = 1.
+rise reflects the total equivalent charge movement, which is unaltered in the different
+models of Fig. 2 A. Each of the model predictions is fitted with a power of a
+Bohzmann distribution (Eq. 3) where the total equivalent charge in the fit (nz) was set
+equal to the total equivalent charge in the model (4zs, where zs is the charge
+movement associated with the conformational change in each subunit). The predic-
+tions of these class B models are clearly well described by powers of Bohzmann
+distributions (dashed curves) where n decreases as L increases. When the equilibrium of
+the final transition is heavily biased toward the open state, the voltage dependence of
+ZAGOTrAETAL. Shaker Potassium Channel Gating HI 327
+P0 is indistinguishable from a Boltzmann distribution, and when the equilibrium of
+the final transition is heavily biased toward the closed state, the voltage dependence
+of P0 is indistinguishable from a forth power of a Boltzmann distribution. Therefore,
+even though the analytical expression for the voltage dependence of P0 is quite
+complex for this model, the predicted voltage dependence is indistinguishable from
+Eq. 3 where the total charge movement is preserved and 1 _&lt; n &lt; 4. In this case the
+experimentally determined value of n is no longer equal to the number of transitions
+and may be a noninteger value.
+The voltage dependence of P0 is also made steeper at moderate P0 by including
+cooperative interactions among the subunits. Cooperativity was introduced into a
+class A model by including an energy of stabilization for each transition that is
+proportional to the number of transitions that have already occurred. This model can
+be expressed as follows:
+4K 3/'~K~b ~K62 %Kqb3
+CI ~ ) C2 ~ ~ C3 ~ ~ C4 ~ ~ 0
+SCHEME Ill
+where K represents the equilibrium constant for each transition in the absence of
+cooperativity, and 6 represents a cooperativity stabilization factor. Fig. 2 B shows the
+predicted voltage dependence of this model with + ranging from 1 to 5. The effect of
+cooperativity is, once again, to increase the steepness of the voltage dependence of
+Po only at intermediate and high probabilities, making the voltage dependence of Po
+shaped more like a Boltzmann distribution. This effect is also seen when cooperativ-
+ity is implemented in other ways, such as when the equilibrium constants of the four
+sequential transitions are the same (Vandenberg and Bezanilla, 1991), or when a
+stabilization factor is introduced only when a neighboring subunit has changed
+conformation (Hill and Chen, 1971a; Tytgat and Hess, 1992). In fact, a concerted
+final opening transition, as discussed above, or a slow first closing transition as
+discussed in the previous paper (Zagotta et al., 1994) also increase the steepness of
+the voltage dependence of P0 at intermediate and high probabilities. Because these
+transitions cannot be accounted for by the independent action of multiple subunits,
+they also are also a form of cooperativity. Note that all of the models in Fig. 2 exhibit
+an identical amount of charge movement and yet the slope of the steady state P0
+versus voltage relation is dramatically altered by this cooperativity. This further
+illustrates the limitations of these steady state measurements in determining the
+charge movement.
+The different models in Fig. 1 cannot be easily distinguished based on their fits to
+the steady state activation data. Fig. 3 A shows a plot of the predictions of one model
+from each of the classes in Fig. 1 superimposed on the P0 vs. voltage data measured
+from the tail currents as described in the previous paper (Zagotta et al., 1994). Note
+that while these models predict subtle differences in the voltage dependence of P0,
+these differences are insignificant compared to the error estimates in the P0 vs
+voltage data. Therefore, by themselves, these fits cannot be used to discriminate
+among these classes of models as has been attempted previously (Liman, Hess,
+Weaver, and Koren, 1991). However, some general characteristics in the models were
+B I
+THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 - 1994
+necessary to produce an adequate fit for all of the models considered. All of the
+models require the equivalent of at least 12 to 16 total charges moving in the
+transitions before opening. Less charge, 12 or 13 charges, is sufficient if the model
+predicts a P0 vs voltage relation described by a low power of a Boltzmann distribution
+(cooperative models), while more charge, at least 16 charges, is required if the P0 vs
+voltage relation is described by a forth power of a Boltzmann distribution (indepen-
+A
+1.0-
+0.8-
+~ o 0.6-
+%
+a. 0.4-
+0.2-
+0.0 J ~ i , i ,
+-60 -50 -40 -30 -20 -10 0
+E o
+0-
+"~o
+O-
+0.01
+0.1
+0.001
+-80 -70 -60 -50 -40 -30 -20
+Voltage (mV)
+Voltage (mV)
+328
+FIGURE 3. (A) Voltage depen-
+dence of the normalized prob-
+ability that the channel is open
+obtained from the tail current
+measurements (see previous
+paper, Zagotta et al., 1994).
+The error bars indicate the
+standard error of the mean.
+Predictions of one model from
+each of the five classes in Fig. 1
+are also shown superimposed
+and they are essentially indis-
+tinguishable. For the class A
+model (see Scheme III), K =
+420 exp(V/7.8) and ~ = 6.5. For
+the class B model (Scheme II),
+K = 440 exp(V/7.8) and L = 5.
+For the class C model (see
+Scheme IV), K = 450 e ~v/7-5~, L =
+5, and f= 10. For the class D
+model (see Fig. 7), tx/[3 = 3
+e (v/14), ~//~ = 132 eWn76) and
++ = 9.44. Note that for these
+calculations, the Cf state was not
+included. For the class E model
+(see Fig. 1), the equilibrium
+constants for the transitions be-
+tween R1 and R2, R2 and A, R1
+and R3, and R3 and A were
+tx/[3, ~//~, f* ct/[3, and f*~/~,
+respectively, a/J3 = 1,100 e/6).
+~//~ = 20. f = 10. V represents
+the membrane voltage in mV. (B) The data shown inA are plotted as a semilogarithmic plot. The
+predictions of the five classes of the model essentially superimpose except for that made by the
+class C model.
+dent models). This is also illustrated in Fig. 2 B of the previous paper (Zagotta et al.,
+1994). A second characteristic pertains to models that contain multiple types of
+voltage-dependent transitions, such as some class B and D models. For these models
+the equilibrium constant for the voltage-dependent transition occurring first, such as
+K in Scheme II, cannot be substantially larger than that of the transitions occurring
+later such as L in Scheme II. This is because if a later voltage-dependent transition
+ZAGOTrAETAL. Shaker Potassium Channel Gating 1II 329
+requires much higher voltages to occur, it will dominate the voltage dependence of
+P0. In fact a mechanism involving the destabilization of a second voltage-dependent
+transition has been proposed to account for the decreased slope of the P0 vs voltage
+relation induced by a mutation near the $4 region (Schoppa, McCormack, Tanouye,
+and Sigworth, 1992).
+The class C model used for the predictions in Fig. 3 A can be summarized as
+follows:
+4K 1/2K "~AK t/4K
+C1 ~ ~ C2 ~ ~ C3 ~ , C4 ~ , C5
+01 ~ ) 02 ~ ) 03 &lt; ) 04 &lt; ) 05
+4Kf 3/21(f 2/3Kf 'AKf
+SCHEME IV
+where K represents the equilibrium constant for each independent transition, L
+represents the equilibrium constant for the concerted transition, and f represents the
+factor by which the concerted transition is stabilized by each independent and
+identical voltage-dependent transition. The predicted P0 vs voltage relation of
+Scheme IV exhibits one qualitatively different characteristic from those of the other
+models. At low voltages, the predicted P0 increases less steeply with voltage. This is
+particularly evident in the semilog plot of the P0 vs voltage relation shown in Fig. 3 B.
+It arises from the fact that this class of models allows the channel to open only by
+undergoing the concerted transition. If the concerted transition is not voltage
+dependent, the P0 vs voltage relation will level off at low voltages, suggesting the
+channel might exhibit a small but constant open probability at any arbitrarily
+negative voltage. If the concerted transition is voltage dependent, the Log P0 vs
+voltage relation will still become markedly less steep at negative voltages. Because
+this decreased slope of the Log P0 vs voltage relation is not observed in the data, the
+equilibrium probability of being in state Ol at low voltages must be extremely small.
+We estimate that f, the factor by which the c0ncerted transition is stabilized by each of
+four independent and identical voltage-dependent transitions, must be at least 20.
+Therefore the only open state in Scheme IV that is likely to ever be populated is state
+05. This conclusion would also be consistent with the finding that the open times are
+generally described by a single exponential distribution (see first paper, Hoshi et al.,
+1994). With this large estimate for f, the class C model in Scheme IV is essentially
+identical to the class B model in Scheme III.
+Activation Time Course at Depolarized Voltages
+While the models could not be easily distinguished based on their steady state
+predictions, they make different predictions in their kinetic behavior. In this section,
+we will use the activation time course to discriminate among the models. The
+activation time course from six different patches with steps to 0 and +50 mV are
+normalized by their peak current amplitude and compared in Fig. 4,A and B,
+respectively. This figure illustrates the typical variability seen among different
+B +50 mV
+patches. The time-to-half maximal currents vary by ~ 1 ms at 0 mV and 0.5 ms at
++50 inV. The currents activate with a sigmoidal time course which, as shown in the
+previous paper (Zagotta et al., 1994), reflects the requirement for many conforma-
+tional changes before opening. Sigmoidicity, as defined in the previous paper,
+reflects the number of conformational changes and their relative rates but does not
+A 0 mV C 0 mY
+THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+D +50 mV
+I I I
+Time (ms)
+330
+FIGURE 4. (A and B) The activation time course from six different patches at 0 mV (A) and at
++50 mV (B). The currents are scaled so that their peak amplitudes are the same. The currents
+were elicited in response to voltage steps to 0 or + 50 mV from a holding voltage of -100 mV.
+The data were filtered at 10 or 8 kHz. The data from five of the six patches were recorded
+using the standard extracellular solution described. The data from the other patch were
+recorded using the NMG-solutionwith no added K+ used to record the gating currents. (C and
+D) The currents shown in A and B were scaled to compare the sigmoidicity as described in the
+previous paper (Zagotta et al., 1994).
+depend on the absolute rate for any particular transition. As shown in the previous
+paper (Zagotta et al., 1994), the sigmoidicity can be seen by adjusting the time scales
+of the different current traces so that the rate of rise at their half maximal current is
+similar. As can be seen in Fig. 4, C and D, the degree of sigmoidicity varied much less
+between patches than the overall time course of activation. This suggests that the
+ZAGOTTAETAL. Shaker Potassium Channel Gating 1II 331
+currents from different patches vary primarily in the absolute rate for these
+transitions and not in the number of transitions or their relative rates. Because of this
+variability, occasionally the parameters of the model had to be adjusted to fit
+particular experiments.
+The classes of models in Fig. 1 differ markedly in their predictions for the time
+course of activation with steps to depolarized voltages. In the previous paper (Zagotta
+et al., 1994) we showed that a minimum of six independent and identical transitions
+or five cooperative transitions would be required to reproduce the sigmoidal delay
+seen in the activation time course. However, because class A models only exhibit four
+transitions before opening, these models with any amount of cooperativity could
+never account for the observed sigmoidal delay. Class B and C models, with five
+transitions before opening, would only produce a sufficient sigmoidal delay if the rate
+of the forward transitions maintain a ratio of 1:1:1 :1:1. To produce this ratio, the rate
+of the four identical transitions would have to increase as activation proceeds so as to
+exactly compensate for the decreased number of allowed transitions (Vandenberg
+and Bezanilla, 1991). Furthermore, because the sigmoidicity is not significantly
+altered up to at least +140 mV, this ratio would have to be maintained over a wide
+range of voltages. Therefore, the rate and voltage dependence of the concerted
+transition would have to be quite similar to those of the identical transitions. If the
+concerted transition were voltage independent, as in the model of Zagotta and
+Aldrich (1990b), it would become rate limiting at large depolarized voltages and
+result in a significant loss in the sigmoidicity in the activation time course (Schoppa,
+McCormack, Tanouye, and Sigworth, 1991). These restrictions on the rates of the
+class B and C models are inconsistent with the results of reactivation and the effects
+of holding voltage on the activation kinetics (see previous paper, Zagotta et al.,
+1994). Therefore class A, B and C models could never completely account for all of
+the data presented in the previous paper.
+Class D and E models both require a minimum of eight transitions before opening,
+two in each subunit. In this respect, both models are quite capable of producing the
+sigmoidal delay seen in the activation time course. To estimate the forward rates for
+these models, we have fitted the activation time courses at depolarized voltages with
+the predictions of a scheme involving the independent action of four subunits, each
+of which must undergo two coupled transitions to open the channel. This scheme can
+be abbreviated as follows:
+a ~/ ]4
+R l --~ R 2 "--~A
+SCHEME
+V
+where et and ~/represent the rate constants of the first and second forward transitions
+respectively, R1 and R~ represent resting states and A represents the activated state
+for each subunit. When all four subunits are in the A state the channel is considered
+to be open. The rates of the reverse transitions are expected to be small at
+depolarized voltages and so were ignored. The fits of Scheme V to the activation time
+course with steps to between 0 and 50 mV is shown in Fig. 5 A. The rates that
+332 THE JOURNALOF GENERALPHYSIOLOGY* VOLUME103 * 1994
+produced these fits and those from other patches are plotted as a function of voltage
+in Fig. 5 B. Note that both rates increase with voltage with a roughly similar vohage
+dependence. This is expected because a similar voltage dependence will maintain a
+constant ratio between the rates, and therefore a constant sigmoidicity in this voltage
+range as required by the data. Single exponential functions were fitted to the voltage
+dependencies of the rates and are superimposed on the data in Fig. 5 B. One of the
+A 1400-
+1200-
+1000-
+&lt;
+~: 800-
+600-
+400-
+200 -
+B 10000
+o)
+rr
+1000
+i i i I ll0
+0 2 4 6 8
+Time (ms)
+
+2'o 4'o 6'o 8'o
+Voltage (mY)
+FIGURE 5. (A) The fits of
+Scheme V (see the main text) to
+the activation time course. The
+currents were elicited in re-
+sponse to voltage pulses to be-
+tween 0 and +50 mV from a
+holding voltage of -100 mV.
+The data were filtered at 10
+kHz and digitized every 20 I~s.
+The backward rates were as-
+sumed to be zero. All the sub-
+units are set to be in R~ at t =
+0. The fits were done on the
+data points up to 90% of the
+peak amplitudes because the
+very late phase of the activation
+time course was variable among
+the experiments. (B) Voltage
+dependence of the two forward
+rate constants in Scheme V.
+The ionic currents from five
+different patches were fitted
+with Scheme V. Values of the
+two forward rate constants are
+plotted and fitted with expo-
+nential functions. For the fast-
+est rate constant (unfilled sym-
+bols), its value at 0 mV was
+2,800/s and the equivalent
+charge was 0.32 electronic
+charges. For the other rate con-
+stant, they were 1,140/s and
+0.25 electronic charges.
+rate constants is 1,140 s-1 at 0 mV and increases e-fold per 100 mV, corresponding to
+an equivalent charge movement of 0.25 electronic charges. The other rate is ~ 2,800
+at 0 mV and increases e-fold per 80 mV, corresponding to an equivalent charge
+movement of 0.32 electronic charges. The solution to Scheme V is identical whether
+the faster rate corresponds to a or ~/. Nevertheless, as will be shown later, these
+different orientations of the rates predict very different gating current time courses.
+ZAGO'ITAETAL. ShakerPotassiumChannelGating III 333
+Deactivation Time Course and Voltage Dependence
+In the preceding discussion, we have analyzed the implications of the activation time
+course at depolarized voltages on the rates and voltage dependence of the forward
+transitions in the various models. In this section we analyze the implications of the
+deactivation time course on the reverse transitions in the models. The deactivation
+time course from seven different patches with repolarizing steps to -80 and -40 mV
+are normalized by their peak current amplitude and compared in Fig. 6, A and B,
+respectively. This figure illustrates the typical variability in deactivation time course
+A * -80 mV
+FIGURE 6. The deactivation time
+course from seven different patches at
+-80 mV (,4) and at -40 mV (B). The
+currents were scaled to the instanta-
+neous current amplitudes immedi-
+ately after the depolarizing pulses.
+The patches were depolarized to +50
+mV for 10 ms and then to -80 mV
+(A) or -40 mV (B). The data were
+filtered at 3 to 6 kHz and digitized
+every 34 p,s.
+1'0 2'0 4'o 5'0
+Time (ms)
+seen in different patches. Note that the tail currents at -80 mV were much more
+reproducible than those at -40 mV. This occurs because the channels are about 70%
+activated at -40 mV and the steady state activation is steeply dependent on
+membrane voltage. Therefore small differences in the voltage dependencies in
+different patches (-+5 mV) will cause large differences the steady state level of the tail
+currents. At -80 mV, however, much less variability is seen because the steady-state
+334 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+level of activation is virtually zero. Because of this variability, occasionally the
+parameters of the model had to be adjusted to fit particular experiments.
+The deactivation time course at hyperpolarized voltages is dominated by the
+transitions near the open state and has been examined both at the macroscopic and
+single-channel level. In the previous paper (Zagotta et al., 1994), it was found that
+macroscopic deactivation at hyperpolarized voltages (-160 to -50 mV) exhibits a
+nearly single exponential time course with a time constant that decreases e-fold per
+24 mV of hyperpolarization. From the analysis of single-channel currents in the first
+paper (Hoshi et al., 1993), this deactivation was found to reflect more than just the
+rate of the closing transition. Upon hyperpolarization, the channels opened and
+closed in bursts before entering an absorbing closed conformation. Both the burst
+durations and the open durations decreased with increasing hyperpolarizations. The
+voltage-dependence of the open durations and total open time during a burst
+suggested that the channel can undergo at least two types of closing transitions, as
+shown in the partial kinetic scheme below:
+AV
+...C ~ O~ 'Cf
+SCHEME Vl
+where ... C represents closed states in the activation pathway and Cf represent a
+shorted-lived closed state. Closures to Cf occurred with a rate that was virtually
+voltage-independent and were the predominant closures seen at depolarized volt-
+ages. Closures to ... C occurred with a rate that increased exponentially with
+hyperpolarization, ~ e-fold per 22 mV of hyperpolarization. The voltage-dependent
+closing transition becomes appreciable at hyperpolarized voltages and accounts for
+the voltage dependence of the macroscopic deactivation.
+Class A and B models as shown in Fig. 1 contain only one closing transition. To
+account for the voltage-dependence of the open durations and total open time
+during a burst, these models would have to be extended to include closures to states
+not directly in the activation pathway. This is summarized for a class A model in the
+scheme below:
+AV AV AV AV
+C 1 , 'C2&lt;~C3&lt;-~C4  *0  ,Of
+SCHEME VII
+where Cf represents a closed conformation not directly in the activation pathway. In
+Scheme VII the O ~ Cf rate is voltage-independent while the O ---, C4 rate increases
+e-fold per 22 mV, corresponding to 1.16 electronic charges moving between the open
+state and the transitions state to closing. From the analysis in the previous paper
+(Zagotta et al., 1994), it was estimated that the voltage dependence of the forward
+transitions corresponds to ~ 0.4 electronic charges moving between the closed state
+and the transition state to opening. Taken together, Scheme VII would contain only
+1.6 electronic charges moving for each subunit or a total of only 6.4 electronic
+charges moving for the activation transitions. This is significantly less than the 12 to
+16 electronic charges estimated for the activation transitions from the voltage
+ZAGOTTAETAL. Shaker Potassium Channel Gating HI 335
+dependence of the steady state probability of being open, and once again demon-
+strates that class A models are not adequate to account for channel activation.
+These problems are partially alleviated by the class B model summarized below:
+AVI AVI AVI AVI AV2
+C1 ~ ~ C2 ~ ~ C~ *----* C4 ~ ~ C5 &lt; ~ O ~ ) Cf
+SCHEME VIII
+where AV1 represents the voltage-dependence of the transition within each subunit
+and AV2 represents the voltage-dependence of the concerted transition. This model
+has previously been proposed to account for the gating currents in Shaker channels
+with a mutation near the $4 segment (Schoppa et al., 1992). To fit the voltage
+dependence of the steady state open probability and the deactivation kinetics with
+Scheme VIII, the concerted transition could move 1.6 electronic charges and each of
+the transitions within each subunit could move 2.6 to 3.6 electronic charges.
+However, in addition to not producing enough sigmoidal delay, Scheme VIII cannot
+account for the time course of the OFF gating currents for channels that have not yet
+opened, as shown below.
+The class C models provide a different interpretation of the deactivation transi-
+tions. Because this class of models contains multiple open states, the measured
+closing rates would represent a weighted sum of the closing rates from each of the
+open states. Furthermore, the closing rates from the lower open states, such as 04
+and O~ in scheme IV, would be expected to be faster than from 05. If the concerted
+transitions were voltage-independent, the open times would be voltage independent
+at depolarized voltages where the channels could close predominantly from 05, and
+would decrease at more hyperpolarized voltages, where the channels would close
+more frequently from the lower open states. The class C models, therefore, quite
+naturally account for the nonexponential voltage-dependence of the open times
+without invoking a closed state not in the activation pathway. However, as mentioned
+earlier, these models would predict multiple components to the open time distribu-
+tion, which were not observed. In addition, the large value off estimated from fits to
+the P0 vs voltage relation might preclude the occurrence of the lower open states at
+only moderately hyperpolarized voltages.
+The class D and E models both contain a second transition in each subunit that is
+required for channel opening. However the class D model as shown in Fig. 1 contains
+only one closing transition. As for class A and B models, this model would have to be
+extended to include closures to states not directly in the activation pathway to
+account for the voltage-dependence of the open durations and total open time
+during a burst. The class E models afford a simple explanation for the nonexponen-
+tial voltage-dependence of the open times. In these models the open channel can
+close in either of two ways, by the reverse of the first transition or by the reverse of the
+second transition. If the second transition is voltage-independent, the open times
+would be voltage independent at depolarized voltages, where the channels would
+close by the second transition, and would decrease at more hyperpolarized voltages,
+where the channels would close by the voltage-dependent first transition. However, as
+for class A models, the voltage dependence of the reverse of the first transition is not
+336 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+adequate to account for the total voltage dependence of activation. Therefore, for
+these models, it seems likely that both transitions of each subunit would have to carry
+a significant amount of charge, as already suggested for the voltage-dependence of
+the forward transitions in Fig. 5.
+ON Gating Current Time Course
+The rate of the transitions among closed states away from the open state can be
+investigated by analyzing the time course of the ON gating currents. As shown in the
+previous paper (Zagotta et al., 1994), the gating currents above -20 mV exhibit a
+small rising phase or plateau followed by an exponential decay. It has been shown
+that a rising phase of the ON gating currents can arise as an artifact in the protocol to
+subtract linear capacitance (Armstrong and Bezanilla, 1974; Stuhmer, Conti, Stocker,
+Pongs, and Heinemann, 1991). However, we have observed a similar rising phase
+with several different subtraction protocols (see methods in previous paper [Zagotta
+et al., 1994]) and therefore believe that it did not arise entirely from improper
+subtraction of linear capacitance. This rising phase has often been interpreted to
+indicate nonindependent, or cooperative, gating among the subunits during the
+activation transitions (Perozo, Papazian, Stefani, and Bezanilla, 1992; White and
+Bezanilla, 1985). The time course of these gating currents can be approximated by a
+class A, B, or C model where the relative rates of the forward transitions in each
+subunit are adjusted so that a slower voltage-dependent transition is followed by
+more rapid voltage-dependent transitions (Perozo et al., 1992). Even without
+cooperative interactions among subunits, class D and E models can exhibit a rising
+phase of the ON gating current, as shown for a class D model later. Alternatively, a
+rising phase of the ON gating currents can be produced by a more weakly
+voltage-dependent transition followed by a more strongly voltage-dependent transi-
+tion.
+OFF Gating Current Time Course
+The rate of the reverse transitions among closed states away from the open state can
+be investigated by analyzing the time course of the OFF gating currents at hyperpo-
+larized voltages for channels that have not been allowed to reach the open state. As
+shown in the previous paper (Zagotta et al., 1994), this rate can be estimated by
+measuring the OFF gating currents after short pulses to +50 mV or after longer
+pulses to between -60 and -20 mV. Both methods produce OFF gating currents at
+- 100 mV with roughly a single exponential time course with a time constant of ~ 0.5
+ms. This indicates that the rate limiting step for return of the gating charge in
+channels that have not yet opened is ~ 2,000 s-1 at -100 mV, markedly faster than
+the rate of closure of open channels (about I000 s-1 at -100 mV in our standard
+solution).
+A rate of 2,000 s-1 at -100 mV, however, is much slower than is expected for class
+A, B, and C models based on the steady-state properties discussed earlier. If many of
+the transitions before opening represent single independent and identical transitions
+in each subunit, as in class A, B, and C models, the rate of these OFF gating currents
+is a direct measure of the rate of the reverse transition for each subunit. AS shown in
+Fig. 3, the class A model in Scheme I can quite readily account for the steady state P0
+ZAGOTI'AETAL. ShakerPotassiumChannel Gating 1H 337
+vs voltage data. The equilibrium constant, K, for the elementary transition in this
+model is given by the following equation:
+K = - (4)
+[3
+where ot is the rate of the forward transition and [3 is the rate of the reverse transition
+in each subunit. K was assumed to be exponentially dependent on voltage with
+K-100 = 0.0011. a was estimated in the previous paper (Zagotta et al., 1994) to be
+~ 1,000 s-1 at 0 mV and increased e-fold per 60 inV. Extrapolation of this estimate
+down to -100 mV gives a-100 = 190 s-l. Substitution of K-100 and a-100 into Eq. 4
+gives [3-100 = 1.7 x 105 s-a. Note that this predicted value of f3-100 is significantly
+faster than the rate of 2,000 s-l measured from the OFF gating currents. Further-
+more, for class B and C models, Schemes II and IV respectively, the equilibrium
+constant for the concerted conformational change, L, is generally greater than K,
+resulting in an even greater predicted value for [3-100. While we cannot rule out the
+possibility that the extrapolations for estimating K_ 100and et_100from more depolar-
+ized voltages may be in error, this error would have to be quite significant to account
+for the large discrepancy between the predicted and measured values of [3-100. This
+analysis suggests that, relative to independent and identical transitions, the gating
+charge is slowed in its rate of return even before the channel opens, and becomes
+even further slowed after opening. This behavior might be explained by adding
+cooperativity for the subunit transition in class A, B, or C models, however, as shown
+below, is more naturally accounted for by class D models.
+A Class D Model Can Account for Most of the Channel Behavior
+For a model to be successful it must be able to simultaneously fit the data from a
+number of different types of experiments. While class A, B and C models in Fig. 1 can
+be made to fit many individual steady state or kinetic experiments, the same set of
+rate constants cannot simultaneously fit all of these data. If the rate constants are
+constrained to fit the voltage-dependence of steady state activation, then these
+models cannot adequately account for many of the kinetic measurements, including
+the following: (a) the sigmoidal delay in the activation time course; (b) the voltage
+dependence of deactivation; (c) and the time course of the gating currents for
+channels that have not yet opened. As we have discussed above, however, models with
+two voltage-dependent conformational changes, classes D and E, are well suited to
+explain these data. In this section, we will present a class D model that can account
+for virtually all of the steady state and kinetic behavior that we have discussed.
+A model that is consistent with the data is a class D model in which the channel
+requires two voltage-dependent conformational changes in each of its subunits to
+open and, once open, can undergo a transition to the relatively unstable closed
+conformation Cf. This model is summarized in Fig. 7 in both an abbreviated and
+more complete form and is outlined in more detail in the appendix. The gating of
+the different subunits is considered to be independent except for the Cf state and a
+slower first closing transition. The first closing transition is slowed by the factor O. If
+each rate constant is assumed to be exponentially dependent on voltage, this model
+possesses nine free parameters for the transitions occurring before opening. The
+338
+RI~ R2~ A
+,:, R x_E__.
+RI~ 2"--~-- A .
+RI~ R2---E-- A
+y
+R ~ R2~ A
+THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+4a 3~ 2~x
+" C2- 21~" C3- 31~ " C4 - 41~" C5
+30~ 20t a
+co-- c,.T
+2(z
+- C, C,o--~ C,, ~ C,~
+C13~ C~4
+0
+1l
+Cf
+FIGURE 7. A class D model consistent with the experimental data. The model is shown in an
+abbreviated form (left) showing conformational changes of each of the four subunits, and in a
+complete form (right) showing the conformational changes in the channel.
+values of these parameters that produce acceptable fits were ascertained from the
+data discussed above and are presented in Table I. The P0 vs voltage relation
+established the total voltage dependence of the transitions and the voltage at which
+half of the channels were open. The rate and voltage dependence of the forward
+transitions were estimated from the time course of activation at depolarized voltages
+(Fig. 5). The rate and voltage dependence of the reverse transition out of the open
+state were estimated from the time course of deactivation. Finally, the time course of
+the OFF gating currents for channels that have not opened, estimated from short or
+low voltage pulses, established the value of 0.
+In addition, the model contains three free parameters for the transitions after
+opening, the O ~ Cf rate, the Cf --~ O rate, and the voltage dependence of the Cf
+O rate (the O ~ Cf rate was considered to be voltage-independent). These parameters
+were determined from an analysis of the single-channel kinetics as discussed in the
+TABLE I
+Summary of the Rate Constants for the Model in Fig. 7
+Rate constant ko zk
+k s-t e- charges
+a 1120 0.25
+I~ 373 1.6
+"t 2800 0,32
+21.2 1.1
+O ~ Cf 600 0
+Cf ---*O 3800 0.17
+The variables are defined in the Appendix. The value of 0 is 9.4.
+ZAGOTrA ET AL. Shaker Potassium Channel Gating HI 339
+first paper (Hoshi et al., 1994). While in the first paper we suggested that the
+Cf ~ 0 rate had very little voltage-dependence, we find that a slight voltage
+dependence (e-fold per 150 mV, corresponding to 0.17 electronic charges) provides
+a possible explanation for the difference in the P0 vs voltage relation measured from
+pulse and tail current data. This degree of voltage dependence is consistent with the
+fast component of the closed durations (see Fig. 9).
+Steady state Po. The equilibrium estimate of P0 vs voltage for this model
+produces a nice fit to the steady state P0 vs voltage data, as shown in Fig. 3. For this
+fit to the steady state P0 vs voltage data measured from tail currents, the Cf state has
+been omitted for the reason discussed below. In the previous paper (Zagotta et al.,
+1994) we have estimated the steady state P0 in two ways: from the current during a
+depolarizing voltage pulse and from the tail current after the voltage pulse. These
+two measurements yielded somewhat different estimates for the steady-state P0 vs
+voltage relation. We suggested that the difference may be due, in part, to an error in
+the estimate of the single-channel current at the hyperpolarized voltages. Here, we
+suggest the alternative explanation that a small voltage dependence in the Cf ~ 0
+transition can account for most or all of the difference. Fig. 8 A shows the probability
+time course calculated for the model in Fig. 7 using a similar pulse protocol to that
+used to generate the steady state P0 vs voltage data. Measurements of the probability
+at the end of the first pulse, and 0.5 ms after the beginning of the tail pulse were
+normalized to the probabilities at 0 to 50 mV and plotted against the first pulse
+voltage in Fig. 8 B, along with the experimental data measured in a similar manner.
+Notice that, like the experimental data, the calculated probabilities at the end of the
+first pulse exhibit a shallow increase at more depolarized voltages that is not present
+in the calculated probabilities 0.5 ms after the beginning of the tail pulse. The
+difference results from a dependence of the early time course of the tail currents on
+the pulse voltage. The small voltage dependence to the equilibrium between the
+open state and Cfwould produce a small increase in the P0 measured from the pulse
+currents at depolarized voltages. This small increase would not be present in the P0
+measured from the tail currents because of a rapid equilibration between the open
+state and Cf during the tail currents. This explanation suggests that the steady state
+P0 vs voltage relation measured from the pulse represents the equilibrium distribu-
+tion of the entire model, while the steady state P0 vs voltage relation measured from
+the tails reflects the equilibrium distribution of the model excluding the Cf state.
+Consistent with this suggestion, the equilibrium distribution of the model without the
+Cf state provides a good fit to the steady state P0 vs voltage data measured from tail
+currents (Fig. 3).
+Single-channel properties. The single-channel behavior is adequately described by
+the model in Fig. 7. The addition of the Cf state after opening predicts a partial
+kinetic scheme for transitions around the open state much like Scheme VI. There-
+fore, the distribution of open durations will be single exponential with a time
+constant that is nearly voltage-independent at depolarized voltages and decreases at
+hyperpolarized voltages. The predicted distributions were corrected for missed closed
+events by the method of Blatz and Magleby (Blatz and Magleby, 1986 see Hoshi et
+al., 1994) and superimposed on the distributions of open durations between -90 and
++50 mV in Fig. 9A. The open durations at -90 mV were measured in the presence
+340 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+of 140 mM K+ in the external solution to permit single-channel openings to be
+visualized at these hyperpolarized voltages. The predicted distributions of open
+durations accurately describes the nearly voltage-independent open durations be-
+tween -50 and +50 mV, where the closing transitions 0 -&gt; Cr are dominant. Below
+-50 mV, the decrease in the open durations seen in the data is reproduced in the
+model because the voltage-dependent closing rate 48/0 becomes appreciable at
+hyperpolarized voltage.
+I
+0.08
+1.0-
+0.8-
+0.6-
+0.4-
+0.2-
+0.0
+0.00
+1,0-
+0.8-
+'~ 0.6-
+E o
+I:]..
+"-o
+n 0.4-
+0.2
+0.0
+I I t
+0.02 0.04 0.06
+Time (s)
+I I
+0.10 0.12
+"[ I I
+-60 -40 -20 0
+Voltage (mY)
+FIGURE 8. (A) The time
+course of the probability that
+the channel is open simulated
+by the model shown in Fig. 7.
+The model parameter values
+were set as in Table I. (B) Volt-
+age dependence of the experi-
+mentally observed and simu-
+lated normalized open
+probability. The observed val-
+ues were obtained as described
+in the previous paper (Zagotta
+et al., 1994). The filled symbols
+were obtained from the tail cur-
+rents measurements and the
+unfilled symbols were from the
+peak current measurements
+during the pulse. The smooth
+curve fitted to the pulse data
+was measured from the open
+probabilities of the simulated
+currents in A during the depo-
+larizing pulse. The smooth
+curve fitted to the tail data was
+measured from the open prob-
+abilities of the simulated cur-
+rents in A, 0.5 ms after the
+depolarization pulse. Both of
+the open probability vs voltage
+curves from the model were
+normalized to one at +50 mV.
+Fig. 9 B shows the distribution of closed durations for the model, after correction
+for missed events, compared to the data between -40 and +50 mV. As discussed in
+the first paper (Hoshi et al., 1994), the distribution of closed durations at depolarized
+voltages contains at least two exponential components, one with a fast time constant
+( ~ 0.3 ms) and one with an intermediate time constant (~ 3 ms). The fast component
+of the closed durations in the model is determined from the weakly voltage
+dependent Cf ~ O rate and provides a reasonable description of the data. However,
+the model does not exhibit a significant intermediate component, particularly at
+depolarized voltage. In the first paper (Hoshi et al., 1994) we argued that this
+ZAGOTTAETAL. Shaker Potassium Channel Gating III 341
+intermediate component must arise, in part, from a closed state, designated Ci, that is
+not always traversed in the process of activation. While the model in Fig. 7 contains
+many closed states that are not always traversed in the process of activation, the
+characteristic closed durations produced by these states at depolarized voltages are
+A
+.oI -.mv~ ~
+oI o
+m
+v ~ ,o~ +somv ~r~
+o o . , , , o , . o * o * *
+0,1 1 10 100 0.1 1 10 10:)
+Open Duration (ms) Open Duration (ms) Open Duration (ms)
+B
+lOOJ J ~ 1501
+got /I \ o.
+" 0 . * . 0 . n q
+0,1 1 10 100 0.1 1 10 100
+Closed Duration (ms) Closed Duration (ms)
+C
+0 .X..IFI .
+0.1 1 10 100
+Closed Duration (ms)
+,.o
+I _- o.,.o!
+~o.8 0.8 F
+-- 0.6
+i
+0.6 40 mV 0.6 0 mV 0.4
+0.4 0.4
+0.2 0.2 0.2
+0.0 , , 0.0 , , , .,~ 0.0
+0 10 20 ~ ~ 50 0 10 ~ ~ ~ 50 0
+~me (ms) Time (ms)
++50 mV
+I 0
+~10 I I I
+1 30 40 50
+Time (ms)
+FIGURE 9. (A) Comparison of the observed open duration distributions and those predicted
+by the model in Fig. 7. The model parameter values were set as in Table I. The single-channel
+data were obtained as described earlier (Hoshi et al., 1994). The openings at 0 and +50 mV are
+obtained from the same patch using the standard low K+ external solution. The histogram at
+-90 mV was obtained from the tail openings in the presence of 140 mM K+ in the external
+solution. The smooth lines represent the model predictions using the above parameters with
+the corrections for missed events as described by Blatz and Magleby (1986). (B) Comparison of
+the observed closed durations and those predicted by the model shown in Fig. 7. The
+experimentally observed values were obtained as described in A. The model parameter values
+were set as in Table I. The smooth lines represent the model predictions for the closed
+durations after correction for missed events (Blatz and Magleby, 1986). (C) Comparison of the
+observed first latency distributions (thick lines) and those predicted by the model (thin lines)
+shown in Fig. 7. The observed first latencies were obtained as described (Hoshi et al., 1994).
+The measured first latency distributions were scaled to correct for the small number of the
+sweeps which failed to elicit any opening because inactivation was outside of the scope of the
+model.
+all considerably smaller and more voltage-dependent than the intermediate compo-
+nent of the distribution of closed durations. Therefore, the Ci state is likely to be
+distinct from any of the closed states in the model of Fig. 7, and therefore closures
+from the Ci state are not present in the calculated distributions. Transitions to the Ci
+342 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+state might occur from the Cf state or directly from the open state. The channel
+might additionally enter the Ci state from one of the other closed states in the
+activation pathway. Because closures with an intermediate duration were relatively
+infrequent compared to the rapid closures to the Cf state, and because of uncertainty
+in the coupling of the Ci state or states to the other states, we have not included Ci in
+the model of Fig. 7.
+The model also fits the distributions of first latencies between -40 and +50 mV, as
+shown in Fig. 9 C. The relative absence of very short latencies in both the data and
+the model is indicative of the requirement for many conformational changes before
+opening. In addition, the model accurately reproduces the decrease in the first
+latencies with increased depolarization due to the voltage dependence of the
+conformational changes in the activation pathway.
+Macroscopic activation. The model in Fig. 7 also provides good fits to the
+macroscopic activation time course over a wide voltage range. Fig. 10 A plots the fits
+to the activation time course during steps to voltages between -50 and +50 mV on a
+fast time scale. To fit these macroscopic currents, the probability time courses
+calculated from the model were multiplied by a driving force term that increased
+linearly with voltage and reversed at -75 mV. While this reversal potential is more
+positive than the Nernst potential for potassium (-110 mV), it provides a good
+estimate of the single-channel current amplitude between -40 and +50 mV. Fig.
+10 B shows the fits between -50 and -20 mV on a slower time scale. Because of a
+nonlinear open channel current-voltage relation in this voltage range, these calcu-
+lated currents were individually scaled to fit the corresponding data. The model is
+not only able to reproduce the voltage-dependence of the activation time course, but
+is also able to reproduce the large decrease in sigmoidicity at hyperpolarized
+voltages. In the previous paper (Zagotta et al., 1994), this decrease in sigmoidicity
+was shown by scaling the current levels and the time scales of the different
+macroscopic activation time courses so that the rates of rise of the currents at half
+maximal amplitude were equal. Fig. 10 C shows the results of this normalization
+procedure on the model predictions for voltage steps to -50, -40, 0, +50, and
++100 mV. The sigmoidicity is significantly less at -50 and -40 mV than at
+depolarized voltages, and the sigmoidicity is unchanged between 0 and + 100 inV.
+These predictions are directly comparable to the results shown in Figs. 13 and 14 of
+the previous paper (Zagotta et al., 1994).
+Macroscopic deactivation. The model provides reasonable fits to the time course
+of deactivation at hyperpolarized voltages. Deactivation was measured from tail
+currents during hyperpolarized steps to voltages between -40 and -120 mV after 10
+ms pulses to +50 mV. In Fig. 11, the tail currents were scaled and overlaid on the
+model predictions calculated using the same pulse protocol. The model reproduces
+the general time course and voltage dependence of the deactivation. However, the
+tail currents appeared to have a more double-exponential time course than the
+model predicts. The double exponential deactivation time course can arise in part
+from the closed state Ci, discussed in Hoshi et al., (1994), which is not present in the
+model of Fig. 8. In addition, the model predicts a small rapid component in the tail
+currents that would generally be too fast to observe experimentally. This results from
+the rapid relaxation of the equilibrium between the open state and Cf due to a small
+ZAGOTrAETAL. Shaker Potassium Channel Gating 111
+A 1200
+1000
+800
+600
+0 400
+20O
+0 "
+B 500
+400
+&lt;
+,~ 300
+c-
+L_
+o
+0 1 2 3 4 5
+Time (ms)
+200
+100-
+0
+0
+I I I I
+10 20 30 40 50
+Time (ms)
+C
+-50, -40 m ~ ~ + 1 0 0 mV
+#
+343
+FIGURE 10. (A) Comparison
+of the observed activation time
+courses and those predicted by
+the model shown in Fig. 7. The
+currents were elicited in re-
+sponse to voltage pulses to be-
+tween -50 and +50 mV in in-
+crements of 10 mV from a
+holding voltage of -100 mV.
+The data were filtered at 10
+kHz and digitized every 10 I~s.
+To calculate the open probabil-
+ity curves, the probability of be-
+ing in C~ was set to 1.0 at time
+t = 0. A linear single-channel
+current-voltage relationship
+(i(V)) with the reversal voltage
+of -75 mV was assumed. (B)
+Comparison of the observed ac-
+tivation time courses at -50 to
+-20 mV and those predicted
+by the model in Fig. 7. The
+currents were elicited in re-
+sponse to voltage pulses to be-
+tween -50 and -20 mV in in-
+crements of 5 mV from a
+holding voltage of -100 inV.
+The simulated currents were
+scaled to match the experimen-
+tally observed currents because
+of the nonlinear i(V) in this
+voltage range. The data were
+filtered at 1 kHz and digitized
+every 400 I~s. (C) Sigmoidicity
+of the ionic current time course
+predicted by the model in Fig.
+7. The currents at -50, -40, 0,
++50, and + 100 mV were simu-
+lated and normalized to com-
+pare the sigmoidicity as de-
+scribed in the main text and
+also in the previous paper
+(Zagotta et al., 1994).
+amount of voltage-dependence in the Cf ~ O transition. This phenomenon was
+suggested above to be responsible for the differences in the P0 vs voltage relations
+measure from the pulse current and from the tail current.
+Gating currents. Fig. 12 A shows the fits of the model to the gating currents
+during steps to voltages between -80 and +40 mV followed by steps to -100 mV.
+344 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+Both the ON and OFF gating currents have been scaled by a constant factor
+equivalent to the number of channels in the patch. The general time course of the
+ON gating currents is well described by the model. In particular, the model predicts
+a rising phase in the ON gating currents with 8-ms steps to voltages above -20 inV.
+The predicted rising phase has a similar time course and voltage dependence to that
+seen in the data. A rising phase has often been interpreted to indicate nonindepen-
+dent, or cooperative, gating among the subunits during the activation transitions.
+However, in this model, it is arising from multiple voltage-dependent transitions
+occurring in a single subunit. The nonindependence imposed by the slower first
+closing transition has virtually no effect on the ON gating currents at depolarized
+voltages. The steady state charge movement was estimated by integrating the ON
+gating currents for 16 ms after subtracting off any apparent steady state current at 16
+ms. The data, normalized to the charge movement at depolarized voltages and
+averaged from 19 patches, are plotted as a function of voltage and compared to the
+model predictions in Fig. 12 B. The model provides a good description of the voltage
+dependence of the steady state charge movement.
+1.0 -40 to -80 mY, and -120 mV
+0.8
+0.6
+0.4
+0.2
+0.0 [ I I I I I
+0 10 20 30 40 50 60
+Time (ms)
+FIGURE 11. Comparison of the ob-
+served deactivation time course and
+the predictions of the model in Fig. 7
+(smooth curves). The tail currents were
+recorded at -40, -50, -60, -70,
+-80, and -120 mV (from right to
+left) after 10 ms pulses to +50 mV.
+The data were filtered at 6 kHz and
+digitized every 34 p~s.The data were
+scaled to fit the model's prediction for
+decays in the open probability.
+The amplitude and voltage dependence of the forward transitions were determined
+from the time course of activation at depolarized voltages using fits of Scheme V. One
+of the rates was 1,000 at 0 mV and increased e-fold per 100 mV, whereas the other
+rate was 2,800 at 0 mV and increased e-fold per 80 mV. However, which rate
+corresponded to a and which corresponded to 7 was not determined because the
+solution to Scheme V depends identically on {x and ~/. Fig. 13 A shows the voltage
+dependence of the macroscopic activation time course for the model in Fig. 7, where
+the slower rate corresponds to the first transition in each subunit, and for a model
+where the ~t and "yrates have been reversed. Changing the orientation of the a and ~/
+rates necessitated changing the amplitude of the reverse rates as well to maintain fits
+to the steady state P0 vs voltage relation. As expected, these two models predict a very
+similar activation time course and voltage dependence, especially at depolarized
+voltages. Nevertheless, they predicted very different gating current time courses. Fig.
+13 B shows the predicted ON gating currents for the model in Fig. 7, as already
+shown in Fig. 12 A, while Fig. 13 C shows the predictions for the model where the e
+and ~ rates have been reversed. Reversing the ct and -/rates results in gating currents
+ZAGO'ITAETAL. Shaker Potassium Channel Gating II1 345
+that are much faster and devoid of a rising phase. Clearly these currents would not fit
+the data in Fig. 12 A, and the orientation of the rates shown in Fig. 7 is preferable.
+The model in Fig. 7 also fits the OFF gating currents and their dependence on the
+voltage and duration of the depolarizing pulse. To fit the time course of the OFF
+gating currents for channels that have reached the open state the value of 0 had to be
+altered somewhat to account for the slower deactivation kinetics in the gating current
+solutions as discussed in the previous paper (Zagotta et al., 1994). After 8-ms pulses
+to voltages below -20 mV, both the data and the model exhibit larger and faster
+OFF gating currents, resulting from channels that have not reached the open state
+(Fig. 12 A ). The model predicts a very rapid component to these off gating currents
+A 300-
+~- 200-
+o.
+v
+= 100 -
+0 O-
+c
+(9 -100-
+-200
+0
+e-
+o
+rr
+* .. , . . . . . . ,7 ....... , ...... " ' ' ' ' '
+-80 to +40 mV F" .100 mV
+' I ' I ' I ' I
+0 4 8 12 16
+Time (ms)
+1.0- _ / ~
+0.8-
+0,6-
+0.4-
+0.2-
+O.O-
+t
+-100 -50
+Voltage (mV)
++ T.tlt
+FIGURE 12. (A) The experimentally
+observed gating currents and the pre-
+dictions of the model in Fig. 7 (smooth
+curve). The gating currents were elic-
+ited in response to voltage steps to
+-80 mV to +40 mV in increments of
+40 mV from the holding voltage of
+-100 inV. The gating currents were
+measured as described in the previous
+paper (Zagotta et al., 1994). The leak
+holding voltage was +50 inV. The
+data were filtered at 8 kHz and digi-
+tized every 16 V.s.The model param-
+eters are described in Table I except
+that the closing rate was slowed by a
+factor of 4 by setting 0 = 43. (B)
+Voltage dependence of the integrated
+ON charge movements. The smooth
+line represent the prediction of the
+model shown in Fig. 7. The ON gat-
+ing currents during 16 ms pulses were
+integrated and normalized to the
+charge movement at depolarized volt-
+ages.
+which will be markedly reduced due to filtering and has been cut off in Figs. 12 A and
+14. Fig. 14 shows that both the data and the model exhibit larger and faster OFF
+gating currents following only 1 ms pulses to +50 mV. Once again, these OFF gating
+currents arise from channels that have not yet opened, and their time course is quite
+well described by the model. As discussed above, the time course of the OFF gating
+currents for channels that have not yet opened is significantly slower than expected
+for models in the classes A, B, or C. The class D model in Fig. 7 is able to produce
+these slow OFF gating currents by allowing the gating charge in each subunit to
+become locked in by the second transition in each subunit. Therefore, the reverse
+rate for the second transition becomes rate limiting for the return of the gating
+346 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103. 1994
+charge for channels that have not yet opened. Furthermore, once the channel opens,
+the gating charge becomes further slowed by the slow first closing transition.
+Reactivation. The rate of channel reactivation was measured by first applying a
+depolarizing pulse to open the channels, then a brief hyperpolarizing pulse to close a
+f
+f
+//
+0 1 2 3 4 5
+Time (ms)
+FIGURE 13. (A) Time course
+of the activation predicted by
+the model shown in Fig. 7. The
+currents were simulated in re-
+sponse to voltage pulses to -50
+to +50 mV in increments of 10
+mV. The probability of the
+channel being in C~was set to 1
+at time t = 0. At each voltage,
+two sweeps were shown. One
+sweep was simulated with the
+slower rate corresponding to
+the first transition in each sub-
+unit as described in Table I and
+the other sweep was simulated
+using the slower rate corre-
+sponding to the second transi-
+tion (a and ~/ values were re-
+versed). (B) ON gating currents
+simulated in response to volt-
+age pulses to -80 to +40 inV.
+The currents were simulated as-
+suming that the first of the two
+transitions in the model shown
+in Fig. 7 is the slowest as de-
+scribed in Table I. (C) ON gat-
+ing currents simulated in re-
+sponse to voltage pulses to -80
+to +40 inV. The model param-
+eters were as in Table I except
+that ~t and ~/ values were re-
+versed.
+fraction of the channels, and finally a second depolarizing pulse to reopen the closed
+channels. The reactivation time course represents a sensitive probe of the gating
+kinetics. To fit the reactivation data, a model must predict the distribution of
+channels among the closed states at each moment during the deactivation process at
+ZAGOTrAETAL. Shaker Potassium Channel Gating III 347
+hyperpolarized voltages, and predict the time course of opening from each of these
+initial distributions at depolarized voltages. Fig. 15 A shows the fits of the model in
+Fig. 7 to the reactivation time course after hyperpolarizing pulses to -70 mV of
+different duration. For these fits the predicted currents for each voltage step were
+scaled to account for the change in the driving force. Because the tail currents for this
+particular experiment were somewhat slower and the activation kinetics somewhat
+faster than the average behavior used to estimate the rate constants in the model of
+Fig. 7, the values of some of the rate constants were adjusted somewhat for these fits,
++50 mV
+_J 1 I I I -100 mV
+,,
+FIGURE 14. Observed and simulated
+OFF gating currents following voltage
+pulses to +50 mV for 1, 2, 3, and 4
+ms from the holding voltage of - 100
+mV. The simulated gating currents
+are shown using the bold line. The
+gating currents were recorded as de-
+scribed in the previous paper (Zagotta
+et al., 1994). The data were filtered at
+8 kHz and digitized every 18 I~S.The
+gating currents were simulated using
+the parameters in Table l except that
+the closing rate was slowed by a factor
+of 4 by setting 0 = 43.
+300 pA
+1 ms
+as described in the figure legend. After very short hyperpolarizing pulses to -70 mV,
+both the data and the model undergo rapid reactivation. In the model, this
+reactivation is occurring from two different pathways. Most channels reactivate from
+the state labeled Cl3 in Fig. 7, requiring a single subunit to undergo two conforma-
+tional changes. A smaller fraction of channels reactivate from the Cf state. With
+longer hyperpolarizing pulses, the reactivation time course of both the data and the
+model becomes appreciably sigmoidal. Furthermore, the sigmoidal character is
+occurring well before deactivation is complete. This is shown for the model in Fig.
+348 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+15 B by shifting the reactivation curves along the time axis to equate the final phases
+of their activation time courses. The sigmoidal character seen after moderate
+hyperpolarizations reflects a first closing transition that is slower than expected for
+independent subunits and is directly comparable to that seen in the data (Fig. 16 B of
+A 10000-
+8000-
+6000-
+4000-
+2000-
+0
+0 10 2~0 30
+Time (ms)
+'o
+8000 -
+6000 -
+4000-
+2000
+0 i ~ 1~2
+Time (ms)
+FIGURE 15. (A) Comparison of the observed and simulated ionic current reactivation time
+course. The currents were elicited in response to voltage pulses to +50 mV for 10 ms, then to
+-70 mV for different durations (1 to 20 ms) and back to +50 mV. The data were filtered at 4
+kHz and digitized every 20 I~s. The currents were simulated using the parameters described in
+Table I except that a = 1,261, [3 = 420, ~ = 4,000, and O = 10.9. This adjustment was
+necessary as the particular tail shown is slower than the average tail currents. The simulated
+data were scaled to account for the driving force. The probability of the channel being in C~ was
+set to 1 at time t = 0. (B) Comparison of the sigmoidal characteristics of the currents during the
+reactivation. The currents were simulated as in A. The currents simulated during the second
+depolarizing pulse to + 50 mV following hyperpolarizing pulses to -70 mV were shifted along
+the time axis to match the latter phase of the reactivation. (C) Voltage dependence of the
+reactivation. The currents were elicited in response to voltage pulses to +50 mV for 5 ms, then
+to -65 mV for 1 ms and to -20 to +140 mV in increments of 20 mV. The currents were
+filtered at 10 kHz and digitized every 10 p.s. The currents were simulated using the parameters
+described in Table I except that a = 1,361 s-1 and [3 = 453 s-1.
+the previous paper [Zagotta et al., 1994]). The voltage dependence of the reactiva-
+tion time course after short hyperpolarizing pulses was examined by varying the
+voltage of the second depolarizing pulse. Fig. 15 C shows that the model faithfully
+reproduces the reactivation time course between -20 and + 140 mV.
+ZAGOTTAETAL. ShakerPotassium Channel Gating llI 349
+Effect of holding voltage on the time course of reactivation. The model was also tested
+for its ability to predict the effect of holding voltage on the time course of activation.
+This experiment, originally done by Cole and Moore (Cole and Moore, 1960) for
+squid potassium channels, probes the equilibrium distribution of the channels among
+the closed states at different voltages. Fig. 16A shows the model's predictions of the
+macroscopic activation time course for voltage steps to 0 mV from holding voltages
+between -125 and -45 mV. Like the experimental data shown in Fig. 5 B of the
+A
+l I I I I
+1 2 3 4 5
+Time (ms)
+C
+10
+&gt;=
+tr
+1.o ~,
+0.8-
+0.6-
+0.4-
+0.2-
+0.0
+- 120
+=.  i
+i
+i
+-1 o '
+-40
+Voltage (mV)
+FIGURE 16. (A) The activation time course at 0 mV predicted by the model shown in Fig. 7
+with different holding voltages (-100 to -40 mV in increments of 10 mV). From left to right,
+the data were simulated with a holding voltage of -40 to -100 mV. The time courses were
+simulated using the parameters described in Table I. (B) The simulated currents shown in A are
+shifted along the time axis relative to the record simulated with the holding voltage of - 100 so
+that the half maximal amplitude times coincide. The delay time is defined as the time required
+for the superimposition. (C) The relative delay time as defined in A as a function of the holding
+voltage. Delay time measured with different holding voltages were normalized. The continuous
+line shows the prediction of the model shown in Fig. 7. The dashed line shows the prediction of
+the model shown in Fig. 17.
+previous paper (Zagotta et al., 1994), the more depolarized holding voltages cause a
+decrease in the delay associated with the activation process. This decrease in delay
+arises because, at more depolarized holding voltages, many of the channels reside in
+closed states along the activation pathway nearer to the open state and therefore
+require fewer conformational transitions before opening. In Fig. 16 B the activation
+time course is shifted along the time axis so that the times to half maximal current
+coincide. Like the experimental data shown in Fig. 5 C of the previous paper
+350 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+(Zagotta et al., 1994), the activation time courses overlay nearly perfectly with holding
+potentials below -50 mV, hut are somewhat slower with more depolarized holding
+potentials.
+The voltage dependence of the decreased delay, however, is different between the
+data and the model. Fig. 16 C plots the delay to half maximal current, normalized to
+the delay at - 125 mV, as a function of holding voltage from several different patches
+and from the model in Fig. 7 (solid line). Clearly the data begins to develop a
+decrease in the delay at much more hyperpolarized voltages than the model. This
+suggests that, at these hyperpolarized voltages, the channels are distributed in closed
+states much nearer to the open state than the model predicts. This behavior might
+suggest some form of non-independent gating between the subunits beyond just a
+slow first closing transition. In fact model features that appear as a form of
+cooperativity, such as a concerted final transition or a slow first closing transition,
+cause the equilibrium distribution of the channels to be even more biased away from
+the open state at hyperpolarized voltages. For example, the cooperative model in
+Scheme III becomes more like a simple two state model between CI and O as the
+cooperativity factor qbis increased above 1.
+The discussion above suggests that the voltage dependence of the Cole-Moore shift
+might be produced by a model like Scheme III where the cooperativity factor qb is
+decreased below 1, a form of negative cooperativity. A possible physical basis for such
+a scheme would be if the charge movement associated with the voltage-dependent
+conformational transitions in one suhunit electrostatically inhibited the charge
+movement in other suhunits. If all of the subunits influenced each other equally, than
+the equilibrium constant for each transition would be decreased by a constant
+cooperativity factor for each subunit that has already changed conformation, similar
+to Scheme III for a class A model. Furthermore, if the interactions do not influence
+the amount of charge movement before and after the transition state, then the kinetic
+rate constants would be affected in proportion to the amount of charge movement
+that they produce. Because the rates of the reverse transitions, in general, have a
+higher degree of voltage-dependence than those of forward transitions, the largest
+effect of this negative cooperativity will be on the reverse transitions.
+For the class D models, involving two voltage-dependent conformation changes per
+subunit, we might expect that this electrostatic interaction between subunits might
+extend to the conformational changes occurring within a single subunit. Fig. 17
+shows one way of implementing this type of mechanism into the model of Fig. 7. In
+this model each conformational transition that occurs has been proposed to exert an
+electrostatic effect on all subsequent transitions in proportion to the total amount of
+charge moved. Therefore the first transition in each subunit will slow the second
+transition in that subunit as well as the first and second transition of other subunits.
+The definitions of the variables in Fig. 17 are shown in the appendix. This
+modification of the model in Fig. 7 introduces one additional free parameter, "q, that
+represents the voltage shift produced per unit gating charge already moved.
+This model, with different values of "q, was fitted to the voltage dependence of the
+steady state P0 and to the macroscopic activation and deactivation time courses at
+different voltages. Because this model contains many free parameters that could not
+be determined independently, no attempt was made to optimize these fits. The
+ZAGOTrA ET AL. Shaker Potassium Channel Gating II1 351
+predictions of the model in Fig. 17 with "q = 2 mV/e- for the voltage dependence of
+the Cole-Moore shift are shown superimposed on the data in Fig. 16 C (dashed line).
+Rates used for this fit are presented in Table II. While not producing a perfect fit, this
+model with an electrostatic interaction equivalent to 2 mV per electronic charge goes
+a long way in explaining the voltage dependence of the Cole-Moore shift. The value
+of ~ is quite small suggesting that these electrostatic interactions may indeed be
+significant. Other models for negative cooperativity might also account for these
+data.
+4,, ~"" C 2=: ,,,xL
+c, c4 c,
++ +,
+Clo~ 011~ 012
+C ~"Y" C
+13~ 14
+0
+1[
+Cf
+FIGURE 17. An extended class
+D model based on that shown
+in Fig. 72 This model incorpo-
+rates electrostatic interaction
+between different subunits and
+the two conformational changes
+occurring within a single sub-
+unit. x~, x~, x~ and x~ indicate
+how much the values of 0t, [3, %
+and 8 are affected by the elec-
+trostatic effects induced by the
+first transition charge move-
+ments, y., YI~,Yv, and y~ indicate
+how much the values of ~, 13, %
+and 8 are affected by the elec-
+trostatic effects induced by the
+second transition charge move-
+ments, x's and y's are functions
+of "q, which represent the
+equivalent surface potential
+produced per unit charge al-
+ready moved (see Appendix).
+DISCUSSION
+In this paper we have considered a number of gating models to account for the
+steady state and kinetic phenomena discussed in the previous two papers (Hoshi et
+al., 1994; Zagotta et al., 1994). We have shown that virtually all of this steady state
+and kinetic behavior can be produced by a class D model where the opening of the
+channel requires two conformational changes in each of four subunits. The gating in
+each subunit was considered to be independent except for a slow first closing
+transition and a short-lived closed state Cf that occurs after opening. From the rate
+constants, the free energy differences between the various states (AG) can be
+calculated with the following equation:
+= (5)
+where kt is the rate of the forward reaction and k_ t is the rate of the reverse reaction.
+352 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+This free energy difference indicates the relative stability of the different channel
+conformations represented by different states. At 0 mV the activated conformation of
+each subunit is 2.9 kcals/mol more stable than the middle resting conformation R2
+and 3.5 kcals/mol more stable than the left resting conformation RI, producing a
+high steady state open probability. Furthermore, to account for the slowing of the
+first closing transition, there is an additional increase in stability of 1.3 kcals/mole
+when the channel enters the open state: this extra stability could arise from a number
+of factors. (a) Interactions between the subunits, such as cooperative interactions
+could produce an added stability when all of the subunits are in their activated
+conformation. (b) The open state could be more heavily hydrated than the closed
+states as has been proposed from the effects of solvent on the open probability and
+activation time course of both sodium and potassium channels (Alicata, Rayner, and
+Starkus, 1989, 1990; Rayner, Starkus, Ruben, and Alicata, 1992; Schauf and Bullock,
+1979, 1980, 1982; Zimmerberg, Bezanilla, and Parsegian, 1990). (c) The channel
+might close more slowly when ions are in the pore; a mechanism that has been called
+the occupancy hypothesis (Ascher, Marty, and Neild, 1978; Marchais and Marty,
+TABLE II
+Summary of the Rate Com~nts for the Model in Fig. 17
+Rate constant ko zk
+k s-~ e- charges
+ct I010 0.32
+[3 6.25 2.5
+3' 3400 0.32
+8 8.5 1.1
+0 ~ Cf 600 0
+Cf --* O 3800 0.17
+The variables are defined in the Appendix. The value of 0 is 11.8, and the value of'q is
+2 mV/e- charge.
+1979; Matteson and Swenson, 1986; Swenson and Armstrong, 1981). This mecha-
+nism has been proposed to account for the slowing of deactivation in various
+voltage-dependent potassium channels due to certain external monovalent cations
+(Cahalan, Chandy, DeCoursey, and Gupta, 1985; Matteson and Swenson, 1986; Sala
+and Matteson, 1991; Shapiro and DeCoursey, 1991a, b; Spruce, Standen, and
+Stanfield, 1989; Swenson and Armstrong, 1981), an effect demonstrated for Rb+ on
+Shaker channels in Fig. 13 of the previous paper (Zagotta et al., 1994).
+The model exhibits a number of features of gating described in the previous
+papers (Hoshi et al., 1994; Zagotta et al., 1994), including: (a) a total gating charge,
+equivalent to 13 electronic charges moving through the membrane electric field; (b)
+the requirement for at least five or six transitions before opening from hyperpolar-
+ized voltages (the model requires eight transitions); (c) a similar amount of voltage-
+dependence in all of the forward kinetic transitions (the equivalent of 0.25 or 0.32
+charges moving before the transition states; (d) considerably more charge movement
+after the transition states (the equivalent of 1.6 or 1.1 charges) than before the
+transition states; (e) a first closing transition that is slower than expected for
+ZAGOTTAETAL. Shaker Potassium Channel Gating III 353
+independent and identical transitions; (f) a short-lived closed state not in the
+activation pathway.
+This class D model can quantitatively account for a number of steady state and
+kinetic measurements, including: (a) the voltage-dependence of the steady state
+probability of being open as measured from both the pulse and tail currents; (b) the
+macroscopic activation time course between -50 and +50 mV and the deactivation
+time course between -40 and -120 mV; (c) the dependence of reactivation on the
+duration of the hyperpolarizing pulse; (d) the single channel first latencies, open
+times, and rapid component of the closed times between -40 and 50 mV and the
+voltage-dependence of the open times between -90 and -50 mV; (e) the voltage-
+dependence of the steady state charge movement; (f) the time course of the ON
+gating currents between -60 and +50 mV (including a small rising phase above -20
+mV) and of the OFF gating currents at -100 mV; (g) the dependence of the time
+course of the OFF gating currents on the duration and amplitude of the depolarizing
+pulse.
+A few other properties of the channel are poorly described by the model in its
+current form. Many of these shortcomings, however, can be alleviated by introducing
+additional features to the model. The model adequately describes the general
+behavior of the tail ~urrents and OFF gating current kinetics. However the predic-
+tions differ quantitatively from the time courses of these measurements. The
+experimental tail currents exhibit a multiexponential time course that is not
+predicted by the model of Fig. 7. As discussed previously, this at least in part, comes
+from the Ci state that is not included in the model. The decay of the OFF gating
+currents slows with longer duration voltage pulses. However, the OFF gating currents
+from the experiments in Figs. 12 and 14 show a rapidly decaying component with
+long pulses to depolarized voltage that is not predicted by the model. In our
+experiments, the kinetics of these OFF gating currents were highly variable with
+different experimental conditions and subtraction protocols. Because of this, we are
+less confident in the model's predictions for the OFF gating currents than we are in
+other predictions of the model. However, the model can readily account for the range
+of OFF gating current kinetics by varying the amount of slowing of the first closing
+transition.
+As shown in Fig. 16, the model predicts that the effect of holding voltage on the
+time course of activation is saturated below -80 mV, while experimentally, the
+sigmoidal delay continues to increase with holding potentials down to - 100 mV. This
+discrepancy was largely alleviated by introducing a negative cooperativity in the
+activation process. The negative cooperativity was proposed to arise from electro-
+static repulsion of the gating charge from each subunit. This mechanism will only
+affect the rate of the voltage-dependent transitions, and therefore will have a greater
+influence on the reverse transitions. The model also predicts a somewhat faster decay
+in the ON gating currents with steps to between -80 and -60 inV. This problem is
+also largely alleviated by the addition of negative cooperativity (data not shown). A
+small amount of negative cooperativity causes a slight decrease in the slope of the
+steady state P0 vs voltage relation at high Po and therefore requires somewhat more
+charge movement to fit this relation. However, because this mechanism of negative
+354 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+cooperativity introduces an additional free parameter and is probably not the only
+way of reproducing the effects described here, it was not developed further.
+The model shown in Fig. 7 also does not exhibit the intermediate component in
+the distribution of closed durations at depolarized voltages that was described in the
+first paper (Hoshi et al., 1994). As indicated in the first paper, the closed state(s) that
+contribute to these intermediate closed durations, designated Ci, cannot always be
+traversed in the process of opening, and therefore we consider them not to be part of
+the normal activation process. Transitions to the Ci state may occur from the open
+state and/or the Cf state and may also occur as a branch from one or more of the
+closed states in the activation pathway. Note that if the Ci state can only be entered
+from the open or Cf states, it will appear as a nonabsorbing inactivated state and
+cause a small (~ 10%) decline in the peak current. Because of the relatively slow
+kinetics associated with the Ci state and of uncertainty in its coupling to the other
+states, it has not been explicitly included in the model of Fig. 7.
+N-type inactivation has been proposed to occur by a ball and chain mechanism
+whereby the amino terminal domain blocks the channel (Hoshi et al., 1990; Zagotta
+et al., 1990). Since this model was formulated for ShBA6-46 channels, it does not
+contain an N-typeinactivated state. We have shown previously that N-type inactiva-
+tion, when present, is coupled to the activation process (Zagotta and Aldrich, 1990b;
+Zagotta, Hoshi, and Aldrich, 1989). Furthermore, the increase in open durations
+when N-type inactivation is disrupted indicates that the channel can directly inacti-
+vate from the open state (Hoshi et al., 1990). However the coupling is not complete
+and the channel can occasionally undergo inactivation before opening as indicated by
+the occurrence of relatively long voltage pulses without openings (Zagotta and
+Mdrich, 1990b). This suggests that the N-type inactivated state can be entered from
+both the open state and some of the closed states in the activation pathway. One
+possible scenario is if N-type inactivation can only occur if all four subunits have
+undergone the first conformational transition, producing a transition to an N-type
+inactivated state from each of the closed states on the right side of the expanded
+model in Fig. 7.
+While the N-type inactivation process in these channels has been effectively
+removed by the deletion of amino acids 6-46, these channels are still able to under a
+second type of inactivation process referred to as C-type inactivation (Hoshi et al.,
+1991). Like N-type inactivation, C-type inactivation occurs with a rate that is not
+appreciably voltage dependent at depolarized voltages and is therefore thought to be
+coupled to activation. However, C-type inactivation is quite slow compared to the
+time scale of the experiments presented here and was therefore not explicitly
+included in the model of Fig. 7.
+As in all kinetic analyses, our ability to identify discrete states is limited by the
+bandwidth of our recordings. States with very rapid kinetics would not be detected.
+For example, a final open-closed transition that is very fast would appear, at limited
+bandwidth, as simply a reduction in the single-channel current. In some cases, the
+apparent rate constant for a transition will be influenced by these rapid states. For
+example, if the channel cannot close with an ion in the pore, as proposed in the
+occupancy hypothesis, then the apparent rate constant for the closing transition will
+represent the product of the true closing rate constant and the probability that the
+ZAGOTTAETAL. ShakerPotassiumChannelGating111 355
+channel is not occupied. The occupied and unoccupied open states will appear
+kinetically as one state because the rate of ions entering and leaving the pore is very
+rapid. Therefore, the slow apparent closing transition may not be due to an
+intrinsically slow conformational change but, instead due to a state with rapid kinetics
+that cannot close.
+In this paper we have also considered a number of other kinetic models to describe
+the voltage-dependent activation process. We have restricted our analysis to models
+that involve four identical, though not necessarily independent, processes so that the
+models could be interpreted in terms of conformational changes in individual
+subunits and concerted conformational changes. We have also assumed that the
+voltage-dependent rate constants are exponentially dependent on voltages as ex-
+pected for a simple movement of charge or reorientation of a dipole in the
+membrane electric field. While other more complex forms of voltage-dependencies
+are possible (Stevens, 1978), these would introduce additional free parameters
+causing the models to be poorly constrained. Given these constraints, three com-
+monly considered classes of models were found not to describe the data adequately:
+(a) class A models, with and without cooperativity, involving only one conformational
+change in each of four subunits before opening; (b) class B models, involving a
+conformational change in each subunit followed by a concerted conformational
+change; (c) and class C models, involving a concerted conformational change that is
+promoted by a conformafional change in each subunit. Class D and E models, which
+can reproduce virtually all of our results, require two conformational changes in each
+subunit and differ only in whether the two transitions are absolutely coupled (class D)
+or partially coupled (class E).
+Many models similar to those shown in Fig. 1 have been considered by other
+investigators to describe the activation of voltage-dependent potassium channels
+from different sources. However, none of these previous models can account for all of
+the observations reported for the Shaker channel in the previous paper (Zagotta et al.,
+1994), especially those involving the sigmoidal delay and its voltage dependence. The
+model of Hodgkin and Huxley (1952) for the squid voltage-dependent potassium
+channel is a class A model with four independent and identical transitions. As
+discussed in detail in the previous paper (Zagotta et al., 1994), the gating behavior
+departs in many ways from the predictions of independent and identical transitions.
+In addition, four transitions cannot account for the observed sigmoidal delay, even if
+the independence constraint is relaxed. The model of Cole and Moore (Cole and
+Moore, 1960), while producing plenty of sigmoidal delay, is still based on indepen-
+dent and identical gating particles and is not easily interpreted in terms of the
+conformational changes in four subunits. The slow transitions in the models of Gilly
+and Armstrong (1982) and White and Bezanilla (1985) would reduce the sigmoidal
+delay of these schemes with six transitions to below that seen in the Shaker channel.
+Zagotta and Aldrich (1990b) proposed a class B model for Shaker channels with four
+independent and identical transitions followed by a final, voltage-independent
+concerted transition. Once again, this model would not produce nearly enough
+sigmoidal delay, particularly at depolarized voltages where the voltage-independent
+transition would be rate limiting. In addition the deactivation time course would be
+voltage-independent and slow below -80 mV. Koren et al. (1990) proposed a similar
+356 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+model for the RCK1 channels but with a considerably faster voltage-independent
+transition that would not become rate limiting for activation or deactivation in the
+voltage-range tested. However, a fast final opening transition will be kinetically
+transparent at depolarized voltages and would not be adequate to produce the
+sigmoidal delay seen in Shaker channels. The addition of cooperativity to this scheme,
+as proposed by Tytgat and Hess (1992), will reduce the delay even further. A class C
+model, with a voltage-independent concerted opening transition that is not abso-
+lutely coupled to the voltage-dependent transitions, was proposed for voltage-
+dependent calcium channels and recently extended to potassium channels (Greene
+and Jones, 1993; Marks and Jones, 1992). Unlike the model of Zagotta and Aldrich
+(1990b), this model will produce a voltage-dependent deactivation rate as observed.
+However, at depolarized voltages it will still exhibit a sigmoidal delay that is too small
+and decreases with increasing depolarization. A class D model was proposed to
+account for the effect of holding potential on the activation time course of crayfish
+potassium channels (Young and Moore, 1981), but was not developed quantitatively.
+In addition Keynes has proposed a class D model for the activation gating of the
+squid sodium channel (Keynes, 1991; Keynes, Greeff, and Forster, 1990).
+The values of the parameters in the model of Fig. 7 are expected to vary
+considerably among different types of voltage-dependent potassium channels. Small
+quantitative differences in the energies for the states and transition states can cause
+quite large differences in the rates of the transitions and the macroscopic kinetic
+behavior. In addition, the form of the model may not be applicable to some
+potassium channels. The assumption of four identical processes occurring during
+activation may not be valid for some other channel types. While the voltage-
+dependent sodium and calcium channels contain four homologous domains, small
+differences in sequence may cause these domains to have very different gating
+behavior. This is exemplified in voltage-dependent calcium channels (Tanabe,
+Adams, Numa, and Beam, 1991) where a kinetic study of chimeric channels between
+skeletal muscle and cardiac calcium channels has indicated that the activation time
+course is dominated by the gating in the first domain.
+Most ligand-gated channels are heteromultimeric and contain binding domains in
+only some of their subunits. For example the acetylcholine-activated channel contains
+only two Ach binding sites. The gating of this channel has frequently been modeled
+as a two binding reactions followed by a concerted conformational change, similar to
+a class B model with only two activatable subunits (Sine, Claudio, and Sigworth,
+1990). Interestingly, it has recently been shown that a model requiring Ach binding
+and a subsequent conformation change in each of two subunits before opening
+produced a significantly better fit to the single-channel data (Auerbach, 1993). This
+model is similar to the class D models considered here where the first transition in
+each subunit is simply the binding of ligand. Furthermore a significantly better fit was
+produced if the first closing transition was slower than expected for independent
+subunits, as occurs in the model of Fig. 7.
+The model in Fig. 7 can account for some of the observed alterations in gating
+better than a model based on the Hodgkin and Huxley (1952) formulation. Many
+mutations have been found in the $4 segment, the $4-$5 linker, and the $5 segment
+that profoundly alter the voltage-dependent activation process (Gautam and
+ZAGOTFAETAL. Shaker Potassium Channel Gating III 357
+Tanouye, 1990; Lichtinghagen, Stocker, Wittka, Boheim, Stuhmer, Ferrus, and
+Pongs, 1990; Liman et al., 1991; Lopez, Jan, and Jan, 1991 ; McCormack, Tanouye,
+Iverson, Lin, Ramaswami, McCormack, Campanelli, Mathew, and Rudy, 1991;
+Papazian, Timpe, Jan, and J an, 1991; Schoppa et al., 1992; Stuhmer, Conti, Suzuki,
+Wang, Noda, Yahagi, Kubo, and Numa, 1989; Zagotta and Aldrich, 1990a). In
+several cases an apparent decrease in the slope of the steady state P0 vs voltage
+relation occurred with mutations that preserved the charge on the mutated residue or
+altered uncharged residues (Gautam and Tanouye, 1990; Lopez et al., 1991;
+McCormack et al., 1991; Papazian et al., 1991; Schoppa et al., 1992; Zagotta and
+Aldrich, 1990a). In other cases the apparent decrease in slope due to a mutation was
+larger than expected even if the mutated residue moved though the entire mem-
+brane electric field (Liman et al., 1991). These results are hard to reconcile with a
+model containing a single voltage-dependent conformational change per subunit.
+However a model containing multiple types of voltage-dependent transitions can
+account for these results with a differential effect of the mutation on the different
+transitions. A second type of voltage-dependent transition was suggested by Schoppa
+et al. (1992) to account for the apparent decrease in slope of the steady state P0 vs
+voltage relation due to a mutation of a leucine residue in the $4 segment. They also
+showed that the mutation separated the gating current into two components
+consistent with two types of voltage-dependent conformational changes that occur in
+different voltage ranges in the mutant channels. The additional voltage-dependent
+transitions could arise from either multiple conformational changes per subunit or
+from multiple concerted conformational changes.
+The slow first closing transition in the model of Fig. 7 might also account for some
+of the observed alterations in gating. For channels that have reached the open state,
+the OFF gating currents have ranged from very slow, low amplitude currents to
+transient, moderate amplitude currents with a clearly discernible rising phase
+(Bezanilla, Perozo, Papazian, and Stefani, 1991; Schoppa et al., 1992; Stuhmer et al.,
+1991). This range of behavior can be reproduced by varying only the rate of the first
+closing transition.
+The interactions between subunits have been explored by examining some $4
+mutations in heteromuhimeric channels, containing the mutation in only some of
+their subunits (Hurst, Kavanaugh, Yakel, Adelman, and North, 1992; Tytgat and
+Hess, 1992). The steady state voltage dependence of the activation process in these
+heteromultimers was not as expected for independent subunits, but, instead, was
+consistent with cooperative interactions between subunits. Tytgat and Hess (1992)
+modeled these cooperative interactions as a constant energy of stabilization for the
+activation conformation of a subunit when a neighboring subunit is activated.
+However a model with a slow first closing transition can quantitatively account for the
+voltage-dependence of activation in heteromultimers with no other cooperative
+interactions. In addition, the rising phase of the ON gating currents is frequently
+taken as evidence for cooperative interactions between the subunits during activation.
+However, the model in Fig. 7 would produce a rising phase even if the subunits were
+completely independent. In fact the addition of cooperativity generally produces a
+poor fit to the voltage-dependence of the Cole-Moore shift. For this reason we have
+358 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+introduced a negative cooperativity in the model of Fig. 17 to account for these
+Cole-Moore data (as shown in Fig. 16).
+APPENDIX
+The models in Fig. 7 and 16 both consider that the opening of the channel requires
+two voltage-dependent conformational changes in each of four identical subunits.
+The transitions in each subunit can be summarized by the following scheme:
+RI ~ R2 ~-A~
+SCHEME IX
+The rate constants were assumed to be exponentially dependent on voltage, and are
+given by the following expression:
+ot = ao ez"Fv/nr (A1)
+13 = 13oe-Z~ w tcT (A2)
+~t = ~o ez'~FV/RT (A3)
+= ~o e-~FvmT (A4)
+where a0, 130,~/0, and ~0 are the values of the rate constants at 0 mV; zc,zl3, zv, and z~
+are the equivalent charge movements up to the transition state for each transition; F
+is Faraday's constant, R is the universal gas constant; and T is the absolute
+temperature. The total charge moved for the first transition in each subunit is given
+by the following expression:
+zx = z~ + zf3 (A5)
+and the total charge moved for the second transition in each subunit is given by the
+following expression:
+Zy = z.~ + z~. (A6)
+Because all of the subunits are considered to be identical, the charge movement
+associated with the transitions in different subunits is assumed to be unaltered by the
+nonindependent gating and cooperative interactions discussed below.
+For the model in Fig. 7, the gating of the different subunits is considered to be
+independent except for the Cf state and a slower first closing transition. The first
+closing transition is slowed by the factor 0. This produces a model that contains nine
+free parameters for the transitions before first opening: or0, 130,~/0,~0, z~, z13,z~, z~, and
+0. In addition, the model contains three free parameters for the transitions after
+opening, the O --* Cf rate, the Cf ~ O rate, and the voltage dependence of the Cf --~
+O rate (the O --~ Cf rate was considered to be voltage-independent).
+For the model in Fig. 17, interactions between subunits have been assumed to
+occur by an electrostatic mechanism. In this model each voltage-dependent confor-
+mational transition that occurs exerts an electrostatic effect on all subsequent
+voltage-dependent transitions. This electrostatic mechanism has been introduced by
+ZAGOTrAETAL. Shaker Potassium Channel Gating 111 359
+assuming a constant voltage offset per unit of gating charge moved ('q) as would be
+expected if the gating charge behaved like surface charge for all subsequent
+transitions. The effect of these electrostatic interactions will be to decrease the rate of
+forward transitions and to increase the rate of reverse transitions as the channel
+approaches the open state, a form of negative cooperativity. However, because the
+reverse transitions are considerably more voltage dependent than the forward
+transitions, they will be disproportionally affected. The factor by which each rate is
+affected is shown in Fig. 17, where the x's and y's are given by the following
+expressions:
+x~ = e-~x~e/nr (A7)
+xo = g~xnr/nr (A8)
+xv = e-~vzx~e/nT (A9)
+x s = ez~zx~r/RT (AIO)
+y~ = e-zaz~'qF/RT (A11)
+y~ = e~Zy~e/RT (A12)
+Yv = e-Z~Y~e/nr (A13)
+y~ = ezSz~'qF/RT (A14)
+The rate constants ct, [~, ",/, and ~ are defined as the transition rates in each subunit
+when the other three subunits are in the R1 state. This mechanism for subunit
+interactions introduces one additional free parameter (~1)to the modeling.
+We thank Tom Middendorfand Max Kanevskyfor helpful comments on the manuscript and Jeremy
+Dittman for collaboration on some of the gating current experiments.
+This work was supported by a grant from National Institutes of Health (NS23294) and by a National
+Institute of Mental Health SilvioCome Center for Neuroscience Research Grant (MH 48108). W. N.
+Zagotta is a Warner-Lambert fellow of the Life Sciences Research Foundation. R. W. Aldrich is an
+investigator with the Howard Hughes Medical Institute.
+Original version received 13 May 1993 and accepted version received 27 August 1993.
+REFERENCES
+Alicata, D. A., M. D. Rayner, and J. G. Starkus. 1989. Osmotic and pharmacological effects of
+formamide on capacity current, gating current, and sodium current in crayfish giant axons.
+BiophysicalJournal. 55:347-353.
+Alicata, D. A., M. D. Rayner, and J. G. Starkus. 1990. Sodium channel activation mechanisms.
+Insights from deuterium oxide substitution. BiophysicalJournal. 57:745-758.
+Almers, W. 1978. Gating currents and charge movements in excitable membranes. Review of
+Physiology and Biochemical Pharmacology. 82:96--190.
+Andersen, O. S., and R. E. Koeppe. 1992. Molecular determinants of channel function. Physiological
+Reviews. 72:$89-158.
+360 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103" 1994
+Armstrong, C. M. 1981. Sodium channels and gating currents. PhysiologicalReviews. 61:644-683.
+Armstrong, C. M., and F. Bezanilla. 1974. Charge movement associated with the opening and closing
+of the activation gates of the Na channels.Journal of GeneralPhysiology.63:533-552.
+Ascher, P., A. Marty, and T. O. Neild. 1978. Life time and elementary conductance of the channels
+mediating the excitatory effects of acetylcholine in Aplysia neurones. Journal of Physiology.
+278:177-206.
+Auerbach, A. 1993. A statistical analysis of acetylcholine receptor activation in Xenopus myocytes:
+stepwise versus concerted models of gating.Journal of Physiology.461:339-378.
+Bezanilla, F., E. Perozo, D. M. Papazian, and E. Stefani. 1991. Molecular basis of gating charge
+immobilization in Shakerpotassium channels. Science. 254:679-683.
+Blatz, A. L., and K. L. Magleby. 1986. Correcting single channel data for missed events. Biophysical
+Journal. 49:967-980.
+Cahalan, M. D., K. G. Chandy, T. E. DeCoursey, and S. Gupta. 1985. A vohage-gated potassium
+channel in human T lymphocytes.Journal of Physiology.358:197-237.
+Cole, K. S., and J. w. Moore. 1960. Potassium ion current in the squid giant axon: dynamic
+characteristic. BiophysicalJournal. 1:1-14.
+Gautam, M., and M. A. Tanouye. 1990. Alteration of potassium channel gating: molecular analysis of
+the DrosophilaSh5 mutation. Neuron. 5:67-73.
+Gilly, W. F., and C. M. Armstrong. 1982. Divalent cations and the activation kinetics of potassium
+channels in squid giant axons.Journal of GeneralPhysiology.79:965-996.
+Greene, K. J., and S. W. Jones. 1993. An allosteric model for the delayed rectifier potassium current
+of frog sympathetic neurons. BiophysicalJournal.64:312a. (Abstr.)
+Hill, T. L., and Y. D. Chen. 1971a. On the theory of ion transport across the nerve membrane. 3.
+Potassium ion kinetics and cooperativity (with x = 4, 6, 9). Proceedingsof the National Academy of
+Sciences, USA. 68:2488-2492.
+Hill, T. L., and Y. D. Chen. 1971b. On the theory of ion transport across the nerve membrane, lI.
+Potassium ion kinetics and cooperativity (with x = 4). Proceedingsofthe NationalAcademyof Sciences,
+USA. 68:1711-1715.
+Hodgkin, A. L., and A. F. Huxley. 1952. A quantitative description of membrane current and its
+application to conduction and excitation in nerve.Journal of Physiology. 117:500-544.
+Hoshi, T., W. N. Zagotta, and R. W. Aldrich. 1990. Biophysical and molecular mechanisms of Shaker
+potassium channel inactivation. Science.250:533-538.
+Hoshi, T., W. N. Zagotta, and R. W. Aldrich. 1991. Two types of inactivation in Shaker K/ channels:
+effects of alterations in the co-boxy-terminai region. Neuron. 7:547-556.
+Hoshi, T., W. N. Zagotta, and R. W. Aldrich. 1994. Shaker potassium channel gating I: Transitions
+near the open state. Journal of GeneralPhysiology.103:249-278.
+Hurst, R. S., M. P. Kavanaugh, J. Yakel, J. P. Adelman, and R. A. North. 1992. Cooperative
+interactions among snbunits of a voltage-dependent potassium channel. Evidence from expression
+of concatenated cDNAs.Journal of BiologicalChemistry.267:23742-23745.
+Keynes, R. D. 1991. On the voltage dependence of inactivation in the sodium channel of the squid
+giant axon. Proceedingsof the Royal Societyof LondonB. 243:47-53.
+Keynes, R. D., N. G. Greeff, and I. C. Forster. 1990. Kinetic analysis of the sodium gating current in
+the squid giant axon. Proceedingsof the Royal SocietyofLondon B. 240:411-423.
+Koren, G., E. R. Liman, D. E. Logothetis, G. B. Nadal, and P. Hess. 1990. Gating mechanism of a
+cloned potassium channel expressed in frog oocytes and mammalian cells. Neuron. 4:39-51.
+Lichtinghagen, R., M. Stocker, R. Wittka, G. Boheim, W. Stuhmer, A. Ferrus, and O. Pongs. 1990.
+Molecular basis of altered excitability in Shaker mutants of Drosophilamelanogaster. EMBOJournal.
+9:4399-4407.
+7AGOTrA ET AL. Shaker Potassium Channel Gating llI 361
+Liman, E. R., P. Hess, F. Weaver, and G. Koren. 1991. Voltage-sensing residues in the $4 region of a
+mammalian K+ channel. Nature. 353:752-756.
+Lopez, G. A., Y. N. Jan, and L. Y. Jan. 1991. Hydrophobic substitution mutations in the $4 sequence
+alter voltage-dependent gating in Shaker K/ channels. Neuron. 7:327-336.
+MacKinnon, R. 1991. Determination of the subunit stoichiometry of a voltage-activated potassium
+channel. Nature. 350:232-235.
+Marchais, D., and A. Marty. 1979. Interaction of permeant ions with channels activated by
+acetylcholine in Aplysia neurones. Journal of Physiology. 297:9-45.
+Marks, T. N., and S. W. Jones. 1992. Calcium currents in the A7r5 smooth muscle-derived cell line.
+An aliosteric model for calcium channel activation and dihydropyridine agonist action. Journal of
+General Physiology.99:367-390.
+Matteson, D. R., and R. J. Swenson. 1986. External monovalent cations that impede the closing of K
+channels.Journal of GeneralPhysiology. 87:795-816.
+McCormack, K., M. A. Tanouye, L. E. Iverson, J. w. Lin, M. Ramaswami, T. McCorrnack, J. T.
+Campanelli, M. K. Mathew, and B. Rudy. 1991. A role for hydrophobic residues in the
+voltage-dependent gating of Shaker K+ channels. Proceedingsofthe NationalAcademyofSciences, USA.
+88:2931-2935.
+McManus, O. B., and K. L. Magleby. 1989. Kinetic time constants independent of previous
+single-channel activity suggest Markov gating for a large conductance Ca-activated K channel
+Journal of GeneralPhysiology.94:1037-1070.
+McManus, O. B., C. E. Spivak, A. L. Blatz, D. S. Weiss, and K. L. Magleby. 1989. Fractal models,
+Markov models, and channel kinetics. BiophysicalJournal. 55:383-385.
+Monod, J., J. Wyman, and J. P. Changeux. 1965. On the nature of aIlosteric transitions: a plausible
+model.Journal ofMolecular Biology. 12:88-118.
+Papazian, D. M., L. C. Timpe, Y. N. Jan, and L. Y. Jan. 1991. Alteration of vohage-dependence of
+Shaker potassium channel by mutations in the $4 sequence. Nature. 349:305-310.
+Perozo, E., D. M. Papazian, E. Stefani, and F. Bezanilla. 1992. Gating currents in Shaker K+ channels.
+Implications for activation and inactivation models. BiophysicalJournal. 62:160--168-171.
+Rayner, M. D., J. G. Starkus, P. C. Ruben, and D. A. Alicata. 1992. Voltage-sensitive and
+solvent-sensitive processes in ion channel gating. Kinetic effects of hyperosmolar media on
+activation and deactivation of sodium channels. BiophysicalJournal. 61:96-108.
+Sala, S., and D. R. Matteson. 1991. Voltage-dependent slowing of K channel closing kinetics by Rb+.
+Journal of GeneralPhysiology.98:535-554.
+Schauf, C. L., and J. O. Bullock. 1979. Modifications of sodium channel gating in Myxicola giant
+axons by deuterium oxide, temperature, and internal cations. BiophysicalJournal. 27:193-208.
+Schauf, C. L., andJ. O. Bullock. 1980. Solvent substitution as a probe of channel gating in Myxicola.
+Differential effects of D20 on some components of membrane conductance. Biophys;calJournal.
+30:295-305.
+Schauf, C. L., andJ. O. Bullock. 1982. Solvent substitution as a probe of channel gating in Myxicola.
+Effects of D20 on kinetic properties of drugs that occlude channels. BiophysicalJournal. 37:441-
+452.
+Schoppa, N. E., K. McCormack, M. A. Tanouye, and F. J. Sigworth. 1991. High time-resolution
+recordings from oocytes injected with wild-type and V1 mutant Shaker 29-4 cDNAs. Biophysical
+Journal. 59:196a. (Abstr.)
+Schoppa, N. E., K. McCormack, M. A. Tanouye, and F. J. Sigworth. 1992. The size of gating charge
+in wild-type and mutant Shaker potassium channels. Science. 255:1712-1715.
+Shapiro, M. S., and T. E. DeCoursey. 1991a. Permeant ion effects on the gating kinetics of the type L
+potassium channel in mouse lymphocytes. Journal of GeneralPhysiology. 97:1251-I 278.
+362 THE JOURNAL OF GENERAL PHYSIOLOGY * VOLUME 103 * 1994
+Shapiro, M. S., and T. E. DeCoursey. 1991b. Selectivity and gating of the type L potassium channel in
+mouse lymphocytes. Journal of GeneralPhysiology.97:1227-1250.
+Sine, S. M., T. Claudio, and F. J. Sigworth. 1990. Activation of Torpedo acetylcholine receptors
+expressed in mouse fibroblasts. Single channel current kinetics reveal distinct agonist binding
+affinities.Journal of GeneralPhysiology.96:395-437.
+Spruce, A. E., N. B. Standen, and P. R. Stanfield. 1989. Rubidium ions and the gating of delayed
+rectifier potassium channels of frog skeletal muscle. Journal ofPhysiology.411:597-610.
+Stevens, C. F. 1978. Interactions between intrinsic membrane protein and electric field. An approach
+to studying nerve excitability. BiophysicalJournal. 22:295-306.
+Stuhmer, W., F. Conti, M. Stocker, O. Pongs, and S. H. Heinemann. 1991. Gating currents of
+inactivating and non-inactivating potassium channels expressed in Xenopusoocytes. Pfl~igersArchiv.
+418:423-429.
+Stuhmer, W., F. Conti, H. Suzuki, X. D. Wang, M. Noda, N. Yahagi, H. Kubo, and S. Numa. 1989.
+Structural parts involved in activation and inactivation of the sodium channel. Nature. 339:597-
+603.
+Swenson, R. J., and C. M. Armstrong. 1981. K+ channels close more slowly in the presence of
+external K/ and Rb+. Nature. 291:427-429.
+Tanahe, T., B. A. Adams, S. Numa, and K. G. Beam. 1991. Repeat I of the dihydropyridine receptor
+is critical in determining calcium channel activation kinetics. Nature. 352:800-803.
+Tytgat, J., and P. Hess. 1992. Evidence for cooperative interactions in potassium channel gating.
+Nature. 359:420--423.
+Vandenberg, C. A., and F. Bezanilla. 1991. A sodium channel gating model based on single channel,
+macroscopic ionic, and gating currents in the squid giant axon. BiophysicalJournal. 60:1511-1533.
+White, M. M., and F. Bezanilla. 1985. Activation of squid axon K+ channels. Ionic and gating current
+studies. Journal of GeneralPhysiology.85:539-554.
+Young, S. H., and J. w. Moore. 1981. Potassium ion currents in the crayfish giant axon. Dynamic
+characteristics. BiophysicalJournal. 36:723-733.
+Zagotta, W. N., and R. W. Aldrich. 1990a. Alterations in activation gating of single Shaker A-type
+potassium channels by the Sh5 mutation.Journal ofNeuroscience. 10:1799-1810.
+Zagotta, W. N., and R. W. Aldrich. 1990b. Voltage-dependent gating of Shaker A-type potassium
+channels in Drosophila muscle.Journal of GeneralPhysiology.95:29-60.
+Zagotta, W. N., T. Hoshi, and R. W. Aldrich. 1989. Gating of single Shaker potassium channels in
+Drosophila muscle and in Xenopvz oocytes injected with Shaker mRNA. Proceedingsof the National
+Academyof Sciences, USA. 86:7243-7247.
+Zagotta, W. N., T. Hoshi, R. W. Aldrich. 1990. Restoration of inactivation in mutants of Shaker
+potassium channels by a peptide derived from ShB. Science. 250:568-571.
+Zagotta, W. N., T. Hoshi, J. Dittman, and R. W. Aldrich. 1994. Shaker potassium channel gating II:
+transitions in the activation pathway. Journal of GeneralPhysiology.103:279-319.
+Zimmerberg, J., F. Bezanilla, and V. A. Parsegian. 1990. Solute inaccessible aqueous volume changes
+during opening of the potassium channel of the squid giant ax6n. BiophysicalJournal. 57:1049-
+1064.
+
+				</preformat></body><back><ref-list content-type="selected-references"><ref id="PDF_01826"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Alicata</surname><given-names>D. A.</given-names></name><name name-style="western"><surname>Rayner</surname><given-names>M. D.</given-names></name><name name-style="western"><surname>Starkus</surname><given-names>J. G.</given-names></name></person-group><article-title>Osmotic and pharmacological effects of formamide on capacity current, gating current, and sodium current in crayfish giant axons.</article-title><volume>55</volume><issue>2</issue><month>2</month><year>1989</year><fpage>347</fpage><lpage>353</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1330477</pub-id><pub-id pub-id-type="pmid">2540848</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(89)82811-5</pub-id></element-citation></ref><ref id="PDF_01829"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Alicata</surname><given-names>D. A.</given-names></name><name name-style="western"><surname>Rayner</surname><given-names>M. D.</given-names></name><name name-style="western"><surname>Starkus</surname><given-names>J. G.</given-names></name></person-group><article-title>Sodium channel activation mechanisms. Insights from deuterium oxide substitution.</article-title><volume>57</volume><issue>4</issue><month>4</month><year>1990</year><fpage>745</fpage><lpage>758</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1280776</pub-id><pub-id pub-id-type="pmid">2160844</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(90)82595-9</pub-id></element-citation></ref><ref id="PDF_01831"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Almers</surname><given-names>W.</given-names></name></person-group><article-title>Gating currents and charge movements in excitable membranes.</article-title><volume>82</volume><year>1978</year><fpage>96</fpage><lpage>190</lpage><source>Rev Physiol Biochem Pharmacol</source><pub-id pub-id-type="pmid">356157</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/BFb0030498</pub-id></element-citation></ref><ref id="PDF_01833"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Andersen</surname><given-names>O. S.</given-names></name><name name-style="western"><surname>Koeppe</surname><given-names>R. E.</given-names><suffix>2nd</suffix></name></person-group><article-title>Molecular determinants of channel function.</article-title><volume>72</volume><issue>4 Suppl</issue><month>10</month><year>1992</year><fpage>S89</fpage><lpage>158</lpage><source>Physiol Rev</source><pub-id pub-id-type="pmid">1279736</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physrev.1992.72.suppl_4.S89</pub-id></element-citation></ref><ref id="PDF_01837"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Armstrong</surname><given-names>C. M.</given-names></name><name name-style="western"><surname>Bezanilla</surname><given-names>F.</given-names></name></person-group><article-title>Charge movement associated with the opening and closing of the activation gates of the Na channels.</article-title><volume>63</volume><issue>5</issue><month>5</month><year>1974</year><fpage>533</fpage><lpage>552</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2203568</pub-id><pub-id pub-id-type="pmid">4824995</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.63.5.533</pub-id></element-citation></ref><ref id="PDF_01836"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Armstrong</surname><given-names>C. M.</given-names></name></person-group><article-title>Sodium channels and gating currents.</article-title><volume>61</volume><issue>3</issue><month>7</month><year>1981</year><fpage>644</fpage><lpage>683</lpage><source>Physiol Rev</source><pub-id pub-id-type="pmid">6265962</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1152/physrev.1981.61.3.644</pub-id></element-citation></ref><ref id="PDF_01839"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Ascher</surname><given-names>P.</given-names></name><name name-style="western"><surname>Marty</surname><given-names>A.</given-names></name><name name-style="western"><surname>Neild</surname><given-names>T. O.</given-names></name></person-group><article-title>Life time and elementary conductance of the channels mediating the excitatory effects of acetylcholine in Aplysia neurones.</article-title><volume>278</volume><month>5</month><year>1978</year><fpage>177</fpage><lpage>206</lpage><source>J Physiol</source><pub-id pub-id-type="pmcid">PMC1282344</pub-id><pub-id pub-id-type="pmid">671284</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1978.sp012299</pub-id></element-citation></ref><ref id="PDF_01842"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Auerbach</surname><given-names>A.</given-names></name></person-group><article-title>A statistical analysis of acetylcholine receptor activation in Xenopus myocytes: stepwise versus concerted models of gating.</article-title><volume>461</volume><month>2</month><year>1993</year><fpage>339</fpage><lpage>378</lpage><source>J Physiol</source><pub-id pub-id-type="pmcid">PMC1175261</pub-id><pub-id pub-id-type="pmid">8350269</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1993.sp019517</pub-id></element-citation></ref><ref id="PDF_01844"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Bezanilla</surname><given-names>F.</given-names></name><name name-style="western"><surname>Perozo</surname><given-names>E.</given-names></name><name name-style="western"><surname>Papazian</surname><given-names>D. M.</given-names></name><name name-style="western"><surname>Stefani</surname><given-names>E.</given-names></name></person-group><article-title>Molecular basis of gating charge immobilization in Shaker potassium channels.</article-title><volume>254</volume><issue>5032</issue><day>1</day><month>11</month><year>1991</year><fpage>679</fpage><lpage>683</lpage><source>Science</source><pub-id pub-id-type="pmid">1948047</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1948047</pub-id></element-citation></ref><ref id="PDF_01846"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Blatz</surname><given-names>A. L.</given-names></name><name name-style="western"><surname>Magleby</surname><given-names>K. L.</given-names></name></person-group><article-title>Correcting single channel data for missed events.</article-title><volume>49</volume><issue>5</issue><month>5</month><year>1986</year><fpage>967</fpage><lpage>980</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1329677</pub-id><pub-id pub-id-type="pmid">2423151</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(86)83725-0</pub-id></element-citation></ref><ref id="PDF_01850"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>COLE</surname><given-names>K. S.</given-names></name><name name-style="western"><surname>MOORE</surname><given-names>J. W.</given-names></name></person-group><article-title>Potassium ion current in the squid giant axon: dynamic characteristic.</article-title><volume>1</volume><month>9</month><year>1960</year><fpage>1</fpage><lpage>14</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1366308</pub-id><pub-id pub-id-type="pmid">13694549</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0006-3495(60)86871-3</pub-id></element-citation></ref><ref id="PDF_01848"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Cahalan</surname><given-names>M. D.</given-names></name><name name-style="western"><surname>Chandy</surname><given-names>K. G.</given-names></name><name name-style="western"><surname>DeCoursey</surname><given-names>T. E.</given-names></name><name name-style="western"><surname>Gupta</surname><given-names>S.</given-names></name></person-group><article-title>A voltage-gated potassium channel in human T lymphocytes.</article-title><volume>358</volume><month>1</month><year>1985</year><fpage>197</fpage><lpage>237</lpage><source>J Physiol</source><pub-id pub-id-type="pmcid">PMC1193339</pub-id><pub-id pub-id-type="pmid">2580081</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1985.sp015548</pub-id></element-citation></ref><ref id="PDF_01852"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Gautam</surname><given-names>M.</given-names></name><name name-style="western"><surname>Tanouye</surname><given-names>M. A.</given-names></name></person-group><article-title>Alteration of potassium channel gating: molecular analysis of the Drosophila Sh5 mutation.</article-title><volume>5</volume><issue>1</issue><month>7</month><year>1990</year><fpage>67</fpage><lpage>73</lpage><source>Neuron</source><pub-id pub-id-type="pmid">2369521</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0896-6273(90)90034-d</pub-id></element-citation></ref><ref id="PDF_01854"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Gilly</surname><given-names>W. F.</given-names></name><name name-style="western"><surname>Armstrong</surname><given-names>C. M.</given-names></name></person-group><article-title>Divalent cations and the activation kinetics of potassium channels in squid giant axons.</article-title><volume>79</volume><issue>6</issue><month>6</month><year>1982</year><fpage>965</fpage><lpage>996</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2216455</pub-id><pub-id pub-id-type="pmid">6286846</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.79.6.965</pub-id></element-citation></ref><ref id="PDF_01864"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>HODGKIN</surname><given-names>A. L.</given-names></name><name name-style="western"><surname>HUXLEY</surname><given-names>A. F.</given-names></name></person-group><article-title>A quantitative description of membrane current and its application to conduction and excitation in nerve.</article-title><volume>117</volume><issue>4</issue><month>8</month><year>1952</year><fpage>500</fpage><lpage>544</lpage><source>J Physiol</source><pub-id pub-id-type="pmcid">PMC1392413</pub-id><pub-id pub-id-type="pmid">12991237</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1952.sp004764</pub-id></element-citation></ref><ref id="PDF_01858"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hill</surname><given-names>T. L.</given-names></name><name name-style="western"><surname>Chen</surname><given-names>Y. D.</given-names></name></person-group><article-title>On the theory of ion transport across the nerve membrane. 3. Potassium ion kinetics and cooperativity (with x=4,6,9).</article-title><volume>68</volume><issue>10</issue><month>10</month><year>1971</year><fpage>2488</fpage><lpage>2492</lpage><source>Proc Natl Acad Sci U S A</source><pub-id pub-id-type="pmcid">PMC389450</pub-id><pub-id pub-id-type="pmid">5289882</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.68.10.2488</pub-id></element-citation></ref><ref id="PDF_01861"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hill</surname><given-names>T. L.</given-names></name><name name-style="western"><surname>Chen</surname><given-names>Y. D.</given-names></name></person-group><article-title>On the theory of ion transport across the nerve membrane. II. Potassium ion kinetics and cooperativity (with x = 4).</article-title><volume>68</volume><issue>8</issue><month>8</month><year>1971</year><fpage>1711</fpage><lpage>1715</lpage><source>Proc Natl Acad Sci U S A</source><pub-id pub-id-type="pmcid">PMC389277</pub-id><pub-id pub-id-type="pmid">5288756</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.68.8.1711</pub-id></element-citation></ref><ref id="PDF_01866"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hoshi</surname><given-names>T.</given-names></name><name name-style="western"><surname>Zagotta</surname><given-names>W. N.</given-names></name><name name-style="western"><surname>Aldrich</surname><given-names>R. W.</given-names></name></person-group><article-title>Biophysical and molecular mechanisms of Shaker potassium channel inactivation.</article-title><volume>250</volume><issue>4980</issue><day>26</day><month>10</month><year>1990</year><fpage>533</fpage><lpage>538</lpage><source>Science</source><pub-id pub-id-type="pmid">2122519</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.2122519</pub-id></element-citation></ref><ref id="PDF_01870"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hoshi</surname><given-names>T.</given-names></name><name name-style="western"><surname>Zagotta</surname><given-names>W. N.</given-names></name><name name-style="western"><surname>Aldrich</surname><given-names>R. W.</given-names></name></person-group><article-title>Shaker potassium channel gating. I: Transitions near the open state.</article-title><volume>103</volume><issue>2</issue><month>2</month><year>1994</year><fpage>249</fpage><lpage>278</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2216835</pub-id><pub-id pub-id-type="pmid">8189206</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.103.2.249</pub-id></element-citation></ref><ref id="PDF_01868"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hoshi</surname><given-names>T.</given-names></name><name name-style="western"><surname>Zagotta</surname><given-names>W. N.</given-names></name><name name-style="western"><surname>Aldrich</surname><given-names>R. W.</given-names></name></person-group><article-title>Two types of inactivation in Shaker K+ channels: effects of alterations in the carboxy-terminal region.</article-title><volume>7</volume><issue>4</issue><month>10</month><year>1991</year><fpage>547</fpage><lpage>556</lpage><source>Neuron</source><pub-id pub-id-type="pmid">1931050</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0896-6273(91)90367-9</pub-id></element-citation></ref><ref id="PDF_01872"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Hurst</surname><given-names>R. S.</given-names></name><name name-style="western"><surname>Kavanaugh</surname><given-names>M. P.</given-names></name><name name-style="western"><surname>Yakel</surname><given-names>J.</given-names></name><name name-style="western"><surname>Adelman</surname><given-names>J. P.</given-names></name><name name-style="western"><surname>North</surname><given-names>R. A.</given-names></name></person-group><article-title>Cooperative interactions among subunits of a voltage-dependent potassium channel. Evidence from expression of concatenated cDNAs.</article-title><volume>267</volume><issue>33</issue><day>25</day><month>11</month><year>1992</year><fpage>23742</fpage><lpage>23745</lpage><source>J Biol Chem</source><pub-id pub-id-type="pmid">1385425</pub-id></element-citation></ref><ref id="PDF_01877"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Keynes</surname><given-names>R. D.</given-names></name><name name-style="western"><surname>Greeff</surname><given-names>N. G.</given-names></name><name name-style="western"><surname>Forster</surname><given-names>I. C.</given-names></name></person-group><article-title>Kinetic analysis of the sodium gating current in the squid giant axon.</article-title><volume>240</volume><issue>1299</issue><day>22</day><month>6</month><year>1990</year><fpage>411</fpage><lpage>423</lpage><source>Proc R Soc Lond B Biol Sci</source><pub-id pub-id-type="pmid">1974058</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1098/rspb.1990.0045</pub-id></element-citation></ref><ref id="PDF_01875"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Keynes</surname><given-names>R. D.</given-names></name></person-group><article-title>On the voltage dependence of inactivation in the sodium channel of the squid giant axon.</article-title><volume>243</volume><issue>1306</issue><day>22</day><month>1</month><year>1991</year><fpage>47</fpage><lpage>53</lpage><source>Proc Biol Sci</source><pub-id pub-id-type="pmid">1673243</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1098/rspb.1991.0008</pub-id></element-citation></ref><ref id="PDF_01879"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Koren</surname><given-names>G.</given-names></name><name name-style="western"><surname>Liman</surname><given-names>E. R.</given-names></name><name name-style="western"><surname>Logothetis</surname><given-names>D. E.</given-names></name><name name-style="western"><surname>Nadal-Ginard</surname><given-names>B.</given-names></name><name name-style="western"><surname>Hess</surname><given-names>P.</given-names></name></person-group><article-title>Gating mechanism of a cloned potassium channel expressed in frog oocytes and mammalian cells.</article-title><volume>4</volume><issue>1</issue><month>1</month><year>1990</year><fpage>39</fpage><lpage>51</lpage><source>Neuron</source><pub-id pub-id-type="pmid">2310574</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0896-6273(90)90442-i</pub-id></element-citation></ref><ref id="PDF_01881"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Lichtinghagen</surname><given-names>R.</given-names></name><name name-style="western"><surname>Stocker</surname><given-names>M.</given-names></name><name name-style="western"><surname>Wittka</surname><given-names>R.</given-names></name><name name-style="western"><surname>Boheim</surname><given-names>G.</given-names></name><name name-style="western"><surname>Stühmer</surname><given-names>W.</given-names></name><name name-style="western"><surname>Ferrus</surname><given-names>A.</given-names></name><name name-style="western"><surname>Pongs</surname><given-names>O.</given-names></name></person-group><article-title>Molecular basis of altered excitability in Shaker mutants of Drosophila melanogaster.</article-title><volume>9</volume><issue>13</issue><month>12</month><year>1990</year><fpage>4399</fpage><lpage>4407</lpage><source>EMBO J</source><pub-id pub-id-type="pmcid">PMC552231</pub-id><pub-id pub-id-type="pmid">1702382</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/j.1460-2075.1990.tb07890.x</pub-id></element-citation></ref><ref id="PDF_01885"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Liman</surname><given-names>E. R.</given-names></name><name name-style="western"><surname>Hess</surname><given-names>P.</given-names></name><name name-style="western"><surname>Weaver</surname><given-names>F.</given-names></name><name name-style="western"><surname>Koren</surname><given-names>G.</given-names></name></person-group><article-title>Voltage-sensing residues in the S4 region of a mammalian K+ channel.</article-title><volume>353</volume><issue>6346</issue><day>24</day><month>10</month><year>1991</year><fpage>752</fpage><lpage>756</lpage><source>Nature</source><pub-id pub-id-type="pmid">1944534</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/353752a0</pub-id></element-citation></ref><ref id="PDF_01887"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Lopez</surname><given-names>G. A.</given-names></name><name name-style="western"><surname>Jan</surname><given-names>Y. N.</given-names></name><name name-style="western"><surname>Jan</surname><given-names>L. Y.</given-names></name></person-group><article-title>Hydrophobic substitution mutations in the S4 sequence alter voltage-dependent gating in Shaker K+ channels.</article-title><volume>7</volume><issue>2</issue><month>8</month><year>1991</year><fpage>327</fpage><lpage>336</lpage><source>Neuron</source><pub-id pub-id-type="pmid">1873032</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/0896-6273(91)90271-z</pub-id></element-citation></ref><ref id="PDF_01907"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>MONOD</surname><given-names>J.</given-names></name><name name-style="western"><surname>WYMAN</surname><given-names>J.</given-names></name><name name-style="western"><surname>CHANGEUX</surname><given-names>J. P.</given-names></name></person-group><article-title>ON THE NATURE OF ALLOSTERIC TRANSITIONS: A PLAUSIBLE MODEL.</article-title><volume>12</volume><month>5</month><year>1965</year><fpage>88</fpage><lpage>118</lpage><source>J Mol Biol</source><pub-id pub-id-type="pmid">14343300</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/s0022-2836(65)80285-6</pub-id></element-citation></ref><ref id="PDF_01889"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>MacKinnon</surname><given-names>R.</given-names></name></person-group><article-title>Determination of the subunit stoichiometry of a voltage-activated potassium channel.</article-title><volume>350</volume><issue>6315</issue><day>21</day><month>3</month><year>1991</year><fpage>232</fpage><lpage>235</lpage><source>Nature</source><pub-id pub-id-type="pmid">1706481</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/350232a0</pub-id></element-citation></ref><ref id="PDF_01891"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Marchais</surname><given-names>D.</given-names></name><name name-style="western"><surname>Marty</surname><given-names>A.</given-names></name></person-group><article-title>Interaction of permeant ions with channels activated by acetylcholine in Aplysia neurones.</article-title><volume>297</volume><issue>0</issue><month>12</month><year>1979</year><fpage>9</fpage><lpage>45</lpage><source>J Physiol</source><pub-id pub-id-type="pmcid">PMC1458705</pub-id><pub-id pub-id-type="pmid">536927</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1979.sp013025</pub-id></element-citation></ref><ref id="PDF_01893"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Marks</surname><given-names>T. N.</given-names></name><name name-style="western"><surname>Jones</surname><given-names>S. W.</given-names></name></person-group><article-title>Calcium currents in the A7r5 smooth muscle-derived cell line. An allosteric model for calcium channel activation and dihydropyridine agonist action.</article-title><volume>99</volume><issue>3</issue><month>3</month><year>1992</year><fpage>367</fpage><lpage>390</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2216602</pub-id><pub-id pub-id-type="pmid">1316936</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.99.3.367</pub-id></element-citation></ref><ref id="PDF_01896"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Matteson</surname><given-names>D. R.</given-names></name><name name-style="western"><surname>Swenson</surname><given-names>R. P.</given-names><suffix>Jr</suffix></name></person-group><article-title>External monovalent cations that impede the closing of K channels.</article-title><volume>87</volume><issue>5</issue><month>5</month><year>1986</year><fpage>795</fpage><lpage>816</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2215884</pub-id><pub-id pub-id-type="pmid">2425039</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.87.5.795</pub-id></element-citation></ref><ref id="PDF_01898"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>McCormack</surname><given-names>K.</given-names></name><name name-style="western"><surname>Tanouye</surname><given-names>M. A.</given-names></name><name name-style="western"><surname>Iverson</surname><given-names>L. E.</given-names></name><name name-style="western"><surname>Lin</surname><given-names>J. W.</given-names></name><name name-style="western"><surname>Ramaswami</surname><given-names>M.</given-names></name><name name-style="western"><surname>McCormack</surname><given-names>T.</given-names></name><name name-style="western"><surname>Campanelli</surname><given-names>J. T.</given-names></name><name name-style="western"><surname>Mathew</surname><given-names>M. K.</given-names></name><name name-style="western"><surname>Rudy</surname><given-names>B.</given-names></name></person-group><article-title>A role for hydrophobic residues in the voltage-dependent gating of Shaker K+ channels.</article-title><volume>88</volume><issue>7</issue><day>1</day><month>4</month><year>1991</year><fpage>2931</fpage><lpage>2935</lpage><source>Proc Natl Acad Sci U S A</source><pub-id pub-id-type="pmcid">PMC51354</pub-id><pub-id pub-id-type="pmid">2011602</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.88.7.2931</pub-id></element-citation></ref><ref id="PDF_01902"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>McManus</surname><given-names>O. B.</given-names></name><name name-style="western"><surname>Magleby</surname><given-names>K. L.</given-names></name></person-group><article-title>Kinetic time constants independent of previous single-channel activity suggest Markov gating for a large conductance Ca-activated K channel.</article-title><volume>94</volume><issue>6</issue><month>12</month><year>1989</year><fpage>1037</fpage><lpage>1070</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2228954</pub-id><pub-id pub-id-type="pmid">2614371</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.94.6.1037</pub-id></element-citation></ref><ref id="PDF_01905"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>McManus</surname><given-names>O. B.</given-names></name><name name-style="western"><surname>Spivak</surname><given-names>C. E.</given-names></name><name name-style="western"><surname>Blatz</surname><given-names>A. L.</given-names></name><name name-style="western"><surname>Weiss</surname><given-names>D. S.</given-names></name><name name-style="western"><surname>Magleby</surname><given-names>K. L.</given-names></name></person-group><article-title>Fractal models, Markov models, and channel kinetics.</article-title><volume>55</volume><issue>2</issue><month>2</month><year>1989</year><fpage>383</fpage><lpage>385</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1330483</pub-id><pub-id pub-id-type="pmid">2469488</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(89)82817-6</pub-id></element-citation></ref><ref id="PDF_01909"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Papazian</surname><given-names>D. M.</given-names></name><name name-style="western"><surname>Timpe</surname><given-names>L. C.</given-names></name><name name-style="western"><surname>Jan</surname><given-names>Y. N.</given-names></name><name name-style="western"><surname>Jan</surname><given-names>L. Y.</given-names></name></person-group><article-title>Alteration of voltage-dependence of Shaker potassium channel by mutations in the S4 sequence.</article-title><volume>349</volume><issue>6307</issue><day>24</day><month>1</month><year>1991</year><fpage>305</fpage><lpage>310</lpage><source>Nature</source><pub-id pub-id-type="pmid">1846229</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/349305a0</pub-id></element-citation></ref><ref id="PDF_01911"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Perozo</surname><given-names>E.</given-names></name><name name-style="western"><surname>Papazian</surname><given-names>D. M.</given-names></name><name name-style="western"><surname>Stefani</surname><given-names>E.</given-names></name><name name-style="western"><surname>Bezanilla</surname><given-names>F.</given-names></name></person-group><article-title>Gating currents in Shaker K+ channels. Implications for activation and inactivation models.</article-title><volume>62</volume><issue>1</issue><month>4</month><year>1992</year><fpage>160</fpage><lpage>171</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1260511</pub-id><pub-id pub-id-type="pmid">1600094</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(92)81802-7</pub-id></element-citation></ref><ref id="PDF_01913"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Rayner</surname><given-names>M. D.</given-names></name><name name-style="western"><surname>Starkus</surname><given-names>J. G.</given-names></name><name name-style="western"><surname>Ruben</surname><given-names>P. C.</given-names></name><name name-style="western"><surname>Alicata</surname><given-names>D. A.</given-names></name></person-group><article-title>Voltage-sensitive and solvent-sensitive processes in ion channel gating. Kinetic effects of hyperosmolar media on activation and deactivation of sodium channels.</article-title><volume>61</volume><issue>1</issue><month>1</month><year>1992</year><fpage>96</fpage><lpage>108</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1260226</pub-id><pub-id pub-id-type="pmid">1311613</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(92)81819-2</pub-id></element-citation></ref><ref id="PDF_01916"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Sala</surname><given-names>S.</given-names></name><name name-style="western"><surname>Matteson</surname><given-names>D. R.</given-names></name></person-group><article-title>Voltage-dependent slowing of K channel closing kinetics by Rb+.</article-title><volume>98</volume><issue>3</issue><month>9</month><year>1991</year><fpage>535</fpage><lpage>554</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2229063</pub-id><pub-id pub-id-type="pmid">1761970</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.98.3.535</pub-id></element-citation></ref><ref id="PDF_01918"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Schauf</surname><given-names>C. L.</given-names></name><name name-style="western"><surname>Bullock</surname><given-names>J. O.</given-names></name></person-group><article-title>Modifications of sodium channel gating in Myxicola giant axons by deuterium oxide, temperature, and internal cations.</article-title><volume>27</volume><issue>2</issue><month>8</month><year>1979</year><fpage>193</fpage><lpage>208</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1328578</pub-id><pub-id pub-id-type="pmid">233580</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(79)85211-X</pub-id></element-citation></ref><ref id="PDF_01920"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Schauf</surname><given-names>C. L.</given-names></name><name name-style="western"><surname>Bullock</surname><given-names>J. O.</given-names></name></person-group><article-title>Solvent substitution as a probe of channel gating in Myxicola. Differential effects of D2O on some components of membrane conductance.</article-title><volume>30</volume><issue>2</issue><month>5</month><year>1980</year><fpage>295</fpage><lpage>305</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1328735</pub-id><pub-id pub-id-type="pmid">6266529</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(80)85095-8</pub-id></element-citation></ref><ref id="PDF_01923"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Schauf</surname><given-names>C. L.</given-names></name><name name-style="western"><surname>Bullock</surname><given-names>J. O.</given-names></name></person-group><article-title>Solvent substitution as a probe of channel gating in Myxicola. Effects of D2O on kinetic properties of drugs that occlude channels.</article-title><volume>37</volume><issue>2</issue><month>2</month><year>1982</year><fpage>441</fpage><lpage>452</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1328826</pub-id><pub-id pub-id-type="pmid">6277402</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(82)84690-0</pub-id></element-citation></ref><ref id="PDF_01929"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Schoppa</surname><given-names>N. E.</given-names></name><name name-style="western"><surname>McCormack</surname><given-names>K.</given-names></name><name name-style="western"><surname>Tanouye</surname><given-names>M. A.</given-names></name><name name-style="western"><surname>Sigworth</surname><given-names>F. J.</given-names></name></person-group><article-title>The size of gating charge in wild-type and mutant Shaker potassium channels.</article-title><volume>255</volume><issue>5052</issue><day>27</day><month>3</month><year>1992</year><fpage>1712</fpage><lpage>1715</lpage><source>Science</source><pub-id pub-id-type="pmid">1553560</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.1553560</pub-id></element-citation></ref><ref id="PDF_01931"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Shapiro</surname><given-names>M. S.</given-names></name><name name-style="western"><surname>DeCoursey</surname><given-names>T. E.</given-names></name></person-group><article-title>Permeant ion effects on the gating kinetics of the type L potassium channel in mouse lymphocytes.</article-title><volume>97</volume><issue>6</issue><month>6</month><year>1991</year><fpage>1251</fpage><lpage>1278</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2216509</pub-id><pub-id pub-id-type="pmid">1875189</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.97.6.1251</pub-id></element-citation></ref><ref id="PDF_01934"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Shapiro</surname><given-names>M. S.</given-names></name><name name-style="western"><surname>DeCoursey</surname><given-names>T. E.</given-names></name></person-group><article-title>Selectivity and gating of the type L potassium channel in mouse lymphocytes.</article-title><volume>97</volume><issue>6</issue><month>6</month><year>1991</year><fpage>1227</fpage><lpage>1250</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2216514</pub-id><pub-id pub-id-type="pmid">1875188</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.97.6.1227</pub-id></element-citation></ref><ref id="PDF_01936"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Sine</surname><given-names>S. M.</given-names></name><name name-style="western"><surname>Claudio</surname><given-names>T.</given-names></name><name name-style="western"><surname>Sigworth</surname><given-names>F. J.</given-names></name></person-group><article-title>Activation of Torpedo acetylcholine receptors expressed in mouse fibroblasts. Single channel current kinetics reveal distinct agonist binding affinities.</article-title><volume>96</volume><issue>2</issue><month>8</month><year>1990</year><fpage>395</fpage><lpage>437</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2228994</pub-id><pub-id pub-id-type="pmid">1698917</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.96.2.395</pub-id></element-citation></ref><ref id="PDF_01939"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Spruce</surname><given-names>A. E.</given-names></name><name name-style="western"><surname>Standen</surname><given-names>N. B.</given-names></name><name name-style="western"><surname>Stanfield</surname><given-names>P. R.</given-names></name></person-group><article-title>Rubidium ions and the gating of delayed rectifier potassium channels of frog skeletal muscle.</article-title><volume>411</volume><month>4</month><year>1989</year><fpage>597</fpage><lpage>610</lpage><source>J Physiol</source><pub-id pub-id-type="pmcid">PMC1190544</pub-id><pub-id pub-id-type="pmid">2614736</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1113/jphysiol.1989.sp017593</pub-id></element-citation></ref><ref id="PDF_01941"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Stevens</surname><given-names>C. F.</given-names></name></person-group><article-title>Interactions between intrinsic membrane protein and electric field. An approach to studying nerve excitability.</article-title><volume>22</volume><issue>2</issue><month>5</month><year>1978</year><fpage>295</fpage><lpage>306</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1473430</pub-id><pub-id pub-id-type="pmid">656546</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(78)85490-3</pub-id></element-citation></ref><ref id="PDF_01943"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Stühmer</surname><given-names>W.</given-names></name><name name-style="western"><surname>Conti</surname><given-names>F.</given-names></name><name name-style="western"><surname>Stocker</surname><given-names>M.</given-names></name><name name-style="western"><surname>Pongs</surname><given-names>O.</given-names></name><name name-style="western"><surname>Heinemann</surname><given-names>S. H.</given-names></name></person-group><article-title>Gating currents of inactivating and non-inactivating potassium channels expressed in Xenopus oocytes.</article-title><volume>418</volume><issue>4</issue><month>5</month><year>1991</year><fpage>423</fpage><lpage>429</lpage><source>Pflugers Arch</source><pub-id pub-id-type="pmid">1876487</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/BF00550881</pub-id></element-citation></ref><ref id="PDF_01946"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Stühmer</surname><given-names>W.</given-names></name><name name-style="western"><surname>Conti</surname><given-names>F.</given-names></name><name name-style="western"><surname>Suzuki</surname><given-names>H.</given-names></name><name name-style="western"><surname>Wang</surname><given-names>X. D.</given-names></name><name name-style="western"><surname>Noda</surname><given-names>M.</given-names></name><name name-style="western"><surname>Yahagi</surname><given-names>N.</given-names></name><name name-style="western"><surname>Kubo</surname><given-names>H.</given-names></name><name name-style="western"><surname>Numa</surname><given-names>S.</given-names></name></person-group><article-title>Structural parts involved in activation and inactivation of the sodium channel.</article-title><volume>339</volume><issue>6226</issue><day>22</day><month>6</month><year>1989</year><fpage>597</fpage><lpage>603</lpage><source>Nature</source><pub-id pub-id-type="pmid">2543931</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/339597a0</pub-id></element-citation></ref><ref id="PDF_01949"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Swenson</surname><given-names>R. P.</given-names><suffix>Jr</suffix></name><name name-style="western"><surname>Armstrong</surname><given-names>C. M.</given-names></name></person-group><article-title>K+ channels close more slowly in the presence of external K+ and Rb+.</article-title><volume>291</volume><issue>5814</issue><day>4</day><month>6</month><year>1981</year><fpage>427</fpage><lpage>429</lpage><source>Nature</source><pub-id pub-id-type="pmid">6264306</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/291427a0</pub-id></element-citation></ref><ref id="PDF_01951"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Tanabe</surname><given-names>T.</given-names></name><name name-style="western"><surname>Adams</surname><given-names>B. A.</given-names></name><name name-style="western"><surname>Numa</surname><given-names>S.</given-names></name><name name-style="western"><surname>Beam</surname><given-names>K. G.</given-names></name></person-group><article-title>Repeat I of the dihydropyridine receptor is critical in determining calcium channel activation kinetics.</article-title><volume>352</volume><issue>6338</issue><day>29</day><month>8</month><year>1991</year><fpage>800</fpage><lpage>803</lpage><source>Nature</source><pub-id pub-id-type="pmid">1652692</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/352800a0</pub-id></element-citation></ref><ref id="PDF_01953"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Tytgat</surname><given-names>J.</given-names></name><name name-style="western"><surname>Hess</surname><given-names>P.</given-names></name></person-group><article-title>Evidence for cooperative interactions in potassium channel gating.</article-title><volume>359</volume><issue>6394</issue><day>1</day><month>10</month><year>1992</year><fpage>420</fpage><lpage>423</lpage><source>Nature</source><pub-id pub-id-type="pmid">1406954</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/359420a0</pub-id></element-citation></ref><ref id="PDF_01955"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Vandenberg</surname><given-names>C. A.</given-names></name><name name-style="western"><surname>Bezanilla</surname><given-names>F.</given-names></name></person-group><article-title>A sodium channel gating model based on single channel, macroscopic ionic, and gating currents in the squid giant axon.</article-title><volume>60</volume><issue>6</issue><month>12</month><year>1991</year><fpage>1511</fpage><lpage>1533</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1260209</pub-id><pub-id pub-id-type="pmid">1663796</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(91)82186-5</pub-id></element-citation></ref><ref id="PDF_01957"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>White</surname><given-names>M. M.</given-names></name><name name-style="western"><surname>Bezanilla</surname><given-names>F.</given-names></name></person-group><article-title>Activation of squid axon K+ channels. Ionic and gating current studies.</article-title><volume>85</volume><issue>4</issue><month>4</month><year>1985</year><fpage>539</fpage><lpage>554</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2215804</pub-id><pub-id pub-id-type="pmid">2409218</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.85.4.539</pub-id></element-citation></ref><ref id="PDF_01959"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Young</surname><given-names>S. H.</given-names></name><name name-style="western"><surname>Moore</surname><given-names>J. W.</given-names></name></person-group><article-title>Potassium ion currents in the crayfish giant axon. Dynamic characteristics.</article-title><volume>36</volume><issue>3</issue><month>12</month><year>1981</year><fpage>723</fpage><lpage>733</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1327655</pub-id><pub-id pub-id-type="pmid">6275922</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(81)84761-3</pub-id></element-citation></ref><ref id="PDF_01961"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Zagotta</surname><given-names>W. N.</given-names></name><name name-style="western"><surname>Aldrich</surname><given-names>R. W.</given-names></name></person-group><article-title>Alterations in activation gating of single Shaker A-type potassium channels by the Sh5 mutation.</article-title><volume>10</volume><issue>6</issue><month>6</month><year>1990</year><fpage>1799</fpage><lpage>1810</lpage><source>J Neurosci</source><pub-id pub-id-type="pmcid">PMC6570318</pub-id><pub-id pub-id-type="pmid">2355250</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1523/JNEUROSCI.10-06-01799.1990</pub-id></element-citation></ref><ref id="PDF_01963"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Zagotta</surname><given-names>W. N.</given-names></name><name name-style="western"><surname>Aldrich</surname><given-names>R. W.</given-names></name></person-group><article-title>Voltage-dependent gating of Shaker A-type potassium channels in Drosophila muscle.</article-title><volume>95</volume><issue>1</issue><month>1</month><year>1990</year><fpage>29</fpage><lpage>60</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2216290</pub-id><pub-id pub-id-type="pmid">2299331</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.95.1.29</pub-id></element-citation></ref><ref id="PDF_01965"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Zagotta</surname><given-names>W. N.</given-names></name><name name-style="western"><surname>Hoshi</surname><given-names>T.</given-names></name><name name-style="western"><surname>Aldrich</surname><given-names>R. W.</given-names></name></person-group><article-title>Gating of single Shaker potassium channels in Drosophila muscle and in Xenopus oocytes injected with Shaker mRNA.</article-title><volume>86</volume><issue>18</issue><month>9</month><year>1989</year><fpage>7243</fpage><lpage>7247</lpage><source>Proc Natl Acad Sci U S A</source><pub-id pub-id-type="pmcid">PMC298033</pub-id><pub-id pub-id-type="pmid">2506548</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1073/pnas.86.18.7243</pub-id></element-citation></ref><ref id="PDF_01968"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Zagotta</surname><given-names>W. N.</given-names></name><name name-style="western"><surname>Hoshi</surname><given-names>T.</given-names></name><name name-style="western"><surname>Aldrich</surname><given-names>R. W.</given-names></name></person-group><article-title>Restoration of inactivation in mutants of Shaker potassium channels by a peptide derived from ShB.</article-title><volume>250</volume><issue>4980</issue><day>26</day><month>10</month><year>1990</year><fpage>568</fpage><lpage>571</lpage><source>Science</source><pub-id pub-id-type="pmid">2122520</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1126/science.2122520</pub-id></element-citation></ref><ref id="PDF_01970"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Zagotta</surname><given-names>W. N.</given-names></name><name name-style="western"><surname>Hoshi</surname><given-names>T.</given-names></name><name name-style="western"><surname>Dittman</surname><given-names>J.</given-names></name><name name-style="western"><surname>Aldrich</surname><given-names>R. W.</given-names></name></person-group><article-title>Shaker potassium channel gating. II: Transitions in the activation pathway.</article-title><volume>103</volume><issue>2</issue><month>2</month><year>1994</year><fpage>279</fpage><lpage>319</lpage><source>J Gen Physiol</source><pub-id pub-id-type="pmcid">PMC2216838</pub-id><pub-id pub-id-type="pmid">8189207</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1085/jgp.103.2.279</pub-id></element-citation></ref><ref id="PDF_01972"><element-citation publication-type="journal"><person-group person-group-type="author"><name name-style="western"><surname>Zimmerberg</surname><given-names>J.</given-names></name><name name-style="western"><surname>Bezanilla</surname><given-names>F.</given-names></name><name name-style="western"><surname>Parsegian</surname><given-names>V. A.</given-names></name></person-group><article-title>Solute inaccessible aqueous volume changes during opening of the potassium channel of the squid giant axon.</article-title><volume>57</volume><issue>5</issue><month>5</month><year>1990</year><fpage>1049</fpage><lpage>1064</lpage><source>Biophys J</source><pub-id pub-id-type="pmcid">PMC1280810</pub-id><pub-id pub-id-type="pmid">2340341</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S0006-3495(90)82623-0</pub-id></element-citation></ref></ref-list></back></article>

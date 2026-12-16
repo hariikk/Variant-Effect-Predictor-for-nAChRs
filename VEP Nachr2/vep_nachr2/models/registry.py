@@ -15,7 +15,8 @@ from typing import Any, Callable, Optional
 import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.svm import SVC
-from sklearn.ensemble import RandomForestClassifier
+from sklearn.ensemble import AdaBoostClassifier, ExtraTreesClassifier, RandomForestClassifier
+from sklearn.tree import DecisionTreeClassifier
 from sklearn.neighbors import KNeighborsClassifier
 from sklearn.naive_bayes import GaussianNB
 from sklearn.neural_network import MLPClassifier
@@ -63,6 +64,21 @@ def make_random_forest(**params) -> RandomForestClassifier:
     defaults = {"random_state": 42, "n_jobs": _job_limit()}
     defaults.update(params)
     return RandomForestClassifier(**defaults)
+
+
+def make_extra_trees(**params) -> ExtraTreesClassifier:
+    """ExtraTrees: strongest simple model under paper-grouped CV (Run 50). 500 trees, tuned leaf size."""
+    defaults = {"n_estimators": 500, "random_state": 42, "n_jobs": _job_limit()}
+    defaults.update(params)
+    return ExtraTreesClassifier(**defaults)
+
+
+def make_adaboost(**params) -> AdaBoostClassifier:
+    """AdaBoost (SAMME) over shallow decision trees (suggested by the supervising professor)."""
+    depth = params.pop("max_depth", 2)
+    defaults = {"n_estimators": 200, "learning_rate": 0.3, "random_state": 42}
+    defaults.update(params)
+    return AdaBoostClassifier(estimator=DecisionTreeClassifier(max_depth=depth, class_weight="balanced", random_state=42), **defaults)
 
 
 def make_knn(**params) -> Pipeline:
@@ -149,6 +165,15 @@ HP_SPACES = {
         "min_samples_split": ("int", 2, 10),
         "min_samples_leaf": ("int", 1, 5),
         "max_features": ("categorical", ["sqrt", "log2", None]),
+    },
+    "adaboost": {
+        "n_estimators": ("int", 50, 400),
+        "learning_rate": ("log_float", 1e-2, 1.0),
+        "max_depth": ("int", 1, 4),
+    },
+    "extra_trees": {
+        "min_samples_leaf": ("int", 2, 8),
+        "max_features": ("categorical", ["sqrt", 0.3]),
     },
     "lightgbm": {
         "n_estimators": ("int", 50, 300),
@@ -251,6 +276,20 @@ MODEL_REGISTRY: dict[str, dict[str, Any]] = {
         "needs_scaling": False,
         "display_name": MODEL_DISPLAY_NAMES["random_forest"],
         "hp_space": HP_SPACES["random_forest"],
+        "supports_sample_weight": True,
+    },
+    "adaboost": {
+        "factory": make_adaboost,
+        "needs_scaling": False,
+        "display_name": MODEL_DISPLAY_NAMES["adaboost"],
+        "hp_space": HP_SPACES["adaboost"],
+        "supports_sample_weight": True,
+    },
+    "extra_trees": {
+        "factory": make_extra_trees,
+        "needs_scaling": False,
+        "display_name": MODEL_DISPLAY_NAMES["extra_trees"],
+        "hp_space": HP_SPACES["extra_trees"],
         "supports_sample_weight": True,
     },
     "lightgbm": {
